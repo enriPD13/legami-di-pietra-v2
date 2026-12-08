@@ -1,0 +1,32 @@
+Le epoche 41-45 e i filler 41-45 sono approvati e già nel gioco. Grazie: la scelta su Gnocco, la morte di Orfeo e la liberazione di Nerea funzionano nei due rami. Due note tecniche per questo ultimo blocco:
+- Non mettere note fuori dagli apici dopo una battuta, per esempio `[orfeo] ... libera...` *(Orfeo muore…)*: il programma che legge il testo scarta l'intera riga. Le informazioni sulle morti vanno solo nella situazione del livello e nel Registro.
+- Le opzioni di un dilemma devono avere un solo segnalino nel titolo, nella forma (`nome` = sì): niente «`a` = sì o `b` = sì». Se un dilemma vale solo in un ramo, scrivilo nel titolo, come «Dilemma A (Solo se `custodi_liberati` = no)».
+Ripetizioni: ne ho tolte 61 su 325. Le formule fisse più frequenti erano «Un ostacolo si supera individuando dove cede la presa» (Cavour, 5 volte), «Facciamogli abbassare le arie!», «Prepariamoci a spezzare quel blocco», «Anche noi eravamo rimasti fermi troppo a lungo».
+
+Proseguiamo con l'ULTIMO blocco della FASE 2: epoche 46-50 e filler 46-50. L'epoca 50 porta al finale.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 46 Seconda Guerra Mondiale: Nancy Wake, «Topo Bianco» / Winston Churchill (il suo «non ci arrenderemo mai» portato all'ossessione).
+- Filler 46 Weird WWII: Agente Margot Laine (inventata) / Tom Valiant, supersoldato senza bandiera (inventato: niente scudo a stelle, costume o colori che ricordino supereroi esistenti).
+- Epoca 47 Guerra Fredda: John F. Kennedy / la Comandante Čajka (alter ego di Valentina Tereškova; «Čajka», gabbiano, era il suo nome in codice).
+- Filler 47 Atompunk e spie: Agente Rex Valentine, spia dai mille gadget (inventato, nessun riferimento a 007) / Amara Sol, ufficiale delle comunicazioni (inventata).
+- Epoca 48 Decolonizzazione: il Mahatma Gandhi (recluta, mai violento: combatte con la resistenza non violenta) / Indira Gandhi.
+- Filler 48 Realismo magico: Nia, scienziata di un regno appena nato (inventata) / Ravi Anand, telepate (inventato).
+- Epoca 49 Muro di Berlino: Michail Gorbačëv / la Kanzlerin Rautenmutti (alter ego di Angela Merkel: mani a rombo, giacca a tre bottoni, pazienza infinita; caricatura affettuosa, mai offensiva).
+- Filler 49 Noir del Muro: Ilse Frost, agente doppiogiochista (inventata) / Lukas Brandt, l'uomo che finge che il Muro esista ancora (inventato).
+- Epoca 50 Rivoluzione Digitale: Malika Pennadoro (alter ego di Malala) / Sir Tim Ragnatela (alter ego di Tim Berners-Lee).
+- Filler 50 Cyberpunk e simulazione: Zero, che si sveglia dalla simulazione (inventato: niente pillole, occhiali scuri o richiami a Matrix) / Hex, hacker che vuole restare nella simulazione (inventata).
+Per le persone viventi si usano solo gli alter ego indicati: Čajka, Rautenmutti, Pennadoro, Ragnatela.
+
+Attenzione speciale:
+1. EPOCA 50: L'ARCHIVIO. Sir Tim vuole collegare tutto per sempre, e la sua Rete è diventata l'Archivio del Collezionista: la teca più grande di tutte. Alla fine dell'epoca 50 la squadra trova il varco verso Vespero, il mondo del Collezionista (Teodoro). Non scrivere ancora lo scontro finale: l'epoca 50 finisce sulla soglia. I finali saranno la FASE 3.
+2. GNOCCO. Se `gnocco_salvato` = no, Gnocco è tornato dal Collezionista. In questo blocco può morire proteggendo il «padre» o la squadra (`morto_gnocco`): decidi tu, preparalo bene. Se `gnocco_salvato` = sì, cammina con la squadra e può dare un indizio su Vespero.
+3. TALIA E I CUSTODI. Se `custodi_liberati` = sì, Talia è l'ultima Custode sveglia: può restare fino alla fine o spegnersi serenamente, decidi tu (`morto_talia`). Se `boccetta_usata` = sì, i Custodi liberati dalla teca camminano con la squadra. Se `boccetta_usata` = no, sono ancora nella teca, che ora si trova a Vespero.
+4. LUMEN guida verso Vespero, se perdonato.
+5. AUREA E SILVANA. Nella bibbia è prevista una storia d'amore possibile tra Aurea e Silvana. Se Aurea è presente e l'affinità tra le due è alta, dai loro una scena intima e delicata (affetto, non sensualità) prima del varco.
+6. PREPARA IL FINALE. Nell'epoca 50 ogni eroina dice ciò che spera di trovare a Vespero.
+7. RECLUTE E BILANCIA come prima.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 41-45), che è corretto.
+
+Chiudi con il Registro di continuità COMPLETO, perché servirà per scrivere i finali: tutti i segnalini, le morti, gli stati di Lumen, Gnocco, Nerea, Aurea, dei Custodi e delle reclute.
