@@ -1,0 +1,32 @@
+Le epoche 1-5 e i filler 1-5 sono approvati e già nel gioco. Proseguiamo con la FASE 2: epoche da 6 a 10 e filler 6-10, stesso formato.
+
+Note di qualità (dalla revisione del blocco precedente), da applicare da ora:
+1. MENO RIPETIZIONI.
+   - Il Collezionista non deve comparire sempre al livello 5 con lo stesso schema: al massimo in 2 epoche su 5, ogni volta in modo diverso (un messaggio, un'eco, un oggetto lasciato, un dialogo con Lumen).
+   - Il gesto di Aurea che stringe la ricevuta nello stivale va usato al massimo una volta in tutto il blocco.
+   - Lo stesso vale per Nerea e il frammento: un solo segnale per epoca, e ogni volta diverso.
+2. BASTA FRASI FATTE. Evita formule come «Spezziamo il frammento e liberiamolo», «Restiamo compatte», «Andiamo avanti», «Ottimo lavoro». Ogni battuta deve dire qualcosa di specifico su quel luogo, quel personaggio o quella situazione.
+3. VOCI DIVERSE.
+   - Ogni recluta ha un modo di parlare riconoscibile, per esempio Gilgamesh solenne e spaccone, Iska sbrigativa, Enheduanna poetica.
+   - Le reclute già ottenute intervengono nei capitoli successivi (almeno 2 battute per capitolo), soprattutto nei filler, come avevi proposto tu.
+4. PIÙ IRONIA E PIÙ SORPRESE. Ogni capitolo deve avere almeno una gag vera e almeno un momento inatteso: un colpo di scena piccolo, un personaggio che non è come sembra, un dettaglio storico curioso.
+5. GNOCCO E BUDAI.
+   - Gnocco non è comparso in tutto il blocco precedente: deve tornare con le sue gag (barattoli, etichette, liste), almeno 2 volte nel blocco.
+   - Budai, il Monaco Ridente, fa la sua prima apparizione nell'epoca 6: entrata memorabile, comica, con un indovinello. È la guida spirituale del filone storico.
+6. BOSS. La scena prima dello scontro deve mostrare l'ossessione del boss con un'immagine concreta e diversa ogni volta, non solo con dichiarazioni come «Nulla andrà perduto!».
+
+Registro di continuità dopo le epoche 1-5:
+- Segnalini: villaggio_salutato, memoria_incisa, scorte_divise, legge_aperta, eritha_accompagnata, didone_liberata (sì/no secondo le scelte).
+- Bilancia: si è mossa solo nelle epoche 1 e 5.
+- Reclute che viaggiano con la squadra:
+  - storiche: Uomo di Cro-Magnon (id cromagn), Donna di Çatalhöyük (catalhoyuk), Enheduanna (enheduanna), Axotas (axotas), Hiram I (hiram);
+  - filler: Iska (iska), Selvaggia (selvaggia), Gilgamesh (gilgamesh), Elena di Troia (elena), Tanit (tanit).
+- Nessuna morte o abbandono.
+- Fili aperti:
+  - la ricevuta di Aurea (svelata all'epoca 12);
+  - la dipendenza di Nerea, già avviata; Aurea ha visto il bagliore azzurro e tace;
+  - i Custodi nelle teche;
+  - Lumen «allievo»;
+  - la madre di Brace e Nerea.
+
+Chiudi con il Registro di continuità aggiornato.
