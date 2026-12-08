@@ -74,6 +74,7 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - [ ] Revisione completa del codice rispetto all'ambito 1 di `linee-guida.md`.
 
 ## Registro
+- 2026-12-08 (v2): con `lumen_perdonato` = no spariscono le battute di Lumen senza condizione dopo l'epoca 36.
 - 2026-12-08 (v2): morti. Campo `dies` nel capitolo: a fine capitolo imposta `morto_<id>` = numero del capitolo. Dai capitoli successivi le battute del morto spariscono, `recruited()` diventa falso e la carta esce dalla squadra della storia.
 - 2026-12-08 (v2): `choice0lv` sceglie il livello del secondo dilemma di un capitolo (l'epoca 30 usa il livello 3).
 - 2026-12-08 (v2): le condizioni delle battute accettano `{all:[...]}` e `{any:[...]}` (parser: «e», «o», «≠»). `choice0` di un capitolo va sul primo livello e ha una `cond`; le battute `after` di un dilemma si recitano subito dopo la scelta. Con `aurea_rientrata` Aurea torna in squadra.

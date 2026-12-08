@@ -84,7 +84,17 @@ const EP_LOOK={
  e34:{bg:'roma',map:'map_roma',tint:['#ffd24a',.32],mob:['roma_2','roma_0','roma_3','roma_1'],bs:'roma_b',wk:'light'},
  f34:{bg:'roma',map:'map_roma',tint:['#3a3a6a',.36],mob:['roma_1','grecia_3','roma_2','grecia_0'],bs:'roma_b',wk:'fire'},
  e35:{bg:'grecia',map:'map_grecia',tint:['#a0c8ff',.26],mob:['grecia_3','grecia_1','grecia_2','grecia_0'],bs:'grecia_b',wk:'water'},
- f35:{bg:null,map:'bg_map',tint:['#8aff8a',.22],mob:['treantC','orc','mudN','goblin'],bs:'treant',wk:'earth'}};
+ f35:{bg:null,map:'bg_map',tint:['#8aff8a',.22],mob:['treantC','orc','mudN','goblin'],bs:'treant',wk:'earth'},
+ e36:{bg:'roma',map:'map_roma',tint:['#4a4a4a',.45],mob:['anime_0','roma_1','anime_2','roma_3'],bs:'anime_b',wk:'water'},
+ f36:{bg:'grecia',map:'map_grecia',tint:['#2a3a5a',.50],mob:['grecia_2','anime_1','grecia_0','anime_3'],bs:'anime_b',wk:'fire'},
+ e37:{bg:'roma',map:'map_roma',tint:['#4a6aaa',.26],mob:['roma_0','roma_2','roma_1','roma_3'],bs:'roma_b',wk:'earth'},
+ f37:{bg:null,map:'bg_map',tint:['#c86a2a',.34],mob:['mudN','goblin','treantC','orc'],bs:'treant',wk:'light'},
+ e38:{bg:'roma',map:'map_roma',tint:['#2a4aff',.22],mob:['roma_3','roma_0','roma_2','roma_1'],bs:'roma_b',wk:'fire'},
+ f38:{bg:'grecia',map:'map_grecia',tint:['#cfe0ff',.40],mob:['grecia_1','roma_0','grecia_3','roma_2'],bs:'roma_b',wk:'water'},
+ e39:{bg:'roma',map:'map_roma',tint:['#6a7a5a',.30],mob:['roma_1','roma_3','roma_0','roma_2'],bs:'roma_b',wk:'light'},
+ f39:{bg:'roma',map:'map_roma',tint:['#1a1a3a',.50],mob:['roma_2','roma_0','roma_3','roma_1'],bs:'roma_b',wk:'earth'},
+ e40:{bg:'roma',map:'map_roma',tint:['#3aaa5a',.22],mob:['roma_0','roma_1','roma_2','roma_3'],bs:'roma_b',wk:'water'},
+ f40:{bg:'grecia',map:'map_grecia',tint:['#ff9a5a',.32],mob:['grecia_0','grecia_2','grecia_1','grecia_3'],bs:'grecia_b',wk:'fire'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -108,7 +118,11 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  galileo:'Galileo Galilei',merian:'Maria Sibylla Merian',munchhausen:'Barone di Münchhausen',margaret:'Margaret Cavendish',okuni:'Izumo no Okuni',ieyasu:'Tokugawa Ieyasu',
  hotaru:'Hotaru',musashi:'Miyamoto Musashi',richelieu:'Cardinale Richelieu',cristina:'Cristina di Svezia',simplicius:'Simplicius Simplicissimus',mammapagnotta:'Mamma Pagnotta',
  luigixiv:'Luigi XIV',maintenon:'Madame de Maintenon',dartagnan:"D'Artagnan",milady:'Milady de Winter',voltaire:'Voltaire',emilie:'Émilie du Châtelet',
- gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle'};
+ gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle',
+ elizabethfry:'Elizabeth Fry',watt:'James Watt',elizabethlavenza:'Elizabeth Lavenza',victor:'Victor Frankenstein',washington:'George Washington',abigail:'Abigail Adams',
+ ichabod:'Ichabod Crane',katrina:'Katrina Van Tassel',olympe:'Olympe de Gouges',napoleone:'Napoleone Bonaparte',aurore:'Aurore de Valmont',dantes:'Edmond Dantès',
+ cristinabelgiojoso:'Cristina di Belgiojoso',metternich:'Klemens von Metternich',jeanvaljean:'Jean Valjean',javert:'Javert',cavour:'Camillo Benso di Cavour',anita:'Anita Garibaldi',
+ rosalia:'Rosalia',principe:'Principe di Montefalco'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -168,3 +182,7 @@ function teamFilter(T){if(stage&&typeof stage.ch==='number'&&!stage.world&&aurea
 const deadNow=k=>{const v=stoS().f['morto_'+k];return v&&stage&&typeof stage.ch==='number'&&stage.ch>v};
 {const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!deadNow(l[0])))}
 {const tf=teamFilter;teamFilter=T=>{T=tf(T);if(stage&&typeof stage.ch==='number'&&!stage.world&&T.length>1){const r=T.filter(u=>!deadNow(u.id));if(r.length)T=r}return T}}
+
+const EP_LUMEN_CH=4+EPOCHE.findIndex(E=>E.key==='e36');
+/* Lumen non perdonato (epoca 36): le sue battute senza condizione spariscono dai capitoli successivi */
+{const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!(l[0]==='lumen'&&!l[2]&&stoS().f.lumen_perdonato===false&&stage&&typeof stage.ch==='number'&&stage.ch>EP_LUMEN_CH)))}
