@@ -159,6 +159,8 @@ function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.
  x.beginPath();x.arc(W/2,H*.45,r,0,7);x.fillStyle=col;x.fill();x.lineWidth=r*.08;x.strokeStyle='#ffe7a8';x.stroke();
  x.fillStyle='#fff';x.font=`700 ${r*1.1}px Cinzel,serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(name.replace(/^(Prof\.|Agente|Re|Capitano) /,'')[0],W/2,H*.47);
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
+/* reclute con la grafica vera: chibi di battaglia spr_rc_<id>.webp (la carta arriva dopo) */
+const RC_ART={cromagn:{chibi:1}};
 const RECLUTE=[];
 RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===rid);if(j<0)return;const c=4+j,E=EPOCHE[j],id=HERO[rid]?rid+'2':rid;
  const r=c<=33?2:c<=69?3:4,name=EP_SPK[rid]||rid;
@@ -166,4 +168,4 @@ RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),
  const q=lines.length>=3?[lines[0],lines[Math.floor(lines.length/2)],lines[lines.length-1]]:lines.length?lines:['Eccomi.'];
  const h={id,rid,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
   sk:{id:sk,n:skn,d:RC_SK[sk][0],cd:RC_SK[sk][1]},ps:{id:ps,d:RC_PS[ps],...(ps==='bias'?{el:RC_EL[cls]}:{})},bio:E.rec.join||'',q};
- A[h.chibi]=rcPh(name,cls,240,300);A[h.card]=rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
+ A[h.chibi]=RC_ART[id]&&RC_ART[id].chibi?'img/spr_rc_'+id+'.webp':rcPh(name,cls,240,300);A[h.card]=rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});

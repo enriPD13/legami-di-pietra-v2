@@ -204,7 +204,7 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
 /* disegno */
-const WBG={};['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku'].forEach(k=>{WBG[k]=new Image();WBG[k].src='img/bg_'+k+'.jpg'});
+const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].src='img/bg_'+k+'.jpg'});
 function scene(){const wb=WBG[chInfo(stage.ch).bg];const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,430-bh+(bh-430-DYT)*.5),SZ,bh)}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
  const tn=!(wb&&wb.naturalWidth)&&chInfo(stage.ch).tint;if(tn){ctx.save();ctx.globalCompositeOperation='color';ctx.globalAlpha=tn[1];ctx.fillStyle=tn[0];ctx.fillRect(0,-DYT,W,430+DYT);ctx.globalCompositeOperation='soft-light';ctx.globalAlpha=tn[1]*.8;ctx.fillRect(0,-DYT,W,430+DYT);ctx.restore()}
  const v=ctx.createLinearGradient(0,-DYT,0,120-DYT);v.addColorStop(0,'#0008');v.addColorStop(1,'#0000');ctx.fillStyle=v;ctx.fillRect(0,-DYT,W,120);

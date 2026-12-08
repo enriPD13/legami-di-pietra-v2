@@ -127,6 +127,11 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 /* ritratto provvisorio: iniziale su medaglione colorato */
 {const pt=portrait;portrait=k=>{const s=SPK[k];if(s&&s.ph)return`<div class="pt ph" style="--pc:${s.col}"><span>${esc(s.ph)}</span></div>`;return pt(k)}}
 
+/* grafica vera dei capitoli (design/guida-immagini.md): sfondo bg_cNN, mappa map_cNN, nemici spr_cNN_0-3, boss spr_cNN_b */
+const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne']};
+Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
+ Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,col:'#ffd27a',elite:i>=2?1:0};return k})});
+ [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;

@@ -87,13 +87,13 @@
   ```
   young woolly mammoth, fantasy creature card illustration, Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters in the background, dramatic, portrait format 2:3, no text
   ```
-- [ ] **c04_mob3** · sprite di battaglia · **Spirito dell'ocra**
+- [ ] **c04_mob3** · sprite di battaglia · **Sciamano delle zanne**
   ```
-  ochre handprint spirit floating, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters
+  tusked cave shaman with mammoth headdress, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters
   ```
-- [ ] **c04_mob3_carta** · carta del Bestiario · Spirito dell'ocra
+- [ ] **c04_mob3_carta** · carta del Bestiario · Sciamano delle zanne
   ```
-  ochre handprint spirit floating, fantasy creature card illustration, Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters in the background, dramatic, portrait format 2:3, no text
+  tusked cave shaman with mammoth headdress, fantasy creature card illustration, Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters in the background, dramatic, portrait format 2:3, no text
   ```
 
 ### Boss · Lucy

@@ -1,6 +1,6 @@
 # Dati per la guida delle immagini (tools/grafica/guida.py)
 # capitolo|ambientazione in inglese per i prompt|4 nemici comuni "nome italiano=descrizione inglese" separati da ;
-4|Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters|Lupo della brina=frost wolf with icy fur;Orso delle caverne=huge cave bear;Mammut giovane=young woolly mammoth;Spirito dell'ocra=ochre handprint spirit floating
+4|Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters|Lupo della brina=frost wolf with icy fur;Orso delle caverne=huge cave bear;Mammut giovane=young woolly mammoth;Sciamano delle zanne=tusked cave shaman with mammoth headdress
 5|stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village|Raptor da guardia=small raptor with bone collar;Catapulta d'osso=walking bone catapult;Triceratopo da soma=armored triceratops;Fuochista della tribù=tribal fire-stealer with torch
 6|Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages|Toro selvatico=wild aurochs bull;Spaventapasseri di spighe=wheat scarecrow golem;Predone delle colline=hill raider with stone axe;Toro dipinto=painted bull mural spirit
 7|mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers|Cinghiale sacro=sacred boar with moss;Ninfa di corteccia=bark dryad;Spirito della sorgente=spring water spirit;Taglialegna di Ruk=axe-wielding lumberjack tribesman
