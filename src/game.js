@@ -176,9 +176,9 @@ const OLD_ITEMS=[
 /* illustrazioni disponibili (le altre usano l'icona del tipo finché non arrivano) */
 /*ITEM_ART_IDS*/
 const ITEM_ART=new Set(typeof ITEM_ART_IDS!=='undefined'?ITEM_ART_IDS:[]);
-const worldOpen=w=>w===1||(S.stars[(w-1)+'-7']||0)>0;
+let worldOpen=w=>w===1||(S.stars[(w-1)+'-7']||0)>0;
 /* il set raro di ogni mondo non si compra con l'oro: arriva dai boss, dai forzieri e dalle offerte in diamanti */
-const chDone=n=>(S.stars[n+'-7']||0)>0;
+let chDone=n=>(S.stars[n+'-7']||0)>0;
 /* negozio: il set base dei mondi aperti, dal più recente */
 const shopList=()=>ITEMS.filter(i=>!i.rare&&worldOpen(i.w)).sort((a,b)=>b.w-a.w||a.id-b.id).map(i=>i.id);
 const ICON_P={blade:'<path d="M28 6l6 2-14 22-5-3z" fill="#e9f1ff"/><path d="M11 25l8 5-2 3-8-5z" fill="#ffcf3a"/><path d="M10 31l3 2-4 6-3-2z" fill="#8a3a12"/>',
@@ -307,7 +307,7 @@ Object.entries(GNOCCO).forEach(([id,q])=>{const st=STORY[id]=STORY[id]||{};if(q.
 
 Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
 Object.entries(RSTORY).forEach(([id,r])=>{const st=STORY[r.meet[0]]=STORY[r.meet[0]]||{};st.pre=[...(st.pre||[]),...r.meet[1]]});
-const joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(S.stars[ch+'-'+i]||0),0);
+let joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(S.stars[ch+'-'+i]||0),0);
 
 
 
@@ -348,7 +348,7 @@ let selStage=0,selCh=1;
 function renderMap(){
  const chs=Object.keys(CHAPTERS).map(Number),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
  {const i=chs.indexOf(selCh),pv=chs[i-1],nx=chs[i+1],nxo=nx!==undefined&&open(nx),lastOpen=chs.filter(open).length;
-  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>Capitolo ${selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
+  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CHAPTERS[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
  $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=+b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
  if(!CHAPTERS[selCh])selCh=1;
  $('ttl').textContent=CHAPTERS[selCh].n;

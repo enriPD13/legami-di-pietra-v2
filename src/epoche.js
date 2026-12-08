@@ -1,0 +1,78 @@
+/* ---- v2: filone principale (epoche + filler) al posto dei mondi della v1 ----
+   I capitoli 1-3 restano il prologo-tutorial. Dal 4 in poi i capitoli seguono EPOCHE (story.js): Epoca 1, Filler 1, Epoca 2, Filler 2...
+   I mondi della v1 (capitoli 4-11) escono dalla storia: restano nel codice per la futura sezione Bonus.
+   Grafica provvisoria: sfondi, mappe e nemici riusano quelli esistenti finché non arrivano le illustrazioni dedicate. */
+
+/* ultimo livello (boss) di un capitolo: le epoche ne hanno 7, i filler 5 */
+const lastOf=c=>{let id=null;STAGES.forEach(s=>{if(s.ch===c&&!s.world)id=s.id});return id};
+const doneCh=c=>{const l=lastOf(c);return !!l&&(S.stars[l]||0)>0};
+
+/* toglie i mondi della v1 dalla storia */
+const V1_BONUS=STAGES.filter(s=>typeof s.ch==='number'&&s.ch>=4&&!s.world);
+for(let i=STAGES.length-1;i>=0;i--)if(V1_BONUS.includes(STAGES[i]))STAGES.splice(i,1);
+for(let c=4;c<=11;c++)delete CHAPTERS[c];
+HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest)h.bonus=1});
+
+/* aspetto provvisorio per capitolo: sfondo/mappa esistenti, tinta, nemici e sprite del boss */
+const EP_LOOK={
+ e1:{bg:null,map:'bg_map',tint:['#6aa8ff',.30],mob:['mudG','goblin','orc','mudN'],bs:'treant',wk:'fire'},
+ f1:{bg:null,map:'bg_map',tint:['#7aff6a',.28],mob:['goblin','orc','orcR','mudA'],bs:'orc2',wk:'water'},
+ e2:{bg:null,map:'bg_map',tint:['#c8963a',.30],mob:['mudA','goblin','orcS','mudK'],bs:'orc',wk:'earth'},
+ f2:{bg:null,map:'bg_map',tint:['#ffd24a',.30],mob:['goblin','mudL','orcR','mudS'],bs:'orc2',wk:'fire'},
+ e3:{bg:'egitto',map:'map_egitto',tint:null,mob:['egitto_0','egitto_1','egitto_2','egitto_3'],bs:'egitto_b',wk:'water'},
+ f3:{bg:'egitto',map:'map_egitto',tint:['#ff9a3a',.22],mob:['egitto_1','egitto_0','egitto_3','egitto_2'],bs:'egitto_b',wk:'light'},
+ e4:{bg:'grecia',map:'map_grecia',tint:null,mob:['grecia_0','grecia_1','grecia_2','grecia_3'],bs:'grecia_b',wk:'earth'},
+ f4:{bg:'grecia',map:'map_grecia',tint:['#7a5aff',.22],mob:['grecia_1','grecia_0','grecia_3','grecia_2'],bs:'grecia_b',wk:'fire'},
+ e5:{bg:'roma',map:'map_roma',tint:['#2a8aff',.20],mob:['roma_0','roma_2','roma_1','roma_3'],bs:'roma_b',wk:'light'},
+ f5:{bg:'grecia',map:'map_grecia',tint:['#2affd0',.24],mob:['grecia_0','roma_2','grecia_3','roma_3'],bs:'grecia_b',wk:'water'}};
+const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
+const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
+ enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
+ hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart'};
+const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
+Object.entries(EP_SPK).forEach(([k,n],i)=>{const boss=EPOCHE.some(c=>c.boss===k);
+ if(SPK[k]&&k==='elena'){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:boss?'r':'l'}});
+/* ritratto provvisorio: iniziale su medaglione colorato */
+{const pt=portrait;portrait=k=>{const s=SPK[k];if(s&&s.ph)return`<div class="pt ph" style="--pc:${s.col}"><span>${esc(s.ph)}</span></div>`;return pt(k)}}
+
+/* i capitoli */
+const recruited=id=>!!(stoS().rec||{})[id];
+EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.13,c-3),ma=Math.pow(1.1,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
+ CHAPTERS[c]={n:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num+' · '+E.n,lab:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
+ if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
+ EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1};
+ const mob=(i,s,sc,el)=>{const elite=i>=2;return e(L.mob[i],Math.round((elite?6400:3800)*m*sc/50)*50,Math.round((elite?1100:950)*ma*sc/10)*10,elite?3:2,elite?Math.round(90*m):0,el)};
+ E.lv.forEach((V,s)=>{const boss=s===N-1,id=c+'-'+(s+1),sc=1+s*.09;let waves;
+  if(!boss)waves=[[mob(0,s,sc,wk),mob(2,s,sc,wk2)],[mob(1,s,sc,wk),mob(3,s,sc,wk2),mob(0,s,sc,wk)],[mob(3,s,sc*1.08,wk),mob(1,s,sc,wk2)]].slice(0,s<2?2:3);
+  else waves=[[mob(3,s,1.3,wk),mob(2,s,1.2,wk2)],[e(E.boss,Math.round(44000*m/100)*100,Math.round(2150*ma/10)*10,3,Math.round(200*m),wk),mob(0,s,1.3,wk2)]];
+  const ins=(()=>{let k=-1;STAGES.forEach((x,q)=>{if(!x.world)k=q});return k+1})();
+  STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
+   gold:Math.round(3000*Math.pow(1.15,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
+   gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
+  if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
+  const pre=[...V.pre],post=[...V.post];
+  if(s===0){const P=EPOCHE[j-1];if(P&&P.after)pre.unshift(...P.after);if(E.pres)pre.push(...E.pres)}
+  if(boss)post.push(...(E.free||[]));
+  STORY[id]={pre,post,choice:boss&&E.choice?E.choice:undefined}})});
+/* il prologo porta all'epoca 1: la conseguenza del dilemma del prologo è già nel capitolo 2 */
+
+/* condizione «recluta in viaggio con la squadra» nelle battute */
+{const old=stoIf;stoIf=c=>c&&c.r?recruited(c.r):old(c)}
+/* reclutamento narrativo: finito un capitolo, la sua recluta viaggia con la squadra (carta giocabile quando arriverà l'illustrazione) */
+{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.rec&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
+
+/* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
+chDone=n=>doneCh(n);
+worldOpen=w=>w===1||doneCh(w-1);
+joinStage=h=>h.bonus?null:h.join||lastOf(h.ch)||h.ch+'-7';
+chStars=ch=>STAGES.filter(s=>s.ch===ch&&s.id!==lastOf(ch)).reduce((a,s)=>a+(S.stars[s.id]||0),0);
+chDoneT=c=>doneCh(c);
+hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))c=Math.max(c,k)});return c};
+
+/* menu Trama e Ricordi delle reclute */
+{const ot=openTrama;openTrama=function(){ot();const box=$('modalBox'),row2=box.querySelector('.row2');
+ const rows=EPOCHE.map((E,j)=>{const c=4+j,ok=doneCh(c);if(!E.trama)return'';
+  return`<details class="tram${ok?'':' lock'}"><summary><b>${esc(CHAPTERS[c].n)}</b><small>${ok?'Racconta '+esc(SPK[E.trama.pov]?SPK[E.trama.pov].n:E.trama.pov):'🔒 Completa il capitolo'}</small></summary>${ok?`<p>${esc(E.trama.t)}</p>`:''}</details>`}).join('');
+ const comp=EPOCHE.filter(E=>recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id])}</b><small>Compagno di viaggio · ${esc(E.kind==='epoca'?'Epoca ':'Filler ')}${E.num}</small></summary><p>${esc(E.rec.join||'')}</p>${E.rec.ric.map((t,i)=>`<p><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
+ row2.insertAdjacentHTML('beforebegin',rows+(comp?`<h3 class="trh">Compagni di viaggio</h3>${comp}`:''));
+ box.querySelectorAll('.tram.lock summary').forEach(s=>s.onclick=ev=>{ev.preventDefault();toast('Si sblocca completando il capitolo')})}}

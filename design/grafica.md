@@ -59,6 +59,7 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - Rispettare `prefers-reduced-motion` per animazioni lunghe o lampeggianti, con al massimo 3 lampi al secondo.
 
 ## Backlog
+- [ ] **Filone v2, epoche 1-5 e filler 1-5: tutta la grafica è provvisoria.** Per i 20 nuovi personaggi i ritratti sono medaglioni con l'iniziale. Servono: carta, chibi e ritratto delle 10 reclute (Uomo di Cro-Magnon, Iska, Donna di Çatalhöyük, Selvaggia, Enheduanna, Gilgamesh, Axotas, Elena, Hiram I, Tanit); illustrazione e sprite dei 10 boss (Lucy, Brunto, Ötzi, Ruk, Hammurabi, Ishtar, Eritha, Ulisse, Didone, Melqart); sfondi e mappe per Paleolitico, Neolitico, Stonepunk ed Età dell'Oro (ora riusano la Valle con una tinta). Mesopotamia, Egeo e Fenici riusano Egitto, Grecia e Roma.
 - [ ] **Accessibilità per daltonici:** le gemme si distinguono solo per colore, e rosso e verde si confondono. Serve un simbolo per ogni colore dentro la gemma (es. fiamma, goccia, foglia, stella) e lo stesso simbolo negli anelli degli eroi. *(linee guida WCAG 1.4.1 e GAG)*
 - [ ] **Carte dei mostri:** illustrazioni vere, coerenti con i chibi, al posto dei chibi nelle carte da collezione del Bestiario.
 - [ ] **6 immagini mancanti** del set raro di Aurora: oggetti 2151, 2152, 2153, 2156, 2157, 2159.

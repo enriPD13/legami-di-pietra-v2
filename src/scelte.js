@@ -5,7 +5,7 @@ function stoS(){if(!S.sto)S.sto={f:{},aff:{},bil:0,done:{}};return S.sto}
 const affKey=(a,b)=>[a,b].sort().join('|');
 function affAdd(a,b,n){const s=stoS(),k=affKey(a,b);s.aff[k]=Math.max(-5,Math.min(5,(s.aff[k]||0)+n))}
 function bilAdd(n){const s=stoS();s.bil=Math.max(-10,Math.min(10,s.bil+n))}
-const stoIf=c=>!c||(!!stoS().f[c.f])===c.v;
+let stoIf=c=>!c||(!!stoS().f[c.f])===c.v;
 
 /* il prologo sostituisce i vecchi testi dei capitoli 1-3 */
 Object.entries(PROLOGO.lv).forEach(([id,L])=>{const s=STAGES.find(x=>x.id===id);if(s){s.n=L.t;if(L.sit)s.d=L.sit}STORY[id]={pre:L.pre,post:L.post,choice:L.choice}});
@@ -25,7 +25,7 @@ function askChoice(id,ch){return new Promise(res=>{const box=document.createElem
   box.remove();playDialog([[o.spk,o.say]]).then(res)})})}
 
 /* menu Trama: una scena per capitolo, sbloccata finendo il capitolo */
-const chDoneT=c=>(S.stars[c+'-7']||0)>0;
+let chDoneT=c=>(S.stars[c+'-7']||0)>0;
 function openTrama(){const rows=Object.entries(PROLOGO.trama).map(([c,t])=>{const ok=chDoneT(+c);
   return`<details class="tram${ok?'':' lock'}"${ok?'':' aria-disabled="true"'}><summary><b>Capitolo ${c} · ${esc(chInfo(+c).n)}</b><small>${ok?'Racconta '+esc(SPK[t.pov].n):'🔒 Completa il capitolo '+c}</small></summary>${ok?`<p>${esc(t.t)}</p>`:''}</details>`}).join('');
  $('modalBox').innerHTML=`<h2>Trama</h2><p class="note">Le scene si sbloccano giocando la storia.</p>${rows}<div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;
@@ -33,7 +33,7 @@ function openTrama(){const rows=Object.entries(PROLOGO.trama).map(([c,t])=>{cons
  $('modalBox').querySelectorAll('.tram.lock summary').forEach(s=>s.onclick=e=>{e.preventDefault();toast('Si sblocca completando il capitolo')})}
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=trama]')){const b=document.createElement('button');b.type='button';b.dataset.side='trama';
  b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z" fill="#f3dfb0"/><path d="M20 4h-5a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h6z" fill="#ffd36b"/><path d="M6 8h5M6 11h5M14 8h4M14 11h4" stroke="#7a4a10" stroke-width="1.5"/></svg><span>Trama</span>';
- b.onclick=openTrama;side.appendChild(b)}}
+ b.onclick=()=>openTrama();side.appendChild(b)}}
 
 /* Ricordi delle eroine nella scheda della carta: il ricordo n si sblocca finendo il capitolo n del prologo */
 function ricordiHTML(h){const r=PROLOGO.ric[h.id];if(!r)return'';const lab=['Leggero','Profondo','Intimo'];

@@ -883,3 +883,9 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .ricordi{text-align:left;margin:10px 0}.ricordi h3{margin:4px 0;font:800 15px Cinzel,serif;color:#ffd36b}.ricordi details{border:1px solid #5a3a7a;border-radius:10px;margin:5px 0;background:#1e1230}
 .ricordi summary{padding:9px 11px;min-height:44px;box-sizing:border-box;cursor:pointer}.ricordi p{margin:0;padding:0 11px 11px;font:500 14px/1.5 Nunito}.ricordi .rlock{padding:8px 11px;opacity:.6;font-size:13px}
 .chopt .pt{position:static!important;inset:auto!important;transform:none!important;width:54px!important;height:54px!important;flex:none;border-radius:50%;background-size:cover!important;background-position:50% 12%!important;border:2px solid #c99a5a;margin:0!important}
+
+/* ritratti provvisori dei nuovi personaggi (in attesa delle illustrazioni) */
+.pt.ph{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#fff3,transparent 60%),var(--pc,#5a3a7a)!important;border:3px solid #e8b85a!important}
+.pt.ph span{font:900 44px Cinzel,serif;color:#fff;text-shadow:0 2px 6px #000a}
+.chopt .pt.ph span{font-size:24px}
+.trh{margin:14px 0 4px;font:800 15px Cinzel,serif;color:#ffd36b;text-align:left}
