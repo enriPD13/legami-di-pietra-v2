@@ -1,0 +1,34 @@
+Le epoche 31-35 e i filler 31-35 sono approvati e già nel gioco. Questa volta le ripetizioni sono crollate: ne ho tolte solo 28 su 319, contro le 144 del blocco precedente. Grazie! La morte di Hotaru funziona: nel gioco le sue battute spariscono dai capitoli successivi. Belle anche le crepe nel racconto di Lumen.
+
+Restano da evitare:
+- l'eco del Collezionista copiata da un'epoca all'altra: le epoche 32, 34 e 35 avevano la stessa frase, e ho riscritto le ultime due;
+- le battute fisse delle liberazioni («Hai ritrovato la tua misura, X», «La vostra strada resti libera», «Andiamo avanti»).
+
+Proseguiamo con la FASE 2: epoche 36-40 e filler 36-40. Siamo al cuore della storia: questo è il blocco più importante dopo l'epoca 30.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 36 Prima Rivoluzione Industriale: Elizabeth Fry / James Watt (boss-macchina a vapore).
+- Filler 36 Gotico romantico: Elizabeth Lavenza / Victor Frankenstein.
+- Epoca 37 Rivoluzione Americana: George Washington / Abigail Adams.
+- Filler 37 Folklore coloniale: Ichabod Crane / Katrina Van Tassel, con il Cavaliere senza testa.
+- Epoca 38 Rivoluzione e Napoleone: Olympe de Gouges / Napoleone Bonaparte.
+- Filler 38 Napoleonic Fantasy: Aurore de Valmont, comandante della guardia (inventata) / Edmond Dantès, conte di Montecristo.
+- Epoca 39 Restaurazione e Moti: Cristina Trivulzio di Belgiojoso / Klemens von Metternich.
+- Filler 39 Barricate di Parigi: Jean Valjean / Javert. Cosette non compare, perché nel romanzo è minorenne; Fantine può essere ricordata solo nel menu Trama.
+- Epoca 40 Risorgimento: Camillo Benso di Cavour / Anita Garibaldi (diplomazia contro rivoluzione).
+- Filler 40 Decadenza aristocratica: Rosalia, ragazza della nuova borghesia (inventata) / il Principe di Montefalco, nobile al tramonto (inventato).
+
+Attenzione speciale:
+1. EPOCA 36: LUMEN SMASCHERATO. È la seconda grande svolta dopo i Custodi. La verità, dalla bibbia: Lumen è stato l'apprendista del Collezionista (Teodoro) a Vespero. Quando Vespero si stava spegnendo è fuggito, abbandonando il maestro, e sa da sempre chi c'è dietro il furto delle Pietre. Scrivi una scena forte: le eroine lo mettono alle strette, lui confessa. Poi la squadra decide:
+   - perdonarlo e tenerlo come guida (`lumen_perdonato` = sì, bilancia +2, scelta doppia);
+   - non perdonarlo: Lumen se ne va da solo (`lumen_perdonato` = no, bilancia −2).
+   Come all'epoca 20 e 30, questo dilemma è separato da quello storico, e va su un livello intermedio, dove avviene la confessione. Se Lumen se ne va, nei capitoli successivi non parla più: le sue battute vanno condizionate a `lumen_perdonato` = sì.
+2. NEREA IN CRISI. Nella bibbia la crisi di Nerea arriva insieme alla rivelazione di Lumen: i frammenti della boccetta azzurra la stanno consumando e rischia la vita. Fai esplodere la crisi in questo blocco: per esempio crolla nell'epoca 37 o 38, e Brace (la sorella) deve reggerla. Non deve morire qui, ma la paura deve essere vera.
+3. I CUSTODI. Nella bibbia, chi esce dalla teca invecchia di colpo. Se `custodi_liberati` = sì, Orfeo e Talia cominciano a invecchiare in fretta: un dolore lento. Se è no, la boccetta di Nerea è la chiave per aprire la teca, ma usarla le costa la salute: un legame con il punto 2.
+4. GNOCCO. Riportalo in scena (l'aiutante goffo del Collezionista): comincia il passaggio da macchietta a figura tragica. Ama il Collezionista come un padre.
+5. MORTI. Possono morire altri personaggi inventati se serve, con lo stesso formato di Hotaru (`morto_<id>`). Ricorda: Elizabeth Fry, Washington, Olympe de Gouges, Cristina di Belgiojoso e Cavour sono reali e non muoiono. Aurore e Rosalia sono inventate.
+6. AUREA, RECLUTE E BILANCIA come prima, con battute nuove.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 31-35), che è corretto.
+
+Chiudi con il Registro di continuità aggiornato.
