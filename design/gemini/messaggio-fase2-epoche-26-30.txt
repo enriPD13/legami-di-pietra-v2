@@ -1,0 +1,40 @@
+Le epoche 21-25 e i filler 21-25 sono approvati e già nel gioco. Ottimo il confronto tra Boccaccio e il Collezionista all'epoca 25, e anche gli indizi sulla boccetta di Nerea.
+
+Un problema da correggere da qui in avanti: ho dovuto togliere 102 battute su 415, perché erano identiche a battute già usate. 86 erano copiate parola per parola dal blocco 16-20. Per esempio:
+- l'eco del Collezionista dell'epoca 22 era la stessa dell'epoca 16;
+- «Restiamo attente ai colpi improvvisi» compariva 10 volte;
+- «Eccolo. Il frammento brilla con forza» / «Facciamolo tornare in sé!» / «Occhio ai suoi colpi.» chiudevano sempre il livello 1.6;
+- «Ottimo! Si va avanti verso la prossima tappa!» chiudeva ogni liberazione.
+Il gioco ora scarta in automatico ogni battuta già usata, quindi le copie fanno solo sparire dialogo. Regola: ogni battuta deve essere nuova in TUTTO il gioco, non solo nel blocco. Vale anche per:
+- le battute condizionate di Aurea: niente più «Tieni il passo, Aurea», «Anche qui manca Aurea», «Il suo posto resta vuoto», «Grazie per avermi lasciata tornare»;
+- i livelli 1.4-1.6, che devono avere un contenuto proprio;
+- l'eco del Collezionista, che deve dire ogni volta una cosa diversa e legata all'epoca.
+Meglio due battute nuove che quattro ripetute.
+
+Proseguiamo con la FASE 2: epoche 26-30 e filler 26-30, stesso formato.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 26 Rinascimento: Leonardo da Vinci / Isabella d'Este (grande collezionista: in pieno tema con il Collezionista).
+- Filler 26 Rinascimento clockpunk: Tancredi Vallombrosa, spadaccino fiorentino (inventato) / Caterina Sforza, la «tigre di Forlì».
+- Epoca 27 Caduta di Costantinopoli: Mara Branković / Maometto II (con rispetto, come Saladino e Hassan: il frammento è una brama personale, non la fede).
+- Filler 27 Assedio ottomano: Giovanni Giustiniani Longo / Anna Notaras.
+- Epoca 28 Età delle Scoperte: Cristoforo Colombo / Isabella di Castiglia.
+- Filler 28 Mito dell'Eldorado: Ramiro Lestofante, avventuriero (inventato) / Itzel, signora della città d'oro (inventata).
+- Epoca 29 Conquista delle Americhe: La Malinche / Hernán Cortés. Tema delicato: la Malinche è una donna con una scelta difficile, non una traditrice né un'eroina semplice.
+- Filler 29 Imperi del sole: Nayeli, principessa guerriera (inventata) / Kan, cacciatore della giungla (inventato).
+- Epoca 30 Riforma e Controriforma: Katharina von Bora / Martin Lutero. Stile sobrio: nessuna confessione ha ragione o torto.
+- Filler 30 Caccia alle streghe: Agnese, accusata di stregoneria (inventata) / Dottor Faust.
+
+Attenzione speciale:
+1. EPOCA 30: LA SCELTA SUI CUSTODI. È il secondo grande colpo dopo la svolta di Aurea. Silvana trova la prova che i Custodi della Valle sono vivi e immobili in una teca del Collezionista, e la squadra decide.
+   - Opzione A: aprire la teca subito, anche a rischio di attirare il Collezionista e di far soffrire i Custodi che si risvegliano (`custodi_liberati` = sì, bilancia +2).
+   - Opzione B: lasciarli al sicuro nella teca finché non si capisce come liberarli senza danni (`custodi_liberati` = no, bilancia −2).
+   Uno dei due dilemmi dell'epoca 30 può essere questo e l'altro quello storico, come hai fatto all'epoca 20. Dai a Silvana una scena forte, il suo momento migliore finora. Nerea e la boccetta azzurra possono avere un ruolo: la boccetta reagisce alla teca.
+2. EPOCA 26: ISABELLA D'ESTE. È una collezionista vera: falla dialogare con l'idea del Collezionista. Isabella colleziona arte per farla vedere, il Collezionista per sottrarla al tempo. È un passo verso l'epoca 30.
+3. MORTI. Da questo blocco può morire un personaggio inventato, se serve alla storia: per esempio un Custode che non regge il risveglio, o una recluta inventata di un filler. Le reclute storiche reali non muoiono mai. Se succede, segnalalo nel Registro (sezione «Morti»).
+4. AUREA E LE RECLUTE. Continua con le condizioni attuali, ma con battute nuove. Fai parlare le reclute rimaste in silenzio: Alessandro, Cesare, Vedova Qing, Elena di Troia, Eracle, Sofonisba, Tito Callido, Ipazia, Re Artù, Crisanto, Odoacre, Bradamante, Lagertha, Sherazade, Lin Chong.
+5. BILANCIA simmetrica.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 21-25), che è corretto.
+
+Chiudi con il Registro di continuità aggiornato, con gli id delle nuove reclute.
