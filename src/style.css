@@ -893,3 +893,4 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 /* finale */
 .chbox.fin{max-height:86vh;overflow:auto}.chbox.fin h2{margin:.2em 0 .5em;font-size:1.4em;color:#ffd27a}.chbox.fin p{font-size:.88em;line-height:1.5;text-align:left;font-weight:400;font-family:inherit}.fdest{text-align:left;font-size:.82em;line-height:1.4;padding-left:1.1em;margin:.6em 0}.chbox.fin .btn{margin-top:.6em}
 .chbox.fin .fpov{font-weight:700;color:#ffd27a;margin-bottom:.2em}
+.chbox p.ncl{font-size:.82em;text-align:left;line-height:1.45;font-weight:400}.btn.ghost{background:transparent;border:1px solid #f3e6c866;color:#f3e6c8;margin-left:.4em}.ncy2{margin:.6em 0}

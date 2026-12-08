@@ -182,7 +182,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* condizione «recluta in viaggio con la squadra» nelle battute */
 {const old=stoIf;stoIf=c=>c&&c.r?recruited(c.r):old(c)}
 /* reclutamento narrativo: finito un capitolo, la sua recluta viaggia con la squadra (carta giocabile quando arriverà l'illustrazione) */
-{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.key==='e51'&&!s.finale){s.finale=finaleKey();s.finaleNew=1}if(E&&E.endSet)E.endSet.forEach(o=>{if(stoIf(o.c))Object.assign(s.f,o.set)});if(E&&E.dies)E.dies.forEach(k=>{const id=k.id||k;if((!k.c||stoIf(k.c))&&!s.f['morto_'+id]){s.f['morto_'+id]=st.ch}});save();if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
+{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.key==='e51'&&!s.finale){s.finale=finaleKey();s.finaleNew=1;S.finaliVisti=S.finaliVisti||{};S.finaliVisti[s.finale]=(S.finaliVisti[s.finale]||0)+1}if(E&&E.endSet)E.endSet.forEach(o=>{if(stoIf(o.c))Object.assign(s.f,o.set)});if(E&&E.dies)E.dies.forEach(k=>{const id=k.id||k;if((!k.c||stoIf(k.c))&&!s.f['morto_'+id]){s.f['morto_'+id]=st.ch}});save();if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
 
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
@@ -194,7 +194,7 @@ hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))
 
 /* menu Trama e Ricordi delle reclute */
 {const ot=openTrama;openTrama=function(){ot();const box=$('modalBox'),row2=box.querySelector('.row2');
- const rows=EPOCHE.map((E,j)=>{const c=4+j,ok=doneCh(c);if(!E.trama)return'';
+ const rows=EPOCHE.map((E,j)=>{const c=4+j,ok=chDoneT(c);if(!E.trama)return'';
   return`<details class="tram${ok?'':' lock'}"><summary><b>${esc(CHAPTERS[c].n)}</b><small>${ok?'Racconta '+esc(SPK[E.trama.pov]?SPK[E.trama.pov].n:E.trama.pov):'🔒 Completa il capitolo'}</small></summary>${ok?`<p>${esc(E.trama.t)}</p>`:''}</details>`}).join('');
  const comp=EPOCHE.filter(E=>recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id])}</b><small>Compagno di viaggio · ${esc(E.kind==='epoca'?'Epoca ':'Filler ')}${E.num}</small></summary><p>${esc(E.rec.join||'')}</p>${E.rec.ric.map((t,i)=>`<p><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
  row2.insertAdjacentHTML('beforebegin',rows+(comp?`<h3 class="trh">Compagni di viaggio</h3>${comp}`:''));
@@ -228,8 +228,51 @@ function finaleKey(){const s=stoS(),f=s.f,H=['brace','nerea','aurea','silvana'],
 {const id=lastOf(EP_FIN),st=STORY[id],base=st.post||[];Object.defineProperty(st,'post',{configurable:true,get(){const k=stoS().finale;return k&&FINALI[k]?base.concat(FINALI[k].lines):base}})}
 function finaleHTML(k){const F=FINALI[k],ep=Array.isArray(F.epi)?F.epi:[[[F.epi]]];return`<p class="fpov">Racconta ${esc(SPK[F.pov]?SPK[F.pov].n:F.pov)}</p>${ep.map(par=>`<p>${par.filter(x=>stoIf(x[1])).map(x=>esc(x[0])).join(' ')}</p>`).join('')}<ul class="fdest">${F.dest.map(([n,t])=>`<li><b>${esc(n)}:</b> ${esc(t)}</li>`).join('')}</ul>`}
 function showFinale(){const k=stoS().finale;if(!k)return;const box=document.createElement('div');box.className='choice on';box.setAttribute('role','dialog');box.setAttribute('aria-label','Finale');
- box.innerHTML=`<div class="chbox fin"><small>Finale</small><h2>${esc(FINALI[k].t)}</h2>${finaleHTML(k)}<button type="button" class="btn">Chiudi</button><em>Lo ritrovi nel menu Trama.</em></div>`;
- document.body.appendChild(box);box.querySelector('button').onclick=()=>box.remove()}
+ box.innerHTML=`<div class="chbox fin"><small>Finale</small><h2>${esc(FINALI[k].t)}</h2>${finaleHTML(k)}<button type="button" class="btn">Chiudi</button><button type="button" class="btn ghost ncy">Ricomincia la storia · Nuovo ciclo</button><em>Lo ritrovi nel menu Trama.</em></div>`;
+ document.body.appendChild(box);box.querySelector('.btn').onclick=()=>box.remove();box.querySelector('.ncy').onclick=()=>{box.remove();askCycle()}}
 {const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);const s=stoS();if(s.finaleNew){delete s.finaleNew;save();setTimeout(showFinale,700)}return r}}
 {const ot=openTrama;openTrama=function(){ot();const k=stoS().finale;if(!k)return;const row2=$('modalBox').querySelector('.row2');
  row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Il finale</h3><details class="tram" open><summary><b>${esc(FINALI[k].t)}</b><small>La fine del viaggio</small></summary>${finaleHTML(k)}</details>`)}}
+
+/* ---- NUOVO CICLO: ricominciare la storia dopo un finale.
+   Restano: eroi, livelli, carte, oggetti, reclute, Ricordi e scene del menu Trama già lette, finali visti.
+   Si azzerano: scelte, affinità, bilancia, stelle e dialoghi dei capitoli della storia (prologo, epoche, filler, Vespero).
+   Difficoltà: i nemici della storia si adeguano alla forza della squadra (confronto con la forza registrata quando
+   il capitolo è stato vinto la prima volta, S.cpow) e crescono del 15% a ogni ciclo. Bottino: oro ed esperienza +25% a ciclo. */
+const CYC=()=>S.ciclo||1,storySt=x=>typeof x.ch==='number'&&!x.world&&!x.hell;
+const ROMAN=n=>['','I','II','III','IV','V','VI','VII','VIII','IX','X'][n]||String(n);
+const pastCh=c=>!!(S.pastCh&&S.pastCh[c]);
+{const ct=chDoneT;chDoneT=c=>ct(c)||pastCh(c)}
+{const hr=hellRef;hellRef=()=>{let c=hr();Object.keys(S.pastCh||{}).forEach(k=>{if(CHAPTERS[k])c=Math.max(c,+k)});return c}}
+const teamPow=()=>{const L=TEAM.length?TEAM:(S.team||[]).filter(id=>HERO[id]).map(id=>stats(HERO[id]));return L.length?[L.reduce((t,u)=>t+u.atk,0),L.reduce((t,u)=>t+u.hp,0)]:null};
+function cycleK(ch){const n=CYC(),b=1+.15*(n-1),P=S.cpow||{},tp=teamPow();let r=P[ch];
+ /* senza un dato per questo capitolo si usa il più vicino entro 5 capitoli, corretto con la crescita dei nemici (hp 9%, attacco 7% a capitolo);
+    più lontano non si stima: restano solo l'aumento del ciclo e il tetto della difficoltà finale */
+ if(!r){const ks=Object.keys(P).map(Number).filter(k=>Math.abs(k-ch)<=5).sort((x,y)=>Math.abs(x-ch)-Math.abs(y-ch));if(ks.length){const k=ks[0],d=ch-k;r=[P[k][0]*Math.pow(1.09,d),P[k][1]*Math.pow(1.07,d)]}}
+ let kh=1,ka=1;
+ if(r&&tp){kh=Math.max(1,tp[0]/r[0]);ka=Math.max(1,tp[1]/r[1])}
+ {const top=Math.max(ch,...Object.keys(S.pastCh||{}).map(Number).filter(c=>c<=EP_FIN)),d=Math.max(0,top-Math.max(ch,4));kh=Math.min(kh,Math.pow(1.09,d));ka=Math.min(ka,Math.pow(1.07,d))}
+ return{hp:kh*b,atk:ka*b}}
+/* nemici più forti nel nuovo ciclo; oro ed esperienza maggiorati */
+{const lw=loadWave;loadWave=function(){lw();if(CYC()<2||!stage||!storySt(stage))return;const k=cycleK(stage.ch);
+ foes.forEach(f=>{f.hp=Math.round(f.hp*k.hp);f.max=f.hp;f.atk=Math.round(f.atk*k.atk)})}}
+if(CYC()>1){const m=1+.25*(CYC()-1);STAGES.forEach(x=>{if(storySt(x)){x.gold=Math.round(x.gold*m/10)*10;if(x.exp)x.exp=Math.round(x.exp*m)}});
+ Object.keys(CHAPTERS).forEach(c=>{const C=CHAPTERS[c];if(+c<=EP_FIN)C.lab=(C.lab||'Capitolo '+c)+' · Ciclo '+ROMAN(CYC())})}
+/* forza della squadra quando un capitolo della storia viene vinto la prima volta (solo nel primo ciclo) */
+{const fi=finish;finish=function(win,retired){if(win&&stage&&storySt(stage)&&CYC()===1){S.cpow=S.cpow||{};if(!S.cpow[stage.ch]){const tp=teamPow();if(tp)S.cpow[stage.ch]=tp}}return fi(win,retired)}}
+function askCycle(){const box=document.createElement('div');box.className='choice on';box.setAttribute('role','dialog');box.setAttribute('aria-label','Nuovo ciclo');
+ box.innerHTML=`<div class="chbox"><small>Nuovo ciclo</small><p>Ricominci la storia dal prologo, al ciclo ${ROMAN(CYC()+1)}.</p>
+ <p class="ncl"><b>Resta:</b> eroi, livelli, carte, oggetti, reclute, Ricordi, scene della Trama e finali visti.<br><b>Si azzera:</b> scelte, legami, bilancia e progressi dei capitoli della storia.<br><b>Cambia:</b> i nemici si adeguano alla tua squadra e diventano più forti a ogni ciclo; oro ed esperienza crescono; qualcuno ricorderà il viaggio precedente.</p>
+ <button type="button" class="btn ok">Ricomincia</button><button type="button" class="btn ghost no">Annulla</button></div>`;
+ document.body.appendChild(box);box.querySelector('.no').onclick=()=>box.remove();box.querySelector('.ok').onclick=startCycle}
+function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale)S.finaliVisti[s.finale]=S.finaliVisti[s.finale]||1;S.pastCh=S.pastCh||{};
+ Object.keys(CHAPTERS).forEach(c=>{if(+c<=EP_FIN&&(c<=3?chDoneT(+c):doneCh(+c)))S.pastCh[c]=1});
+ STAGES.forEach(x=>{if(storySt(x)){delete S.stars[x.id];delete S.seen[x.id+'p'];delete S.seen[x.id+'o']}});
+ 
+ S.ciclo=CYC()+1;S.sto={f:{nuovo_ciclo:true},aff:{},bil:0,done:{},rec:s.rec||{}};save();location.reload()}
+/* menu Trama: galleria dei finali e pulsante del nuovo ciclo */
+{const ot=openTrama;openTrama=function(){ot();const V=S.finaliVisti||{},ks=Object.keys(FINALI),seen=ks.filter(k=>V[k]);if(!seen.length&&!stoS().finale)return;
+ const row2=$('modalBox').querySelector('.row2');
+ const gal=ks.map(k=>V[k]?`<details class="tram"><summary><b>${esc(FINALI[k].t)}</b><small>Raggiunto${V[k]>1?' '+V[k]+' volte':''}</small></summary>${finaleHTML(k)}</details>`:`<div class="tram lock"><summary><b>???</b><small>Finale non ancora raggiunto</small></summary></div>`).join('');
+ row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Finali raggiunti · ${seen.length} su ${ks.length}</h3>${gal}${stoS().finale?'<button type="button" class="btn ncy2">Ricomincia la storia · Nuovo ciclo</button>':''}${CYC()>1?`<p class="note">Stai giocando il ciclo ${ROMAN(CYC())}.</p>`:''}`);
+ const b=$('modalBox').querySelector('.ncy2');if(b)b.onclick=askCycle}}
