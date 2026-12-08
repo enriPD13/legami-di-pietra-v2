@@ -1,0 +1,24 @@
+Grazie: Vespero e i 5 finali sono già nel gioco e funzionano. Il gioco sceglie il finale da solo, recita la scena e mostra l'epilogo, che poi resta nel menu Trama.
+
+Ti chiedo solo di riscrivere i 5 EPILOGHI, più lunghi e più ricchi. Ora sono di circa 230 parole: servono 500-700 parole l'uno. Tieni lo stesso punto di vista (Frantumi: Nerea; La nuova Collezionista: Silvana; La Teca: Aurea; Il Nuovo Patto: Brace; Liberazione: Silvana), in prosa e al presente.
+
+Cosa aggiungere:
+- Ricordi concreti del viaggio: almeno 4-5 momenti precisi tra quelli scritti nelle epoche (la teca dei Custodi all'epoca 30, la confessione di Lumen, il crollo di Nerea tra le braccia di Brace, la morte di Hotaru, Orfeo che libera Nerea, Gnocco, Boccaccio specchio del Collezionista…). Niente frasi generiche come «abbiamo attraversato cinquanta epoche».
+- Dettagli sensoriali di Vespero nel finale: luce, suoni, oggetti, le Pietre, le teche.
+- Le reclute: nominane almeno 3-4 per finale, con un gesto o una frase di congedo (per esempio Galileo che torna alle stelle, Harriet che resta a vegliare i varchi, Sherazade che racconta la storia della squadra).
+- Il dopo: cosa fa ogni eroina il giorno dopo, o un anno dopo. Un'ultima immagine forte che chiuda.
+- I rami: dove una persona può essere viva o morta (Lumen, Gnocco, Talia, Orfeo, i Custodi, Aurea), scrivi la frase in due versioni, così:
+  *[Se `gnocco_salvato` = sì]* …frase… *[Se `gnocco_salvato` = no]* …frase…
+  Usa al massimo 3-4 rami per epilogo, per non spezzare la lettura.
+
+Regole:
+- Tono dolceamaro, mai crudele, senza violenza esplicita.
+- La storia tra Silvana e Aurea resta affettuosa e delicata.
+- Niente frasi ripetute da un epilogo all'altro.
+- Evita le formule già usate tante volte nei capitoli («trattenere a forza», «gabbia», «respiro libero», «hai ritrovato la tua misura»): trova immagini nuove.
+
+Formato della risposta, per ciascun finale:
+### Epilogo — Nome del finale (Punto di vista: nome)
+testo in paragrafi
+
+Non riscrivere le scene finali né i destini: solo i 5 epiloghi.
