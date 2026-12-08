@@ -1,0 +1,31 @@
+La versione corretta delle epoche 16-20 è approvata e già nel gioco. Grazie: ora i personaggi sono quelli giusti, le ripetizioni sono scese da 140 a una cinquantina e i boss hanno azioni diverse (le catene di Hassan, la follia di Orlando, le reti di Sindbad, i caratteri di Bi Sheng). Il rientro di Aurea all'epoca 20 funziona già.
+
+Proseguiamo con la FASE 2: epoche 21-25 e filler 21-25. Stesso formato e stesse regole di qualità dell'ultima correzione: nessuna battuta uguale in due capitoli, un'azione del frammento diversa per ogni boss, ricordi con dettagli concreti.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 21 Scisma d'Oriente: Michele Cerulario / Zoe Porfirogenita.
+- Filler 21 Abbazie e manoscritti proibiti: Teofano, badessa dei manoscritti / Guglielmo da Volpiano.
+- Epoca 22 Crociate: Saladino / Eleonora d'Aquitania.
+- Filler 22 Templari e setta segreta: Rashid il Silenzioso, maestro della setta (personaggio inventato) / Sibilla di Gerusalemme.
+- Epoca 23 Comuni e Repubbliche Marinare: Matilde di Canossa / Federico Barbarossa.
+- Filler 23 Comuni e giullari: Teodolinda, la regina longobarda / Ser Smargiasso, cavaliere errante squattrinato (inventato, comico).
+- Epoca 24 Impero Mongolo: Sorghaghtani Beki / Gengis Khan.
+- Filler 24 Steppe e Xanadu: Sō Hayato, samurai solitario (inventato, nessun riferimento a videogiochi) / Khutulun, che sfidava a lotta i pretendenti.
+- Epoca 25 Peste Nera: Caterina da Siena / Giovanni Boccaccio.
+- Filler 25 Plague Gothic: Albane de Roche, in fuga con la fionda (inventata) / Sire Anselmo, cavaliere che gioca a scacchi con la Morte (inventato).
+Ordine normale: Epoca 21, Filler 21, Epoca 22, Filler 22 e così via.
+
+Attenzione speciale:
+1. EPOCA 22. Saladino e le Crociate vanno raccontati con rispetto per tutte le fedi, come l'epoca 16. Nessuna religione è il cattivo: il frammento di Eleonora è una brama sua, personale.
+2. EPOCA 25: BOCCACCIO, IL «COLLEZIONISTA DI STORIE». È uno specchio del nostro Collezionista. Boccaccio raccoglie storie per salvare la vita dalla peste, il Collezionista chiude le persone nelle teche per salvarle dal tempo. Fai nascere il confronto: Silvana (o Lumen) nota la somiglianza e capisce la differenza. È un passo importante verso l'epoca 30. Tono: la Peste Nera è drammatica, ma niente di macabro o di descritto nei dettagli.
+3. AUREA. Dall'epoca 21 le sue battute seguono queste condizioni:
+   - presente: `aurea_perdonata`, `aurea_esca` o `aurea_rientrata` = sì;
+   - assente: `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì.
+   Se è rientrata, scrivi almeno un momento in cui la squadra ricostruisce la fiducia (per esempio con Brace, che era contraria). Se è rimasta fuori, basta qualche ricordo raro: il suo peso si attenua.
+4. NEREA E LA BOCCETTA AZZURRA. In questo blocco fai fare un passo al filo dei frammenti di Nerea: un indizio nuovo, non ancora la soluzione.
+5. RECLUTE A ROTAZIONE. Dai voce soprattutto a quelle che hanno parlato poco (Cro-Magnon, Çatalhöyük, Enheduanna, Axotas, Hiram, Maitreyi, Pericle, Iska, Selvaggia, Gilgamesh, Tanit, Wukong, Talestri, Fiocco di Giada) e a quelle nuove del blocco 16-20.
+6. BILANCIA simmetrica, come finora.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 16-20), che è corretto.
+
+Chiudi con il Registro di continuità aggiornato, con gli id delle nuove reclute.
