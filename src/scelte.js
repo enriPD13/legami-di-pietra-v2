@@ -5,7 +5,7 @@ function stoS(){if(!S.sto)S.sto={f:{},aff:{},bil:0,done:{}};return S.sto}
 const affKey=(a,b)=>[a,b].sort().join('|');
 function affAdd(a,b,n){const s=stoS(),k=affKey(a,b);s.aff[k]=Math.max(-5,Math.min(5,(s.aff[k]||0)+n))}
 function bilAdd(n){const s=stoS();s.bil=Math.max(-10,Math.min(10,s.bil+n))}
-let stoIf=c=>!c||(!!stoS().f[c.f])===c.v;
+let stoIf=c=>!c||(c.all?c.all.every(x=>stoIf(x)):c.any?c.any.some(x=>stoIf(x)):(!!stoS().f[c.f])===c.v);
 
 /* il prologo sostituisce i vecchi testi dei capitoli 1-3 */
 Object.entries(PROLOGO.lv).forEach(([id,L])=>{const s=STAGES.find(x=>x.id===id);if(s){s.n=L.t;if(L.sit)s.d=L.sit}STORY[id]={pre:L.pre,post:L.post,choice:L.choice}});
@@ -22,7 +22,7 @@ function askChoice(id,ch){return new Promise(res=>{const box=document.createElem
  document.body.appendChild(box);
  box.querySelectorAll('.chopt').forEach(b=>b.onclick=()=>{const o=ch.opts[+b.dataset.i],s=stoS();s.f[o.f]=o.v;s.done[id]=1;
   ch.opts.forEach(x=>{if(x!==o&&x.spk!==o.spk)affAdd(x.spk,o.spk,-1)});if(o.aff)o.aff.forEach(([a,c,n])=>affAdd(a,c,n));if(o.bil)bilAdd(o.bil);save();
-  box.remove();playDialog([[o.spk,o.say]]).then(res)})})}
+  box.remove();playDialog([[o.spk,o.say],...(ch.after||[])]).then(res)})})}
 
 /* menu Trama: una scena per capitolo, sbloccata finendo il capitolo */
 let chDoneT=c=>(S.stars[c+'-7']||0)>0;

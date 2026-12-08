@@ -44,7 +44,17 @@ const EP_LOOK={
  e14:{bg:'roma',map:'map_roma',tint:['#8a8a9a',.35],mob:['roma_0','roma_3','roma_2','roma_1'],bs:'roma_b',wk:'earth'},
  f14:{bg:null,map:'bg_map',tint:['#3aa05a',.30],mob:['orc','goblin','orcS','mudN'],bs:'treantC',wk:'fire'},
  e15:{bg:'roma',map:'map_roma',tint:['#ffd24a',.28],mob:['roma_1','egitto_2','roma_3','egitto_0'],bs:'egitto_b',wk:'water'},
- f15:{bg:'roma',map:'map_roma',tint:['#2affd0',.24],mob:['roma_2','grecia_1','roma_3','grecia_3'],bs:'grecia_b',wk:'light'}};
+ f15:{bg:'roma',map:'map_roma',tint:['#2affd0',.24],mob:['roma_2','grecia_1','roma_3','grecia_3'],bs:'grecia_b',wk:'light'},
+ e16:{bg:'egitto',map:'map_egitto',tint:['#ff7a2a',.24],mob:['egitto_0','egitto_2','egitto_1','egitto_3'],bs:'egitto_b',wk:'water'},
+ f16:{bg:'egitto',map:'map_egitto',tint:['#ffd24a',.30],mob:['egitto_3','egitto_1','egitto_2','egitto_0'],bs:'egitto_b',wk:'light'},
+ e17:{bg:'roma',map:'map_roma',tint:['#4a6aff',.24],mob:['roma_0','roma_1','roma_3','roma_2'],bs:'roma_b',wk:'fire'},
+ f17:{bg:null,map:'bg_map',tint:['#2aa05a',.26],mob:['goblin','orc','orcS','orcR'],bs:'orc2',wk:'water'},
+ e18:{bg:'grecia',map:'map_grecia',tint:['#9ad8ff',.40],mob:['grecia_2','grecia_0','grecia_3','grecia_1'],bs:'grecia_b',wk:'fire'},
+ f18:{bg:'grecia',map:'map_grecia',tint:['#cfefff',.45],mob:['grecia_1','grecia_3','grecia_0','grecia_2'],bs:'grecia_b',wk:'earth'},
+ e19:{bg:'egitto',map:'map_egitto',tint:['#2affd0',.22],mob:['egitto_2','egitto_0','egitto_3','egitto_1'],bs:'egitto_b',wk:'earth'},
+ e20:{bg:'sengoku',map:'map_sengoku',tint:['#9aff8a',.20],mob:['sengoku_1','sengoku_2','sengoku_0','sengoku_3'],bs:'sengoku_b',wk:'light'},
+ f19:{bg:'egitto',map:'map_egitto',tint:['#6a2aff',.36],mob:['egitto_1','anime_2','egitto_3','anime_0'],bs:'anime_b',wk:'fire'},
+ f20:{bg:'sengoku',map:'map_sengoku',tint:['#3a6a4a',.36],mob:['sengoku_3','sengoku_0','sengoku_2','sengoku_1'],bs:'sengoku_b',wk:'water'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -55,7 +65,10 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  budai:'Budai, il Monaco Ridente',
  augusto:'Ottaviano Augusto',livia:'Livia Drusilla',titocallido:'Tito Callido',lucilla:'Lucilla',guanyu:'Guan Yu',diaochan:'Diaochan',
  zhangqian:'Zhang Qian',banzhao:'Ban Zhao',elenaflavia:'Elena Flavia Giulia',costantino:'Costantino I',ipazia:'Ipazia',cassiovaro:'Cassio Varo',
- odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata'};
+ odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata',
+ dihya:'Dihya «la Kahina»',hassan:"Hassan ibn al-Nu'man",antarah:'Antarah ibn Shaddad',layla:'Layla',dhuoda:'Dhuoda',carlomagno:'Carlo Magno',
+ bradamante:'Bradamante',orlando:'Orlando',leif:'Leif Erikson',freydis:'Freydís Eiríksdóttir',lagertha:'Lagertha',ragnar:'Ragnar Lodbrok',
+ khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -80,7 +93,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   const pre=[...V.pre],post=[...V.post];
   if(s===0){const P=EPOCHE[j-1];if(P&&P.after)pre.unshift(...P.after);if(E.pres)pre.push(...E.pres)}
   if(boss)post.push(...(E.free||[]));
-  STORY[id]={pre,post,choice:boss&&E.choice?E.choice:undefined}})});
+  STORY[id]={pre,post,choice:boss&&E.choice?E.choice:(s===0&&E.choice0?E.choice0:undefined)}})});
 /* il prologo porta all'epoca 1: la conseguenza del dilemma del prologo è già nel capitolo 2 */
 
 /* condizione «recluta in viaggio con la squadra» nelle battute */
@@ -106,5 +119,6 @@ hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))
 
 /* svolta di Aurea (epoca 12): se viene cacciata non compare più nella storia finché non rientra (segnalino aurea_rientrata, epoca 20) */
 const aureaOut=()=>{const f=stoS().f;return !!f.aurea_cacciata&&!f.aurea_rientrata};
-{const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!(l[0]==='aurea'&&aureaOut())))}
+/* spariscono solo le battute di Aurea senza condizione; quelle condizionate (ritorno all'epoca 20) restano */
+{const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!(l[0]==='aurea'&&!l[2]&&aureaOut())))}
 function teamFilter(T){if(stage&&typeof stage.ch==='number'&&!stage.world&&aureaOut()&&T.length>1){const r=T.filter(u=>u.id!=='aurea');if(r.length<T.length)setTimeout(()=>toast('Aurea non è più in squadra'),900);return r}return T}

@@ -1,21 +1,21 @@
 ### Epoca 16 — Espansione islamica
 
 **Sinossi**
-La squadra giunge in Nord Africa durante l'epoca dell'espansione islamica, tra terre arse, colline spazzate dal vento e villaggi che cercano di difendere la propria casa. Dihya «la Kahina» guida il proprio popolo con fierezza e senso di appartenenza, mentre Hassan ibn al-Nu'man affronta lo scontro con un frammento che altera la sua spinta trasformandola in brama di conquista personale e possesso assoluto, lontano da ogni rispetto del limite. Il conflitto è raccontato con misura e rispetto per entrambi i contendenti, senza contrapposizioni semplificate. L'arco di Aurea prosegue secondo il ramo scelto all'Epoca 12, mentre Budai accompagna il gruppo con il suo sorriso sornione. Sconfitto Hassan, il comandante ritrova misura e Dihya si unisce alla squadra.
+La squadra attraversa le colline arse e i passaggi ventosi del Maghreb durante l'espansione islamica. Dihya «la Kahina» guida il proprio popolo con fierezza e senso di appartenenza, mentre Hassan ibn al-Nu'man è spinto dal frammento verso una brama di conquista personale e di possesso assoluto, lontano da ogni limite. Il conflitto è raccontato con rispetto per entrambe le parti, senza contrapposizioni semplificate. L'arco di Aurea prosegue secondo la scelta dell'Epoca 12, con le dovute condizioni di presenza, mentre Budai accompagna il gruppo con il suo sorriso sornione. Sconfitto Hassan, il comandante ritrova misura e Dihya si unisce alla squadra.
 
 **Livelli 1-7**
 
-* **Livello 1.1: vento caldo sulle colline del Maghreb**
-* **Situazione:** Lungo le creste ventose e i sentieri polverosi, guardie alterate dal frammento sorvegliano i passaggi.
+* **Livello 1.1: creste rosse e vento d'Africa**
+* **Situazione:** Lungo le creste ventose e i sentieri polverosi del Maghreb, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì)* `[brace] *Guarda l'orizzonte in silenzio* ... Aurea sapeva sempre come strappare un sorriso anche col sole a picco.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso amaro* ... Avanti, esca numero uno. Che cosa si conquista oggi?`
+* *(Se scelto `aurea_cacciata` = sì)* `[brace] *Guarda l'orizzonte in silenzio* ... Aurea sapeva sempre strappare una battuta anche col sole a picco.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso amaro* ... Avanti, esca numero uno. Quale collina si conquista oggi?`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Piano ma decisa* ... Non scappo, Silvana. Resto qui a fare la mia parte.`
 * `[augusto] Un terreno aperto richiede ordine e pazienza prima di muovere il passo.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito! Vediamo chi c'è più avanti!`
+* `[brace] Prima cresta ripulita! Vediamo chi c'è oltre il prossimo dosso!`
 * `[teodora] Qui l'orgoglio della terra si sente forte in ogni parola.`
 * `[budai] *Sbatte piano il sacco* Chi corre per prendere tutto dimentica dove posare il piede!`
 
@@ -25,14 +25,14 @@ La squadra giunge in Nord Africa durante l'epoca dell'espansione islamica, tra t
 * **Livello 1.2: la voce di Dihya tra le dune**
 * **Situazione:** Dihya «la Kahina» affronta nemici mossi dal frammento lungo un crinale, difendendo la dignità della propria gente.
 * **Prima della battaglia:**
-* `[dihya] Questa terra ha visto radici profonde: non si cede per paura, ma per scelta chiara.`
-* `[zhangqian] Chi conosce le proprie radici sa quanto pesa difenderle senza perdere la misura.`
+* `[dihya] Questa terra ha radici profonde: non si cede per paura, ma per scelta chiara.`
+* `[zhangqian] Chi conosce le proprie origini sa quanto pesa difenderle senza perdere la misura.`
 * `[brace] Ehi, hai lo sguardo di chi non arretra di un millimetro!`
 * `[nerea] Il frammento sta rendendo Hassan cieco nella sua brama.`
 
 
 * **Dopo la battaglia:**
-* `[dihya] Il nostro scontro non nasce dall'odio verso chi prega diversamente, ma dal rifiuto di essere sottomessi.`
+* `[dihya] Il nostro scontro non nasce dall'odio, ma dal rifiuto di essere ridotti a sudditi.`
 * `[silvana] Quando si vuole conquistare tutto, si smette di ascoltare.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno gelida* ... Tieni il passo, Aurea. Ma non restare indietro.`
 
@@ -40,41 +40,40 @@ La squadra giunge in Nord Africa durante l'epoca dell'espansione islamica, tra t
 
 
 * **Livello 1.3: il peso della conquista personale**
-* **Situazione:** Durante una breve sosta presso un pozzo all'ombra, si discute di come un desiderio legittimo di avanzare possa degenerare in avidità di dominio.
+* **Situazione:** Durante una breve sosta presso un pozzo all'ombra, si discute di come una spinta d'avanzamento possa degenerare in avidità di dominio.
 * **Prima della battaglia:**
-* `[guanyu] Un comandante d'onore sa dove fermarsi; chi vuole tutto per sé tradisce la propria misura.`
+* `[guanyu] Un comandante sa dove fermarsi; chi vuole tutto per sé tradisce la propria misura.`
 * `[odoacre] La conquista fine a sé stessa lascia solo terra bruciata e rancore.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più franca* ... Anch'io ho lasciato che un bisogno mi facesse sbagliare strada. Ma non voglio più nascondermi.`
 * `[brace] Allora facciamogli capire che non si prende tutto con la forza!`
 
 
 * **Dopo la battaglia:**
-* `[silvana] *Guarda Aurea con rispetto* ... Parlare chiaro è il primo passo.`
+* *(Se scelto `aurea_perdonata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Parlare chiaro è il primo passo.`
 * `[budai] *Ride panciuto* Una mano piena non può raccogliere un fiore nuovo!`
 * `[nerea] Avanti verso il prossimo tratto.`
 
 
 
 
-* **Livello 1.4: le guardie del passo roccioso**
-* **Situazione:** Lungo una gola rocciosa, sentinelle alterate dal frammento cercano di fermare la squadra.
+* **Livello 1.4: le pietre incise della gola**
+* **Situazione:** Nella gola rocciosa emergono antiche pietre di confine che segnalano dove finisce una terra e comincia un'altra; le guardie del frammento tentano di cancellare quei segni.
 * **Prima della battaglia:**
-* `[ipazia] La brama di possesso trasforma ogni meta in una gabbia.`
-* `[brace] Ottimo: apriamo la strada e andiamo!`
-* `[elenaflavia] Restiamo attenti a chi soffre lungo il cammino.`
-* `[nerea] Teniamo alta la guardia.`
+* `[ipazia] Cancellare i confini altrui per imporre il proprio nome è l'inizio della brama.`
+* `[elenaflavia] Dietro ogni pietra di confine ci sono famiglie che hanno lavorato quei campi.`
+* `[nerea] Osserviamo il terreno: le guardie coprono le incisioni per far sembrare tutto loro.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Hassan è lì davanti.`
-* `[silvana] Affrontiamolo con misura.`
-* `[dihya] Sono con voi fino alla fine.`
+* `[brace] Le incisioni sono salve, anche se un po' impolverate!`
+* `[dihya] Quelle pietre ricordano chi ha abitato qui prima di noi.`
+* `[budai] *Strofinandosi la pancia* Anche i sassi hanno una storia lunga!`
 
 
 
 
-* **Livello 1.5: l'eco di una voce lontana**
-* **Situazione:** Tra le rocce risuona un'eco della voce del Collezionista che elogia la conquista definitiva di ciò che si desidera.
+* **Livello 1.5: l'eco nella valle del vento**
+* **Situazione:** Tra i canyon risuona un'eco della voce del Collezionista che esalta l'accumulo definitivo di terre e trofei.
 * **Prima della battaglia:**
 * `[coll] Ciò che conquisti e trattieni per sempre non può più sfuggirti di mano.`
 * `[brace] E ciò che stringi troppo ti scivola via proprio quando serve!`
@@ -83,44 +82,43 @@ La squadra giunge in Nord Africa durante l'epoca dell'espansione islamica, tra t
 
 
 * **Dopo la battaglia:**
-* `[brace] Ora liberiamo Hassan!`
-* `[silvana] Andiamo.`
+* `[brace] Ora andiamo a cercare Hassan!`
+* `[silvana] Seguiamo il crinale.`
 * `[lumen] ...`
 
 
 
 
-* **Livello 1.6: l'ultima soglia verso il campo**
-* **Situazione:** Guardie tempestate dal frammento serrano le file davanti alla postazione dove Hassan è dominato dal frammento.
+* **Livello 1.6: l'accampamento sulle alture**
+* **Situazione:** Sulle alture si intravede l'accampamento avanzato dove Hassan sta radunando insegne e stendardi sotto l'influsso del frammento.
 * **Prima della battaglia:**
-* `[dihya] Il frammento ha gonfiato il suo orgoglio fino a fargli dimenticare il limite.`
-* `[brace] Facciamo breccia e riportiamolo alla luce!`
-* `[nerea] Muoviamoci con precisione.`
-* `[silvana] Siamo pronte.`
+* `[dihya] Ha piantato stendardi ovunque: il frammento ha gonfiato il suo orgoglio oltre ogni limite.`
+* `[augusto] Un esercito teso solo all'accumulo perde flessibilità sui fianchi.`
+* `[nerea] Entriamo con ordine: non facciamoci accerchiare.`
 
 
 * **Dopo la battaglia:**
-* `[silvana] Eccolo. Il frammento brilla con forza.`
-* `[brace] Facciamolo tornare sé stesso!`
-* `[nerea] Occhio ai suoi colpi.`
+* `[silvana] Eccolo in mezzo alle insegne. Il frammento brilla con forza.`
+* `[brace] Facciamolo tornare in sé!`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Sguardo più calmo* ... Almeno non siamo scappati.`
 
 
 
 
 * **Livello 1.7: Hassan ibn al-Nu'man, il conquistatore bramoso**
-* **Situazione:** Prima dello scontro, Hassan pianta la propria lama nel terreno tracciando un cerchio di luce rigido che attira e trattiene ogni bandiera e ogni territorio nel proprio raggio di conquista; sconfitto, il frammento si spezza.
+* **Situazione:** Prima dello scontro, Hassan pianta la lama nella roccia scatenando una marea di stendardi e catene dorate che trascina ogni insegna e ogni passo verso il centro del suo dominio; sconfitto, il frammento si spezza.
 * **Prima della battaglia:**
-* `[hassan] *Chiude il cerchio di luce rigido* Ogni terra e ogni trofeo cadranno sotto il mio dominio! Nulla mi sfuggirà!`
+* `[hassan] *Pianta la lama scatenando catene dorate e stendardi* Ogni terra e ogni vessillo cadranno sotto il mio dominio! Nulla mi sfuggirà!`
 * `[silvana] La conquista che vuole trattenere tutto per sé soffoca ciò che tocca, Hassan!`
 * `[dihya] La dignità di un popolo non si piega a una brama senza misura!`
 * `[brace] Ehi, generale, lascia che ognuno tenga la propria libertà!`
 
 
 * **Dopo la battaglia:**
-* `[hassan] ... La luce si dissolve. Dovevo averne così brama?`
-* `[dihya] Sei tornato te stessa... torni alla tua misura, Hassan.`
+* `[hassan] *Lascia cadere le catene dorate* ... Che cosa stavo accumulando? Non era neppure pace.`
+* `[dihya] Sei tornato te stesso, Hassan.`
 * *(Se scelto `aurea_cacciata` = sì)* `[brace] *Piano* ... Qui manca sempre Aurea.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Sguardo più calmo* ... Almeno non siamo scappati.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Sguardo più calmo* ... Almeno qui nessuno è rimasto in gabbia.`
 
 
 
@@ -152,116 +150,115 @@ La squadra giunge in Nord Africa durante l'epoca dell'espansione islamica, tra t
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Hassan ibn al-Nu'man è un comandante energico e determinato; il frammento trasforma l'impulso alla conquista in brama personale e possesso assoluto, spingendolo a tracciare un cerchio rigido per trattenere ogni dominio senza limite.
+* **Ossessione e azione del frammento:** Hassan ibn al-Nu'man è un comandante energico e determinato; il frammento trasforma l'impulso alla conquista in brama personale e possesso assoluto, spingendolo a scatenare catene dorate e stendardi per attrarre e trattenere ogni territorio senza limite.
 * **Scena di liberazione:**
-* `[hassan] Il bagliore si spegne... sento di nuovo il vento libero sulle colline.`
+* `[hassan] Le catene dorate si spezzano... il vento delle colline torna a soffiare libero.`
 * `[silvana] La forza vera non ha bisogno di possedere tutto per essere intera.`
-* `[hassan] Che il vostro cammino sia degno e libero.`
-* `[brace] Ottimo! Si riparte!`
+* `[hassan] *Rinfodera la spada con un cenno grave* Perdonate la mia cecità. La vostra strada resti libera.`
+* `[brace] Grande! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
 * **Come entra in squadra:** Dihya «la Kahina» decide di unirsi alla squadra per accompagnare le eroine e difendere la libertà dei popoli contro chi vuole imprigionarli.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva cavalcare lungo i crinali al tramonto mentre il vento scompigliava i mantelli, sfidando le compagne a chi arrivava prima al riparo delle rocce senza far cadere la borraccia. Una volta la borraccia rotolò via da sola e dovemmo inseguirla ridendo fino a valle.
+* **Ricordo 1 (Leggero):** Da bambina facevo gare sulle dune del sud per vedere chi riusciva a scendere senza ruzzolare giù con una borraccia d'acqua piena: una volta la borraccia rotolò via da sola e finimmo tutte a rotolare nella sabbia ridendo.
 * **Ricordo 2 (Medio):** Ho imparato che difendere la propria casa non significa odiare chi viene da lontano, ma non accettare mai di essere ridotti a sudditi senza voce.
-* **Ricordo 3 (Intimo):** C'è una fierezza silenziosa in chi custodisce la memoria dei propri avi senza trasformarla in un muro contro il mondo.
+* **Ricordo 3 (Intimo):** Quando mia nonna mi insegnò a riconoscere i sentieri notturni dalle stelle del deserto, mi disse che una terra appartiene davvero solo a chi sa custodirla senza soffocarla.
 
 **Scena del menu Trama (Punto di vista: Brace)**
 Vedere Dihya parlare della propria terra mi ha fatto pensare a quanto sia importante sapere chi sei, senza aver bisogno di schiacciare gli altri. Anche quando il vento picchiava forte, mi sono accorta che mi mancava quel modo sfacciato di Aurea di dire la sua — o, se è rimasta con noi, ho sentito quanto sia difficile guardarla senza che torni in mente quel foglio. Io voglio solo che la squadra non si spezzi davvero, anche se il percorso è diventato più ruvido. Dihya ha il passo fermo di chi non ha paura di restare in piedi.
 
 ---
 
-### Filler 16 — Al-Andalus e Cavalleria
+### Filler 16 — Epica delle sabbie
 
 **Sinossi**
-In un mondo ispirato ad Al-Andalus e alla cavalleria, tra cortili con fontane, archi moreschi e sentieri di frontiera, Rodrigo «il Cid» cerca una lealtà chiara al di là dei mutamenti di corte, mentre Jimena, alterata dal frammento, trasforma il desiderio di custodire l'affetto e la casa in un controllo rigido e possessivo. Il tono ha eleganza, cavalleria e ironia, offrendo respiro dopo l'Epoca 16. L'arco di Aurea prosegue nel ramo scelto, mentre Budai accompagna il gruppo con battute leggere. Sconfitta Jimena, la donna ritrova serenità e Rodrigo «il Cid» si unisce alla squadra.
+In un mondo ispirato all'epica delle sabbie, tra dune dorate, accampamenti nel deserto e canti d'onore, Antarah ibn Shaddad difende la propria dignità e la parola data con forza e poesia, mentre Layla, alterata dal frammento, trasforma il desiderio di custodire l'affetto e la promessa in un controllo rigido e possessivo. Il tono è epico, sabbioso e lievemente ironico, offrendo respiro dopo l'Epoca 16. L'arco di Aurea prosegue nel ramo scelto, mentre Budai accompagna il gruppo con battute leggere. Sconfitta Layla, la donna ritrova serenità e Antarah ibn Shaddad si unisce alla squadra.
 
 **Livelli 1-5**
 
-* **Livello 1.1: fontane e cortili di frontiera**
-* **Situazione:** Lungo un chiostro con acqua corrente e archi intrecciati, guardie alterate dal frammento presiedono i passaggi.
+* **Livello 1.1: dune calde e canti d'accampamento**
+* **Situazione:** Lungo le creste sabbiose tra le dune, guardie alterate dal frammento presiedono i passaggi verso l'oasi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già commentato l'acqua fresca.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Che bella fontana. Quasi quasi mi ci specchio.`
+* *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già chiesto dov'è il bar più vicino tra queste dune.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Quanta sabbia. Almeno non si arrugginisce nulla.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Sincera* ... Grazie per avermi dato fiducia, anche quando era difficile.`
-* `[brace] Avanti! Vediamo chi c'è oltre questi archi!`
+* `[brace] Avanti! Vediamo chi c'è oltre la prossima duna!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[dihya] Qui le culture si sfiorano lasciando segni profondi.`
-* `[budai] *Sbadiglia piano* L'acqua scorre meglio quando non ha dighe di pietra!`
+* `[brace] Prima fila di dune ripulita!`
+* `[dihya] Qui la poesia e la prova d'armi camminano fianco a fianco.`
+* `[budai] *Sbadiglia piano* La sabbia scorre meglio quando non la chiudi in un sacco!`
 
 
 
 
-* **Livello 1.2: l'onore misurato del Cid**
-* **Situazione:** Rodrigo «il Cid» affronta nemici legati al frammento lungo un sentiero, mostrando fermezza e lealtà verso la parola data.
+* **Livello 1.2: la fierezza di Antarah ibn Shaddad**
+* **Situazione:** Antarah ibn Shaddad affronta nemici legati al frammento lungo un crinale, mostrando valore e nobiltà d'animo al di là dei pregiudizi.
 * **Prima della battaglia:**
-* `[cid] La parola di un cavaliere non cambia bandiera a seconda del vento di corte.`
-* `[guanyu] L'onore che resta fermo nelle prove è il più limpido.`
-* `[brace] Ehi, cavaliere, hai la schiena dritta come una lancia!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Jimena.`
+* `[antarah] Il valore di un uomo si misura nelle prove e nei versi, non nelle catene di nascita.`
+* `[guanyu] La nobiltà d'animo resta limpida anche quando il mondo è ostile.`
+* `[brace] Ehi, poeta guerriero, hai la lancia pesante e la voce ferma!`
+* `[nerea] Il frammento sta irrigidendo il cuore di Layla.`
 
 
 * **Dopo la battaglia:**
-* `[cid] Jimena teme di perdere ciò che ama e cerca di trattenerlo con forza.`
+* `[antarah] Layla teme che il legame svanisca e cerca di trattenerlo con forza.`
 * `[silvana] Quando l'affetto diventa paura di perdere, si chiude in una morsa.`
-* `[aurea] *Piano* ... Capisco fin troppo bene cosa significa aver paura di perdere.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì)* `[aurea] *Piano* ... Capisco fin troppo bene cosa significa aver paura di perdere.`
 
 
 
 
 * **Livello 1.3: il coraggio di esporsi**
-* **Situazione:** Durante una breve sosta presso un arco, si parla di quanto costi esporsi senza difese quando ci si è già fatti male.
+* **Situazione:** Durante una breve sosta all'ombra di una roccia, si parla di quanto costi esporsi senza difese quando ci si è già fatti male.
 * **Prima della battaglia:**
-* `[cid] Mostrare il proprio cuore richiede più coraggio che alzare lo scudo.`
-* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che si vede chi vuole davvero cambiare.`
+* `[antarah] Mostrare il proprio cuore richiede più coraggio che alzare lo scudo.`
+* *(Se scelto `aurea_perdonata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che si vede chi vuole davvero cambiare.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Sorride piano* ... Allora proviamoci, Silvana.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Non fare mosse avventate, Aurea. Ma resta vigile.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare il muro!`
-* `[budai] *Ride* Chi apre la finestra fa entrare il vento fresco!`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[brace] Bene: ora non restiamo fermi a guardare la sabbia!`
+* `[budai] *Ride* Chi apre la tenda fa entrare l'aria fresca della sera!`
+* `[nerea] Proseguiamo lungo la cresta.`
 
 
 
 
-* **Livello 1.4: le difese del torrione**
-* **Situazione:** Lungo la salita verso il torrione, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le tende fortificate del passo**
+* **Situazione:** Davanti a un accampamento fortificato sulla sabbia, le guardie del frammento tendono corde e pali per bloccare l'avanzata.
 * **Prima della battaglia:**
-* `[artu] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[artu] Le corde tese non fermano chi cammina con passo leale.`
+* `[odoacre] Tagliamo i nodi più stretti e avanziamo sul fianco.`
+* `[brace] Tocca a noi far saltare quei paletti!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Jimena è lì davanti.`
+* `[brace] Paletti superati! Layla è lì davanti.`
 * `[silvana] Affrontiamola con misura.`
-* `[cid] Siamo pronti.`
+* `[antarah] Sono al vostro fianco.`
 
 
 
 
-* **Livello 1.5: Jimena, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Jimena traccia un cerchio di luce rigido intorno a sé per trattenere ogni legame e ogni presenza entro un confine immobile per timore della separazione; sconfitta, il frammento si spezza.
+* **Livello 1.5: Layla, prigioniera della promessa immobile**
+* **Situazione:** Prima dello scontro, Layla intreccia fili di luce dorata intorno alle tende e a sé stessa, legando ogni promessa e ogni presenza a un punto immobile perché nulla cambi né parta; sconfitta, il frammento si spezza.
 * **Prima della battaglia:**
-* `[jimena] *Chiude il cerchio luminoso intorno a sé* Non andrai oltre! Tutto ciò che amo resta fermo qui per sempre!`
-* `[brace] Ehi, Jimena, legare qualcuno non lo tiene davvero vicino!`
-* `[cid] Lascia andare la presa rigida, Jimena!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[layla] *Intreccia fili di luce dorata tra le tende* Non partirai! Ogni promessa resta annodata qui per sempre, immobile!`
+* `[brace] Ehi, Layla, legare qualcuno con i fili non lo tiene davvero vicino!`
+* `[antarah] Sciogli quei fili, Layla! L'affetto non ha bisogno di prigioni!`
+* `[silvana] Spezziamo quel nodo rigido!`
 
 
 * **Dopo la battaglia:**
-* `[jimena] ... La luce si dissolve. Dovevo averne così paura?`
-* `[cid] Sei tornata te stessa, Jimena.`
+* `[layla] *I fili di luce si sciolgono nella sabbia* ... Stavo trattenendo solo un'ombra.`
+* `[antarah] Sei tornata te stessa, Layla.`
 * *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto legato.`
 
 
 
@@ -269,73 +266,73 @@ In un mondo ispirato ad Al-Andalus e alla cavalleria, tra cortili con fontane, a
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Jimena è una donna devota all'affetto e alla casa; il frammento trasforma il desiderio di custodire un legame in controllo possessivo, spingendola a chiudere tutto in un cerchio immobile per timore dell'abbandono.
+* **Ossessione e azione del frammento:** Layla è una donna legata a un affetto profondo e a una promessa; il frammento trasforma il desiderio di custodire il legame in controllo possessivo, spingendola a intrecciare fili di luce dorata per legare ogni promessa e presenza a un punto immobile.
 * **Scena di liberazione:**
-* `[jimena] Il bagliore si spegne... sento di nuovo l'aria libera.`
+* `[layla] I fili di luce svaniscono... il vento del deserto torna a muovere la sabbia.`
 * `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[jimena] Che il vostro cammino sia limpido e leale.`
-* `[brace] Ottimo! Si riparte!`
+* `[layla] *Sorride appena con gli occhi lucidi* Scusate... ho lasciato che la paura parlasse al posto mio.`
+* `[brace] Ottimo lavoro! Si va avanti!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Rodrigo «il Cid» decide di unirsi alla squadra per accompagnare le eroine e mettere la propria lealtà al servizio del viaggio.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva allenarmi con la lancia nei campi prima del tramonto mentre il vento piegava l'erba alta, provando a centrare un bersaglio mobile senza perdere l'equilibrio. Una volta il bersaglio era un cappello di paglia portato via da una raffica e finì in testa a un contadino che mi guardò sbalordito prima di mettersi a ridere.
+* **Come entra in squadra:** Antarah ibn Shaddad decide di unirsi alla squadra per accompagnare le eroine e mettere il proprio valore e la propria parola al servizio del viaggio.
+* **Ricordo 1 (Leggero):** Da ragazzo provavo i colpi di lancia contro i cespugli spinosi al tramonto mentre cantavo versi a voce alta per tenere il ritmo, finché una volta mi incagliai il mantello in un ramo basso e caddi lungo disteso tra le risate dei compagni.
 * **Ricordo 2 (Medio):** Ho imparato che la fedeltà non è obbedienza cieca, ma restare giusti e leali anche quando chi comanda cambia idea o si lascia guidare dall'orgoglio.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi vive lontano da casa per tenere fede alla propria parola, ma ho capito che l'affetto vero resiste anche alla distanza.
+* **Ricordo 3 (Intimo):** Quando componevo versi nella quiete della notte pensando a Layla, capii che il nome di chi ami ha valore solo se lo pronunci con cuore libero, non per farne un possesso.
 
 **Cosa cambia nelle relazioni**
-L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Rodrigo «il Cid» porta senso della parola data al gruppo.
+L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Antarah porta fierezza e poesia al gruppo.
 
 **Scena del menu Trama (Punto di vista: Aurea)**
-Quando il Cid ha detto che mostrare il proprio cuore richiede più coraggio che alzare lo scudo, ho sentito che quelle parole parlavano anche a me. Io ho alzato scudi di battute, di sorrisi rapidi e di mezze verità per non far vedere quanto ero spaventata e indebitata. Se sono stata perdonata, sento il dovere di espormi davvero, senza nascondermi dietro l'ironia; se sono tenuta come esca, sento che anche un briciolo di lealtà può incrinare la freddezza; se sono stata cacciata, mi resta solo la speranza di non aver dimenticato cosa significa volere bene. In ogni caso, non voglio più essere un'ombra.
+Quando Antarah ha detto che mostrare il proprio cuore richiede più coraggio che alzare lo scudo, ho sentito che quelle parole parlavano anche a me. Io ho alzato scudi di battute, di sorrisi rapidi e di mezze verità per non far vedere quanto ero spaventata e indebitata. Se sono stata perdonata, sento il dovere di espormi davvero, senza nascondermi dietro l'ironia; se sono tenuta come esca, sento che anche un briciolo di lealtà può incrinare la freddezza; se sono stata cacciata, mi resta solo la speranza di non aver dimenticato cosa significa volere bene. In ogni caso, non voglio più essere un'ombra.
 
 ---
 
-### Epoca 17 — Età Carolingia
+### Epoca 17 — Impero Carolingio
 
 **Sinossi**
-La squadra giunge nell'Età Carolingia, tra scuole monastiche, scrittori di codici e il tentativo di dare unità e legge a terre frammentate. Carlo Magno, dominato dal frammento, trasforma il desiderio di ordine, cultura e coesione in un controllo rigido e possessivo, mentre Alcuino di York richiama l'attenzione sulla cura dell'anima, della parola e dell'insegnamento. L'arco di Aurea prosegue nel ramo scelto, mentre la squadra riflette sul limite tra ordine e soffocamento. Sconfitto Carlo Magno, il sovrano ritrova misura e Alcuino di York entra a far parte del gruppo.
+La squadra giunge nell'Impero Carolingio, tra corti, scrittura e il tentativo di dare legge e coesione a terre diverse. Dhuoda scrive con lucidità e cura materna sul valore della rettitudine e dell'educazione, mentre Carlo Magno, dominato dal frammento, trasforma il desiderio di ordine e unità in un controllo rigido e possessivo. L'arco di Aurea prosegue nel ramo scelto, mentre il gruppo riflette sul limite tra ordine e soffocamento. Sconfitto Carlo Magno, il sovrano ritrova misura e Dhuoda entra a far parte del gruppo.
 
 **Livelli 1-7**
 
-* **Livello 1.1: chiostri e scrittori d'età carolingia**
-* **Situazione:** Lungo un chiostro illuminato dal sole obliquo, guardie alterate dal frammento presiedono i passaggi.
+* **Livello 1.1: corti e pergamene dell'impero**
+* **Situazione:** Lungo una strada lastricata che conduce a una corte imperiale, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì)* `[dihya] *Guarda il chiostro* ... Aurea avrebbe avuto una battuta sulle pergamene lucide.`
+* *(Se scelto `aurea_cacciata` = sì)* `[dihya] *Guarda la strada* ... Aurea avrebbe avuto una battuta sulle pergamene lucide.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Più cauta* ... Resta qui, Aurea. Ma tieni pronta la guardia.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più franca* ... Qui sembra che ogni parola venga pesata con il bilancino.`
-* `[brace] Avanti! Vediamo chi c'è oltre questo chiostro!`
+* `[brace] Avanti! Vediamo chi c'è oltre questo portale!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[alcuino] La parola scritta ha bisogno di respiro per non diventare gabbia.`
+* `[brace] Primo portale superato!`
+* `[dhuoda] La parola scritta ha bisogno di respiro per non diventare gabbia.`
 * `[lumen] Il frammento agita Carlo Magno.`
 
 
 
 
-* **Livello 1.2: la pazienza di Alcuino di York**
-* **Situazione:** Alcuino di York affronta nemici legati al frammento lungo un corridoio, difendendo il valore dell'educazione e del dialogo.
+* **Livello 1.2: la lucidità di Dhuoda**
+* **Situazione:** Dhuoda affronta nemici legati al frammento lungo un corridoio, difendendo il valore della coscienza e dell'educazione morale.
 * **Prima della battaglia:**
-* `[alcuino] Educare non è riempire un vaso rigido, ma accendere una luce che sappia camminare.`
+* `[dhuoda] Educare non è imporre un stampo rigido, ma offrire una bussola che cammini con chi cresce.`
 * `[ipazia] La comprensione cresce quando si lascia spazio alle domande.`
-* `[brace] Ehi, maestro, hai la voce calma di chi non si arrabbia mai!`
+* `[brace] Ehi, hai la voce ferma di chi sa cosa vuole dire!`
 * `[nerea] Il frammento sta spingendo Carlo Magno a bloccare tutto in un ordine fisso.`
 
 
 * **Dopo la battaglia:**
-* `[alcuino] Quando si vuole tenere ogni cosa sotto un'unica regola, si spegne il respiro.`
+* `[dhuoda] Quando si vuole tenere ogni cosa sotto un'unica regola, si spegne il respiro.`
 * `[silvana] L'ordine vero non ha bisogno di diventare una prigione.`
-* `[cid] Andiamo avanti con attenzione.`
+* `[antarah] Proseguiamo con attenzione.`
 
 
 
 
 * **Livello 1.3: il peso della regola condivisa**
-* **Situazione:** Durante una breve sosta presso una fontana del chiostro, si riflette su come conciliare disciplina e libertà interiore.
+* **Situazione:** Durante una breve sosta presso una fontana del cortile, si riflette su come conciliare disciplina e libertà interiore.
 * **Prima della battaglia:**
 * `[silvana] Una regola aiuta se sostiene chi cammina, non se gli impedisce di muoversi.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Si espone con sincerità* ... Io avevo bisogno di regole chiare, ma prima ancora avevo bisogno di non vergognarmi di chiedere aiuto.`
@@ -344,76 +341,74 @@ La squadra giunge nell'Età Carolingia, tra scuole monastiche, scrittori di codi
 
 
 * **Dopo la battaglia:**
-* `[alcuino] La sincerità fa respirare anche le pietre più antiche.`
-* `[silvana] Grazie, Alcuino.`
-* `[brace] Ora facciamoci largo verso Carlo Magno!`
+* `[dhuoda] La sincerità fa respirare anche le mura più antiche.`
+* *(Se scelto `aurea_perdonata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Grazie per averlo detto.`
+* `[brace] Ora puntiamo alla sala regia!`
 
 
 
 
-* **Livello 1.4: le guardie della sala regia**
-* **Situazione:** Lungo l'accesso alla sala regia, sentinelle alterate dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le scale verso la sala dei capitolari**
+* **Situazione:** Lungo la scalinata verso la sala dei capitolari, le guardie alterate dal frammento dispongono scudi e picche in ordine geometrico.
 * **Prima della battaglia:**
 * `[augusto] L'autorità ha bisogno di equilibrio per non diventare durezza.`
-* `[brace] Ottimo: apriamo la strada e andiamo!`
-* `[teodora] Restiamo saldi fino in fondo.`
-* `[nerea] Teniamo alta la guardia.`
+* `[teodora] Una formazione troppo rigida lascia scoperte le spalle.`
+* `[brace] Rompiamo quello schema troppo preciso!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Carlo Magno è lì davanti.`
-* `[silvana] Affrontiamolo con misura.`
-* `[lumen] Preparatevi.`
-
-
-
-
-* **Livello 1.5: l'eco di una voce lontana**
-* **Situazione:** Tra le arcate risuona un'eco della voce del Collezionista che parla della conservazione immobile di un ordine perfetto.
-* **Prima della battaglia:**
-* `[coll] Un ordine sigillato non conosce disordine né tradimento.`
-* `[brace] E un ordine sigillato non conosce neppure la vita che cambia!`
-* `[silvana] Ciò che vive ha bisogno di muoversi.`
-* `[nerea] Non facciamoci distrarre.`
-
-
-* **Dopo la battaglia:**
-* `[brace] Ora liberiamo Carlo Magno!`
-* `[silvana] Andiamo.`
+* `[brace] Scalinata libera! La sala regia è lì sopra.`
+* `[nerea] Restiamo attente ai colpi improvvisi.`
 * `[lumen] ...`
 
 
 
 
-* **Livello 1.6: l'ultima soglia verso il trono**
-* **Situazione:** Guardie tempestate dal frammento serrano le file davanti alla sala dove Carlo Magno è dominato dal frammento.
+* **Livello 1.5: l'eco tra i pilastri d'ardesia**
+* **Situazione:** Tra i pilastri d'ardesia risuona un'eco della voce del Collezionista che parla della conservazione immobile di un ordine perfetto.
 * **Prima della battaglia:**
-* `[alcuino] Il frammento ha irrigidito il suo desiderio di tenere tutto insieme.`
-* `[brace] Facciamo breccia e riportiamolo alla luce!`
-* `[nerea] Muoviamoci con precisione.`
-* `[silvana] Siamo pronte.`
+* `[coll] Un ordine sigillato non conosce disordine né tradimento.`
+* `[brace] E un ordine sigillato non conosce neppure la vita che cambia!`
+* `[silvana] Ciò che vive ha bisogno di muoversi.`
+* `[nerea] Non lasciamoci distrarre.`
+
+
+* **Dopo la battaglia:**
+* `[brace] Ora andiamo a parlare con Carlo Magno!`
+* `[silvana] Avanti.`
+* `[lumen] ...`
+
+
+
+
+* **Livello 1.6: l'anticamera del trono**
+* **Situazione:** Nell'anticamera del trono, sentinelle tempestate dal frammento tengono fermo ogni passo per evitare che qualcuno esca dal proprio ruolo.
+* **Prima della battaglia:**
+* `[dhuoda] Il frammento ha irrigidito il suo desiderio di tenere tutto insieme.`
+* `[nerea] Ognuna mantenga il proprio ritmo senza farsi trascinare dalla fretta.`
+* `[brace] Apriamo le porte e facciamoci vedere!`
 
 
 * **Dopo la battaglia:**
 * `[silvana] Eccolo. Il frammento brilla con forza.`
-* `[brace] Facciamolo tornare sé stesso!`
+* `[brace] Riportiamolo alla luce!`
 * `[nerea] Occhio ai suoi colpi.`
 
 
 
 
 * **Livello 1.7: Carlo Magno, il sovrano dell'ordine immobile**
-* **Situazione:** Prima dello scontro, Carlo Magno chiude la sala con un cerchio di luce rigido che sigilla ogni legge e ogni presenza in un ordine immutabile per timore della dispersione; sconfitto, il frammento si spezza.
+* **Situazione:** Prima dello scontro, Carlo Magno innalza una grata di luce rigida intorno alla sala che blocca ogni spostamento e fissa ogni legge in un assetto immobile; sconfitto, il frammento si spezza.
 * **Prima della battaglia:**
-* `[carlomagno] *Chiude il cerchio di luce rigido* Ogni legge e ogni terra restano fissate in un solo ordine! Nessuna crepa, nessuna fuga!`
+* `[carlomagno] *Innalza una grata di luce rigida* Ogni legge e ogni terra restano fissate in un solo ordine! Nessuna crepa, nessuna fuga!`
 * `[silvana] L'unità non si impone bloccando il respiro, Carlo!`
 * `[brace] Ehi, re, lascia che si muova anche chi non sta sulle pergamene!`
-* `[alcuino] Torna a guardare l'anima di chi ti segue!`
+* `[dhuoda] Torna a guardare la coscienza di chi ti segue!`
 
 
 * **Dopo la battaglia:**
-* `[carlomagno] ... La luce si dissolve. Avevo così paura che tutto si disperdesse?`
-* `[alcuino] Sei tornato te stesso, Carlo.`
+* `[carlomagno] *La grata di luce si dissolve* ... Che cosa stavo bloccando? Avevo paura che tutto andasse in pezzi.`
+* `[dhuoda] Hai ritrovato la tua misura, Carlo.`
 * *(Se scelto `aurea_cacciata` = sì)* `[dihya] *Piano* ... Qui manca sempre la voce di Aurea.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
@@ -443,118 +438,117 @@ La squadra giunge nell'Età Carolingia, tra scuole monastiche, scrittori di codi
 **Varianti per presenza**
 
 * Se è presente **Ottaviano Augusto (Ep. 11)**: `[augusto] Tenere insieme mondi diversi richiede misura tra regola e respiro.`
-* Se è presente **Rodrigo «il Cid» (Filler 16)**: `[cid] La parola data ha valore solo se rispetta la dignità di chi cammina con te.`
+* Se è presente **Antarah ibn Shaddad (Filler 16)**: `[antarah] La parola data ha valore solo se rispetta la dignità di chi cammina con te.`
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Carlo Magno è un sovrano volto a dare unità e ordine a terre diverse; il frammento trasforma questa ricerca di ordine in controllo rigido e possessivo, spingendolo a chiudere tutto in un cerchio immobile per timore della dispersione.
+* **Ossessione e azione del frammento:** Carlo Magno è un sovrano volto a dare unità e ordine a terre diverse; il frammento trasforma questa ricerca di ordine in controllo rigido e possessivo, spingendolo a innalzare una grata di luce rigida per bloccare ogni spostamento per timore della dispersione.
 * **Scena di liberazione:**
-* `[carlomagno] Il bagliore si spegne... sento di nuovo l'aria libera.`
+* `[carlomagno] La grata di luce si spegne... l'aria torna a circolare nella sala.`
 * `[silvana] L'ordine vero lascia spazio alla vita e alla libertà.`
-* `[carlomagno] Che il vostro cammino sia degno e libero.`
-* `[brace] Ottimo! Si riparte!`
+* `[carlomagno] *Abbassa il capo in un cenno sobrio* Ho stretto troppo la mano. Il vostro cammino resti libero.`
+* `[brace] Ottimo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Alcuino di York decide di unirsi alla squadra per accompagnare le eroine e portare la cura della parola e della comprensione attraverso le epoche.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva leggere ad alta voce i versi nei chiostri mentre il vento muoveva le foglie, osservando chi ascoltava con gli occhi sgranati e chi si perdeva a guardare le nuvole. Una volta un allievo fece cadere il calamaio per la troppa foga e macchiammo insieme la manica del mantello, ridendo fino a sera.
+* **Come entra in squadra:** Dhuoda decide di unirsi alla squadra per accompagnare le eroine e portare la cura della parola e della rettitudine attraverso le epoche.
+* **Ricordo 1 (Leggero):** Da giovane scrivevo appunti a margine delle pagine mentre la luce del pomeriggio calava sulla stanza, finché una volta feci cadere il calamaio per la fretta e macchiammo insieme i polsini della tunica ridendo a crepapelle.
 * **Ricordo 2 (Medio):** Ho imparato che insegnare non significa imporre una formula rigida, ma offrire chiavi per comprendere senza chiudere la mente.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi vede spegnersi una stagione di studi, ma ho capito che la luce condivisa resta viva in chi l'ha accolta.
+* **Ricordo 3 (Intimo):** Quando componevo il mio libro per mio figlio Guglielmo, sentivo che ogni riga doveva restare per lui come una lanterna in mano, mai come una catena intorno ai piedi.
 
 **Scena del menu Trama (Punto di vista: Aurea)**
-In questo chiostro mi sono sentita per la prima volta un po' meno come un errore ambulante. Se sono stata perdonata, ho potuto dire chiaramente ciò che sento senza nascondermi dietro una battuta; se sono tenuta come esca, ho notato che anche il gelo intorno a me ha smesso di essere totale; se sono stata cacciata, so che la mia assenza pesa in modo diverso da come immaginavo. Non posso riscrivere il passato, ma posso scegliere di non scappare più davanti a ciò che fa male.
+In questa corte mi sono sentita per la prima volta un po' meno come un errore ambulante. Se sono stata perdonata, ho potuto dire chiaramente ciò che sento senza nascondermi dietro una battuta; se sono tenuta come esca, ho notato che anche il gelo intorno a me ha smesso di essere totale; se sono stata cacciata, so che la mia assenza pesa in modo diverso da come immaginavo. Non posso riscrivere il passato, ma posso scegliere di non scappare più davanti a ciò che fa male.
 
 ---
 
-### Filler 17 — Leggende carolingie e cavalleria
+### Filler 17 — Ciclo carolingio
 
 **Sinossi**
-In un mondo ispirato alle leggende carolingie e alla cavalleria, tra valichi montani, corni d'avorio e giuramenti di retroguardia, Orlando incarna l'orgoglio e il coraggio fino all'estremo, mentre Alda, alterata dal frammento, trasforma il dolore per il legame spezzato e la lontananza in un controllo rigido e possessivo. Il tono ha echi epici e ironici, offrendo respiro dopo l'Epoca 17. L'arco di Aurea prosegue nel ramo scelto, mentre le reclute già unite al gruppo animano il cammino sui valichi. Sconfitta Alda, la donna ritrova serenità e Orlando si unisce alla squadra.
+In un mondo ispirato al ciclo carolingio, tra valichi, foreste e follie d'amore, Bradamante affronta con fermezza e ingegno le prove del cammino, mentre Orlando, colpito dalla follia d'amore amplificata dal frammento, perde lucidità e travolge tutto in un vortice impetuoso e possessivo. Il tono è cavalleresco, epico e ironico, offrendo respiro dopo l'Epoca 17. L'arco di Aurea prosegue nel ramo scelto, mentre le reclute già unite al gruppo animano il cammino. Fermato Orlando, la sua follia si placa e Bradamante si unisce alla squadra.
 
 **Livelli 1-5**
 
-* **Livello 1.1: valichi alti e corni nell'aria**
-* **Situazione:** Lungo un passo montano avvolto dalla brezza, guardie alterate dal frammento presiedono i sentieri.
+* **Livello 1.1: sentieri d'arme e rami fioriti**
+* **Situazione:** Lungo un sentiero boscoso del ciclo carolingio, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì)* `[brace] *Piano* ... Aurea avrebbe detto che su questi valichi serve una sciarpa di lana spessa.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Che bella vista. Quasi quasi non faccio guai oggi.`
+* *(Se scelto `aurea_cacciata` = sì)* `[brace] *Piano* ... Aurea avrebbe detto che su questi sentieri serve un casco ben imbottito.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bel bosco. Almeno non c'è una folla ad applaudire.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più franca* ... Non ho più voglia di scappare davanti a una salita.`
-* `[alcuino] Anche sulle vette più alte il respiro ha bisogno di calma.`
+* `[dhuoda] Anche nei sentieri più fitti serve misura per non smarrirsi.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[dihya] Qui il coraggio ha il sapore della sfida aperta.`
-* `[lumen] Il frammento agita Alda.`
+* `[brace] Sentiero boscoso ripulito!`
+* `[dihya] Qui la sfida ha il sapore della cavalleria antica.`
+* `[lumen] Il frammento sta facendo perdere la testa a Orlando.`
 
 
 
 
-* **Livello 1.2: l'orgoglio ardente di Orlando**
-* **Situazione:** Orlando affronta nemici legati al frammento lungo una cresta, mostrando fierezza e slancio cavalleresco.
+* **Livello 1.2: la fermezza di Bradamante**
+* **Situazione:** Bradamante affronta nemici legati al frammento lungo un crinale, mostrando chiarezza, coraggio e prontezza d'animo.
 * **Prima della battaglia:**
-* `[orlando] Un cavaliere non indietreggia davanti alla prova, ma deve saper guardare anche ciò che custodisce!`
-* `[cid] Il coraggio vero non è testardaggine cieca, ma fedeltà al cuore.`
-* `[brace] Ehi, hai lo stesso slancio di chi non si tira mai indietro!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Alda.`
+* `[bradamante] Il coraggio non è perdere la testa per un'ossessione, ma restare fedeli a ciò che è giusto!`
+* `[antarah] La lucidità nelle prove vale quanto la forza della lancia.`
+* `[brace] Ehi, hai lo sguardo di chi non si fa abbagliare da nessuna favola!`
+* `[nerea] La follia d'amore sta rendendo Orlando incontrollabile.`
 
 
 * **Dopo la battaglia:**
-* `[orlando] Alda teme di perdere il legame e cerca di trattenerlo con forza.`
-* `[silvana] Quando si ha paura dell'addio, si chiude ogni spazio.`
-* `[aurea] *Piano* ... Capisco quanto faccia paura sentirsi lontani.`
+* `[bradamante] Quando l'amore diventa ossessione, travolge chi ama e chi sta intorno.`
+* `[silvana] Quando si ha paura dell'addio, si perde il confine tra affetto e possesso.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì)* `[aurea] *Piano* ... Capisco quanto faccia paura sentirsi lontani.`
 
 
 
 
-* **Livello 1.3: il corno che non suona per forza**
-* **Situazione:** Durante una breve sosta presso una roccia, si riflette sul valore del chiedere aiuto o del parlare senza orgoglio rigido.
+* **Livello 1.3: il coraggio senza cecità**
+* **Situazione:** Durante una breve sosta presso una fonte, si riflette su come amare e lottare senza perdere la propria lucidità.
 * **Prima della battaglia:**
-* `[orlando] A volte l'orgoglio ti impedisce di chiedere una mano quando serve davvero.`
-* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che serve la sincerità, non l'orgoglio.`
+* `[bradamante] A volte ci si ostina per orgoglio o dolore e non si vede più chi ti tende la mano.`
+* *(Se scelto `aurea_perdonata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che serve la sincerità, non l'orgoglio.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più esposta* ... Io ho sbagliato per orgoglio e paura, e non voglio più fingere.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare il vento!`
+* `[brace] Ottimo: ora non perdiamo tempo a guardare le nuvole!`
 * `[guanyu] La lealtà si dimostra nei fatti.`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[nerea] Continuiamo la salita.`
 
 
 
 
-* **Livello 1.4: le difese del passo d'alta quota**
-* **Situazione:** Lungo l'ultimo tratto del passo, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le tracce della furia lungo il passo**
+* **Situazione:** Lungo il passo montano si notano alberi spezzati e armi gettate a terra: Orlando ha perso il senno e le guardie del frammento cercano di incanalare la sua furia contro la squadra.
 * **Prima della battaglia:**
-* `[artu] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[augusto] Un impulso cieco è pericoloso perché non distingue tra nemico e alleato.`
+* `[dhuoda] Non lasciamoci trascinare dalla sua stessa foga: restiamo lucidi.`
+* `[brace] Scostiamoci in fretta quando carica a testa bassa!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Alda è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[orlando] Siamo pronti.`
+* `[brace] Passo superato! Orlando è poco più avanti.`
+* `[silvana] Cerchiamo di calmarlo senza farci travolgere.`
+* `[bradamante] Sono pronta.`
 
 
 
 
-* **Livello 1.5: Alda, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Alda traccia un cerchio di luce rigido intorno a sé per trattenere ogni legame e ogni presenza entro un confine immobile per timore della separazione; sconfitta, il frammento si spezza.
+* **Livello 1.5: Orlando furioso, travolto dalla follia d'amore**
+* **Situazione:** Prima dello scontro, Orlando furioso ride e urla in preda alla follia d'amore amplificata dal frammento, scagliando colpi ciechi e strappando ciò che trova per trattenere un amore irraggiungibile; fermato, il frammento si spezza.
 * **Prima della battaglia:**
-* `[alda] *Chiude il cerchio luminoso intorno a sé* Non ti perderò più! Tutto resta legato qui per sempre!`
-* `[brace] Ehi, Alda, legare qualcuno non lo tiene davvero vicino!`
-* `[orlando] Lascia andare la presa rigida, Alda!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[orlando] *Ride folle e strappa rami e pietre* Non mi sfuggirai! Se non posso averti intera, nulla resterà fermo qui!`
+* `[brace] Ehi, Orlando, hai perso la bussola! Fermati e respira!`
+* `[bradamante] Ritrova il senno, Orlando! La follia non ti restituirà ciò che cerchi!`
+* `[silvana] Spezziamo quel vortice di follia!`
 
 
 * **Dopo la battaglia:**
-* `[alda] ... La luce si dissolve. Dovevo averne così paura?`
-* `[orlando] Sei tornata te stessa, Alda.`
+* `[orlando] *Cade su un ginocchio e si passa una mano sul viso* ... Cos'ho fatto? Avevo la mente annebbiata dalla furia.`
+* `[bradamante] Sei tornato in te, Orlando.`
 * *(Se scelto `aurea_cacciata` = sì)* `[brace] *Piano* ... Anche qui manca Aurea.`
 * *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
 
@@ -564,34 +558,34 @@ In un mondo ispirato alle leggende carolingie e alla cavalleria, tra valichi mon
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Alda è una donna legata a un affetto profondo e doloroso; il frammento trasforma il desiderio di custodire il legame in controllo possessivo, spingendola a chiudere tutto in un cerchio immobile per timore della separazione.
+* **Ossessione e azione del frammento:** Orlando è un paladino travolto dalla follia d'amore; il frammento amplifica questa follia possessiva, spingendolo a urlare e scagliare colpi ciechi per trattenere un amore irraggiungibile senza misura.
 * **Scena di liberazione:**
-* `[alda] Il bagliore si spegne... sento di nuovo l'aria libera.`
-* `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[alda] Che il vostro cammino sia limpido e leale.`
-* `[brace] Ottimo! Si riparte!`
+* `[orlando] La nebbia della follia si dirada... il vento della montagna torna a rinfrescarmi il viso.`
+* `[silvana] Ciò che è libero non ha bisogno di furia per restare.`
+* `[orlando] *Sospira piano con aria frastornata* Scusate il fracasso... la testa mi girava a vuoto.`
+* `[brace] Ben fatto! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Orlando decide di unirsi alla squadra per accompagnare le eroine e mettere il proprio coraggio al servizio del viaggio.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva correre lungo i prati in salita sfidando gli amici a chi reggeva di più il fiato, finendo spesso a rotolare sull'erba tra le risate per chi aveva preso il ritmo peggiore. Con Brace ci si intende subito sull'energia senza freni.
+* **Come entra in squadra:** Bradamante decide di unirsi alla squadra per accompagnare le eroine e mettere il proprio coraggio e la propria lucidità al servizio del viaggio.
+* **Ricordo 1 (Leggero):** Da ragazza mi allenavo nel cortile prima che sorgesse il sole provando le finte con la spada di legno mentre il maestro mi correggeva la guardia, finché una volta inciampai su una radice proprio nel momento più solenne e finii seduta sull'erba tra le risate di tutti.
 * **Ricordo 2 (Medio):** Ho imparato che il coraggio non consiste nel non avere paura, ma nel non lasciare che la paura ti chiuda il cuore verso chi ti sta accanto.
-* **Ricordo 3 (Intimo):** C'è una malinconia profonda in chi sente il peso di ciò che non è stato detto in tempo, ma ho capito che l'affetto vero non ha bisogno di catene.
+* **Ricordo 3 (Intimo):** Quando partii da casa con lo scudo lucido e il dubbio nel petto, capii che il valore vero non sta nel vincere ogni duello, ma nel restare fedeli a sé stessi anche quando la strada è incerta.
 
 **Cosa cambia nelle relazioni**
-L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Orlando porta slancio e fierezza al gruppo.
+L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Bradamante porta fermezza e lucidità al gruppo.
 
 **Scena del menu Trama (Punto di vista: Silvana)**
-Guardando queste vette, penso a quanto sia facile confondere la fedeltà con la prigionia. Quando qualcuno ha paura di perdere un legame, tende a stringere, a chiudere, a trattenere. Lo vedo nei boss che liberiamo e lo sento anche dentro di me quando penso ai Custodi. Ma ciò che è vivo ha bisogno di aria e di scelta. Qualunque sia il destino di Aurea nel nostro cammino, voglio continuare a guardare con occhi sinceri, senza lasciarmi indurire dal timore.
+Guardando queste vette, penso a quanto sia facile confondere la fedeltà con la follia. Quando qualcuno ha paura di perdere un legame, tende a stringere, a chiudere, a trattenere. Lo vedo nei boss che liberiamo e lo sento anche dentro di me quando penso ai Custodi. Ma ciò che è vivo ha bisogno di aria e di scelta. Qualunque sia il destino di Aurea nel nostro cammino, voglio continuare a guardare con occhi sinceri, senza lasciarmi indurire dal timore.
 
 ---
 
 ### Epoca 18 — Età Vichinga (Svolta dei Custodi nelle teche)
 
 **Sinossi**
-La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare e rotte di navigazione. Leif Erikson guarda alle terre oltre l'oceano con spirito di scoperta, mentre Freydis Eiríksdóttir, dominata dal frammento, trasforma la fierezza e il bisogno di difesa in un controllo rigido e possessivo. Questa è la svolta in cui Silvana affronta per la prima volta il sospetto dei Custodi chiusi nelle teche: un momento intenso e irrisolto che apre l'interrogativo destinato a maturare fino all'Epoca 30. L'arco di Aurea prosegue nel ramo scelto. Sconfitta Freydis, la donna ritrova serenità e Leif Erikson entra a far parte del gruppo.
+La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare e rotte di navigazione. Leif Erikson guarda alle terre oltre l'oceano con spirito di scoperta, mentre Freydís Eiríksdóttir, dominata dal frammento, trasforma la fierezza e il bisogno di difesa in un controllo rigido e possessivo. Questa è la svolta in cui Silvana affronta per la prima volta il sospetto dei Custodi chiusi nelle teche: un momento intenso e irrisolto che apre l'interrogativo destinato a maturare fino all'Epoca 30. L'arco di Aurea prosegue nel ramo scelto. Sconfitta Freydís, la donna ritrova serenità e Leif Erikson entra a far parte del gruppo.
 
 **Livelli 1-7**
 
@@ -605,9 +599,9 @@ La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare 
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[orlando] Qui il mare ha una forza antica e severa.`
-* `[lumen] Il frammento agita Freydis.`
+* `[brace] Prima costa ripulita!`
+* `[bradamante] Qui il mare ha una forza antica e severa.`
+* `[lumen] Il frammento agita Freydís.`
 
 
 
@@ -618,7 +612,7 @@ La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare 
 * `[leif] Chi resta fermo per paura dell'ignoto non scoprirà mai ciò che attende oltre l'acqua.`
 * `[zhangqian] Aprire una rotta richiede preparazione e sguardo lungo.`
 * `[brace] Ehi, navigatore, hai l'aria di chi non ha paura delle onde!`
-* `[nerea] Il frammento sta spingendo Freydis a trattenere tutto con durezza.`
+* `[nerea] Il frammento sta spingendo Freydís a trattenere tutto con durezza.`
 
 
 * **Dopo la battaglia:**
@@ -640,41 +634,73 @@ La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare 
 
 * **Dopo la battaglia:**
 * `[silvana] *Guarda il mare* ... Non ho ancora la risposta. Ma da oggi il dubbio è fuori.`
-* `[alcuino] Le domande più profonde non si sciolgono in un solo giorno.`
+* `[dhuoda] Le domande più profonde non si sciolgono in un solo giorno.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Piano ma sincera* ... Anche se ho sbagliato, Silvana, sono con te in questo.`
 
 
 
 
-* **Livello 1.4: le difese sulla scogliera**
-* **Situazione:** Lungo la salita verso la scogliera, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le passerelle di legno sul fiordo**
+* **Situazione:** Lungo le passerelle sospese sull'acqua gelida, le sentinelle del frammento alzano sbarramenti per impedire che le navi salpino.
 * **Prima della battaglia:**
-* `[cid] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[antarah] Chi sbarra il passo per paura dell'acqua alta ha già rinunciato al viaggio.`
+* `[odoacre] Teniamo d'occhio le assi bagnate e avanziamo compatti.`
+* `[brace] Apriamo le sbarre e facciamo respirare questo molo!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Freydis è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[leif] Siamo pronti.`
+* `[brace] Passerelle liberate! Freydís è sulla scogliera.`
+* `[nerea] Restiamo vigili sul terreno scivoloso.`
+* `[leif] Andiamo.`
 
 
 
 
-* **Livello 1.5: Freydis Eiríksdóttir, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Freydis traccia un cerchio di luce rigido intorno a sé per trattenere ogni legame e ogni preda entro un confine immobile per timore della perdita; sconfitta, il frammento si spezza.
+* **Livello 1.5: l'eco tra le rocce battute dalla risacca**
+* **Situazione:** Tra le rocce battute dalla risacca risuona un'eco della voce del Collezionista che parla della conservazione immobile di ciò che è caro.
 * **Prima della battaglia:**
-* `[freydis] *Chiude il cerchio luminoso intorno a sé* Nessuno si muoverà da qui! Tutto ciò che difendo resta mio in questo cerchio!`
-* `[brace] Ehi, Freydis, non puoi chiudere tutti in un cerchio di ghiaccio!`
-* `[leif] Lascia andare la presa rigida, Freydis!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[coll] Ciò che è trattenuto al sicuro non conosce tempeste né addii.`
+* `[brace] E ciò che è trattenuto al sicuro non conosce neppure l'avventura!`
+* `[silvana] La vita ha bisogno di muoversi.`
+* `[nerea] Non lasciamoci distrarre.`
 
 
 * **Dopo la battaglia:**
-* `[freydis] ... La luce si dissolve. Dovevo averne così paura?`
-* `[leif] Sei tornata te stessa, Freydis.`
+* `[brace] Ora affrontiamo Freydís!`
+* `[silvana] Avanti.`
+* `[lumen] ...`
+
+
+
+
+* **Livello 1.6: l'ultima rampa verso la scogliera**
+* **Situazione:** Sulla rampa rocciosa verso la scogliera, le guardie alterate dal frammento serrano le file per proteggere il perimetro di Freydís.
+* **Prima della battaglia:**
+* `[leif] Il frammento ha irrigidito il suo bisogno di difendere ogni cosa con la forza.`
+* `[nerea] Muoviamoci con precisione: non offriamo fianchi scoperti.`
+* `[brace] Facciamo breccia e riportiamola alla luce!`
+
+
+* **Dopo la battaglia:**
+* `[silvana] Eccola. Il frammento brilla con forza.`
+* `[brace] Facciamola tornare in sé!`
+* `[nerea] Occhio ai suoi colpi.`
+
+
+
+
+* **Livello 1.7: Freydís Eiríksdóttir, la custode del perimetro ghiacciato**
+* **Situazione:** Prima dello scontro, Freydís conficca la lama nella roccia tracciando un perimetro di luce rigido che trattiene ogni presenza e ogni legame entro una linea fissa per timore della perdita; sconfitta, il frammento si spezza.
+* **Prima della battaglia:**
+* `[freydis] *Traccia un perimetro di luce rigido* Nessuno si muoverà da qui! Tutto ciò che difendo resta mio dentro questa linea!`
+* `[brace] Ehi, Freydís, non puoi chiudere tutti in un recinto di ghiaccio!`
+* `[leif] Lascia andare la presa rigida, Freydís!`
+* `[silvana] Spezziamo quel perimetro!`
+
+
+* **Dopo la battaglia:**
+* `[freydis] *Il perimetro di luce si dissolve* ... Stavo trattenendo tutto per paura che andasse perduto.`
+* `[leif] Hai ritrovato il tuo passo, Freydís.`
 * *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
 * *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
 
@@ -684,7 +710,7 @@ La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare 
 
 **Dilemma (Livello 18.7)**
 
-* **Situazione:** Liberata Freydis, si definisce l'orientamento sulla rotta da seguire verso le terre oltre il mare: spingersi subito verso l'ignoto per cercare risposte aperte oppure consolidare prima le basi lungo la costa per non esporsi a rischi prematuri.
+* **Situazione:** Liberata Freydís, si definisce l'orientamento sulla rotta da seguire verso le terre oltre il mare: spingersi subito verso l'ignoto per cercare risposte aperte oppure consolidare prima le basi lungo la costa per non esporsi a rischi prematuri.
 * **Opzione A — Spingersi subito verso l'ignoto (`rotta_aperta_leif` = sì):**
 * `[silvana] Restare fermi non scioglie il dubbio; bisogna avere il coraggio di guardare oltre.`
 * *Effetti:* `aff(silvana,brace) +1`, `bilancia +1` (verso Libertà); penalità automatica di `-1` tra chi ha sostenuto l'opzione scartata e chi ha sostenuto questa.
@@ -704,39 +730,39 @@ La squadra giunge nell'Età Vichinga, tra fiordi freddi, coste battute dal mare 
 **Varianti per presenza**
 
 * Se è presente **Zhang Qian (Ep. 12)**: `[zhangqian] Ogni nuova terra mette alla prova ciò che credevi già noto.`
-* Se è presente **Orlando (Filler 17)**: `[orlando] Il coraggio si vede quando affronti ciò che non hai ancora visto.`
+* Se è presente **Bradamante (Filler 17)**: `[bradamante] Il coraggio si vede quando affronti ciò che non hai ancora visto.`
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Freydis Eiríksdóttir è una donna fiera e determinata a difendere ciò che le appartiene; il frammento trasforma questa fierezza in controllo possessivo, spingendola a chiudere tutto in un cerchio rigido per timore della perdita.
+* **Ossessione e azione del frammento:** Freydís Eiríksdóttir è una donna fiera e determinata a difendere ciò che le appartiene; il frammento trasforma questa fierezza in controllo possessivo, spingendola a tracciare un perimetro di luce rigido per trattenere ogni presenza per timore della perdita.
 * **Scena di liberazione:**
-* `[freydis] Il bagliore si spegne... sento di nuovo il vento libero sul fiordo.`
+* `[freydis] Il perimetro di luce si spegne... il vento del nord torna a soffiare libero.`
 * `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[freydis] Che il vostro cammino sia limpido e coraggioso.`
-* `[brace] Ottimo! Si riparte!`
+* `[freydis] *Ripone l'arma con un respiro lungo* Non volevo chiudere l'orizzonte. Continuate pure il vostro viaggio.`
+* `[brace] Ottimo colpo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
 * **Come entra in squadra:** Leif Erikson decide di unirsi alla squadra per accompagnare le eroine e spingere lo sguardo oltre le rotte conosciute.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva osservare il mare dai promontori prima che si alzasse la nebbia del mattino, scommettendo con i compagni su quale direzione avrebbe preso la prima raffica. Una volta persi per un soffio e dovetti pagare il giro di focacce calde per tutti.
+* **Ricordo 1 (Leggero):** Da ragazzo osservavo il mare dai promontori prima che si alzasse la nebbia del mattino scommettendo con i compagni su quale direzione avrebbe preso la prima raffica: una volta persi per un soffio e dovetti offrire il giro di focacce calde per tutti.
 * **Ricordo 2 (Medio):** Ho imparato che esplorare non significa cancellare ciò che lasci alle spalle, ma avere il coraggio di scoprire nuove terre senza perdere la bussola interiore.
-* **Ricordo 3 (Intimo):** C'è una quiete particolare in chi guarda l'oceano sapendo che non tutto può essere previsto in anticipo, ma che ogni viaggio lascia un segno vivo.
+* **Ricordo 3 (Intimo):** Quando tracciavo la rotta sulle pelli unte di grasso prima di salpare verso ovest, capii che il mare non ti chiede di cancellare casa, ma di avere il coraggio di tornarvi più consapevole.
 
 **Scena del menu Trama (Punto di vista: Silvana)**
 Ho detto ad alta voce ciò che mi girava dentro da troppo tempo: e se i Custodi fossero davvero chiusi nelle teche? Dirlo ha fatto tremare la mia stessa voce, perché finché resta un sospetto puoi fingere che sia solo un'ombra; quando lo pronunci, diventa una responsabilità. Non ho ancora le prove, e non so cosa troverò quando arriverà il momento di decidere davvero, ma non voglio più restare in silenzio davanti a quel dubbio. Brace mi è stata vicina senza esitare, e questo mi dà un appoggio prezioso. Qualunque sia la verità sui Custodi, voglio affrontarla con gli occhi aperti.
 
 ---
 
-### Filler 18 — Saghe nordiche (Lagertha e Ragnar)
+### Filler 18 — Mitologia norrena
 
 **Sinossi**
-In un mondo ispirato alle saghe nordiche, tra fiordi innevati, sale di legno e rotte verso terre fertili, Ragnar cerca nuove terre e nuove imprese con spirito d'avventura, mentre Lagertha, alterata dal frammento, trasforma il desiderio di custodire la casa, la parola e il legame in un controllo rigido e possessivo. Tutto nasce esclusivamente dalle saghe nordiche, con tono epico e ironico, offrendo respiro dopo l'Epoca 18. L'arco di Aurea prosegue nel ramo scelto, mentre le reclute già unite al gruppo animano il cammino tra le terre del nord. Sconfitta Lagertha, la donna ritrova serenità e Ragnar si unisce alla squadra.
+In un mondo ispirato alla mitologia norrena, tra fiordi ghiacciati, sale di legno e rotte verso terre fertili, Lagertha difende la casa, la parola e il legame con fierezza e misura, mentre Ragnar Lodbrok, alterato dal frammento, trasforma l'impeto verso nuove terre e imprese in una spinta possessiva che vorrebbe trattenere ogni preda e ogni rotta sotto il proprio dominio senza sosta. Tutto nasce esclusivamente dalle saghe nordiche, con tono epico e ironico, offrendo respiro dopo l'Epoca 18. L'arco di Aurea prosegue nel ramo scelto, mentre le reclute già unite al gruppo animano il cammino. Fermato Ragnar, ritrova misura e Lagertha si unisce alla squadra.
 
 **Livelli 1-5**
 
-* **Livello 1.1: fiordi d'inverno e sale di legno**
+* **Livello 1.1: sentieri di brina tra i fiordi**
 * **Situazione:** Lungo un sentiero innevato tra le colline del nord, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
 * *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già fatto una battuta sulla neve fredda.`
@@ -746,76 +772,75 @@ In un mondo ispirato alle saghe nordiche, tra fiordi innevati, sale di legno e r
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
+* `[brace] Primo tratto innevato ripulito!`
 * `[leif] Qui le saghe parlano di rotte aperte e di parole mantenute.`
-* `[lumen] Il frammento agita Lagertha.`
+* `[lumen] Il frammento sta spingendo Ragnar oltre ogni limite.`
 
 
 
 
-* **Livello 1.2: lo sguardo verso nuove terre di Ragnar**
-* **Situazione:** Ragnar affronta nemici legati al frammento lungo un crinale, mostrando impeto e curiosità verso ciò che giace oltre il mare.
+* **Livello 1.2: la fierezza di Lagertha**
+* **Situazione:** Lagertha affronta nemici legati al frammento lungo un crinale, mostrando fermezza e cura per i legami e la parola data.
 * **Prima della battaglia:**
-* `[ragnar] Una nuova terra chiama chi ha il cuore sveglio e non teme la traversata!`
-* `[orlando] Il coraggio si vede quando affronti la rotta senza esitare.`
-* `[brace] Ehi, hai lo stesso spirito di chi non sta fermo un secondo!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Lagertha.`
+* `[lagertha] Una casa e una parola si custodiscono con onore, non chiudendo l'orizzonte a chi cammina con te!`
+* `[bradamante] Il coraggio si vede quando affronti la rotta senza perdere la misura.`
+* `[brace] Ehi, hai lo sguardo di chi non arretra davanti a nessuno!`
+* `[nerea] Il frammento ha reso la spinta di Ragnar impetuosa e possessiva.`
 
 
 * **Dopo la battaglia:**
-* `[ragnar] Lagertha teme di perdere ciò che custodisce e cerca di trattenerlo con forza.`
-* `[silvana] Quando si ha paura di perdere un legame, si chiude ogni spazio.`
-* `[aurea] *Piano* ... Capisco quanto faccia paura sentirsi lontani.`
+* `[lagertha] Ragnar vuole trattenere ogni nuova rotta e ogni conquista come un bottino fisso.`
+* `[silvana] Quando si ha paura di perdere ciò che si conquista, si chiude ogni spazio.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì)* `[aurea] *Piano* ... Capisco quanto faccia paura sentirsi lontani.`
 
 
 
 
-* **Livello 1.3: la parola e il focolare nelle saghe**
+* **Livello 1.3: il focolare e la rotta aperta**
 * **Situazione:** Durante una breve sosta presso una pietra coperta di brina, si riflette sul valore del legame senza costrizione.
 * **Prima della battaglia:**
-* `[ragnar] Un legame vale se resta vivo per scelta, non perché è legato a un palo.`
-* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che serve la sincerità, non la paura.`
+* `[lagertha] Un legame vale se resta vivo per scelta, non perché è trattenuto a forza.`
+* *(Se scelto `aurea_perdonata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che serve la sincerità, non la paura.`
 * *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più esposta* ... Io ho sbagliato per paura, e non voglio più nascondermi.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare il gelo!`
-* `[cid] La lealtà si dimostra nei fatti.`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[brace] Bene: ora non restiamo fermi a guardare il gelo!`
+* `[antarah] La lealtà si dimostra nei fatti.`
+* `[nerea] Continuiamo lungo il crinale.`
 
 
 
 
-* **Livello 1.4: le difese sulla collina del nord**
-* **Situazione:** Lungo la salita verso la collina, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le difese del poggiolo roccioso**
+* **Situazione:** Lungo la salita verso il poggiolo roccioso, le guardie del frammento dispongono scudi rotondi a barriera per bloccare chi cerca di raggiungere Ragnar.
 * **Prima della battaglia:**
-* `[dihya] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[dihya] Una barriera di scudi non regge se si spezza il ritmo del centro.`
+* `[odoacre] Osserviamo i varchi tra gli scudi e avanziamo compatti.`
+* `[brace] Apriamo un varco e saltiamo oltre!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Lagertha è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[ragnar] Siamo pronti.`
+* `[brace] Barriera superata! Ragnar è lì davanti.`
+* `[silvana] Affrontiamolo con misura.`
+* `[lagertha] Sono con voi.`
 
 
 
 
-* **Livello 1.5: Lagertha, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Lagertha traccia un cerchio di luce rigido intorno a sé per trattenere ogni legame e ogni presenza entro un confine immobile per timore della separazione; sconfitta, il frammento si spezza.
+* **Livello 1.5: Ragnar Lodbrok, travolto dalla brama di conquista**
+* **Situazione:** Prima dello scontro, Ragnar scaglia colpi impetuosi e avvolge il proprio scudo in un vortice di luce dorata per trattenere ogni nuova terra, ogni arma e ogni vittoria come possesso assoluto senza mai fermarsi; fermato, il frammento si spezza.
 * **Prima della battaglia:**
-* `[lagertha] *Chiude il cerchio luminoso intorno a sé* Nessuno si allontanerà! Tutto ciò che custodisco resta fermo qui per sempre!`
-* `[brace] Ehi, Lagertha, non puoi legare tutto con un cerchio di luce!`
-* `[ragnar] Lascia andare la presa rigida, Lagertha!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[ragnar] *Scaglia un colpo impetuoso avvolgendo lo scudo di luce dorata* Ogni nuova rotta e ogni vittoria restano mie! Non mi fermerò finché non avrò tutto in pugno!`
+* `[brace] Ehi, Ragnar, non puoi metterci tutti nel sacco delle conquiste!`
+* `[lagertha] Fermati, Ragnar! Non serve afferrare tutto per essere grandi!`
+* `[silvana] Spezziamo quella spinta cieca!`
 
 
 * **Dopo la battaglia:**
-* `[lagertha] ... La luce si dissolve. Dovevo averne così paura?`
-* `[ragnar] Sei tornata te stessa, Lagertha.`
+* `[ragnar] *Abbassa l'ascia e respira affannoso* ... Stavo correndo dietro a un'onda senza mai fermarmi.`
+* `[lagertha] Hai ritrovato la tua misura, Ragnar.`
 * *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
 * *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
 
@@ -825,153 +850,151 @@ In un mondo ispirato alle saghe nordiche, tra fiordi innevati, sale di legno e r
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Lagertha è una donna fiera e devota alla casa, all'onore e ai propri legami; il frammento trasforma questa custodia in controllo possessivo, spingendola a chiudere tutto in un cerchio immobile per timore della separazione.
+* **Ossessione e azione del frammento:** Ragnar Lodbrok è un condottiero animato da spirito d'avventura e conquista; il frammento trasforma questa spinta in brama possessiva, spingendolo a avvolgere lo scudo di luce dorata per trattenere ogni nuova rotta e vittoria senza sosta.
 * **Scena di liberazione:**
-* `[lagertha] Il bagliore si dissolve... sento di nuovo il vento libero sul nord.`
+* `[ragnar] Il vortice dorato si spegne... il vento del nord torna a soffiare libero.`
 * `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[lagertha] Che il vostro cammino sia limpido e coraggioso.`
-* `[brace] Ottimo! Si riparte!`
+* `[ragnar] *Sorride ruvido scuotendo la testa* Avevo l'impulso troppo caldo. Andate pure per la vostra strada.`
+* `[brace] Ottimo lavoro! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Ragnar decide di unirsi alla squadra per accompagnare le eroine e spingere lo sguardo verso nuove rotte e nuove prove.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva correre lungo i prati ghiacciati prima che si levasse il vento, sfidando i compagni a chi reggeva meglio il freddo senza perdere il sorriso, e finendo spesso a ridere nella neve quando qualcuno scivolava. Con Brace ci si intende subito sull'energia senza freni.
+* **Come entra in squadra:** Lagertha decide di unirsi alla squadra per accompagnare le eroine e portare fermezza e lealtà attraverso le epoche.
+* **Ricordo 1 (Leggero):** Da giovane correvo lungo i prati ghiacciati prima che si levasse il vento sfidando i compagni a chi reggeva meglio il freddo senza perdere il sorriso, e finivamo spesso a ridere nella neve quando qualcuno scivolava.
 * **Ricordo 2 (Medio):** Ho imparato che cercare terre nuove non significa dimenticare chi ti ha dato fiducia, ma non restare prigionieri della paura di partire.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi sente il peso delle promesse non dette, ma ho capito che l'affetto vero non ha bisogno di catene.
+* **Ricordo 3 (Intimo):** Quando difendevo la mia casa nel nord con lo scudo in spalla, capii che il coraggio non serve a chiudere il mondo fuori, ma a custodire chi ami con dignità.
 
 **Cosa cambia nelle relazioni**
-L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Ragnar porta impeto e curiosità al gruppo.
+L'arco di Aurea prosegue con sfumature più esposte o più sfumate a seconda del ramo scelto all'Epoca 12, mentre Lagertha porta fermezza e lealtà al gruppo.
 
 **Scena del menu Trama (Punto di vista: Brace)**
 Vedere questi guerrieri del nord che parlano di rotte e di legami mi fa pensare a quanto sia difficile trovare il punto giusto tra il restare uniti e il non soffocarsi. A volte vorrei poter tenere tutto fermo come una fotografia, per non vedere mai nessuno andare via o cambiare idea. Ma se stringo troppo, faccio male proprio a chi voglio proteggere. Qualunque sia la strada che abbiamo preso con Aurea, voglio imparare a tenere la mano aperta, non chiusa a pugno.
 
 ---
 
-### Epoca 19 — Alto Medioevo e Feudalesimo
+### Epoca 19 — Età d'oro islamica
 
 **Sinossi**
-La squadra giunge nell'Alto Medioevo e nel Feudalesimo, tra borghi fortificati, terre coltivate e vincoli di fedeltà e tutela. Matilde di Canossa affronta le tensioni tra alleanze e mediazione con sguardo fermo, mentre un signore feudale dominato dal frammento, Goffredo di Monteforte, trasforma la tutela delle terre e dei vassalli in un controllo rigido e possessivo. L'arco di Aurea prosegue nel ramo scelto, mentre il gruppo riflette sul valore della fedeltà libera rispetto al vincolo imposto. Sconfitto Goffredo, il signore ritrova misura e Matilde di Canossa entra a far parte del gruppo.
+La squadra giunge nell'Età d'oro islamica, tra cortili d'studio, biblioteche e luoghi dedicati alla trasmissione del sapere. Al-Khwarizmi affronta i problemi con metodo chiaro e apertura al ragionamento, mentre Fatima al-Fihri, fondatrice di università alterata dal frammento, trasforma la cura e la custodia del sapere nella voglia di chiuderlo dentro mura immobili perché nulla vada perduto o alterato. L'arco di Aurea prosegue nel ramo scelto, con le condizioni di presenza aggiornate. Sconfitta Fatima, ritrova serenità e Al-Khwarizmi entra a far parte del gruppo.
 
 **Livelli 1-7**
 
-* **Livello 1.1: borghi fortificati e campi coltivati**
-* **Situazione:** Lungo una strada rurale che costeggia un borgo fortificato, guardie alterate dal frammento presiedono i passaggi.
+* **Livello 1.1: cortili di studio e archi d'ombra**
+* **Situazione:** Lungo un chiostro luminoso dedicato allo studio e alla trascrizione, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già fatto una battuta sui campi e sui fossati.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bel borgo. Almeno non c'è una teca sulla piazza.`
-* *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche tra queste mura.`
-* `[brace] Avanti! Vediamo chi c'è oltre questo borgo!`
+* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già fatto una battuta sui calcoli e sui libri.`
+* *(Se scelto `aurea_esca` = sì o `aurea_rientrata` = sì)* `[aurea] *Con un sorriso lieve* ... Bel chiostro. Almeno non ci sono sbarre sulle finestre.`
+* *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche tra questi archi.`
+* `[brace] Avanti! Vediamo chi c'è oltre questo cortile!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[ragnar] Qui i legami tra signori e terre sono stretti come nodi.`
-* `[lumen] Il frammento agita Goffredo.`
+* `[brace] Primo chiostro superato!`
+* `[lagertha] Qui il sapere ha il peso di una casa costruita con pazienza.`
+* `[lumen] Il frammento agita Fatima.`
 
 
 
 
-* **Livello 1.2: la mediazione ferma di Matilde di Canossa**
-* **Situazione:** Matilde di Canossa affronta nemici legati al frammento lungo un cortile, mostrando fermezza e capacità di mediazione tra parti contrapposte.
+* **Livello 1.2: il metodo limpido di Al-Khwarizmi**
+* **Situazione:** Al-Khwarizmi affronta nemici legati al frammento lungo un portico, mostrando chiarezza e rigore nell'affrontare le difficoltà passo dopo passo.
 * **Prima della battaglia:**
-* `[matilde] La mediazione vera non nasce dalla debolezza, ma dalla volontà di evitare una rovina comune.`
-* `[alcuino] Cercare una via d'intesa richiede pazienza e chiarezza d'animo.`
-* `[brace] Ehi, hai lo sguardo di chi non si fa mettere i piedi in testa!`
-* `[nerea] Il frammento sta spingendo Goffredo a trattenere tutto in un vincolo rigido.`
+* `[khwarizmi] Un problema si scioglie ordinando i passaggi con chiarezza, non chiudendo la mente alle nuove domande.`
+* `[dhuoda] La chiarezza aiuta a non smarrirsi quando le cose si intrecciano.`
+* `[brace] Ehi, matematico, hai l'aria di chi non perde mai il filo!`
+* `[nerea] Il frammento sta spingendo Fatima a trattenere il sapere dentro mura fisse.`
 
 
 * **Dopo la battaglia:**
-* `[matilde] Quando si teme di perdere il controllo, si trasforma la tutela in gabbia.`
-* `[silvana] Un patto imposto non dura quanto un patto scelto.`
-* `[aurea] *Piano* ... Capisco cosa significa sentirsi stretti in un accordo.`
+* `[khwarizmi] Quando si teme che lo studio venga disperso, si rischia di murarlo vivo.`
+* `[silvana] Il sapere vive quando circola, non quando resta chiuso.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Piano* ... Capisco cosa significa sentirsi stretti dentro un recinto.`
 
 
 
 
-* **Livello 1.3: fedeltà libera o vincolo rigido**
-* **Situazione:** Durante una breve sosta presso un chiostro, si riflette su come la fedeltà resti viva senza diventare costrizione.
+* **Livello 1.3: mura di studio o finestre aperte**
+* **Situazione:** Durante una breve sosta presso una fontana del cortile, si riflette su come custodire la conoscenza senza farne una gabbia.
 * **Prima della battaglia:**
-* `[matilde] Una fedeltà imposta per paura si spezza appena cala la pressione.`
-* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che la fiducia ha bisogno di spazio per crescere.`
-* *(Se scelto `aurea_perdonata` = sì)* `[aurea] *Più esposta* ... Io voglio restare per scelta, non per paura di una condanna.`
+* `[khwarizmi] Custodire un'opera significa tramandarla viva, non murarla in una stanza buia.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Ed è lì che la fiducia ha bisogno di spazio per crescere.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più esposta* ... Io voglio restare per scelta, non per paura di una condanna.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare le mura!`
-* `[cid] La parola data ha valore solo se è libera.`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[brace] Bene: ora non restiamo fermi a guardare il cortile!`
+* `[antarah] La parola data ha valore solo se è libera.`
+* `[nerea] Proseguiamo verso la sala.`
 
 
 
 
-* **Livello 1.4: le difese del castello**
-* **Situazione:** Lungo la salita verso il castello, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le gallerie dei manoscritti**
+* **Situazione:** Lungo le gallerie dei manoscritti, le guardie del frammento sbarrano i leggii per impedire che i fogli vengano consultati o portati all'aperto.
 * **Prima della battaglia:**
-* `[leif] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[ipazia] Un libro che non incontra altri sguardi diventa lettera morta.`
+* `[leif] Le rotte della conoscenza si aprono quando i viaggiatori possono scambiarsi ciò che imparano.`
+* `[brace] Apriamo quei leggii e facciamo girare l'aria!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Goffredo è lì davanti.`
-* `[silvana] Affrontiamolo con misura.`
-* `[matilde] Siamo pronti.`
+* `[brace] Gallerie superate! Fatima è poco più avanti.`
+* `[silvana] Parliamole con calma.`
+* `[khwarizmi] Siamo pronti.`
 
 
 
 
-* **Livello 1.5: l'eco di una voce lontana**
-* **Situazione:** Tra le arcate risuona un'eco della voce del Collezionista che elogia la fedeltà assoluta e immutabile.
+* **Livello 1.5: l'eco tra le arcate d'arenaria**
+* **Situazione:** Tra le arcate d'arenaria risuona un'eco della voce del Collezionista che elogia la conservazione immobile di ciò che è prezioso.
 * **Prima della battaglia:**
-* `[coll] Ciò che è vincolato per sempre non può cambiare né tradire.`
-* `[brace] E ciò che è vincolato per sempre non respira neppure!`
-* `[silvana] La fedeltà ha bisogno di libertà per essere vera.`
-* `[nerea] Non facciamoci distrarre.`
+* `[coll] Ciò che è murato al riparo non può andare perduto né mutare.`
+* `[brace] E ciò che è murato al riparo non fa crescere nessuno!`
+* `[silvana] La conoscenza ha bisogno di libertà per essere viva.`
+* `[nerea] Non lasciamoci distrarre.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ora liberiamo Goffredo!`
-* `[silvana] Andiamo.`
+* `[brace] Ora andiamo a liberare Fatima!`
+* `[silvana] Avanti.`
 * `[lumen] ...`
 
 
 
 
-* **Livello 1.6: l'ultima soglia verso la sala**
-* **Situazione:** Guardie tempestate dal frammento serrano le file davanti alla sala dove Goffredo è dominato dal frammento.
+* **Livello 1.6: l'ultima soglia verso il cortile d'onore**
+* **Situazione:** Davanti al cortile d'onore, sentinelle tempestate dal frammento serrano le file per proteggere il perimetro dove Fatima trattiene i volumi.
 * **Prima della battaglia:**
-* `[matilde] Il frammento ha irrigidito il suo desiderio di trattenere terre e vassalli.`
-* `[brace] Facciamo breccia e riportiamolo alla luce!`
-* `[nerea] Muoviamoci con precisione.`
-* `[silvana] Siamo pronte.`
+* `[khwarizmi] Il frammento ha irrigidito il suo desiderio di proteggere la fondazione.`
+* `[nerea] Muoviamoci con precisione: non lasciamo varchi aperti.`
+* `[brace] Facciamo breccia e riportiamola alla luce!`
 
 
 * **Dopo la battaglia:**
-* `[silvana] Eccolo. Il frammento brilla con forza.`
-* `[brace] Facciamolo tornare sé stesso!`
+* `[silvana] Eccola. Il frammento brilla con forza.`
+* `[brace] Facciamola tornare in sé!`
 * `[nerea] Occhio ai suoi colpi.`
 
 
 
 
-* **Livello 1.7: Goffredo di Monteforte, il signore del vincolo rigido**
-* **Situazione:** Prima dello scontro, Goffredo traccia un cerchio di luce rigido intorno a sé per trattenere ogni feudo e ogni presenza in un vincolo immobile per timore della perdita; sconfitto, il frammento si spezza.
+* **Livello 1.7: Fatima al-Fihri, la custode delle mura del sapere**
+* **Situazione:** Prima dello scontro, Fatima fa salire barriere di luce e pietra intorno al cortile sigillando ogni libro e ogni passo dentro mura immobili perché nulla esca né si disperda; sconfitta, il frammento si spezza.
 * **Prima della battaglia:**
-* `[goffredo] *Chiude il cerchio di luce rigido* Nessun vincolo si scioglierà! Tutto resta legato al mio dominio per sempre!`
-* `[silvana] Un vincolo che toglie il respiro non è tutela, Goffredo!`
-* `[brace] Ehi, signore del castello, lascia che ognuno scelga il proprio passo!`
-* `[matilde] Torna a guardare ciò che unisce davvero le persone!`
+* `[fatima] *Fa salire barriere di luce e pietra* Nessun foglio e nessuno studio uscirà da queste mura! Tutto resta custodito qui per sempre!`
+* `[silvana] Un sapere che toglie il respiro non è custodia, Fatima!`
+* `[brace] Ehi, fondatrice, lascia che esca anche chi vuole imparare nel mondo!`
+* `[khwarizmi] Torna a guardare chi cerca la luce senza chiuderlo dentro!`
 
 
 * **Dopo la battaglia:**
-* `[goffredo] ... La luce si dissolve. Avevo così paura di perdere tutto?`
-* `[matilde] Sei tornato te stesso, Goffredo.`
-* *(Se scelto `aurea_cacciata` = sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
+* `[fatima] *Le barriere di luce si dissolvono* ... Avevo così paura che il mio lavoro andasse disperso.`
+* `[khwarizmi] Hai ritrovato la tua misura, Fatima.`
+* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
+* *(Se scelto `aurea_esca` = sì o `aurea_rientrata` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui le porte si aprono.`
 
 
 
@@ -979,55 +1002,55 @@ La squadra giunge nell'Alto Medioevo e nel Feudalesimo, tra borghi fortificati, 
 
 **Dilemma (Livello 19.7)**
 
-* **Situazione:** Liberato Goffredo, si definisce l'assetto verso le terre e i borghi: sciogliere i vincoli più rigidi perché ciascuno possa operare liberamente oppure mantenere i patti stretti per garantire continuità e protezione immediata.
-* **Opzione A — Sciogliere i vincoli più rigidi (`vincoli_sciolti` = sì):**
-* `[silvana] Lasciare libertà di scelta fa nascere lealtà autentiche, non sudditanza.`
+* **Situazione:** Liberata Fatima, si definisce l'assetto verso gli studi e la circolazione del sapere: aprire le porte perché studiosi e viaggiatori possano consultare e diffondere liberamente le opere oppure trattenere le raccolte sotto un controllo più stretto per evitarne la dispersione.
+* **Opzione A — Aprire le porte alla circolazione libera del sapere (`vincoli_sciolti` = sì):**
+* `[silvana] Lasciare che il sapere viaggi fa nascere scoperte nuove, non recinti chiusi.`
 * *Effetti:* `aff(silvana,aurea) +1`, `bilancia +1` (verso Libertà); penalità automatica di `-1` tra chi ha sostenuto l'opzione scartata e chi ha sostenuto questa.
 
 
-* **Opzione B — Mantenere i patti stretti per continuità (`vincoli_sciolti` = no):**
-* `[nerea] Un patto saldo protegge chi ha bisogno di stabilità in tempi incerti.`
+* **Opzione B — Mantenere un controllo stretto sulle raccolte (`vincoli_sciolti` = no):**
+* `[nerea] Un controllo saldo protegge ciò che è fragile quando i tempi sono incerti.`
 * *Effetti:* `aff(nerea,brace) +1`, `bilancia -1` (verso Custodia); penalità automatica di `-1` tra chi ha sostenuto l'opzione scartata e chi ha sostenuto questa.
 
 
 * **Varianti di dialogo successive:**
-* *(Se scelto `vincoli_sciolti` = sì)* `[silvana] La libertà fa paura, ma rende il legame vero.`
-* *(Se scelto `vincoli_sciolti` = no)* `[nerea] Speriamo che la stabilità non diventi una gabbia.`
+* *(Se scelto `vincoli_sciolti` = sì)* `[silvana] La libertà fa paura, ma fa crescere ciò che è vivo.`
+* *(Se scelto `vincoli_sciolti` = no)* `[nerea] Speriamo che la custodia non soffochi chi cerca di capire.`
 
 
 
 **Varianti per presenza**
 
 * Se è presente **Ottaviano Augusto (Ep. 11)**: `[augusto] Tenere insieme parti diverse richiede misura e sguardo lungo.`
-* Se è presente **Ragnar (Filler 18)**: `[ragnar] Anche i legami più forti hanno bisogno di vento aperto.`
+* Se è presente **Lagertha (Filler 18)**: `[lagertha] Anche ciò che custodiamo con amore ha bisogno di vento aperto.`
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Goffredo di Monteforte è un signore legato alla difesa delle proprie terre e dei propri accordi; il frammento trasforma questa tutela in controllo rigido e possessivo, spingendolo a chiudere tutto in un cerchio immobile per timore della perdita.
+* **Ossessione e azione del frammento:** Fatima al-Fihri è una fondatrice devota allo studio e alla tutela della propria istituzione; il frammento trasforma questa cura in controllo possessivo, spingendola a far salire barriere di luce e pietra per murare il sapere dentro un recinto immobile.
 * **Scena di liberazione:**
-* `[goffredo] Il bagliore si spegne... sento di nuovo l'aria libera.`
-* `[silvana] La tutela vera lascia spazio alla vita e alla libertà.`
-* `[goffredo] Che il vostro cammino sia degno e libero.`
-* `[brace] Ottimo! Si riparte!`
+* `[fatima] Le barriere di luce si spengono... l'aria fresca torna a entrare nel cortile.`
+* `[silvana] La custodia vera lascia spazio alla vita e alla libertà.`
+* `[fatima] *Posa le mani sul parapetto con un sospiro* Ho temuto troppo di perdere ciò che avevo costruito. Le porte restino aperte a chi ha sete di capire.`
+* `[brace] Ottimo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Matilde di Canossa decide di unirsi alla squadra per accompagnare le eroine e mettere la propria fermezza e capacità di mediazione al servizio del viaggio.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva passeggiare lungo i camminamenti all'alba mentre la nebbia saliva dalle valli, osservando i movimenti dei messi e dei contadini prima che iniziasse il giorno. Una volta mi impigliai il mantello su una staccionata proprio mentre stavo per dare un ordine solenne, e dovetti trattenermi dal ridere insieme alle damigelle.
-* **Ricordo 2 (Medio):** Ho imparato che mediare non significa rinunciare ai propri principi, ma trovare un terreno comune che eviti distruzioni inutili.
-* **Ricordo 3 (Intimo):** C'è una responsabilità silenziosa in chi tiene insieme posizioni distanti, ma ho capito che la fermezza più vera è quella che non chiude il cuore.
+* **Come entra in squadra:** Al-Khwarizmi decide di unirsi alla squadra per accompagnare le eroine e portare chiarezza e metodo attraverso le epoche.
+* **Ricordo 1 (Leggero):** Da giovane tracciavo numeri e schemi nella sabbia del cortile mentre i compagni mi prendevano in giro per la mia pignoleria, finché una folata di vento non cancellò metà dei segni proprio mentre stavo per dimostrare un passaggio e dovemmo rifarli ridendo.
+* **Ricordo 2 (Medio):** Ho imparato che mediare e ordinare non significa chiudere la mente, ma trovare un terreno chiaro che eviti confusioni inutili.
+* **Ricordo 3 (Intimo):** Quando sistemavo le tavole di calcolo prima che facesse giorno, sentivo che ogni regola aveva senso solo se aiutava le persone a orientarsi senza avere paura dell'ignoto.
 
 **Scena del menu Trama (Punto di vista: Silvana)**
-Matilde ha parlato di mediazione senza debolezza, e mentre l'ascoltavo ho pensato a quanto sia delicato tenere insieme un gruppo quando le ferite sono aperte. Non voglio forzare nessuno a fingere che non sia successo nulla, né voglio chiudere le porte a chi cerca di rimettersi in piedi. Il mio pensiero sui Custodi nelle teche resta lì, come un'onda che sale piano, ma per ora il mio compito è restare presente con chi cammina con me.
+Fatima ha parlato della paura di perdere ciò che ha fondato, e mentre l'ascoltavo ho pensato a quanto sia delicato tenere insieme un gruppo quando le ferite sono aperte. Non voglio forzare nessuno a fingere che non sia successo nulla, né voglio chiudere le porte a chi cerca di rimettersi in piedi. Il mio pensiero sui Custodi nelle teche resta lì, come un'onda che sale piano, ma per ora il mio compito è restare presente con chi cammina con me.
 
 ---
 
-### Epoca 20 — Dinastia Song (Rientro di Aurea / Culmine d'epoca)
+### Epoca 20 — Dinastia Song
 
 **Sinossi**
-La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglioni d'arte e mercati vibranti di ingegno e poesia. Shen Kuo osserva i fenomeni naturali con curiosità rigorosa, mentre Li Qingzhao, alterata dal frammento, trasforma il dolore per ciò che è perduto o lontano in un desiderio possessivo che vorrebbe trattenere ogni ricordo in una stasi immobile. Budai vive qui una scena più intima essendo vicino alla propria terra d'origine, offrendo una nota lieve e profonda. Se all'Epoca 12 era stata scelta `aurea_cacciata` = sì, Aurea ricompare all'inizio dell'epoca chiedendo di tornare: il dilemma del rientro (`aurea_rientrata`) si colloca prima del dilemma della storia della Dinastia Song (`cultura_aperta_song`), così entrambe le scelte sono chiare e distinte. Sconfitta Li Qingzhao, la poetessa ritrova serenità e Shen Kuo entra a far parte del gruppo.
+La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglioni d'arte e mercati vibranti di ingegno e poesia. Li Qingzhao osserva il mutare degli affetti e del tempo con sensibilità poetica, mentre Bi Sheng, alterato dal frammento, trasforma l'invenzione dei caratteri mobili in un'ossessione possessiva che vorrebbe fissare ogni parola e ogni istante in matrici immobili per sempre. Budai vive qui una scena più intima essendo vicino alla propria terra d'origine. Se all'Epoca 12 era stata scelta `aurea_cacciata` = sì, Aurea ricompare all'inizio dell'epoca chiedendo di tornare: il dilemma del rientro (`aurea_rientrata`) si colloca prima del dilemma della storia della Dinastia Song (`cultura_aperta_song`). Sconfitto Bi Sheng, ritrova misura e Li Qingzhao entra a far parte del gruppo.
 
 **Livelli 1-7**
 
@@ -1043,26 +1066,26 @@ La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglio
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[matilde] Qui l'arte e la riflessione si intrecciano con la vita quotidiana.`
+* `[brace] Primo ponte superato!`
+* `[lagertha] Qui l'arte e la riflessione si intrecciano con la vita quotidiana.`
 * `[budai] *Si siede su un muretto* ... A volte tornare vicino a casa ti fa capire cosa hai davvero nel sacco.`
 
 
 
 
-* **Livello 1.2: lo sguardo curioso di Shen Kuo**
-* **Situazione:** Shen Kuo affronta nemici legati al frammento lungo un ponte, osservando il mutamento della natura e delle acque con mente attenta.
+* **Livello 1.2: la sensibilità di Li Qingzhao**
+* **Situazione:** Li Qingzhao affronta nemici legati al frammento lungo un ponte, cogliendo il valore del mutamento senza volerlo imprigionare.
 * **Prima della battaglia:**
-* `[shenkuo] Nulla in natura resta identico per sempre; chi osserva con attenzione impara dal mutamento.`
-* `[ipazia] L'osservazione aperta aiuta a non farsi ingannare dalle apparenze.`
-* `[brace] Ehi, studioso, hai gli occhi di chi non si lascia sfuggire nulla!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Li Qingzhao.`
+* `[liqingzhao] Nulla in natura resta identico per sempre; chi ascolta il mutamento impara a custodire ciò che ama senza fermarlo.`
+* `[khwarizmi] L'osservazione aperta aiuta a non farsi ingannare dalle apparenze.`
+* `[brace] Ehi, poetessa, hai gli occhi di chi non si lascia sfuggire nessuna sfumatura!`
+* `[nerea] Il frammento sta spingendo Bi Sheng a fissare ogni parola nei caratteri mobili per sempre.`
 
 
 * **Dopo la battaglia:**
-* `[shenkuo] Quando si teme che il tempo porti via ciò che amiamo, si cerca di bloccarlo.`
+* `[liqingzhao] Quando si teme che il tempo porti via ciò che amiamo, si cerca di bloccarlo in una matrice.`
 * `[silvana] Ma ciò che è bloccato non respira più.`
-* `[ragnar] Andiamo avanti con attenzione.`
+* `[leif] Andiamo avanti con attenzione.`
 
 
 
@@ -1079,74 +1102,72 @@ La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglio
 * **Dopo la battaglia:**
 * `[budai] *Tira fuori una piccola mela* ... Chi condivide non perde mai la metà.`
 * `[nerea] ... Ha una sua saggezza quieta.`
-* `[brace] Avanti verso il prossimo tratto.`
+* `[brace] Proseguiamo lungo il sentiero.`
 
 
 
 
-* **Livello 1.4: le difese del giardino dei versi**
-* **Situazione:** Lungo la salita verso il giardino, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le officine d'argilla e i caratteri mobili**
+* **Situazione:** Tra le officine lungo il canale, guardie alterate dal frammento allineano file di caratteri mobili per impedire che una frase venga riscritta o cambiata.
 * **Prima della battaglia:**
-* `[leif] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[dhuoda] Una parola ha bisogno di poter cambiare tono quando cambia il cuore di chi la pronuncia.`
+* `[bradamante] Se blocchi ogni lettera su una tavola, la storia perde il suo respiro.`
+* `[brace] Facciamo spazio tra quei banchi di stampa!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Li Qingzhao è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[shenkuo] Siamo pronti.`
+* `[brace] Officine superate! Il padiglione è lì davanti.`
+* `[nerea] Restiamo attente ai colpi improvvisi.`
+* `[liqingzhao] Sono pronta.`
 
 
 
 
-* **Livello 1.5: l'eco di una voce lontana**
-* **Situazione:** Tra le arcate risuona un'eco della voce del Collezionista che parla della conservazione immobile di un ricordo caro.
+* **Livello 1.5: l'eco tra i canneti del fiume**
+* **Situazione:** Tra i canneti del fiume risuona un'eco della voce del Collezionista che parla della conservazione immobile di un ricordo caro.
 * **Prima della battaglia:**
-* `[coll] Un ricordo trattenuto per sempre non può svanire né tradire.`
-* `[brace] E un ricordo trattenuto per sempre diventa solo un'ombra ferma!`
+* `[coll] Un ricordo fissato per sempre non può svanire né tradire.`
+* `[brace] E un ricordo fissato per sempre diventa solo una riga di piombo!`
 * `[silvana] La memoria vive quando cambia, non quando viene bloccata.`
-* `[nerea] Non facciamoci distrarre.`
+* `[nerea] Non lasciamoci distrarre.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ora liberiamo Li Qingzhao!`
-* `[silvana] Andiamo.`
+* `[brace] Ora andiamo a parlare con Bi Sheng!`
+* `[silvana] Avanti.`
 * `[lumen] ...`
 
 
 
 
 * **Livello 1.6: l'ultima soglia verso il padiglione**
-* **Situazione:** Guardie tempestate dal frammento serrano le file davanti al padiglione dove Li Qingzhao è dominata dal frammento.
+* **Situazione:** Davanti al padiglione, sentinelle tempestate dal frammento serrano le file per proteggere la tavola dove Bi Sheng sta imprimendo le forme.
 * **Prima della battaglia:**
-* `[shenkuo] Il frammento ha irrigidito il suo desiderio di trattenere ogni istante.`
-* `[brace] Facciamo breccia e riportiamola alla luce!`
-* `[nerea] Muoviamoci con precisione.`
-* `[silvana] Siamo pronte.`
+* `[liqingzhao] Il frammento ha irrigidito il suo desiderio di trattenere ogni istante sulla pagina.`
+* `[nerea] Muoviamoci con precisione: non offriamo fianchi scoperti.`
+* `[brace] Facciamo breccia e riportiamolo alla luce!`
 
 
 * **Dopo la battaglia:**
-* `[silvana] Eccola. Il frammento brilla con forza.`
-* `[brace] Facciamola tornare sé stessa!`
+* `[silvana] Eccolo. Il frammento brilla con forza.`
+* `[brace] Facciamolo tornare in sé!`
 * `[nerea] Occhio ai suoi colpi.`
 
 
 
 
-* **Livello 1.7: Li Qingzhao, la poetessa della stasi immobile**
-* **Situazione:** Prima dello scontro, Li Qingzhao traccia un cerchio di luce rigido intorno a sé per trattenere ogni verso e ogni legame in una stasi immobile per timore della perdita; sconfitta, il frammento si spezza.
+* **Livello 1.7: Bi Sheng, l'artigiano dei caratteri immobili**
+* **Situazione:** Prima dello scontro, Bi Sheng allinea e sigilla i caratteri mobili in una griglia di luce rigida che fissa ogni parola, ogni passo e ogni legame in una composizione immutabile; sconfitto, il frammento si spezza.
 * **Prima della battaglia:**
-* `[liqingzhao] *Chiude il cerchio di luce rigido* Nessun istante sfuggirà più! Tutto resta fermo qui per sempre!`
-* `[silvana] Una poesia che blocca il respiro non trattiene ciò che ami, Li Qingzhao!`
-* `[brace] Ehi, poetessa, lascia che il vento muova anche i fogli!`
-* `[shenkuo] Torna a guardare ciò che cambia senza temere il tempo!`
+* `[bisheng] *Sigilla i caratteri in una griglia di luce rigida* Nessuna riga verrà più cambiata! Ogni parola resta impressa qui per sempre, immobile!`
+* `[silvana] Una pagina che blocca il respiro non trattiene ciò che ami, Bi Sheng!`
+* `[brace] Ehi, artigiano, lascia che si compongano anche frasi nuove!`
+* `[liqingzhao] Torna a guardare ciò che cambia senza temere il tempo!`
 
 
 * **Dopo la battaglia:**
-* `[liqingzhao] ... La luce si dissolve. Avevo così paura di perdere tutto?`
-* `[shenkuo] Sei tornata te stessa, Li Qingzhao.`
+* `[bisheng] *La griglia di luce si dissolve* ... Stavo fissando ogni lettera come se il tempo potesse fermarsi.`
+* `[liqingzhao] Hai ritrovato la tua misura, Bi Sheng.`
 * *(Se scelto `aurea_rientrata` = sì)* `[aurea] *Più franca* ... È bello poter restare di nuovo qui.`
 * *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[silvana] *Piano* ... Ha scelto di restare fuori.`
 
@@ -1175,7 +1196,7 @@ La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglio
 
 **Dilemma B (Livello 20.7 — Dilemma della storia: Dinastia Song)**
 
-* **Situazione:** Liberata Li Qingzhao, si definisce l'orientamento verso la vita culturale e gli scambi della Dinastia Song: favorire la circolazione aperta di idee, scritti e incontri oppure trattenere le opere e i saperi sotto un controllo più stretto per evitarne la dispersione.
+* **Situazione:** Liberato Bi Sheng, si definisce l'orientamento verso la vita culturale e gli scambi della Dinastia Song: favorire la circolazione aperta di idee, scritti e incontri oppure trattenere le opere e i saperi sotto un controllo più stretto per evitarne la dispersione.
 * **Opzione A — Favorire la circolazione aperta di idee e incontri (`cultura_aperta_song` = sì):**
 * `[silvana] Ciò che circola liberamente cresce e si rinnova; chiuderlo lo rende immobile.`
 * *Effetti:* `aff(silvana,brace) +1`, `bilancia +1` (verso Libertà); penalità automatica di `-1` tra chi ha sostenuto l'opzione scartata e chi ha sostenuto questa.
@@ -1194,121 +1215,120 @@ La squadra giunge nella Cina della Dinastia Song, tra colline nebbiose, padiglio
 
 **Varianti per presenza**
 
-* Se è presente **Matilde di Canossa (Ep. 19)**: `[matilde] Anche nella cultura serve equilibrio tra apertura e misura.`
-* Se è presente **Ragnar (Filler 18)**: `[ragnar] Le parole più vive sono quelle che viaggiano lontano.`
+* Se è presente **Al-Khwarizmi (Ep. 19)**: `[khwarizmi] Anche nella cultura serve equilibrio tra apertura e metodo.`
+* Se è presente **Lagertha (Filler 18)**: `[lagertha] Le parole più vive sono quelle che viaggiano lontano.`
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Li Qingzhao è una poetessa sensibile al mutamento e ai legami; il frammento trasforma il desiderio di custodire il ricordo e l'affetto in controllo possessivo, spingendola a chiudere tutto in una stasi immobile per timore della perdita.
+* **Ossessione e azione del frammento:** Bi Sheng è un artigiano legato ai caratteri mobili e alla stampa; il frammento trasforma questa invenzione in controllo possessivo, spingendolo a sigillare ogni carattere in una griglia di luce rigida per fissare ogni parola in una composizione immutabile.
 * **Scena di liberazione:**
-* `[liqingzhao] Il bagliore si dissolve... sento di nuovo il vento libero sulle colline.`
+* `[bisheng] La griglia di luce si dissolve... i caratteri tornano mobili sul banco.`
 * `[silvana] La memoria vive nel mutamento, non nella stasi.`
-* `[liqingzhao] Che il vostro cammino sia limpido e libero.`
-* `[brace] Ottimo! Si riparte!`
+* `[bisheng] *Raccoglie un carattere d'argilla sorridendo appena* I caratteri erano fatti per essere spostati, non murati. Continuate pure.`
+* `[brace] Ottimo colpo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Shen Kuo decide di unirsi alla squadra per accompagnare le eroine e osservare come i legami umani mutino e resistano attraverso le epoche.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva osservare il movimento delle nuvole e dei corsi d'acqua annotando piccole variazioni su un taccuino mentre i compagni mi prendevano in giro per la mia pignoleria, finché una folata di vento non fece volare metà dei fogli proprio nel bel mezzo di una gara di corsa e dovemmo inseguirli ridendo.
+* **Come entra in squadra:** Li Qingzhao decide di unirsi alla squadra per accompagnare le eroine e osservare come i legami umani mutino e resistano attraverso le epoche.
+* **Ricordo 1 (Leggero):** Da ragazza annotavo i riflessi dell'acqua e delle nuvole su un taccuino mentre i compagni mi prendevano in giro per la mia pignoleria, finché una folata di vento non fece volare metà dei fogli proprio nel bel mezzo di una gara di corsa e dovemmo inseguirli ridendo.
 * **Ricordo 2 (Medio):** Ho imparato che il mutamento non è una minaccia per la comprensione, ma la prova che ciò che osserviamo è vivo.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi guarda il tempo scorrere sapendo che ogni stagione lascia un segno, ma ho capito che l'affetto vero non ha bisogno di essere trattenuto a forza.
+* **Ricordo 3 (Intimo):** Quando componevo versi guardando le barche tornare al porto con le lanterne accese, capii che ciò che è vero non ha bisogno di essere trattenuto con la forza per restare nel cuore.
 
 **Scena del menu Trama (Punto di vista: Budai)**
 Qui vicino a casa il respiro ha un suono diverso, più morbido, come quando torni in un cortile che conosci anche ad occhi chiusi. Ho visto queste viaggiatrici discutere, cadere, rialzarsi, stringere il pugno per paura e poi provare ad aprirlo di nuovo. Silvana porta con sé quel pensiero sui Custodi che le fa battere il cuore più forte, Nerea cerca di reggere tutto e ogni tanto si ferma a riprendere fiato, Brace ha la spada pronta ma il cuore che impara a fidarsi, e Aurea — con il suo passo incerto o ritrovato — sta provando a non scappare più. Io continuo a ridere e a portare il mio sacco, perché a volte un sorriso è l'unica chiave che apre una porta senza romperla.
 
 ---
 
-### Filler 19 — Murim e arti marziali
+### Filler 19 — Mille e una notte
 
 **Sinossi**
-In un mondo di murim e arti marziali, tra vette scoscese, scuole rivali e sentieri d'allenamento, Jang Bo-go difende le rotte marittime e il commercio leale con senso di giustizia, mentre una maestra di setta alterata dal frammento, Su-yeon, trasforma il desiderio di custodire la tecnica e il legame della scuola in un controllo rigido e possessivo. Il tono è dinamico, marziale e lievemente ironico, offrendo respiro dopo l'Epoca 20. Le reclute già unite al gruppo animano il cammino tra le vette, mentre Aurea — se presente — mostra un passo più franco o più misurato a seconda del ramo. Sconfitta Su-yeon, la maestra ritrova serenità e Jang Bo-go si unisce alla squadra.
+In un mondo ispirato alle Mille e una notte, tra cupole trapunte di stelle, bazar notturni e rotte marittime, Sherazade intesse racconti che mantengono aperto il respiro e l'ascolto, mentre Sindbad, alterato dal frammento, trasforma il richiamo del mare e del viaggio in un'ansia possessiva che non gli permette di fermarsi, volendo trattenere ogni rotta e ogni tesoro senza mai deporre l'ancora. Il tono è fiabesco, vivace e lievemente ironico, offrendo respiro dopo l'Epoca 20. Le reclute già unite al gruppo animano il cammino, mentre l'arco di Aurea prosegue nel ramo scelto. Fermato Sindbad, ritrova misura e Sherazade si unisce alla squadra.
 
 **Livelli 1-5**
 
-* **Livello 1.1: sentieri di pietra e nebbia del murim**
-* **Situazione:** Lungo un sentiero roccioso tra le vette del murim, guardie alterate dal frammento presiedono i passaggi.
+* **Livello 1.1: bazar notturni e lanterne sospese**
+* **Situazione:** Lungo un vicolo illuminato da lanterne tra banchi d'spezie e stoffe, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[brace] *Piano* ... Senza Aurea qualcuno avrebbe già fatto una battuta sui salti tra le rocce.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bella salita. Almeno non devo correre da sola.`
-* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche sulle cime.`
-* `[shenkuo] Qui la disciplina del corpo e della mente viene messa alla prova ad ogni passo.`
+* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[brace] *Piano* ... Senza Aurea qualcuno avrebbe già contrattato sul prezzo di ogni lanterna.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bel bazar. Almeno non mi hanno messa in vendita.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche tra queste lanterne.`
+* `[liqingzhao] Qui ogni racconto sembra aprirsi come una porta su una stanza nuova.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[matilde] Qui il rispetto per l'avversario ha un peso particolare.`
-* `[lumen] Il frammento agita Su-yeon.`
+* `[brace] Vicolo delle lanterne ripulito!`
+* `[khwarizmi] Qui i viaggi e le storie si intrecciano ad ogni passo.`
+* `[lumen] Il frammento non dà tregua a Sindbad.`
 
 
 
 
-* **Livello 1.2: la lealtà marittima di Jang Bo-go**
-* **Situazione:** Jang Bo-go affronta nemici legati al frammento lungo un crinale, mostrando fermezza e senso di giustizia lungo le rotte.
+* **Livello 1.2: il filo vivo di Sherazade**
+* **Situazione:** Sherazade affronta nemici legati al frammento lungo un cortile, mostrando come la parola e il racconto tengano viva la speranza senza chiudere nessuno in una gabbia.
 * **Prima della battaglia:**
-* `[jangbogo] Difendere le rotte significa proteggere chi lavora con onestà, non chiudere il mare ai rivali.`
-* `[leif] La giustizia sul mare richiede misura e coraggio.`
-* `[brace] Ehi, hai lo sguardo di chi non ha paura di affrontare una tempesta!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Su-yeon.`
+* `[sherazade] Una storia vera non chiude l'ascoltatore in un recinto: gli ridà fiato perché possa scegliere il domani.`
+* `[leif] Chi sa narrare una rotta aiuta gli altri a guardare oltre la paura.`
+* `[brace] Ehi, narratrice, hai la voce che tiene tutti svegli fino all'alba!`
+* `[nerea] Il frammento ha reso l'ansia di partire di Sindbad compulsiva e possessiva.`
 
 
 * **Dopo la battaglia:**
-* `[jangbogo] Su-yeon teme che la scuola perda il proprio primato e cerca di trattenere tutto con forza.`
-* `[silvana] Quando si ha paura di perdere ciò che si custodisce, si chiude ogni spazio.`
-* `[aurea] *Piano* ... Capisco quanto faccia paura perdere il proprio posto.`
+* `[sherazade] Sindbad non riesce a fermarsi perché teme di perdere ciò che ha trovato e ciò che non ha ancora preso.`
+* `[silvana] Quando si ha paura di perdere, si trasforma il viaggio in fuga senza riposo.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Piano* ... Capisco quanto faccia fatica non fermarsi mai.`
 
 
 
 
-* **Livello 1.3: il respiro tra due colpi**
-* **Situazione:** Durante una breve sosta presso una sporgenza, si riflette su come la tecnica diventi rigida se nasce solo dalla paura di perdere.
+* **Livello 1.3: il porto che sa aspettare**
+* **Situazione:** Durante una breve sosta presso una fontana del cortile, si riflette su come custodire un legame senza doverlo inseguire all'infinito.
 * **Prima della battaglia:**
-* `[jangbogo] Un colpo trattenuto dalla paura di perdere perde fluidità e respiro.`
-* `[silvana] *Guarda Aurea con dolcezza* ... Anche i legami hanno bisogno di respiro per restare vivi.`
-* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più esposta* ... Io voglio restare con il cuore aperto, non con la guardia alzata per paura.`
+* `[sherazade] Non serve correre dietro a ogni orizzonte per non perdere ciò che conta.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... Anche i legami hanno bisogno di respiro per restare vivi.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più esposta* ... Io voglio restare con il cuore aperto, non con la paura di sbagliare ancora.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare le nuvole!`
-* `[ragnar] L'energia torna quando si muove il passo.`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[brace] Bene: ora non restiamo fermi a guardare il cielo stellato!`
+* `[lagertha] L'energia torna quando si muove il passo.`
+* `[nerea] Proseguiamo verso la darsena.`
 
 
 
 
-* **Livello 1.4: le difese del passo marziale**
-* **Situazione:** Lungo la salita verso il padiglione, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le mura della darsena**
+* **Situazione:** Lungo la mura della darsena, le guardie alterate dal frammento ammassano casse e vele per tenere pronta una partenza continua.
 * **Prima della battaglia:**
-* `[cid] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[antarah] Chi ammassa tutto senza mai fermarsi non gode né del porto né del viaggio.`
+* `[odoacre] Teniamo d'occhio le passerelle sul mare e avanziamo compatti.`
+* `[brace] Facciamoci largo tra quelle casse e arriviamo al molo!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Su-yeon è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[jangbogo] Siamo pronti.`
+* `[brace] Darsena superata! Sindbad è poco più avanti.`
+* `[silvana] Parliamogli con calma.`
+* `[sherazade] Sono pronta.`
 
 
 
 
-* **Livello 1.5: Su-yeon, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Su-yeon traccia un cerchio di luce rigido intorno a sé per trattenere ogni tecnica e ogni discepolo entro un confine immobile per timore della perdita; sconfitta, il frammento si spezza.
+* **Livello 1.5: Sindbad, il navigatore che non depone l'ancora**
+* **Situazione:** Prima dello scontro, Sindbad agita una scimitarra avvolta da scie di luce marina e getta reti luminose per trattenere ogni tesoro e ogni rotta senza mai fermarsi né lasciar andare; fermato, il frammento si spezza.
 * **Prima della battaglia:**
-* `[suyeon] *Chiude il cerchio luminoso intorno a sé* Nessun discepolo andrà oltre! Tutto resta legato alla mia scuola per sempre!`
-* `[brace] Ehi, maestra, una scuola non si tiene unita chiudendo tutti in un cerchio!`
-* `[jangbogo] Lascia andare la presa rigida, Su-yeon!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[sindbad] *Lancia reti luminose senza fermarsi* Non posso gettare l'ancora! Ogni isola, ogni tesoro e ogni rotta restano legati al mio viaggio per sempre!`
+* `[brace] Ehi, marinaio, fermati un secondo e prendi fiato!`
+* `[sherazade] Posala quell'ansia di partire, Sindbad! Non tutto va afferrato al volo!`
+* `[silvana] Spezziamo quella corsa cieca!`
 
 
 * **Dopo la battaglia:**
-* `[suyeon] ... La luce si dissolve. Dovevo averne così paura?`
-* `[jangbogo] Sei tornata te stessa, Su-yeon.`
+* `[sindbad] *Le reti luminose si dissolvono e si appoggia a una bitta* ... Avevo il mare in tempesta dentro la testa, non riuscivo a calare l'ancora.`
+* `[sherazade] Hai ritrovato il tuo passo, Sindbad.`
 * *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[brace] *Piano* ... Anche qui manca Aurea.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto impigliato.`
 
 
 
@@ -1316,117 +1336,116 @@ In un mondo di murim e arti marziali, tra vette scoscese, scuole rivali e sentie
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Su-yeon è una maestra legata alla tutela della propria scuola e dei propri allievi; il frammento trasforma questa custodia in controllo possessivo, spingendola a chiudere tutto in un cerchio immobile per timore della perdita.
+* **Ossessione e azione del frammento:** Sindbad è un navigatore spinto dalla curiosità e dalle rotte del mare; il frammento trasforma questa spinta in ansia possessiva e irrequieta, spingendolo a lanciare reti luminose per trattenere ogni rotta e tesoro senza mai fermarsi.
 * **Scena di liberazione:**
-* `[suyeon] Il bagliore si dissolve... sento di nuovo il vento libero sulle vette.`
+* `[sindbad] Le reti luminose svaniscono... la brezza del porto torna a soffiare libera.`
 * `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[suyeon] Che il vostro cammino sia limpido e leale.`
-* `[brace] Ottimo! Si riparte!`
+* `[sindbad] *Sorride stanco sistemandosi il turbante* Mi ero dimenticato com'è stare fermo a guardare l'acqua. Buon vento a voi.`
+* `[brace] Ottimo colpo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Jang Bo-go decide di unirsi alla squadra per accompagnare le eroine e mettere il proprio senso di giustizia e lealtà al servizio del viaggio.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva allenarmi lungo la spiaggia prima dell'alba osservando il ritmo delle onde, scommettendo con i compagni su chi riusciva a restare in equilibrio più a lungo su una tavola bagnata, e finendo spesso a ridere in acqua quando l'onda ci travolgeva insieme.
-* **Ricordo 2 (Medio):** Ho imparato che proteggere una rotta significa garantire sicurezza e lealtà, non chiudere il mare a chi cerca un passaggio onesto.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi vede legami antichi messi alla prova, ma ho capito che l'affetto vero non ha bisogno di catene.
+* **Come entra in squadra:** Sherazade decide di unirsi alla squadra per accompagnare le eroine e mettere la propria arte della parola e dell'ascolto al servizio del viaggio.
+* **Ricordo 1 (Leggero):** Da ragazza raccontavo storie nel cortile mentre le sorelle si allungavano sui tappeti finché una volta non mi accorsi che avevo intrecciato per sbaglio due fiabe diverse e ci ritrovammo tutti a ridere del principe che cercava un tappeto volante dentro un pozzo.
+* **Ricordo 2 (Medio):** Ho imparato che una storia ha valore quando apre uno spazio di respiro e di scelta, non quando costringe chi ascolta in una gabbia.
+* **Ricordo 3 (Intimo):** Quando vegliavo fino all'alba per far arrivare il racconto al mattino nuovo, capii che la parola non serve a trattenere l'altro, ma a tenergli accesa una luce mentre cammina.
 
 **Cosa cambia nelle relazioni**
-Il cammino prosegue nel solco delle scelte precedenti su Aurea e sulle affinità, mentre Jang Bo-go porta senso di giustizia e fermezza al gruppo.
+Il cammino prosegue nel solco delle scelte precedenti su Aurea e sulle affinità, mentre Sherazade porta ascolto e respiro narrativo al gruppo.
 
 **Scena del menu Trama (Punto di vista: Silvana)**
-Guardando queste vette, ripenso al peso che ha avuto il nostro viaggio fino a qui. Abbiamo attraversato epoche di ordine e di conquista, di fedeltà e di smarrimento, e abbiamo dovuto fare i conti con le crepe interne. Il mio pensiero sui Custodi nelle teche resta aperto, come una domanda che chiede ancora tempo per essere guardata in faccia, ma camminare con chi non ha paura di rimettersi in discussione mi dà speranza.
+Guardando queste cupole e questo mare, ripenso al peso che ha avuto il nostro viaggio fino a qui. Abbiamo attraversato epoche di ordine e di conquista, di fedeltà e di smarrimento, e abbiamo dovuto fare i conti con le crepe interne. Il mio pensiero sui Custodi nelle teche resta aperto, come una domanda che chiede ancora tempo per essere guardata in faccia, ma camminare con chi non ha paura di rimettersi in discussione mi dà speranza.
 
 ---
 
-### Filler 20 — Crociate e Outremer (Riflesso d'oltremare)
+### Filler 20 — I briganti della palude
 
 **Sinossi**
-In un mondo ispirato alle terre d'Outremer, tra porti affacciati sul mare, mura antiche e rotte carovaniere, Usama ibn Munqidh osserva le vicende umane con ironia, saggezza e spirito d'osservazione, mentre Melisenda, alterata dal frammento, trasforma il desiderio di custodire la stabilità del regno e i legami familiari in un controllo rigido e possessivo. Il tono ha intelligenza, ironia e respiro dopo l'Epoca 20. Le reclute già unite al gruppo animano il cammino, mentre l'arco di Aurea prosegue nel ramo scelto. Sconfitta Melisenda, la regina ritrova serenità e Usama ibn Munqidh si unisce alla squadra.
+In un mondo ispirato ai briganti della palude, tra canneti, argini fangosi e rifugi sull'acqua, Lin Chong difende la giustizia e la fraternità tra chi è stato spinto ai margini, mentre Hu Sanniang, alterata dal frammento, trasforma il bisogno di custodire il rifugio e i legami del gruppo in un controllo rigido e possessivo. Il tono è ruvido, scaltro e lievemente ironico, offrendo respiro dopo l'Epoca 20. Le reclute già unite al gruppo animano il cammino tra gli argini, mentre l'arco di Aurea prosegue nel ramo scelto. Fermata Hu Sanniang, ritrova misura e Lin Chong si unisce alla squadra.
 
 **Livelli 1-5**
 
-* **Livello 1.1: porti d'oltremare e mura sul mare**
-* **Situazione:** Lungo un tratto costiero tra mura e mercati d'oltremare, guardie alterate dal frammento presiedono i passaggi.
+* **Livello 1.1: canneti e argini nella nebbia**
+* **Situazione:** Lungo un argine di terra battuta tra i canneti della palude, guardie alterate dal frammento presiedono i passaggi.
 * **Prima della battaglia:**
-* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già commentato i banchi del porto.`
-* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bel porto. Almeno qui il mare è largo.`
-* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche tra queste mura.`
-* `[jangbogo] Qui le rotte del mare e della terra si intrecciano ad ogni passo.`
+* *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[nerea] *Piano* ... Senza Aurea qualcuno avrebbe già fatto una battuta sugli stivali infangati.`
+* *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Bella palude. Almeno non c'è polvere negli occhi.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più franca* ... Non scappo, Silvana. Resto qui anche tra questi canneti.`
+* `[sherazade] Qui l'acqua e la nebbia nascondono sentieri inaspettati.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Primo tratto ripulito!`
-* `[shenkuo] Un luogo in cui si osservano abitudini e modi di vivere diversi.`
-* `[lumen] Il frammento agita Melisenda.`
+* `[brace] Primo argine ripulito!`
+* `[liqingzhao] Qui la fraternità nasce spesso da chi non ha più nulla da perdere.`
+* `[lumen] Il frammento sta irrigidendo Hu Sanniang.`
 
 
 
 
-* **Livello 1.2: l'ironia lucida di Usama ibn Munqidh**
-* **Situazione:** Usama ibn Munqidh affronta nemici legati al frammento lungo un cortile, osservando con acume e ironia le esagerazioni umane.
+* **Livello 1.2: la lealtà ruvida di Lin Chong**
+* **Situazione:** Lin Chong affronta nemici legati al frammento lungo un sentiero sull'acqua, mostrando fermezza e senso d'onore tra gli emarginati.
 * **Prima della battaglia:**
-* `[usama] Gli esseri umani sono bravissimi a complicarsi la vita per paura di perdere ciò che già hanno.`
-* `[alcuino] Un sorriso lucido aiuta a non prendere l'orgoglio troppo sul serio.`
-* `[brace] Ehi, hai lo sguardo di chi ha visto un sacco di storie curiose!`
-* `[nerea] Il frammento sta irrigidendo il cuore di Melisenda.`
+* `[linchong] L'onore non dipende dal titolo che ti hanno tolto, ma da come tratti chi ti sta accanto nella palude!`
+* `[khwarizmi] La chiarezza d'animo aiuta a non perdere la bussola anche nei luoghi più insidiosi.`
+* `[brace] Ehi, hai la lancia dritta e il passo fermo anche sul fango!`
+* `[nerea] Il frammento ha spinto Hu Sanniang a trattenere ogni legame nel rifugio con durezza.`
 
 
 * **Dopo la battaglia:**
-* `[usama] Melisenda teme che il regno e i legami si sfaldino e cerca di bloccare tutto.`
+* `[linchong] Hu Sanniang teme che il rifugio si sfaldi e cerca di bloccare tutto.`
 * `[silvana] Quando si ha paura della perdita, si trasforma la custodia in gabbia.`
-* `[aurea] *Piano* ... Capisco quanto faccia paura vedere le cose scivolare via.`
+* *(Se scelto `aurea_esca` = sì o `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Piano* ... Capisco quanto faccia paura vedere le cose scivolare via.`
 
 
 
 
-* **Livello 1.3: il peso di custodire senza chiudere**
-* **Situazione:** Durante una breve sosta presso una fontana, si riflette su come custodire un legame senza soffocarlo.
+* **Livello 1.3: custodire senza chiudere il passo**
+* **Situazione:** Durante una breve sosta presso un pontile di legno, si riflette su come custodire un legame senza soffocarlo.
 * **Prima della battaglia:**
-* `[usama] Trattenere tutto con la forza assomiglia a voler fermare l'acqua con due dita.`
-* `[silvana] *Guarda Aurea con dolcezza* ... E chi ama davvero lascia spazio perché il legame resti libero.`
+* `[linchong] Trattenere chi cammina con te a forza spezza la fiducia più del fango.`
+* *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[silvana] *Guarda Aurea con dolcezza* ... E chi ama davvero lascia spazio perché il legame resti libero.`
 * *(Se scelto `aurea_perdonata` = sì o `aurea_rientrata` = sì)* `[aurea] *Più esposta* ... Voglio restare con il cuore aperto, non con la paura di sbagliare ancora.`
 * *(Se scelto `aurea_esca` = sì)* `[nerea] *Meno fredda* ... Tieni il passo, Aurea.`
 
 
 * **Dopo la battaglia:**
-* `[brace] Ottimo: ora non restiamo fermi a guardare il cortile!`
-* `[matilde] La fermezza vera non ha bisogno di crudeltà.`
-* `[nerea] Avanti verso il prossimo tratto.`
+* `[brace] Bene: ora non restiamo fermi a guardare l'acqua ferma!`
+* `[lagertha] La fermezza vera non ha bisogno di crudeltà.`
+* `[nerea] Proseguiamo lungo il pontile.`
 
 
 
 
-* **Livello 1.4: le difese del torrione**
-* **Situazione:** Lungo la salita verso il torrione, guardiani alterati dal frammento cercano di fermare il gruppo.
+* **Livello 1.4: le torri d'osservazione sull'acqua**
+* **Situazione:** Presso le torri d'osservazione sulla palude, le guardie del frammento tendono sbarramenti galleggianti per bloccare chi si avvicina al rifugio.
 * **Prima della battaglia:**
-* `[leif] Un passo saldo e nessuno ci chiude la strada.`
-* `[brace] Ottimo: apriamo il varco e andiamo!`
-* `[odoacre] Teniamo d'occhio le posizioni.`
-* `[nerea] Restiamo unite fino alla fine.`
+* `[antarah] Chi sbarra l'acqua per paura ha già rinunciato al confronto aperto.`
+* `[odoacre] Teniamo d'occhio le zattere e avanziamo compatti.`
+* `[brace] Facciamoci strada tra quegli sbarramenti e puntiamo al rifugio!`
 
 
 * **Dopo la battaglia:**
-* `[brace] Via libera! Melisenda è lì davanti.`
-* `[silvana] Affrontiamola con misura.`
-* `[usama] Siamo pronti.`
+* `[brace] Sbarramenti superati! Hu Sanniang è lì davanti.`
+* `[silvana] Parliamole con calma.`
+* `[linchong] Sono pronto.`
 
 
 
 
-* **Livello 1.5: Melisenda, dominata dal controllo possessivo**
-* **Situazione:** Prima dello scontro, Melisenda traccia un cerchio di luce rigido intorno a sé per trattenere ogni legame e ogni potere entro un confine immobile per timore della separazione; sconfitta, il frammento si spezza.
+* **Livello 1.5: Hu Sanniang, la custode inflessibile del rifugio**
+* **Situazione:** Prima dello scontro, Hu Sanniang traccia un recinto di luce rigido intorno al pontile e incrocia le lame per trattenere ogni compagno e ogni passo dentro il rifugio per timore che qualcuno vada perduto; fermata, il frammento si spezza.
 * **Prima della battaglia:**
-* `[melisenda] *Chiude il cerchio luminoso intorno a sé* Nessuno si allontanerà! Tutto resta legato al mio ordine per sempre!`
-* `[brace] Ehi, regina, non puoi legare tutti con un cerchio di luce!`
-* `[usama] Lascia andare la presa rigida, Melisenda!`
-* `[silvana] Spezziamo quel vincolo!`
+* `[husanniang] *Traccia un recinto di luce rigido sul pontile* Nessuno uscirà da questo rifugio! Ogni legame resta fermo qui per sempre!`
+* `[brace] Ehi, guerriera, non puoi tenere legati i compagni come pacchi sul molo!`
+* `[linchong] Lascia andare quella presa rigida, Hu Sanniang! La fiducia non si impone!`
+* `[silvana] Spezziamo quel recinto!`
 
 
 * **Dopo la battaglia:**
-* `[melisenda] ... La luce si dissolve. Dovevo averne così paura?`
-* `[usama] Sei tornata te stessa, Melisenda.`
+* `[husanniang] *Il recinto di luce si dissolve e abbassa le lame* ... Avevo troppa paura che il gruppo si disperdesse.`
+* `[linchong] Hai ritrovato la tua misura, Hu Sanniang.`
 * *(Se scelto `aurea_cacciata` = sì e `aurea_rientrata` ≠ sì)* `[nerea] *Piano* ... Anche qui manca Aurea.`
 * *(Se scelto `aurea_esca` = sì)* `[aurea] *Con un sorriso lieve* ... Almeno qui nessuno è rimasto in gabbia.`
 
@@ -1436,27 +1455,27 @@ In un mondo ispirato alle terre d'Outremer, tra porti affacciati sul mare, mura 
 
 **Boss**
 
-* **Ossessione e azione del frammento:** Melisenda è una regina legata alla tutela del proprio regno e dei propri legami familiari; il frammento trasforma questa custodia in controllo possessivo, spingendola a chiudere tutto in un cerchio immobile per timore della perdita.
+* **Ossessione e azione del frammento:** Hu Sanniang è una combattente fiera e devota ai compagni e al rifugio; il frammento trasforma questa custodia in controllo possessivo, spingendola a tracciare un recinto di luce rigido per trattenere ogni compagno per timore della separazione.
 * **Scena di liberazione:**
-* `[melisenda] Il bagliore si dissolve... sento di nuovo il vento libero sul mare.`
+* `[husanniang] Il recinto di luce svanisce... la brezza della palude torna a muovere i canneti.`
 * `[silvana] Ciò che è libero non ha bisogno di catene per restare.`
-* `[melisenda] Che il vostro cammino sia limpido e leale.`
-* `[brace] Ottimo! Si riparte!`
+* `[husanniang] *Fissa l'acqua con un cenno d'intesa* Scusate la durezza. I sentieri sull'acqua restino aperti a chi ha il cuore leale.`
+* `[brace] Ottimo colpo! Si va avanti verso la prossima tappa!`
 
 
 
 **Recluta**
 
-* **Come entra in squadra:** Usama ibn Munqidh decide di unirsi alla squadra per accompagnare le eroine e osservare con ironia e acume le vicende dei legami umani attraverso le epoche.
-* **Ricordo 1 (Leggero):** Da giovane mi piaceva annotare episodi bizzarri visti lungo le strade e i mercati mentre i compagni ridevano per come riuscivo a cogliere il lato comico anche in una discussione accesa, finché una volta mi misi a ridere così forte da far cadere il calamaio sul tavolo proprio durante una riunione seria.
-* **Ricordo 2 (Medio):** Ho imparato che l'ironia non serve a fuggire dalla realtà, ma a guardare le esagerazioni umane senza lasciarsi schiacciare dall'amarezza.
-* **Ricordo 3 (Intimo):** C'è una malinconia quieta in chi vede legami spezzarsi o allontanarsi, ma ho capito che ciò che resta vivo ha bisogno di libertà per durare.
+* **Come entra in squadra:** Lin Chong decide di unirsi alla squadra per accompagnare le eroine e mettere il proprio senso d'onore e lealtà al servizio del viaggio.
+* **Ricordo 1 (Leggero):** Da giovane mi allenavo con la lancia sull'argine prima che facesse giorno osservando i riflessi sull'acqua, finché una volta scivolai su una zolla bagnata e finii a mollo tra le risate dei compagni che mi tirarono su a forza.
+* **Ricordo 2 (Medio):** Ho imparato che la fedeltà non è obbedienza cieca, ma restare giusti e leali anche quando chi comanda cambia idea o si lascia guidare dall'orgoglio.
+* **Ricordo 3 (Intimo):** Quando dovetti lasciare ciò che avevo costruito e rifarmi una vita tra i canneti, capii che il valore di un uomo non sta nei titoli perduti, ma nel restare fedele a chi non ti volta le spalle.
 
 **Cosa cambia nelle relazioni**
-Il cammino prosegue nel solco delle scelte precedenti su Aurea e sulle affinità, mentre Usama ibn Munqidh porta ironia e sguardo d'osservazione al gruppo.
+Il cammino prosegue nel solco delle scelte precedenti su Aurea e sulle affinità, mentre Lin Chong porta senso d'onore e fermezza al gruppo.
 
 **Scena del menu Trama (Punto di vista: Brace)**
-Usama ha un modo di guardare le cose che ti fa venire voglia di ridere anche quando hai i nervi a fior di pelle. Io ho imparato che non serve tenere tutto fermo come una statua per non perderlo: se tengo la spada ben salda ma il cuore aperto, posso proteggere chi amo senza soffocarlo. Il viaggio è ancora lungo, e la questione dei Custodi ci aspetta più avanti, ma finché siamo qui voglio continuare a lottare con lealtà.
+Lin Chong ha il passo di chi sa cosa significa ricominciare quando ti hanno tolto tutto. Io ho imparato che non serve tenere tutto fermo come una statua per non perderlo: se tengo la spada ben salda ma il cuore aperto, posso proteggere chi amo senza soffocarlo. Il viaggio è ancora lungo, e la questione dei Custodi ci aspetta più avanti, ma finché siamo qui voglio continuare a lottare con lealtà.
 
 ---
 
@@ -1495,8 +1514,8 @@ Usama ha un modo di guardare le cose che ti fa venire voglia di ridere anche qua
 
 ### Reclute ottenute finora (presenti per le varianti future)
 
-* **Storiche (Epoche 1–20):** Uomo di Cro-Magnon (`cromagn`), Donna di Çatalhöyük (`catalhoyuk`), Enheduanna (`enheduanna`), Axotas (`axotas`), Hiram I (`hiram`), Maitreyi (`maitreyi`), Pericle (`pericle`), Alessandro Magno (`alessandro`), Giulio Cesare (`cesare`), Vedova Qing (`vedovaqing`), Ottaviano Augusto (`augusto`), Zhang Qian (`zhangqian`), Elena Flavia Giulia (`elenaflavia`), Odoacre (`odoacre`), Teodora (`teodora`), Dihya «la Kahina» (`dihya`), Alcuino di York (`alcuino`), Leif Erikson (`leif`), Matilde di Canossa (`matilde`), Shen Kuo (`shenkuo`).
-* **Filler (Filler 1–20):** Iska (`iska`), Selvaggia (`selvaggia`), Gilgamesh (`gilgamesh`), Elena di Troia (`elena`), Tanit (`tanit`), Sun Wukong (`wukong`), Eracle (`eracle`), Talestri (`talestri`), Sofonisba (`sofonisba`), Fiocco di Giada (`fioccogiada`), Tito Callido (`titocallido`), Guan Yu (`guanyu`), Ipazia (`ipazia`), Re Artù (`artu`), Crisanto (`crisanto`), Rodrigo «il Cid» (`cid`), Orlando (`orlando`), Ragnar (`ragnar`), Jang Bo-go (`jangbogo`), Usama ibn Munqidh (`usama`).
+* **Storiche (Epoche 1–20):** Uomo di Cro-Magnon (`cromagn`), Donna di Çatalhöyük (`catalhoyuk`), Enheduanna (`enheduanna`), Axotas (`axotas`), Hiram I (`hiram`), Maitreyi (`maitreyi`), Pericle (`pericle`), Alessandro Magno (`alessandro`), Giulio Cesare (`cesare`), Vedova Qing (`vedovaqing`), Ottaviano Augusto (`augusto`), Zhang Qian (`zhangqian`), Elena Flavia Giulia (`elenaflavia`), Odoacre (`odoacre`), Teodora (`teodora`), Dihya «la Kahina» (`dihya`), Dhuoda (`dhuoda`), Leif Erikson (`leif`), Al-Khwarizmi (`khwarizmi`), Li Qingzhao (`liqingzhao`).
+* **Filler (Filler 1–20):** Iska (`iska`), Selvaggia (`selvaggia`), Gilgamesh (`gilgamesh`), Elena di Troia (`elena`), Tanit (`tanit`), Sun Wukong (`wukong`), Eracle (`eracle`), Talestri (`talestri`), Sofonisba (`sofonisba`), Fiocco di Giada (`fioccogiada`), Tito Callido (`titocallido`), Guan Yu (`guanyu`), Ipazia (`ipazia`), Re Artù (`artu`), Crisanto (`crisanto`), Antarah ibn Shaddad (`antarah`), Bradamante (`bradamante`), Lagertha (`lagertha`), Sherazade (`sherazade`), Lin Chong (`linchong`).
 
 ### Morti e abbandoni avvenuti
 

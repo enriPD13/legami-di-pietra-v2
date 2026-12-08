@@ -11,7 +11,16 @@ def line(m,cond=None):
     l=[m.group('id'),clean(m.group('tx'))]
     if cond:l.append(cond)
     return l
-LRE=re.compile(r'^\* (?:\*\(Se scelto `(?P<f>\w+)` = (?P<v>sì|no)\)\* )?`\[(?P<id>\w+)\] (?P<tx>.*)`$')
+LRE=re.compile(r'^\* (?:\*\((?:Se scelto|Solo se) (?P<c>[^)]*)\)\* )?`\[(?P<id>\w+)\] (?P<tx>.*)`$')
+def cond(t):
+    """`a` = sì / `a` = no / `a` ≠ sì, uniti da ' e ' oppure ' o ' -> {f,v} | {all:[..]} | {any:[..]}"""
+    if not t:return None
+    op='any' if ' o `' in t else 'all'
+    cl=[]
+    for a,neg,v in re.findall(r'`(\w+)` (=|≠) (sì|no)',t):
+        cl.append({'f':a,'v':(v=='sì')!=(neg=='≠')})
+    if not cl:return None
+    return cl[0] if len(cl)==1 else {op:cl}
 def parse(src):
     out=[];ch=None;mode=None;lv=None
     for raw in src.split('\n'):
@@ -25,7 +34,12 @@ def parse(src):
         if l.startswith('**Livelli'):mode=None;continue
         m=re.match(r'\* \*\*Livello \d+\.(\d+): (.*)\*\*',l)
         if m:lv={'t':m.group(2).strip(),'sit':'','pre':[],'post':[]};ch['lv'].append(lv);mode='lv';continue
-        if l.startswith('**Dilemma'):mode='dil';ch['choice']={'sit':'','opts':[]};continue
+        if l.startswith('**Dilemma'):
+            if ch['choice']:ch['choice0']=ch['choice'];ch['choice0']['after']=ch['after'];ch['after']=[]
+            mode='dil';ch['choice']={'sit':'','opts':[]}
+            mc=re.search(r'Solo se (.*?) —',l)
+            if mc:ch['choice']['cond']=cond(mc.group(1))
+            continue
         if l.startswith('**Varianti per presenza'):mode='pres';continue
         if l.startswith('**Boss**'):mode='boss';continue
         if l.startswith('**Recluta**'):mode='rec';continue
@@ -41,7 +55,7 @@ def parse(src):
             elif l.startswith('* **Dopo'):lv['_m']='post'
             else:
                 m=LRE.match(l)
-                if m:lv[lv.get('_m','pre')].append(line(m,{'f':m.group('f'),'v':m.group('v')=='sì'} if m.group('f') else None))
+                if m:lv[lv.get('_m','pre')].append(line(m,cond(m.group('c'))))
         elif mode=='dil':
             c=ch['choice']
             if l.startswith('* **Situazione:**'):c['sit']=clean(l.split('**Situazione:**')[1]);continue
@@ -55,7 +69,7 @@ def parse(src):
                 continue
             m=LRE.match(l)
             if m:
-                if m.group('f'):ch['after'].append(line(m,{'f':m.group('f'),'v':m.group('v')=='sì'}))
+                if m.group('c'):ch['after'].append(line(m,cond(m.group('c'))))
                 elif c['opts'] and 'say' not in c['opts'][-1]:c['opts'][-1]['spk']=m.group('id');c['opts'][-1]['say']=clean(m.group('tx'))
         elif mode=='pres':
             m=re.match(r'\* Se è presente \*\*(.*?)\*\*: `\[(\w+)\] (.*)`',l)
