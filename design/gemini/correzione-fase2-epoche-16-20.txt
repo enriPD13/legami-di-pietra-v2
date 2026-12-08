@@ -1,0 +1,40 @@
+Grazie per il blocco 16-20. La parte su Aurea è ben costruita: le condizioni sono chiare e il doppio dilemma dell'epoca 20 funziona. Non posso però inserirlo nel gioco così, per due motivi. Ti chiedo di riscrivere l'intero blocco.
+
+1. PERSONAGGI DIVERSI DALLA LISTA CONCORDATA. Usa esattamente questi (recluta / boss):
+   - Epoca 16 Espansione islamica: Dihya «la Kahina» / Hassan ibn al-Nu'man (corretto, tienilo).
+   - Filler 16 Epica delle sabbie: Antarah ibn Shaddad / Layla (non il Cid e Jimena).
+   - Epoca 17 Impero Carolingio: Dhuoda / Carlo Magno (la recluta è Dhuoda, non Alcuino).
+   - Filler 17 Ciclo carolingio: Bradamante / Orlando furioso, dove la follia d'amore è il frammento (non Orlando recluta e Alda boss).
+   - Epoca 18 Età Vichinga: Leif Erikson / Freydís Eiríksdóttir (corretto, tienilo).
+   - Filler 18 Mitologia norrena: Lagertha recluta / Ragnar Lodbrok boss (li hai invertiti). Solo dalle saghe.
+   - Epoca 19 Età d'oro islamica: Al-Khwarizmi / Fatima al-Fihri (non Matilde di Canossa e un signore inventato). Fatima è una fondatrice di università: il frammento può trasformare la cura del sapere in voglia di chiuderlo dentro le mura.
+   - Epoca 20 Dinastia Song: Li Qingzhao recluta / Bi Sheng boss (non Shen Kuo recluta e Li Qingzhao boss).
+   - Filler 19 Mille e una notte: Sherazade / Sindbad (non il murim).
+   - Filler 20 I briganti della palude: Lin Chong / Hu Sanniang (non l'Outremer).
+   L'ordine dei capitoli resta quello normale: Epoca 16, Filler 16, Epoca 17, Filler 17 e così via fino al Filler 20.
+
+2. TROPPE RIPETIZIONI. Circa 140 battute su 400 sono identiche in più capitoli. Per esempio:
+   - «Primo tratto ripulito!»;
+   - «Un passo saldo e nessuno ci chiude la strada.»;
+   - «Teniamo d'occhio le posizioni.»;
+   - «Restiamo unite fino alla fine.»;
+   - «Siamo pronti.»;
+   - «Spezziamo quel vincolo!»;
+   - «Dovevo averne così paura?»;
+   - «Almeno qui nessuno è rimasto in gabbia.»;
+   - «Ottimo! Si riparte!».
+   Regola: nessuna battuta può comparire uguale in due capitoli. Ogni capitolo deve avere un paesaggio, un'azione e delle battute sue.
+   Inoltre:
+   - Livelli 1.4-1.6: devono raccontare qualcosa di nuovo, non essere solo «apriamo il varco».
+   - Boss: non tutti con il «cerchio di luce rigido». Ogni frammento deve agire in modo diverso, legato alla sua storia (Orlando impazzisce, Sindbad non smette di partire, Bi Sheng fissa le parole nei caratteri mobili per sempre…).
+   - Ricordi delle reclute: basta con «malinconia quieta» e «l'affetto vero non ha bisogno di catene». Ogni ricordo deve avere un dettaglio concreto e unico di quella persona.
+   - Scena di liberazione: è troppo simile ovunque. Varia la reazione del boss liberato.
+
+3. PICCOLE CORREZIONI.
+   - Epoca 16: «Sei tornato te stessa» va corretto (Hassan è un uomo).
+   - Quando Aurea è cacciata non è presente. Le battute di altri che la guardano («Silvana guarda Aurea con dolcezza») vanno condizionate a `aurea_esca`, `aurea_perdonata` o `aurea_rientrata`.
+   - Dopo l'epoca 20, le battute di Aurea presente devono valere anche con `aurea_rientrata` = sì (come hai già fatto nei filler 19-20).
+
+Tieni tutto il resto: la svolta dei Custodi all'epoca 18, la scena intima di Budai all'epoca 20, la bilancia simmetrica, il doppio dilemma dell'epoca 20 (prima il rientro di Aurea, poi quello della storia) e il formato.
+
+Chiudi con il Registro di continuità aggiornato, con i nuovi id delle reclute.
