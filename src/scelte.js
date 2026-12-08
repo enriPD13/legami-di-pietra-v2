@@ -20,7 +20,7 @@ Object.entries(PROLOGO.lv).forEach(([id,L])=>{const s=STAGES.find(x=>x.id===id);
 function askChoice(id,ch){return new Promise(res=>{const box=document.createElement('div');box.className='choice on';box.setAttribute('role','dialog');box.setAttribute('aria-label','Scelta della squadra');
  box.innerHTML=`<div class="chbox"><small>La squadra deve decidere</small><p>${esc(ch.sit||'')}</p>${ch.opts.map((o,i)=>`<button type="button" class="chopt" data-i="${i}">${portrait(o.spk)}<span><b>${esc(o.lab)}</b><i>${esc(SPK[o.spk].n)}: «${esc(o.say)}»</i></span></button>`).join('')}<em>La scelta è definitiva.</em></div>`;
  document.body.appendChild(box);
- box.querySelectorAll('.chopt').forEach(b=>b.onclick=()=>{const o=ch.opts[+b.dataset.i],s=stoS();s.f[o.f]=o.v;s.done[id]=1;
+ box.querySelectorAll('.chopt').forEach(b=>b.onclick=()=>{const o=ch.opts[+b.dataset.i],s=stoS();s.f[o.f]=o.v;if(o.set)Object.assign(s.f,o.set);s.done[id]=1;
   ch.opts.forEach(x=>{if(x!==o&&x.spk!==o.spk)affAdd(x.spk,o.spk,-1)});if(o.aff)o.aff.forEach(([a,c,n])=>affAdd(a,c,n));if(o.bil)bilAdd(o.bil);save();
   box.remove();playDialog([[o.spk,o.say],...(ch.after||[])]).then(res)})})}
 

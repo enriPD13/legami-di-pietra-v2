@@ -94,7 +94,17 @@ const EP_LOOK={
  e39:{bg:'roma',map:'map_roma',tint:['#6a7a5a',.30],mob:['roma_1','roma_3','roma_0','roma_2'],bs:'roma_b',wk:'light'},
  f39:{bg:'roma',map:'map_roma',tint:['#1a1a3a',.50],mob:['roma_2','roma_0','roma_3','roma_1'],bs:'roma_b',wk:'earth'},
  e40:{bg:'roma',map:'map_roma',tint:['#3aaa5a',.22],mob:['roma_0','roma_1','roma_2','roma_3'],bs:'roma_b',wk:'water'},
- f40:{bg:'grecia',map:'map_grecia',tint:['#ff9a5a',.32],mob:['grecia_0','grecia_2','grecia_1','grecia_3'],bs:'grecia_b',wk:'fire'}};
+ f40:{bg:'grecia',map:'map_grecia',tint:['#ff9a5a',.32],mob:['grecia_0','grecia_2','grecia_1','grecia_3'],bs:'grecia_b',wk:'fire'},
+ e41:{bg:null,map:'bg_map',tint:['#1a2a5a',.40],mob:['orc','orcS','goblin','orcR'],bs:'orc2',wk:'light'},
+ f41:{bg:'egitto',map:'map_egitto',tint:['#c84a2a',.30],mob:['egitto_3','orcR','egitto_1','orc'],bs:'orc2',wk:'water'},
+ e42:{bg:'anime',map:'map_anime',tint:['#ffe84a',.22],mob:['anime_0','anime_2','anime_1','anime_3'],bs:'anime_b',wk:'earth'},
+ f42:{bg:'anime',map:'map_anime',tint:['#0a2a5a',.50],mob:['anime_3','anime_1','anime_0','anime_2'],bs:'anime_b',wk:'light'},
+ e43:{bg:'roma',map:'map_roma',tint:['#5a5a4a',.45],mob:['roma_0','anime_1','roma_2','anime_3'],bs:'anime_b',wk:'fire'},
+ f43:{bg:'anime',map:'map_anime',tint:['#6a5a2a',.40],mob:['anime_1','anime_0','anime_3','anime_2'],bs:'anime_b',wk:'water'},
+ e44:{bg:'roma',map:'map_roma',tint:['#c8e0ff',.40],mob:['roma_3','roma_1','roma_2','roma_0'],bs:'roma_b',wk:'fire'},
+ f44:{bg:'anime',map:'map_anime',tint:['#e0f0ff',.45],mob:['anime_2','anime_0','anime_1','anime_3'],bs:'anime_b',wk:'light'},
+ e45:{bg:'roma',map:'map_roma',tint:['#3a3a3a',.50],mob:['roma_1','roma_0','roma_3','roma_2'],bs:'roma_b',wk:'light'},
+ f45:{bg:'egitto',map:'map_egitto',tint:['#2aa05a',.26],mob:['egitto_0','egitto_2','egitto_3','egitto_1'],bs:'egitto_b',wk:'earth'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -122,7 +132,11 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  elizabethfry:'Elizabeth Fry',watt:'James Watt',elizabethlavenza:'Elizabeth Lavenza',victor:'Victor Frankenstein',washington:'George Washington',abigail:'Abigail Adams',
  ichabod:'Ichabod Crane',katrina:'Katrina Van Tassel',olympe:'Olympe de Gouges',napoleone:'Napoleone Bonaparte',aurore:'Aurore de Valmont',dantes:'Edmond Dantès',
  cristinabelgiojoso:'Cristina di Belgiojoso',metternich:'Klemens von Metternich',jeanvaljean:'Jean Valjean',javert:'Javert',cavour:'Camillo Benso di Cavour',anita:'Anita Garibaldi',
- rosalia:'Rosalia',principe:'Principe di Montefalco'};
+ rosalia:'Rosalia',principe:'Principe di Montefalco',
+ harriet:'Harriet Tubman',ferrocatene:'Gen. Cornelius Ferrocatene',cole:'Cole Harlan',rosamunda:'Rosamunda Delacroix',curie:'Marie Curie',edison:'Thomas Edison',
+ nemo:'Capitano Nemo',mina:'Mina Harker',wilson:'Woodrow Wilson',kaiserbaffobronzo:'Kaiser Baffobronzo',ida:'Ida Croce',hans:'Hans Lindner',
+ kollontaj:'Aleksandra Kollontaj',lenin:'Vladimir Lenin',vera:'Vera Snežnaja',rasputin:'Rasputin',arendt:'Hannah Arendt',grandeoratore:'Il Grande Oratore',
+ jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -153,7 +167,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* condizione «recluta in viaggio con la squadra» nelle battute */
 {const old=stoIf;stoIf=c=>c&&c.r?recruited(c.r):old(c)}
 /* reclutamento narrativo: finito un capitolo, la sua recluta viaggia con la squadra (carta giocabile quando arriverà l'illustrazione) */
-{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.dies)E.dies.forEach(k=>{if(!s.f['morto_'+k]){s.f['morto_'+k]=st.ch;save()}});if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
+{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.endSet)E.endSet.forEach(o=>{if(stoIf(o.c))Object.assign(s.f,o.set)});if(E&&E.dies)E.dies.forEach(k=>{const id=k.id||k;if((!k.c||stoIf(k.c))&&!s.f['morto_'+id]){s.f['morto_'+id]=st.ch}});save();if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
 
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
