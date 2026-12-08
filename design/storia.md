@@ -112,3 +112,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 2026-12-08: testi spostati da `game.js` a `src/story.js`, senza modifiche al contenuto (verificato identico).
 - 2026-12-08 (v2): Nuovo ciclo attivo: le battute con `nuovo_ciclo` (prologo) ora si vedono dal ciclo II; il menu Trama mostra la galleria dei finali raggiunti (??? per quelli mancanti).
 - 2026-12-08 (v2): i mondi della v1 tornano come mondi bonus nel menu Battaglia, con i loro dialoghi; Tana del Tasso a 7 livelli (nomi e descrizioni in guest.js). Nomi dei 404 set di armature dei capitoli in `src/sets.js`.
+- 2026-12-08 (v2): le reclute delle epoche sono giocabili: biografia = testo `join` della recluta, 3 frasi tratte dalle loro battute nel capitolo (`src/reclute.js`, dove ora stanno anche i nomi `EP_SPK`). Da rivedere a mano le frasi e i nomi delle abilità.

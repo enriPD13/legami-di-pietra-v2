@@ -239,6 +239,7 @@ const STAGES=[
 Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].src='img/spr_'+f.img+'.webp'}});
 function spriteOf(f){const b=IMG[f.img];return b&&b.complete&&b.naturalWidth?b:null}
 /*@STORY*/
+/*@RECLUTE*/
 /* mondi oltre i portali: ogni mondo è un episodio di 3 livelli con nemici e scenario propri */
 const GIM={lock:{d:'non si possono collegare finché il contatore non scade, oppure finché una catena le tocca'},
  burn:{d:'se non le distruggi prima che il contatore arrivi a zero, esplodono e feriscono la squadra'},
@@ -311,7 +312,7 @@ Object.keys(ST7).map(Number).forEach(c=>{const bi=STAGES.findIndex(s=>s.ch===c&&
 
 Object.entries(GNOCCO).forEach(([id,q])=>{const st=STORY[id]=STORY[id]||{};if(q.pre)st.pre=[...(st.pre||[]),...q.pre];if(q.post)st.post=[...(st.post||[]),...q.post]});
 
-Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
+Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start&&!h.rc).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
 Object.entries(RSTORY).forEach(([id,r])=>{const st=STORY[r.meet[0]]=STORY[r.meet[0]]||{};st.pre=[...(st.pre||[]),...r.meet[1]]});
 let joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(S.stars[ch+'-'+i]||0),0);
 

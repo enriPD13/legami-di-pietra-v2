@@ -28,7 +28,7 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
    addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[p],ch,cat:'best'})})});
  ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
- HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
+ HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest||h.rc?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
   addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:h.guest?['valle','antichi','futuri']:[HP[h.id]],cat:'spec',fx:'holo'});
   addCard({id:'c:'+h.id,t:'hero',r:8,n:h.name+' · corona',hero:h.id,img:A[h.card||h.chibi],pack:['valle','antichi','futuri'],cat:'spec',fx:'gold'})});
  [['lumen','Gufo Lumen','valle'],['collezionista','Il Collezionista','antichi'],['gnocco','Gnocco','futuri']].forEach(([k,n,p])=>addCard({id:'p:'+k,t:'npc',r:6,n,img:'img/pt_'+k+'.jpg',pack:[p],cat:'spec'}))})();

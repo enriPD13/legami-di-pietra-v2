@@ -25,7 +25,7 @@ function nWaves(c,s,boss){if(boss)return c<=7?2:3;if(c<=3)return s>=4?3:2;if(c<=
 /* potenza di riferimento: eroine reclutabili fino a quel capitolo (le 4 più forti), livello atteso, evoluzioni tipiche ed equipaggiamento */
 const EVO_AT=c=>c<=2?0:c<=4?1:c<=7?2:c<=9?3:4;
 function refTeam(i){const c=MAIN[i].ch,L=Math.round(lvAt(i-1));
- const pool=HEROES.filter(h=>h.start||(h.ch&&h.ch<c)).map(h=>{const k=KEYS[h.r],e=EVM[Math.min(EVO_AT(c),6)];return{atk:CURVES[k].atk[L-1]*e,hp:CURVES[k].hp[L-1]*e}}).sort((a,b)=>b.atk-a.atk).slice(0,4);
+ const pool=HEROES.filter(h=>!h.rc&&(h.start||(h.ch&&h.ch<c))).map(h=>{const k=KEYS[h.r],e=EVM[Math.min(EVO_AT(c),6)];return{atk:CURVES[k].atk[L-1]*e,hp:CURVES[k].hp[L-1]*e}}).sort((a,b)=>b.atk-a.atk).slice(0,4);
  const x=i/(NMAIN-1),wAtk=3+150*Math.pow(x,1.6),gHp=250+5200*Math.pow(x,1.5);
  return{atk:pool.reduce((a,h)=>a+h.atk,0)/4+wAtk,hp:pool.reduce((a,h)=>a+h.hp+gHp,0)}}
 /* fattori tarati con le simulazioni (bot attento e bot distratto, 10+10 partite per livello) */

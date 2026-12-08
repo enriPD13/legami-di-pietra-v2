@@ -918,10 +918,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.49 · aggiornato il 08/12/2026 23:15</div>
+<div id="verTag">v2.51 · aggiornato il 08/12/2026 23:34</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261208231515';if(location.protocol==='file:')return;
+(function(){var B='20261208233434';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2399,6 +2399,176 @@ Object.keys(EPILOGHI).forEach(k=>{if(FINALI[k])FINALI[k].epi=EPILOGHI[k]});
 /* ricordi diversi per ogni finale (design/gemini/fase3-ricordi-gemini.md): sostituiscono il secondo paragrafo degli epiloghi */
 {const R={"frantumi": [["Mi tornano addosso le crepe che abbiamo lasciato allargarsi lungo il cammino. Ripenso ad Aurea nella corte dei Han, con lo sguardo basso quando ha confessato il proprio segreto, e alla scelta che ha diviso il gruppo lasciando ferite mai davvero chiuse. Rivedo Lumen nella sala delle valvole, dove le sue parole hanno incrinato una fiducia già fragile, e sento ancora il bruciore segreto della boccetta azzurra che tenevo nascosto dentro di me per non gravare sulle altre mentre il dolore mi logorava in silenzio. Mi torna in mente anche la voce tesa di Brace e Silvana che si scontravano su un dilemma, con le parole che cozzavano come pietre fredde senza trovare un punto d'incontro. Ogni esitazione non detta ha scavato un solco più profondo, finché il terreno sotto i nostri piedi ha ceduto nel momento peggiore."]], "nuovacoll": [["Mi tornano davanti le perdite che hanno segnato il nostro cammino con un freddo definitivo. Ho ancora negli occhi Hotaru che si mette davanti alla lama di Musashi con un gesto rapido e incrollabile, lasciando un vuoto che nessuna parola ha potuto colmare."], ["Ripenso ad Orfeo che si spegne per l'età lasciando un silenzio grave tra noi.", {"f": "custodi_liberati", "v": true}], ["Ripenso a Gnocco che cade nel tentativo estremo di proteggere il legame con il padre, portando via un pezzo del cuore.", {"f": "gnocco_salvato", "v": false}], ["Rivedo lo studiolo di Isabella d'Este, con i cassetti ordinati e le miniature che Brace aveva osservato troppo a lungo, e sento ancora la sua voce grave mentre diceva «non lascio che si spenga», quasi volendo fermare l'istante per non soffrire ancora."]], "teca": [["Mi tornano in mente le cose belle che avremmo voluto fermare per non perderle mai più."], ["Ricordo il momento in cui sono tornata tra le compagne tra le nebbie e i ponti della Cina Song, sentendo che potevo ancora appartenere a quel cammino.", {"f": "aurea_rientrata", "v": true}], ["Ricordo la mano tesa di Silvana, calda e paziente, che mi ha accolto senza chiedermi di cambiare pelle.", {"f": "aurea_perdonata", "v": true}], ["Rivedo Budai seduto vicino a casa nella Cina Song, con quel sorriso rotondo e sereno che sembrava sospendere il tempo, e le tavole di Maria Sibylla Merian con le farfalle fissate prima della metamorfosi, quasi avessero paura di mutare. Davanti all'Archivio, accanto a Silvana, ho sentito il desiderio dolce di tenere stretta quell'intesa quieta al riparo da ogni strappo."]], "nuovopatto": [["Mi tornano alla mente i legami che abbiamo scelto di stringere quando la strada si faceva stretta."], ["Ho ancora negli occhi Orfeo che compie il suo ultimo gesto liberando Nerea con una calma antica e dignitosa.", {"f": "custodi_liberati", "v": true}], ["Ripenso all'istante in cui abbiamo usato la boccetta per aprire i varchi e far respirare i Custodi.", {"all": [{"f": "custodi_liberati", "v": false}, {"f": "boccetta_usata", "v": true}]}], ["Ripenso alla scelta dura di spezzare la boccetta per salvare Nerea, sapendo cosa restava dall'altra parte.", {"all": [{"f": "custodi_liberati", "v": false}, {"f": "boccetta_usata", "v": false}]}], ["Rivedo la mano tesa a Gnocco tra i tumulti e il perdono concesso a Lumen, due gesti che hanno cambiato il passo del gruppo.", {"f": "gnocco_salvato", "v": true}], ["E ricordo Harriet Tubman nella notte buia, con il passo fermo lungo la via verso la libertà."]], "liberazione": [["Mi tornano in mente gli istanti in cui la realtà si è mostrata senza veli davanti ai nostri occhi. Ricordo la teca dei Custodi trovata nella stanza delle dispute, con il vetro opaco che custodiva un passato ancora irrisolto, e Boccaccio che ci è apparso come lo specchio nitido del Collezionista, intento a raccogliere vite senza lasciarle scorrere. Ho ancora negli occhi Galileo che alza lo sguardo verso la volta notturna e osserva i corpi celesti muoversi oltre ogni cornice fissa, insieme alla frase di Voltaire, «coltivate il vostro giardino», che suonava come un invito semplice a prendersi cura di ciò che fiorisce davvero. Guardando indietro, capisco che la verità non chiede di essere bloccata per restare autentica."]]};Object.keys(R).forEach(k=>{if(FINALI[k]&&Array.isArray(FINALI[k].epi))FINALI[k].epi[1]=R[k]})}
 
+/* ---- RECLUTE DELLA STORIA GIOCABILI (capitoli 4-103) ----
+   Ogni recluta delle epoche e dei filler diventa un personaggio giocabile quando la squadra vince il boss del suo capitolo.
+   Classe scelta per carattere e bilanciata (circa un quarto per classe); colore = classe (Guerriero rosso, Mago blu,
+   Arciere verde, Ladro giallo). Rarità per fascia di capitolo: 4-33 Argento, 34-69 Oro, 70-103 Platino.
+   Abilità e passive sono quelle già programmate in battle.js, con un nome proprio per ogni personaggio.
+   Elena di Troia e Giulio Cesare esistono già (mondi bonus): la storia li recluta come gli altri (join2).
+   Finché non c'è la grafica, carta, chibi e ritratto sono segnaposto disegnati con l'iniziale.
+   Riga: id;classe;abilità;nome dell'abilità;passiva */
+/* nomi dei personaggi delle epoche (usati anche da epoche.js) */
+const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
+ enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
+ hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart',
+ maitreyi:'Maitreyi',ashoka:'Ashoka',wukong:'Sun Wukong',xiwangmu:'Xiwangmu',pericle:'Pericle',aspasia:'Aspasia',eracle:'Eracle',atena:'Atena',
+ alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',cornelia:'Cornelia',
+ sofonisba:'Sofonisba',duro:'Duro di Gergovia',vedovaqing:'Vedova Qing',qin:'Qin Shi Huang',fioccogiada:'Fiocco di Giada',spadavento:'Spada del Vento',
+ budai:'Budai, il Monaco Ridente',
+ augusto:'Ottaviano Augusto',livia:'Livia Drusilla',titocallido:'Tito Callido',lucilla:'Lucilla',guanyu:'Guan Yu',diaochan:'Diaochan',
+ zhangqian:'Zhang Qian',banzhao:'Ban Zhao',elenaflavia:'Elena Flavia Giulia',costantino:'Costantino I',ipazia:'Ipazia',cassiovaro:'Cassio Varo',
+ odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata',
+ dihya:'Dihya «la Kahina»',hassan:"Hassan ibn al-Nu'man",antarah:'Antarah ibn Shaddad',layla:'Layla',dhuoda:'Dhuoda',carlomagno:'Carlo Magno',
+ bradamante:'Bradamante',orlando:'Orlando',leif:'Leif Erikson',freydis:'Freydís Eiríksdóttir',lagertha:'Lagertha',ragnar:'Ragnar Lodbrok',
+ khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang',
+ cerulario:'Michele Cerulario',zoe:'Zoe Porfirogenita',teofano:'Teofano',guglielmo:'Guglielmo da Volpiano',saladino:'Saladino',eleonora:"Eleonora d'Aquitania",
+ rashid:'Rashid il Silenzioso',sibilla:'Sibilla di Gerusalemme',matilde:'Matilde di Canossa',federico:'Federico Barbarossa',teodolinda:'Teodolinda',smargiasso:'Ser Smargiasso',
+ sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo',
+ leonardo:'Leonardo da Vinci',isabellaeste:"Isabella d'Este",tancredi:'Tancredi Vallombrosa',caterinasforza:'Caterina Sforza',mara:'Mara Branković',maometto:'Maometto II',
+ giustiniani:'Giovanni Giustiniani Longo',anna:'Anna Notaras',colombo:'Cristoforo Colombo',isabellacastiglia:'Isabella di Castiglia',ramiro:'Ramiro Lestofante',itzel:'Itzel',
+ malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust',
+ galileo:'Galileo Galilei',merian:'Maria Sibylla Merian',munchhausen:'Barone di Münchhausen',margaret:'Margaret Cavendish',okuni:'Izumo no Okuni',ieyasu:'Tokugawa Ieyasu',
+ hotaru:'Hotaru',musashi:'Miyamoto Musashi',richelieu:'Cardinale Richelieu',cristina:'Cristina di Svezia',simplicius:'Simplicius Simplicissimus',mammapagnotta:'Mamma Pagnotta',
+ luigixiv:'Luigi XIV',maintenon:'Madame de Maintenon',dartagnan:"D'Artagnan",milady:'Milady de Winter',voltaire:'Voltaire',emilie:'Émilie du Châtelet',
+ gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle',
+ elizabethfry:'Elizabeth Fry',watt:'James Watt',elizabethlavenza:'Elizabeth Lavenza',victor:'Victor Frankenstein',washington:'George Washington',abigail:'Abigail Adams',
+ ichabod:'Ichabod Crane',katrina:'Katrina Van Tassel',olympe:'Olympe de Gouges',napoleone:'Napoleone Bonaparte',aurore:'Aurore de Valmont',dantes:'Edmond Dantès',
+ cristinabelgiojoso:'Cristina di Belgiojoso',metternich:'Klemens von Metternich',jeanvaljean:'Jean Valjean',javert:'Javert',cavour:'Camillo Benso di Cavour',anita:'Anita Garibaldi',
+ rosalia:'Rosalia',principe:'Principe di Montefalco',
+ harriet:'Harriet Tubman',ferrocatene:'Gen. Cornelius Ferrocatene',cole:'Cole Harlan',rosamunda:'Rosamunda Delacroix',curie:'Marie Curie',edison:'Thomas Edison',
+ nemo:'Capitano Nemo',mina:'Mina Harker',wilson:'Woodrow Wilson',kaiserbaffobronzo:'Kaiser Baffobronzo',ida:'Ida Croce',hans:'Hans Lindner',
+ kollontaj:'Aleksandra Kollontaj',lenin:'Vladimir Lenin',vera:'Vera Snežnaja',rasputin:'Rasputin',arendt:'Hannah Arendt',grandeoratore:'Il Grande Oratore',
+ jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy',
+ nancywake:'Nancy Wake',churchill:'Winston Churchill',margot:'Agente Margot Laine',tomvaliant:'Tom Valiant',kennedy:'John F. Kennedy',cajka:'Comandante Čajka',
+ rexvalentine:'Agente Rex Valentine',amarasol:'Amara Sol',gandhi:'Mahatma Gandhi',indiragandhi:'Indira Gandhi',nia:'Nia',ravianand:'Ravi Anand',
+ gorbaciov:'Michail Gorbačëv',rautenmutti:'Kanzlerin Rautenmutti',ilse:'Ilse Frost',lukasbrandt:'Lukas Brandt',malika:'Malika Pennadoro',timragnatela:'Sir Tim Ragnatela',
+ zero:'Zero',hex:'Hex',teodoro:'Teodoro, il Collezionista'};
+const RECLUTE_TXT=`cromagn;3;volley;Dardi del branco;firstcrit
+iska;4;smoke;Polvere di brace;stun
+catalhoyuk;2;heal;Pane del villaggio;regen
+selvaggia;1;aura;Furia selvaggia;lowhp
+enheduanna;2;tide;Inno alla luna;bias
+gilgamesh;1;legion;Colpo di Uruk;atkbuf
+axotas;3;arrows;Salto del toro;multi
+hiram;1;guard;Mura di Tiro;def
+tanit;2;hack;Marea di Tanit;clean
+maitreyi;2;heal;Dialogo dell'anima;regen
+wukong;4;charm;Settantadue trasformazioni;stun
+pericle;1;guard;Lunghe mura;def
+eracle;1;aura;Dodicesima fatica;lowhp
+alessandro;1;exec;Carica di Gaugamela;atkbuf
+talestri;3;volley;Frecce delle Amazzoni;firstcrit
+sofonisba;4;smoke;Coppa di Cirta;stun
+vedovaqing;4;paint;Vele di cinabro;bias
+fioccogiada;3;barrage;Tempesta di neve;firstcrit
+augusto;1;legion;Colpo dell'Imperatore;atkbuf
+titocallido;1;exec;Furia dell'arena;lowhp
+guanyu;1;legion;Lama della luna verde;atkbuf
+zhangqian;3;arrows;Via della Seta;multi
+elenaflavia;2;heal;Pellegrinaggio;regen
+ipazia;2;hack;Teorema di Alessandria;clean
+odoacre;1;exec;Fine dell'Impero;def
+artu;1;legion;Spada della roccia;atkbuf
+teodora;4;charm;Porpora imperiale;stun
+crisanto;3;arrows;Tessere di mosaico;multi
+dihya;1;aura;Ultima resistenza;lowhp
+antarah;3;volley;Versi e frecce;firstcrit
+dhuoda;2;heal;Manuale per il figlio;regen
+bradamante;1;guard;Lancia d'oro;def
+leif;3;barrage;Rotta di Vinland;multi
+lagertha;4;smoke;Scudo e fumo;firstcrit
+khwarizmi;2;hack;Algoritmo;clean
+liqingzhao;2;tide;Poesia della pioggia;bias
+sherazade;4;charm;Mille e una notte;stun
+linchong;3;volley;Lancia della palude;firstcrit
+cerulario;2;heal;Liturgia di Santa Sofia;regen
+teofano;4;paint;Inchiostro proibito;bias
+saladino;1;legion;Spada di Hattin;atkbuf
+rashid;4;smoke;Il Silenzioso;stun
+matilde;1;guard;Rocca di Canossa;def
+teodolinda;2;heal;Corona ferrea;regen
+sorghaghtani;3;volley;Frecce dell'Orda;multi
+sohayato;3;volley;Vento divino;firstcrit
+caterina;2;heal;Lettere di fuoco;regen
+albane;4;smoke;Mantello di corvo;stun
+leonardo;3;barrage;Macchine da guerra;multi
+tancredi;3;arrows;Balestra a ripetizione;multi
+mara;2;tide;Diplomazia serba;bias
+giustiniani;1;guard;Ultime mura;def
+colombo;3;volley;Terra in vista;firstcrit
+ramiro;4;paint;Oro falso;bias
+malinche;4;charm;Lingua di due mondi;stun
+nayeli;3;arrows;Raggio del sole;multi
+katharina;2;hack;Tesi sulla porta;clean
+agnese;4;paint;Erbe di Benevento;bias
+galileo;3;barrage;Eppur si muove;multi
+munchhausen;3;volley;Palla di cannone;firstcrit
+okuni;4;charm;Danza kabuki;stun
+richelieu;2;hack;Ragion di Stato;clean
+simplicius;4;smoke;Fortuna del picaro;firstcrit
+luigixiv;1;aura;Lo Stato sono io;atkbuf
+dartagnan;1;legion;Uno per tutti;lowhp
+voltaire;2;hack;Candido sarcasmo;clean
+gulliver;3;arrows;Gigante tra i lillipuziani;multi
+elizabethfry;2;heal;Riforma delle carceri;regen
+elizabethlavenza;4;paint;Ombre di Ginevra;bias
+washington;1;guard;Traversata del Delaware;def
+ichabod;4;smoke;Fuga da Sleepy Hollow;stun
+olympe;2;tide;Diritti della cittadina;bias
+aurore;3;barrage;Carabina incantata;firstcrit
+cristinabelgiojoso;2;heal;Ospedali di Roma;regen
+jeanvaljean;1;aura;Forza del forzato;lowhp
+cavour;2;hack;Il Tessitore;clean
+rosalia;4;charm;Ballo di palazzo;stun
+harriet;3;volley;Stella polare;firstcrit
+cole;3;barrage;Sei colpi;multi
+curie;2;tide;Radiazione;bias
+nemo;1;exec;Rostro del Nautilus;def
+wilson;2;heal;Quattordici punti;regen
+ida;4;smoke;Trincea di fumo;firstcrit
+kollontaj;1;exec;Assalto rosso;lowhp
+vera;3;arrows;Steppa bianca;multi
+arendt;2;tide;Vita activa;bias
+jackcalloway;4;paint;Idolo d'oro;bias
+nancywake;3;volley;Topo bianco;firstcrit
+margot;4;charm;Agente doppio;stun
+kennedy;1;legion;Nuova frontiera;atkbuf
+rexvalentine;3;barrage;Gadget atomico;multi
+gandhi;2;heal;Marcia del sale;regen
+nia;4;paint;Farfalle gialle;bias
+gorbaciov;1;guard;Glasnost;def
+ilse;4;smoke;Colpo dal tetto;stun
+malika;2;hack;Penna d'oro;clean
+zero;3;barrage;Codice zero;multi`;
+/* testi delle abilità (i valori sono quelli programmati in battle.js) */
+const RC_SK={exec:['Colpisce tutti i nemici con ATK ×4.',5],legion:['Colpisce il bersaglio con ATK ×6.',5],aura:['ATK ×8 sul bersaglio; costa il 10% degli HP della squadra.',5],
+ guard:['Per i prossimi 2 attacchi nemici la squadra subisce metà danni.',4],heal:['Ripristina il 20% degli HP massimi della squadra.',4],tide:['6 gemme diventano blu.',4],
+ hack:['Ripulisce la board da blocchi, sigilli e bombe; crea 2 blocchi abilità.',5],arrows:['Trasforma 3 gemme in blocchi Freccia.',5],volley:['5 colpi da ATK ×1,5 su nemici a caso.',4],
+ barrage:['3 raffiche su tutti i nemici da ATK ×2.',5],paint:['Fino a 5 gemme del colore più diffuso diventano gialle.',3],charm:['Tutti i nemici ritardano il prossimo attacco di 2 turni.',5],
+ smoke:['Colpisce tutti i nemici con ATK ×3; la squadra recupera il 10% di HP.',5]};
+const RC_PS={atkbuf:'Passiva: +10% ATK a tutta la squadra.',lowhp:'Passiva: sotto il 30% di HP la sua ATK aumenta del 50%.',def:'Passiva: la squadra subisce il 10% di danni in meno.',
+ regen:'Passiva: la squadra recupera il 3% degli HP massimi ogni turno.',clean:'Passiva: a ogni turno libera una gemma bloccata, ardente o murata.',
+ firstcrit:'Passiva: il primo colpo di ogni ondata infligge danno doppio.',multi:'Passiva: i suoi attacchi colpiscono due volte (il secondo colpo al 40%).',
+ stun:'Passiva: ogni attacco ha il 15% di probabilità di ritardare il nemico colpito.',bias:'Passiva: dalla board cadono più gemme del suo colore.'};
+const RC_EL={1:'fire',2:'water',3:'earth',4:'light'};
+/* segnaposto: medaglione con l'iniziale nel colore della classe (carta 480×720, chibi 240×300) */
+function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),col=CLSC[cls],r=Math.min(W,H)*.36;
+ if(card){x.fillStyle='#1c1238';x.fillRect(0,0,W,H)}
+ x.beginPath();x.arc(W/2,H*.45,r,0,7);x.fillStyle=col;x.fill();x.lineWidth=r*.08;x.strokeStyle='#ffe7a8';x.stroke();
+ x.fillStyle='#fff';x.font=`700 ${r*1.1}px Cinzel,serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(name.replace(/^(Prof\.|Agente|Re|Capitano) /,'')[0],W/2,H*.47);
+ if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
+const RECLUTE=[];
+RECLUTE_TXT.trim().split('\n').forEach(l=>{const[id,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===id);if(j<0)return;const c=4+j,E=EPOCHE[j];
+ const r=c<=33?2:c<=69?3:4,name=EP_SPK[id]||id;
+ if(HERO[id])return;
+ const lines=[];E.lv.forEach(L=>['pre','post'].forEach(k=>(L[k]||[]).forEach(x=>{if(x[0]===id&&x[1].length>=20&&x[1].length<=110&&!x[2])lines.push(x[1])})));
+ const q=lines.length>=3?[lines[0],lines[Math.floor(lines.length/2)],lines[lines.length-1]]:lines.length?lines:['Eccomi.'];
+ const h={id,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
+  sk:{id:sk,n:skn,d:RC_SK[sk][0],cd:RC_SK[sk][1]},ps:{id:ps,d:RC_PS[ps],...(ps==='bias'?{el:RC_EL[cls]}:{})},bio:E.rec.join||'',q};
+ A[h.chibi]=rcPh(name,cls,240,300);A[h.card]=rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
+/* reclute della storia che esistono già come personaggi (Elena di Troia, Giulio Cesare) */
+EPOCHE.forEach((E,j)=>{const h=E.rec&&HERO[E.rec.id];if(h&&!h.rc)h.storyCh=4+j});
+
 /* mondi oltre i portali: ogni mondo è un episodio di 3 livelli con nemici e scenario propri */
 const GIM={lock:{d:'non si possono collegare finché il contatore non scade, oppure finché una catena le tocca'},
  burn:{d:'se non le distruggi prima che il contatore arrivi a zero, esplodono e feriscono la squadra'},
@@ -2471,7 +2641,7 @@ Object.keys(ST7).map(Number).forEach(c=>{const bi=STAGES.findIndex(s=>s.ch===c&&
 
 Object.entries(GNOCCO).forEach(([id,q])=>{const st=STORY[id]=STORY[id]||{};if(q.pre)st.pre=[...(st.pre||[]),...q.pre];if(q.post)st.post=[...(st.post||[]),...q.post]});
 
-Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
+Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start&&!h.rc).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
 Object.entries(RSTORY).forEach(([id,r])=>{const st=STORY[r.meet[0]]=STORY[r.meet[0]]||{};st.pre=[...(st.pre||[]),...r.meet[1]]});
 let joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(S.stars[ch+'-'+i]||0),0);
 
@@ -2651,7 +2821,7 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
    addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[p],ch,cat:'best'})})});
  ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
- HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
+ HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest||h.rc?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
   addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:h.guest?['valle','antichi','futuri']:[HP[h.id]],cat:'spec',fx:'holo'});
   addCard({id:'c:'+h.id,t:'hero',r:8,n:h.name+' · corona',hero:h.id,img:A[h.card||h.chibi],pack:['valle','antichi','futuri'],cat:'spec',fx:'gold'})});
  [['lumen','Gufo Lumen','valle'],['collezionista','Il Collezionista','antichi'],['gnocco','Gnocco','futuri']].forEach(([k,n,p])=>addCard({id:'p:'+k,t:'npc',r:6,n,img:'img/pt_'+k+'.jpg',pack:[p],cat:'spec'}))})();
@@ -3044,7 +3214,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'))}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${st.lv/30*100}%"></em><small>Liv. ${st.lv}/30</small></span></button>`
-  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★'}</small></span></div>`}).join('')}</div>`}
+  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
@@ -3110,7 +3280,7 @@ function nWaves(c,s,boss){if(boss)return c<=7?2:3;if(c<=3)return s>=4?3:2;if(c<=
 /* potenza di riferimento: eroine reclutabili fino a quel capitolo (le 4 più forti), livello atteso, evoluzioni tipiche ed equipaggiamento */
 const EVO_AT=c=>c<=2?0:c<=4?1:c<=7?2:c<=9?3:4;
 function refTeam(i){const c=MAIN[i].ch,L=Math.round(lvAt(i-1));
- const pool=HEROES.filter(h=>h.start||(h.ch&&h.ch<c)).map(h=>{const k=KEYS[h.r],e=EVM[Math.min(EVO_AT(c),6)];return{atk:CURVES[k].atk[L-1]*e,hp:CURVES[k].hp[L-1]*e}}).sort((a,b)=>b.atk-a.atk).slice(0,4);
+ const pool=HEROES.filter(h=>!h.rc&&(h.start||(h.ch&&h.ch<c))).map(h=>{const k=KEYS[h.r],e=EVM[Math.min(EVO_AT(c),6)];return{atk:CURVES[k].atk[L-1]*e,hp:CURVES[k].hp[L-1]*e}}).sort((a,b)=>b.atk-a.atk).slice(0,4);
  const x=i/(NMAIN-1),wAtk=3+150*Math.pow(x,1.6),gHp=250+5200*Math.pow(x,1.5);
  return{atk:pool.reduce((a,h)=>a+h.atk,0)/4+wAtk,hp:pool.reduce((a,h)=>a+h.hp+gHp,0)}}
 /* fattori tarati con le simulazioni (bot attento e bot distratto, 10+10 partite per livello) */
@@ -3385,14 +3555,14 @@ RAR[9]={s:'✦',n:'Variante 1'};PTS_COST[9]=99999;
 VER.v={r:9,n:'Variante 1',b:1.35,v:10,fx:'v1'};VORD.push('v');
 const V1_PACK=.003,V1_BOSS=10,V1_MONTH=28;
 const v1Chibi=h=>'img/v1_'+h.id+'Chibi.png',v1Card=h=>'img/v1_'+h.id+'Card.jpg';
-HEROES.filter(h=>!h.guest).forEach(h=>addCard({id:'v:'+h.id,t:'hero',r:9,n:h.name+' · Variante 1',hero:h.id,img:v1Card(h),pack:[],cat:'v1',fx:'v1'}));
+HEROES.filter(h=>!h.guest&&!h.rc).forEach(h=>addCard({id:'v:'+h.id,t:'hero',r:9,n:h.name+' · Variante 1',hero:h.id,img:v1Card(h),pack:[],cat:'v1',fx:'v1'}));
 /* arte: la versione in campo decide illustrazione e chibi */
 const _ha=heroArt;heroArt=function(h){return hver(h)==='v'?v1Card(h):_ha(h)};
 function heroChibi(h){return hver(h)==='v'?v1Chibi(h):A[h.chibi]}
 /* collezione a parte */
 ACAT.splice(2,0,['v1','Variante 1']);
 /* scelta della Variante 1 da assegnare: prima i personaggi posseduti che non l'hanno ancora */
-function v1Pick(){const c=ensureC(),own=HEROES.filter(h=>owned(h)&&!h.guest),miss=own.filter(h=>!c.cards['v:'+h.id]);const pool=miss.length?miss:own;return CARD['v:'+pool[Math.random()*pool.length|0].id]}
+function v1Pick(){const c=ensureC(),own=HEROES.filter(h=>owned(h)&&!h.guest&&!h.rc),miss=own.filter(h=>!c.cards['v:'+h.id]);const pool=miss.length?miss:own;return CARD['v:'+pool[Math.random()*pool.length|0].id]}
 async function v1Give(why){const card=v1Pick();if(!card)return null;const g=grant(card);save();
  if(typeof cardReveal==='function'){await cardReveal([{card,isNew:g.isNew,note:why}],{title:'Variante 1!',chest:1});$('pkov').classList.remove('on')}
  return card}
@@ -3721,7 +3891,7 @@ for(let i=STAGES.length-1;i>=0;i--)if(V1_BONUS.includes(STAGES[i]))STAGES.splice
 const V1_CH={},V1_STORY={};for(let c=4;c<=11;c++)V1_CH[c]=CHAPTERS[c];
 V1_BONUS.forEach(s=>{if(STORY[s.id]){V1_STORY[s.id]=STORY[s.id];delete STORY[s.id]}});
 for(let c=4;c<=11;c++)delete CHAPTERS[c];
-HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest)h.bonus=1});
+HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest&&!h.rc)h.bonus=1});
 
 /* aspetto provvisorio per capitolo: sfondo/mappa esistenti, tinta, nemici e sprite del boss */
 const EP_LOOK={
@@ -3827,41 +3997,7 @@ const EP_LOOK={
  f50:{bg:'anime',map:'map_anime',tint:['#ff2aff',.26],mob:['anime_3','anime_1','anime_2','anime_0'],bs:'anime_b',wk:'fire'},
  e51:{bg:'grecia',map:'map_grecia',tint:['#e8e0d0',.55],mob:['grecia_3','anime_3','grecia_1','anime_1'],bs:'anime_b',wk:'light'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
-const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
- enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
- hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart',
- maitreyi:'Maitreyi',ashoka:'Ashoka',wukong:'Sun Wukong',xiwangmu:'Xiwangmu',pericle:'Pericle',aspasia:'Aspasia',eracle:'Eracle',atena:'Atena',
- alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',cornelia:'Cornelia',
- sofonisba:'Sofonisba',duro:'Duro di Gergovia',vedovaqing:'Vedova Qing',qin:'Qin Shi Huang',fioccogiada:'Fiocco di Giada',spadavento:'Spada del Vento',
- budai:'Budai, il Monaco Ridente',
- augusto:'Ottaviano Augusto',livia:'Livia Drusilla',titocallido:'Tito Callido',lucilla:'Lucilla',guanyu:'Guan Yu',diaochan:'Diaochan',
- zhangqian:'Zhang Qian',banzhao:'Ban Zhao',elenaflavia:'Elena Flavia Giulia',costantino:'Costantino I',ipazia:'Ipazia',cassiovaro:'Cassio Varo',
- odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata',
- dihya:'Dihya «la Kahina»',hassan:"Hassan ibn al-Nu'man",antarah:'Antarah ibn Shaddad',layla:'Layla',dhuoda:'Dhuoda',carlomagno:'Carlo Magno',
- bradamante:'Bradamante',orlando:'Orlando',leif:'Leif Erikson',freydis:'Freydís Eiríksdóttir',lagertha:'Lagertha',ragnar:'Ragnar Lodbrok',
- khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang',
- cerulario:'Michele Cerulario',zoe:'Zoe Porfirogenita',teofano:'Teofano',guglielmo:'Guglielmo da Volpiano',saladino:'Saladino',eleonora:"Eleonora d'Aquitania",
- rashid:'Rashid il Silenzioso',sibilla:'Sibilla di Gerusalemme',matilde:'Matilde di Canossa',federico:'Federico Barbarossa',teodolinda:'Teodolinda',smargiasso:'Ser Smargiasso',
- sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo',
- leonardo:'Leonardo da Vinci',isabellaeste:"Isabella d'Este",tancredi:'Tancredi Vallombrosa',caterinasforza:'Caterina Sforza',mara:'Mara Branković',maometto:'Maometto II',
- giustiniani:'Giovanni Giustiniani Longo',anna:'Anna Notaras',colombo:'Cristoforo Colombo',isabellacastiglia:'Isabella di Castiglia',ramiro:'Ramiro Lestofante',itzel:'Itzel',
- malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust',
- galileo:'Galileo Galilei',merian:'Maria Sibylla Merian',munchhausen:'Barone di Münchhausen',margaret:'Margaret Cavendish',okuni:'Izumo no Okuni',ieyasu:'Tokugawa Ieyasu',
- hotaru:'Hotaru',musashi:'Miyamoto Musashi',richelieu:'Cardinale Richelieu',cristina:'Cristina di Svezia',simplicius:'Simplicius Simplicissimus',mammapagnotta:'Mamma Pagnotta',
- luigixiv:'Luigi XIV',maintenon:'Madame de Maintenon',dartagnan:"D'Artagnan",milady:'Milady de Winter',voltaire:'Voltaire',emilie:'Émilie du Châtelet',
- gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle',
- elizabethfry:'Elizabeth Fry',watt:'James Watt',elizabethlavenza:'Elizabeth Lavenza',victor:'Victor Frankenstein',washington:'George Washington',abigail:'Abigail Adams',
- ichabod:'Ichabod Crane',katrina:'Katrina Van Tassel',olympe:'Olympe de Gouges',napoleone:'Napoleone Bonaparte',aurore:'Aurore de Valmont',dantes:'Edmond Dantès',
- cristinabelgiojoso:'Cristina di Belgiojoso',metternich:'Klemens von Metternich',jeanvaljean:'Jean Valjean',javert:'Javert',cavour:'Camillo Benso di Cavour',anita:'Anita Garibaldi',
- rosalia:'Rosalia',principe:'Principe di Montefalco',
- harriet:'Harriet Tubman',ferrocatene:'Gen. Cornelius Ferrocatene',cole:'Cole Harlan',rosamunda:'Rosamunda Delacroix',curie:'Marie Curie',edison:'Thomas Edison',
- nemo:'Capitano Nemo',mina:'Mina Harker',wilson:'Woodrow Wilson',kaiserbaffobronzo:'Kaiser Baffobronzo',ida:'Ida Croce',hans:'Hans Lindner',
- kollontaj:'Aleksandra Kollontaj',lenin:'Vladimir Lenin',vera:'Vera Snežnaja',rasputin:'Rasputin',arendt:'Hannah Arendt',grandeoratore:'Il Grande Oratore',
- jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy',
- nancywake:'Nancy Wake',churchill:'Winston Churchill',margot:'Agente Margot Laine',tomvaliant:'Tom Valiant',kennedy:'John F. Kennedy',cajka:'Comandante Čajka',
- rexvalentine:'Agente Rex Valentine',amarasol:'Amara Sol',gandhi:'Mahatma Gandhi',indiragandhi:'Indira Gandhi',nia:'Nia',ravianand:'Ravi Anand',
- gorbaciov:'Michail Gorbačëv',rautenmutti:'Kanzlerin Rautenmutti',ilse:'Ilse Frost',lukasbrandt:'Lukas Brandt',malika:'Malika Pennadoro',timragnatela:'Sir Tim Ragnatela',
- zero:'Zero',hex:'Hex',teodoro:'Teodoro, il Collezionista'};
+/* EP_SPK (nomi dei personaggi delle epoche) è in reclute.js, che lo usa prima */
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -3994,6 +4130,9 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
 V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_CH[c],{lab:'Mondo bonus'});
  const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
+
+/* Elena di Troia e Giulio Cesare: personaggi dei mondi bonus che la storia recluta anche nel loro capitolo */
+HEROES.forEach(h=>{if(h.storyCh)h.join2=lastOf(h.storyCh)});
 
 
 /* meccaniche della board (lockTurn / Ignite / door_crash del motore originale) */
@@ -4180,10 +4319,10 @@ async function checkWave(enemyTurn){if(!alive().length){await sleep(700);wave++;
  if(!alive().length){checkWave(false);return}
  ensureMove();busy=false}
 /* fine livello: stelle, oro, EXP con le curve originali, oggetto trovato */
-function recruitCheck(){const h=HEROES.find(x=>!x.start&&joinStage(x)===stage.id);if(!h)return null;const st=S.heroes[h.id];
- const cc=ensureC().cards;if(st.own){cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,dup:1}}if(chStars(h.ch)>=h.need){st.own=1;{const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}const ae=Math.round(S.team.reduce((a,id)=>a+(S.heroes[id].ev||0),0)/S.team.length);if((st.ev||0)<ae)st.ev=ae}cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,join:1}}return{h,wait:1}}
+function recruitCheck(){const h=HEROES.find(x=>!x.start&&(joinStage(x)===stage.id||x.join2===stage.id));if(!h)return null;const st=S.heroes[h.id];
+ const cc=ensureC().cards;if(st.own){cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,dup:1}}if(h.join2===stage.id||chStars(h.ch)>=h.need){st.own=1;{const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}const ae=Math.round(S.team.reduce((a,id)=>a+(S.heroes[id].ev||0),0)/S.team.length);if((st.ev||0)<ae)st.ev=ae}cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,join:1}}return{h,wait:1}}
 function finish(win,retired){busy=true;const st=STORY[stage.id];
- const after=()=>{const rc=win?recruitCheck():null;save();if(rc&&(rc.join||rc.wait))playDialog(rc.join?RSTORY[rc.h.id].join:RSTORY[rc.h.id].wait).then(()=>finishShow(win,retired,rc));else finishShow(win,retired,rc)};
+ const after=()=>{const rc=win?recruitCheck():null;save();if(rc&&(rc.join||rc.wait)&&RSTORY[rc.h.id]&&!rc.h.rc&&rc.h.join2!==stage.id)playDialog(rc.join?RSTORY[rc.h.id].join:RSTORY[rc.h.id].wait).then(()=>finishShow(win,retired,rc));else finishShow(win,retired,rc)};
  const chk=()=>win&&st&&st.choice&&typeof askChoice==='function'&&(!st.choice.cond||stoIf(st.choice.cond))&&!stoS().done[stage.id]?askChoice(stage.id,st.choice).then(after):after();
  if(win&&st&&st.post&&!S.seen[stage.id+'o']){setTimeout(()=>playDialog(st.post).then(()=>{S.seen[stage.id+'o']=1;save();chk()}),600);return}chk()}
 function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[],drop=null,dropNew=false,cp=null;

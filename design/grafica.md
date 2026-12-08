@@ -92,3 +92,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-03: barra in basso più bassa e trasparente; battaglia con griglia in fondo e scena più alta.
 - 2026-12-08 (v2): annotati i lavori per i set di armature (lista in `design/set-armature.md`), la mappa della Tana del Tasso e le schede dei mondi bonus. Pallino del colore di classe nella scheda dell'oggetto (`CLSC` in game.js).
 - 2026-12-08 (v2): lista completa delle grafiche dei capitoli 4-104 in `design/grafiche-capitoli.md` (101 mappe, 101 sfondi, 404 nemici comuni, 101 sprite di boss, 202 personaggi nuovi da ritrarre, 5 illustrazioni dei finali), generata dai dati del gioco.
+- 2026-12-08 (v2): `grafiche-capitoli.md` aggiornata: le 97 reclute sono giocabili e servono 7 immagini ciascuna come gli eroi esistenti; nemici comuni e boss con sprite di battaglia e carta del Bestiario come quelli esistenti. Segnaposto delle reclute disegnati in `reclute.js` (`rcPh`).

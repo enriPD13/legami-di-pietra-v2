@@ -14,7 +14,7 @@ for(let i=STAGES.length-1;i>=0;i--)if(V1_BONUS.includes(STAGES[i]))STAGES.splice
 const V1_CH={},V1_STORY={};for(let c=4;c<=11;c++)V1_CH[c]=CHAPTERS[c];
 V1_BONUS.forEach(s=>{if(STORY[s.id]){V1_STORY[s.id]=STORY[s.id];delete STORY[s.id]}});
 for(let c=4;c<=11;c++)delete CHAPTERS[c];
-HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest)h.bonus=1});
+HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest&&!h.rc)h.bonus=1});
 
 /* aspetto provvisorio per capitolo: sfondo/mappa esistenti, tinta, nemici e sprite del boss */
 const EP_LOOK={
@@ -120,41 +120,7 @@ const EP_LOOK={
  f50:{bg:'anime',map:'map_anime',tint:['#ff2aff',.26],mob:['anime_3','anime_1','anime_2','anime_0'],bs:'anime_b',wk:'fire'},
  e51:{bg:'grecia',map:'map_grecia',tint:['#e8e0d0',.55],mob:['grecia_3','anime_3','grecia_1','anime_1'],bs:'anime_b',wk:'light'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
-const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
- enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
- hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart',
- maitreyi:'Maitreyi',ashoka:'Ashoka',wukong:'Sun Wukong',xiwangmu:'Xiwangmu',pericle:'Pericle',aspasia:'Aspasia',eracle:'Eracle',atena:'Atena',
- alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',cornelia:'Cornelia',
- sofonisba:'Sofonisba',duro:'Duro di Gergovia',vedovaqing:'Vedova Qing',qin:'Qin Shi Huang',fioccogiada:'Fiocco di Giada',spadavento:'Spada del Vento',
- budai:'Budai, il Monaco Ridente',
- augusto:'Ottaviano Augusto',livia:'Livia Drusilla',titocallido:'Tito Callido',lucilla:'Lucilla',guanyu:'Guan Yu',diaochan:'Diaochan',
- zhangqian:'Zhang Qian',banzhao:'Ban Zhao',elenaflavia:'Elena Flavia Giulia',costantino:'Costantino I',ipazia:'Ipazia',cassiovaro:'Cassio Varo',
- odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata',
- dihya:'Dihya «la Kahina»',hassan:"Hassan ibn al-Nu'man",antarah:'Antarah ibn Shaddad',layla:'Layla',dhuoda:'Dhuoda',carlomagno:'Carlo Magno',
- bradamante:'Bradamante',orlando:'Orlando',leif:'Leif Erikson',freydis:'Freydís Eiríksdóttir',lagertha:'Lagertha',ragnar:'Ragnar Lodbrok',
- khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang',
- cerulario:'Michele Cerulario',zoe:'Zoe Porfirogenita',teofano:'Teofano',guglielmo:'Guglielmo da Volpiano',saladino:'Saladino',eleonora:"Eleonora d'Aquitania",
- rashid:'Rashid il Silenzioso',sibilla:'Sibilla di Gerusalemme',matilde:'Matilde di Canossa',federico:'Federico Barbarossa',teodolinda:'Teodolinda',smargiasso:'Ser Smargiasso',
- sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo',
- leonardo:'Leonardo da Vinci',isabellaeste:"Isabella d'Este",tancredi:'Tancredi Vallombrosa',caterinasforza:'Caterina Sforza',mara:'Mara Branković',maometto:'Maometto II',
- giustiniani:'Giovanni Giustiniani Longo',anna:'Anna Notaras',colombo:'Cristoforo Colombo',isabellacastiglia:'Isabella di Castiglia',ramiro:'Ramiro Lestofante',itzel:'Itzel',
- malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust',
- galileo:'Galileo Galilei',merian:'Maria Sibylla Merian',munchhausen:'Barone di Münchhausen',margaret:'Margaret Cavendish',okuni:'Izumo no Okuni',ieyasu:'Tokugawa Ieyasu',
- hotaru:'Hotaru',musashi:'Miyamoto Musashi',richelieu:'Cardinale Richelieu',cristina:'Cristina di Svezia',simplicius:'Simplicius Simplicissimus',mammapagnotta:'Mamma Pagnotta',
- luigixiv:'Luigi XIV',maintenon:'Madame de Maintenon',dartagnan:"D'Artagnan",milady:'Milady de Winter',voltaire:'Voltaire',emilie:'Émilie du Châtelet',
- gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle',
- elizabethfry:'Elizabeth Fry',watt:'James Watt',elizabethlavenza:'Elizabeth Lavenza',victor:'Victor Frankenstein',washington:'George Washington',abigail:'Abigail Adams',
- ichabod:'Ichabod Crane',katrina:'Katrina Van Tassel',olympe:'Olympe de Gouges',napoleone:'Napoleone Bonaparte',aurore:'Aurore de Valmont',dantes:'Edmond Dantès',
- cristinabelgiojoso:'Cristina di Belgiojoso',metternich:'Klemens von Metternich',jeanvaljean:'Jean Valjean',javert:'Javert',cavour:'Camillo Benso di Cavour',anita:'Anita Garibaldi',
- rosalia:'Rosalia',principe:'Principe di Montefalco',
- harriet:'Harriet Tubman',ferrocatene:'Gen. Cornelius Ferrocatene',cole:'Cole Harlan',rosamunda:'Rosamunda Delacroix',curie:'Marie Curie',edison:'Thomas Edison',
- nemo:'Capitano Nemo',mina:'Mina Harker',wilson:'Woodrow Wilson',kaiserbaffobronzo:'Kaiser Baffobronzo',ida:'Ida Croce',hans:'Hans Lindner',
- kollontaj:'Aleksandra Kollontaj',lenin:'Vladimir Lenin',vera:'Vera Snežnaja',rasputin:'Rasputin',arendt:'Hannah Arendt',grandeoratore:'Il Grande Oratore',
- jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy',
- nancywake:'Nancy Wake',churchill:'Winston Churchill',margot:'Agente Margot Laine',tomvaliant:'Tom Valiant',kennedy:'John F. Kennedy',cajka:'Comandante Čajka',
- rexvalentine:'Agente Rex Valentine',amarasol:'Amara Sol',gandhi:'Mahatma Gandhi',indiragandhi:'Indira Gandhi',nia:'Nia',ravianand:'Ravi Anand',
- gorbaciov:'Michail Gorbačëv',rautenmutti:'Kanzlerin Rautenmutti',ilse:'Ilse Frost',lukasbrandt:'Lukas Brandt',malika:'Malika Pennadoro',timragnatela:'Sir Tim Ragnatela',
- zero:'Zero',hex:'Hex',teodoro:'Teodoro, il Collezionista'};
+/* EP_SPK (nomi dei personaggi delle epoche) è in reclute.js, che lo usa prima */
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -287,3 +253,6 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
 V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_CH[c],{lab:'Mondo bonus'});
  const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
+
+/* Elena di Troia e Giulio Cesare: personaggi dei mondi bonus che la storia recluta anche nel loro capitolo */
+HEROES.forEach(h=>{if(h.storyCh)h.join2=lastOf(h.storyCh)});
