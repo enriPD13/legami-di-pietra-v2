@@ -54,7 +54,17 @@ const EP_LOOK={
  e19:{bg:'egitto',map:'map_egitto',tint:['#2affd0',.22],mob:['egitto_2','egitto_0','egitto_3','egitto_1'],bs:'egitto_b',wk:'earth'},
  e20:{bg:'sengoku',map:'map_sengoku',tint:['#9aff8a',.20],mob:['sengoku_1','sengoku_2','sengoku_0','sengoku_3'],bs:'sengoku_b',wk:'light'},
  f19:{bg:'egitto',map:'map_egitto',tint:['#6a2aff',.36],mob:['egitto_1','anime_2','egitto_3','anime_0'],bs:'anime_b',wk:'fire'},
- f20:{bg:'sengoku',map:'map_sengoku',tint:['#3a6a4a',.36],mob:['sengoku_3','sengoku_0','sengoku_2','sengoku_1'],bs:'sengoku_b',wk:'water'}};
+ f20:{bg:'sengoku',map:'map_sengoku',tint:['#3a6a4a',.36],mob:['sengoku_3','sengoku_0','sengoku_2','sengoku_1'],bs:'sengoku_b',wk:'water'},
+ e21:{bg:'roma',map:'map_roma',tint:['#b04aff',.24],mob:['roma_1','roma_2','roma_0','roma_3'],bs:'roma_b',wk:'earth'},
+ f21:{bg:'roma',map:'map_roma',tint:['#3a2a1a',.42],mob:['roma_3','grecia_2','roma_0','grecia_1'],bs:'roma_b',wk:'light'},
+ e22:{bg:'egitto',map:'map_egitto',tint:['#ffb02a',.26],mob:['egitto_1','egitto_3','egitto_0','egitto_2'],bs:'egitto_b',wk:'water'},
+ f22:{bg:'egitto',map:'map_egitto',tint:['#2a1a3a',.45],mob:['egitto_2','roma_3','egitto_0','roma_1'],bs:'roma_b',wk:'fire'},
+ e23:{bg:'roma',map:'map_roma',tint:['#2a9aff',.20],mob:['roma_0','roma_2','roma_1','roma_3'],bs:'roma_b',wk:'light'},
+ f23:{bg:'roma',map:'map_roma',tint:['#ff6ad0',.20],mob:['roma_2','roma_1','roma_3','roma_0'],bs:'roma_b',wk:'earth'},
+ e24:{bg:null,map:'bg_map',tint:['#c8d84a',.28],mob:['sengoku_0','orc','sengoku_2','orcS'],bs:'sengoku_b',wk:'fire'},
+ f24:{bg:'sengoku',map:'map_sengoku',tint:['#e8e8ff',.30],mob:['sengoku_2','sengoku_3','sengoku_1','sengoku_0'],bs:'sengoku_b',wk:'water'},
+ e25:{bg:'roma',map:'map_roma',tint:['#4a5a4a',.45],mob:['roma_3','roma_0','roma_2','roma_1'],bs:'roma_b',wk:'light'},
+ f25:{bg:'grecia',map:'map_grecia',tint:['#3a1a4a',.50],mob:['grecia_3','roma_2','grecia_1','roma_0'],bs:'grecia_b',wk:'fire'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -68,7 +78,10 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  odoacre:'Odoacre',gallaplacidia:'Galla Placidia',artu:'Re Artù',morgana:'Morgana',teodora:'Teodora',giustiniano:'Giustiniano I',crisanto:'Crisanto',teodata:'Teodata',
  dihya:'Dihya «la Kahina»',hassan:"Hassan ibn al-Nu'man",antarah:'Antarah ibn Shaddad',layla:'Layla',dhuoda:'Dhuoda',carlomagno:'Carlo Magno',
  bradamante:'Bradamante',orlando:'Orlando',leif:'Leif Erikson',freydis:'Freydís Eiríksdóttir',lagertha:'Lagertha',ragnar:'Ragnar Lodbrok',
- khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang'};
+ khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang',
+ cerulario:'Michele Cerulario',zoe:'Zoe Porfirogenita',teofano:'Teofano',guglielmo:'Guglielmo da Volpiano',saladino:'Saladino',eleonora:"Eleonora d'Aquitania",
+ rashid:'Rashid il Silenzioso',sibilla:'Sibilla di Gerusalemme',matilde:'Matilde di Canossa',federico:'Federico Barbarossa',teodolinda:'Teodolinda',smargiasso:'Ser Smargiasso',
+ sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});

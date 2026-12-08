@@ -11,7 +11,7 @@ def line(m,cond=None):
     l=[m.group('id'),clean(m.group('tx'))]
     if cond:l.append(cond)
     return l
-LRE=re.compile(r'^\* (?:\*\((?:Se scelto|Solo se) (?P<c>[^)]*)\)\* )?`\[(?P<id>\w+)\] (?P<tx>.*)`$')
+LRE=re.compile(r'^\* (?:\*\((?:Se scelto|Se|Solo se) (?P<c>[^)]*)\)\* )?`\[(?P<id>\w+)\] (?P<tx>.*)`$')
 def cond(t):
     """`a` = sì / `a` = no / `a` ≠ sì, uniti da ' e ' oppure ' o ' -> {f,v} | {all:[..]} | {any:[..]}"""
     if not t:return None

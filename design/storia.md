@@ -90,6 +90,7 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - [ ] Rileggere tutti i dialoghi per lunghezza delle battute e ripetizioni.
 
 ## Registro
+- 2026-12-08 (v2): epoche 21-25 e filler 21-25 inseriti (capitoli 44-53). Tolte in automatico 102 battute già usate in capitoli precedenti, 86 delle quali copiate dal blocco 16-20; riscritta a mano l'eco del Collezionista nell'epoca 22.
 - 2026-12-08 (v2): epoche 16-20 e filler 16-20 (capitoli 34-43) inseriti dalla versione corretta di Gemini, dopo un primo invio respinto (personaggi fuori lista, 1 battuta su 3 ripetuta). L'epoca 20 ha il rientro di Aurea (solo se cacciata) sul primo livello, prima del dilemma della storia. Ordine: E19, E20, F19, F20.
 - 2026-12-08 (v2): epoche 11-15 e filler 11-15 inseriti come capitoli 24-33. Il filler 12 viene prima dell'epoca 12. Svolta di Aurea con 3 strade, e battute condizionate nei capitoli successivi.
 - 2026-12-08 (v2): epoche 6-10 e filler 6-10 inseriti come capitoli 14-23. Qualità migliore del blocco precedente: Budai entra nell'epoca 6, Gnocco torna con le sue gag, il Collezionista compare una sola volta.
