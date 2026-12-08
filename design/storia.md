@@ -89,6 +89,9 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - [ ] Verificare la coerenza dei nomi e degli elementi dopo il cambio di colori (Bramante, Rancore, IX-9 e Grifo hanno cambiato elemento).
 - [ ] Rileggere tutti i dialoghi per lunghezza delle battute e ripetizioni.
 
+- [ ] **Mondi bonus:** spiegare come la squadra raggiunge gli 8 mondi della v1 e la Tana del Tasso (strumento magico o tecnologico da decidere). I loro dialoghi sono quelli della v1 e parlano ancora del Collezionista fuggito oltre i portali: da riadattare.
+- [ ] **Tana del Tasso:** i livelli G-1…G-6 non hanno dialoghi (c'è solo la sfida finale a Grifo).
+
 ## Registro
 - 2026-12-08 (v2): i paragrafi dei ricordi negli epiloghi ora sono diversi per ogni finale (crepe, perdite, cose belle, legami scelti, verità). Corretti due rami: la morte di Gnocco dipende solo da `gnocco_salvato`; il rientro di Aurea avviene nella Cina Song, non «d'oltremare».
 - 2026-12-08 (v2): epiloghi lunghi di Gemini inseriti (`EPILOGHI`). Ogni giocatore legge circa 400-480 parole, con frasi che cambiano secondo chi è vivo o presente. Tolto «all'epoca trenta», che rompeva l'immersione.
@@ -108,3 +111,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 2026-12-08: scritta la prima versione della bibbia della storia (storia ramificata, temi adulti, più finali).
 - 2026-12-08: testi spostati da `game.js` a `src/story.js`, senza modifiche al contenuto (verificato identico).
 - 2026-12-08 (v2): Nuovo ciclo attivo: le battute con `nuovo_ciclo` (prologo) ora si vedono dal ciclo II; il menu Trama mostra la galleria dei finali raggiunti (??? per quelli mancanti).
+- 2026-12-08 (v2): i mondi della v1 tornano come mondi bonus nel menu Battaglia, con i loro dialoghi; Tana del Tasso a 7 livelli (nomi e descrizioni in guest.js). Nomi dei 404 set di armature dei capitoli in `src/sets.js`.

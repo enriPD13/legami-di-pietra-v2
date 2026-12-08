@@ -21,7 +21,7 @@ const hellOpen=()=>hellRef()>=2;
 let HR=null; /* corsa in corso (solo in memoria: chiudere il gioco la annulla) */
 function hellBuild(){const c=Math.min(11,hellRef()),w=hellWeek();for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].hell)STAGES.splice(i,1);
  let sd=w*97+c*13;const rnd=()=>{sd=(sd*9301+49297)%233280;return sd/233280};
- const pool=STAGES.filter(s=>s.ch===c&&!s.world&&!s.boss).flatMap(s=>s.waves),boss=STAGES.find(s=>s.id===c+'-7');
+ const pool=STAGES.filter(s=>s.ch===c&&!s.world&&!s.boss).flatMap(s=>s.waves),boss=STAGES.find(s=>s.id===(lastOf(c)||c+'-7'));
  WCH.H=Object.assign({},chInfo(c),{n:'Porta degli Inferi'});
  for(let f=1;f<=HELL_N;f++){const n=f<=3?2:f<=7?3:4,m=.78+.07*(f-1),waves=[];
   for(let k=0;k<n;k++){const last=f===HELL_N&&k===n-1,src=last?boss.waves[boss.waves.length-1]:pool[rnd()*pool.length|0],mm=last?1.5:m*(k===n-1?1.08:1);

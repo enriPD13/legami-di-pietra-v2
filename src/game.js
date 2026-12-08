@@ -3,6 +3,8 @@ const EL={fire:{n:'Fuoco',c:'#ff5a2a',d:'#8f1a08',l:'#ffd0a0'},light:{n:'Luce',c
 const ELS=Object.keys(EL);
 /* classi originali: 1 Guerriero (rosso), 2 Mago (blu), 3 Arciere (verde), 4 Ladro (giallo), 0 tutte */
 const CLS={0:'Tutte le classi',1:'Guerriero',2:'Mago',3:'Arciere',4:'Ladro'};
+/* colore fisso di ogni classe: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo */
+const CLSC={0:'#8d96a8',1:'#e0453a',2:'#3a7bff',3:'#3fbf5c',4:'#f2c230'};
 /* key = curva originale ATK/HP/EXP (card_atk/card_hp/card_exp.json), una fascia per rarità */
 const HEROES=[
  {id:'brace',name:'Brace',el:'fire',cls:1,key:101,r:3,chibi:'warriorChibi',card:'warriorCard',sc:100/243,pos:[118,350],
@@ -96,7 +98,7 @@ const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[hr(h)];
 /* ---- equipaggiamento per mondo ----
    Ogni mondo ha due set completi con la stessa struttura (22 oggetti, 242 in tutto):
    set base (negozio e tappe) e set raro (boss, forzieri, offerte), ciascuno con
-   4 armi (una per classe: Guerriero, Mago, Arciere, Ladro) + elmo, armatura, guanti, scudo, collana, anello, stivali.
+   1 arma (quella della classe del set) + elmo, armatura, guanti, scudo, collana, anello, stivali: ogni set è di una sola classe.
    Statistiche e grado crescono mondo dopo mondo; il set raro vale circa il 30% in più del base.
    Indossare più pezzi dello stesso mondo sullo stesso eroe dà il bonus di set (3 / 5 / 8 pezzi). */
 const GSET_SLOTS=['w1','w2','w3','w4','helm','armor','gloves','shield','necklace','ring','boots'];
@@ -144,8 +146,9 @@ const setCls=(w,r)=>r?(w+1)%4+1:(w-1)%4+1;
 const itemId=(w,r,i)=>1000+w*100+(r?50:0)+i;
 const ITEMS=[];
 Object.entries(GWORLD).forEach(([w,d])=>{w=+w;[0,1].forEach(r=>{const g=GGRADE[w][r],m=r?1.3:1;
- GSET_SLOTS.forEach((sl,i)=>{const wp=i<4,k=wp?(r?d.rk:d.wk)[i]:sl,atk=wp?Math.round(gAtk(w)*m):sl==='gloves'?Math.round(gAtk(w)*m*.15):0,hp=wp?0:Math.round(gHp(w)*m*GHPF[sl]/10)*10;
-  ITEMS.push({id:itemId(w,r,i),g,cls:wp?i+1:setCls(w,r),atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*(r?3:1),n:(r?d.rn:d.bn)[i]+' '+(r?d.r:d.b),k,w,rare:r})})})});
+ GSET_SLOTS.forEach((sl,i)=>{const wp=i<4;if(wp&&i!==setCls(w,r)-1)return;k=wp?(r?d.rk:d.wk)[i]:sl,atk=wp?Math.round(gAtk(w)*m):sl==='gloves'?Math.round(gAtk(w)*m*.15):0,hp=wp?0:Math.round(gHp(w)*m*GHPF[sl]/10)*10;
+  ITEMS.push({id:itemId(w,r,i),g,cls:wp?i+1:setCls(w,r),atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*(r?3:1),n:(r?d.rn:d.bn)[i]+' '+(r?d.r:d.b),k,w,set:'w'+w+'-'+r,rare:r})})})});
+/*@SETS*/
 const ITEM=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
 /* vecchi oggetti (prima dei set per mondo): servono solo a convertire gli zaini dei salvataggi esistenti */
 const OLD_ITEMS=[
@@ -180,7 +183,9 @@ let worldOpen=w=>w===1||(S.stars[(w-1)+'-7']||0)>0;
 /* il set raro di ogni mondo non si compra con l'oro: arriva dai boss, dai forzieri e dalle offerte in diamanti */
 let chDone=n=>(S.stars[n+'-7']||0)>0;
 /* negozio: il set base dei mondi aperti, dal più recente */
-const shopList=()=>ITEMS.filter(i=>!i.rare&&worldOpen(i.w)).sort((a,b)=>b.w-a.w||a.id-b.id).map(i=>i.id);
+/* negozio: set base dei mondi aperti + il set Comune degli ultimi 3 capitoli raggiunti */
+const shopList=()=>{const reach=c=>c===4?worldOpen(4):worldOpen(c),cs=Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&c<=104&&reach(c)).slice(-3);
+ return[...ITEMS.filter(i=>i.c&&!i.rare&&cs.includes(i.c)).sort((a,b)=>b.c-a.c||a.id-b.id),...ITEMS.filter(i=>i.w&&!i.rare&&(i.w<=3?worldOpen(i.w):STAGES.some(x=>x.ch==='B'+i.w&&S.stars[x.id]))).sort((a,b)=>b.w-a.w||a.id-b.id)].map(i=>i.id)};
 const ICON_P={blade:'<path d="M28 6l6 2-14 22-5-3z" fill="#e9f1ff"/><path d="M11 25l8 5-2 3-8-5z" fill="#ffcf3a"/><path d="M10 31l3 2-4 6-3-2z" fill="#8a3a12"/>',
  staff:'<path d="M12 38L30 10" stroke="#a0662a" stroke-width="4" stroke-linecap="round"/><circle cx="31" cy="9" r="6" fill="#7de3ff"/><circle cx="29" cy="7" r="2" fill="#fff"/>',
  orb:'<circle cx="22" cy="20" r="11" fill="#b06aff"/><circle cx="18" cy="16" r="4" fill="#fff8"/><path d="M13 32h18l-3 6H16z" fill="#ffcf3a"/>',
@@ -264,7 +269,8 @@ const WCH={
   d:'Castelli, risaie e clan in guerra. Il Collezionista si è fatto assumere come consigliere di un signore della guerra.',foes:'ashigaru, ronin, tengu; boss: il Signore senza volto',
   mob:['Ashigaru','Ronin','Tengu','Samurai corazzato'],boss:'Signore senza volto'}};
 ['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}});
-const chInfo=ch=>CHAPTERS[ch]||WCH[ch];
+const BCH={};/* mondi bonus del menu Battaglia (riempito in epoche.js e guest.js) */
+const chInfo=ch=>CHAPTERS[ch]||BCH[ch]||WCH[ch];
 Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp'}})});
 /* i mondi diventano i capitoli 4-11, in ordine di difficoltà crescente */
 Object.assign(SPK,{eco:{n:'Eco del Collezionista',img:'pt_collezionista',cut:1,side:'r'}});
@@ -321,12 +327,20 @@ function migItems(){if(S.it2)return;const pos=it=>['blade','staff','orb','bow','
  (S.inv||[]).forEach(x=>{if(ITEM[x.id])return;const o=OLD_ITEMS.find(q=>q.id===x.id);if(!o){x.id=ITEMS[0].id;return}const p=pos(o),v=Math.max(1,o.atk||o.hp/12);
   let best=null,bd=1e9;ITEMS.forEach(n=>{if(GSET_SLOTS.indexOf(n.k)!==p&&!(p<4&&n.cls===p+1))return;const d=Math.abs(Math.log(Math.max(1,n.k==='gloves'?n.hp/12:n.atk||n.hp/12)/v));if(d<bd){bd=d;best=n}});x.id=(best||ITEMS[0]).id});S.it2=1;save()}
 function mig7(){if(S.st7)return;S.st7=1;for(let c=1;c<=11;c++){const o=c+'-6',n=c+'-7';if(S.stars[o]!=null){S.stars[n]=S.stars[o];delete S.stars[o]}['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}save()}
-function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1102}],stars:{},seen:{},it2:1,it3:1}}
+function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1104}],stars:{},seen:{},it2:1,it3:1,it4:1}}
 function migrate(){HEROES.forEach(h=>{const st=S.heroes[h.id]=S.heroes[h.id]||{lv:1,exp:0,eq:[null,null]};if(h.start)st.own=1;if(st.dup==null)st.dup=0;if(st.ev==null)st.ev=0});
  if(!Array.isArray(S.team)||S.team.length!==4||S.team.some(id=>!HERO[id]||!owned(HERO[id])))S.team=['aurea','nerea','brace','silvana']}
 function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(_){S=null}if(!S||S.v!==1)S=fresh()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
-load();if(!S.seen)S.seen={};migrate();mig7();migItems();
+/* set di una sola classe: le armi delle altre classi nei set dei mondi 1-11 non esistono più. Ogni arma tolta diventa
+   l'arma della stessa classe più vicina per valore (prima nello stesso mondo, poi tra tutti i set). */
+function migSetCls(){if(S.it4)return;const sub=id=>{if(ITEM[id]||id<1100||id>2200)return null;const w=Math.floor((id-1000)/100),r=(id-1000)%100>=50?1:0,i=(id-1000)%50;if(i>3||!GWORLD[w])return null;
+  const cls=i+1,a=gAtk(w)*(r?1.3:1);let best=null,bd=1e9;ITEMS.forEach(n=>{if(n.cls!==cls||slotOf0(n)!==0)return;const d=Math.abs(Math.log(n.atk/a))+(n.w===w?0:.3);if(d<bd){bd=d;best=n}});return best&&best.id};
+ (S.inv||[]).forEach(x=>{const n=sub(x.id);if(n)x.id=n});
+ if(S.cs&&S.cs.cards){const C=S.cs.cards;Object.keys(C).forEach(k=>{if(!k.startsWith("i:"))return;const n=sub(+k.slice(2));if(n){C["i:"+n]=(C["i:"+n]||0)+C[k];delete C[k]}})}
+ S.it4=1;save()}
+const slotOf0=it=>['blade','staff','orb','bow','dagger','star','mace','book'].includes(it.k)?0:1;
+load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u}};
@@ -346,15 +360,16 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.
 const unlocked=i=>i===0||(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0;
 let selStage=0,selCh=1;
 function renderMap(){
- const chs=Object.keys(CHAPTERS).map(Number),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
+ const CM=BCH[selCh]?BCH:CHAPTERS,chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
  {const i=chs.indexOf(selCh),pv=chs[i-1],nx=chs[i+1],nxo=nx!==undefined&&open(nx),lastOpen=chs.filter(open).length;
-  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CHAPTERS[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
- $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=+b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
- if(!CHAPTERS[selCh])selCh=1;
- $('ttl').textContent=CHAPTERS[selCh].n;
- $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CHAPTERS[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
+  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CM[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
+ $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=CM===CHAPTERS?+b.dataset.c:b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
+ if(!CM[selCh])selCh=1;
+ $('ttl').textContent=CM[selCh].n;
+ $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CM[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
  $('map').querySelectorAll('.node').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!unlocked(i)){toast('Completa prima il livello precedente');return}selStage=i;renderMap();openSheet()});
  renderSheet();requestAnimationFrame(()=>{const m=$('map'),n=m.querySelector('.node.sel')||m.querySelector('.node.next');if(n)m.scrollLeft=n.offsetLeft-m.clientWidth/2})}
+function openBonusMap(k){selCh=k;const f=STAGES.findIndex((s,i)=>s.ch===k&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===k);mapKeep=1;show('map')}
 function openSheet(){$('sheet').classList.add('open');$('sheetBg').classList.add('open')}
 function closeSheet(){$('sheet').classList.remove('open');$('sheetBg').classList.remove('open')}
 function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';const ids=Object.keys(WCH);
@@ -368,9 +383,10 @@ function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';con
  $('sheet').innerHTML=`<h2>Oltre i portali</h2><p>${open?'Il Collezionista è fuggito portando con sé l\'eco delle Pietre. Otto varchi conducono ai mondi dove ha lasciato le sue tracce.':'Nella storia i portali si aprono alla fine del capitolo 3, ma gli episodi si possono già giocare.'}</p><p class="note">Tocca un portale: ogni mondo è un episodio di 3 livelli con una sua meccanica sulla board. ${NEXT_ERAS}</p>`}
 /* capitolo da mostrare aprendo la mappa: quello dell'ultimo livello giocato (se è un capitolo della mappa),
    altrimenti il primo livello ancora da fare. I livelli speciali (Ospiti 'G', Inferi 'H') non hanno mappa. */
-function pickCurrent(){const main=i=>i>=0&&STAGES[i]&&!STAGES[i].world&&CHAPTERS[STAGES[i].ch],lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
+let mapKeep=0;/* aprendo un mondo bonus dal menu Battaglia la mappa resta su quel mondo */
+function pickCurrent(){if(mapKeep){mapKeep=0;return}const main=i=>i>=0&&STAGES[i]&&((!STAGES[i].world&&CHAPTERS[STAGES[i].ch])||BCH[STAGES[i].ch]),lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
- const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i))last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
+ const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
  $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro · +${s.exp} EXP</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;

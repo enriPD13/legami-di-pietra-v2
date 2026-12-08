@@ -912,14 +912,16 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .chbox.fin{max-height:86vh;overflow:auto}.chbox.fin h2{margin:.2em 0 .5em;font-size:1.4em;color:#ffd27a}.chbox.fin p{font-size:.88em;line-height:1.5;text-align:left;font-weight:400;font-family:inherit}.fdest{text-align:left;font-size:.82em;line-height:1.4;padding-left:1.1em;margin:.6em 0}.chbox.fin .btn{margin-top:.6em}
 .chbox.fin .fpov{font-weight:700;color:#ffd27a;margin-bottom:.2em}
 .chbox p.ncl{font-size:.82em;text-align:left;line-height:1.45;font-weight:400}.btn.ghost{background:transparent;border:1px solid #f3e6c866;color:#f3e6c8;margin-left:.4em}.ncy2{margin:.6em 0}
+.iset i{display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.35em;vertical-align:-.05em;box-shadow:0 0 0 1px #0006}
+.gsf{max-height:86vh;overflow-y:auto}
 
 </style>
 </head>
 <body>
-<div id="verTag">v2.47 · aggiornato il 08/12/2026 22:47</div>
+<div id="verTag">v2.48 · aggiornato il 08/12/2026 23:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261208224733';if(location.protocol==='file:')return;
+(function(){var B='20261208231512';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -972,6 +974,8 @@ const EL={fire:{n:'Fuoco',c:'#ff5a2a',d:'#8f1a08',l:'#ffd0a0'},light:{n:'Luce',c
 const ELS=Object.keys(EL);
 /* classi originali: 1 Guerriero (rosso), 2 Mago (blu), 3 Arciere (verde), 4 Ladro (giallo), 0 tutte */
 const CLS={0:'Tutte le classi',1:'Guerriero',2:'Mago',3:'Arciere',4:'Ladro'};
+/* colore fisso di ogni classe: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo */
+const CLSC={0:'#8d96a8',1:'#e0453a',2:'#3a7bff',3:'#3fbf5c',4:'#f2c230'};
 /* key = curva originale ATK/HP/EXP (card_atk/card_hp/card_exp.json), una fascia per rarità */
 const HEROES=[
  {id:'brace',name:'Brace',el:'fire',cls:1,key:101,r:3,chibi:'warriorChibi',card:'warriorCard',sc:100/243,pos:[118,350],
@@ -1065,7 +1069,7 @@ const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[hr(h)];
 /* ---- equipaggiamento per mondo ----
    Ogni mondo ha due set completi con la stessa struttura (22 oggetti, 242 in tutto):
    set base (negozio e tappe) e set raro (boss, forzieri, offerte), ciascuno con
-   4 armi (una per classe: Guerriero, Mago, Arciere, Ladro) + elmo, armatura, guanti, scudo, collana, anello, stivali.
+   1 arma (quella della classe del set) + elmo, armatura, guanti, scudo, collana, anello, stivali: ogni set è di una sola classe.
    Statistiche e grado crescono mondo dopo mondo; il set raro vale circa il 30% in più del base.
    Indossare più pezzi dello stesso mondo sullo stesso eroe dà il bonus di set (3 / 5 / 8 pezzi). */
 const GSET_SLOTS=['w1','w2','w3','w4','helm','armor','gloves','shield','necklace','ring','boots'];
@@ -1113,8 +1117,130 @@ const setCls=(w,r)=>r?(w+1)%4+1:(w-1)%4+1;
 const itemId=(w,r,i)=>1000+w*100+(r?50:0)+i;
 const ITEMS=[];
 Object.entries(GWORLD).forEach(([w,d])=>{w=+w;[0,1].forEach(r=>{const g=GGRADE[w][r],m=r?1.3:1;
- GSET_SLOTS.forEach((sl,i)=>{const wp=i<4,k=wp?(r?d.rk:d.wk)[i]:sl,atk=wp?Math.round(gAtk(w)*m):sl==='gloves'?Math.round(gAtk(w)*m*.15):0,hp=wp?0:Math.round(gHp(w)*m*GHPF[sl]/10)*10;
-  ITEMS.push({id:itemId(w,r,i),g,cls:wp?i+1:setCls(w,r),atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*(r?3:1),n:(r?d.rn:d.bn)[i]+' '+(r?d.r:d.b),k,w,rare:r})})})});
+ GSET_SLOTS.forEach((sl,i)=>{const wp=i<4;if(wp&&i!==setCls(w,r)-1)return;k=wp?(r?d.rk:d.wk)[i]:sl,atk=wp?Math.round(gAtk(w)*m):sl==='gloves'?Math.round(gAtk(w)*m*.15):0,hp=wp?0:Math.round(gHp(w)*m*GHPF[sl]/10)*10;
+  ITEMS.push({id:itemId(w,r,i),g,cls:wp?i+1:setCls(w,r),atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*(r?3:1),n:(r?d.rn:d.bn)[i]+' '+(r?d.r:d.b),k,w,set:'w'+w+'-'+r,rare:r})})})});
+/* ---- SET DEI CAPITOLI DELLA STORIA (capitoli 4-104: epoche, filler, Vespero) ----
+   Ogni capitolo ha 4 set completi, uno per classe (Guerriero rosso, Mago blu, Arciere verde, Ladro giallo).
+   Un set = 8 pezzi: 1 arma (della classe del set) + elmo, armatura, guanti, scudo, collana, anello, stivali.
+   Rarità per capitolo: un set Comune, uno Raro, uno Epico (super raro), uno Leggendario; la classe che riceve
+   ciascuna rarità ruota di capitolo in capitolo, così ogni classe ha lo stesso numero di set per rarità.
+   Riga della tabella: capitolo|Guerriero|Mago|Arciere|Ladro, ogni set "nome del set;arma;tipo d'icona".
+   La lista per la grafica (design/set-armature.md) si genera da qui con tools/gear/lista_set.py. */
+const SETS_TXT=`4|del Cacciatore di mammut;Lancia di selce;blade|della Sciamana delle grotte;Bastone d'osso;staff|del Cacciatore di renne;Propulsore e dardi;bow|del Lupo grigio;Lama d'ossidiana;dagger
+5|del Domatore di triceratopi;Clava a zanna;mace|della Veggente del vulcano;Sfera d'ambra;orb|del Cavaliere di pterodattilo;Arco a tendine;bow|del Raptor;Artigli di raptor;dagger
+6|del Guardiano del villaggio;Ascia levigata;mace|della Madre del grano;Bastone di spighe;staff|del Pastore errante;Fionda di lana;bow|del Ladro di sementi;Falcetto di selce;dagger
+7|della Custode del santuario;Labrys d'oro;mace|della Dea Madre;Sfera di luna;orb|della Cacciatrice dell'età dell'oro;Arco di corno;bow|dell'Ombra del bosco sacro;Pugnale lunare;dagger
+8|del Soldato di Lagash;Lancia di bronzo;blade|della Sacerdotessa di Ur;Tavoletta della luna;book|dell'Arciere sumero;Arco composito;bow|dello Scriba furtivo;Stilo affilato;dagger
+9|di Uruk;Ascia a mezzaluna;mace|dell'Oracolo di Babilonia;Tavole del destino;book|del Carro alato;Balestra a ingranaggi;bow|del Cedro di Humbaba;Lame di cedro;dagger
+10|di Micene;Spada a lingua di bue;blade|della Sacerdotessa dei serpenti;Bastone a doppia ascia;staff|del Saltatore di tori;Arco di Creta;bow|del Labirinto;Pugnale d'oro;dagger
+11|di Troia;Lancia troiana;blade|della Sibilla;Sfera della profezia;orb|della Cacciatrice di Artemide;Arco d'argento;bow|del Cavallo di legno;Pugnale acheo;dagger
+12|di Tiro;Spada di ferro;blade|della Porpora;Sfera di vetro fenicio;orb|del Navigatore fenicio;Arco di cedro;bow|del Mercante di Sidone;Coltello ricurvo;dagger
+13|dell'Ammiraglio di Cartagine;Ancora da guerra;mace|di Tanit;Scettro delle maree;staff|della Vedetta del faro;Arpione;bow|del Corsaro del Mare di Mezzo;Stelle di conchiglia;star
+14|del Kshatriya;Spada khanda;blade|del Saggio della foresta;Rotolo delle Upanishad;book|dell'Arciere del Gange;Arco di bambù;bow|del Monaco errante;Lama nel bastone;dagger
+15|del Generale celeste;Alabarda a mezzaluna;blade|dell'Immortale della nuvola;Ventaglio di piume;orb|dei Dieci Soli;Arco dei dieci soli;bow|della Scimmia di pietra;Aghi di giada;star
+16|dell'Oplita ateniese;Dory;blade|della Filosofa dell'Agorà;Pergamena di Atene;book|dello Scita di guardia;Arco scitico;bow|dell'Ostracismo;Coccio affilato;dagger
+17|delle Dodici Fatiche;Clava d'olivo;mace|del Coro tragico;Lira dell'oracolo;orb|del Centauro;Arco del centauro;bow|del Messaggero alato;Caduceo affilato;dagger
+18|della Falange macedone;Sarissa;blade|della Biblioteca di Alessandria;Codice di papiro;book|dell'Arciere cretese;Arco di corno di capra;bow|del Nodo di Gordio;Lama di Gordio;dagger
+19|della Regina delle Amazzoni;Ascia bipenne;mace|del Grifone volante;Sfera del cielo;orb|dell'Amazzone;Arco lunato;bow|dell'Acqua di vita;Pugnale di cristallo;dagger
+20|del Legionario;Gladio;blade|dell'Aruspice;Lituo;staff|del Velite;Fionda balearica;bow|della Congiura;Pugio;dagger
+21|di Cartagine;Falcata;blade|della Regina di Numidia;Sfera numidica;orb|del Cavaliere numida;Giavellotti numidi;bow|del Veleno di Cirta;Stiletto di Cirta;dagger
+22|dell'Esercito di terracotta;Spada di bronzo Qin;blade|dell'Alchimista dell'immortalità;Elisir di cinabro;orb|della Balestra imperiale;Balestra a grilletto;bow|della Vedova del cinabro;Lame di cinabro;dagger
+23|del Drago di giada;Guandao di giada;blade|del Coltivatore celeste;Bastone delle nuvole;staff|della Fenice;Arco di fiamma;bow|del Loto nero;Aghi di loto;star
+24|del Pretoriano;Spatha;blade|del Pontefice massimo;Scettro d'avorio;staff|della Coorte ausiliaria;Arco ausiliario;bow|dei Vicoli della Suburra;Coltello della Suburra;dagger
+25|del Mirmillone;Gladio d'arena;blade|della Sacerdotessa di Nemesi;Sfera di Nemesi;orb|del Sagittario d'arena;Arco d'arena;bow|del Reziario;Tridente corto;dagger
+26|del Generale dalla barba lunga;Falce della luna verde;blade|dello Stratega del ventaglio;Ventaglio di piume di gru;orb|della Carovana della seta;Arco della steppa;bow|del Mercante di seta;Lame di seta;dagger
+27|del Generale delle frontiere;Alabarda ji;blade|dell'Ambasciatore d'Occidente;Bastone da ambasciatore;staff|dei Cavalli celesti;Arco di Ferghana;bow|della Carta segreta;Taglierino di bambù;dagger
+28|del Catafratto;Kontos;blade|della Croce di Elena;Reliquiario;orb|del Limes renano;Arco di frontiera;bow|del Mercato di Nicomedia;Pugnale di Nicomedia;dagger
+29|del Serapeo;Mazza del Serapeo;mace|dell'Astrolabio d'Alessandria;Astrolabio;orb|del Faro di Alessandria;Arco del faro;bow|della Biblioteca in fiamme;Lama di brace;dagger
+30|del Federato;Spatha germanica;blade|dell'Ultimo Augure;Libro sibillino;book|dell'Arciere unno;Arco unno;bow|del Saccheggio;Asce da lancio;star
+31|della Tavola Rotonda;Spada della roccia;blade|del Mago di Avalon;Bastone di quercia sacra;staff|della Foresta di Broceliande;Arco di tasso;bow|della Dama del Lago;Pugnale d'acqua;dagger
+32|della Guardia scolaria;Spada bizantina;blade|dell'Imperatrice del Codice;Codice di Giustiniano;book|del Catafratto arciere;Arco bizantino;bow|dell'Ippodromo;Lame dei Verdi;dagger
+33|del Fuoco greco;Sifone di fuoco greco;mace|del Mosaico vivente;Sfera d'oro bizantina;orb|del Leone meccanico;Balestra automatica;bow|dell'Eunuco di palazzo;Stiletto d'avorio;dagger
+34|della Kahina;Scimitarra berbera;blade|del Calligrafo;Codice miniato;book|del Deserto;Arco dei beduini;bow|del Carovaniere;Jambiya;dagger
+35|del Poeta guerriero;Sciabola del poeta;blade|dello Jinn;Lampada dello jinn;orb|del Falco del deserto;Arco del falco;bow|della Duna che cammina;Lame di sabbia;dagger
+36|del Paladino franco;Spada franca;blade|della Scuola Palatina;Salterio miniato;book|della Marca di frontiera;Arco di Aquisgrana;bow|dello Scrittorio;Temperino del copista;dagger
+37|di Roncisvalle;Spada di Roncisvalle;blade|del Mago Atlante;Grimorio di Atlante;book|dell'Ippogrifo;Arco dell'ippogrifo;bow|del Saraceno furtivo;Pugnale saraceno;dagger
+38|dello Jarl;Ascia danese;mace|della Völva;Bastone runico;staff|del Navigatore di Vinland;Arco di tasso norreno;bow|del Razziatore;Seax;dagger
+39|della Valchiria;Lancia del Valhalla;blade|dei Corvi di Odino;Rune di frassino;orb|di Skadi;Arco di ghiaccio;bow|del Serpente del mondo;Zanne di serpente;dagger
+40|della Guardia di Baghdad;Scimitarra di Damasco;blade|della Casa della Saggezza;Tavole dell'algebra;book|dell'Osservatorio;Balestra di Baghdad;bow|del Bazar di Baghdad;Pugnale damascato;dagger
+41|della Guardia imperiale Song;Dao;blade|della Poetessa;Pennello di giada;staff|della Polvere nera;Frecce di fuoco;bow|del Mercato di Kaifeng;Coltelli da lancio;star
+42|del Sultano;Scimitarra d'oro;blade|della Narratrice;Lampada delle storie;orb|del Tappeto volante;Arco di Bassora;bow|dei Quaranta ladroni;Pugnale dei ladroni;dagger
+43|di Liangshan;Lancia a serpente;blade|dello Stratega della palude;Ventaglio di bambù;orb|dei Centootto;Arco dei briganti;bow|del Topo delle tegole;Freccette di ferro;star
+44|del Varangiano;Ascia varangiana;mace|del Patriarca;Incensiere d'oro;orb|di Santa Sofia;Arco del patriarca;bow|della Scomunica;Sigillo affilato;dagger
+45|del Monaco guerriero;Bastone ferrato;mace|del Manoscritto proibito;Codice avvelenato;book|del Campanile;Arco del campanile;bow|dell'Abate in nero;Coltello del refettorio;dagger
+46|del Crociato;Spada crociata;blade|di Gerusalemme;Rosario di luce;orb|del Mamelucco;Arco mamelucco;bow|dell'Assedio di Acri;Lame di Acri;dagger
+47|del Templare;Spada del Tempio;blade|del Graal nascosto;Calice d'argento;orb|della Rocca di Alamut;Balestra di Alamut;bow|del Vecchio della Montagna;Pugnale del Vecchio;dagger
+48|del Carroccio;Spada comunale;blade|della Gran Contessa;Bastone pastorale;staff|del Balestriere genovese;Balestra genovese;bow|della Serenissima;Stiletto veneziano;dagger
+49|della Regina longobarda;Spada di Monza;blade|del Giullare;Sfera da giocoliere;orb|del Palio;Arco del palio;bow|del Cantastorie;Coltelli da giocoliere;star
+50|del Khan;Sciabola della steppa;blade|della Madre dei Khan;Bastone dello sciamano;staff|dell'Orda;Arco mongolo;bow|del Messaggero della steppa;Lame da lancio;star
+51|di Tsushima;Tachi;blade|di Xanadu;Sfera della cupola;orb|del Vento divino;Yumi della tempesta;bow|del Palazzo di bambù;Tantō;dagger
+52|della Compagnia di ventura;Mazza ferrata;mace|della Mistica di Siena;Breviario;book|del Medico della peste;Balestra del lazzaretto;bow|del Becchino;Falcetto del becchino;dagger
+53|della Danza macabra;Falce macabra;blade|della Badessa nera;Lanterna dei morti;orb|del Cacciatore di topi;Balestra a dardi d'argento;bow|del Mantello di corvo;Artigli di corvo;dagger
+54|del Condottiero;Spada del condottiero;blade|della Bottega;Codice di macchine;book|del Balestriere fiorentino;Balestra a manovella;bow|della Congiura dei Pazzi;Stiletto dei Pazzi;dagger
+55|dell'Automa da guerra;Martello a molla;mace|dell'Ornitottero;Sfera a ingranaggi;orb|dell'Arciere a orologeria;Balestra a ripetizione;bow|della Maschera d'ottone;Lame a scatto;dagger
+56|dell'Ultimo Basileus;Spada di porpora;blade|della Principessa serba;Icona d'oro;orb|delle Mura di Teodosio;Arco delle mura;bow|della Cisterna;Pugnale della cisterna;dagger
+57|del Giannizzero;Yatağan;blade|del Derviscio;Sfera del derviscio;orb|dei Difensori genovesi;Balestra della catena;bow|del Corno d'Oro;Lame della catena;dagger
+58|del Capitano di caravella;Spada di Toledo;blade|del Cartografo;Mappamondo;orb|della Vedetta di coffa;Balestra di bordo;bow|del Mozzo clandestino;Coltello da marinaio;dagger
+59|del Conquistador dorato;Spada dorata;blade|del Lago Guatavita;Sfera d'oro muisca;orb|della Giungla;Cerbottana;bow|del Lestofante;Pugnale del truffatore;dagger
+60|del Guerriero giaguaro;Macuahuitl;mace|dell'Interprete;Codice azteco;book|del Guerriero aquila;Atlatl;bow|di Tenochtitlan;Lame d'ossidiana;dagger
+61|del Figlio del sole;Mazza a stella;mace|della Sacerdotessa del sole;Quipu magico;book|delle Ande;Fionda andina;bow|del Condor;Tumi;dagger
+62|del Lanzichenecco;Spadone a due mani;blade|della Monaca fuggitiva;Bibbia a stampa;book|dell'Archibugiere;Archibugio a miccia;bow|della Stamperia;Taglierino da tipografo;dagger
+63|del Cacciatore di streghe;Spada dell'inquisitore;blade|della Strega del bosco;Sfera di erbe;orb|del Bosco di Benevento;Arco di noce;bow|della Notte delle streghe;Spilloni da strega;star
+64|della Guardia medicea;Spada medicea;blade|del Cannocchiale;Cannocchiale;orb|del Piano inclinato;Balestra a pendolo;bow|dell'Indice;Penna d'oca affilata;dagger
+65|della Palla di cannone;Cannone a mano;mace|dell'Orrery;Planetario tascabile;orb|della Luna;Arco lunare;bow|del Barone bugiardo;Coltello del barone;dagger
+66|del Samurai;Katana;blade|del Kabuki;Ventaglio del kabuki;orb|del Kyūdō;Yumi;bow|del Ninja di Iga;Shuriken;star
+67|dell'Oni;Kanabō;mace|della Kitsune;Sfera di volpe;orb|del Tengu;Arco del tengu;bow|del Kappa;Kunai;dagger
+68|del Corazziere;Spada da cavalleria;blade|dell'Eminenza rossa;Breviario del cardinale;book|del Moschettiere svedese;Moschetto;bow|della Ragion di Stato;Pugnale del sicario;dagger
+69|del Soldato di ventura;Alabarda;blade|dell'Eremita;Bastone dell'eremita;staff|del Cacciatore di Soest;Archibugio a ruota;bow|del Picaro;Coltello del picaro;dagger
+70|della Guardia svizzera;Spada di corte;blade|del Re Sole;Scettro solare;staff|della Caccia reale;Fucile da caccia reale;bow|degli Specchi;Stiletto di Versailles;dagger
+71|del Moschettiere;Stocco;blade|della Regina di Francia;Sfera di diamante;orb|della Guardia del Cardinale;Pistola a pietra focaia;bow|di Milady;Pugnale avvelenato;dagger
+72|del Granatiere;Sciabola;blade|dell'Enciclopedia;Enciclopedia;book|del Cacciatore di Ferney;Fucile di Ferney;bow|del Pamphlet;Penna satirica;dagger
+73|del Gigante di Brobdingnag;Mazza gigante;mace|dell'Isola volante;Sfera di Laputa;orb|di Lilliput;Arco di Lilliput;bow|degli Yahoo;Coltellino da viaggio;dagger
+74|della Fonderia;Martello a vapore;mace|della Riformatrice;Registro di Newgate;book|del Telaio meccanico;Balestra a navetta;bow|dello Spazzacamino;Raschietto da camino;dagger
+75|della Creatura;Mazza galvanica;mace|della Sposa di Ginevra;Sfera galvanica;orb|del Ghiacciaio artico;Fucile artico;bow|del Castello in rovina;Stiletto gotico;dagger
+76|del Continentale;Baionetta;blade|della Dichiarazione;Pergamena della libertà;book|del Minuteman;Fucile Kentucky;bow|del Tè di Boston;Accette da lancio;star
+77|del Cavaliere senza testa;Sciabola dell'Assia;blade|del Maestro di Sleepy Hollow;Almanacco stregato;book|del Bosco di Sleepy Hollow;Fucile coloniale;bow|della Zucca;Falcetto da zucca;dagger
+78|della Vecchia Guardia;Sciabola napoleonica;blade|dei Diritti della Donna;Dichiarazione della cittadina;book|del Tirailleur;Carabina;bow|della Ghigliottina;Lama della ghigliottina;dagger
+79|dei Dragoni di Valmont;Sciabola del drago;blade|dell'Aquila imperiale;Sfera dell'aquila;orb|dell'Ussaro alato;Carabina incantata;bow|della Spia dell'Imperatore;Pugnale del cifrario;dagger
+80|del Carbonaro;Sciabola del carbonaro;blade|della Principessa rivoluzionaria;Gazzetta clandestina;book|dei Moti;Fucile dei moti;bow|della Vendita segreta;Pugnale carbonaro;dagger
+81|della Barricata;Asta della bandiera;blade|del Vescovo di Digne;Candelabro d'argento;orb|del Monello di Parigi;Fionda di Parigi;bow|delle Fogne di Parigi;Coltello della fogna;dagger
+82|della Camicia rossa;Sciabola garibaldina;blade|del Tessitore;Trattato di Plombières;book|del Bersagliere;Carabina da bersagliere;bow|della Spedizione;Pugnale di Calatafimi;dagger
+83|del Principe siciliano;Spada da parata;blade|del Ballo di palazzo;Ventaglio di pizzo;orb|della Caccia nobile;Fucile da caccia nobile;bow|della Villa in rovina;Stiletto d'argento;dagger
+84|dell'Unione;Sciabola da cavalleria;blade|della Ferrovia sotterranea;Lanterna della fuga;orb|del Tiratore scelto;Fucile Springfield;bow|della Fuga notturna;Coltello Bowie;dagger
+85|del Pioniere;Accetta del pioniere;mace|dello Sciamano del canyon;Bastone del canyon;staff|del Pistolero;Revolver d'argento;bow|del Bandito senza volto;Coltello del bandito;dagger
+86|dell'Acciaieria;Maglio d'acciaio;mace|del Radio;Sfera di radio;orb|dell'Esposizione universale;Carabina elettrica;bow|del Gasometro;Coltello del gasometro;dagger
+87|del Palombaro;Arpione del palombaro;blade|del Nautilus;Sfera dell'abisso;orb|del Pallone aerostatico;Fucile elettrico;bow|del Giro del mondo;Pugnale del giramondo;dagger
+88|della Trincea;Baionetta da trincea;blade|dei Quattordici Punti;Trattato di pace;book|dell'Asso del cielo;Fucile da trincea;bow|della Terra di nessuno;Coltello da trincea;dagger
+89|del Corazzato;Pugno idraulico;mace|dello Zeppelin;Sfera a diesel;orb|dell'Ardito;Moschetto a pistoni;bow|della Maschera antigas;Lame dentate;dagger
+90|della Guardia rossa;Sciabola cosacca;blade|della Commissaria;Manifesto;book|dell'Incrociatore Aurora;Fucile Mosin;bow|del Palazzo d'Inverno;Coltello dello zar;dagger
+91|dell'Orso di ferro;Martello stellato;mace|della Strega della neve;Sfera di ghiaccio;orb|della Steppa bianca;Arco di betulla;bow|della Strega della foresta;Artigli della strega;dagger
+92|della Brigata internazionale;Baionetta di Spagna;blade|della Pensatrice esule;Taccuino dell'esule;book|della Resistenza;Fucile della resistenza;bow|del Visto falso;Taglierino del falsario;dagger
+93|dell'Esploratore;Machete;blade|dell'Idolo d'oro;Idolo d'oro;orb|del Pilota d'idrovolante;Pistola da segnalazione;bow|del Tempio perduto;Coltello del tempio;dagger
+94|del Commando;Machete da giungla;blade|della Radio clandestina;Radio da campo;orb|del Cecchino;Fucile da cecchino;bow|del Topo bianco;Pugnale della resistenza;dagger
+95|dell'Esoscheletro;Pugno corazzato;mace|dell'Occultista;Tomo occulto;book|della Contraerea;Fucile a raggi;bow|dell'Agente doppio;Penna pugnale;dagger
+96|della Cortina di ferro;Manganello d'acciaio;mace|della Corsa allo spazio;Sfera orbitale;orb|di Berlino Ovest;Fucile di precisione;bow|del Telefono rosso;Coltello a scatto;dagger
+97|dell'Atomo;Martello atomico;mace|del Laboratorio segreto;Sfera all'uranio;orb|del Raggio della morte;Pistola a raggi;bow|della Spia in smoking;Lama nell'ombrello;dagger
+98|della Marcia del sale;Lathi;mace|dell'Arcolaio;Arcolaio;orb|della Liberazione;Fucile della liberazione;bow|della Casbah;Pugnale della Casbah;dagger
+99|della Piantagione;Machete fiorito;blade|della Nonna veggente;Sfera di fiori;orb|delle Mangrovie;Arco di mangrovia;bow|del Circo ambulante;Coltelli del circo;star
+100|del Checkpoint;Piccone del Muro;mace|della Glasnost;Dossier aperto;book|della Torretta;Fucile della torretta;bow|del Tunnel;Coltello del tunnel;dagger
+101|dell'Ispettore in impermeabile;Manganello noir;mace|della Cantante del cabaret;Sfera di fumo;orb|del Tetto bagnato;Pistola col silenziatore;bow|della Donna di ghiaccio;Stiletto di ghiaccio;dagger
+102|del Server;Spada in fibra ottica;blade|dell'Algoritmo;Tablet arcano;book|del Drone;Fucile a impulsi;bow|dell'Hacker;Chiavetta affilata;dagger
+103|del Samurai cromato;Katana termica;blade|della Simulazione;Sfera olografica;orb|del Cecchino al neon;Fucile a rotaia;bow|del Netrunner;Lame monofilo;dagger
+104|del Vespero;Spada del tramonto;blade|della Teca infranta;Sfera dell'ultima luce;orb|dell'Ultima stella;Arco della sera;bow|dell'Ombra del Collezionista;Pugnale del crepuscolo;dagger`;
+/* pezzi per classe, nell'ordine degli slot dopo l'arma: elmo, armatura, guanti, scudo, collana, anello, stivali */
+const SET_PIECES={1:['Elmo','Corazza','Manopole','Scudo','Medaglione','Sigillo','Schinieri'],
+ 2:['Diadema','Veste','Guanti','Egida','Amuleto','Anello','Calzari'],
+ 3:['Elmetto','Casacca','Bracciali','Rotella','Collana','Anello','Stivali'],
+ 4:['Cappuccio','Giubba','Guanti','Brocchiere','Ciondolo','Anello','Stivali']};
+/* rarità: indice 0-3 → grado (Comune 1, Raro 3, Epico 4, Leggendario 5) e moltiplicatore di statistiche e prezzo */
+const SET_TIER=[{g:1,n:'Comune',m:1,p:1},{g:3,n:'Raro',m:1.3,p:3},{g:4,n:'Epico',m:1.6,p:6},{g:5,n:'Leggendario',m:1.95,p:12}];
+const setTierOf=(c,cls)=>(cls-1+c-4)%4;
+const SETS={};
+SETS_TXT.trim().split('\n').forEach(l=>{const p=l.split('|'),c=+p[0];p.slice(1).forEach((x,j)=>{const[n,wn,wk]=x.split(';'),cls=j+1,t=setTierOf(c,cls),T=SET_TIER[t],key='c'+c+'-'+cls,we=3+8*(c-4)/100;
+ SETS[key]={key,c,cls,t,n,wn,wk};
+ GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,atk=wp?Math.round(gAtk(we)*T.m):sl==='gloves'?Math.round(gAtk(we)*T.m*.15):0,hp=wp?0:Math.round(gHp(we)*T.m*GHPF[sl]/10)*10;
+  ITEMS.push({id:20000+c*40+j*10+i,g:T.g,cls,atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*T.p,n:(wp?wn:SET_PIECES[cls][i-1])+' '+n,k,c,set:key,rare:t?1:0})})})});
+
 const ITEM=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
 /* vecchi oggetti (prima dei set per mondo): servono solo a convertire gli zaini dei salvataggi esistenti */
 const OLD_ITEMS=[
@@ -1149,7 +1275,9 @@ let worldOpen=w=>w===1||(S.stars[(w-1)+'-7']||0)>0;
 /* il set raro di ogni mondo non si compra con l'oro: arriva dai boss, dai forzieri e dalle offerte in diamanti */
 let chDone=n=>(S.stars[n+'-7']||0)>0;
 /* negozio: il set base dei mondi aperti, dal più recente */
-const shopList=()=>ITEMS.filter(i=>!i.rare&&worldOpen(i.w)).sort((a,b)=>b.w-a.w||a.id-b.id).map(i=>i.id);
+/* negozio: set base dei mondi aperti + il set Comune degli ultimi 3 capitoli raggiunti */
+const shopList=()=>{const reach=c=>c===4?worldOpen(4):worldOpen(c),cs=Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&c<=104&&reach(c)).slice(-3);
+ return[...ITEMS.filter(i=>i.c&&!i.rare&&cs.includes(i.c)).sort((a,b)=>b.c-a.c||a.id-b.id),...ITEMS.filter(i=>i.w&&!i.rare&&(i.w<=3?worldOpen(i.w):STAGES.some(x=>x.ch==='B'+i.w&&S.stars[x.id]))).sort((a,b)=>b.w-a.w||a.id-b.id)].map(i=>i.id)};
 const ICON_P={blade:'<path d="M28 6l6 2-14 22-5-3z" fill="#e9f1ff"/><path d="M11 25l8 5-2 3-8-5z" fill="#ffcf3a"/><path d="M10 31l3 2-4 6-3-2z" fill="#8a3a12"/>',
  staff:'<path d="M12 38L30 10" stroke="#a0662a" stroke-width="4" stroke-linecap="round"/><circle cx="31" cy="9" r="6" fill="#7de3ff"/><circle cx="29" cy="7" r="2" fill="#fff"/>',
  orb:'<circle cx="22" cy="20" r="11" fill="#b06aff"/><circle cx="18" cy="16" r="4" fill="#fff8"/><path d="M13 32h18l-3 6H16z" fill="#ffcf3a"/>',
@@ -2301,7 +2429,8 @@ const WCH={
   d:'Castelli, risaie e clan in guerra. Il Collezionista si è fatto assumere come consigliere di un signore della guerra.',foes:'ashigaru, ronin, tengu; boss: il Signore senza volto',
   mob:['Ashigaru','Ronin','Tengu','Samurai corazzato'],boss:'Signore senza volto'}};
 ['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}});
-const chInfo=ch=>CHAPTERS[ch]||WCH[ch];
+const BCH={};/* mondi bonus del menu Battaglia (riempito in epoche.js e guest.js) */
+const chInfo=ch=>CHAPTERS[ch]||BCH[ch]||WCH[ch];
 Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp'}})});
 /* i mondi diventano i capitoli 4-11, in ordine di difficoltà crescente */
 Object.assign(SPK,{eco:{n:'Eco del Collezionista',img:'pt_collezionista',cut:1,side:'r'}});
@@ -2358,12 +2487,20 @@ function migItems(){if(S.it2)return;const pos=it=>['blade','staff','orb','bow','
  (S.inv||[]).forEach(x=>{if(ITEM[x.id])return;const o=OLD_ITEMS.find(q=>q.id===x.id);if(!o){x.id=ITEMS[0].id;return}const p=pos(o),v=Math.max(1,o.atk||o.hp/12);
   let best=null,bd=1e9;ITEMS.forEach(n=>{if(GSET_SLOTS.indexOf(n.k)!==p&&!(p<4&&n.cls===p+1))return;const d=Math.abs(Math.log(Math.max(1,n.k==='gloves'?n.hp/12:n.atk||n.hp/12)/v));if(d<bd){bd=d;best=n}});x.id=(best||ITEMS[0]).id});S.it2=1;save()}
 function mig7(){if(S.st7)return;S.st7=1;for(let c=1;c<=11;c++){const o=c+'-6',n=c+'-7';if(S.stars[o]!=null){S.stars[n]=S.stars[o];delete S.stars[o]}['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}save()}
-function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1102}],stars:{},seen:{},it2:1,it3:1}}
+function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1104}],stars:{},seen:{},it2:1,it3:1,it4:1}}
 function migrate(){HEROES.forEach(h=>{const st=S.heroes[h.id]=S.heroes[h.id]||{lv:1,exp:0,eq:[null,null]};if(h.start)st.own=1;if(st.dup==null)st.dup=0;if(st.ev==null)st.ev=0});
  if(!Array.isArray(S.team)||S.team.length!==4||S.team.some(id=>!HERO[id]||!owned(HERO[id])))S.team=['aurea','nerea','brace','silvana']}
 function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(_){S=null}if(!S||S.v!==1)S=fresh()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
-load();if(!S.seen)S.seen={};migrate();mig7();migItems();
+/* set di una sola classe: le armi delle altre classi nei set dei mondi 1-11 non esistono più. Ogni arma tolta diventa
+   l'arma della stessa classe più vicina per valore (prima nello stesso mondo, poi tra tutti i set). */
+function migSetCls(){if(S.it4)return;const sub=id=>{if(ITEM[id]||id<1100||id>2200)return null;const w=Math.floor((id-1000)/100),r=(id-1000)%100>=50?1:0,i=(id-1000)%50;if(i>3||!GWORLD[w])return null;
+  const cls=i+1,a=gAtk(w)*(r?1.3:1);let best=null,bd=1e9;ITEMS.forEach(n=>{if(n.cls!==cls||slotOf0(n)!==0)return;const d=Math.abs(Math.log(n.atk/a))+(n.w===w?0:.3);if(d<bd){bd=d;best=n}});return best&&best.id};
+ (S.inv||[]).forEach(x=>{const n=sub(x.id);if(n)x.id=n});
+ if(S.cs&&S.cs.cards){const C=S.cs.cards;Object.keys(C).forEach(k=>{if(!k.startsWith("i:"))return;const n=sub(+k.slice(2));if(n){C["i:"+n]=(C["i:"+n]||0)+C[k];delete C[k]}})}
+ S.it4=1;save()}
+const slotOf0=it=>['blade','staff','orb','bow','dagger','star','mace','book'].includes(it.k)?0:1;
+load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u}};
@@ -2383,15 +2520,16 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.
 const unlocked=i=>i===0||(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0;
 let selStage=0,selCh=1;
 function renderMap(){
- const chs=Object.keys(CHAPTERS).map(Number),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
+ const CM=BCH[selCh]?BCH:CHAPTERS,chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
  {const i=chs.indexOf(selCh),pv=chs[i-1],nx=chs[i+1],nxo=nx!==undefined&&open(nx),lastOpen=chs.filter(open).length;
-  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CHAPTERS[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
- $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=+b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
- if(!CHAPTERS[selCh])selCh=1;
- $('ttl').textContent=CHAPTERS[selCh].n;
- $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CHAPTERS[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
+  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CM[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
+ $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=CM===CHAPTERS?+b.dataset.c:b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
+ if(!CM[selCh])selCh=1;
+ $('ttl').textContent=CM[selCh].n;
+ $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CM[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
  $('map').querySelectorAll('.node').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!unlocked(i)){toast('Completa prima il livello precedente');return}selStage=i;renderMap();openSheet()});
  renderSheet();requestAnimationFrame(()=>{const m=$('map'),n=m.querySelector('.node.sel')||m.querySelector('.node.next');if(n)m.scrollLeft=n.offsetLeft-m.clientWidth/2})}
+function openBonusMap(k){selCh=k;const f=STAGES.findIndex((s,i)=>s.ch===k&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===k);mapKeep=1;show('map')}
 function openSheet(){$('sheet').classList.add('open');$('sheetBg').classList.add('open')}
 function closeSheet(){$('sheet').classList.remove('open');$('sheetBg').classList.remove('open')}
 function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';const ids=Object.keys(WCH);
@@ -2405,9 +2543,10 @@ function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';con
  $('sheet').innerHTML=`<h2>Oltre i portali</h2><p>${open?'Il Collezionista è fuggito portando con sé l\'eco delle Pietre. Otto varchi conducono ai mondi dove ha lasciato le sue tracce.':'Nella storia i portali si aprono alla fine del capitolo 3, ma gli episodi si possono già giocare.'}</p><p class="note">Tocca un portale: ogni mondo è un episodio di 3 livelli con una sua meccanica sulla board. ${NEXT_ERAS}</p>`}
 /* capitolo da mostrare aprendo la mappa: quello dell'ultimo livello giocato (se è un capitolo della mappa),
    altrimenti il primo livello ancora da fare. I livelli speciali (Ospiti 'G', Inferi 'H') non hanno mappa. */
-function pickCurrent(){const main=i=>i>=0&&STAGES[i]&&!STAGES[i].world&&CHAPTERS[STAGES[i].ch],lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
+let mapKeep=0;/* aprendo un mondo bonus dal menu Battaglia la mappa resta su quel mondo */
+function pickCurrent(){if(mapKeep){mapKeep=0;return}const main=i=>i>=0&&STAGES[i]&&((!STAGES[i].world&&CHAPTERS[STAGES[i].ch])||BCH[STAGES[i].ch]),lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
- const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i))last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
+ const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
  $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro · +${s.exp} EXP</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
@@ -2510,7 +2649,7 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
  const seen=new Set();
  Object.keys(CHAPTERS).map(Number).sort((a,b)=>a-b).forEach(ch=>{const p=packOfCh(ch);[...(mobsByCh[ch]||[])].forEach(k=>{if(seen.has(k))return;seen.add(k);const e=EN[k];
    addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[p],ch,cat:'best'})})});
- ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:['valle','antichi','futuri'],cat:'item'}));
+ ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
  HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
   addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:h.guest?['valle','antichi','futuri']:[HP[h.id]],cat:'spec',fx:'holo'});
@@ -2598,7 +2737,7 @@ const ACAT=[['hero','Eroine'],['guest','Ospiti'],['spec','Speciali'],['best','Be
 const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&itemCopies(x.item)>0);
 function renderAlbumTabs(){const c=ensureC();return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`}
 function renderAlbumCards(cat){const c=ensureC(),list=CARDS.filter(x=>x.cat===cat);
- const groups=cat==='best'?Object.keys(CHAPTERS).map(Number).map(ch=>[CHAPTERS[ch].n,list.filter(x=>x.ch===ch)]):cat==='item'?Object.keys(GWORLD).map(Number).map(w=>[`${w} · ${chInfo(w).n}`,list.filter(x=>ITEM[x.item].w===w)]):[[cat==='v1'?'✦ Variante 1 · solo eventi rari':'Carte speciali',list]];
+ const groups=cat==='best'?Object.keys(CHAPTERS).map(Number).map(ch=>[CHAPTERS[ch].n,list.filter(x=>x.ch===ch)]):cat==='item'?[...Object.keys(GWORLD).map(Number).map(w=>[`Mondo ${w} · ${(w<=3?CHAPTERS[w]:BCH['B'+w]||CHAPTERS[w]).n}`,list.filter(x=>ITEM[x.item].w===w)]),...Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&(c===4||doneCh(c-1))).map(c=>[CHAPTERS[c].n,list.filter(x=>ITEM[x.item].c===c)])]:[[cat==='v1'?'✦ Variante 1 · solo eventi rari':'Carte speciali',list]];
  return groups.filter(g=>g[1].length).map(([n,l],gi)=>`<div class="alb"><h3><i style="background:#e8b85a"></i>${esc(n)}<span>${l.filter(hasCard).length} / ${l.length}</span></h3>${cat==='item'?itemAlbum(l):`<div class="albgrid cgrid">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}</button>`:`<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span><span class="cr">${RAR[x.r].s}</span></div></div>`).join('')}</div>`}</div>`).join('')}
 function openCard(id){const x=CARD[id],c=ensureC();if(x.t==='hero'&&owned(HERO[x.hero]))return openHeroCard(x.hero,id[0]);if(x.t==='item')return openItemCard(id);
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardFace(x)}</div><h2 style="margin:10px 0 0">${esc(x.n)}</h2><p class="note">${RAR[x.r].s} ${RAR[x.r].n} · possedute: ${c.cards[id]||0}${x.t==='item'?` · ${CLS[ITEM[x.item].cls]} · ${ITEM[x.item].atk?'ATK +'+ITEM[x.item].atk:'HP +'+ITEM[x.item].hp}`:''}</p><p class="note">Si trova in: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n).join(', ')} · scambio ◈ ${PTS_COST[x.r]}</p>`;
@@ -2838,14 +2977,18 @@ const SETAB={
  9:{n:'Cuore del campione',t:'p',fx:'vamp',v:.06,d:'la squadra recupera il 6% dei danni inflitti dal portatore'},
  10:{n:'Firewall',t:'p',fx:'guard',v:.13,d:'la squadra subisce il 13% di danni in meno'},
  11:{n:'Contraccolpo orbitale',t:'p',fx:'thorns',v:.4,d:"ogni attacco nemico rimbalza il 40% dell'ATK del portatore su chi attacca"}};
-const ABIL={};ITEMS.forEach(it=>{if(it.rare&&GSLOT[0].k.includes(it.k))ABIL[it.id]=WABIL[it.w]});
+/* armi con abilità: l'arma del set raro di ogni mondo 1-11 e l'arma di ogni set Leggendario dei capitoli */
+const ABIL={};ITEMS.forEach(it=>{if(!GSLOT[0].k.includes(it.k))return;if(it.w&&it.rare)ABIL[it.id]=WABIL[it.w];else if(it.c&&SETS[it.set].t===3)ABIL[it.id]=WABIL[1+it.c%11]});
+/* abilità del set completo (8 pezzi): set dei mondi 1-11, set Epici e Leggendari dei capitoli */
+const setAb=key=>{if(key[0]==='w')return SETAB[+key.slice(1).split('-')[0]];const q=SETS[key];return q&&q.t>=2?SETAB[1+(q.c+q.t)%11]:null};
 /* bonus di set: 3 pezzi Difesa, 5 pezzi Critico, 8 pezzi l'abilità del mondo */
 const SETB=[[3,'def',3,'Difesa +3%'],[5,'crit',6,'Critico +6%'],[8,'ab',0,'abilità del set']];
-const setName=w=>'Set '+GWORLD[w].r.replace(/^(della |del |dello |dell'|di )/,'');
-function setCounts(h){const c={};(S.heroes[h.id].eq||[]).forEach(u=>{const it=u&&invItem(u);if(it&&it.w&&clsM(it,h)===1)c[it.w]=(c[it.w]||0)+1});return c}
+const setStrip=t=>t.replace(/^(della |delle |del |dello |degli |dei |dell'|di )/,'');
+const setName=key=>{if(key[0]==='w'){const[w,r]=key.slice(1).split('-').map(Number);return'Set '+setStrip(r?GWORLD[w].r:GWORLD[w].b)}const q=SETS[key];return'Set '+(q?setStrip(q.n):key)};
+function setCounts(h){const c={};(S.heroes[h.id].eq||[]).forEach(u=>{const it=u&&invItem(u);if(it&&it.set&&clsM(it,h)===1)c[it.set]=(c[it.set]||0)+1});return c}
 const abTxt=a=>(a.t==='a'?`Attiva, ogni ${a.cd} turni: `:'Passiva: ')+a.d;
 function gearStats(h){const st=S.heroes[h.id],o={crit:0,def:0,cure:0,dodge:0,rapid:0,ab:[]};(st.eq||[]).forEach(u=>{const it=u&&invItem(u);if(!it)return;const q=itemSec(it),m=clsM(it,h);for(const k in q)o[k]+=k==='rapid'?(m<1?0:q[k]):Math.round(q[k]*m);if(ABIL[it.id]&&m===1)o.ab.push({...ABIL[it.id],id:it.id})});
- Object.entries(setCounts(h)).forEach(([w,n])=>SETB.forEach(([k,key,v])=>{if(n<k)return;if(key==='ab')o.ab.push({...SETAB[w],src:setName(w)+' completo'});else o[key]+=v}));o.crit=Math.min(50,o.crit);return o}
+ Object.entries(setCounts(h)).forEach(([w,n])=>SETB.forEach(([k,key,v])=>{if(n<k)return;if(key==='ab'){const ab=setAb(w);if(ab)o.ab.push({...ab,src:setName(w)+' completo'})}else o[key]+=v}));o.crit=Math.min(50,o.crit);return o}
 /* difesa, schivata e cure valgono per tutta la squadra (vita condivisa): media dei quattro, con un tetto */
 function teamGear(ids){const n=ids.length||1,o={def:0,dodge:0,cure:0};ids.forEach(id=>{const g=gearStats(HERO[id]);o.def+=g.def;o.dodge+=g.dodge;o.cure+=g.cure});o.def=Math.min(40,Math.round(o.def/n));o.dodge=Math.min(25,Math.round(o.dodge/n));o.cure=Math.round(o.cure/n);return o}
 function gearTeamLines(){const t=teamGear(S.team),out=[];if(t.def)out.push(`Equipaggiamento: danni subiti −${t.def}%`);if(t.dodge)out.push(`Equipaggiamento: ${t.dodge}% di schivare un attacco`);if(t.cure)out.push(`Equipaggiamento: cure +${t.cure}%`);
@@ -2866,7 +3009,7 @@ function better(it,h){const k=slotOf(it);if(k<0||(it.cls&&it.cls!==h.cls))return
 function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];const h=HERO[sqHero],st=S.heroes[h.id],s=stats(h),g=s.g,ti=S.team.indexOf(h.id);
  const abl=[`<div class="gak sk"><i>⚡</i><div><b>${esc(h.sk.n)}</b><span>${esc(h.sk.d)} Ricarica ${Math.max(0,h.sk.cd-g.rapid)} turni${g.rapid?` (−${g.rapid} dagli stivali)`:''}.</span></div></div>`,
   h.ps?`<div class="gak ps"><i>◆</i><div><b>Passiva dell'eroe</b><span>${esc(h.ps.d.replace(/^Passiva[^:]*: /,''))}</span></div></div>`:'',
-  ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(+w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?esc(SETAB[w].n):t}`).join(' · ')}</span></div></div>`),
+  ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage" style="--c:${EL[h.el].c}">
   <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
@@ -2901,12 +3044,12 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'))}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${st.lv/30*100}%"></em><small>Liv. ${st.lv}/30</small></span></button>`
-  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':'Cap. '+x.ch+' · '+x.need+'★'}</small></span></div>`}).join('')}</div>`}
+  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★'}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}${it.s?' '+'★'.repeat(it.s):''}</b><span>${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.w?`<span class="iset">${esc(setName(it.w))} · mondo ${it.w} · ${it.rare?'set raro':'set base'} · completo da ${CLS[setCls(it.w,it.rare)]}</span>`:''}</div>
+ <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}${it.s?' '+'★'.repeat(it.s):''}</b><span>${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
  <div class="idb"><div>${itemTile(it.id,{u,big:1})}</div><div class="ids">
   ${row('Attacco',it.atk*m,cu?cu.atk*cm:0)}${row('Vita',it.hp*m,cu?cu.hp*cm:0)}
   ${Object.keys(SECN).map(s=>row(SECN[s][0],s==='rapid'?(m<1?0:sec[s]):Math.round(sec[s]*m),cs?(s==='rapid'?(cm<1?0:cs[s]):Math.round(cs[s]*cm)):0,s==='rapid'?' turni':'%')).join('')}
@@ -3424,7 +3567,7 @@ async function dragonScene(ch){$('over').classList.remove('on');await dragonDivi
 {const fi=finish;finish=function(win,retired){const ch=stage&&stage.ch,go=win&&stage&&!stage.world&&!(S.wish&&S.wish[ch])&&!window.__NODRAGON;const r=fi(win,retired);
  if(go){const t=setInterval(()=>{if($('over').classList.contains('on')&&!$('pkov').classList.contains('on')&&!$('dlg').classList.contains('on')){clearInterval(t);if(chFull(ch))setTimeout(()=>dragonScene(ch),400)}},300)}return r}}
 /* sulla mappa: contatore delle stelle del dragone del capitolo */
-{const rm=renderMap;renderMap=function(){const r=rm.apply(this,arguments);const sm=document.querySelector('#maptabs .chl small');if(sm&&typeof selCh!=='undefined'){const[a,b]=dragonStars(selCh);sm.innerHTML+=` · <span class="dsc${S.wish&&S.wish[selCh]?' got':''}">🐉 ${a}/${b}</span>`}return r}}
+{const rm=renderMap;renderMap=function(){const r=rm.apply(this,arguments);const sm=document.querySelector('#maptabs .chl small');if(sm&&typeof selCh!=='undefined'&&!BCH[selCh]){const[a,b]=dragonStars(selCh);sm.innerHTML+=` · <span class="dsc${S.wish&&S.wish[selCh]?' got':''}">🐉 ${a}/${b}</span>`}return r}}
 
 /* ---- Ospiti: sfide speciali nella modalità Battaglia ----
    Ogni ospite è un eroe fuori dalla storia principale. Si sblocca dopo un mondo, si affronta in una sfida dedicata:
@@ -3433,17 +3576,33 @@ WCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso'});
 SPK.grifo={n:'Grifo',img:'dlg_grifo',cut:1,side:'r'};
 const GUESTS=[{h:'grifo',st:'ev-grifo',after:3,n:'Tana del Tasso',
  d:'Un uomo-tasso con artigli di cristallo ha scavato la sua tana sotto le Isole del Cielo e non vuole visite. Battilo, e forse ti rispetterà.'}];
-{const b=STAGES.find(s=>s.id==='3-7'),m=1.18;
- STAGES.push({ch:'G',dw:3,id:'ev-grifo',world:'guest',wi:0,boss:1,at:[50,50],n:'Tana del Tasso',d:GUESTS[0].d,par:b.par+2,gold:Math.round(b.gold*1.3/50)*50,exp:Math.round(b.exp*1.2),foe:b.foe,obj:b.obj,
+/* Tana del Tasso: mondo bonus di 7 livelli (scavi sotto le Isole del Cielo); il 7 è la sfida a Grifo.
+   Nemici: quelli del capitolo 3, più forti del 18%. Mappa e grafica dedicate: da fare (design/grafica.md). */
+const GRIFO_LV=[['Ingresso franato','La tana comincia con una frana. Qualcuno l\'ha fatta cadere apposta, per chiudere la porta che non c\'è.'],
+ ['Cunicolo delle radici','Radici di cristallo pendono dal soffitto e tintinnano a ogni passo. Qualcosa ascolta.'],
+ ['Galleria delle schegge','Le pareti sono piene di schegge di Pietra. Brillano, e i guardiani della tana non vogliono che si tocchino.'],
+ ['Dispensa di Grifo','Funghi, radici e una montagna di noci. Grifo non ama gli ospiti, e in cucina li ama ancora meno.'],
+ ['Pozzo dell\'eco','Ogni passo rimbalza dieci volte. I nemici sentono arrivare la squadra da molto lontano.'],
+ ['Sala degli artigli','Segni di artigli ovunque, anche sul soffitto. È la palestra di Grifo.']];
+const GRIFO_AT=[[16,82],[40,74],[66,80],[84,60],[60,46],[30,40],[50,16]];
+BCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso',lab:'Mondo bonus',t:'Ospite',d:GUESTS[0].d});
+{const m=1.18,sc=f=>({...f,hp:Math.round(f.hp*m),atk:Math.round(f.atk*1.08)});
+ GRIFO_LV.forEach(([n,d],k)=>{const b=STAGES.find(s=>s.id==='3-'+(k+1));STAGES.push({ch:'G',dw:3,id:'G-'+(k+1),world:'bonus',wi:k,at:GRIFO_AT[k],n,d,par:b.par+1,gold:Math.round(b.gold*1.2/50)*50,exp:Math.round(b.exp*1.15),foe:b.foe,waves:b.waves.map(w=>w.map(sc))})});
+ const b=STAGES.find(s=>s.id==='3-7');
+ STAGES.push({ch:'G',dw:3,id:'ev-grifo',world:'bonus',wi:6,boss:1,at:GRIFO_AT[6],n:'Tana del Tasso',d:GUESTS[0].d,par:b.par+2,gold:Math.round(b.gold*1.3/50)*50,exp:Math.round(b.exp*1.2),foe:b.foe,obj:b.obj,
   waves:b.waves.map(w=>w.map(f=>({...f,hp:Math.round(f.hp*m),atk:Math.round(f.atk*1.08)})))})}
 STORY['ev-grifo']={pre:[['grifo','Grrr. Chi ha bussato? Nessuno bussa alla mia tana. La tana non ha nemmeno una porta.'],['brace','Cerchiamo schegge delle Pietre. Tu ne hai addosso parecchie, sembra.'],['grifo','Queste? Mi sono cresciute sulle mani. Ora sono artigli. Volete vederli da vicino?'],['nerea','Era una domanda retorica, vero?'],['grifo','No.']]};
 RSTORY.grifo={join:[['grifo','Hm. Picchiate meglio di quanto sembrate. E sembrate deboli.'],['aurea','Lo prendiamo come un complimento?'],['grifo','Prendetelo come vi pare. Vengo con voi: là fuori c\'è roba da scavare, e qualcuno deve pur fare il lavoro sporco.'],['silvana','Benvenuto in squadra, Grifo.'],['grifo','Non abbracciatemi.']],
  wait:[['grifo','Ancora qui? Tornate quando saprete tenere il passo.']]};
-function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- ov.innerHTML=`<div class="pkbox gsf"><h2>Battaglia · Ospiti</h2><p class="sub">Sfide speciali contro eroi venuti da fuori. Vinci per reclutarli; ogni nuova vittoria dà una copia per l'evoluzione.</p>${GUESTS.map(g=>{const h=HERO[g.h],ok=(S.stars[g.after+'-7']||0)>0,own=owned(h),i=STAGES.findIndex(s=>s.id===g.st),st=S.stars[g.st]||0;
-  return`<div class="gch${ok?'':' lock'}"><img src="${A[h.card]}" alt=""><div><b>${esc(h.name)}</b><p>${esc(g.d)}</p><small>${own?'Nella squadra ✔ · ripeti per le copie':'Sfida: '+esc(g.n)}${st?' · '+'★'.repeat(st):''}</small><small>${esc(SUP[h.id].n)} · ${esc(h.sk.n)}</small>${ok?`<button class="btn" type="button" data-g="${i}">Sfida</button>`:`<small>🔒 Sblocca completando il mondo ${g.after}</small>`}</div></div>`}).join('')}<button class="btn2" type="button" id="gclose">Chiudi</button></div>`;
+/* menu Battaglia: mondi bonus (Tana del Tasso di Grifo + gli 8 mondi della v1). Si aprono finito il capitolo 3. */
+const BONUS_ORDER=['G','B4','B5','B6','B7','B8','B9','B10','B11'];
+function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;const ok=(S.stars['3-7']||0)>0;
+ const card=k=>{const W=BCH[k];if(!W)return'';const L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h);
+  return`<div class="gch bw${ok?'':' lock'}" style="--bg:url(img/${W.map||'bg_map'}.jpg)"><img src="${h&&A[h.card]?A[h.card]:'img/'+(W.map||'bg_map')+'.jpg'}" alt=""><div><b>${esc(W.n)}</b><p>${esc(W.d||'')}</p>
+  <small>${L.length} livelli · ★ ${got}/${L.length*3}${h?` · ${own?esc(h.name)+' in squadra ✔':'Recluta: '+esc(h.name)+(h.need?' ('+h.need+'★)':'')}`:''}</small>${ok?`<button class="btn" type="button" data-b="${k}">Entra</button>`:'<small>🔒 Si apre completando il capitolo 3</small>'}</div></div>`};
+ ov.innerHTML=`<div class="pkbox gsf"><h2>Battaglia · Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia principale, ognuno con 7 livelli e una recluta. I progressi restano anche nel nuovo ciclo.</p>${BONUS_ORDER.map(card).join('')}<button class="btn2" type="button" id="gclose">Chiudi</button></div>`;
  ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');
- ov.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{ov.classList.remove('on');startStage(+b.dataset.g)})}
+ ov.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{ov.classList.remove('on');openBonusMap(b.dataset.b)})}
 {const b=$('orbBattle');if(b)b.onclick=openGuests}
 
 /* ---- Porta degli Inferi: torre settimanale ----
@@ -3469,7 +3628,7 @@ const hellOpen=()=>hellRef()>=2;
 let HR=null; /* corsa in corso (solo in memoria: chiudere il gioco la annulla) */
 function hellBuild(){const c=Math.min(11,hellRef()),w=hellWeek();for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].hell)STAGES.splice(i,1);
  let sd=w*97+c*13;const rnd=()=>{sd=(sd*9301+49297)%233280;return sd/233280};
- const pool=STAGES.filter(s=>s.ch===c&&!s.world&&!s.boss).flatMap(s=>s.waves),boss=STAGES.find(s=>s.id===c+'-7');
+ const pool=STAGES.filter(s=>s.ch===c&&!s.world&&!s.boss).flatMap(s=>s.waves),boss=STAGES.find(s=>s.id===(lastOf(c)||c+'-7'));
  WCH.H=Object.assign({},chInfo(c),{n:'Porta degli Inferi'});
  for(let f=1;f<=HELL_N;f++){const n=f<=3?2:f<=7?3:4,m=.78+.07*(f-1),waves=[];
   for(let k=0;k<n;k++){const last=f===HELL_N&&k===n-1,src=last?boss.waves[boss.waves.length-1]:pool[rnd()*pool.length|0],mm=last?1.5:m*(k===n-1?1.08:1);
@@ -3558,6 +3717,9 @@ const doneCh=c=>{const l=lastOf(c);return !!l&&(S.stars[l]||0)>0};
 /* toglie i mondi della v1 dalla storia */
 const V1_BONUS=STAGES.filter(s=>typeof s.ch==='number'&&s.ch>=4&&!s.world);
 for(let i=STAGES.length-1;i>=0;i--)if(V1_BONUS.includes(STAGES[i]))STAGES.splice(i,1);
+/* i mondi della v1 tornano come mondi bonus del menu Battaglia: si conservano scheda del capitolo e dialoghi */
+const V1_CH={},V1_STORY={};for(let c=4;c<=11;c++)V1_CH[c]=CHAPTERS[c];
+V1_BONUS.forEach(s=>{if(STORY[s.id]){V1_STORY[s.id]=STORY[s.id];delete STORY[s.id]}});
 for(let c=4;c<=11;c++)delete CHAPTERS[c];
 HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest)h.bonus=1});
 
@@ -3735,8 +3897,8 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
 worldOpen=w=>w===1||doneCh(w-1);
-joinStage=h=>h.bonus?null:h.join||lastOf(h.ch)||h.ch+'-7';
-chStars=ch=>STAGES.filter(s=>s.ch===ch&&s.id!==lastOf(ch)).reduce((a,s)=>a+(S.stars[s.id]||0),0);
+joinStage=h=>h.join||lastOf(h.ch)||h.ch+'-7';
+chStars=ch=>STAGES.filter(s=>s.ch===ch&&s.id!==(lastOf(ch)||ch+'-7')).reduce((a,s)=>a+(S.stars[s.id]||0),0);
 chDoneT=c=>doneCh(c);
 hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))c=Math.max(c,k)});return c};
 
@@ -3824,6 +3986,14 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
  const gal=ks.map(k=>V[k]?`<details class="tram"><summary><b>${esc(FINALI[k].t)}</b><small>Raggiunto${V[k]>1?' '+V[k]+' volte':''}</small></summary>${finaleHTML(k)}</details>`:`<div class="tram lock"><summary><b>???</b><small>Finale non ancora raggiunto</small></summary></div>`).join('');
  row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Finali raggiunti · ${seen.length} su ${ks.length}</h3>${gal}${stoS().finale?'<button type="button" class="btn ncy2">Ricomincia la storia · Nuovo ciclo</button>':''}${CYC()>1?`<p class="note">Stai giocando il ciclo ${ROMAN(CYC())}.</p>`:''}`);
  const b=$('modalBox').querySelector('.ncy2');if(b)b.onclick=askCycle}}
+
+/* ---- MONDI BONUS (menu Battaglia) ----
+   Gli 8 mondi della v1 (Roma, Egitto, Grecia, Giappone feudale, Hoshizora, Metropoli degli Eroi, Neon, Stazione Aurora),
+   7 livelli ciascuno, con le loro reclute. Stanno fuori dalla storia: il ciclo nuovo non li azzera.
+   Come ci si arriva (strumento magico o tecnologico) è ancora da scrivere: vedi design/storia.md. */
+V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_CH[c],{lab:'Mondo bonus'});
+ const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
+HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
 
 
 /* meccaniche della board (lockTurn / Ignite / door_crash del motore originale) */
@@ -4020,7 +4190,9 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'}</h2><p class="note">${retired?'La squadra torna alla mappa.':'La squadra è stata sopraffatta. Prova a equipaggiarla meglio o a livellare.'}</p><div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button><button class="btn" type="button" id="again">Riprova</button></div>`}
  else{BS.hp=Math.round(team.hp/team.max*100);const okM=moves<=stage.par,okO=!stage.obj||OBJ[stage.obj[0]].ok(BS,stage.obj[1]),st=1+(okM?1:0)+(okO?1:0),prev=S.stars[stage.id]||0,first=!prev;mission('win');if(first)ensureC().hg+=1;S.stars[stage.id]=Math.max(prev,st);
   const gold=first?stage.gold:Math.round(stage.gold/2);S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[...new Set(S.team)].map(id=>[HERO[id],gainExp(HERO[id],first?stage.exp:Math.round(stage.exp/2))]).filter(x=>x[1]);
-  if(Math.random()<(stage.boss?1:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0,pool=ITEMS.filter(i=>i.w===w&&i.rare===rr);drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
+  if(Math.random()<(stage.boss?1:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
+   const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
+  else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
   if(first||Math.random()<.2){const hid=S.team[Math.random()*S.team.length|0],cc=ensureC().cards;cc['h:'+hid]=(cc['h:'+hid]||0)+1;cp=HERO[hid]}
   save();setGold();const nx=STAGES[stageIdx+1],nextI=nx&&(stage.world?nx.ch===stage.ch:!nx.world)?stageIdx+1:-1;
   bOffs=drop?itemOffers(drop.id):[];

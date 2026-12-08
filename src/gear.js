@@ -42,14 +42,18 @@ const SETAB={
  9:{n:'Cuore del campione',t:'p',fx:'vamp',v:.06,d:'la squadra recupera il 6% dei danni inflitti dal portatore'},
  10:{n:'Firewall',t:'p',fx:'guard',v:.13,d:'la squadra subisce il 13% di danni in meno'},
  11:{n:'Contraccolpo orbitale',t:'p',fx:'thorns',v:.4,d:"ogni attacco nemico rimbalza il 40% dell'ATK del portatore su chi attacca"}};
-const ABIL={};ITEMS.forEach(it=>{if(it.rare&&GSLOT[0].k.includes(it.k))ABIL[it.id]=WABIL[it.w]});
+/* armi con abilità: l'arma del set raro di ogni mondo 1-11 e l'arma di ogni set Leggendario dei capitoli */
+const ABIL={};ITEMS.forEach(it=>{if(!GSLOT[0].k.includes(it.k))return;if(it.w&&it.rare)ABIL[it.id]=WABIL[it.w];else if(it.c&&SETS[it.set].t===3)ABIL[it.id]=WABIL[1+it.c%11]});
+/* abilità del set completo (8 pezzi): set dei mondi 1-11, set Epici e Leggendari dei capitoli */
+const setAb=key=>{if(key[0]==='w')return SETAB[+key.slice(1).split('-')[0]];const q=SETS[key];return q&&q.t>=2?SETAB[1+(q.c+q.t)%11]:null};
 /* bonus di set: 3 pezzi Difesa, 5 pezzi Critico, 8 pezzi l'abilità del mondo */
 const SETB=[[3,'def',3,'Difesa +3%'],[5,'crit',6,'Critico +6%'],[8,'ab',0,'abilità del set']];
-const setName=w=>'Set '+GWORLD[w].r.replace(/^(della |del |dello |dell'|di )/,'');
-function setCounts(h){const c={};(S.heroes[h.id].eq||[]).forEach(u=>{const it=u&&invItem(u);if(it&&it.w&&clsM(it,h)===1)c[it.w]=(c[it.w]||0)+1});return c}
+const setStrip=t=>t.replace(/^(della |delle |del |dello |degli |dei |dell'|di )/,'');
+const setName=key=>{if(key[0]==='w'){const[w,r]=key.slice(1).split('-').map(Number);return'Set '+setStrip(r?GWORLD[w].r:GWORLD[w].b)}const q=SETS[key];return'Set '+(q?setStrip(q.n):key)};
+function setCounts(h){const c={};(S.heroes[h.id].eq||[]).forEach(u=>{const it=u&&invItem(u);if(it&&it.set&&clsM(it,h)===1)c[it.set]=(c[it.set]||0)+1});return c}
 const abTxt=a=>(a.t==='a'?`Attiva, ogni ${a.cd} turni: `:'Passiva: ')+a.d;
 function gearStats(h){const st=S.heroes[h.id],o={crit:0,def:0,cure:0,dodge:0,rapid:0,ab:[]};(st.eq||[]).forEach(u=>{const it=u&&invItem(u);if(!it)return;const q=itemSec(it),m=clsM(it,h);for(const k in q)o[k]+=k==='rapid'?(m<1?0:q[k]):Math.round(q[k]*m);if(ABIL[it.id]&&m===1)o.ab.push({...ABIL[it.id],id:it.id})});
- Object.entries(setCounts(h)).forEach(([w,n])=>SETB.forEach(([k,key,v])=>{if(n<k)return;if(key==='ab')o.ab.push({...SETAB[w],src:setName(w)+' completo'});else o[key]+=v}));o.crit=Math.min(50,o.crit);return o}
+ Object.entries(setCounts(h)).forEach(([w,n])=>SETB.forEach(([k,key,v])=>{if(n<k)return;if(key==='ab'){const ab=setAb(w);if(ab)o.ab.push({...ab,src:setName(w)+' completo'})}else o[key]+=v}));o.crit=Math.min(50,o.crit);return o}
 /* difesa, schivata e cure valgono per tutta la squadra (vita condivisa): media dei quattro, con un tetto */
 function teamGear(ids){const n=ids.length||1,o={def:0,dodge:0,cure:0};ids.forEach(id=>{const g=gearStats(HERO[id]);o.def+=g.def;o.dodge+=g.dodge;o.cure+=g.cure});o.def=Math.min(40,Math.round(o.def/n));o.dodge=Math.min(25,Math.round(o.dodge/n));o.cure=Math.round(o.cure/n);return o}
 function gearTeamLines(){const t=teamGear(S.team),out=[];if(t.def)out.push(`Equipaggiamento: danni subiti −${t.def}%`);if(t.dodge)out.push(`Equipaggiamento: ${t.dodge}% di schivare un attacco`);if(t.cure)out.push(`Equipaggiamento: cure +${t.cure}%`);
@@ -70,7 +74,7 @@ function better(it,h){const k=slotOf(it);if(k<0||(it.cls&&it.cls!==h.cls))return
 function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];const h=HERO[sqHero],st=S.heroes[h.id],s=stats(h),g=s.g,ti=S.team.indexOf(h.id);
  const abl=[`<div class="gak sk"><i>⚡</i><div><b>${esc(h.sk.n)}</b><span>${esc(h.sk.d)} Ricarica ${Math.max(0,h.sk.cd-g.rapid)} turni${g.rapid?` (−${g.rapid} dagli stivali)`:''}.</span></div></div>`,
   h.ps?`<div class="gak ps"><i>◆</i><div><b>Passiva dell'eroe</b><span>${esc(h.ps.d.replace(/^Passiva[^:]*: /,''))}</span></div></div>`:'',
-  ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(+w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?esc(SETAB[w].n):t}`).join(' · ')}</span></div></div>`),
+  ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage" style="--c:${EL[h.el].c}">
   <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
@@ -105,12 +109,12 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'))}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${st.lv/30*100}%"></em><small>Liv. ${st.lv}/30</small></span></button>`
-  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':'Cap. '+x.ch+' · '+x.need+'★'}</small></span></div>`}).join('')}</div>`}
+  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★'}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}${it.s?' '+'★'.repeat(it.s):''}</b><span>${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.w?`<span class="iset">${esc(setName(it.w))} · mondo ${it.w} · ${it.rare?'set raro':'set base'} · completo da ${CLS[setCls(it.w,it.rare)]}</span>`:''}</div>
+ <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}${it.s?' '+'★'.repeat(it.s):''}</b><span>${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
  <div class="idb"><div>${itemTile(it.id,{u,big:1})}</div><div class="ids">
   ${row('Attacco',it.atk*m,cu?cu.atk*cm:0)}${row('Vita',it.hp*m,cu?cu.hp*cm:0)}
   ${Object.keys(SECN).map(s=>row(SECN[s][0],s==='rapid'?(m<1?0:sec[s]):Math.round(sec[s]*m),cs?(s==='rapid'?(cm<1?0:cs[s]):Math.round(cs[s]*cm)):0,s==='rapid'?' turni':'%')).join('')}

@@ -10,6 +10,9 @@ const doneCh=c=>{const l=lastOf(c);return !!l&&(S.stars[l]||0)>0};
 /* toglie i mondi della v1 dalla storia */
 const V1_BONUS=STAGES.filter(s=>typeof s.ch==='number'&&s.ch>=4&&!s.world);
 for(let i=STAGES.length-1;i>=0;i--)if(V1_BONUS.includes(STAGES[i]))STAGES.splice(i,1);
+/* i mondi della v1 tornano come mondi bonus del menu Battaglia: si conservano scheda del capitolo e dialoghi */
+const V1_CH={},V1_STORY={};for(let c=4;c<=11;c++)V1_CH[c]=CHAPTERS[c];
+V1_BONUS.forEach(s=>{if(STORY[s.id]){V1_STORY[s.id]=STORY[s.id];delete STORY[s.id]}});
 for(let c=4;c<=11;c++)delete CHAPTERS[c];
 HEROES.forEach(h=>{if(typeof h.ch==='number'&&h.ch>=4&&!h.guest)h.bonus=1});
 
@@ -187,8 +190,8 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
 worldOpen=w=>w===1||doneCh(w-1);
-joinStage=h=>h.bonus?null:h.join||lastOf(h.ch)||h.ch+'-7';
-chStars=ch=>STAGES.filter(s=>s.ch===ch&&s.id!==lastOf(ch)).reduce((a,s)=>a+(S.stars[s.id]||0),0);
+joinStage=h=>h.join||lastOf(h.ch)||h.ch+'-7';
+chStars=ch=>STAGES.filter(s=>s.ch===ch&&s.id!==(lastOf(ch)||ch+'-7')).reduce((a,s)=>a+(S.stars[s.id]||0),0);
 chDoneT=c=>doneCh(c);
 hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))c=Math.max(c,k)});return c};
 
@@ -276,3 +279,11 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
  const gal=ks.map(k=>V[k]?`<details class="tram"><summary><b>${esc(FINALI[k].t)}</b><small>Raggiunto${V[k]>1?' '+V[k]+' volte':''}</small></summary>${finaleHTML(k)}</details>`:`<div class="tram lock"><summary><b>???</b><small>Finale non ancora raggiunto</small></summary></div>`).join('');
  row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Finali raggiunti · ${seen.length} su ${ks.length}</h3>${gal}${stoS().finale?'<button type="button" class="btn ncy2">Ricomincia la storia · Nuovo ciclo</button>':''}${CYC()>1?`<p class="note">Stai giocando il ciclo ${ROMAN(CYC())}.</p>`:''}`);
  const b=$('modalBox').querySelector('.ncy2');if(b)b.onclick=askCycle}}
+
+/* ---- MONDI BONUS (menu Battaglia) ----
+   Gli 8 mondi della v1 (Roma, Egitto, Grecia, Giappone feudale, Hoshizora, Metropoli degli Eroi, Neon, Stazione Aurora),
+   7 livelli ciascuno, con le loro reclute. Stanno fuori dalla storia: il ciclo nuovo non li azzera.
+   Come ci si arriva (strumento magico o tecnologico) è ancora da scrivere: vedi design/storia.md. */
+V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_CH[c],{lab:'Mondo bonus'});
+ const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
+HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});

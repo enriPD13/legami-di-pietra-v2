@@ -78,6 +78,11 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - [ ] Spazio nuovo in alto nella battaglia: decidere quali elementi aggiungere (meteo, compagni, nome del mondo, indicatori).
 - [ ] Verificare sul telefono vero i margini della barra in basso e della battaglia.
 
+- [ ] **Set di armature dei capitoli:** 404 set da illustrare (una tavola per set con gli 8 pezzi, nei colori della classe e nello stile del capitolo, poi le icone ritagliate). Lista completa in `design/set-armature.md`. Anche i 22 set dei mondi 1-11 vanno ricontrollati: ora ogni set ha una sola arma e un solo colore di classe.
+- [ ] **Tana del Tasso (Grifo):** mappa dedicata a 7 livelli (oggi usa la mappa delle Isole del Cielo), sfondo di battaglia, nemici a tema scavi.
+- [ ] **Menu Battaglia · Mondi bonus:** immagine per ogni mondo nelle schede (oggi la carta della recluta) e icona del mezzo che porta ai mondi bonus, quando la storia lo decide.
+
 ## Registro
 - 2026-12-08: CSS spostato da `head.html` a `src/style.css`, senza modifiche (build identica).
 - 2026-12-03: barra in basso più bassa e trasparente; battaglia con griglia in fondo e scena più alta.
+- 2026-12-08 (v2): annotati i lavori per i set di armature (lista in `design/set-armature.md`), la mappa della Tana del Tasso e le schede dei mondi bonus. Pallino del colore di classe nella scheda dell'oggetto (`CLSC` in game.js).

@@ -6,7 +6,7 @@ async def m():
         e=[];pg.on('pageerror',lambda x:e.append(str(x)));pg.on('console',lambda x:x.type=='error' and e.append(x.text))
         await pg.goto('file://'+__import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__file__),'../../build/test.html')));await pg.wait_for_timeout(800)
         # simula un inventario ricco e una squadra
-        await pg.evaluate("""()=>{const S=__g().S;S.inv=[];S.uid=S.uid||1000;[1750,1804,1655,2160,2158,1559,1356,1752,2053,2051,1760,1105,1110,1150,1107,1104,1356,1358,1405,1460,1407].forEach(id=>S.inv.push({u:S.uid++,id,s:id%3===0?1:0}));
+        await pg.evaluate("""()=>{const S=__g().S;S.inv=[];S.uid=S.uid||1000;[1750,1804,1655,2160,2158,1559,1356,1752,2053,2051,1760,1105,1110,1150,1107,1104,1356,1358,1405,1460,1407,20169,20174,20193].filter(id=>__g().ITEM?__g().ITEM[id]:true).forEach(id=>S.inv.push({u:S.uid++,id,s:id%3===0?1:0}));
           const add=(h,ids)=>ids.forEach(id=>__equip(h,S.inv.find(x=>x.id===id).u));add('brace',[1750,1804,1655,2160,2158,1559,1356]);add(S.team[1],[1105,1110,1107]);__save();__show("squad")}""")
         await pg.wait_for_timeout(600);await pg.screenshot(path='/tmp/sq1.png',full_page=False)
         await pg.evaluate("window.scrollTo(0,700)");await pg.wait_for_timeout(300);await pg.screenshot(path='/tmp/sq2.png')
