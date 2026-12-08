@@ -104,7 +104,17 @@ const EP_LOOK={
  e44:{bg:'roma',map:'map_roma',tint:['#c8e0ff',.40],mob:['roma_3','roma_1','roma_2','roma_0'],bs:'roma_b',wk:'fire'},
  f44:{bg:'anime',map:'map_anime',tint:['#e0f0ff',.45],mob:['anime_2','anime_0','anime_1','anime_3'],bs:'anime_b',wk:'light'},
  e45:{bg:'roma',map:'map_roma',tint:['#3a3a3a',.50],mob:['roma_1','roma_0','roma_3','roma_2'],bs:'roma_b',wk:'light'},
- f45:{bg:'egitto',map:'map_egitto',tint:['#2aa05a',.26],mob:['egitto_0','egitto_2','egitto_3','egitto_1'],bs:'egitto_b',wk:'earth'}};
+ f45:{bg:'egitto',map:'map_egitto',tint:['#2aa05a',.26],mob:['egitto_0','egitto_2','egitto_3','egitto_1'],bs:'egitto_b',wk:'earth'},
+ e46:{bg:'roma',map:'map_roma',tint:['#2a2a3a',.50],mob:['roma_0','anime_1','roma_3','anime_2'],bs:'roma_b',wk:'water'},
+ f46:{bg:'anime',map:'map_anime',tint:['#4a3a2a',.40],mob:['anime_3','anime_0','anime_2','anime_1'],bs:'anime_b',wk:'fire'},
+ e47:{bg:'anime',map:'map_anime',tint:['#c8e8ff',.30],mob:['anime_0','anime_1','anime_2','anime_3'],bs:'anime_b',wk:'earth'},
+ f47:{bg:'anime',map:'map_anime',tint:['#ff8a2a',.26],mob:['anime_2','anime_3','anime_1','anime_0'],bs:'anime_b',wk:'light'},
+ e48:{bg:'egitto',map:'map_egitto',tint:['#ff9a2a',.24],mob:['egitto_1','egitto_3','egitto_0','egitto_2'],bs:'egitto_b',wk:'fire'},
+ f48:{bg:null,map:'bg_map',tint:['#c84aff',.26],mob:['treantC','mudN','goblin','orc'],bs:'treant',wk:'water'},
+ e49:{bg:'roma',map:'map_roma',tint:['#6a6a7a',.40],mob:['roma_2','anime_0','roma_1','anime_3'],bs:'anime_b',wk:'light'},
+ f49:{bg:'roma',map:'map_roma',tint:['#3a3a1a',.50],mob:['roma_3','anime_2','roma_0','anime_1'],bs:'anime_b',wk:'earth'},
+ e50:{bg:'anime',map:'map_anime',tint:['#2affff',.24],mob:['anime_1','anime_2','anime_0','anime_3'],bs:'anime_b',wk:'water'},
+ f50:{bg:'anime',map:'map_anime',tint:['#ff2aff',.26],mob:['anime_3','anime_1','anime_2','anime_0'],bs:'anime_b',wk:'fire'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -136,7 +146,11 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  harriet:'Harriet Tubman',ferrocatene:'Gen. Cornelius Ferrocatene',cole:'Cole Harlan',rosamunda:'Rosamunda Delacroix',curie:'Marie Curie',edison:'Thomas Edison',
  nemo:'Capitano Nemo',mina:'Mina Harker',wilson:'Woodrow Wilson',kaiserbaffobronzo:'Kaiser Baffobronzo',ida:'Ida Croce',hans:'Hans Lindner',
  kollontaj:'Aleksandra Kollontaj',lenin:'Vladimir Lenin',vera:'Vera Snežnaja',rasputin:'Rasputin',arendt:'Hannah Arendt',grandeoratore:'Il Grande Oratore',
- jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy'};
+ jackcalloway:'Prof. Jack Calloway',rita:'Rita Malloy',
+ nancywake:'Nancy Wake',churchill:'Winston Churchill',margot:'Agente Margot Laine',tomvaliant:'Tom Valiant',kennedy:'John F. Kennedy',cajka:'Comandante Čajka',
+ rexvalentine:'Agente Rex Valentine',amarasol:'Amara Sol',gandhi:'Mahatma Gandhi',indiragandhi:'Indira Gandhi',nia:'Nia',ravianand:'Ravi Anand',
+ gorbaciov:'Michail Gorbačëv',rautenmutti:'Kanzlerin Rautenmutti',ilse:'Ilse Frost',lukasbrandt:'Lukas Brandt',malika:'Malika Pennadoro',timragnatela:'Sir Tim Ragnatela',
+ zero:'Zero',hex:'Hex'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
