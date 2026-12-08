@@ -1,0 +1,22 @@
+Grazie, gli epiloghi lunghi sono già nel gioco e funzionano, anche con le frasi a rami.
+
+Resta un difetto: tutti e cinque, nel SECONDO paragrafo (quello dei ricordi), richiamano gli stessi tre momenti, cioè la teca dei Custodi, il crollo di Nerea tra le braccia di Brace e Boccaccio specchio del Collezionista. Chi rigioca se ne accorge subito.
+
+Riscrivi SOLO il secondo paragrafo di ogni epilogo, usando ricordi DIVERSI per ciascun finale. Ogni ricordo va usato in un solo finale. Ecco la distribuzione:
+
+- **Frantumi (Nerea):** i ricordi delle crepe. La confessione di Aurea all'epoca 12 e la scelta su di lei; la confessione di Lumen nella sala delle valvole; Nerea che teneva nascosto il dolore della boccetta per non pesare sulle altre; un litigio tra Brace e Silvana su un dilemma.
+- **La nuova Collezionista (Silvana):** i ricordi delle perdite. Hotaru che si mette davanti alla lama di Musashi; la fine di Gnocco o di Orfeo (con i rami); Isabella d'Este e il suo studiolo, che Brace aveva guardato troppo a lungo; Brace che diceva «non lascio che si spenga».
+- **La Teca (Aurea):** i ricordi delle cose belle che si volevano fermare. Il ritorno di Aurea all'epoca 20 o la mano tesa di Silvana (con i rami); Budai che sorride vicino a casa nella Cina Song; Maria Sibylla Merian e le farfalle che non volevano più cambiare; la scena con Silvana davanti all'Archivio.
+- **Il Nuovo Patto (Brace):** i ricordi dei legami scelti. Orfeo che libera Nerea con l'ultimo gesto, oppure la boccetta usata o distrutta (con i rami); la mano tesa a Gnocco all'epoca 43; il perdono a Lumen; Harriet Tubman e la strada al buio verso la libertà.
+- **Liberazione (Silvana):** i ricordi della verità. La teca dei Custodi trovata nella stanza delle dispute; Boccaccio specchio del Collezionista; Galileo che guarda il cielo muoversi; Voltaire e il suo «coltivate il vostro giardino».
+
+Regole:
+- 130-180 parole per paragrafo.
+- Ricordi concreti: un dettaglio visivo o una frase detta, non un elenco.
+- Le eroine non dicono mai «epoca 12» o «epoca 30»: ricordano luoghi e persone («nella corte dei Han», «tra le ciminiere»).
+- I rami con lo stesso formato di prima: *[Se `segnalino` = sì]* frase.
+- Nessuna formula già usata («gabbia», «trattenere a forza», «respiro libero»).
+
+Formato della risposta:
+### Ricordi — Nome del finale
+paragrafo
