@@ -24,20 +24,34 @@ const EP_LOOK={
  e4:{bg:'grecia',map:'map_grecia',tint:null,mob:['grecia_0','grecia_1','grecia_2','grecia_3'],bs:'grecia_b',wk:'earth'},
  f4:{bg:'grecia',map:'map_grecia',tint:['#7a5aff',.22],mob:['grecia_1','grecia_0','grecia_3','grecia_2'],bs:'grecia_b',wk:'fire'},
  e5:{bg:'roma',map:'map_roma',tint:['#2a8aff',.20],mob:['roma_0','roma_2','roma_1','roma_3'],bs:'roma_b',wk:'light'},
- f5:{bg:'grecia',map:'map_grecia',tint:['#2affd0',.24],mob:['grecia_0','roma_2','grecia_3','roma_3'],bs:'grecia_b',wk:'water'}};
+ f5:{bg:'grecia',map:'map_grecia',tint:['#2affd0',.24],mob:['grecia_0','roma_2','grecia_3','roma_3'],bs:'grecia_b',wk:'water'},
+ e6:{bg:'sengoku',map:'map_sengoku',tint:['#ffb02a',.26],mob:['sengoku_0','sengoku_1','sengoku_2','sengoku_3'],bs:'sengoku_b',wk:'earth'},
+ f6:{bg:'sengoku',map:'map_sengoku',tint:['#ff3a3a',.22],mob:['sengoku_1','anime_0','sengoku_3','anime_2'],bs:'anime_b',wk:'fire'},
+ e7:{bg:'grecia',map:'map_grecia',tint:null,mob:['grecia_0','grecia_1','grecia_2','grecia_3'],bs:'grecia_b',wk:'water'},
+ f7:{bg:'grecia',map:'map_grecia',tint:['#fff0a0',.22],mob:['grecia_2','grecia_0','grecia_3','grecia_1'],bs:'grecia_b',wk:'light'},
+ e8:{bg:'egitto',map:'map_egitto',tint:['#ff7a2a',.20],mob:['egitto_0','grecia_1','egitto_2','grecia_3'],bs:'egitto_b',wk:'earth'},
+ f8:{bg:'grecia',map:'map_grecia',tint:['#9a5aff',.24],mob:['grecia_1','egitto_1','grecia_3','egitto_3'],bs:'grecia_b',wk:'fire'},
+ e9:{bg:'roma',map:'map_roma',tint:null,mob:['roma_0','roma_1','roma_2','roma_3'],bs:'roma_b',wk:'light'},
+ f9:{bg:'roma',map:'map_roma',tint:['#ff2a2a',.20],mob:['roma_1','roma_0','roma_3','roma_2'],bs:'roma_b',wk:'water'},
+ e10:{bg:'sengoku',map:'map_sengoku',tint:['#2affa0',.24],mob:['sengoku_0','sengoku_2','sengoku_1','sengoku_3'],bs:'sengoku_b',wk:'fire'},
+ f10:{bg:'anime',map:'map_anime',tint:['#2affd0',.26],mob:['anime_0','anime_1','anime_2','anime_3'],bs:'anime_b',wk:'earth'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
- hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart'};
+ hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart',
+ maitreyi:'Maitreyi',ashoka:'Ashoka',wukong:'Sun Wukong',xiwangmu:'Xiwangmu',pericle:'Pericle',aspasia:'Aspasia',eracle:'Eracle',atena:'Atena',
+ alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',cornelia:'Cornelia',
+ sofonisba:'Sofonisba',duro:'Duro di Gergovia',vedovaqing:'Vedova Qing',qin:'Qin Shi Huang',fioccogiada:'Fiocco di Giada',spadavento:'Spada del Vento',
+ budai:'Budai, il Monaco Ridente'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
-Object.entries(EP_SPK).forEach(([k,n],i)=>{const boss=EPOCHE.some(c=>c.boss===k);
- if(SPK[k]&&k==='elena'){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:boss?'r':'l'}});
+Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
+ if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
 /* ritratto provvisorio: iniziale su medaglione colorato */
 {const pt=portrait;portrait=k=>{const s=SPK[k];if(s&&s.ph)return`<div class="pt ph" style="--pc:${s.col}"><span>${esc(s.ph)}</span></div>`;return pt(k)}}
 
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id];
-EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.13,c-3),ma=Math.pow(1.1,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
+EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
  CHAPTERS[c]={n:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num+' · '+E.n,lab:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
  EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1};
@@ -47,7 +61,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.13,
   else waves=[[mob(3,s,1.3,wk),mob(2,s,1.2,wk2)],[e(E.boss,Math.round(44000*m/100)*100,Math.round(2150*ma/10)*10,3,Math.round(200*m),wk),mob(0,s,1.3,wk2)]];
   const ins=(()=>{let k=-1;STAGES.forEach((x,q)=>{if(!x.world)k=q});return k+1})();
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
-   gold:Math.round(3000*Math.pow(1.15,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
+   gold:Math.round(3000*Math.pow(1.08,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
    gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
   const pre=[...V.pre],post=[...V.post];

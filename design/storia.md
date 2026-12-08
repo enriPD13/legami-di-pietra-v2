@@ -90,6 +90,7 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - [ ] Rileggere tutti i dialoghi per lunghezza delle battute e ripetizioni.
 
 ## Registro
+- 2026-12-08 (v2): epoche 6-10 e filler 6-10 inseriti come capitoli 14-23. Qualità migliore del blocco precedente: Budai entra nell'epoca 6, Gnocco torna con le sue gag, il Collezionista compare una sola volta.
 - 2026-12-08 (v2): epoche 1-5 e filler 1-5 scritti con Gemini e inseriti come capitoli 4-13. Conversione automatica con `tools/story/parse_gemini.py`. Correzioni: indicazioni di scena tra asterischi diventate (…), «saio» corretto in «sauro», concordanze.
 - 2026-12-08: prologo-tutorial (capitoli 1-3) scritto con Gemini, rivisto e inserito nel gioco: 21 livelli con nuovi titoli e dialoghi, dilemma `villaggio_salutato`, 3 scene del menu Trama, 3 Ricordi per eroina. Correzioni: concordanze, e «ex allievo» al livello 1.6 è diventato «vecchio gufo», per non svelare troppo presto ciò che il 3.6 rivela.
 - 2026-12-08: scritta la prima versione della bibbia della storia (storia ramificata, temi adulti, più finali).

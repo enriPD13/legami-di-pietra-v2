@@ -55,6 +55,8 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - Per probabilità, ricompense ed eventi si seguono le regole dell'ambito 4 di `linee-guida.md`. Diventano obbligatorie se un giorno si aggiungono acquisti veri.
 
 ## Backlog (dalla checklist delle linee guida)
+- [ ] **Bilanciamento del filone v2.** La difficoltà cresce del 9% a capitolo, con 23 capitoli e ne arriveranno 103. La curva va rivista con le simulazioni insieme a livelli, oggetti (i mondi oggetto restano 11) e ricompense.
+- [ ] **Bilancia Libertà↔Custodia:** nei dilemmi non di svolta si muove solo verso la Libertà; va resa simmetrica (opzioni di custodia a −1), altrimenti La Teca e la Nuova Collezionista diventano quasi irraggiungibili.
 - [ ] **Critico: salvataggio corrotto.** Se il JSON salvato non si legge, `load()` riparte da zero e al primo `save()` cancella i progressi. Serve una copia di riserva (es. chiave `…-bak`) e il recupero da quella.
 - [ ] **Errori di salvataggio silenziosi:** `save()` ignora gli errori (es. memoria piena). Va avvisato il giocatore.
 - [ ] **Cancellazione dopo 7 giorni su Safari:** Safari cancella i dati dei siti non aperti da 7 giorni, mentre le app aggiunte alla schermata Home sono più protette. Servono:
