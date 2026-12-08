@@ -1,8 +1,0 @@
-c19_mob0_carta
-c19_mob1_carta
-c19_mob2_carta
-c19_mob3_carta
-c19_boss_carta
-c19_recluta_carta
-c19_recluta_suprema
-c19_recluta_v1_carta

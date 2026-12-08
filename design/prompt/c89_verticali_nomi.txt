@@ -1,8 +1,0 @@
-c89_mob0_carta
-c89_mob1_carta
-c89_mob2_carta
-c89_mob3_carta
-c89_boss_carta
-c89_recluta_carta
-c89_recluta_suprema
-c89_recluta_v1_carta

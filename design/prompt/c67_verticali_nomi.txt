@@ -1,6 +1,0 @@
-c67_mob0_carta
-c67_mob1_carta
-c67_mob2_carta
-c67_mob3_carta
-c67_boss_carta
-c67_hotaru

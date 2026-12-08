@@ -1,8 +1,0 @@
-c43_mob0_carta
-c43_mob1_carta
-c43_mob2_carta
-c43_mob3_carta
-c43_boss_carta
-c43_recluta_carta
-c43_recluta_suprema
-c43_recluta_v1_carta

@@ -1,8 +1,0 @@
-c26_mob0_carta
-c26_mob1_carta
-c26_mob2_carta
-c26_mob3_carta
-c26_boss_carta
-c26_recluta_carta
-c26_recluta_suprema
-c26_recluta_v1_carta

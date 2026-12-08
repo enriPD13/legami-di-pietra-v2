@@ -1,8 +1,0 @@
-c69_mob0_carta
-c69_mob1_carta
-c69_mob2_carta
-c69_mob3_carta
-c69_boss_carta
-c69_recluta_carta
-c69_recluta_suprema
-c69_recluta_v1_carta

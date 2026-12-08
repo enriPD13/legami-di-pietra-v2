@@ -1,8 +1,0 @@
-c16_mob0_carta
-c16_mob1_carta
-c16_mob2_carta
-c16_mob3_carta
-c16_boss_carta
-c16_recluta_carta
-c16_recluta_suprema
-c16_recluta_v1_carta

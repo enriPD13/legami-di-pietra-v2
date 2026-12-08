@@ -1,8 +1,0 @@
-c93_mob0_carta
-c93_mob1_carta
-c93_mob2_carta
-c93_mob3_carta
-c93_boss_carta
-c93_recluta_carta
-c93_recluta_suprema
-c93_recluta_v1_carta

@@ -1,8 +1,0 @@
-c56_mob0_carta
-c56_mob1_carta
-c56_mob2_carta
-c56_mob3_carta
-c56_boss_carta
-c56_recluta_carta
-c56_recluta_suprema
-c56_recluta_v1_carta

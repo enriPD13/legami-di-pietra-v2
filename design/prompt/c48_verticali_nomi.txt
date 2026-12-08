@@ -1,8 +1,0 @@
-c48_mob0_carta
-c48_mob1_carta
-c48_mob2_carta
-c48_mob3_carta
-c48_boss_carta
-c48_recluta_carta
-c48_recluta_suprema
-c48_recluta_v1_carta

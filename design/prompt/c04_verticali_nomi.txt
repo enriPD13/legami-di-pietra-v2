@@ -1,8 +1,0 @@
-c04_mob0_carta
-c04_mob1_carta
-c04_mob2_carta
-c04_mob3_carta
-c04_boss_carta
-c04_recluta_carta
-c04_recluta_suprema
-c04_recluta_v1_carta

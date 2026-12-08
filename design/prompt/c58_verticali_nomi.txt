@@ -1,8 +1,0 @@
-c58_mob0_carta
-c58_mob1_carta
-c58_mob2_carta
-c58_mob3_carta
-c58_boss_carta
-c58_recluta_carta
-c58_recluta_suprema
-c58_recluta_v1_carta

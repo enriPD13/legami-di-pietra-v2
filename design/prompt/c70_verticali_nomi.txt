@@ -1,8 +1,0 @@
-c70_mob0_carta
-c70_mob1_carta
-c70_mob2_carta
-c70_mob3_carta
-c70_boss_carta
-c70_recluta_carta
-c70_recluta_suprema
-c70_recluta_v1_carta

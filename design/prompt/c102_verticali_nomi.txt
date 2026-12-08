@@ -1,8 +1,0 @@
-c102_mob0_carta
-c102_mob1_carta
-c102_mob2_carta
-c102_mob3_carta
-c102_boss_carta
-c102_recluta_carta
-c102_recluta_suprema
-c102_recluta_v1_carta

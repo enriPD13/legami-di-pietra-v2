@@ -5,7 +5,7 @@
 ## Come si usa
 
 1. **Un capitolo alla volta**, nell'ordine della guida. Ogni capitolo ha una lista di controllo con tutte le immagini, il nome del file e il prompt.
-2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono due lotti pronti in `design/prompt/`: `cNN_quadrate.txt` (forma Square) e `cNN_verticali.txt` (forma Portrait), un prompt per riga, con i nomi dei file nello stesso ordine in `cNN_..._nomi.txt`. Si incollano in un'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.
+2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono lotti pronti in `design/prompt/` da al massimo 10 prompt: `cNN_lottoK_quadrate.txt` (forma Square) e `cNN_lottoK_verticali.txt` (forma Portrait), prompt numerati da 1 per tutto il capitolo, con l'elenco numero → nome del file in `cNN_nomi.txt`. Si incollano in un'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.
 3. **Scelta:** se per un prompt escono più immagini, si tiene la migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.
 4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.
 **Totale: 2120 immagini da generare in 101 capitoli** (circa 21 per capitolo), più quelle ricavate per ritaglio.

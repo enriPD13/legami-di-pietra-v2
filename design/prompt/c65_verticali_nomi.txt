@@ -1,8 +1,0 @@
-c65_mob0_carta
-c65_mob1_carta
-c65_mob2_carta
-c65_mob3_carta
-c65_boss_carta
-c65_recluta_carta
-c65_recluta_suprema
-c65_recluta_v1_carta

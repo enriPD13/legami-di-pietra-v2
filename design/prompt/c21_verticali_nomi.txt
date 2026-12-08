@@ -1,8 +1,0 @@
-c21_mob0_carta
-c21_mob1_carta
-c21_mob2_carta
-c21_mob3_carta
-c21_boss_carta
-c21_recluta_carta
-c21_recluta_suprema
-c21_recluta_v1_carta

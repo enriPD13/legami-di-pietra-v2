@@ -80,7 +80,7 @@ async def main():
     w('> Generata da `tools/grafica/guida.py` (dati: il gioco, `tools/grafica/guida_dati.txt`, `design/epoche.md`, `design/filler.md`). Non modificare a mano: cambia i dati e rigenera.\n')
     w('## Come si usa\n')
     w('1. **Un capitolo alla volta**, nell\'ordine della guida. Ogni capitolo ha una lista di controllo con tutte le immagini, il nome del file e il prompt.')
-    w('2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono due lotti pronti in `design/prompt/`: `cNN_quadrate.txt` (forma Square) e `cNN_verticali.txt` (forma Portrait), un prompt per riga, con i nomi dei file nello stesso ordine in `cNN_..._nomi.txt`. Si incollano in un\'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.')
+    w('2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono lotti pronti in `design/prompt/` da al massimo 10 prompt: `cNN_lottoK_quadrate.txt` (forma Square) e `cNN_lottoK_verticali.txt` (forma Portrait), prompt numerati da 1 per tutto il capitolo, con l\'elenco numero → nome del file in `cNN_nomi.txt`. Si incollano in un\'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.')
     w('3. **Scelta:** se per un prompt escono più immagini, si tiene la migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.')
     w('4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.')
     w('5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
@@ -161,13 +161,24 @@ async def main():
     w('\nPer i prompt dei finali Claude prepara una descrizione dal testo dell\'epilogo quando si arriva a questo punto.')
     out.insert(7, '**Totale: %d immagini da generare in %d capitoli** (circa %d per capitolo), più quelle ricavate per ritaglio.\n' % (tot, len(chs), round(tot / len(chs))))
     (ROOT / 'design/guida-immagini.md').write_text('\n'.join(out) + '\n')
-    # lotti per l'automazione di Perchance: un file per forma (quadrate / verticali), un prompt per riga,
-    # e l'elenco dei nomi nello stesso ordine
-    d = ROOT / 'design/prompt'; d.mkdir(exist_ok=True)
+    # lotti per l'automazione di Perchance: al massimo 10 prompt per lotto, una sola forma per lotto
+    # (quadrate = Square, verticali = Portrait); prompt numerati da 1 in tutto il capitolo,
+    # e l'elenco numero -> nome del file in cNN_nomi.txt
+    d = ROOT / 'design/prompt'
+    for f in d.glob('*.txt'): f.unlink()
+    d.mkdir(exist_ok=True)
     for pre, L in lotti.items():
-        for forma in ('quadrate', 'verticali'):
-            sel = [(f, pr) for f, pr in L if (forma == 'verticali') == bool(re.search(r'carta|suprema', f) or (re.match(r'c\d+_[a-z]', f) and not re.search(r'_(bg|map|mob\d|boss_sprite|recluta_chibi|recluta_v1_chibi|set_\w+)$', f)))]
-            (d / f'{pre}_{forma}.txt').write_text('\n'.join(pr for f, pr in sel) + '\n')
-            (d / f'{pre}_{forma}_nomi.txt').write_text('\n'.join(f for f, pr in sel) + '\n')
-    print('scritto design/guida-immagini.md:', tot, 'immagini')
+        vert = lambda f: bool(re.search(r'carta|suprema', f)) or not re.search(r'_(bg|map|mob\d|boss_sprite|recluta_chibi|recluta_v1_chibi|set_\w+)$', f)
+        groups = [('quadrate', [x for x in L if not vert(x[0])]), ('verticali', [x for x in L if vert(x[0])])]
+        n = 0; k = 0; nomi = []
+        for forma, G in groups:
+            parts = [G[i:i + 10] for i in range(0, len(G), 10)] if G else []
+            if len(parts) > 1:  # lotti di dimensione simile (es. 13 -> 7 + 6)
+                m = -(-len(G) // len(parts)); parts = [G[i:i + m] for i in range(0, len(G), m)]
+            for P in parts:
+                k += 1; lines = []
+                for f, pr in P:
+                    n += 1; lines.append(f'{n}. {pr}'); nomi.append(f'{n}\t{f}\tlotto {k} ({forma})')
+                (d / f'{pre}_lotto{k}_{forma}.txt').write_text('\n\n'.join(lines) + '\n')
+        (d / f'{pre}_nomi.txt').write_text('\n'.join(nomi) + '\n')
 asyncio.run(main())

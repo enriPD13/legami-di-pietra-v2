@@ -1,8 +1,0 @@
-c40_mob0_carta
-c40_mob1_carta
-c40_mob2_carta
-c40_mob3_carta
-c40_boss_carta
-c40_recluta_carta
-c40_recluta_suprema
-c40_recluta_v1_carta

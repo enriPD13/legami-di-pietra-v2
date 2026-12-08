@@ -1,8 +1,0 @@
-c82_mob0_carta
-c82_mob1_carta
-c82_mob2_carta
-c82_mob3_carta
-c82_boss_carta
-c82_recluta_carta
-c82_recluta_suprema
-c82_recluta_v1_carta

@@ -1,8 +1,0 @@
-c75_mob0_carta
-c75_mob1_carta
-c75_mob2_carta
-c75_mob3_carta
-c75_boss_carta
-c75_recluta_carta
-c75_recluta_suprema
-c75_recluta_v1_carta

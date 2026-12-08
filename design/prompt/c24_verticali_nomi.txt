@@ -1,8 +1,0 @@
-c24_mob0_carta
-c24_mob1_carta
-c24_mob2_carta
-c24_mob3_carta
-c24_boss_carta
-c24_recluta_carta
-c24_recluta_suprema
-c24_recluta_v1_carta

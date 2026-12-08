@@ -1,8 +1,0 @@
-c52_mob0_carta
-c52_mob1_carta
-c52_mob2_carta
-c52_mob3_carta
-c52_boss_carta
-c52_recluta_carta
-c52_recluta_suprema
-c52_recluta_v1_carta

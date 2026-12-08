@@ -1,8 +1,0 @@
-c78_mob0_carta
-c78_mob1_carta
-c78_mob2_carta
-c78_mob3_carta
-c78_boss_carta
-c78_recluta_carta
-c78_recluta_suprema
-c78_recluta_v1_carta

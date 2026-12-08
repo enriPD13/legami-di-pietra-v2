@@ -1,8 +1,0 @@
-c63_mob0_carta
-c63_mob1_carta
-c63_mob2_carta
-c63_mob3_carta
-c63_boss_carta
-c63_recluta_carta
-c63_recluta_suprema
-c63_recluta_v1_carta
