@@ -1,0 +1,103 @@
+# Dati per la guida delle immagini (tools/grafica/guida.py)
+# capitolo|ambientazione in inglese per i prompt|4 nemici comuni "nome italiano=descrizione inglese" separati da ;
+4|Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters|Lupo della brina=frost wolf with icy fur;Orso delle caverne=huge cave bear;Mammut giovane=young woolly mammoth;Spirito dell'ocra=ochre handprint spirit floating
+5|stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village|Raptor da guardia=small raptor with bone collar;Catapulta d'osso=walking bone catapult;Triceratopo da soma=armored triceratops;Fuochista della tribù=tribal fire-stealer with torch
+6|Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages|Toro selvatico=wild aurochs bull;Spaventapasseri di spighe=wheat scarecrow golem;Predone delle colline=hill raider with stone axe;Toro dipinto=painted bull mural spirit
+7|mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers|Cinghiale sacro=sacred boar with moss;Ninfa di corteccia=bark dryad;Spirito della sorgente=spring water spirit;Taglialegna di Ruk=axe-wielding lumberjack tribesman
+8|Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform|Soldato di Lagash=Sumerian spearman with bronze helmet;Scorpione del canale=giant canal scorpion;Tavoletta vivente=animated clay tablet golem;Leone di Ur=lion with lapis lazuli mane
+9|sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest|Toro alato meccanico=brass lamassu automaton;Guardiano dei cedri=cedar forest guardian;Carro a ingranaggi=geared war chariot;Scorpione-uomo=scorpion man warrior
+10|Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth|Toro di Creta=charging Cretan bull;Guerriero miceneo=Mycenaean warrior with boar-tusk helmet;Serpe del santuario=sacred temple serpent;Grifone dipinto=fresco griffin come to life
+11|Greek myth, the walls of Troy, wooden horse, Aegean sea|Oplita acheo=Achaean hoplite;Arpia del mare=sea harpy;Sirena degli scogli=siren on rocks;Soldato del cavallo=soldier climbing out of wooden horse
+12|Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships|Marinaio di Tiro=Phoenician sailor with curved sword;Granchio della porpora=giant purple murex crab;Sentinella di cedro=cedar wood sentinel;Mercante armato=armed merchant guard
+13|Phoenician thalassocracy, Carthage war harbor, sea gods, storms|Ippocampo=hippocampus sea horse;Pirata del Mare di Mezzo=Mediterranean pirate;Medusa delle maree=giant tide jellyfish;Marinaio di Cartagine=Carthaginian marine
+14|Axial Age India, forest hermitages, Mauryan war elephants, Ganges|Elefante da guerra=armored war elephant;Kshatriya ribelle=Indian kshatriya warrior;Cobra del tempio=temple king cobra;Asceta furioso=enraged ascetic with staff
+15|mythological wuxia China, heavenly palace, peach gardens, clouds|Soldato celeste=heavenly soldier with halberd;Demone toro=bull demon;Volpe a nove code=nine-tailed fox spirit;Guardiano delle pesche=peach orchard guardian
+16|Athens of Pericles, Acropolis under construction, agora, triremes|Oplita ateniese=Athenian hoplite;Sofista arrabbiato=angry sophist with scroll;Civetta di bronzo=bronze owl automaton;Marinaio della trireme=trireme rower
+17|Olympus and Greek tragedy, theatre masks, Nemean lands|Leone di Nemea=Nemean lion;Idra=small multi-headed hydra;Maschera tragica=floating tragic mask spirit;Uccello di Stinfalo=bronze Stymphalian bird
+18|Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria|Falangita=Macedonian phalangite with sarissa;Immortale persiano=Persian Immortal guard;Elefante di Poro=Indian war elephant;Scriba di Alessandria=scroll-wielding Alexandrian scholar
+19|Alexander Romance, griffins, water of life, fantastic East|Grifone=griffin;Amazzone di frontiera=Amazon rider;Uomo senza testa=blemmyae headless man;Pesce gigante=giant fish of legend
+20|Roman Republic, Senate, legions, Forum|Legionario=Roman legionary;Gallo ribelle=Gallic warrior;Senatore congiurato=conspirator senator with dagger;Lupa capitolina=bronze she-wolf statue alive
+21|sword-and-sandal Republic, Carthage and Numidia, war elephants, desert|Elefante di Annibale=Carthaginian war elephant;Cavaliere numida=Numidian horseman;Gallo di Gergovia=Gallic champion;Mercenario balearico=Balearic slinger
+22|Qin dynasty China, terracotta army, Great Wall, alchemists|Guerriero di terracotta=terracotta warrior come alive;Balestriere Qin=Qin crossbowman;Alchimista di cinabro=cinnabar alchemist;Cavallo di terracotta=terracotta horse
+23|imperial xianxia, jade mountains, flying swords, lotus lakes|Spadaccino volante=flying sword cultivator;Drago di giada=small jade dragon;Spettro del loto=lotus ghost;Gru immortale=immortal crane spirit
+24|Pax Romana, imperial Rome, Praetorians, marble palaces|Pretoriano=Praetorian guard;Gladiatore ribelle=rebel gladiator;Statua animata=animated marble statue;Spia di Livia=palace spy with poison
+25|Roman gladiatorial arena, Colosseum, beasts|Reziario=retiarius with net and trident;Leone dell'arena=arena lion;Mirmillone=murmillo gladiator;Orso dell'arena=arena bear
+26|Three Kingdoms China and Silk Road, river battles, caravans|Soldato dei Turbanti Gialli=Yellow Turban rebel;Cavaliere della steppa=steppe horse archer;Predone del deserto=desert caravan raider;Stratega di carta=paper talisman strategist
+27|Han dynasty China, Silk Road frontier, heavenly horses|Cavallo celeste=heavenly horse of Ferghana;Xiongnu a cavallo=Xiongnu horse archer;Soldato Han=Han halberdier;Bandito della Via della Seta=Silk Road bandit
+28|Late Antiquity, Constantinople founding, Rhine frontier, early churches|Catafratto=armored cataphract;Barbaro del Reno=Germanic warrior;Pretoriano decaduto=fallen praetorian;Pellegrino ossessionato=obsessed pilgrim with relic
+29|dark antiquity Alexandria, burning library, Serapeum, lighthouse|Fanatico con la torcia=torch-bearing zealot;Guardia del Serapeo=Serapeum guard;Spettro della biblioteca=burning library ghost;Legionario di Britannia=last legionary of Britannia
+30|fall of the Western Roman Empire, Ravenna, barbarian kingdoms|Guerriero goto=Gothic warrior;Arciere unno=Hunnic horse archer;Mercenario eruli=Herul mercenary;Senatore in fuga=fleeing senator with gold
+31|Arthurian legend, Camelot, misty Avalon, enchanted forests|Cavaliere nero=black knight;Spettro di Avalon=Avalon mist wraith;Drago bianco=small white dragon;Guerriero sassone=Saxon warrior
+32|Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races|Auriga dei Verdi=Green faction charioteer;Rivoltoso di Nika=Nika riot rebel;Guardia scolaria=Byzantine scholae guard;Leone d'oro meccanico=golden mechanical lion
+33|fantastic Byzantium, living mosaics, Greek fire, golden automata|Mosaico vivente=living mosaic warrior;Uccello d'oro=golden automaton bird;Lanciafiamme=Greek fire siphon soldier;Attrice dell'Ippodromo=Hippodrome actress-guard
+34|7th century North Africa, Aurès mountains, Berber tribes, desert|Cavaliere berbero=Berber cavalryman;Guerriero dell'Aurès=Aurès mountain warrior;Scorpione del deserto=desert scorpion;Arciere a cammello=camel archer
+35|desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors|Predone delle dune=dune raider;Jinn di sabbia=sand jinn;Falco da caccia=hunting falcon;Leone del deserto=desert lion
+36|Carolingian Empire, Aachen, monasteries, scriptoriums|Paladino franco=Frankish paladin;Sassone pagano=pagan Saxon warrior;Monaco copista furioso=angry copyist monk;Avaro a cavallo=Avar horseman
+37|Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles|Ippogrifo=hippogriff;Saraceno=Saracen knight;Castello incantato=animated enchanted armor;Gigante di Roncisvalle=Pyrenees giant
+38|Viking Age, longships, fjords, Vinland coast|Razziatore vichingo=Viking raider;Berserker=berserker in bear skin;Lupo dei fiordi=fjord wolf;Skraeling=Vinland coastal warrior
+39|Norse mythology, Yggdrasil, frost giants, Valhalla|Gigante di brina=frost giant;Draugr=draugr undead warrior;Lupo Fenrir giovane=young Fenrir wolf;Valchiria corrotta=corrupted valkyrie
+40|Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars|Guardia del califfo=caliph's guard;Automa di Al-Jazari=Al-Jazari water automaton;Ladro del bazar=bazaar thief;Astrolabio vivente=living astrolabe golem
+41|Song dynasty China, Kaifeng, movable type printing, gunpowder rockets|Soldato con razzo=Song rocket soldier;Carattere mobile vivente=living movable type golem;Bandito del Grande Canale=Grand Canal bandit;Drago di carta=paper dragon kite
+42|One Thousand and One Nights, Baghdad of legends, flying carpets, genies|Ifrit=ifrit fire genie;Ladrone=one of the forty thieves;Uccello Roc=giant roc bird;Guardia del sultano=sultan's scimitar guard
+43|Water Margin outlaws, Liangshan marsh, bandit fortress|Bandito della palude=marsh outlaw;Soldato imperiale corrotto=corrupt imperial soldier;Tigre di montagna=mountain tiger;Monaco guerriero=warrior monk
+44|East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard|Varangiano=Varangian guard with axe;Legato papale=papal legate with bull;Icona animata=animated icon;Mercenario normanno=Norman mercenary
+45|medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium|Monaco incappucciato=hooded monk;Codice animato=animated forbidden codex;Gargoyle=stone gargoyle;Inquisitore=inquisitor with lantern
+46|the Crusades, Jerusalem, desert fortresses, siege of Acre|Crociato=crusader knight;Mamelucco=Mamluk cavalry;Templare=Templar knight;Assassino delle mura=wall assassin
+47|Templars and secret sect, Alamut fortress, hidden sanctuaries|Fedayin=hidden-blade fedayin;Cavaliere templare=Templar guardian;Sentinella di Alamut=Alamut sentinel;Ombra del Graal=grail shadow wraith
+48|Italian communes and Maritime Republics, Venice, Genoa, Canossa|Balestriere genovese=Genoese crossbowman;Cavaliere imperiale=imperial German knight;Marinaio veneziano=Venetian sailor;Milite del Carroccio=communal militia
+49|communes and jesters, Lombard court, medieval fairs|Giullare=jester with juggling knives;Cavaliere squattrinato=penniless knight;Orso ammaestrato=dancing bear;Guardia longobarda=Lombard guard
+50|Mongol Empire, steppes, yurts, horse archers|Arciere mongolo=Mongol horse archer;Lupo della steppa=steppe wolf;Aquila da caccia=golden eagle;Lottatore della steppa=steppe wrestler
+51|steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind|Samurai di Tsushima=Tsushima samurai;Guardia di Xanadu=Xanadu palace guard;Lottatrice mongola=Mongol wrestler;Spirito del vento=kamikaze wind spirit
+52|Black Death in Italy, Siena and Florence, plague doctors, empty streets|Medico della peste=plague doctor;Ratto gigante=giant plague rat;Flagellante=flagellant;Mercenario di ventura=condottiero mercenary
+53|plague gothic, danse macabre, ravens, chess with Death|Scheletro danzante=dancing skeleton;Corvo nero=giant raven;Cavaliere della morte=death knight;Pedone di scacchi=living chess pawn
+54|Italian Renaissance, Florence, Leonardo's workshop, Milan court|Macchina di Leonardo=Leonardo war machine;Spadaccino dei Pazzi=Pazzi conspirator;Lanzo svizzero=Swiss pikeman;Automa di bottega=workshop automaton
+55|clockpunk Renaissance, brass automata, ornithopters, Florence rooftops|Automa d'ottone=brass clockwork soldier;Ornitottero=ornithopter;Spadaccino a molla=clockwork duelist;Leone meccanico=mechanical lion
+56|fall of Constantinople 1453, Theodosian walls, great cannons|Giannizzero=Janissary;Cannone vivente=living bombard;Difensore bizantino=Byzantine wall defender;Spahi=Ottoman spahi cavalry
+57|Ottoman siege, Golden Horn chain, Genoese defenders|Bombardiere ottomano=Ottoman bombardier;Marinaio genovese=Genoese marine;Galea vivente=living galley prow;Derviscio=whirling dervish
+58|Age of Discovery, caravels, Atlantic ocean, Spanish court|Marinaio ammutinato=mutinous sailor;Serpente di mare=sea serpent;Conquistador=conquistador;Pappagallo gigante=giant parrot
+59|El Dorado myth, golden city, jungle, lake Guatavita|Statua d'oro=golden statue guardian;Giaguaro=jaguar;Cercatore d'oro=gold-mad prospector;Serpente piumato=feathered serpent
+60|conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors|Guerriero giaguaro=Aztec jaguar warrior;Guerriero aquila=Aztec eagle warrior;Conquistador=Spanish conquistador;Sacerdote di ossidiana=obsidian priest
+61|sun empires of the Andes and jungle, Inca terraces, condors|Condor=Andean condor;Guerriero inca=Inca warrior with star mace;Cacciatore della giungla=jungle hunter with blowgun;Lama da guerra=war llama
+62|Reformation and Counter-Reformation, printing presses, Wittenberg|Lanzichenecco=Landsknecht;Predicatore furioso=fiery preacher;Torchio da stampa vivente=living printing press;Guardia del principe=prince's guard
+63|witch hunts, dark forest of Benevento, village trials|Cacciatore di streghe=witch hunter;Gatto nero=black cat familiar;Folla con forconi=pitchfork mob villager;Demone di Faust=Faustian demon
+64|Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition|Inquisitore=inquisitor;Automa planetario=planetary orrery golem;Guardia medicea=Medici guard;Insetto gigante=giant collector's beetle
+65|clockpunk astronomy, moon voyages, brass telescopes, cannonball flights|Selenita=moon creature;Soldato a orologeria=clockwork soldier;Cannoniere=cannoneer;Cometa vivente=living comet
+66|Edo Japan, kabuki theatre, Tokugawa castles, samurai|Ronin=ronin;Ninja=ninja;Samurai Tokugawa=Tokugawa samurai;Attore kabuki=kabuki actor warrior
+67|Edo yōkai folklore, haunted temples, lanterns|Kappa=kappa;Oni=red oni;Lanterna stregata=chochin obake lantern;Tengu=tengu
+68|Thirty Years' War, Richelieu's France, musketeers, battlefields|Moschettiere=musketeer;Corazziere=cuirassier;Picchiere=pikeman;Spia del cardinale=cardinal's spy
+69|Thirty Years' War picaresque, burned villages, camp followers, golem|Mercenario=mercenary soldier;Golem d'argilla=clay golem;Lupo affamato=starving wolf;Saccheggiatore=looter
+70|Louis XIV, Versailles, hall of mirrors, royal hunts|Guardia svizzera=Swiss guard;Moschettiere del re=king's musketeer;Cortigiano intrigante=scheming courtier;Cervo reale=royal stag
+71|swashbuckling cloak and dagger, Paris rooftops, cardinal's guards|Guardia del cardinale=cardinal's guard;Spadaccino mascherato=masked swordsman;Sicario=hired assassin;Bandito di strada=highway robber
+72|Enlightenment, salons, encyclopedias, Ferney|Censore=royal censor;Granatiere=grenadier;Enciclopedia vivente=living encyclopedia;Gendarme=gendarme
+73|impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa|Soldato di Lilliput=tiny Lilliputian soldiers;Gigante di Brobdingnag=Brobdingnag giant;Scienziato di Laputa=Laputan scientist;Yahoo=Yahoo creature
+74|First Industrial Revolution, factories, steam engines, prisons|Macchina a vapore=steam engine golem;Operaio della fonderia=foundry worker;Spazzacamino=chimney sweep;Guardia di Newgate=Newgate prison guard
+75|Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein|Creatura galvanica=galvanic creature;Lupo alpino=Alpine wolf;Corvo del castello=castle raven;Assistente del laboratorio=lab assistant
+76|American Revolution, Boston, Continental Army, redcoats|Giubba rossa=British redcoat;Minuteman=minuteman;Mercenario dell'Assia=Hessian soldier;Cannone di Boston=Boston cannon crew
+77|colonial folklore, Sleepy Hollow, haunted woods|Cavaliere senza testa=headless horseman;Zucca stregata=haunted jack-o-lantern;Spettro del bosco=forest specter;Corvo di Sleepy Hollow=Sleepy Hollow crow
+78|French Revolution and Napoleon, barricades, Grande Armée|Granatiere della Guardia=Imperial Guard grenadier;Sanculotto=sans-culotte;Ussaro=hussar;Ghigliottina vivente=living guillotine
+79|Napoleonic fantasy, dragons in the Grande Armée, imperial eagles|Dragone volante=dragon cavalry;Aquila imperiale=imperial eagle;Corazziere incantato=enchanted cuirassier;Spia dell'Imperatore=imperial spy
+80|Restoration and uprisings, Milan, Carbonari, Metternich's police|Poliziotto austriaco=Austrian police;Carbonaro=Carbonaro rebel;Gendarme=gendarme;Cospiratore=conspirator
+81|Paris barricades of Les Misérables, sewers, cobblestones|Guardia nazionale=National Guard soldier;Ladro delle fogne=sewer thief;Poliziotto di Javert=police inspector agent;Ratto delle fogne=sewer rat
+82|Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily|Camicia rossa=red shirt volunteer;Soldato borbonico=Bourbon soldier;Bersagliere=bersagliere;Brigante=southern brigand
+83|aristocratic decadence, Sicilian palaces, ballrooms, decline|Servitore fedele=loyal footman;Duellante nobile=noble duelist;Contadino in rivolta=rebel peasant;Cane da caccia=hunting hound
+84|American Civil War, Underground Railroad, plantations, battlefields|Soldato confederato=Confederate soldier;Cacciatore di taglie=slave catcher;Cane da traccia=tracking bloodhound;Soldato dell'Unione=Union soldier
+85|Weird West, haunted canyons, ghost towns, railroads|Pistolero spettrale=ghost gunslinger;Coyote demoniaco=demon coyote;Locomotiva infernale=hellish locomotive;Bandito=outlaw bandit
+86|Second Industrial Revolution, electric lights, Paris world fair, laboratories|Automa elettrico=electric automaton;Dinamo vivente=living dynamo;Operaio dell'acciaieria=steel worker;Fantasma radioattivo=glowing radium specter
+87|Jules Verne extraordinary voyages, submarine, balloons, deep sea|Calamaro gigante=giant squid;Palombaro=deep sea diver;Pirata dell'aria=sky pirate;Squalo meccanico=mechanical shark
+88|World War I, trenches, no man's land, biplanes|Fante=WWI infantryman;Biplano=biplane;Carro armato=early tank;Mitragliere=machine gunner
+89|dieselpunk trenches, mechs, gas masks, zeppelins|Soldato meccanico=diesel mech soldier;Zeppelin=war zeppelin;Mostro del gas=gas cloud monster;Ratto delle trincee=trench rat
+90|Russian Revolution, Petrograd, Winter Palace, armored trains|Cosacco=Cossack cavalry;Guardia rossa=Red Guard;Ufficiale bianco=White Army officer;Treno blindato=armored train
+91|red fantasy, snowy taiga, folklore witches, iron bears|Orso di ferro=iron bear;Lupo della taiga=taiga wolf;Spirito della neve=snow spirit;Soldato di ghiaccio=ice soldier
+92|Great Depression and totalitarianism, rallies, secret police, exile|Poliziotto segreto=secret police agent;Squadrista=blackshirt thug;Propagandista=propaganda megaphone man;Gangster=gangster
+93|pulp 1930s adventure, lost temples, seaplanes, idols|Mummia=mummy;Mercenario=pulp mercenary;Idolo vivente=living idol;Serpente del tempio=temple snake
+94|World War II, French Resistance, paratroopers, occupied villages|Soldato occupante=occupying soldier;Paracadutista=paratrooper;Carro armato=WWII tank;Cane da guardia=guard dog
+95|weird WWII, occult experiments, super soldiers, mecha|Soldato occulto=occult soldier;Esoscheletro=exoskeleton trooper;Zombie di laboratorio=lab zombie;Drone a elica=propeller drone
+96|Cold War, Berlin, space race, spies|Spia del KGB=Cold War spy;Astronauta=space suit soldier;Soldato del Muro=Wall border guard;Satellite vivente=living satellite
+97|atompunk spies, ray guns, secret labs, 1950s gadgets|Robot atomico=atomic robot;Agente in smoking=tuxedo agent;Formica gigante=giant radioactive ant;Disco volante=flying saucer
+98|decolonization, India salt march, Algiers casbah, independence|Soldato coloniale=colonial soldier;Poliziotto con lathi=lathi police;Mercante d'oppio=opium merchant;Tigre del Bengala=Bengal tiger
+99|magical realism, tropical town, yellow butterflies, mangroves|Farfalla gigante=giant yellow butterfly;Spettro della piantagione=plantation ghost;Caimano=caiman;Telepate=telepath agent
+100|fall of the Berlin Wall, checkpoints, East and West|Guardia di frontiera=border guard;Agente della Stasi=Stasi agent;Pezzo di Muro vivente=living wall segment;Cane della frontiera=border dog
+101|noir Berlin after the Wall, rainy nights, neon, double agents|Gangster noir=noir gangster;Doppiogiochista=double agent;Ombra nella pioggia=rain shadow;Cecchino sui tetti=rooftop sniper
+102|Digital Revolution, servers, early internet, glowing networks|Virus=computer virus creature;Drone=quadcopter drone;Server vivente=living server tower;Troll della rete=internet troll gremlin
+103|cyberpunk simulation, neon megacity, glitches, agents|Agente della simulazione=simulation agent;Glitch=glitch creature;Cyborg=street cyborg;Drone da sorveglianza=surveillance drone
+104|Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight|Teca vuota=walking empty glass case;Eco di cenere=ash echo phantom;Scheggia di Pietra=animated stone shard;Custode del silenzio=silent cloaked keeper

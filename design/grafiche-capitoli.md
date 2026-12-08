@@ -120,7 +120,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
 | Eritha | boss | 7 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
-| Axotas | recluta (Arciere, Argento, abilità «Salto del toro») | 4 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Axotas | recluta (Ladro, Argento, abilità «Salto del toro») | 4 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 
 ### Cap. 11 · Filler 4 · Mito egeo
 
@@ -144,7 +144,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Hiram I | recluta (Guerriero, Argento, abilità «Mura di Tiro») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Hiram I | recluta (Ladro, Argento, abilità «Oro di Tiro») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Didone | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 13 · Filler 5 · Thalassocracy fenicia
@@ -417,7 +417,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Crisanto | recluta (Arciere, Argento, abilità «Tessere di mosaico») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Crisanto | recluta (Mago, Argento, abilità «Mosaico d'acqua») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Teodata | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 34 · Epoca 16 · Espansione islamica
@@ -495,7 +495,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Lagertha | recluta (Ladro, Oro, abilità «Scudo e fumo») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Lagertha | recluta (Guerriero, Oro, abilità «Muro di scudi») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Ragnar Lodbrok | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 40 · Epoca 19 · Età d'oro islamica
@@ -521,7 +521,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Li Qingzhao | recluta (Mago, Oro, abilità «Poesia della pioggia») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Li Qingzhao | recluta (Arciere, Oro, abilità «Poesia della pioggia») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Bi Sheng | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 42 · Filler 19 · Mille e una notte
@@ -534,7 +534,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Sherazade | recluta (Ladro, Oro, abilità «Mille e una notte») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Sherazade | recluta (Mago, Oro, abilità «Mille e una notte») | 6 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Sindbad | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 43 · Filler 20 · I briganti della palude
@@ -573,7 +573,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Teofano | recluta (Ladro, Oro, abilità «Inchiostro proibito») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Teofano | recluta (Mago, Oro, abilità «Inchiostro proibito») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Guglielmo da Volpiano | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 46 · Epoca 22 · Crociate
@@ -677,7 +677,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Albane de Roche | recluta (Ladro, Oro, abilità «Mantello di corvo») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Albane de Roche | recluta (Arciere, Oro, abilità «Fionda di Roche») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Sire Anselmo | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 54 · Epoca 26 · Rinascimento
@@ -716,7 +716,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Mara Branković | recluta (Mago, Oro, abilità «Diplomazia serba») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Mara Branković | recluta (Ladro, Oro, abilità «Diplomazia serba») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Maometto II | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 57 · Filler 27 · Assedio ottomano
@@ -794,7 +794,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Katharina von Bora | recluta (Mago, Oro, abilità «Tesi sulla porta») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Katharina von Bora | recluta (Guerriero, Oro, abilità «Tesi sulla porta») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Martin Lutero | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 63 · Filler 30 · Caccia alle streghe
@@ -807,7 +807,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Agnese | recluta (Ladro, Oro, abilità «Erbe di Benevento») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Agnese | recluta (Mago, Oro, abilità «Erbe di Benevento») | 5 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Dottor Faust | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 64 · Epoca 31 · Rivoluzione Scientifica
@@ -874,7 +874,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Cardinale Richelieu | recluta (Mago, Oro, abilità «Ragion di Stato») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Cardinale Richelieu | recluta (Ladro, Oro, abilità «Ragion di Stato») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Cristina di Svezia | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 69 · Filler 33 · Guerra dei Trent'anni
@@ -926,7 +926,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Voltaire | recluta (Mago, Platino, abilità «Candido sarcasmo») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Voltaire | recluta (Ladro, Platino, abilità «Candido sarcasmo») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Émilie du Châtelet | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 73 · Filler 35 · Viaggi impossibili
@@ -965,7 +965,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Elizabeth Lavenza | recluta (Ladro, Platino, abilità «Ombre di Ginevra») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Elizabeth Lavenza | recluta (Mago, Platino, abilità «Ombre di Ginevra») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Victor Frankenstein | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 76 · Epoca 37 · Rivoluzione Americana
@@ -1004,7 +1004,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Olympe de Gouges | recluta (Mago, Platino, abilità «Diritti della cittadina») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Olympe de Gouges | recluta (Ladro, Platino, abilità «Diritti della cittadina») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Napoleone Bonaparte | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 79 · Filler 38 · Napoleonic Fantasy
@@ -1030,7 +1030,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Cristina di Belgiojoso | recluta (Mago, Platino, abilità «Ospedali di Roma») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Cristina di Belgiojoso | recluta (Arciere, Platino, abilità «Fucile dei moti») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Klemens von Metternich | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 81 · Filler 39 · Barricate di Parigi
@@ -1056,7 +1056,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Camillo Benso di Cavour | recluta (Mago, Platino, abilità «Il Tessitore») | 10 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Camillo Benso di Cavour | recluta (Ladro, Platino, abilità «Il Tessitore») | 10 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Anita Garibaldi | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 83 · Filler 40 · Decadenza aristocratica
@@ -1134,7 +1134,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Woodrow Wilson | recluta (Mago, Platino, abilità «Quattordici punti») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Woodrow Wilson | recluta (Guerriero, Platino, abilità «Quattordici punti») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Kaiser Baffobronzo | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 89 · Filler 43 · Dieselpunk delle trincee
@@ -1147,7 +1147,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Ida Croce | recluta (Ladro, Platino, abilità «Trincea di fumo») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Ida Croce | recluta (Mago, Platino, abilità «Corsia da campo») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Hans Lindner | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 90 · Epoca 44 · Rivoluzione Russa
@@ -1173,7 +1173,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Vera Snežnaja | recluta (Arciere, Platino, abilità «Steppa bianca») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Vera Snežnaja | recluta (Mago, Platino, abilità «Treno ospedale») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Rasputin | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 92 · Epoca 45 · Depressione e Totalitarismi
@@ -1212,7 +1212,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Nancy Wake | recluta (Arciere, Platino, abilità «Topo bianco») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Nancy Wake | recluta (Ladro, Platino, abilità «Topo bianco») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Winston Churchill | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 95 · Filler 46 · Weird WWII
@@ -1238,7 +1238,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| John F. Kennedy | recluta (Guerriero, Platino, abilità «Nuova frontiera») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| John F. Kennedy | recluta (Arciere, Platino, abilità «Nuova frontiera») | 8 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Comandante Čajka | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 97 · Filler 47 · Atompunk e spie
@@ -1277,7 +1277,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Nia | recluta (Ladro, Platino, abilità «Farfalle gialle») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Nia | recluta (Mago, Platino, abilità «Farfalle gialle») | 7 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Ravi Anand | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 100 · Epoca 49 · Muro di Berlino
@@ -1290,7 +1290,7 @@ Ogni personaggio compare una volta sola: reclute e boss nel loro capitolo, gli a
 
 | Personaggio | Ruolo | Battute | Immagini |
 |---|---|---|---|
-| Michail Gorbačëv | recluta (Guerriero, Platino, abilità «Glasnost») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
+| Michail Gorbačëv | recluta (Ladro, Platino, abilità «Glasnost») | 9 | carta, chibi (rivolto a destra), ritratto, ritaglio per i dialoghi, Suprema, Variante 1 (carta e chibi) |
 | Kanzlerin Rautenmutti | boss | 4 | ritratto, ritaglio per i dialoghi, sprite di battaglia (rivolto a sinistra), carta del Bestiario |
 
 ### Cap. 101 · Filler 49 · Noir del Muro

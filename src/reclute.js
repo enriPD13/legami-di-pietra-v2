@@ -1,9 +1,10 @@
 /* ---- RECLUTE DELLA STORIA GIOCABILI (capitoli 4-103) ----
    Ogni recluta delle epoche e dei filler diventa un personaggio giocabile quando la squadra vince il boss del suo capitolo.
-   Classe scelta per carattere e bilanciata (circa un quarto per classe); colore = classe (Guerriero rosso, Mago blu,
+   Classe scelta per carattere e bilanciata; colore = classe (Guerriero rosso, Mago blu,
    Arciere verde, Ladro giallo). Rarità per fascia di capitolo: 4-33 Argento, 34-69 Oro, 70-103 Platino.
    Abilità e passive sono quelle già programmate in battle.js, con un nome proprio per ogni personaggio.
-   Elena di Troia e Giulio Cesare esistono già (mondi bonus): la storia li recluta come gli altri (join2).
+   Classi delle epoche: quelle della tabella in design/epoche.md; i filler bilanciano il totale (25/25/25/24).
+   Elena di Troia e Giulio Cesare della storia sono versioni nuove (id elena2, cesare2): quelle dei mondi bonus restano.
    Finché non c'è la grafica, carta, chibi e ritratto sono segnaposto disegnati con l'iniziale.
    Riga: id;classe;abilità;nome dell'abilità;passiva */
 /* nomi dei personaggi delle epoche (usati anche da epoche.js) */
@@ -48,8 +49,9 @@ catalhoyuk;2;heal;Pane del villaggio;regen
 selvaggia;1;aura;Furia selvaggia;lowhp
 enheduanna;2;tide;Inno alla luna;bias
 gilgamesh;1;legion;Colpo di Uruk;atkbuf
-axotas;3;arrows;Salto del toro;multi
-hiram;1;guard;Mura di Tiro;def
+axotas;4;charm;Salto del toro;stun
+elena;2;tide;Mille navi;bias
+hiram;4;paint;Oro di Tiro;bias
 tanit;2;hack;Marea di Tanit;clean
 maitreyi;2;heal;Dialogo dell'anima;regen
 wukong;4;charm;Settantadue trasformazioni;stun
@@ -57,6 +59,7 @@ pericle;1;guard;Lunghe mura;def
 eracle;1;aura;Dodicesima fatica;lowhp
 alessandro;1;exec;Carica di Gaugamela;atkbuf
 talestri;3;volley;Frecce delle Amazzoni;firstcrit
+cesare;1;exec;Il dado è tratto;atkbuf
 sofonisba;4;smoke;Coppa di Cirta;stun
 vedovaqing;4;paint;Vele di cinabro;bias
 fioccogiada;3;barrage;Tempesta di neve;firstcrit
@@ -69,19 +72,19 @@ ipazia;2;hack;Teorema di Alessandria;clean
 odoacre;1;exec;Fine dell'Impero;def
 artu;1;legion;Spada della roccia;atkbuf
 teodora;4;charm;Porpora imperiale;stun
-crisanto;3;arrows;Tessere di mosaico;multi
+crisanto;2;tide;Mosaico d'acqua;bias
 dihya;1;aura;Ultima resistenza;lowhp
 antarah;3;volley;Versi e frecce;firstcrit
 dhuoda;2;heal;Manuale per il figlio;regen
 bradamante;1;guard;Lancia d'oro;def
 leif;3;barrage;Rotta di Vinland;multi
-lagertha;4;smoke;Scudo e fumo;firstcrit
+lagertha;1;guard;Muro di scudi;def
 khwarizmi;2;hack;Algoritmo;clean
-liqingzhao;2;tide;Poesia della pioggia;bias
-sherazade;4;charm;Mille e una notte;stun
+liqingzhao;3;arrows;Poesia della pioggia;multi
+sherazade;2;hack;Mille e una notte;clean
 linchong;3;volley;Lancia della palude;firstcrit
 cerulario;2;heal;Liturgia di Santa Sofia;regen
-teofano;4;paint;Inchiostro proibito;bias
+teofano;2;tide;Inchiostro proibito;bias
 saladino;1;legion;Spada di Hattin;atkbuf
 rashid;4;smoke;Il Silenzioso;stun
 matilde;1;guard;Rocca di Canossa;def
@@ -89,53 +92,53 @@ teodolinda;2;heal;Corona ferrea;regen
 sorghaghtani;3;volley;Frecce dell'Orda;multi
 sohayato;3;volley;Vento divino;firstcrit
 caterina;2;heal;Lettere di fuoco;regen
-albane;4;smoke;Mantello di corvo;stun
+albane;3;arrows;Fionda di Roche;firstcrit
 leonardo;3;barrage;Macchine da guerra;multi
 tancredi;3;arrows;Balestra a ripetizione;multi
-mara;2;tide;Diplomazia serba;bias
+mara;4;charm;Diplomazia serba;stun
 giustiniani;1;guard;Ultime mura;def
 colombo;3;volley;Terra in vista;firstcrit
 ramiro;4;paint;Oro falso;bias
 malinche;4;charm;Lingua di due mondi;stun
 nayeli;3;arrows;Raggio del sole;multi
-katharina;2;hack;Tesi sulla porta;clean
-agnese;4;paint;Erbe di Benevento;bias
+katharina;1;guard;Tesi sulla porta;def
+agnese;2;heal;Erbe di Benevento;regen
 galileo;3;barrage;Eppur si muove;multi
 munchhausen;3;volley;Palla di cannone;firstcrit
 okuni;4;charm;Danza kabuki;stun
-richelieu;2;hack;Ragion di Stato;clean
+richelieu;4;smoke;Ragion di Stato;stun
 simplicius;4;smoke;Fortuna del picaro;firstcrit
 luigixiv;1;aura;Lo Stato sono io;atkbuf
 dartagnan;1;legion;Uno per tutti;lowhp
-voltaire;2;hack;Candido sarcasmo;clean
+voltaire;4;paint;Candido sarcasmo;bias
 gulliver;3;arrows;Gigante tra i lillipuziani;multi
 elizabethfry;2;heal;Riforma delle carceri;regen
-elizabethlavenza;4;paint;Ombre di Ginevra;bias
+elizabethlavenza;2;heal;Ombre di Ginevra;regen
 washington;1;guard;Traversata del Delaware;def
 ichabod;4;smoke;Fuga da Sleepy Hollow;stun
-olympe;2;tide;Diritti della cittadina;bias
+olympe;4;smoke;Diritti della cittadina;firstcrit
 aurore;3;barrage;Carabina incantata;firstcrit
-cristinabelgiojoso;2;heal;Ospedali di Roma;regen
+cristinabelgiojoso;3;volley;Fucile dei moti;firstcrit
 jeanvaljean;1;aura;Forza del forzato;lowhp
-cavour;2;hack;Il Tessitore;clean
+cavour;4;paint;Il Tessitore;bias
 rosalia;4;charm;Ballo di palazzo;stun
 harriet;3;volley;Stella polare;firstcrit
 cole;3;barrage;Sei colpi;multi
 curie;2;tide;Radiazione;bias
 nemo;1;exec;Rostro del Nautilus;def
-wilson;2;heal;Quattordici punti;regen
-ida;4;smoke;Trincea di fumo;firstcrit
+wilson;1;guard;Quattordici punti;def
+ida;2;heal;Corsia da campo;regen
 kollontaj;1;exec;Assalto rosso;lowhp
-vera;3;arrows;Steppa bianca;multi
+vera;2;heal;Treno ospedale;regen
 arendt;2;tide;Vita activa;bias
 jackcalloway;4;paint;Idolo d'oro;bias
-nancywake;3;volley;Topo bianco;firstcrit
+nancywake;4;smoke;Topo bianco;stun
 margot;4;charm;Agente doppio;stun
-kennedy;1;legion;Nuova frontiera;atkbuf
+kennedy;3;volley;Nuova frontiera;firstcrit
 rexvalentine;3;barrage;Gadget atomico;multi
 gandhi;2;heal;Marcia del sale;regen
-nia;4;paint;Farfalle gialle;bias
-gorbaciov;1;guard;Glasnost;def
+nia;2;hack;Farfalle gialle;clean
+gorbaciov;4;charm;Glasnost;stun
 ilse;4;smoke;Colpo dal tetto;stun
 malika;2;hack;Penna d'oro;clean
 zero;3;barrage;Codice zero;multi`;
@@ -157,13 +160,10 @@ function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.
  x.fillStyle='#fff';x.font=`700 ${r*1.1}px Cinzel,serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(name.replace(/^(Prof\.|Agente|Re|Capitano) /,'')[0],W/2,H*.47);
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
 const RECLUTE=[];
-RECLUTE_TXT.trim().split('\n').forEach(l=>{const[id,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===id);if(j<0)return;const c=4+j,E=EPOCHE[j];
- const r=c<=33?2:c<=69?3:4,name=EP_SPK[id]||id;
- if(HERO[id])return;
- const lines=[];E.lv.forEach(L=>['pre','post'].forEach(k=>(L[k]||[]).forEach(x=>{if(x[0]===id&&x[1].length>=20&&x[1].length<=110&&!x[2])lines.push(x[1])})));
+RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===rid);if(j<0)return;const c=4+j,E=EPOCHE[j],id=HERO[rid]?rid+'2':rid;
+ const r=c<=33?2:c<=69?3:4,name=EP_SPK[rid]||rid;
+  const lines=[];E.lv.forEach(L=>['pre','post'].forEach(k=>(L[k]||[]).forEach(x=>{if(x[0]===rid&&x[1].length>=20&&x[1].length<=110&&!x[2])lines.push(x[1])})));
  const q=lines.length>=3?[lines[0],lines[Math.floor(lines.length/2)],lines[lines.length-1]]:lines.length?lines:['Eccomi.'];
- const h={id,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
+ const h={id,rid,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
   sk:{id:sk,n:skn,d:RC_SK[sk][0],cd:RC_SK[sk][1]},ps:{id:ps,d:RC_PS[ps],...(ps==='bias'?{el:RC_EL[cls]}:{})},bio:E.rec.join||'',q};
  A[h.chibi]=rcPh(name,cls,240,300);A[h.card]=rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
-/* reclute della storia che esistono già come personaggi (Elena di Troia, Giulio Cesare) */
-EPOCHE.forEach((E,j)=>{const h=E.rec&&HERO[E.rec.id];if(h&&!h.rc)h.storyCh=4+j});

@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Genera design/guida-immagini.md: guida unica, capitolo per capitolo, per generare le immagini dei capitoli 4-104.
+Dati: il gioco (build/test.html), tools/grafica/guida_dati.txt (ambientazione e nemici), design/epoche.md e design/filler.md (sesso e note).
+Uso: python3 tools/build.py --test && python3 tools/grafica/guida.py"""
+import asyncio, json, pathlib, re
+from playwright.async_api import async_playwright
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+IMG = {p.stem for p in (ROOT / 'docs/img').iterdir()}
+JS = r"""JSON.stringify(Object.keys(CHAPTERS).map(Number).filter(c=>c>=4).map(c=>{const E=EPOCHE[c-4]||{},L=STAGES.filter(s=>s.ch===c&&!s.world);
+ const cnt={};L.forEach(s=>{const t=JSON.stringify(STORY[s.id]||{});for(const m of t.matchAll(/\["([a-z0-9_]+)","/g))if(SPK[m[1]])cnt[m[1]]=(cnt[m[1]]||0)+1});
+ const h=HEROES.find(x=>x.rc&&x.ch===c);
+ return{c,n:CHAPTERS[c].n,lab:CHAPTERS[c].lab,kind:E.kind,num:E.num,rec:E.rec&&E.rec.id,boss:E.boss,lv:L.map(s=>s.n),cnt,
+  hero:h?{id:h.id,name:h.name,cls:h.cls,r:RNAME[h.r],sk:h.sk.n,ski:h.sk.id}:null,
+  spk:Object.fromEntries(Object.keys(cnt).map(k=>[k,{n:SPK[k].n,img:SPK[k].img||null}])),
+  sets:Object.values(SETS).filter(q=>q.c===c).map(q=>({cls:q.cls,t:SET_TIER[q.t].n,ti:q.t,n:q.n,wn:q.wn,wk:q.wk}))}}))"""
+CLS = {1: ('Guerriero', 'rosso', 'red'), 2: ('Mago', 'blu', 'blue'), 3: ('Arciere', 'verde', 'green'), 4: ('Ladro', 'giallo', 'yellow')}
+CLS_EN = {1: 'warrior', 2: 'mage', 3: 'archer', 4: 'rogue'}
+SK_EN = {'exec': 'a sweeping strike that hits every enemy', 'legion': 'one devastating blow on a single enemy', 'aura': 'an explosive aura punch', 'guard': 'a shining protective barrier over the team',
+ 'heal': 'a wave of healing light over the team', 'tide': 'a swirling tide of blue gems', 'hack': 'shattering seals and blocks with arcane runes', 'arrows': 'summoning glowing arrow sigils',
+ 'volley': 'a rapid volley of shots', 'barrage': 'three barrages raining on all enemies', 'paint': 'turning gems golden with a flourish', 'charm': 'a hypnotic charm that freezes enemies', 'smoke': 'a smoke bomb with flashing blades'}
+PIECES_EN = {1: ['helmet', 'breastplate', 'gauntlets', 'shield', 'medallion', 'signet ring', 'greaves'], 2: ['diadem', 'robe', 'gloves', 'aegis shield', 'amulet', 'ring', 'slippers'],
+ 3: ['light helmet', 'tunic', 'bracers', 'buckler', 'necklace', 'ring', 'boots'], 4: ['hood', 'jerkin', 'gloves', 'small buckler', 'pendant', 'ring', 'boots']}
+WK_EN = {'blade': 'sword or spear', 'mace': 'mace or axe', 'staff': 'magic staff', 'orb': 'magic orb or artifact', 'book': 'spellbook or tablet', 'bow': 'bow or ranged weapon', 'dagger': 'dagger', 'star': 'throwing weapons'}
+TIER_EN = ['common, simple materials', 'rare, fine materials', 'epic, ornate with glowing details', 'legendary, magnificent with radiant aura']
+
+def tables():
+    """numero epoca/filler -> (recluta, sesso, boss, sesso, note)"""
+    out = {}
+    for fn, k in (('epoche.md', 'epoca'), ('filler.md', 'filler')):
+        for l in (ROOT / 'design' / fn).read_text().splitlines():
+            m = re.match(r'^\| (\d+) \|(.+)\|\s*$', l)
+            if not m: continue
+            cells = [x.strip() for x in m.group(2).split('|')]
+            sx = lambda t: 'F' if '♀' in t else 'M' if '♂' in t else '?'
+            if k == 'epoca':
+                rec, boss, note = cells[1], cells[3], cells[4] if len(cells) > 4 else ''
+            else:
+                rec, boss, note = cells[1], cells[2], ''
+            out[(k, int(m.group(1)))] = dict(rs=sx(rec), bs=sx(boss), note=note, rt=re.sub(r'[*✳️📜]', '', rec).strip(), bt=re.sub(r'[*✳️📜]', '', boss).strip())
+    return out
+
+def data():
+    d = {}
+    for l in (ROOT / 'tools/grafica/guida_dati.txt').read_text().splitlines():
+        if not l or l[0] == '#': continue
+        c, setting, mobs = l.split('|')
+        d[int(c)] = (setting, [m.split('=') for m in mobs.split(';')])
+    return d
+
+def has_img(k, sp):
+    return (sp['img'] and sp['img'] in IMG) or ('pt_' + k) in IMG or ('dlg_' + k) in IMG
+
+def person(sex, name, role, setting, boss=False):
+    if sex == 'F':
+        look = 'beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips'
+    elif sex == 'M':
+        look = 'adult man, heroic and aggressive look, classic armor or period clothing'
+    else:
+        look = 'adult character, period clothing'
+    shard = ', a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression' if boss else ''
+    return f'{name}, {role}, {look}, setting: {setting}{shard}'
+
+STYLE_CARD = 'anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3'
+STYLE_CHIBI = 'cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text'
+STYLE_SPR = 'chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text'
+
+async def main():
+    async with async_playwright() as p:
+        b = await p.chromium.launch(); pg = await b.new_page()
+        await pg.goto((ROOT / 'build/test.html').as_uri()); await pg.wait_for_timeout(900)
+        chs = json.loads(await pg.evaluate('__ev(%s)' % json.dumps(JS)))
+        fin = json.loads(await pg.evaluate('__ev(%s)' % json.dumps("JSON.stringify(Object.entries(FINALI).map(([k,f])=>[k,f.t]))"))); await b.close()
+    T = tables(); D = data(); out = []; w = out.append
+    own = {}
+    for C in chs:
+        for k in (C['rec'], C['boss']):
+            if k and k not in own: own[k] = C['c']
+    seen = set()
+    w('# Guida alle immagini dei capitoli (4-104)\n')
+    w('> Generata da `tools/grafica/guida.py` (dati: il gioco, `tools/grafica/guida_dati.txt`, `design/epoche.md`, `design/filler.md`). Non modificare a mano: cambia i dati e rigenera.\n')
+    w('## Come si usa\n')
+    w('1. **Un capitolo alla volta**, nell\'ordine della guida. Ogni capitolo ha una lista di controllo con tutte le immagini, il nome del file e il prompt.')
+    w('2. **Genera su Perchance** (un\'immagine per generazione). Scegli la proposta migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.')
+    w('3. **Salva ogni immagine con il nome indicato** (es. `c04_bg.png`) e mandale in chat a Claude dicendo il capitolo. Claude le ritaglia, le scontorna, le converte nei formati del gioco e le inserisce, poi pubblica l\'anteprima.')
+    w('4. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
+    w('## Regole fisse (valgono per ogni prompt)\n')
+    w('- Personaggi femminili: adulte, glamour, **petto e inguine sempre coperti**. Chibi mai sessualizzate.')
+    w('- Figure storiche reali: glamour dignitoso, mai caricaturale. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.')
+    w('- **Nessuna somiglianza con personaggi protetti** (supereroi, spie, archeologi e hacker famosi del cinema): se il risultato ricorda qualcuno di noto, rigenera.')
+    w('- **Eroi rivolti a destra** (carta e chibi), **nemici e boss rivolti a sinistra**.')
+    w('- **Colore della classe dominante** in costume, armi e set: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo.')
+    w('- Niente testo nelle immagini (titoli, scritte, firme).\n')
+    w('## Formati (li prepara Claude)\n')
+    w('| File da generare | Proporzioni | Diventa nel gioco |\n|---|---|---|')
+    for r in [('`cNN_bg`', 'quadrato', 'sfondo di battaglia `bg_cNN.jpg` 720×720'), ('`cNN_map`', 'quadrato', 'mappa `map_cNN.jpg` 720×830 con le tappe'),
+              ('`cNN_mobK` (K = 0-3)', 'quadrato, fondo bianco', 'sprite `spr_cNN_K.webp` alto 420 px, scontornato'), ('`cNN_mobK_carta`', '2:3', 'carta del Bestiario `ill_cNN_K.jpg` 420×630'),
+              ('`cNN_boss_carta`', '2:3', 'carta del Bestiario + *(ritaglio)* ritratto `pt_` 240×300 e ritaglio per i dialoghi `dlg_`'), ('`cNN_boss_sprite`', 'quadrato, fondo bianco', 'sprite `spr_cNN_b.webp`'),
+              ('`cNN_recluta_carta`', '2:3', 'carta `hero_<id>Card.jpg` 400×600 + *(ritaglio)* ritratto e ritaglio per i dialoghi'), ('`cNN_recluta_chibi`', 'quadrato, fondo bianco', 'chibi `hero_<id>Chibi.png` alta 300 px'),
+              ('`cNN_recluta_suprema`', '2:3', 'Mossa Suprema `sup_<id>.jpg` 400×600'), ('`cNN_recluta_v1_carta` e `_v1_chibi`', '2:3 / quadrato', 'Variante 1 `v1_<id>Card.jpg` e `v1_<id>Chibi.png`'),
+              ('`cNN_<personaggio>`', '2:3', 'ritratto `pt_<id>.jpg` 240×300'), ('`cNN_set_<classe>`', 'quadrato, fondo bianco', 'gli 8 pezzi del set, ritagliati in `item_<id>.jpg` 240×360')]:
+        w('| %s | %s | %s |' % r)
+    w('\n## Indice\n')
+    w(' · '.join('[%d](#cap-%d)' % (C['c'], C['c']) for C in chs) + '\n')
+    tot = 0
+    for C in chs:
+        c = C['c']; setting, mobs = D[c]; key = ('epoca' if C['kind'] == 'epoca' else 'filler', C['num'])
+        tb = T.get(key, {}); nn = '%02d' % c if c < 100 else str(c); pre = 'c' + nn
+        items = []
+        w('\n---\n\n<a id="cap-%d"></a>\n## Cap. %d · %s\n' % (c, c, C['n']))
+        w('**Ambientazione:** %s.' % setting)
+        if tb.get('note'): w('**Note dalla bibbia:** %s' % tb['note'])
+        if key[0] == 'filler' and tb: w('**Dalla bibbia:** recluta %s · boss %s' % (tb['rt'], tb['bt']))
+        w('**Tappe della mappa:** %s.\n' % ' → '.join(C['lv']))
+        def item(fn, what, prompt=None):
+            items.append(fn)
+            w('- [ ] **%s** · %s' % (fn, what))
+            if prompt: w('  ```\n  %s\n  ```' % prompt)
+        w('### Scenario')
+        item(pre + '_bg', 'sfondo di battaglia', f'{setting}, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text')
+        item(pre + '_map', 'mappa (%d tappe)' % len(C['lv']), f'illustrated fantasy parchment map seen from above, {setting}, {len(C["lv"])} distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels')
+        w('\n### Nemici comuni')
+        for k, (it, en) in enumerate(mobs):
+            item(f'{pre}_mob{k}', f'sprite di battaglia · **{it}**', f'{en}, {STYLE_SPR}, theme: {setting}')
+            item(f'{pre}_mob{k}_carta', f'carta del Bestiario · {it}', f'{en}, fantasy creature card illustration, {setting} in the background, dramatic, portrait format 2:3, no text')
+        if C['boss']:
+            bn = C['spk'].get(C['boss'], {}).get('n', tb.get('bt', C['boss']))
+            w('\n### Boss · %s' % bn)
+            bdesc = person(tb.get('bs', '?'), bn, 'historical or legendary figure turned boss', setting, boss=True)
+            item(pre + '_boss_carta', 'carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)', f'{bdesc}, {STYLE_CARD}, facing left')
+            item(pre + '_boss_sprite', 'sprite di battaglia', f'{bdesc}, {STYLE_SPR}')
+        H = C['hero']
+        if H:
+            cn, ci, ce = CLS[H['cls']]
+            w('\n### Recluta · %s (%s %s, %s, abilità «%s»)' % (H['name'], cn, ci, H['r'], H['sk']))
+            rdesc = person(tb.get('rs', '?'), H['name'], f'{CLS_EN[H["cls"]]} hero, outfit dominated by {ce}', setting)
+            item(pre + '_recluta_carta', 'carta (da qui ritratto e ritaglio per i dialoghi)', f'{rdesc}, {STYLE_CARD}, facing right')
+            item(pre + '_recluta_chibi', 'chibi di battaglia (stesso costume della carta)', f'{rdesc}, {STYLE_CHIBI}')
+            item(pre + '_recluta_suprema', 'Mossa Suprema: «%s»' % H['sk'], f'{rdesc}, unleashing a spectacular special attack, {SK_EN[H["ski"]]}, {ce} energy effects, epic anime key visual, portrait format 2:3, no text')
+            item(pre + '_recluta_v1_carta', 'Variante 1: carta con costume alternativo', f'{rdesc}, alternative festive outfit, still mostly {ce}, {STYLE_CARD}, facing right')
+            item(pre + '_recluta_v1_chibi', 'Variante 1: chibi con lo stesso costume alternativo', f'{rdesc}, alternative festive outfit, {STYLE_CHIBI}')
+        mine = [k for k in C['cnt'] if own.get(k, c) == c and k not in (C['rec'], C['boss'])]
+        new = [k for k in sorted(mine, key=lambda k: -C['cnt'][k]) if k not in seen and not has_img(k, C['spk'][k])]
+        seen.update(mine); seen.update([C['rec'], C['boss']])
+        if new:
+            w('\n### Altri personaggi che parlano')
+            for k in new:
+                n = C['spk'][k]['n']; few = C['cnt'][k] < 2
+                item(f'{pre}_{k}', 'ritratto%s (%d battute)' % (' · facoltativo' if few else '', C['cnt'][k]), f'{n}, from {setting}, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text')
+        w('\n### Set di armature')
+        for q in sorted(C['sets'], key=lambda q: q['cls']):
+            cn, ci, ce = CLS[q['cls']]
+            item(f'{pre}_set_{cn.lower()}', f'Set {q["n"]} · {cn} {ci} · {q["t"]} · arma: {q["wn"]}',
+                 f'game item sheet, 8 separate items on a plain white background in a 4x2 grid: {WK_EN[q["wk"]]}, {", ".join(PIECES_EN[q["cls"]])}, matching {CLS_EN[q["cls"]]} equipment set, dominant color {ce}, {TIER_EN[q["ti"]]}, theme: {setting}, no text')
+        w('\n*Totale capitolo: %d immagini da generare.*' % len(items)); tot += len(items)
+    w('\n---\n\n## Finali (dopo il capitolo 104)\n')
+    for k, t in fin:
+        w('- [ ] **finale_%s** · illustrazione del finale «%s» (riquadro dell\'epilogo, 2:3)' % (k, t))
+        tot += 1
+    w('\nPer i prompt dei finali Claude prepara una descrizione dal testo dell\'epilogo quando si arriva a questo punto.')
+    out.insert(7, '**Totale: %d immagini da generare in %d capitoli** (circa %d per capitolo), più quelle ricavate per ritaglio.\n' % (tot, len(chs), round(tot / len(chs))))
+    (ROOT / 'design/guida-immagini.md').write_text('\n'.join(out) + '\n')
+    print('scritto design/guida-immagini.md:', tot, 'immagini')
+asyncio.run(main())

@@ -59,6 +59,7 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - Rispettare `prefers-reduced-motion` per animazioni lunghe o lampeggianti, con al massimo 3 lampi al secondo.
 
 ## Liste di lavoro
+- **`design/guida-immagini.md`: guida unica da seguire, un capitolo alla volta** (prompt per Perchance, nomi dei file, formati). Generata con `tools/grafica/guida.py` da `tools/grafica/guida_dati.txt` (ambientazione e 4 nemici per capitolo).
 - `design/grafiche-capitoli.md`: tutte le immagini dei capitoli 4-104 (mappe, sfondi, nemici, boss, personaggi nuovi), generata con `tools/grafica/lista_grafiche.py`.
 - `design/set-armature.md`: i 404 set di armature dei capitoli e i 22 dei mondi 1-11, generata con `tools/gear/lista_set.py`.
 
@@ -93,3 +94,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-08 (v2): annotati i lavori per i set di armature (lista in `design/set-armature.md`), la mappa della Tana del Tasso e le schede dei mondi bonus. Pallino del colore di classe nella scheda dell'oggetto (`CLSC` in game.js).
 - 2026-12-08 (v2): lista completa delle grafiche dei capitoli 4-104 in `design/grafiche-capitoli.md` (101 mappe, 101 sfondi, 404 nemici comuni, 101 sprite di boss, 202 personaggi nuovi da ritrarre, 5 illustrazioni dei finali), generata dai dati del gioco.
 - 2026-12-08 (v2): `grafiche-capitoli.md` aggiornata: le 97 reclute sono giocabili e servono 7 immagini ciascuna come gli eroi esistenti; nemici comuni e boss con sprite di battaglia e carta del Bestiario come quelli esistenti. Segnaposto delle reclute disegnati in `reclute.js` (`rcPh`).
+- 2026-12-08 (v2): guida unica alle immagini `design/guida-immagini.md`: per ogni capitolo 4-104 sfondo, mappa, 4 nemici (sprite e carta del Bestiario), boss, recluta (carta, chibi, Suprema, Variante 1), altri personaggi, 4 set; più i 5 finali. 2120 immagini da generare. I nemici comuni hanno ora nome e descrizione in `guida_dati.txt`.

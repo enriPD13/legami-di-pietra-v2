@@ -254,5 +254,3 @@ V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_
  const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
 
-/* Elena di Troia e Giulio Cesare: personaggi dei mondi bonus che la storia recluta anche nel loro capitolo */
-HEROES.forEach(h=>{if(h.storyCh)h.join2=lastOf(h.storyCh)});
