@@ -74,6 +74,7 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - [ ] Revisione completa del codice rispetto all'ambito 1 di `linee-guida.md`.
 
 ## Registro
+- 2026-12-08 (v2): `choice0lv` sceglie il livello del secondo dilemma di un capitolo (l'epoca 30 usa il livello 3).
 - 2026-12-08 (v2): le condizioni delle battute accettano `{all:[...]}` e `{any:[...]}` (parser: «e», «o», «≠»). `choice0` di un capitolo va sul primo livello e ha una `cond`; le battute `after` di un dilemma si recitano subito dopo la scelta. Con `aurea_rientrata` Aurea torna in squadra.
 - 2026-12-08 (v2): se Aurea viene cacciata (`aurea_cacciata`), nella storia non parla e non combatte più (la squadra scende a 3) finché `aurea_rientrata` non la riporta, epoca 20. Le battute casuali in battaglia ora reggono anche squadre da meno di 4.
 - 2026-12-08 (v2): `src/epoche.js` monta il filone principale (epoche 7 livelli, filler 5) al posto dei mondi della v1, che sono tolti dalla storia (riservati alla sezione Bonus). Le funzioni che davano per scontati 7 livelli usano ora `lastOf(c)`. Le reclute delle epoche entrano come compagni di viaggio (`S.sto.rec`) e sbloccano le battute «se presente»; diventeranno carte giocabili quando ci saranno le illustrazioni.

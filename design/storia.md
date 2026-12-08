@@ -90,6 +90,7 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - [ ] Rileggere tutti i dialoghi per lunghezza delle battute e ripetizioni.
 
 ## Registro
+- 2026-12-08 (v2): epoche 26-30 e filler 26-30 inseriti (capitoli 54-63). Tolte 144 battute ripetute: 116 nei livelli, 28 tra liberazioni e varianti. Riscritta l'eco del Collezionista nell'epoca 27. Id rinominati per evitare doppioni: isabellaeste, isabellacastiglia, caterinasforza. La scelta sui Custodi (`custodi_liberati`, ±2) sta sul livello 30-3. Nessuna morte: Gemini l'ha rimandata.
 - 2026-12-08 (v2): Enrico conferma che la scelta sui Custodi (epoca 30) vale doppio sulla bilancia (±2) e che da qui possono morire uno o più personaggi inventati.
 - 2026-12-08 (v2): epoche 21-25 e filler 21-25 inseriti (capitoli 44-53). Tolte in automatico 102 battute già usate in capitoli precedenti, 86 delle quali copiate dal blocco 16-20; riscritta a mano l'eco del Collezionista nell'epoca 22.
 - 2026-12-08 (v2): epoche 16-20 e filler 16-20 (capitoli 34-43) inseriti dalla versione corretta di Gemini, dopo un primo invio respinto (personaggi fuori lista, 1 battuta su 3 ripetuta). L'epoca 20 ha il rientro di Aurea (solo se cacciata) sul primo livello, prima del dilemma della storia. Ordine: E19, E20, F19, F20.

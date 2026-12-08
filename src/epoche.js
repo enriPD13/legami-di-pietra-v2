@@ -64,7 +64,17 @@ const EP_LOOK={
  e24:{bg:null,map:'bg_map',tint:['#c8d84a',.28],mob:['sengoku_0','orc','sengoku_2','orcS'],bs:'sengoku_b',wk:'fire'},
  f24:{bg:'sengoku',map:'map_sengoku',tint:['#e8e8ff',.30],mob:['sengoku_2','sengoku_3','sengoku_1','sengoku_0'],bs:'sengoku_b',wk:'water'},
  e25:{bg:'roma',map:'map_roma',tint:['#4a5a4a',.45],mob:['roma_3','roma_0','roma_2','roma_1'],bs:'roma_b',wk:'light'},
- f25:{bg:'grecia',map:'map_grecia',tint:['#3a1a4a',.50],mob:['grecia_3','roma_2','grecia_1','roma_0'],bs:'grecia_b',wk:'fire'}};
+ f25:{bg:'grecia',map:'map_grecia',tint:['#3a1a4a',.50],mob:['grecia_3','roma_2','grecia_1','roma_0'],bs:'grecia_b',wk:'fire'},
+ e26:{bg:'roma',map:'map_roma',tint:['#ffd2a0',.22],mob:['roma_2','grecia_0','roma_1','grecia_3'],bs:'roma_b',wk:'water'},
+ f26:{bg:'roma',map:'map_roma',tint:['#c88a2a',.32],mob:['roma_3','roma_0','roma_2','roma_1'],bs:'roma_b',wk:'earth'},
+ e27:{bg:'roma',map:'map_roma',tint:['#8a2a2a',.30],mob:['roma_0','egitto_1','roma_3','egitto_2'],bs:'egitto_b',wk:'light'},
+ f27:{bg:'grecia',map:'map_grecia',tint:['#5a5a7a',.36],mob:['grecia_0','roma_1','grecia_2','roma_3'],bs:'roma_b',wk:'water'},
+ e28:{bg:'grecia',map:'map_grecia',tint:['#2a8aff',.26],mob:['grecia_1','roma_2','grecia_3','roma_0'],bs:'roma_b',wk:'fire'},
+ f28:{bg:null,map:'bg_map',tint:['#ffd24a',.30],mob:['goblin','orcR','orc','orcS'],bs:'treantC',wk:'light'},
+ e29:{bg:'egitto',map:'map_egitto',tint:['#6a8a3a',.30],mob:['egitto_0','roma_1','egitto_2','roma_3'],bs:'roma_b',wk:'earth'},
+ f29:{bg:null,map:'bg_map',tint:['#2aff6a',.26],mob:['goblin','mudN','orc','orcS'],bs:'treant',wk:'fire'},
+ e30:{bg:'roma',map:'map_roma',tint:['#5a4a3a',.36],mob:['roma_1','roma_3','roma_0','roma_2'],bs:'roma_b',wk:'water'},
+ f30:{bg:'grecia',map:'map_grecia',tint:['#1a1a2a',.55],mob:['grecia_2','roma_3','grecia_0','roma_1'],bs:'grecia_b',wk:'light'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -81,7 +91,10 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  khwarizmi:'Al-Khwarizmi',fatima:'Fatima al-Fihri',liqingzhao:'Li Qingzhao',bisheng:'Bi Sheng',sherazade:'Sherazade',sindbad:'Sindbad',linchong:'Lin Chong',husanniang:'Hu Sanniang',
  cerulario:'Michele Cerulario',zoe:'Zoe Porfirogenita',teofano:'Teofano',guglielmo:'Guglielmo da Volpiano',saladino:'Saladino',eleonora:"Eleonora d'Aquitania",
  rashid:'Rashid il Silenzioso',sibilla:'Sibilla di Gerusalemme',matilde:'Matilde di Canossa',federico:'Federico Barbarossa',teodolinda:'Teodolinda',smargiasso:'Ser Smargiasso',
- sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo'};
+ sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo',
+ leonardo:'Leonardo da Vinci',isabellaeste:"Isabella d'Este",tancredi:'Tancredi Vallombrosa',caterinasforza:'Caterina Sforza',mara:'Mara Branković',maometto:'Maometto II',
+ giustiniani:'Giovanni Giustiniani Longo',anna:'Anna Notaras',colombo:'Cristoforo Colombo',isabellacastiglia:'Isabella di Castiglia',ramiro:'Ramiro Lestofante',itzel:'Itzel',
+ malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -106,7 +119,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   const pre=[...V.pre],post=[...V.post];
   if(s===0){const P=EPOCHE[j-1];if(P&&P.after)pre.unshift(...P.after);if(E.pres)pre.push(...E.pres)}
   if(boss)post.push(...(E.free||[]));
-  STORY[id]={pre,post,choice:boss&&E.choice?E.choice:(s===0&&E.choice0?E.choice0:undefined)}})});
+  STORY[id]={pre,post,choice:boss&&E.choice?E.choice:(s===(E.choice0lv||0)&&E.choice0?E.choice0:undefined)}})});
 /* il prologo porta all'epoca 1: la conseguenza del dilemma del prologo è già nel capitolo 2 */
 
 /* condizione «recluta in viaggio con la squadra» nelle battute */
