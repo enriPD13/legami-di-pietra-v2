@@ -27,11 +27,11 @@ Personaggi (recluta / boss), da rispettare esattamente:
 
 Attenzione speciale:
 1. EPOCA 30: LA SCELTA SUI CUSTODI. È il secondo grande colpo dopo la svolta di Aurea. Silvana trova la prova che i Custodi della Valle sono vivi e immobili in una teca del Collezionista, e la squadra decide.
-   - Opzione A: aprire la teca subito, anche a rischio di attirare il Collezionista e di far soffrire i Custodi che si risvegliano (`custodi_liberati` = sì, bilancia +2).
+   - Opzione A: aprire la teca subito, anche a rischio di attirare il Collezionista e di far soffrire i Custodi che si risvegliano (`custodi_liberati` = sì, bilancia +2: questa scelta vale doppio).
    - Opzione B: lasciarli al sicuro nella teca finché non si capisce come liberarli senza danni (`custodi_liberati` = no, bilancia −2).
    Uno dei due dilemmi dell'epoca 30 può essere questo e l'altro quello storico, come hai fatto all'epoca 20. Dai a Silvana una scena forte, il suo momento migliore finora. Nerea e la boccetta azzurra possono avere un ruolo: la boccetta reagisce alla teca.
 2. EPOCA 26: ISABELLA D'ESTE. È una collezionista vera: falla dialogare con l'idea del Collezionista. Isabella colleziona arte per farla vedere, il Collezionista per sottrarla al tempo. È un passo verso l'epoca 30.
-3. MORTI. Da questo blocco può morire un personaggio inventato, se serve alla storia: per esempio un Custode che non regge il risveglio, o una recluta inventata di un filler. Le reclute storiche reali non muoiono mai. Se succede, segnalalo nel Registro (sezione «Morti»).
+3. MORTI. Da questo blocco possono morire uno o più personaggi inventati, quando serve alla storia: per esempio un Custode che non regge il risveglio, o una recluta inventata di un filler. Ogni morte deve pesare: preparala e lasciane il segno nei capitoli successivi. Le reclute storiche reali non muoiono mai. Se succede, segnalalo nel Registro (sezione «Morti»).
 4. AUREA E LE RECLUTE. Continua con le condizioni attuali, ma con battute nuove. Fai parlare le reclute rimaste in silenzio: Alessandro, Cesare, Vedova Qing, Elena di Troia, Eracle, Sofonisba, Tito Callido, Ipazia, Re Artù, Crisanto, Odoacre, Bradamante, Lagertha, Sherazade, Lin Chong.
 5. BILANCIA simmetrica.
 
