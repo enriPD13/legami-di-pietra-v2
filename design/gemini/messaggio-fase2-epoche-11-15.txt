@@ -1,0 +1,28 @@
+Epoche 6-10 e filler 6-10 approvati e già nel gioco: ottimo salto di qualità (Budai, Gnocco, voci delle reclute). Proseguiamo con la FASE 2: epoche da 11 a 15 e filler 11-15, stesso formato e stesse note di qualità del turno scorso.
+
+Attenzione speciale per questo blocco:
+1. SVOLTA DI AUREA (epoca 12). È il primo vero colpo drammatico: il tono si incrina e la crepa deve sentirsi.
+   - Ban Zhao rivela il contratto del furto alla Valle e Aurea confessa.
+   - Il dilemma ha 3 opzioni: perdonarla (Silvana), cacciarla (Brace), tenerla come esca (Nerea).
+   - Effetti come da struttura: aurea_perdonata +2 con Silvana e bilancia +1; aurea_cacciata −4 con Brace; aurea_esca −3 con Nerea.
+2. FILLER 12 si gioca PRIMA dell'epoca 12. Quindi nel blocco l'ordine è: Epoca 11, Filler 11, Filler 12, Epoca 12, Epoca 13, Filler 13… Scrivilo come «Filler 12» ma tieni conto che viene prima della rivelazione: è la vigilia del tradimento, con il giuramento di Guan Yu che colpisce Aurea.
+3. TRE RAMI DOPO L'EPOCA 12. Nelle epoche 13, 14 e 15 e nei filler 13-15, le battute in cui compare Aurea vanno scritte con le condizioni:
+   - *(Se scelto `aurea_cacciata` = sì)*: Aurea non c'è, il suo posto vuoto pesa; qualcuno la nomina;
+   - *(Se scelto `aurea_esca` = sì)*: Aurea c'è ma è trattata con freddezza;
+   - *(Se scelto `aurea_perdonata` = sì)*: Aurea c'è, ferita ma accolta.
+   Bastano poche battute condizionate per capitolo: non serve triplicare tutto.
+4. BILANCIA SIMMETRICA. Nei blocchi precedenti la bilancia si è mossa solo verso la Libertà. Da ora, quando la scelta vincente è di custodia (trattenere, proteggere chiudendo, fissare), metti bilancia −1. In questo blocco usala in circa 4 dilemmi, sia verso + sia verso −.
+5. Le reclute che non parlano più ormai sono tante: in ogni capitolo fai intervenire 2-3 reclute diverse, a rotazione, per far vivere le loro voci.
+
+Registro di continuità dopo le epoche 1-10:
+- Segnalini:
+  - dei blocchi precedenti: villaggio_salutato, memoria_incisa, scorte_divise, legge_aperta, eritha_accompagnata, didone_liberata;
+  - del tuo ultimo blocco: disarmo_ashoka, alleati_aiutati, alessandro_libero, clemenza_cesare, nessuna_brama_eterna.
+- Bilancia: solo spinte verso la Libertà finora (al massimo circa +5).
+- Reclute in viaggio:
+  - storiche: cromagn, catalhoyuk, enheduanna, axotas, hiram, maitreyi, pericle, alessandro, cesare, vedovaqing;
+  - filler: iska, selvaggia, gilgamesh, elena, tanit, wukong, eracle, talestri, sofonisba, fioccogiada.
+- Nessuna morte o abbandono.
+- Fili aperti: quelli del tuo ultimo registro, compreso il messaggio sul rame di Vespero nell'epoca 6.
+
+Chiudi con il Registro di continuità aggiornato.
