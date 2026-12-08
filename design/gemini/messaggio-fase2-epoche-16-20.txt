@@ -1,0 +1,21 @@
+Epoche 11-15 e filler 11-15 approvati e già nel gioco. La svolta di Aurea funziona: le tre strade sono già giocabili, e se viene cacciata sparisce davvero dalla squadra. Proseguiamo con la FASE 2: epoche 16-20 e filler 16-20, stesso formato e stesse note di qualità.
+
+Attenzione speciale per questo blocco:
+1. EPOCA 16 (Espansione islamica). Recluta Dihya «la Kahina», boss Hassan ibn al-Nu'man. Maometto non compare, non viene nominato come personaggio e non viene raffigurato. Il conflitto è tra Dihya e Hassan, raccontato con rispetto per entrambe le parti: niente buoni contro cattivi su base religiosa. Il frammento di Hassan è una brama di conquista personale, non la sua fede.
+2. EPOCA 18 (Età Vichinga). È la svolta in cui Silvana affronta per la prima volta il sospetto dei Custodi chiusi nelle teche: dalle un momento forte, senza ancora risolverlo (la decisione arriva all'epoca 30).
+3. EPOCA 20: RIENTRO DI AUREA. Vale solo se `aurea_cacciata` = sì. Scrivi una scena in cui Aurea ricompare e chiede di tornare. Il dilemma ha 2 opzioni:
+   - riaccoglierla: segnalino `aurea_rientrata` = sì, Aurea torna in squadra;
+   - lasciarla andare: lei resta fuori.
+   Le battute vanno condizionate (*Se scelto `aurea_cacciata` = sì*). Se Aurea non era stata cacciata, l'epoca 20 ha il suo dilemma normale. Puoi mettere entrambe le scelte nella stessa epoca (prima il rientro, poi il dilemma della storia), oppure far coincidere le due cose: decidi tu, ma indica chiaramente le condizioni.
+4. ARCO DI AUREA nei capitoli 16-19. Continua con poche battute condizionate per capitolo, come hai fatto bene finora:
+   - cacciata: Aurea assente, e qualcuno (non sempre Silvana) ne sente la mancanza;
+   - esca: la freddezza si incrina lentamente;
+   - perdonata: Aurea guarisce e si espone.
+5. BILANCIA. Simmetrica come nell'ultimo blocco: in circa 4 dilemmi, sia verso + sia verso −.
+6. RECLUTE a rotazione. Ottimo lavoro sulle voci. Continua a far parlare 2-3 reclute diverse per capitolo, dando spazio anche alle nuove: Augusto, Zhang Qian, Elena Flavia Giulia, Odoacre, Teodora, Tito Callido, Guan Yu, Ipazia, Re Artù, Crisanto.
+7. BUDAI. Resta la guida spirituale leggera e ironica. All'epoca 20 (Cina Song) può avere una scena più intima: è vicino a casa.
+8. FILLER 18 (Lagertha e Ragnar): solo dalle saghe, nessun riferimento alla serie TV.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 11-15), che è corretto e completo. In più, nel gioco il segnalino `aurea_rientrata` riporta Aurea in squadra.
+
+Chiudi con il Registro di continuità aggiornato.
