@@ -114,7 +114,8 @@ const EP_LOOK={
  e49:{bg:'roma',map:'map_roma',tint:['#6a6a7a',.40],mob:['roma_2','anime_0','roma_1','anime_3'],bs:'anime_b',wk:'light'},
  f49:{bg:'roma',map:'map_roma',tint:['#3a3a1a',.50],mob:['roma_3','anime_2','roma_0','anime_1'],bs:'anime_b',wk:'earth'},
  e50:{bg:'anime',map:'map_anime',tint:['#2affff',.24],mob:['anime_1','anime_2','anime_0','anime_3'],bs:'anime_b',wk:'water'},
- f50:{bg:'anime',map:'map_anime',tint:['#ff2aff',.26],mob:['anime_3','anime_1','anime_2','anime_0'],bs:'anime_b',wk:'fire'}};
+ f50:{bg:'anime',map:'map_anime',tint:['#ff2aff',.26],mob:['anime_3','anime_1','anime_2','anime_0'],bs:'anime_b',wk:'fire'},
+ e51:{bg:'grecia',map:'map_grecia',tint:['#e8e0d0',.55],mob:['grecia_3','anime_3','grecia_1','anime_1'],bs:'anime_b',wk:'light'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -150,7 +151,7 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  nancywake:'Nancy Wake',churchill:'Winston Churchill',margot:'Agente Margot Laine',tomvaliant:'Tom Valiant',kennedy:'John F. Kennedy',cajka:'Comandante Čajka',
  rexvalentine:'Agente Rex Valentine',amarasol:'Amara Sol',gandhi:'Mahatma Gandhi',indiragandhi:'Indira Gandhi',nia:'Nia',ravianand:'Ravi Anand',
  gorbaciov:'Michail Gorbačëv',rautenmutti:'Kanzlerin Rautenmutti',ilse:'Ilse Frost',lukasbrandt:'Lukas Brandt',malika:'Malika Pennadoro',timragnatela:'Sir Tim Ragnatela',
- zero:'Zero',hex:'Hex'};
+ zero:'Zero',hex:'Hex',teodoro:'Teodoro, il Collezionista'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -160,7 +161,7 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
- CHAPTERS[c]={n:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num+' · '+E.n,lab:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
+ const LB=E.lab||((E.kind==='epoca'?'Epoca ':'Filler ')+E.num);CHAPTERS[c]={n:LB+' · '+E.n,lab:LB,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
  EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1};
  const mob=(i,s,sc,el)=>{const elite=i>=2;return e(L.mob[i],Math.round((elite?6400:3800)*m*sc/50)*50,Math.round((elite?1100:950)*ma*sc/10)*10,elite?3:2,elite?Math.round(90*m):0,el)};
@@ -181,7 +182,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* condizione «recluta in viaggio con la squadra» nelle battute */
 {const old=stoIf;stoIf=c=>c&&c.r?recruited(c.r):old(c)}
 /* reclutamento narrativo: finito un capitolo, la sua recluta viaggia con la squadra (carta giocabile quando arriverà l'illustrazione) */
-{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.endSet)E.endSet.forEach(o=>{if(stoIf(o.c))Object.assign(s.f,o.set)});if(E&&E.dies)E.dies.forEach(k=>{const id=k.id||k;if((!k.c||stoIf(k.c))&&!s.f['morto_'+id]){s.f['morto_'+id]=st.ch}});save();if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
+{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.key==='e51'&&!s.finale){s.finale=finaleKey();s.finaleNew=1}if(E&&E.endSet)E.endSet.forEach(o=>{if(stoIf(o.c))Object.assign(s.f,o.set)});if(E&&E.dies)E.dies.forEach(k=>{const id=k.id||k;if((!k.c||stoIf(k.c))&&!s.f['morto_'+id]){s.f['morto_'+id]=st.ch}});save();if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
 
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
@@ -214,3 +215,21 @@ const deadNow=k=>{const v=stoS().f['morto_'+k];return v&&stage&&typeof stage.ch=
 const EP_LUMEN_CH=4+EPOCHE.findIndex(E=>E.key==='e36');
 /* Lumen non perdonato (epoca 36): le sue battute senza condizione spariscono dai capitoli successivi */
 {const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!(l[0]==='lumen'&&!l[2]&&stoS().f.lumen_perdonato===false&&stage&&typeof stage.ch==='number'&&stage.ch>EP_LUMEN_CH)))}
+
+/* ---- FASE 3: il finale. Si sceglie alla fine dello scontro con Teodoro (Vespero, ultimo livello).
+   Ordine: Frantumi, La nuova Collezionista, La Teca, Il Nuovo Patto, Liberazione (soglie tarate con tools/story/sim_finali.py) */
+const EP_FIN=4+EPOCHE.findIndex(E=>E.key==='e51');
+function finaleKey(){const s=stoS(),f=s.f,H=['brace','nerea','aurea','silvana'],ao=aureaOut(),a=(x,y)=>s.aff[affKey(x,y)]||0;
+ let ha=0;H.forEach((x,i)=>H.slice(i+1).forEach(y=>{if(!(ao&&(x==='aurea'||y==='aurea')))ha+=a(x,y)}));
+ const ba=H.filter(x=>x!=='brace'&&!(ao&&x==='aurea')).reduce((t,x)=>t+a('brace',x),0);
+ const dead=Object.keys(f).filter(k=>k.indexOf('morto_')===0&&f[k]).length,wounds=(f.lumen_perdonato===false)+(ao?1:0)+(f.gnocco_salvato===false);
+ if(ha<=-4&&wounds>=2)return'frantumi';if(dead>=2&&ao&&ba<=0)return'nuovacoll';if(s.bil<=-3)return'teca';
+ if(s.bil>=3&&f.lumen_perdonato&&f.gnocco_salvato&&ha>=2)return'nuovopatto';return'liberazione'}
+{const id=lastOf(EP_FIN),st=STORY[id],base=st.post||[];Object.defineProperty(st,'post',{configurable:true,get(){const k=stoS().finale;return k&&FINALI[k]?base.concat(FINALI[k].lines):base}})}
+function finaleHTML(k){const F=FINALI[k];return`<p><b>Racconta ${esc(SPK[F.pov]?SPK[F.pov].n:F.pov)}.</b> ${esc(F.epi)}</p><ul class="fdest">${F.dest.map(([n,t])=>`<li><b>${esc(n)}:</b> ${esc(t)}</li>`).join('')}</ul>`}
+function showFinale(){const k=stoS().finale;if(!k)return;const box=document.createElement('div');box.className='choice on';box.setAttribute('role','dialog');box.setAttribute('aria-label','Finale');
+ box.innerHTML=`<div class="chbox fin"><small>Finale</small><h2>${esc(FINALI[k].t)}</h2>${finaleHTML(k)}<button type="button" class="btn">Chiudi</button><em>Lo ritrovi nel menu Trama.</em></div>`;
+ document.body.appendChild(box);box.querySelector('button').onclick=()=>box.remove()}
+{const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);const s=stoS();if(s.finaleNew){delete s.finaleNew;save();setTimeout(showFinale,700)}return r}}
+{const ot=openTrama;openTrama=function(){ot();const k=stoS().finale;if(!k)return;const row2=$('modalBox').querySelector('.row2');
+ row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Il finale</h3><details class="tram" open><summary><b>${esc(FINALI[k].t)}</b><small>La fine del viaggio</small></summary>${finaleHTML(k)}</details>`)}}

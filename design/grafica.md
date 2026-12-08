@@ -59,6 +59,7 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - Rispettare `prefers-reduced-motion` per animazioni lunghe o lampeggianti, con al massimo 3 lampi al secondo.
 
 ## Backlog
+- [ ] **Vespero e i finali:** sfondo di Vespero (cenere chiara, Pietre crepate, teche), ritratto di Teodoro senza volto, e un'illustrazione per ciascuno dei 5 finali.
 - [ ] **Epoche 46-50 e filler 46-50:** reclute Nancy Wake, Margot Laine, Kennedy, Rex Valentine, Gandhi, Nia, Gorbačëv, Ilse Frost, Malika Pennadoro, Zero; boss Churchill, Tom Valiant (nessuna somiglianza con Capitan America), Čajka, Amara Sol, Indira Gandhi, Ravi Anand, Rautenmutti, Lukas Brandt, Sir Tim Ragnatela, Hex. Sfondo dell'Archivio e della soglia di Vespero.
 - [ ] **Epoche 41-45 e filler 41-45:** reclute Harriet Tubman, Cole Harlan, Marie Curie, Capitano Nemo, Wilson, Ida Croce, Kollontaj, Vera Snežnaja, Hannah Arendt, Jack Calloway; boss Gen. Ferrocatene, Rosamunda, Edison, Mina Harker, Kaiser Baffobronzo, Hans Lindner, Lenin, Rasputin, il Grande Oratore (senza simboli reali), Rita Malloy.
 - [ ] **Epoche 36-40 e filler 36-40:** reclute Elizabeth Fry, Elizabeth Lavenza, Washington, Ichabod Crane, Olympe de Gouges, Aurore de Valmont, Cristina di Belgiojoso, Jean Valjean, Cavour, Rosalia; boss James Watt (macchina a vapore), Victor Frankenstein, Abigail Adams, Katrina e il Cavaliere senza testa, Napoleone, Dantès, Metternich, Javert, Anita Garibaldi, Principe di Montefalco. Il gioco ha superato 1 MB: valutare la compressione dei testi.

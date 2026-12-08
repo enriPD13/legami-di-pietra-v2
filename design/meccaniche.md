@@ -74,6 +74,7 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - [ ] Revisione completa del codice rispetto all'ambito 1 di `linee-guida.md`.
 
 ## Registro
+- 2026-12-08 (v2): finale. `finaleKey()` in epoche.js, scena finale aggiunta al post dell'ultimo livello di Vespero, riquadro dell'epilogo dopo il risultato. Backlog: il Nuovo ciclo (ricominciare la storia con `nuovo_ciclo` = sì e difficoltà sul livello del giocatore).
 - 2026-12-08 (v2): nuove condizioni `{aureaIn:1}` e `{aff:[a,b],min:n}` in `stoIf`.
 - 2026-12-08 (v2): le opzioni dei dilemmi possono impostare più segnalini (`set`). Il capitolo ha `endSet` condizionato e `dies` con condizione (`{id,c}`). Le battute del post condizionate sulla scelta vanno messe nell'`after` della scelta, perché il post viene recitato prima del dilemma.
 - 2026-12-08 (v2): con `lumen_perdonato` = no spariscono le battute di Lumen senza condizione dopo l'epoca 36.
