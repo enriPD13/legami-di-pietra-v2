@@ -1,0 +1,40 @@
+Le epoche 46-50 e i filler 46-50 sono approvati e già nel gioco: la FASE 2 è completa. Cinquanta epoche e cinquanta filler sono giocabili, con tutte le scelte, le morti e i ritorni. Grazie per il lungo lavoro! Ho corretto solo una cosa: le battute di Talia avevano la condizione «`morto_orfeo` = no e `custodi_liberati` = sì», che nel gioco non è mai vera, perché se i Custodi sono stati liberati Orfeo muore sempre all'epoca 44. Le ho rese valide con «`custodi_liberati` = sì».
+
+Ora la FASE 3: VESPERO E I FINALI. Usa la bibbia e il tuo ultimo Registro completo.
+
+PARTE 1 — IL CAPITOLO FINALE «VESPERO» (comune a tutti i finali)
+Scrivilo nel formato dei capitoli di epoca, con il titolo «### Epoca 51 — Vespero», così il gioco lo legge da solo:
+- sinossi e 7 livelli (titolo, situazione, battute prima e dopo) nel formato solito;
+- Vespero è il mondo spento del Collezionista: le Pietre crepate, le teche, il silenzio di chi si è abbandonato;
+- livello 1.7: lo scontro con Teodoro, il Collezionista. Non è un frammento da spezzare ma un uomo da affrontare: un volto che non ha più, un amore diventato possesso;
+- battute condizionate per chi è vivo e presente (Lumen se perdonato, Gnocco se salvato, Talia se `custodi_liberati` = sì, i Custodi liberati se `boccetta_usata` = sì, la teca dei Custodi se `boccetta_usata` = no, Aurea nei suoi rami);
+- 2-3 reclute (soprattutto reali) che dicono addio o scelgono di restare;
+- nessun dilemma in questo capitolo e nessuna recluta da ottenere (niente sezione «Recluta»).
+Regola sul formato: ogni battuta si chiude con l'apice e dopo non va scritto niente.
+
+PARTE 2 — I 5 FINALI
+Il gioco sceglie il finale da solo, alla fine dello scontro con Teodoro, controllando le condizioni in quest'ordine. La prima vera vince.
+1. **Frantumi** (tragico): l'affinità complessiva tra le quattro eroine è molto bassa, e ci sono almeno due ferite non chiuse tra Lumen non perdonato, Aurea cacciata e non rientrata, Gnocco respinto.
+2. **La nuova Collezionista** (il più amaro): almeno due morti (Hotaru, Orfeo, Gnocco), Aurea fuori squadra e l'affinità di Brace con le altre bassa.
+3. **La Teca** (inquietante e dolce): bilancia ≤ −3.
+4. **Il Nuovo Patto** (finale vero): bilancia ≥ +3, Lumen perdonato, Gnocco salvato e affinità alta tra le quattro eroine.
+5. **Liberazione** (amaro): in tutti gli altri casi.
+Le soglie esatte le imposto io nel gioco: tu scrivi i finali.
+
+Per ogni finale scrivi:
+- titolo con il formato «### Finale — Nome»;
+- la scena finale: al massimo 15 battute nel formato solito, con le condizioni per chi è vivo o presente;
+- l'epilogo per il menu Trama, 400-700 parole in prosa al presente, dal punto di vista di UNA eroina diversa per ogni finale;
+- il destino in una riga per Brace, Nerea, Aurea, Silvana, Lumen, Gnocco, Talia e i Custodi, e per le reclute storiche e inventate in generale.
+
+Ricorda dalla bibbia:
+- Il Nuovo Patto: il Collezionista libera le teche e le Pietre vengono rifondate sul legame della squadra. Qualcuno ha pagato lungo la strada.
+- Liberazione: il Collezionista è sconfitto e muore. Le reclute storiche tornano nei loro tempi. Lumen, se è presente, muore riaccendendo l'ultima Pietra. La squadra si separa.
+- La Teca: la squadra si allea col Collezionista. Epilogo silenzioso dentro il cristallo.
+- La nuova Collezionista: Brace prende il posto di Teodoro. Nell'ultima scena Nerea la guarda attraverso il vetro.
+- Frantumi: la squadra si sfalda prima della fine e il Collezionista vince senza combattere.
+
+PARTE 3 — IL NUOVO CICLO
+Elenca 5-8 piccoli segreti per chi ricomincia la storia: battute nuove riservate a chi l'ha già finita, un dettaglio su Teodoro che si nota solo al secondo giro, un saluto delle reclute. Usa il formato `[id] testo` con la condizione *(Se `nuovo_ciclo` = sì)*.
+
+Tono: dolceamaro, mai crudele. Nessuna violenza esplicita. Le eroine sono adulte e la storia tra Silvana e Aurea resta delicata.
