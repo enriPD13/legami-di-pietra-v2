@@ -1,0 +1,41 @@
+Le epoche 26-30 e i filler 26-30 sono approvati e già nel gioco. Molto bene la scena della teca all'epoca 30, il confronto tra Isabella d'Este e il Collezionista, e la Malinche raccontata con rispetto.
+
+Le ripetizioni però sono di nuovo tante: ho tolto 144 battute già usate nei blocchi precedenti. Per esempio «Ciò che è libero non ha bisogno di catene per restare» compariva in ogni liberazione, e «Ottimo colpo! Si prosegue verso la prossima tappa!» la chiudeva sempre. Il problema nasce dallo schema fisso dei livelli, che ti spinge a riempire gli stessi spazi con le stesse frasi. Da questo blocco cambia così:
+- I livelli 1.4, 1.5 e 1.6 possono avere anche solo 2 battute ciascuno, purché nuove. Non serve che Brace annunci sempre «X è lì davanti» né che Nerea dica «attente ai colpi».
+- La liberazione del boss non deve per forza avere Silvana che commenta e Brace che chiude. Varia chi parla e come finisce.
+- L'eco del Collezionista non è obbligatoria in ogni epoca. Quando c'è, deve parlare di quell'epoca in particolare.
+- Le battute di Aurea condizionate («Il suo posto resta vuoto», «È bello poter restare di nuovo qui», «Grazie per avermi lasciata tornare», «Voglio restare con il cuore aperto…») sono già state usate tutte: scrivine di nuove o salta.
+- Ricordi delle reclute: basta con «Ho imparato che il coraggio non consiste nel non avere paura…» e con le cadute che fanno ridere tutti.
+
+Proseguiamo con la FASE 2: epoche 31-35 e filler 31-35.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 31 Rivoluzione Scientifica: Galileo Galilei / Maria Sibylla Merian (collezionista di insetti: in pieno tema).
+- Filler 31 Clockpunk astronomico: il Barone di Münchhausen / Margaret Cavendish, imperatrice del Mondo Sfavillante.
+- Epoca 32 Giappone Edo: Izumo no Okuni / Tokugawa Ieyasu.
+- Filler 32 Edo e yōkai: Hotaru, sacerdotessa arciera (inventata) / Miyamoto Musashi.
+- Epoca 33 Guerra dei Trent'anni: il Cardinale Richelieu / Cristina di Svezia.
+- Filler 33 Guerra dei Trent'anni: Simplicius Simplicissimus / Mamma Pagnotta, vivandiera (inventata), con il suo Golem.
+- Epoca 34 Luigi XIV: Luigi XIV / Madame de Maintenon.
+- Filler 34 Cappa e spada: D'Artagnan / Milady de Winter.
+- Epoca 35 Illuminismo: Voltaire / Émilie du Châtelet.
+- Filler 35 Viaggi impossibili: Lemuel Gulliver / la Regina di Brobdingnag (non Glumdalclitch, che nel libro è una bambina).
+
+Attenzione speciale:
+1. CONSEGUENZE DELLA SCELTA SUI CUSTODI. Dall'epoca 31 le battute sui Custodi seguono `custodi_liberati`:
+   - sì: i Custodi sono svegli e camminano con la squadra, fragili e spaesati. Il Collezionista ora sa dove trovarli.
+   - no: sono ancora nella teca. Silvana e Nerea cercano il modo di liberarli senza danni, e la boccetta azzurra è la chiave.
+   Dai un nome ad almeno due Custodi (inventati) e una voce propria.
+2. UNA MORTE, IN QUESTO BLOCCO. Enrico ha confermato che possono morire uno o più personaggi inventati. In questo blocco ne deve morire almeno uno, in una scena preparata e con un peso vero. Per esempio:
+   - un Custode che non regge il risveglio (ramo `custodi_liberati` = sì);
+   - qualcuno che si sacrifica per proteggere la teca (ramo no);
+   - una recluta inventata dei filler (Iska, Selvaggia, Tito Callido, Crisanto, Tancredi, Ramiro, Nayeli, Agnese, Hotaru…).
+   Le reclute storiche reali non muoiono mai. Per ogni morte crea un segnalino `morto_<id>` = sì e scrivi nel Registro chi muore, dove e in quale ramo. Dal capitolo dopo, quel personaggio non parla più (o viene ricordato), e la sua carta esce dalla squadra della storia.
+3. EPOCA 31: MARIA SIBYLLA MERIAN colleziona insetti per studiarne la metamorfosi, cioè il cambiamento. Il frammento la spinge a fermarli in una forma sola. È l'opposto perfetto del Collezionista: fallo notare a Lumen.
+4. VERSO L'EPOCA 36 (Lumen smascherato). Comincia a seminare: piccole crepe nella versione di Lumen, che però non va ancora smascherato.
+5. AUREA E LE RECLUTE: condizioni come prima, battute nuove. Dai voce anche alle reclute del blocco 26-30.
+6. BILANCIA simmetrica.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 26-30), che è corretto.
+
+Chiudi con il Registro di continuità aggiornato, con gli id delle nuove reclute, dei Custodi con un nome e dei segnalini di morte.
