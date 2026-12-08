@@ -1,0 +1,8 @@
+c17_mob0_carta
+c17_mob1_carta
+c17_mob2_carta
+c17_mob3_carta
+c17_boss_carta
+c17_recluta_carta
+c17_recluta_suprema
+c17_recluta_v1_carta

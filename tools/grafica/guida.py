@@ -70,7 +70,7 @@ async def main():
         await pg.goto((ROOT / 'build/test.html').as_uri()); await pg.wait_for_timeout(900)
         chs = json.loads(await pg.evaluate('__ev(%s)' % json.dumps(JS)))
         fin = json.loads(await pg.evaluate('__ev(%s)' % json.dumps("JSON.stringify(Object.entries(FINALI).map(([k,f])=>[k,f.t]))"))); await b.close()
-    T = tables(); D = data(); out = []; w = out.append
+    T = tables(); D = data(); out = []; w = out.append; lotti = {}
     own = {}
     for C in chs:
         for k in (C['rec'], C['boss']):
@@ -80,9 +80,10 @@ async def main():
     w('> Generata da `tools/grafica/guida.py` (dati: il gioco, `tools/grafica/guida_dati.txt`, `design/epoche.md`, `design/filler.md`). Non modificare a mano: cambia i dati e rigenera.\n')
     w('## Come si usa\n')
     w('1. **Un capitolo alla volta**, nell\'ordine della guida. Ogni capitolo ha una lista di controllo con tutte le immagini, il nome del file e il prompt.')
-    w('2. **Genera su Perchance** (un\'immagine per generazione). Scegli la proposta migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.')
-    w('3. **Salva ogni immagine con il nome indicato** (es. `c04_bg.png`) e mandale in chat a Claude dicendo il capitolo. Claude le ritaglia, le scontorna, le converte nei formati del gioco e le inserisce, poi pubblica l\'anteprima.')
-    w('4. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
+    w('2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono due lotti pronti in `design/prompt/`: `cNN_quadrate.txt` (forma Square) e `cNN_verticali.txt` (forma Portrait), un prompt per riga, con i nomi dei file nello stesso ordine in `cNN_..._nomi.txt`. Si incollano in un\'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.')
+    w('3. **Scelta:** se per un prompt escono più immagini, si tiene la migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.')
+    w('4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.')
+    w('5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
     w('## Regole fisse (valgono per ogni prompt)\n')
     w('- Personaggi femminili: adulte, glamour, **petto e inguine sempre coperti**. Chibi mai sessualizzate.')
     w('- Figure storiche reali: glamour dignitoso, mai caricaturale. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.')
@@ -113,6 +114,7 @@ async def main():
         w('**Tappe della mappa:** %s.\n' % ' → '.join(C['lv']))
         def item(fn, what, prompt=None):
             items.append(fn)
+            if prompt: lotti.setdefault(pre, []).append((fn, prompt))
             w('- [ ] **%s** · %s' % (fn, what))
             if prompt: w('  ```\n  %s\n  ```' % prompt)
         w('### Scenario')
@@ -159,5 +161,13 @@ async def main():
     w('\nPer i prompt dei finali Claude prepara una descrizione dal testo dell\'epilogo quando si arriva a questo punto.')
     out.insert(7, '**Totale: %d immagini da generare in %d capitoli** (circa %d per capitolo), più quelle ricavate per ritaglio.\n' % (tot, len(chs), round(tot / len(chs))))
     (ROOT / 'design/guida-immagini.md').write_text('\n'.join(out) + '\n')
+    # lotti per l'automazione di Perchance: un file per forma (quadrate / verticali), un prompt per riga,
+    # e l'elenco dei nomi nello stesso ordine
+    d = ROOT / 'design/prompt'; d.mkdir(exist_ok=True)
+    for pre, L in lotti.items():
+        for forma in ('quadrate', 'verticali'):
+            sel = [(f, pr) for f, pr in L if (forma == 'verticali') == bool(re.search(r'carta|suprema', f) or (re.match(r'c\d+_[a-z]', f) and not re.search(r'_(bg|map|mob\d|boss_sprite|recluta_chibi|recluta_v1_chibi|set_\w+)$', f)))]
+            (d / f'{pre}_{forma}.txt').write_text('\n'.join(pr for f, pr in sel) + '\n')
+            (d / f'{pre}_{forma}_nomi.txt').write_text('\n'.join(f for f, pr in sel) + '\n')
     print('scritto design/guida-immagini.md:', tot, 'immagini')
 asyncio.run(main())

@@ -1,0 +1,8 @@
+c32_mob0_carta
+c32_mob1_carta
+c32_mob2_carta
+c32_mob3_carta
+c32_boss_carta
+c32_recluta_carta
+c32_recluta_suprema
+c32_recluta_v1_carta

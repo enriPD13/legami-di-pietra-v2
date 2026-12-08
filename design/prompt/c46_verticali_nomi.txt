@@ -1,0 +1,8 @@
+c46_mob0_carta
+c46_mob1_carta
+c46_mob2_carta
+c46_mob3_carta
+c46_boss_carta
+c46_recluta_carta
+c46_recluta_suprema
+c46_recluta_v1_carta

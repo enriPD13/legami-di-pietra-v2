@@ -1,0 +1,13 @@
+c64_bg
+c64_map
+c64_mob0
+c64_mob1
+c64_mob2
+c64_mob3
+c64_boss_sprite
+c64_recluta_chibi
+c64_recluta_v1_chibi
+c64_set_guerriero
+c64_set_mago
+c64_set_arciere
+c64_set_ladro

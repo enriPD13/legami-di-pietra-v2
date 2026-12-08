@@ -1,0 +1,8 @@
+c47_mob0_carta
+c47_mob1_carta
+c47_mob2_carta
+c47_mob3_carta
+c47_boss_carta
+c47_recluta_carta
+c47_recluta_suprema
+c47_recluta_v1_carta

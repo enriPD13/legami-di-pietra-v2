@@ -1,0 +1,8 @@
+c11_mob0_carta
+c11_mob1_carta
+c11_mob2_carta
+c11_mob3_carta
+c11_boss_carta
+c11_recluta_carta
+c11_recluta_suprema
+c11_recluta_v1_carta

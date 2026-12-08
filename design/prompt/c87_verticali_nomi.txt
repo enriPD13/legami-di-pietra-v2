@@ -1,0 +1,8 @@
+c87_mob0_carta
+c87_mob1_carta
+c87_mob2_carta
+c87_mob3_carta
+c87_boss_carta
+c87_recluta_carta
+c87_recluta_suprema
+c87_recluta_v1_carta

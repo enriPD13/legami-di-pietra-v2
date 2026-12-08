@@ -1,0 +1,13 @@
+c58_bg
+c58_map
+c58_mob0
+c58_mob1
+c58_mob2
+c58_mob3
+c58_boss_sprite
+c58_recluta_chibi
+c58_recluta_v1_chibi
+c58_set_guerriero
+c58_set_mago
+c58_set_arciere
+c58_set_ladro

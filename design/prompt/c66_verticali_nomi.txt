@@ -1,0 +1,8 @@
+c66_mob0_carta
+c66_mob1_carta
+c66_mob2_carta
+c66_mob3_carta
+c66_boss_carta
+c66_recluta_carta
+c66_recluta_suprema
+c66_recluta_v1_carta

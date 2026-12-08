@@ -1,0 +1,8 @@
+c68_mob0_carta
+c68_mob1_carta
+c68_mob2_carta
+c68_mob3_carta
+c68_boss_carta
+c68_recluta_carta
+c68_recluta_suprema
+c68_recluta_v1_carta

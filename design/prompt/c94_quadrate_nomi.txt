@@ -1,0 +1,13 @@
+c94_bg
+c94_map
+c94_mob0
+c94_mob1
+c94_mob2
+c94_mob3
+c94_boss_sprite
+c94_recluta_chibi
+c94_recluta_v1_chibi
+c94_set_guerriero
+c94_set_mago
+c94_set_arciere
+c94_set_ladro

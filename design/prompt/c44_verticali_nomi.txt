@@ -1,0 +1,8 @@
+c44_mob0_carta
+c44_mob1_carta
+c44_mob2_carta
+c44_mob3_carta
+c44_boss_carta
+c44_recluta_carta
+c44_recluta_suprema
+c44_recluta_v1_carta

@@ -1,0 +1,13 @@
+c14_bg
+c14_map
+c14_mob0
+c14_mob1
+c14_mob2
+c14_mob3
+c14_boss_sprite
+c14_recluta_chibi
+c14_recluta_v1_chibi
+c14_set_guerriero
+c14_set_mago
+c14_set_arciere
+c14_set_ladro

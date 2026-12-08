@@ -1,0 +1,13 @@
+c103_bg
+c103_map
+c103_mob0
+c103_mob1
+c103_mob2
+c103_mob3
+c103_boss_sprite
+c103_recluta_chibi
+c103_recluta_v1_chibi
+c103_set_guerriero
+c103_set_mago
+c103_set_arciere
+c103_set_ladro

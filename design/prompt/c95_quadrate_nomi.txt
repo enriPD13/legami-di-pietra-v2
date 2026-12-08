@@ -1,0 +1,13 @@
+c95_bg
+c95_map
+c95_mob0
+c95_mob1
+c95_mob2
+c95_mob3
+c95_boss_sprite
+c95_recluta_chibi
+c95_recluta_v1_chibi
+c95_set_guerriero
+c95_set_mago
+c95_set_arciere
+c95_set_ladro

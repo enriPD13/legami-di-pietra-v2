@@ -1,0 +1,13 @@
+c69_bg
+c69_map
+c69_mob0
+c69_mob1
+c69_mob2
+c69_mob3
+c69_boss_sprite
+c69_recluta_chibi
+c69_recluta_v1_chibi
+c69_set_guerriero
+c69_set_mago
+c69_set_arciere
+c69_set_ladro

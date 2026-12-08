@@ -1,0 +1,5 @@
+c104_mob0_carta
+c104_mob1_carta
+c104_mob2_carta
+c104_mob3_carta
+c104_boss_carta

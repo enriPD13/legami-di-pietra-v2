@@ -1,0 +1,13 @@
+c32_bg
+c32_map
+c32_mob0
+c32_mob1
+c32_mob2
+c32_mob3
+c32_boss_sprite
+c32_recluta_chibi
+c32_recluta_v1_chibi
+c32_set_guerriero
+c32_set_mago
+c32_set_arciere
+c32_set_ladro

@@ -1,0 +1,13 @@
+c41_bg
+c41_map
+c41_mob0
+c41_mob1
+c41_mob2
+c41_mob3
+c41_boss_sprite
+c41_recluta_chibi
+c41_recluta_v1_chibi
+c41_set_guerriero
+c41_set_mago
+c41_set_arciere
+c41_set_ladro

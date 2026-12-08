@@ -1,0 +1,8 @@
+c62_mob0_carta
+c62_mob1_carta
+c62_mob2_carta
+c62_mob3_carta
+c62_boss_carta
+c62_recluta_carta
+c62_recluta_suprema
+c62_recluta_v1_carta

@@ -1,0 +1,8 @@
+c76_mob0_carta
+c76_mob1_carta
+c76_mob2_carta
+c76_mob3_carta
+c76_boss_carta
+c76_recluta_carta
+c76_recluta_suprema
+c76_recluta_v1_carta

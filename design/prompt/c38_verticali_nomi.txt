@@ -1,0 +1,8 @@
+c38_mob0_carta
+c38_mob1_carta
+c38_mob2_carta
+c38_mob3_carta
+c38_boss_carta
+c38_recluta_carta
+c38_recluta_suprema
+c38_recluta_v1_carta

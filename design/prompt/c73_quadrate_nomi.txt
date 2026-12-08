@@ -1,0 +1,13 @@
+c73_bg
+c73_map
+c73_mob0
+c73_mob1
+c73_mob2
+c73_mob3
+c73_boss_sprite
+c73_recluta_chibi
+c73_recluta_v1_chibi
+c73_set_guerriero
+c73_set_mago
+c73_set_arciere
+c73_set_ladro

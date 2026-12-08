@@ -1,0 +1,13 @@
+c93_bg
+c93_map
+c93_mob0
+c93_mob1
+c93_mob2
+c93_mob3
+c93_boss_sprite
+c93_recluta_chibi
+c93_recluta_v1_chibi
+c93_set_guerriero
+c93_set_mago
+c93_set_arciere
+c93_set_ladro

@@ -1,0 +1,13 @@
+c83_bg
+c83_map
+c83_mob0
+c83_mob1
+c83_mob2
+c83_mob3
+c83_boss_sprite
+c83_recluta_chibi
+c83_recluta_v1_chibi
+c83_set_guerriero
+c83_set_mago
+c83_set_arciere
+c83_set_ladro

@@ -1,0 +1,13 @@
+c11_bg
+c11_map
+c11_mob0
+c11_mob1
+c11_mob2
+c11_mob3
+c11_boss_sprite
+c11_recluta_chibi
+c11_recluta_v1_chibi
+c11_set_guerriero
+c11_set_mago
+c11_set_arciere
+c11_set_ladro

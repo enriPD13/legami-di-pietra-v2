@@ -1,0 +1,13 @@
+c86_bg
+c86_map
+c86_mob0
+c86_mob1
+c86_mob2
+c86_mob3
+c86_boss_sprite
+c86_recluta_chibi
+c86_recluta_v1_chibi
+c86_set_guerriero
+c86_set_mago
+c86_set_arciere
+c86_set_ladro

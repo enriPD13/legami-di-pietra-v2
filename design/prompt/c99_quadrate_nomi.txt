@@ -1,0 +1,13 @@
+c99_bg
+c99_map
+c99_mob0
+c99_mob1
+c99_mob2
+c99_mob3
+c99_boss_sprite
+c99_recluta_chibi
+c99_recluta_v1_chibi
+c99_set_guerriero
+c99_set_mago
+c99_set_arciere
+c99_set_ladro

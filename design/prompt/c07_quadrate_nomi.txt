@@ -1,0 +1,13 @@
+c07_bg
+c07_map
+c07_mob0
+c07_mob1
+c07_mob2
+c07_mob3
+c07_boss_sprite
+c07_recluta_chibi
+c07_recluta_v1_chibi
+c07_set_guerriero
+c07_set_mago
+c07_set_arciere
+c07_set_ladro

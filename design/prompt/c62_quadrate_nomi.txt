@@ -1,0 +1,13 @@
+c62_bg
+c62_map
+c62_mob0
+c62_mob1
+c62_mob2
+c62_mob3
+c62_boss_sprite
+c62_recluta_chibi
+c62_recluta_v1_chibi
+c62_set_guerriero
+c62_set_mago
+c62_set_arciere
+c62_set_ladro

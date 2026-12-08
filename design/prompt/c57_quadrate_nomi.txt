@@ -1,0 +1,13 @@
+c57_bg
+c57_map
+c57_mob0
+c57_mob1
+c57_mob2
+c57_mob3
+c57_boss_sprite
+c57_recluta_chibi
+c57_recluta_v1_chibi
+c57_set_guerriero
+c57_set_mago
+c57_set_arciere
+c57_set_ladro

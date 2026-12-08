@@ -1,0 +1,13 @@
+c18_bg
+c18_map
+c18_mob0
+c18_mob1
+c18_mob2
+c18_mob3
+c18_boss_sprite
+c18_recluta_chibi
+c18_recluta_v1_chibi
+c18_set_guerriero
+c18_set_mago
+c18_set_arciere
+c18_set_ladro

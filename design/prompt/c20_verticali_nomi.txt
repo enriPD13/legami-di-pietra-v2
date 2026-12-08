@@ -1,0 +1,8 @@
+c20_mob0_carta
+c20_mob1_carta
+c20_mob2_carta
+c20_mob3_carta
+c20_boss_carta
+c20_recluta_carta
+c20_recluta_suprema
+c20_recluta_v1_carta

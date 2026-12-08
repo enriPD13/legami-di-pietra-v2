@@ -1,0 +1,13 @@
+c44_bg
+c44_map
+c44_mob0
+c44_mob1
+c44_mob2
+c44_mob3
+c44_boss_sprite
+c44_recluta_chibi
+c44_recluta_v1_chibi
+c44_set_guerriero
+c44_set_mago
+c44_set_arciere
+c44_set_ladro

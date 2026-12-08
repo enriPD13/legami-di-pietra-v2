@@ -1,0 +1,9 @@
+c14_mob0_carta
+c14_mob1_carta
+c14_mob2_carta
+c14_mob3_carta
+c14_boss_carta
+c14_recluta_carta
+c14_recluta_suprema
+c14_recluta_v1_carta
+c14_budai

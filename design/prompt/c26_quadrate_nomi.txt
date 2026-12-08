@@ -1,0 +1,13 @@
+c26_bg
+c26_map
+c26_mob0
+c26_mob1
+c26_mob2
+c26_mob3
+c26_boss_sprite
+c26_recluta_chibi
+c26_recluta_v1_chibi
+c26_set_guerriero
+c26_set_mago
+c26_set_arciere
+c26_set_ladro

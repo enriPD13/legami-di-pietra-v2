@@ -1,0 +1,8 @@
+c45_mob0_carta
+c45_mob1_carta
+c45_mob2_carta
+c45_mob3_carta
+c45_boss_carta
+c45_recluta_carta
+c45_recluta_suprema
+c45_recluta_v1_carta

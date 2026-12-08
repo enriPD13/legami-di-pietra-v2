@@ -1,0 +1,13 @@
+c47_bg
+c47_map
+c47_mob0
+c47_mob1
+c47_mob2
+c47_mob3
+c47_boss_sprite
+c47_recluta_chibi
+c47_recluta_v1_chibi
+c47_set_guerriero
+c47_set_mago
+c47_set_arciere
+c47_set_ladro

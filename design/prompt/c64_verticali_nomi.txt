@@ -1,0 +1,10 @@
+c64_mob0_carta
+c64_mob1_carta
+c64_mob2_carta
+c64_mob3_carta
+c64_boss_carta
+c64_recluta_carta
+c64_recluta_suprema
+c64_recluta_v1_carta
+c64_orfeo
+c64_talia

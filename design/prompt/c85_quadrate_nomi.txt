@@ -1,0 +1,13 @@
+c85_bg
+c85_map
+c85_mob0
+c85_mob1
+c85_mob2
+c85_mob3
+c85_boss_sprite
+c85_recluta_chibi
+c85_recluta_v1_chibi
+c85_set_guerriero
+c85_set_mago
+c85_set_arciere
+c85_set_ladro

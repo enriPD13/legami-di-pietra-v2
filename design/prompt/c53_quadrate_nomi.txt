@@ -1,0 +1,13 @@
+c53_bg
+c53_map
+c53_mob0
+c53_mob1
+c53_mob2
+c53_mob3
+c53_boss_sprite
+c53_recluta_chibi
+c53_recluta_v1_chibi
+c53_set_guerriero
+c53_set_mago
+c53_set_arciere
+c53_set_ladro

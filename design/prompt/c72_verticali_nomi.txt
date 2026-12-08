@@ -1,0 +1,8 @@
+c72_mob0_carta
+c72_mob1_carta
+c72_mob2_carta
+c72_mob3_carta
+c72_boss_carta
+c72_recluta_carta
+c72_recluta_suprema
+c72_recluta_v1_carta

@@ -1,0 +1,13 @@
+c30_bg
+c30_map
+c30_mob0
+c30_mob1
+c30_mob2
+c30_mob3
+c30_boss_sprite
+c30_recluta_chibi
+c30_recluta_v1_chibi
+c30_set_guerriero
+c30_set_mago
+c30_set_arciere
+c30_set_ladro

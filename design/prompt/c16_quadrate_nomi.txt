@@ -1,0 +1,13 @@
+c16_bg
+c16_map
+c16_mob0
+c16_mob1
+c16_mob2
+c16_mob3
+c16_boss_sprite
+c16_recluta_chibi
+c16_recluta_v1_chibi
+c16_set_guerriero
+c16_set_mago
+c16_set_arciere
+c16_set_ladro

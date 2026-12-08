@@ -1,0 +1,13 @@
+c25_bg
+c25_map
+c25_mob0
+c25_mob1
+c25_mob2
+c25_mob3
+c25_boss_sprite
+c25_recluta_chibi
+c25_recluta_v1_chibi
+c25_set_guerriero
+c25_set_mago
+c25_set_arciere
+c25_set_ladro

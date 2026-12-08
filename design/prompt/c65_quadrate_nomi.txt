@@ -1,0 +1,13 @@
+c65_bg
+c65_map
+c65_mob0
+c65_mob1
+c65_mob2
+c65_mob3
+c65_boss_sprite
+c65_recluta_chibi
+c65_recluta_v1_chibi
+c65_set_guerriero
+c65_set_mago
+c65_set_arciere
+c65_set_ladro
