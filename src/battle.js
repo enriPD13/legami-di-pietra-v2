@@ -62,13 +62,13 @@ function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];con
 function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
  const p=START[Math.random()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes);
  grid=[...Array(COLS)].map(()=>[]);CELLS.forEach(([c,r],k)=>{grid[c][r]={...fromCode(codes[k]),y:cy(c,r)-420-r*24}});
- TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:HIMG[id],lunge:0,hit:0,fc:0,say:null}});
+ TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:HIMG[id],lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
  {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}guard=0;
  TEAM.forEach(u=>{const g=gearStats(u.h);u.crit=g.crit;u.cx=1.5;u.ab=g.ab.filter(a=>a.t==='a').map(a=>({...a,c:a.cd}));u.pf={};g.ab.filter(a=>a.t==='p').forEach(a=>u.pf[a.fx]=(u.pf[a.fx]||0)+(a.v||1));if(u.pf.deadly)u.cx=u.pf.deadly;u.cd=Math.max(0,u.cd-g.rapid)});
  GT={...teamGear(S.team),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
  const mx=TEAM.reduce((a,u)=>a+u.hp,0);team={hp:mx,max:mx};wave=0;moves=0;BS={combo:0,chain:0,skill:0,weak:0,hp:100};supReset();combo=-1;chain=[];parts=[];texts=[];fx=[];loadWave();
  $('over').classList.remove('on');busy=false;if(stage.gim&&stage.gim.start)applyGim(...stage.gim.start);ensureMove();float(240,200,'Ondata 1 / '+stage.waves.length,'#fff',1);if(!running){running=true;lastTs=0;fAcc=0;requestAnimationFrame(loop)}
- const quip=()=>{const u=TEAM[Math.random()*4|0];if(u.h.q)say(u,u.h.q[Math.random()*u.h.q.length|0])};const st=STORY[stage.id];if(st&&st.pre&&!S.seen[stage.id+'p']){busy=true;playDialog(st.pre).then(()=>{S.seen[stage.id+'p']=1;save();busy=false;quip()})}else setTimeout(quip,600)}
+ const quip=()=>{const u=TEAM[Math.random()*TEAM.length|0];if(u&&u.h.q)say(u,u.h.q[Math.random()*u.h.q.length|0])};const st=STORY[stage.id];if(st&&st.pre&&!S.seen[stage.id+'p']){busy=true;playDialog(st.pre).then(()=>{S.seen[stage.id+'p']=1;save();busy=false;quip()})}else setTimeout(quip,600)}
 const DIRS={even:{N:[0,-1],S:[0,1],NE:[1,-1],SE:[1,0],NW:[-1,-1],SW:[-1,0]},odd:{N:[0,-1],S:[0,1],NE:[1,0],SE:[1,1],NW:[-1,0],SW:[-1,1]}};
 const inB=(c,r)=>c>=0&&c<COLS&&r>=0&&r<rowsOf(c);
 const step=(c,r,d)=>{const o=DIRS[c%2?'odd':'even'][d];return[c+o[0],r+o[1]]};

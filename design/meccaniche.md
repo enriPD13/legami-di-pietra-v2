@@ -74,6 +74,7 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - [ ] Revisione completa del codice rispetto all'ambito 1 di `linee-guida.md`.
 
 ## Registro
+- 2026-12-08 (v2): se Aurea viene cacciata (`aurea_cacciata`), nella storia non parla e non combatte più (la squadra scende a 3) finché `aurea_rientrata` non la riporta, epoca 20. Le battute casuali in battaglia ora reggono anche squadre da meno di 4.
 - 2026-12-08 (v2): `src/epoche.js` monta il filone principale (epoche 7 livelli, filler 5) al posto dei mondi della v1, che sono tolti dalla storia (riservati alla sezione Bonus). Le funzioni che davano per scontati 7 livelli usano ora `lastOf(c)`. Le reclute delle epoche entrano come compagni di viaggio (`S.sto.rec`) e sbloccano le battute «se presente»; diventeranno carte giocabili quando ci saranno le illustrazioni.
 - 2026-12-08: corretto «Azzera progressi». Il salvataggio nuovo non aveva l'elenco dei dialoghi visti, quindi il primo livello non partiva. Ora l'azzeramento ricarica la pagina.
 - 2026-12-08: sistema della storia ramificata (`src/scelte.js`): stato `S.sto` (segnalini, affinità, bilancia, dilemmi fatti), battute con condizione, schermata dei dilemmi con penalità automatica di affinità, menu Trama nella barra laterale, Ricordi nella scheda delle eroine, ostacoli del tutorial nei livelli 2-1, 2-2, 2-3, 3-4, 3-6, 3-7.
