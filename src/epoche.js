@@ -74,7 +74,17 @@ const EP_LOOK={
  e29:{bg:'egitto',map:'map_egitto',tint:['#6a8a3a',.30],mob:['egitto_0','roma_1','egitto_2','roma_3'],bs:'roma_b',wk:'earth'},
  f29:{bg:null,map:'bg_map',tint:['#2aff6a',.26],mob:['goblin','mudN','orc','orcS'],bs:'treant',wk:'fire'},
  e30:{bg:'roma',map:'map_roma',tint:['#5a4a3a',.36],mob:['roma_1','roma_3','roma_0','roma_2'],bs:'roma_b',wk:'water'},
- f30:{bg:'grecia',map:'map_grecia',tint:['#1a1a2a',.55],mob:['grecia_2','roma_3','grecia_0','roma_1'],bs:'grecia_b',wk:'light'}};
+ f30:{bg:'grecia',map:'map_grecia',tint:['#1a1a2a',.55],mob:['grecia_2','roma_3','grecia_0','roma_1'],bs:'grecia_b',wk:'light'},
+ e31:{bg:'grecia',map:'map_grecia',tint:['#ffe8a0',.24],mob:['grecia_0','grecia_2','grecia_1','grecia_3'],bs:'grecia_b',wk:'earth'},
+ f31:{bg:'anime',map:'map_anime',tint:['#c88a2a',.30],mob:['anime_1','anime_3','anime_0','anime_2'],bs:'anime_b',wk:'water'},
+ e32:{bg:'sengoku',map:'map_sengoku',tint:['#ff8ad0',.18],mob:['sengoku_0','sengoku_1','sengoku_3','sengoku_2'],bs:'sengoku_b',wk:'fire'},
+ f32:{bg:'sengoku',map:'map_sengoku',tint:['#2a2a6a',.45],mob:['sengoku_2','sengoku_0','sengoku_1','sengoku_3'],bs:'sengoku_b',wk:'light'},
+ e33:{bg:'roma',map:'map_roma',tint:['#6a5a4a',.40],mob:['roma_3','roma_1','roma_0','roma_2'],bs:'roma_b',wk:'water'},
+ f33:{bg:null,map:'bg_map',tint:['#7a5a3a',.36],mob:['orc','orcS','goblin','orcR'],bs:'orc2',wk:'earth'},
+ e34:{bg:'roma',map:'map_roma',tint:['#ffd24a',.32],mob:['roma_2','roma_0','roma_3','roma_1'],bs:'roma_b',wk:'light'},
+ f34:{bg:'roma',map:'map_roma',tint:['#3a3a6a',.36],mob:['roma_1','grecia_3','roma_2','grecia_0'],bs:'roma_b',wk:'fire'},
+ e35:{bg:'grecia',map:'map_grecia',tint:['#a0c8ff',.26],mob:['grecia_3','grecia_1','grecia_2','grecia_0'],bs:'grecia_b',wk:'water'},
+ f35:{bg:null,map:'bg_map',tint:['#8aff8a',.22],mob:['treantC','orc','mudN','goblin'],bs:'treant',wk:'earth'}};
 const EP_PATH={7:[[50,88],[26,74],[62,64],[30,50],[66,38],[34,24],[54,10]],5:[[50,86],[26,66],[66,50],[32,32],[56,12]]};
 const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunto Pietraccia',catalhoyuk:'Donna di Çatalhöyük',otzi:'Ötzi',selvaggia:'Selvaggia',ruk:'Ruk',
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',ulisse:'Ulisse',
@@ -94,7 +104,11 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  sorghaghtani:'Sorghaghtani Beki',gengiskhan:'Gengis Khan',sohayato:'Sō Hayato',khutulun:'Khutulun',caterina:'Caterina da Siena',boccaccio:'Giovanni Boccaccio',albane:'Albane de Roche',anselmo:'Sire Anselmo',
  leonardo:'Leonardo da Vinci',isabellaeste:"Isabella d'Este",tancredi:'Tancredi Vallombrosa',caterinasforza:'Caterina Sforza',mara:'Mara Branković',maometto:'Maometto II',
  giustiniani:'Giovanni Giustiniani Longo',anna:'Anna Notaras',colombo:'Cristoforo Colombo',isabellacastiglia:'Isabella di Castiglia',ramiro:'Ramiro Lestofante',itzel:'Itzel',
- malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust'};
+ malinche:'La Malinche',cortes:'Hernán Cortés',nayeli:'Nayeli',kan:'Kan',katharina:'Katharina von Bora',lutero:'Martin Lutero',agnese:'Agnese',faust:'Dottor Faust',
+ galileo:'Galileo Galilei',merian:'Maria Sibylla Merian',munchhausen:'Barone di Münchhausen',margaret:'Margaret Cavendish',okuni:'Izumo no Okuni',ieyasu:'Tokugawa Ieyasu',
+ hotaru:'Hotaru',musashi:'Miyamoto Musashi',richelieu:'Cardinale Richelieu',cristina:'Cristina di Svezia',simplicius:'Simplicius Simplicissimus',mammapagnotta:'Mamma Pagnotta',
+ luigixiv:'Luigi XIV',maintenon:'Madame de Maintenon',dartagnan:"D'Artagnan",milady:'Milady de Winter',voltaire:'Voltaire',emilie:'Émilie du Châtelet',
+ gulliver:'Lemuel Gulliver',reginabrobdingnag:'Regina di Brobdingnag',orfeo:'Orfeo, Custode della Valle',talia:'Talia, Custode della Valle'};
 const EP_COL=['#c0392b','#2a7ab8','#d4a017','#2e8b57','#8e44ad','#d35400'];
 Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(c=>c.boss===k);
  if(SPK[k]){SPK[k].n=n;return}SPK[k]={n,ph:n.replace(/^(Uomo di |Donna di |Vedova )/,'').charAt(0),col:EP_COL[i%EP_COL.length],side:right?'r':'l'}});
@@ -102,7 +116,7 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 {const pt=portrait;portrait=k=>{const s=SPK[k];if(s&&s.ph)return`<div class="pt ph" style="--pc:${s.col}"><span>${esc(s.ph)}</span></div>`;return pt(k)}}
 
 /* i capitoli */
-const recruited=id=>!!(stoS().rec||{})[id];
+const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
  CHAPTERS[c]={n:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num+' · '+E.n,lab:(E.kind==='epoca'?'Epoca ':'Filler ')+E.num,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
@@ -125,7 +139,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
 /* condizione «recluta in viaggio con la squadra» nelle battute */
 {const old=stoIf;stoIf=c=>c&&c.r?recruited(c.r):old(c)}
 /* reclutamento narrativo: finito un capitolo, la sua recluta viaggia con la squadra (carta giocabile quando arriverà l'illustrazione) */
-{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.rec&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
+{const fi=finish;finish=function(win,retired){const st=stage;if(win&&st&&typeof st.ch==='number'&&st.ch>=4&&st.id===lastOf(st.ch)){const E=EPOCHE[st.ch-4];const s=stoS();s.rec=s.rec||{};if(E&&E.dies)E.dies.forEach(k=>{if(!s.f['morto_'+k]){s.f['morto_'+k]=st.ch;save()}});if(E&&E.rec&&E.rec.id&&!s.rec[E.rec.id]){s.rec[E.rec.id]=1;save();setTimeout(()=>toast(EP_SPK[E.rec.id]+' viaggia con la squadra'),400)}}return fi(win,retired)}}
 
 /* le funzioni che supponevano 7 livelli per capitolo ora usano l'ultimo livello vero */
 chDone=n=>doneCh(n);
@@ -148,3 +162,9 @@ const aureaOut=()=>{const f=stoS().f;return !!f.aurea_cacciata&&!f.aurea_rientra
 /* spariscono solo le battute di Aurea senza condizione; quelle condizionate (ritorno all'epoca 20) restano */
 {const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!(l[0]==='aurea'&&!l[2]&&aureaOut())))}
 function teamFilter(T){if(stage&&typeof stage.ch==='number'&&!stage.world&&aureaOut()&&T.length>1){const r=T.filter(u=>u.id!=='aurea');if(r.length<T.length)setTimeout(()=>toast('Aurea non è più in squadra'),900);return r}return T}
+
+/* morti (dal blocco 31-35): il segnalino morto_<id> vale il numero del capitolo in cui muore; dai capitoli successivi
+   le sue battute spariscono e la sua carta esce dalla squadra della storia (resta giocabile fuori dalla storia) */
+const deadNow=k=>{const v=stoS().f['morto_'+k];return v&&stage&&typeof stage.ch==='number'&&stage.ch>v};
+{const pd=playDialog;playDialog=lines=>pd((lines||[]).filter(l=>!deadNow(l[0])))}
+{const tf=teamFilter;teamFilter=T=>{T=tf(T);if(stage&&typeof stage.ch==='number'&&!stage.world&&T.length>1){const r=T.filter(u=>!deadNow(u.id));if(r.length)T=r}return T}}
