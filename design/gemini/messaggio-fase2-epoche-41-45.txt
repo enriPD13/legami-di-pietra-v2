@@ -1,0 +1,44 @@
+Le epoche 36-40 e i filler 36-40 sono approvati e già nel gioco. La confessione di Lumen e il crollo di Nerea tra le braccia di Brace sono le scene più forti finora. Bravissimo.
+
+Ho tolto 73 battute ripetute su 327. Le formule che tornano più spesso, da non usare più:
+- «Nessuna sbarra/catena/chiavistello ferma chi avanza con passo deciso» (Nayeli, in ogni livello 1.4);
+- «Prepariamoci a spezzare quel vincolo» (Okuni);
+- «Hai lasciato che la misura tornasse a guidare il passo»;
+- «Anche noi eravamo fermi in un tempo che non ci apparteneva» (Talia);
+- «Anche il maestro voleva che nulla cambiasse senza il suo consenso…» (Gnocco, 5 volte uguale);
+- «Bene: non restiamo fermi a guardare X» / «Proseguiamo con attenzione»;
+- «Il coraggio non consiste nel non avere paura…» nei ricordi.
+Anche le echi del Collezionista erano quasi uguali tra loro («Ciò che è fissato in un … immutabile non conosce il tumulto del cambiamento»): ne ho riscritte tre. Fai dire al Collezionista una cosa legata a quell'epoca precisa (per esempio, alla Costituzione americana: «scritta una volta e mai più toccata: che bella teca»).
+
+Proseguiamo con la FASE 2: epoche 41-45 e filler 41-45.
+
+Personaggi (recluta / boss), da rispettare esattamente:
+- Epoca 41 Guerra di Secessione: Harriet Tubman / il Generale Cornelius Ferrocatene (alter ego inventato, caricatura dei comandanti confederati).
+- Filler 41 Weird West: Cole Harlan, pistolero (inventato) / Rosamunda Delacroix, ereditiera del Sud (inventata).
+- Epoca 42 Seconda Rivoluzione Industriale: Marie Curie / Thomas Edison.
+- Filler 42 Viaggi straordinari: il Capitano Nemo / Mina Harker, posseduta da Dracula (il frammento è la possessione).
+- Epoca 43 Prima Guerra Mondiale: Woodrow Wilson / il Kaiser Baffobronzo (alter ego: elmo chiodato, baffi all'insù). Edith Cavell compare solo nel menu Trama.
+- Filler 43 Dieselpunk delle trincee: Ida Croce, infermiera in armatura dieselpunk (inventata) / Hans Lindner, soldato diventato macchina (inventato).
+- Epoca 44 Rivoluzione Russa: Aleksandra Kollontaj / Vladimir Lenin.
+- Filler 44 Red Fantasy: Vera Snežnaja, medico sul treno blindato (inventata) / Rasputin.
+- Epoca 45 Depressione e Totalitarismi: Hannah Arendt / il Grande Oratore (dittatore inventato: balcone, megafono, divise).
+- Filler 45 Pulp anni '30: il Prof. Jack Calloway, archeologo avventuriero (inventato, nessun riferimento a film esistenti) / Rita Malloy, aviatrice contrabbandiera che colleziona reliquie (inventata).
+
+Temi delicati:
+- Epoca 41: la schiavitù va raccontata con sobrietà e senza scene di violenza. Harriet Tubman ha piena dignità; il generale è ridicolo ma non simpatico.
+- Epoca 43: niente descrizioni crude delle trincee.
+- Epoca 44: Lenin, come gli altri boss reali, è mosso da un frammento personale. Nessun giudizio politico di parte.
+- Epoca 45: il Grande Oratore è inventato. Niente simboli reali, nessun dittatore riconoscibile, nessun gruppo perseguitato nominato in modo esplicito. Hannah Arendt lo affronta con il pensiero lucido.
+
+Archi principali di questo blocco:
+1. NEREA E LA BOCCETTA: LA SCELTA. È il terzo grande dilemma, all'epoca 44 o 45, su un livello intermedio come per Lumen. Due rami:
+   - Se `custodi_liberati` = no, la boccetta è l'unica chiave della teca. Dilemma: usarla per liberare i Custodi, anche se potrebbe costare la vita a Nerea (`boccetta_usata` = sì), oppure distruggerla per salvare Nerea, lasciando i Custodi nella teca (`boccetta_usata` = no). Se scelgono di usarla, decidi tu se Nerea sopravvive a fatica o muore: se muore, `morto_nerea` = sì, ed è una morte enorme da preparare bene.
+   - Se `custodi_liberati` = sì, uno dei due Custodi (Orfeo o Talia) muore di vecchiaia (`morto_orfeo` o `morto_talia`) e il suo ultimo gesto aiuta a liberare Nerea dalla boccetta.
+   Il segnalino `nerea_libera` = sì indica che Nerea non dipende più dai frammenti. Bilancia ±2 (scelta doppia).
+2. GNOCCO: il padre o la verità. Gnocco scopre fin dove si è spinto il Collezionista e deve scegliere. La squadra può tendergli la mano (`gnocco_salvato` = sì) o respingerlo (`gnocco_salvato` = no). Mettilo all'epoca 43 o 45. Se `gnocco_salvato` = no, Gnocco torna dal Collezionista e potrà morire più avanti.
+3. LUMEN: se perdonato, cammina a testa bassa e prepara la strada verso Vespero. Se non perdonato, nessuna battuta.
+4. AUREA, RECLUTE E BILANCIA come prima. Dai voce anche alle reclute del blocco 36-40.
+
+Registro di continuità: usa il tuo ultimo registro (epoche 36-40), che è corretto.
+
+Chiudi con il Registro di continuità aggiornato, con tutti i nuovi segnalini e le eventuali morti.
