@@ -313,7 +313,7 @@ const joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(
 
 
 /* salvataggio */
-const KEY='valle-lucciole-v1';
+const KEY='legami-di-pietra-v2'; /* chiave propria della v2: su GitHub Pages v1 e v2 condividono il dominio, così i salvataggi restano separati */
 let S;
 /* vecchi salvataggi: il boss era la tappa 6, ora è la 7 */
 /* zaini dei vecchi salvataggi: ogni oggetto diventa il pezzo dei nuovi set più simile (stesso slot e classe, valore più vicino) */

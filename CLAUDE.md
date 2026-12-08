@@ -35,4 +35,4 @@ Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con font
 ## Come è montato il gioco
 `tools/build.py` unisce in `docs/index.html`: `head.html` (con `style.css` al posto di `/*@STYLE*/`) + `game.js` (con `story.js` al posto di `/*@STORY*/`) + gli altri file JS in ordine fisso.
 `--test` produce `build/test.html` con agganci per i test (`__ev`, `__show`, `__start`, `__finish`, `__NOENERGY`, `__NODRAGON`).
-Il salvataggio è in `localStorage` alla chiave `valle-lucciole-v1`; ogni modifica alla struttura dei dati richiede una migrazione (vedi `migItems`, `mig7`, `S.it3` in gear.js).
+Il salvataggio è in `localStorage` alla chiave `legami-di-pietra-v2` (la v1 usa `valle-lucciole-v1`); ogni modifica alla struttura dei dati richiede una migrazione (vedi `migItems`, `mig7`, `S.it3` in gear.js).
