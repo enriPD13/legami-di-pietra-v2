@@ -226,7 +226,7 @@ function finaleKey(){const s=stoS(),f=s.f,H=['brace','nerea','aurea','silvana'],
  if(ha<=-4&&wounds>=2)return'frantumi';if(dead>=2&&ao&&ba<=0)return'nuovacoll';if(s.bil<=-3)return'teca';
  if(s.bil>=3&&f.lumen_perdonato&&f.gnocco_salvato&&ha>=2)return'nuovopatto';return'liberazione'}
 {const id=lastOf(EP_FIN),st=STORY[id],base=st.post||[];Object.defineProperty(st,'post',{configurable:true,get(){const k=stoS().finale;return k&&FINALI[k]?base.concat(FINALI[k].lines):base}})}
-function finaleHTML(k){const F=FINALI[k];return`<p><b>Racconta ${esc(SPK[F.pov]?SPK[F.pov].n:F.pov)}.</b> ${esc(F.epi)}</p><ul class="fdest">${F.dest.map(([n,t])=>`<li><b>${esc(n)}:</b> ${esc(t)}</li>`).join('')}</ul>`}
+function finaleHTML(k){const F=FINALI[k],ep=Array.isArray(F.epi)?F.epi:[[[F.epi]]];return`<p class="fpov">Racconta ${esc(SPK[F.pov]?SPK[F.pov].n:F.pov)}</p>${ep.map(par=>`<p>${par.filter(x=>stoIf(x[1])).map(x=>esc(x[0])).join(' ')}</p>`).join('')}<ul class="fdest">${F.dest.map(([n,t])=>`<li><b>${esc(n)}:</b> ${esc(t)}</li>`).join('')}</ul>`}
 function showFinale(){const k=stoS().finale;if(!k)return;const box=document.createElement('div');box.className='choice on';box.setAttribute('role','dialog');box.setAttribute('aria-label','Finale');
  box.innerHTML=`<div class="chbox fin"><small>Finale</small><h2>${esc(FINALI[k].t)}</h2>${finaleHTML(k)}<button type="button" class="btn">Chiudi</button><em>Lo ritrovi nel menu Trama.</em></div>`;
  document.body.appendChild(box);box.querySelector('button').onclick=()=>box.remove()}
