@@ -2,7 +2,7 @@
 
 - Repository: `enriPD13/legami-di-pietra-v2` (la v1, `enriPD13/legami-di-pietra`, è congelata).
 - Anteprima su Claude: artifact «Legami di Pietra v2», slug `aff37a89-3ff4-424a-9797-d24ef2903854` (447 file: per aggiungere immagini toglierne di obsolete, limite 512).
-- Gioco online: https://enripd13.github.io/legami-di-pietra-v2/ (dopo aver attivato Pages su main /docs).
+- Gioco online: https://enripd13.github.io/legami-di-pietra-v2/ (Pages attivo su main /docs).
 
 Il gioco è diviso in tre aree, ognuna con un proprio documento che fa da "bibbia" (stato attuale, regole, cose da fare):
 
