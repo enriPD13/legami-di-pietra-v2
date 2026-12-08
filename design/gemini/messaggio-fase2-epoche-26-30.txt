@@ -5,7 +5,7 @@ Un problema da correggere da qui in avanti: ho dovuto togliere 102 battute su 41
 - «Restiamo attente ai colpi improvvisi» compariva 10 volte;
 - «Eccolo. Il frammento brilla con forza» / «Facciamolo tornare in sé!» / «Occhio ai suoi colpi.» chiudevano sempre il livello 1.6;
 - «Ottimo! Si va avanti verso la prossima tappa!» chiudeva ogni liberazione.
-Il gioco ora scarta in automatico ogni battuta già usata, quindi le copie fanno solo sparire dialogo. Regola: ogni battuta deve essere nuova in TUTTO il gioco, non solo nel blocco. Vale anche per:
+Quando inserisco i capitoli nel gioco scarto in automatico ogni battuta già usata, quindi le copie fanno solo sparire dialogo. Regola: ogni battuta deve essere nuova in TUTTO il gioco, non solo nel blocco. Vale anche per:
 - le battute condizionate di Aurea: niente più «Tieni il passo, Aurea», «Anche qui manca Aurea», «Il suo posto resta vuoto», «Grazie per avermi lasciata tornare»;
 - i livelli 1.4-1.6, che devono avere un contenuto proprio;
 - l'eco del Collezionista, che deve dire ogni volta una cosa diversa e legata all'epoca.
