@@ -58,6 +58,11 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
   - sopra gli sfondi illustrati il testo va su una velatura scura.
 - Rispettare `prefers-reduced-motion` per animazioni lunghe o lampeggianti, con al massimo 3 lampi al secondo.
 
+## Liste di lavoro
+- `design/grafiche-capitoli.md`: tutte le immagini dei capitoli 4-104 (mappe, sfondi, nemici, boss, personaggi nuovi), generata con `tools/grafica/lista_grafiche.py`.
+- `design/set-armature.md`: i 404 set di armature dei capitoli e i 22 dei mondi 1-11, generata con `tools/gear/lista_set.py`.
+
+
 ## Backlog
 - [ ] **Vespero e i finali:** sfondo di Vespero (cenere chiara, Pietre crepate, teche), ritratto di Teodoro senza volto, e un'illustrazione per ciascuno dei 5 finali.
 - [ ] **Epoche 46-50 e filler 46-50:** reclute Nancy Wake, Margot Laine, Kennedy, Rex Valentine, Gandhi, Nia, Gorbačëv, Ilse Frost, Malika Pennadoro, Zero; boss Churchill, Tom Valiant (nessuna somiglianza con Capitan America), Čajka, Amara Sol, Indira Gandhi, Ravi Anand, Rautenmutti, Lukas Brandt, Sir Tim Ragnatela, Hex. Sfondo dell'Archivio e della soglia di Vespero.
@@ -86,3 +91,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-08: CSS spostato da `head.html` a `src/style.css`, senza modifiche (build identica).
 - 2026-12-03: barra in basso più bassa e trasparente; battaglia con griglia in fondo e scena più alta.
 - 2026-12-08 (v2): annotati i lavori per i set di armature (lista in `design/set-armature.md`), la mappa della Tana del Tasso e le schede dei mondi bonus. Pallino del colore di classe nella scheda dell'oggetto (`CLSC` in game.js).
+- 2026-12-08 (v2): lista completa delle grafiche dei capitoli 4-104 in `design/grafiche-capitoli.md` (101 mappe, 101 sfondi, 404 nemici comuni, 101 sprite di boss, 202 personaggi nuovi da ritrarre, 5 illustrazioni dei finali), generata dai dati del gioco.
