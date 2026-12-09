@@ -68,14 +68,14 @@ function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=nul
 const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'];
 function bolts(n=5){let out='';for(let b=0;b<n;b++){const sx=Math.random()<.5?-10:110,sy=10+Math.random()*80;let x=sx,y=sy,pts=`${x},${y}`;for(let k=0;k<7;k++){x+=(50-sx)/7+(Math.random()-.5)*14;y+=(Math.random()-.5)*16;pts+=` ${x.toFixed(1)},${y.toFixed(1)}`}
  out+=`<polyline points="${pts}" style="--d:${(b*.13).toFixed(2)}s"/>`}return`<svg class="evbolt" viewBox="0 0 100 100" preserveAspectRatio="none">${out}</svg>`}
-function evoAnim(html,title,sub,o={}){return new Promise(res=>{const el=document.createElement('div');el.className='snp';const g=Math.min(6,o.grade||0),col=GRADEC[g];
+function evoAnim(html,title,sub,o={}){return new Promise(res=>{const el=document.createElement('div');el.className='snp';const g=Math.min(6,o.grade||0),col=o.col||GRADEC[g];
  const big=String(title).replace(/!$/,'').toUpperCase();
  el.style.setProperty('--gc',col);
  el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:26},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
   <div class="snlab">${esc(big)}!</div>
-  <div class="snstage"><div class="sncard">${o.from?`<div class="snold">${o.from}</div>`:''}<div class="snnew">${html}</div><div class="snwhite"></div></div>${bolts(6)}</div>
+  <div class="snstage"><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div>${bolts(6)}</div>
   <div class="snban"><span>${esc(big)}!</span></div>
-  <div class="snfoot"><div class="snhex"></div><div class="snbadge"><small>${o.item?'Stelle aumentate':o.from?'Grado aumentato':'Ottenuto'}</small><b>${esc(big)}!</b></div><p class="snsub">${esc(sub)}${o.n?` · ${o.n} copie fuse`:''}</p><button type="button" class="snok">Ottimo!</button></div>`;
+  <div class="snfoot"><div class="snhex"></div><div class="snbadge"><small>${o.pair?'Rarità aumentata':o.item?'Stelle aumentate':o.from?'Grado aumentato':'Ottenuto'}</small><b>${esc(big)}!</b></div><p class="snsub">${esc(sub)}${o.n?` · ${o.n} copie fuse`:''}</p><button type="button" class="snok">Ottimo!</button></div>`;
  document.body.appendChild(el);
  const at=(ms,c)=>setTimeout(()=>el.classList.add(c),ms);
  requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1750,'a4');at(2300,'a5');

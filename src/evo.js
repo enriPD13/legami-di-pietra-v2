@@ -52,9 +52,11 @@ function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
  <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=2?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>2 → ${RK[r+1].k}<small>${a[r]>=2&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
  <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
  <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva. In campo va sempre la più rara.</p></div>`}
-async function fuseGo(h,line,r,after){const fr=cardHTML(h,line);let n=0;
- if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);n++;go=1;break}}}else if(doFuse(h,line,+r))n=1;
- if(!n)return;const t=rkOf(h,line);closeModal();await evoAnim(cardHTML(h,line),RK[t].n+'!',h.name+' · '+RK[t].k+' · tetto livello '+RCAP[t],{from:fr,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
+async function fuseGo(h,line,r,after){const done=[];
+ if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);done.push(k);go=1;break}}}else if(doFuse(h,line,+r))done.push(+r);
+ if(!done.length)return;const a=Math.min(...done),t=Math.max(...done)+1;closeModal();
+ /* si mostrano le carte che si fondono (rarità di partenza) e la carta che ne esce (rarità successiva) */
+ await evoAnim(cardHTML(h,line,t),RK[t].n+'!',`${h.name}: 2 × ${RK[a].k} → ${RK[t].k}${done.length>1?' · '+done.length+' fusioni':''} · tetto livello ${RCAP[t]}`,{from:cardHTML(h,line,a),pair:1,col:RK[t].c,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
 function bindFuse(root,h,after){root.querySelectorAll('[data-fuse]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuse[0],b.dataset.fuse.slice(1),after));root.querySelectorAll('[data-fuseall]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuseall,'all',after))}
 function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];v=v==='v'?'v':(v||(hver(h)==='v'?'v':'h'));
  const hasV=typeof v1Ok==='function'&&v1Ok(h)&&rkCounts(h,'v').some(n=>n>0),cur=hver(h)==='v'?'v':'h';
@@ -96,4 +98,4 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ◈ ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));
  $('czoom').onclick=()=>{if(!ITEM_ART.has(id))return;const f=$('fs');f.innerHTML=`<img src="img/item_${id}.jpg" alt="${esc(it.n)}">`;f.classList.add('on')};
- if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),it.n+' · '+RK[ns].n,'Statistiche ×'+ISTAR[ns]+(w?' · equipaggiato su '+w.name:''),{from:fr,n:2,item:1,grade:Math.min(6,ns),cl:CLP_I[Math.min(CLP_I.length-1,ns)]});openItemCard(cid)}}
+ if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),it.n+' · '+RK[ns].n,'Statistiche ×'+ISTAR[ns]+(w?' · equipaggiato su '+w.name:''),{from:fr,pair:1,col:RK[ns].c,n:2,item:1,grade:Math.min(6,ns),cl:CLP_I[Math.min(CLP_I.length-1,ns)]});openItemCard(cid)}}

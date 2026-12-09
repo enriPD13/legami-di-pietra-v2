@@ -946,3 +946,7 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .itl.nk .itl-who~.ccount{top:16px}
 .itl.nk{background:linear-gradient(160deg,#2a1f45,#140c24)}
 .fub.ready:not(:disabled){border-color:#ffd21a;box-shadow:0 0 6px #ffd21a;animation:pulse 1.4s ease-in-out infinite}
+/* fusione: le due carte della stessa rarità si avvicinano e diventano la carta della rarità successiva */
+.snold.snl{translate:-58% 0;rotate:-7deg;transition:translate .8s ease-in,rotate .8s ease-in}
+.snold.snr{translate:58% 0;rotate:7deg;transition:translate .8s ease-in,rotate .8s ease-in}
+.snp.a2 .snold.snl,.snp.a2 .snold.snr{translate:0 0;rotate:0deg}
