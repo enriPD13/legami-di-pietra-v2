@@ -918,10 +918,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.63 · aggiornato il 09/12/2026 08:50</div>
+<div id="verTag">v2.64 · aggiornato il 09/12/2026 09:07</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209085011';if(location.protocol==='file:')return;
+(function(){var B='20261209090715';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2562,7 +2562,7 @@ function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
 /* reclute con la grafica vera: chibi di battaglia spr_rc_<id>.webp, carta hero_<id>Card.jpg, ritratto pt_<id>.jpg
    (pronte anche sup_<id>.jpg e v1_<id>Card.jpg / spr_rc_<id>_v1.webp per Suprema e Variante 1, da collegare) */
-const RC_ART={cromagn:{chibi:1,card:1}};
+const RC_ART={cromagn:{chibi:1,card:1},iska:{chibi:1,card:1}};
 const RECLUTE=[];
 RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===rid);if(j<0)return;const c=4+j,E=EPOCHE[j],id=HERO[rid]?rid+'2':rid;
  const r=c<=33?2:c<=69?3:4,name=EP_SPK[rid]||rid;
@@ -4008,7 +4008,7 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 {const pt=portrait;portrait=k=>{const s=SPK[k];if(s&&s.ph)return`<div class="pt ph" style="--pc:${s.col}"><span>${esc(s.ph)}</span></div>`;return pt(k)}}
 
 /* grafica vera dei capitoli (design/guida-immagini.md): sfondo bg_cNN, mappa map_cNN, nemici spr_cNN_0-3, boss spr_cNN_b */
-const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne']};
+const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne'],5:['Raptor da guardia',"Catapulta d'osso",'Triceratopo da soma','Fuochista della tribù']};
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,ill:k,col:'#ffd27a',elite:i>=2?1:0};return k})});
  [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});

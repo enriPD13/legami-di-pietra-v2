@@ -10,4 +10,4 @@
 
 6. c95 mob3, propeller drone, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: weird WWII, occult experiments, super soldiers, mecha
 
-7. c95 boss sprite, Tom Valiant, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c95 boss sprite, Tom Valiant, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

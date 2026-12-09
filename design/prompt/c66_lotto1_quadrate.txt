@@ -10,4 +10,4 @@
 
 6. c66 mob3, kabuki actor warrior, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Edo Japan, kabuki theatre, Tokugawa castles, samurai
 
-7. c66 boss sprite, Tokugawa Ieyasu, boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c66 boss sprite, Tokugawa Ieyasu, boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

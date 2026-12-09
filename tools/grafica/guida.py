@@ -87,11 +87,11 @@ def person(sex, name, role, setting, boss=False, kind='epoca', c=0, note='', chi
     sober = re.search(r'religios|sobri|santa|mistic', note, re.I)
     if sex == 'F':
         if kind == 'epoca':  # figura storica reale: glamour dignitoso, tratti della sua terra
-            look = f'beautiful adult woman, {region(setting, name)}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous yet dignified, elegant period outfit, chest and hips covered')
+            look = f'beautiful adult woman, {region(setting, name)}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered')
         else:  # personaggio di fantasia o leggenda
-            look = f'stunning adult woman, {heroine(c, seed)}, ' + ('cute and confident' if chibi else 'alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose')
+            look = f'stunning adult woman, {heroine(c, seed)}, ' + ('cute and confident' if chibi else 'alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose')
     elif sex == 'M':
-        look = f'adult man, {region(setting, name)}, heroic and aggressive look, classic armor or period clothing'
+        look = f'adult man, {region(setting, name)}, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval'
     else:
         look = 'adult character, period clothing'
     shard = ', a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression' if boss else ''
@@ -166,7 +166,7 @@ async def main():
         if C['boss']:
             bn = C['spk'].get(C['boss'], {}).get('n', tb.get('bt', C['boss']))
             w('\n### Boss · %s' % bn)
-            bkind = C['kind']; bdesc = person(tb.get('bs', '?'), bn, 'historical or legendary figure turned boss', setting, boss=True, kind=bkind, c=c, note=tb.get('note', ''), seed=1)
+            bkind = C['kind']; _bt = re.sub(r'[♀♂]', '', tb.get('bt', '')); brole = _bt.split(',', 1)[1].strip() if ',' in _bt else 'historical figure'; bdesc = person(tb.get('bs', '?'), bn, f'villain of this world ({brole})', setting, boss=True, kind=bkind, c=c, note=tb.get('note', ''), seed=1)
             item(pre + '_boss_carta', 'carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)', f'{bdesc}, {STYLE_CARD}, facing left')
             item(pre + '_boss_sprite', 'sprite di battaglia', f'{person(tb.get("bs", "?"), bn, "boss", setting, boss=True, kind=bkind, c=c, note=tb.get("note", ""), chibi=True, seed=1)}, {STYLE_SPR}')
         H = C['hero']

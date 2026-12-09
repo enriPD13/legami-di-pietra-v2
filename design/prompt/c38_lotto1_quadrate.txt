@@ -10,4 +10,4 @@
 
 6. c38 mob3, Vinland coastal warrior, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
 
-7. c38 boss sprite, Freydís Eiríksdóttir, boss, beautiful adult woman, Nordic, pale skin, blond or red hair, blue or grey eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c38 boss sprite, Freydís Eiríksdóttir, boss, beautiful adult woman, Nordic, pale skin, blond or red hair, blue or grey eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

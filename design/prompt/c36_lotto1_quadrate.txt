@@ -10,4 +10,4 @@
 
 6. c36 mob3, Avar horseman, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Carolingian Empire, Aachen, monasteries, scriptoriums
 
-7. c36 boss sprite, Carlo Magno, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c36 boss sprite, Carlo Magno, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

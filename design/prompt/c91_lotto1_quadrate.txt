@@ -10,4 +10,4 @@
 
 6. c91 mob3, ice soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: red fantasy, snowy taiga, folklore witches, iron bears
 
-7. c91 boss sprite, Rasputin, boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, classic armor or period clothing, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c91 boss sprite, Rasputin, boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

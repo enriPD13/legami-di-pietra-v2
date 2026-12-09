@@ -10,4 +10,4 @@
 
 6. c96 mob3, living satellite, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Cold War, Berlin, space race, spies
 
-7. c96 boss sprite, Comandante Čajka, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c96 boss sprite, Comandante Čajka, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

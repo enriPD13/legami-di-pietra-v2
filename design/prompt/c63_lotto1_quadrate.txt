@@ -10,4 +10,4 @@
 
 6. c63 mob3, Faustian demon, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: witch hunts, dark forest of Benevento, village trials
 
-7. c63 boss sprite, Dottor Faust, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c63 boss sprite, Dottor Faust, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
