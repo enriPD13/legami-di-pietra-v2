@@ -2,7 +2,7 @@
    Ogni ospite è un eroe fuori dalla storia principale. Si sblocca dopo un mondo, si affronta in una sfida dedicata:
    la prima vittoria lo recluta, le successive danno copie per l'evoluzione (e i soliti premi). */
 WCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso'});
-SPK.grifo={n:'Grifo',img:'dlg_grifo',cut:1,side:'r'};
+SPK.grifo={n:'Grifo',img:'dlg_grifo',cut:1,side:'l'};
 const GUESTS=[{h:'grifo',st:'ev-grifo',after:3,n:'Tana del Tasso',
  d:'Un uomo-tasso con artigli di cristallo ha scavato la sua tana sotto le Isole del Cielo e non vuole visite. Battilo, e forse ti rispetterà.'}];
 /* Tana del Tasso: mondo bonus di 7 livelli (scavi sotto le Isole del Cielo); il 7 è la sfida a Grifo.

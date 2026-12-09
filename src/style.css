@@ -978,3 +978,4 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .plx i{display:block;height:100%;background:linear-gradient(90deg,#2fa8ff,#39ff6a)}
 .plx b{position:absolute;inset:0;display:grid;place-items:center;font:800 9px Nunito;text-shadow:0 1px 1px #000}
 .crr .rkb{font-size:22px;margin-right:6px}
+.pt.flip{transform:scaleX(-1)}
