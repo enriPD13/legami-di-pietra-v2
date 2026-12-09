@@ -27,6 +27,7 @@ const WNAME=['Scrigno di bronzo','Scrigno d\'argento','Scrigno d\'oro','Scrigno 
 async function giveRw(rw){const cs=ensureC();
  if(rw.k==='gold'){S.gold+=rw.v;setGold()}else if(rw.k==='en'){if(typeof enAdd==='function')enAdd(rw.v)}else if(rw.k==='hg')cs.hg+=rw.v;else if(rw.k==='whg')cs.whg+=rw.v;else if(rw.k==='dia')addDia(rw.v);
  else if(rw.k==='card'){let pool=CARDS.filter(x=>x.r>=rw.v[0]&&x.r<=rw.v[1]&&cardOk(x)&&x.t!=='item');if(!pool.length)pool=CARDS.filter(x=>x.r>=3&&cardOk(x)&&x.t!=='item');const nw=pool.filter(x=>!cs.cards[x.id]);if(nw.length)pool=nw;const card=pool[Math.random()*pool.length|0];if(card){const gr=grant(card);save();return{card,isNew:gr.isNew,note:gr.note}}}
+ else if(rw.k==='copy'){const got=cpGive(rw.v);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
 const rwIc=rw=>rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;

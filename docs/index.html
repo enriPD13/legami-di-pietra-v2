@@ -1012,10 +1012,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.111 · aggiornato il 09/12/2026 18:51</div>
+<div id="verTag">v2.112 · aggiornato il 09/12/2026 18:57</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209185107';if(location.protocol==='file:')return;
+(function(){var B='20261209185716';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1177,7 +1177,7 @@ const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
 const pwI=(A,x)=>{if(x<=A[0][0])return A[0][1];for(let i=1;i<A.length;i++)if(x<=A[i][0]){const[a,u]=A[i-1],[b,v]=A[i];return u+(v-u)*(x-a)/(b-a)}return A[A.length-1][1]};
 const PW={L:[[3,12],[4,14],[8,26],[15,38],[30,48],[50,54],[75,59],[104,68]],/* livello medio degli eroi (tetti di rarità 30/35/40/45/50/55/60/70) */
  R:[[3,0],[8,1],[11,2],[15,3],[30,4],[50,5],[75,6],[100,7],[104,7]],/* rarità media dei titolari: SR verso il cap. 15, LMAX a fine storia */
- IR:[[4,0],[20,1],[45,2],[75,3],[104,4]],/* rango medio degli oggetti indossati */
+ IR:[[4,0],[20,.5],[50,1],[80,1.5],[104,2]],/* rango medio degli oggetti indossati (copie da bottino e Bottega) */
  SH:[[4,.15],[15,.5],[104,.5]],/* quota dell'attacco che viene dagli oggetti: metà e metà dal capitolo 15 */
  BA:72,BH:840,TIER:1.3};
 const pwLvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
@@ -3479,6 +3479,22 @@ function epBal(st,N){const c=st.ch,s=+st.id.split('-')[1]-1,boss=!!st.boss,x=bos
  st.T=T;st.par=Math.ceil(T*1.3);
  /* esperienza: la prima vittoria porta il 75% della crescita prevista per quel livello; il resto arriva dalle ripetizioni e dagli altri modi di giocare */
  const L0=pwI(PW.L,c-1+s/N),L1=pwI(PW.L,c-1+(s+1)/N);st.exp=Math.max(50,Math.round(EPB.XP1*(xpTo(L1)-xpTo(L0))/10)*10)}
+/* ---- copie delle carte per le fusioni ----
+   Obiettivo: i 4 titolari arrivano a SR (8 copie) verso il capitolo 15 e a LMAX (128 copie) a fine storia.
+   cpTot(x) = copie complessive che la squadra dovrebbe avere al punto x della storia; cpNeed(x) = copie che servono per capitolo.
+   Il 60% arriva dalle prime vittorie dei livelli (in modo regolare), il resto da ripetizioni, forzieri delle missioni, buste, Inferi. */
+const cpTot=x=>4*Math.pow(2,pwI(PW.R,x)),cpNeed=x=>Math.max(.5,cpTot(x+.5)-cpTot(x-.5));
+/* le copie vanno al titolare più indietro (conta il valore di tutte le sue copie, rarità comprese) */
+const cpVal=h=>rkCounts(h,'h').reduce((a,n,r)=>a+n*Math.pow(2,r),0);
+function cpGive(n){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
+ return Object.keys(got).map(id=>[HERO[id],got[id]])}
+/* punto della storia raggiunto dal giocatore (capitolo frazionario) */
+function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&&!x.hell&&S.stars[x.id]&&x.ch>c)c=x.ch});const L=STAGES.filter(x=>x.ch===c&&!x.world),d=L.filter(x=>S.stars[x.id]).length;return c-1+d/(L.length||7)}
+function battleCopies(st,first){let n=0;
+ if(typeof st.ch==='number'&&st.ch>=4&&!st.world&&!st.hell){const N=STAGES.filter(x=>x.ch===st.ch&&!x.world).length||7,s=+st.id.split('-')[1]-1,x0=st.ch-1+s/N,x1=x0+1/N;
+  n=first?Math.floor(.6*cpTot(x1))-Math.floor(.6*cpTot(x0)):(Math.random()<Math.min(.6,.02*cpNeed(x1))?1:0)}
+ else n=Math.random()<(first?.5:.1)?1:0;
+ return n?cpGive(n):null}
 /* ---- stelle: 1 per la vittoria, 1 entro le mosse, 1 per un obiettivo del livello ---- */
 const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},
  chain:{t:v=>`Fai una catena da ${v} gemme`,ok:(b,v)=>b.chain>=v},
@@ -3643,6 +3659,7 @@ const WNAME=['Scrigno di bronzo','Scrigno d\'argento','Scrigno d\'oro','Scrigno 
 async function giveRw(rw){const cs=ensureC();
  if(rw.k==='gold'){S.gold+=rw.v;setGold()}else if(rw.k==='en'){if(typeof enAdd==='function')enAdd(rw.v)}else if(rw.k==='hg')cs.hg+=rw.v;else if(rw.k==='whg')cs.whg+=rw.v;else if(rw.k==='dia')addDia(rw.v);
  else if(rw.k==='card'){let pool=CARDS.filter(x=>x.r>=rw.v[0]&&x.r<=rw.v[1]&&cardOk(x)&&x.t!=='item');if(!pool.length)pool=CARDS.filter(x=>x.r>=3&&cardOk(x)&&x.t!=='item');const nw=pool.filter(x=>!cs.cards[x.id]);if(nw.length)pool=nw;const card=pool[Math.random()*pool.length|0];if(card){const gr=grant(card);save();return{card,isNew:gr.isNew,note:gr.note}}}
+ else if(rw.k==='copy'){const got=cpGive(rw.v);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
 const rwIc=rw=>rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
@@ -4008,6 +4025,7 @@ function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){open
 /* la vita si conserva tra i piani */
 {const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
 function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5);out.push('+5 💎')}
+ if(f>H.best&&[4,7,10].includes(f)){const n=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(n);out.push(`+${n} ${n>1?'copie':'copia'} per i titolari`)}/* record della settimana: copie per le fusioni */
  const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
  if(f===HELL_N){H.clears++;if(H.clears>1){addDia(100);out.push('+100 💎 (torre ripetuta)')}}
  save();setGold();return{out,ms}}
@@ -4547,14 +4565,14 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'}</h2><p class="note">${retired?'La squadra torna alla mappa.':'La squadra è stata sopraffatta. Prova a equipaggiarla meglio o a livellare.'}</p><div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button><button class="btn" type="button" id="again">Riprova</button></div>`}
  else{BS.hp=Math.round(team.hp/team.max*100);const okM=moves<=stage.par,okO=!stage.obj||OBJ[stage.obj[0]].ok(BS,stage.obj[1]),st=1+(okM?1:0)+(okO?1:0),prev=S.stars[stage.id]||0,first=!prev;mission('win');if(first)ensureC().hg+=1;S.stars[stage.id]=Math.max(prev,st);
   const gold=first?stage.gold:Math.round(stage.gold/2);S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[...new Set(S.team)].map(id=>[HERO[id],gainExp(HERO[id],first?stage.exp:Math.round(stage.exp/2))]).filter(x=>x[1]);
-  if(Math.random()<(stage.boss?1:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
+  if(Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
    const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
   else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
-  if(first||Math.random()<.2){const hid=S.team[Math.random()*S.team.length|0],cc=ensureC().cards;cc['h:'+hid]=(cc['h:'+hid]||0)+1;cp=HERO[hid]}
+  cp=battleCopies(stage,first);/* copie per le fusioni: vedi cpGive in balance.js */
   save();setGold();const nx=STAGES[stageIdx+1],nextI=nx&&(stage.world?nx.ch===stage.ch:!nx.world)?stageIdx+1:-1;
   bOffs=drop?itemOffers(drop.id):[];
-  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}<li>EXP alla squadra<b>+${first?stage.exp:Math.round(stage.exp/2)}${first?'':' (ripetizione)'}</b></li>${cp?`<li>Copia per l'evoluzione<b>${esc(cp.name)} +1</b></li>`:''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
- bindOffers(box,bOffs,'b');const loot=[];if(win&&cp&&CARD['h:'+cp.id])loot.push({card:CARD['h:'+cp.id],isNew:false,note:'+1 copia per l\'evoluzione'});if(win&&drop&&CARD['i:'+drop.id])loot.push({card:CARD['i:'+drop.id],isNew:dropNew,note:(drop.atk?'Attacco +'+drop.atk:'Vita +'+drop.hp)+' · '+GSLOT[slotOf(drop)].n});
+  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}<li>EXP alla squadra<b>+${first?stage.exp:Math.round(stage.exp/2)}${first?'':' (ripetizione)'}</b></li>${cp?cp.map(([h,n])=>`<li>Copie per la fusione<b>${esc(h.name)} +${n}</b></li>`).join(''):''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
+ bindOffers(box,bOffs,'b');const loot=[];if(win&&cp)cp.forEach(([h,n])=>{if(CARD['h:'+h.id])loot.push({card:CARD['h:'+h.id],isNew:false,note:'+'+n+(n>1?' copie':' copia')+' per la fusione'})});if(win&&drop&&CARD['i:'+drop.id])loot.push({card:CARD['i:'+drop.id],isNew:dropNew,note:(drop.atk?'Attacco +'+drop.atk:'Vita +'+drop.hp)+' · '+GSLOT[slotOf(drop)].n});
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
 /* disegno */
@@ -4656,13 +4674,13 @@ const QBY=Object.fromEntries(QPOOL.map(q=>[q.id,q])),QN=30,QCH=[6,9,15,18,24];
 const QCHEST=[
  {n:'Forziere di legno',c:'#b07a45',rw:()=>[{k:'gold',m:4.5},{k:'en',v:30}]},
  {n:'Forziere di bronzo',c:'#d08a4a',rw:()=>[{k:'dia',v:45},{k:'item',v:2},{k:'item',v:2},{k:'item',v:2}]},
- {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'gold',m:6},{k:'hg',v:6}]},
+ {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'copy',m:.1},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'gold',m:6},{k:'hg',v:6}]},
  {n:'Forziere d\'oro',c:'#ffd21a',rw:()=>[{k:'dia',v:75},{k:'item',v:3},{k:'item',v:3},{k:'item',v:3},{k:'en',v:45}]},
- {n:'Forziere leggendario',c:'#c04bff',rw:()=>[...Array(6)].map(()=>({k:'card',v:[5,5]})).concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
+ {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'copy',m:.2},...[...Array(4)].map(()=>({k:'card',v:[5,5]}))].concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
-function qRw(r){const x={...r};if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
- const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};
- x.t=T[x.k](x.v);x.ic=x.k==='card'?'card2':x.k;return x}
+function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){x.v=Math.max(1,Math.round(x.m*cpNeed(pwNow())));}if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
+ const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
+ x.t=T[x.k](x.v);x.ic=x.k==='card'||x.k==='copy'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));
 /* ---- stato del giorno ---- */
 function qState(){const t=dToday();if(!S.qd||S.qd.day!==t||S.qd.v!==2){const rng=seeded(t*7919+17),rest=QPOOL.filter(q=>q.k!=='login').map(q=>q.id);

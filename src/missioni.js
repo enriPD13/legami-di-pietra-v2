@@ -34,13 +34,13 @@ const QBY=Object.fromEntries(QPOOL.map(q=>[q.id,q])),QN=30,QCH=[6,9,15,18,24];
 const QCHEST=[
  {n:'Forziere di legno',c:'#b07a45',rw:()=>[{k:'gold',m:4.5},{k:'en',v:30}]},
  {n:'Forziere di bronzo',c:'#d08a4a',rw:()=>[{k:'dia',v:45},{k:'item',v:2},{k:'item',v:2},{k:'item',v:2}]},
- {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'gold',m:6},{k:'hg',v:6}]},
+ {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'copy',m:.1},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'gold',m:6},{k:'hg',v:6}]},
  {n:'Forziere d\'oro',c:'#ffd21a',rw:()=>[{k:'dia',v:75},{k:'item',v:3},{k:'item',v:3},{k:'item',v:3},{k:'en',v:45}]},
- {n:'Forziere leggendario',c:'#c04bff',rw:()=>[...Array(6)].map(()=>({k:'card',v:[5,5]})).concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
+ {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'copy',m:.2},...[...Array(4)].map(()=>({k:'card',v:[5,5]}))].concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
-function qRw(r){const x={...r};if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
- const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};
- x.t=T[x.k](x.v);x.ic=x.k==='card'?'card2':x.k;return x}
+function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){x.v=Math.max(1,Math.round(x.m*cpNeed(pwNow())));}if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
+ const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
+ x.t=T[x.k](x.v);x.ic=x.k==='card'||x.k==='copy'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));
 /* ---- stato del giorno ---- */
 function qState(){const t=dToday();if(!S.qd||S.qd.day!==t||S.qd.v!==2){const rng=seeded(t*7919+17),rest=QPOOL.filter(q=>q.k!=='login').map(q=>q.id);

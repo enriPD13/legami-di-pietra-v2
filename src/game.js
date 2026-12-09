@@ -112,7 +112,7 @@ const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
 const pwI=(A,x)=>{if(x<=A[0][0])return A[0][1];for(let i=1;i<A.length;i++)if(x<=A[i][0]){const[a,u]=A[i-1],[b,v]=A[i];return u+(v-u)*(x-a)/(b-a)}return A[A.length-1][1]};
 const PW={L:[[3,12],[4,14],[8,26],[15,38],[30,48],[50,54],[75,59],[104,68]],/* livello medio degli eroi (tetti di rarità 30/35/40/45/50/55/60/70) */
  R:[[3,0],[8,1],[11,2],[15,3],[30,4],[50,5],[75,6],[100,7],[104,7]],/* rarità media dei titolari: SR verso il cap. 15, LMAX a fine storia */
- IR:[[4,0],[20,1],[45,2],[75,3],[104,4]],/* rango medio degli oggetti indossati */
+ IR:[[4,0],[20,.5],[50,1],[80,1.5],[104,2]],/* rango medio degli oggetti indossati (copie da bottino e Bottega) */
  SH:[[4,.15],[15,.5],[104,.5]],/* quota dell'attacco che viene dagli oggetti: metà e metà dal capitolo 15 */
  BA:72,BH:840,TIER:1.3};
 const pwLvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);

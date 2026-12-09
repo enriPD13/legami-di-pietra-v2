@@ -63,6 +63,22 @@ function epBal(st,N){const c=st.ch,s=+st.id.split('-')[1]-1,boss=!!st.boss,x=bos
  st.T=T;st.par=Math.ceil(T*1.3);
  /* esperienza: la prima vittoria porta il 75% della crescita prevista per quel livello; il resto arriva dalle ripetizioni e dagli altri modi di giocare */
  const L0=pwI(PW.L,c-1+s/N),L1=pwI(PW.L,c-1+(s+1)/N);st.exp=Math.max(50,Math.round(EPB.XP1*(xpTo(L1)-xpTo(L0))/10)*10)}
+/* ---- copie delle carte per le fusioni ----
+   Obiettivo: i 4 titolari arrivano a SR (8 copie) verso il capitolo 15 e a LMAX (128 copie) a fine storia.
+   cpTot(x) = copie complessive che la squadra dovrebbe avere al punto x della storia; cpNeed(x) = copie che servono per capitolo.
+   Il 60% arriva dalle prime vittorie dei livelli (in modo regolare), il resto da ripetizioni, forzieri delle missioni, buste, Inferi. */
+const cpTot=x=>4*Math.pow(2,pwI(PW.R,x)),cpNeed=x=>Math.max(.5,cpTot(x+.5)-cpTot(x-.5));
+/* le copie vanno al titolare più indietro (conta il valore di tutte le sue copie, rarità comprese) */
+const cpVal=h=>rkCounts(h,'h').reduce((a,n,r)=>a+n*Math.pow(2,r),0);
+function cpGive(n){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
+ return Object.keys(got).map(id=>[HERO[id],got[id]])}
+/* punto della storia raggiunto dal giocatore (capitolo frazionario) */
+function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&&!x.hell&&S.stars[x.id]&&x.ch>c)c=x.ch});const L=STAGES.filter(x=>x.ch===c&&!x.world),d=L.filter(x=>S.stars[x.id]).length;return c-1+d/(L.length||7)}
+function battleCopies(st,first){let n=0;
+ if(typeof st.ch==='number'&&st.ch>=4&&!st.world&&!st.hell){const N=STAGES.filter(x=>x.ch===st.ch&&!x.world).length||7,s=+st.id.split('-')[1]-1,x0=st.ch-1+s/N,x1=x0+1/N;
+  n=first?Math.floor(.6*cpTot(x1))-Math.floor(.6*cpTot(x0)):(Math.random()<Math.min(.6,.02*cpNeed(x1))?1:0)}
+ else n=Math.random()<(first?.5:.1)?1:0;
+ return n?cpGive(n):null}
 /* ---- stelle: 1 per la vittoria, 1 entro le mosse, 1 per un obiettivo del livello ---- */
 const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},
  chain:{t:v=>`Fai una catena da ${v} gemme`,ok:(b,v)=>b.chain>=v},

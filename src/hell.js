@@ -41,6 +41,7 @@ function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){open
 /* la vita si conserva tra i piani */
 {const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
 function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5);out.push('+5 💎')}
+ if(f>H.best&&[4,7,10].includes(f)){const n=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(n);out.push(`+${n} ${n>1?'copie':'copia'} per i titolari`)}/* record della settimana: copie per le fusioni */
  const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
  if(f===HELL_N){H.clears++;if(H.clears>1){addDia(100);out.push('+100 💎 (torre ripetuta)')}}
  save();setGold();return{out,ms}}
