@@ -1050,13 +1050,14 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .shc{position:relative;flex:none;width:46px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;border:2px solid var(--nc,#e8b85a88);box-shadow:0 0 8px var(--nc,#0000)}
 .shc img{width:100%;height:100%;object-fit:cover}.shc.mob{background:#1a1130}.shc.mob img{object-fit:contain}.shc .rkb{position:absolute;top:1px;left:1px;font-size:9px}
 .shi.sold{opacity:.55}
+.shq{font-size:12px;font-weight:800;color:#ffd36b}
 </style>
 </head>
 <body>
-<div id="verTag">v2.145 · aggiornato il 09/12/2026 19:58</div>
+<div id="verTag">v2.146 · aggiornato il 09/12/2026 20:18</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209195803';if(location.protocol==='file:')return;
+(function(){var B='20261209201802';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3108,12 +3109,14 @@ function openCard(id){const x=CARD[id],c=ensureC();if(x.t==='hero'&&owned(HERO[x
 
 /* ===== NEGOZIO DELLA SETTIMANA =====
    Ogni lunedì la merce cambia: oggetti e carte dei mondi già sbloccati (capitoli raggiunti, mondi base e bonus aperti),
-   con più peso ai capitoli più recenti. Ogni offerta si compra una volta per settimana.
+   con più peso ai capitoli più recenti. Ogni offerta si compra più volte secondo la rarità (SHOP_STOCK); rarità con le probabilità SHOP_RW, da UR in su rare.
    - 18 oggetti dei set dei capitoli (o dei mondi), rango C 70% · NC 22% · R 8%; prezzo = prezzo base × 2^rango × (1 + 0,1 × rango);
    - 8 carte personaggio dei tuoi eroi e reclute (metà dei titolari), rarità C 50% · NC 28% · R 14% · SR 6% · UR 2%;
      prezzo = copie equivalenti (2^rarità) × 3 livelli d'oro del capitolo raggiunto + le fusioni risparmiate, +10%;
    - 6 carte da collezione (nemici, boss, personaggi) dei mondi aperti, 1-3 livelli d'oro secondo la rarità.
    I prezzi seguono l'oro del capitolo raggiunto: crescono con la storia restando in proporzione alle entrate. */
+/* quante volte si può comprare un'offerta, per rarità (C … LMAX) e probabilità di trovarla: da UR in su è rara */
+const SHOP_STOCK=[10,8,6,4,2,1,1,1],SHOP_RW=[40,28,18,9,3.5,1.2,.25,.05];
 const shopWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const shopChs=()=>Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&c<=104&&(c===4?chDone(3):chDone(c-1)));
 function shopHeroPrice(r){const G=goldRef();let f=0;for(let k=1;k<=r;k++)f+=Math.pow(2,r-k)*FUSG[k];return Math.round((Math.pow(2,r)*3*G+f)*1.1/50)*50}
@@ -3122,28 +3125,29 @@ function shopGen(){const w=shopWeek(),rng=seeded(w*7919+ (S.uid||1)%97),pick=a=>
  /* oggetti */
  const wItems=ITEMS.filter(i=>i.w&&(i.w<=3?worldOpen(i.w):STAGES.some(x=>x.ch==='B'+i.w&&S.stars[x.id])));
  for(let k=0,n=0;n<18&&k<80;k++){let it;if(chs.length&&rng()<.85){const c=wpick(chs,chs.map((_,i)=>1+i*i/Math.max(1,chs.length)));const t=wpick([0,1,2,3],[50,30,15,5]);const l=ITEMS.filter(i=>i.c===c&&SETS[i.set]&&SETS[i.set].t===t);it=l.length?pick(l):null}
-  if(!it&&wItems.length)it=pick(wItems);if(!it)continue;const sr=wpick([0,1,2],[70,22,8]);if(add({t:'i',id:it.id,s:sr,p:Math.round(it.price*Math.pow(2,sr)*(1+.1*sr)/50)*50}))n++}
+  if(!it&&wItems.length)it=pick(wItems);if(!it)continue;const sr=wpick([0,1,2,3,4,5,6,7],SHOP_RW);if(add({t:'i',id:it.id,s:sr,p:Math.round(it.price*Math.pow(2,sr)*(1+.1*sr)/50)*50}))n++}
  /* carte personaggio */
  const own=HEROES.filter(h=>owned(h)&&!h.guest),team=own.filter(h=>S.team.includes(h.id));
- for(let k=0,n=0;n<8&&k<60&&own.length;k++){const h=n%2===0&&team.length?pick(team):pick(own),r=wpick([0,1,2,3,4],[50,28,14,6,2]);if(add({t:'h',id:h.id,r,p:shopHeroPrice(r)}))n++}
+ for(let k=0,n=0;n<8&&k<60&&own.length;k++){const h=n%2===0&&team.length?pick(team):pick(own),r=wpick([0,1,2,3,4,5,6,7],SHOP_RW);if(add({t:'h',id:h.id,r,p:shopHeroPrice(r)}))n++}
  /* carte da collezione */
  const col=CARDS.filter(c=>(c.t==='mob'||c.t==='boss'||c.t==='npc')&&c.cat!=='off'&&(!c.ch||typeof c.ch!=='number'||c.ch<=3||chs.includes(c.ch)));
  for(let k=0,n=0;n<6&&k<60&&col.length;k++){const c=pick(col);if(add({t:'c',id:c.id,p:Math.round(goldRef()*(c.t==='boss'?3:c.t==='npc'?2:1)/50)*50}))n++}
- return{w,list:out,b:{}}}
-function shopState(){if(!S.shop||S.shop.w!==shopWeek()||!S.shop.list){S.shop=shopGen();save()}return S.shop}
-function shopBuy(i){const sh=shopState(),o=sh.list[i];if(!o||sh.b[i]||S.gold<o.p)return;S.gold-=o.p;sh.b[i]=1;let msg='';
+ return{w,v:2,list:out,b:{}}}
+function shopState(){if(!S.shop||S.shop.w!==shopWeek()||!S.shop.list||S.shop.v!==2){S.shop=shopGen();save()}return S.shop}
+const shopLeft=(sh,i)=>{const o=sh.list[i];return Math.max(0,(o.t==='c'?SHOP_STOCK[0]:SHOP_STOCK[o.t==='i'?o.s||0:o.r||0])-(sh.b[i]||0))};
+function shopBuy(i){const sh=shopState(),o=sh.list[i];if(!o||!shopLeft(sh,i)||S.gold<o.p)return;S.gold-=o.p;sh.b[i]=(sh.b[i]||0)+1;let msg='';
  if(o.t==='i'){S.inv.push({u:S.uid++,id:o.id,s:o.s||0});msg=ITEM[o.id].n}
  else if(o.t==='h'){const h=HERO[o.id];if(o.r===0){const cc=ensureC().cards;cc['h:'+h.id]=(cc['h:'+h.id]||0)+1}else{const a=rkCounts(h,'h');rkSet(h,'h',o.r,a[o.r]+1)}msg=h.name+' '+RK[o.r].k}
  else{const c=CARD[o.id];if(c)grant(c);msg=c?c.n:''}
  save();setGold();toast(msg+' acquistato');renderShop()}
 function shopHTML(){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
- const row=(o,i)=>{const sold=sh.b[i],can=!sold&&S.gold>=o.p;let ico='',name='',sub='';
+ const row=(o,i)=>{const left=shopLeft(sh,i),tot=left+(sh.b[i]||0),sold=!left,can=!sold&&S.gold>=o.p;let ico='',name='',sub='';
   if(o.t==='i'){const it=ITEM[o.id];ico=itemTile(o.id,{u:-1,s:o.s});name=it.n;sub=`${CLS[it.cls]} · ${it.atk?'ATK +'+Math.round(it.atk*ISTAR[o.s||0]):'HP +'+Math.round(it.hp*ISTAR[o.s||0])}`}
   else if(o.t==='h'){const h=HERO[o.id];ico=`<span class="shc" style="--nc:${RK[o.r].c}"><img src="${A[h.card]||A[h.chibi]||''}" alt="">${rkLabel(o.r)}</span>`;name=h.name;sub=`Carta ${RK[o.r].n} · vale ${Math.pow(2,o.r)} ${o.r?'copie Comuni':'copia Comune'}`}
   else{const c=CARD[o.id];if(!c)return'';ico=`<span class="shc mob"><img src="${c.img}" alt=""></span>`;name=c.n;sub='Carta da collezione'+(ensureC().cards[c.id]?'':' · nuova!')}
-  return`<div class="item shi${sold?' sold':''}"><div class="ico">${ico}<b>${esc(name)}</b></div><span class="cls">${sub}</span><button type="button" class="btn2" data-sb="${i}"${can?'':' disabled'}>${sold?'Venduto':o.p.toLocaleString('it-IT')+' oro'}</button></div>`};
+  return`<div class="item shi${sold?' sold':''}"><div class="ico">${ico}<b>${esc(name)}</b></div><span class="cls">${sub}</span><span class="shq">Disponibili ${left}/${tot}</span><button type="button" class="btn2" data-sb="${i}"${can?'':' disabled'}>${sold?'Esaurito':o.p.toLocaleString('it-IT')+' oro'}</button></div>`};
  const sec=(t,k)=>{const l=sh.list.map((o,i)=>[o,i]).filter(([o])=>o.t===k);return l.length?`<h3 class="shh">${t}</h3>${l.map(([o,i])=>row(o,i)).join('')}`:''};
- return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni offerta si compra una volta.</p>${sec('Carte personaggio','h')}${sec('Equipaggiamento','i')}${sec('Carte da collezione','c')}`}
+ return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${sec('Carte personaggio','h')}${sec('Equipaggiamento','i')}${sec('Carte da collezione','c')}`}
 
 /* ================= EVOLUZIONE DELLE CARTE E SOSTITUZIONI =================
    Personaggi: ogni carta (★ Illustrazione, ★★★ Immersiva, ♛ Corona) conta come copia.
