@@ -161,7 +161,7 @@ function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
 /* reclute con la grafica vera: chibi di battaglia spr_rc_<id>.webp, carta hero_<id>Card.jpg, ritratto pt_<id>.jpg
    (pronte anche sup_<id>.jpg e v1_<id>Card.jpg / spr_rc_<id>_v1.webp per Suprema e Variante 1, da collegare) */
-const RC_ART={cromagn:{chibi:1,card:1},iska:{chibi:1,card:1},catalhoyuk:{chibi:1}};
+const RC_ART={cromagn:{chibi:1,card:1},iska:{chibi:1,card:1},catalhoyuk:{chibi:1,card:1}};
 const RECLUTE=[];
 RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===rid);if(j<0)return;const c=4+j,E=EPOCHE[j],id=HERO[rid]?rid+'2':rid;
  const r=c<=33?2:c<=69?3:4,name=EP_SPK[rid]||rid;

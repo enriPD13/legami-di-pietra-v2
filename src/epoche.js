@@ -131,7 +131,7 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne'],5:['Raptor da guardia',"Catapulta d'osso",'Triceratopo da soma','Fuochista della tribù'],
  6:['Toro selvatico','Spaventapasseri di spighe','Predone delle colline','Toro dipinto']};
 /* capitoli che non hanno ancora le carte (Bestiario, ritratti) */
-const EP_NOCARD=new Set([6]);
+const EP_NOCARD=new Set([]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
  [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});

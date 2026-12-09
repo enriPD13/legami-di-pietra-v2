@@ -37,6 +37,7 @@ Tutto ciò che il giocatore vede: stile delle immagini, interfaccia, animazioni,
 - 319 oggetti, 8 mappe, 4 sfere del menu.
 
 **Generazione delle immagini:**
+- **Metodo automatico (senza estensione):** Claude usa Perchance nel Chrome dell'utente (Claude in Chrome): scrive il prompt, genera 2 immagini, poi con JavaScript allunga l'iframe del generatore e lo sposta in alto (`__show(1)`, `translateY(-345px)`) così le due immagini stanno ferme nello schermo, e le cattura con lo zoom a scala 1 (375×563 px, file in `/tmp/claude-tool-results/`). Il mouse va spostato fuori dalle immagini prima dello zoom. Le catture vanno in `~/gen/cNN/` con il nome `N__cNN_codice__x_1.png` e si importano con `tools/grafica/importa.py`.
 - Si usa Perchance nel browser, con un'immagine per generazione per risparmiare crediti.
 - Scelta tra le proposte: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.
 - Gli oggetti vengono ritagliati a 240×360.
@@ -101,3 +102,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-09 (v2): capitolo 4 completato tranne i set: carte del Bestiario `ill_c04_0-3` e `ill_c04_b`, ritratti `pt_c04_b` (Lucy) e `pt_cromagn`, carta `hero_cromagnCard`, chibi nuovi (e Variante 1), pronte `sup_cromagn` e `v1_cromagnCard` da collegare. Set: tavole di Guerriero, Mago e Arciere in `art-raw/c04/`, da ritagliare in pezzi (lavoro da fare per più capitoli insieme); la tavola del Ladro è venuta sbagliata e va rigenerata.
 - 2026-12-09 (v2): **capitolo 5** importato con il nuovo `tools/grafica/importa.py` (tavola delle proposte, poi importazione con le scelte): sfondo, mappa, 4 nemici con carte, boss (da rifare: è uscito un cavaliere, non un capotribù dell'età della pietra), Iska con carta, chibi, ritratto, Suprema e Variante 1 pronte. Prompt corretti: abiti tipici dell'ambientazione (niente armature medievali fuori luogo) e ruolo del boss preso dalla bibbia.
 - 2026-12-09 (v2): boss del capitolo 5 rifatto (capotribù con teschio di dinosauro). **Capitolo 6** in parte: sfondo, mappa, 4 nemici, boss Ötzi (sprite), chibi della Donna di Çatalhöyük; mancano carte e ritratti (`EP_NOCARD`). Lotti riorganizzati: lotto 1 «essenziale» (10 immagini bastano per il capitolo nel gioco), lotto 2 carte e varianti, lotto 3 set; tutto Portrait.
+- 2026-12-09 (v2): capitolo 6 completato (carte del Bestiario, carta del boss Ötzi, carta, Suprema e Variante 1 della Donna di Çatalhöyük) con il metodo di cattura in Chrome; l'estensione di automazione aveva finito la quota.

@@ -12,8 +12,8 @@ D = os.path.join(ROOT, 'docs/img/')
 
 def files(folder, pre):
     out = {}
-    for f in glob.glob(os.path.join(folder, f'*__{pre}_*.jpg')):
-        m = re.match(rf'\d+__{pre}_(.+?)__.*_(\d)( \(\d\))?\.jpg$', os.path.basename(f))
+    for f in glob.glob(os.path.join(folder, f'*__{pre}_*.jpg')) + glob.glob(os.path.join(folder, f'*__{pre}_*.png')):
+        m = re.match(rf'\d+__{pre}_(.+?)__.*_(\d)( \(\d\))?\.(jpg|png)$', os.path.basename(f))
         if m:
             k = (m.group(1), int(m.group(2)))
             if k not in out or os.path.getmtime(f) > os.path.getmtime(out[k]): out[k] = f  # la più recente
