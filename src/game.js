@@ -395,7 +395,7 @@ function show(v){if(v!=='battle')$('over').classList.remove('on');document.query
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop')renderShop();setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
-const unlocked=i=>i===0||(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0;
+const unlocked=i=>i===0||(STAGES[i].world==='bonus'&&!bonusOk(STAGES[i].ch)?false:(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0);
 let selStage=0,selCh=1;
 function renderMap(){
  const CM=BCH[selCh]?BCH:CHAPTERS,chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));

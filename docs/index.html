@@ -1029,10 +1029,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.125 · aggiornato il 09/12/2026 19:18</div>
+<div id="verTag">v2.126 · aggiornato il 09/12/2026 19:19</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209191838';if(location.protocol==='file:')return;
+(function(){var B='20261209191930';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2838,7 +2838,7 @@ function show(v){if(v!=='battle')$('over').classList.remove('on');document.query
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop')renderShop();setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
-const unlocked=i=>i===0||(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0;
+const unlocked=i=>i===0||(STAGES[i].world==='bonus'&&!bonusOk(STAGES[i].ch)?false:(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0);
 let selStage=0,selCh=1;
 function renderMap(){
  const CM=BCH[selCh]?BCH:CHAPTERS,chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
@@ -3991,13 +3991,13 @@ BCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso',lab:'Mondo bonus',t:'Ospi
 STORY['ev-grifo']={pre:[['grifo','Grrr. Chi ha bussato? Nessuno bussa alla mia tana. La tana non ha nemmeno una porta.'],['brace','Cerchiamo schegge delle Pietre. Tu ne hai addosso parecchie, sembra.'],['grifo','Queste? Mi sono cresciute sulle mani. Ora sono artigli. Volete vederli da vicino?'],['nerea','Era una domanda retorica, vero?'],['grifo','No.']]};
 RSTORY.grifo={join:[['grifo','Hm. Picchiate meglio di quanto sembrate. E sembrate deboli.'],['aurea','Lo prendiamo come un complimento?'],['grifo','Prendetelo come vi pare. Vengo con voi: là fuori c\'è roba da scavare, e qualcuno deve pur fare il lavoro sporco.'],['silvana','Benvenuto in squadra, Grifo.'],['grifo','Non abbracciatemi.']],
  wait:[['grifo','Ancora qui? Tornate quando saprete tenere il passo.']]};
-/* menu Battaglia: mondi bonus (Tana del Tasso di Grifo + gli 8 mondi della v1). Si aprono finito il capitolo 3. */
+/* menu Battaglia: mondi bonus (Tana del Tasso di Grifo + gli 8 mondi della v1). Ognuno si apre completato il capitolo prima del suo punto di difficoltà (BONUS_AT in epoche.js). */
 const BONUS_ORDER=['G','B4','B5','B6','B7','B8','B9','B10','B11'];
-function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;const ok=(S.stars['3-7']||0)>0;
- const card=k=>{const W=BCH[k];if(!W)return'';const L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h);
+function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+ const card=k=>{const W=BCH[k];if(!W)return'';const ok=bonusOk(k);const L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h);
   return`<div class="gch bw${ok?'':' lock'}" style="--bg:url(img/${W.map||'bg_map'}.jpg)"><img src="${h&&A[h.card]?A[h.card]:'img/'+(W.map||'bg_map')+'.jpg'}" alt=""><div><b>${esc(W.n)}</b><p>${esc(W.d||'')}</p>
-  <small>${L.length} livelli · ★ ${got}/${L.length*3}${h?` · ${own?esc(h.name)+' in squadra ✔':'Recluta: '+esc(h.name)+(h.need?' ('+h.need+'★)':'')}`:''}</small>${ok?`<button class="btn" type="button" data-b="${k}">Entra</button>`:'<small>🔒 Si apre completando il capitolo 3</small>'}</div></div>`};
- ov.innerHTML=`<div class="pkbox gsf"><h2>Battaglia · Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia principale, ognuno con 7 livelli e una recluta. I progressi restano anche nel nuovo ciclo.</p>${BONUS_ORDER.map(card).join('')}<button class="btn2" type="button" id="gclose">Chiudi</button></div>`;
+  <small>${L.length} livelli · ★ ${got}/${L.length*3}${h?` · ${own?esc(h.name)+' in squadra ✔':'Recluta: '+esc(h.name)+(h.need?' ('+h.need+'★)':'')}`:''}</small>${ok?`<button class="btn" type="button" data-b="${k}">Entra</button>`:`<small>🔒 Si apre completando il capitolo ${bonusNeed(k)}</small>`}</div></div>`};
+ ov.innerHTML=`<div class="pkbox gsf"><h2>Battaglia · Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia principale, ognuno con 7 livelli e una recluta. Si aprono man mano che avanzi nella storia, in ordine di difficoltà. I progressi restano anche nel nuovo ciclo.</p>${BONUS_ORDER.map(card).join('')}<button class="btn2" type="button" id="gclose">Chiudi</button></div>`;
  ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');
  ov.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{ov.classList.remove('on');openBonusMap(b.dataset.b)})}
 {const b=$('orbBattle');if(b)b.onclick=openGuests}
@@ -4396,6 +4396,8 @@ V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
 /* difficoltà e premi dei mondi bonus dal modello di potenza: ogni mondo equivale a un punto della storia (Tana del Tasso ≈ cap. 6, Roma ≈ 8 … Stazione Aurora ≈ 95) */
 const BONUS_AT={G:6,B4:8,B5:16,B6:24,B7:34,B8:46,B9:60,B10:76,B11:95};
+/* un mondo bonus si apre quando la storia arriva al punto della sua difficoltà: completato il capitolo precedente */
+const bonusNeed=k=>Math.max(3,(BONUS_AT[k]||4)-1);
 STAGES.forEach(st=>{if(st.world!=='bonus'||!BONUS_AT[st.ch])return;const c=BONUS_AT[st.ch],L=STAGES.filter(x=>x.ch===st.ch),s=st.id==='ev-grifo'?6:L.indexOf(st);
  epBal(st,7,c,s);st.gold=Math.round(pwGold(c)*(1+s*.08)*(st.boss?2:1)/50)*50});
 
@@ -4423,6 +4425,8 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
 PACKS.push(...EXP_PACKS);
 const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
+
+function bonusOk(k){try{return chDone(bonusNeed(k))}catch(e){return true}}
 
 
 /* meccaniche della board (lockTurn / Ignite / door_crash del motore originale) */

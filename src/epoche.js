@@ -274,6 +274,8 @@ V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
 /* difficoltà e premi dei mondi bonus dal modello di potenza: ogni mondo equivale a un punto della storia (Tana del Tasso ≈ cap. 6, Roma ≈ 8 … Stazione Aurora ≈ 95) */
 const BONUS_AT={G:6,B4:8,B5:16,B6:24,B7:34,B8:46,B9:60,B10:76,B11:95};
+/* un mondo bonus si apre quando la storia arriva al punto della sua difficoltà: completato il capitolo precedente */
+const bonusNeed=k=>Math.max(3,(BONUS_AT[k]||4)-1);
 STAGES.forEach(st=>{if(st.world!=='bonus'||!BONUS_AT[st.ch])return;const c=BONUS_AT[st.ch],L=STAGES.filter(x=>x.ch===st.ch),s=st.id==='ev-grifo'?6:L.indexOf(st);
  epBal(st,7,c,s);st.gold=Math.round(pwGold(c)*(1+s*.08)*(st.boss?2:1)/50)*50});
 
@@ -301,3 +303,5 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
 PACKS.push(...EXP_PACKS);
 const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
+
+function bonusOk(k){try{return chDone(bonusNeed(k))}catch(e){return true}}
