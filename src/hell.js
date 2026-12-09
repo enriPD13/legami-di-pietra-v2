@@ -10,9 +10,9 @@
 const HELL_N=10,HELL_COST=6;
 const hellWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50,t:'50 Diamanti',ic:'dia',tag:'Rara',r:6})},
- 5:{t:'Oggetto raro del tuo mondo',g:()=>{const w=Math.min(11,Math.max(1,hellRef())),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
- 7:{t:'150 💎 + 6 Clessidre Scelta',g:()=>({k:'dia',v:150,t:'150 Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
- 9:{t:'Carta di un\'eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100)},
+ 5:{t:'Oggetto raro',g:()=>{const w=Math.min(11,Math.max(1,hellRef())),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
+ 7:{t:'150 💎 + 6 ⌛ Scelta',g:()=>({k:'dia',v:150,t:'150 Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
+ 9:{t:'Carta eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100)},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300)}};
 function hellS(){const w=hellWeek();if(!S.hell||S.hell.w!==w)S.hell={w,best:0,got:{},clears:0};return S.hell}
 /* capitolo di riferimento: l'ultimo il cui boss è stato battuto */
@@ -62,15 +62,15 @@ function hellCard(f,H){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.id
  const ks=st?[...new Set(st.waves.flat().map(q=>q.k))].filter(k=>EN[k]):[],bk=ks.find(k=>EN[k].boss),hu=(405-(f-1)*12)%360;
  const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
  const rw=ms?(H.got[f]?'✔ ':'★ ')+esc(ms.t):`${dfmt(Math.round(goldRef()*(.3+.1*f)/50)*50)} oro${f>=6?' + 5 💎':''}`;
- return`<div class="hrow${done?' ok':''}${last?' top':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
-  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b><small>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}${last&&bk?' · '+esc(EN[bk].n):''}</small><span class="hr">${rw}</span></span>
+ return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
+  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}${last?'':` <small>· ${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</small>`}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
   <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
 function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;if(!STAGES.some(s=>s.hell)&&hellOpen())hellBuild();
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
  const days=7-((new Date().getDay()+6)%7);
- ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila, sempre più duri. La vita non si ricarica: solo +10% tra un piano e l'altro. Se perdi o ti fermi, si ricomincia dal piano 1. La torre cambia tra ${days} ${days===1?'giorno':'giorni'}.</p>
+ ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila · +10% di vita tra un piano e l'altro · se perdi si riparte dal piano 1 · la torre cambia tra ${days} ${days===1?'giorno':'giorni'}</p>
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H)).join('')}</div>
-  <p class="sub">Record della settimana: <b>piano ${H.best}</b>${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''}. Ogni piano vinto paga sempre oro; i premi ★ si ottengono una volta a settimana.</p>
+  <p class="sub">Record della settimana: <b>piano ${H.best}</b>${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra (${HELL_COST} ⚡)</button></div></div>`;
  ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun}
 {const b=document.querySelector('.o-hell');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Porta degli Inferi: torre settimanale');b.onclick=openHell}}

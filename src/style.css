@@ -885,8 +885,8 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .hrow .hch i{display:block;width:34%;height:92%;margin-left:-6%;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000)}
 .hrow .hok{position:absolute;top:5px;right:6px;width:22px;height:22px;border-radius:50%;background:#1faa55;display:grid;place-items:center;font-size:13px;box-shadow:0 0 8px #3dff8a;z-index:2}
 .hrow.ok{filter:saturate(.85)}
-.hrow.top{height:168px;border-width:3px;background:linear-gradient(90deg,#000c 0%,#0009 30%,transparent 58%),var(--bg) center 22%/cover;box-shadow:0 0 22px var(--hc2),inset 0 0 26px #000a}
-.hrow.top .hf{font-size:44px}.hrow.top .hin b{font-size:20px}.hrow.top .hch i{width:100%;height:96%;margin:0}
+.hrow.hfin{height:168px;border-width:3px;background:linear-gradient(90deg,#000c 0%,#0009 30%,transparent 58%),var(--bg) center 22%/cover;box-shadow:0 0 22px var(--hc2),inset 0 0 26px #000a}
+.hrow.hfin .hf{font-size:44px}.hrow.hfin .hin b{font-size:20px}.hrow.hfin .hch i{width:100%;height:96%;margin:0}
 .hellp h2{color:#ff8a3a}.hcards{display:flex;gap:8px;justify-content:center;margin:8px 0}.hcards .cc{width:96px}
 
 /* scelte della storia, menu Trama, Ricordi */
@@ -1007,3 +1007,17 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .plrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}.plrow .plb,.plrow .tgbtn{margin:0}
 .tgbtn{display:inline-flex;width:max-content}
 .tgb.rb{animation:rkhue 3s linear infinite}
+
+/* Porta degli Inferi: schermata fissa (niente scorrimento), torre intera a vista, schede allineate */
+.pkov:has(.hellp){overflow:hidden;padding:calc(env(safe-area-inset-top) + 10px) 12px calc(env(safe-area-inset-bottom) + 10px)}
+.pkbox.hellp{box-sizing:border-box;width:100%;max-width:440px;height:100%;max-height:none;overflow:hidden;display:flex;flex-direction:column;padding:12px 12px 10px}
+.hellp h2{margin:0 0 2px;text-align:center}.hellp .sub{margin:0 0 6px;font-size:12px;line-height:1.3;text-align:center}
+.hellp .hlad{flex:1 1 auto;min-height:0;max-height:none;overflow:hidden;display:grid;grid-template-rows:2fr repeat(9,1fr);gap:5px;margin:4px 0 6px;padding:0}
+.hellp .hrow{box-sizing:border-box;width:100%;height:auto;min-height:0;grid-template-columns:42px 1fr 36%;margin:0}
+.hellp .hrow .hf{font-size:clamp(18px,4.2vh,28px)}
+.hellp .hrow .hin b{font-size:clamp(11px,1.9vh,14px)}.hellp .hrow .hin small{font-size:10px}.hellp .hrow .hr{font-size:clamp(10px,1.6vh,12px)}
+.hellp .hrow .hin small,.hellp .hrow .hr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hellp .hrow.hfin{height:auto}.hellp .hrow.hfin .hf{font-size:clamp(28px,6vh,42px)}.hellp .hrow.hfin .hin b{font-size:clamp(15px,2.6vh,20px)}
+.hellp .hrow .hok{width:18px;height:18px;font-size:11px;top:4px;right:5px}
+.hellp .row2{margin-top:4px}
+.hellp .hrow .hin b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hellp .hrow .hin b small{font:600 10px Nunito,sans-serif;color:#fff;opacity:.85}
