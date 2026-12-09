@@ -55,11 +55,21 @@ function hellPay(f){const H=hellS(),out=[];const g=Math.round(goldRef()*(.3+.1*f
   <div class="row2">${end?'<button class="btn" type="button" id="hOut">Torna al menu</button>':`<button class="btn2" type="button" id="hQuit">Abbandona</button><button class="btn" type="button" id="hNext">Piano ${f+1} ▸</button>`}</div>`;
  $('over').classList.add('on');
  if(end){HR=null;$('hOut').onclick=()=>show('lobby')}else{$('hNext').onclick=()=>{HR.f=f+1;$('over').classList.remove('on');hellGo(f+1)};$('hQuit').onclick=()=>{HR=null;show('lobby')}}}}
-function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+/* schedina di un piano: colore che scende dall'oro al viola, sfondo dall'archivio, anteprima dei chibi dei nemici a destra;
+   l'ultimo piano è grande il doppio, con l'illustrazione del boss come sfondo e il suo chibi a destra */
+const HELL_BG=['bg_c05','bg_roma','bg_egitto','bg_sengoku','bg_c10','bg_battle','bg_neon','bg_team','bg_orbit'];
+function hellCard(f,H){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.id==='hell-'+f),last=f===HELL_N;
+ const ks=st?[...new Set(st.waves.flat().map(q=>q.k))].filter(k=>EN[k]):[],bk=ks.find(k=>EN[k].boss),hu=(405-(f-1)*12)%360;
+ const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
+ const rw=ms?(H.got[f]?'✔ ':'★ ')+esc(ms.t):`${dfmt(Math.round(goldRef()*(.3+.1*f)/50)*50)} oro${f>=6?' + 5 💎':''}`;
+ return`<div class="hrow${done?' ok':''}${last?' top':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
+  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b><small>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}${last&&bk?' · '+esc(EN[bk].n):''}</small><span class="hr">${rw}</span></span>
+  <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
+function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;if(!STAGES.some(s=>s.hell)&&hellOpen())hellBuild();
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
  const days=7-((new Date().getDay()+6)%7);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila, sempre più duri. La vita non si ricarica: solo +10% tra un piano e l'altro. Se perdi o ti fermi, si ricomincia dal piano 1. La torre cambia tra ${days} ${days===1?'giorno':'giorni'}.</p>
-  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>{const f=HELL_N-k,ms=HELL_MS[f],done=H.best>=f;return`<div class="hrow${done?' ok':''}${f===HELL_N?' top':''}"><span class="hf">${f}</span><span class="hw">${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</span><span class="hr">${ms?(H.got[f]?'✔ ':'')+esc(ms.t):`${150*f+100} oro${f>=6?' + 5 💎':''}`}</span></div>`}).join('')}</div>
+  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H)).join('')}</div>
   <p class="sub">Record della settimana: <b>piano ${H.best}</b>${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''}. Ogni piano vinto paga sempre oro; i premi ★ si ottengono una volta a settimana.</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra (${HELL_COST} ⚡)</button></div></div>`;
  ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun}

@@ -893,8 +893,18 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .gch b{font:900 18px Cinzel,serif;color:#ffd36b}.gch p{margin:3px 0 6px;font-size:13px;line-height:1.3}.gch small{display:block;font-size:12px;opacity:.85}
 .gch.lock{filter:saturate(.3) brightness(.7)}
 .hlad{display:flex;flex-direction:column;gap:4px;margin:8px 0;max-height:46vh;overflow-y:auto}
-.hrow{display:grid;grid-template-columns:34px 70px 1fr;align-items:center;gap:8px;background:#22102e;border:1px solid #5a2a7a;border-radius:10px;padding:6px 8px;font-size:13px}
-.hrow .hf{font:900 18px Cinzel,serif;color:#ff8a3a;text-align:center}.hrow .hw{opacity:.75;font-size:12px}.hrow.ok{border-color:#7dff9a;background:#163020}.hrow.top{border:2px solid #ff3a6a;background:linear-gradient(90deg,#4a0a2a,#22102e)}
+.hlad{gap:8px;max-height:58vh;padding:2px}
+.hrow{position:relative;flex:0 0 auto;display:grid;grid-template-columns:48px 1fr 46%;align-items:center;gap:6px;height:84px;padding:0 0 0 6px;border-radius:14px;overflow:hidden;border:2px solid var(--hc2);
+ background:linear-gradient(90deg,var(--hc) 0%,var(--hc) 28%,transparent 62%),linear-gradient(0deg,#0007,#0000 60%),var(--bg) center/cover;box-shadow:0 4px 14px #0009,inset 0 0 18px #0008;color:#fff;font-size:13px;text-align:left}
+.hrow .hf{font:900 32px/1 Cinzel,serif;color:#fff;text-align:center;text-shadow:0 0 10px var(--hc2),0 2px 3px #000}
+.hrow .hin{display:flex;flex-direction:column;gap:1px;min-width:0;text-shadow:0 1px 3px #000}
+.hrow .hin b{font:900 15px Cinzel,serif;color:var(--hc2);filter:brightness(1.25)}.hrow .hin small{font-size:11px;opacity:.9}.hrow .hr{font-size:12px;font-weight:700;line-height:1.2}
+.hrow .hch{position:relative;height:100%;display:flex;justify-content:flex-end;align-items:flex-end;padding-right:4px}
+.hrow .hch i{display:block;width:34%;height:92%;margin-left:-6%;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000)}
+.hrow .hok{position:absolute;top:5px;right:6px;width:22px;height:22px;border-radius:50%;background:#1faa55;display:grid;place-items:center;font-size:13px;box-shadow:0 0 8px #3dff8a;z-index:2}
+.hrow.ok{filter:saturate(.85)}
+.hrow.top{height:168px;border-width:3px;background:linear-gradient(90deg,#000c 0%,#0009 30%,transparent 58%),var(--bg) center 22%/cover;box-shadow:0 0 22px var(--hc2),inset 0 0 26px #000a}
+.hrow.top .hf{font-size:44px}.hrow.top .hin b{font-size:20px}.hrow.top .hch i{width:100%;height:96%;margin:0}
 .hellp h2{color:#ff8a3a}.hcards{display:flex;gap:8px;justify-content:center;margin:8px 0}.hcards .cc{width:96px}
 
 /* scelte della storia, menu Trama, Ricordi */
@@ -1019,10 +1029,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.123 · aggiornato il 09/12/2026 19:15</div>
+<div id="verTag">v2.124 · aggiornato il 09/12/2026 19:17</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209191527';if(location.protocol==='file:')return;
+(function(){var B='20261209191703';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4049,11 +4059,21 @@ function hellPay(f){const H=hellS(),out=[];const g=Math.round(goldRef()*(.3+.1*f
   <div class="row2">${end?'<button class="btn" type="button" id="hOut">Torna al menu</button>':`<button class="btn2" type="button" id="hQuit">Abbandona</button><button class="btn" type="button" id="hNext">Piano ${f+1} ▸</button>`}</div>`;
  $('over').classList.add('on');
  if(end){HR=null;$('hOut').onclick=()=>show('lobby')}else{$('hNext').onclick=()=>{HR.f=f+1;$('over').classList.remove('on');hellGo(f+1)};$('hQuit').onclick=()=>{HR=null;show('lobby')}}}}
-function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+/* schedina di un piano: colore che scende dall'oro al viola, sfondo dall'archivio, anteprima dei chibi dei nemici a destra;
+   l'ultimo piano è grande il doppio, con l'illustrazione del boss come sfondo e il suo chibi a destra */
+const HELL_BG=['bg_c05','bg_roma','bg_egitto','bg_sengoku','bg_c10','bg_battle','bg_neon','bg_team','bg_orbit'];
+function hellCard(f,H){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.id==='hell-'+f),last=f===HELL_N;
+ const ks=st?[...new Set(st.waves.flat().map(q=>q.k))].filter(k=>EN[k]):[],bk=ks.find(k=>EN[k].boss),hu=(405-(f-1)*12)%360;
+ const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
+ const rw=ms?(H.got[f]?'✔ ':'★ ')+esc(ms.t):`${dfmt(Math.round(goldRef()*(.3+.1*f)/50)*50)} oro${f>=6?' + 5 💎':''}`;
+ return`<div class="hrow${done?' ok':''}${last?' top':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
+  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b><small>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}${last&&bk?' · '+esc(EN[bk].n):''}</small><span class="hr">${rw}</span></span>
+  <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp?v=5)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
+function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;if(!STAGES.some(s=>s.hell)&&hellOpen())hellBuild();
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
  const days=7-((new Date().getDay()+6)%7);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila, sempre più duri. La vita non si ricarica: solo +10% tra un piano e l'altro. Se perdi o ti fermi, si ricomincia dal piano 1. La torre cambia tra ${days} ${days===1?'giorno':'giorni'}.</p>
-  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>{const f=HELL_N-k,ms=HELL_MS[f],done=H.best>=f;return`<div class="hrow${done?' ok':''}${f===HELL_N?' top':''}"><span class="hf">${f}</span><span class="hw">${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</span><span class="hr">${ms?(H.got[f]?'✔ ':'')+esc(ms.t):`${150*f+100} oro${f>=6?' + 5 💎':''}`}</span></div>`}).join('')}</div>
+  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H)).join('')}</div>
   <p class="sub">Record della settimana: <b>piano ${H.best}</b>${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''}. Ogni piano vinto paga sempre oro; i premi ★ si ottengono una volta a settimana.</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra (${HELL_COST} ⚡)</button></div></div>`;
  ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun}
