@@ -3,7 +3,7 @@
    I mondi della v1 (capitoli 4-11) escono dalla storia: restano nel codice per la futura sezione Bonus.
    Grafica provvisoria: sfondi, mappe e nemici riusano quelli esistenti finché non arrivano le illustrazioni dedicate. */
 
-/* ultimo livello (boss) di un capitolo: le epoche ne hanno 7, i filler 5 */
+/* ultimo livello (boss) di un capitolo: epoche e filler ne hanno 7 */
 const lastOf=c=>{let id=null;STAGES.forEach(s=>{if(s.ch===c&&!s.world)id=s.id});return id};
 const doneCh=c=>{const l=lastOf(c);return !!l&&(S.stars[l]||0)>0};
 
@@ -141,6 +141,11 @@ Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],
  [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
+/* ogni capitolo, anche i filler, ha 7 livelli: ai filler (5 livelli) se ne aggiungono 2 prima del boss.
+   Testi provvisori (senza dialoghi) finché l'area Storia non scrive le scene dedicate. */
+EPOCHE.forEach(E=>{if(E.kind!=='filler'||E.lv.length!==5)return;const bn=EP_SPK[E.boss]||'il nemico';
+ E.lv.splice(4,0,{t:'l\'agguato lungo la strada',sit:`Gli scagnozzi di ${bn} tendono un agguato alla squadra: bisogna aprirsi la strada.`,pre:[],post:[],gen:1},
+  {t:'l\'ultima difesa',sit:`Le guardie più fidate di ${bn} sbarrano il passo: dietro di loro c'è lo scontro finale.`,pre:[],post:[],gen:1})});
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
  const LB=E.lab||((E.kind==='epoca'?'Epoca ':'Filler ')+E.num);CHAPTERS[c]={n:LB+' · '+E.n,lab:LB,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
@@ -154,6 +159,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
    gold:Math.round(3000*Math.pow(1.08,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
    gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
+  STAGES[ins].obj=stObj(c,s,boss);/* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
   const pre=[...V.pre],post=[...V.post];
   if(s===0){const P=EPOCHE[j-1];if(P&&P.after)pre.unshift(...P.after);if(E.pres)pre.push(...E.pres)}
@@ -267,3 +273,7 @@ V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_
  const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
 
+
+/* salvataggi di prima dei filler a 7 livelli: il boss era il livello 5, ora è il 7 */
+if(!S.fl7){EPOCHE.forEach((E,j)=>{if(E.kind!=='filler')return;const c=4+j,o=c+'-5',n=c+'-7';
+ if(S.stars[o]!=null&&S.stars[n]==null){S.stars[n]=S.stars[o];delete S.stars[o];['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}});S.fl7=1;save()}
