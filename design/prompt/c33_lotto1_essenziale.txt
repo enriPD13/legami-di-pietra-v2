@@ -1,0 +1,19 @@
+1. c33 bg, fantastic Byzantium, living mosaics, Greek fire, golden automata, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c33 map, illustrated fantasy parchment map seen from above, fantastic Byzantium, living mosaics, Greek fire, golden automata, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c33 mob0, living mosaic warrior, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fantastic Byzantium, living mosaics, Greek fire, golden automata
+
+4. c33 mob1, golden automaton bird, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fantastic Byzantium, living mosaics, Greek fire, golden automata
+
+5. c33 mob2, Greek fire siphon soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fantastic Byzantium, living mosaics, Greek fire, golden automata
+
+6. c33 mob3, Hippodrome actress-guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fantastic Byzantium, living mosaics, Greek fire, golden automata
+
+7. c33 boss sprite, Teodata, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c33 boss carta, Teodata, villain of this world (imperatrice-attrice dell'Ippodromo), stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c33 recluta chibi, Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c33 recluta carta, Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

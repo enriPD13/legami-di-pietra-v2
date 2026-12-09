@@ -1,0 +1,19 @@
+1. c100 bg, fall of the Berlin Wall, checkpoints, East and West, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c100 map, illustrated fantasy parchment map seen from above, fall of the Berlin Wall, checkpoints, East and West, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c100 mob0, border guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of the Berlin Wall, checkpoints, East and West
+
+4. c100 mob1, Stasi agent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of the Berlin Wall, checkpoints, East and West
+
+5. c100 mob2, living wall segment, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of the Berlin Wall, checkpoints, East and West
+
+6. c100 mob3, border dog, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of the Berlin Wall, checkpoints, East and West
+
+7. c100 boss sprite, Kanzlerin Rautenmutti, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c100 boss carta, Kanzlerin Rautenmutti, villain of this world (historical figure), beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c100 recluta chibi, Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: fall of the Berlin Wall, checkpoints, East and West, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c100 recluta carta, Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: fall of the Berlin Wall, checkpoints, East and West, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

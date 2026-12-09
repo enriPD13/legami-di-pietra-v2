@@ -1,0 +1,7 @@
+18. c04 set guerriero, Upper Paleolithic warrior equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+
+19. c04 set mago, Upper Paleolithic mage equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+
+20. c04 set arciere, Upper Paleolithic archer equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+
+21. c04 set ladro, Upper Paleolithic rogue equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text

@@ -1,0 +1,19 @@
+1. c59 bg, El Dorado myth, golden city, jungle, lake Guatavita, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c59 map, illustrated fantasy parchment map seen from above, El Dorado myth, golden city, jungle, lake Guatavita, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c59 mob0, golden statue guardian, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: El Dorado myth, golden city, jungle, lake Guatavita
+
+4. c59 mob1, jaguar, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: El Dorado myth, golden city, jungle, lake Guatavita
+
+5. c59 mob2, gold-mad prospector, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: El Dorado myth, golden city, jungle, lake Guatavita
+
+6. c59 mob3, feathered serpent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: El Dorado myth, golden city, jungle, lake Guatavita
+
+7. c59 boss sprite, Itzel, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c59 boss carta, Itzel, villain of this world (signora della città d'oro), stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c59 recluta chibi, Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: El Dorado myth, golden city, jungle, lake Guatavita, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c59 recluta carta, Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: El Dorado myth, golden city, jungle, lake Guatavita, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

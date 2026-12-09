@@ -1,0 +1,7 @@
+18. c66 set guerriero, Edo Japan warrior equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+
+19. c66 set mago, Edo Japan mage equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+
+20. c66 set arciere, Edo Japan archer equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+
+21. c66 set ladro, Edo Japan rogue equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text

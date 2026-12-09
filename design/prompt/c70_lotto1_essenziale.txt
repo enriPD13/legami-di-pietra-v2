@@ -1,0 +1,19 @@
+1. c70 bg, Louis XIV, Versailles, hall of mirrors, royal hunts, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c70 map, illustrated fantasy parchment map seen from above, Louis XIV, Versailles, hall of mirrors, royal hunts, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c70 mob0, Swiss guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Louis XIV, Versailles, hall of mirrors, royal hunts
+
+4. c70 mob1, king's musketeer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Louis XIV, Versailles, hall of mirrors, royal hunts
+
+5. c70 mob2, scheming courtier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Louis XIV, Versailles, hall of mirrors, royal hunts
+
+6. c70 mob3, royal stag, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Louis XIV, Versailles, hall of mirrors, royal hunts
+
+7. c70 boss sprite, Madame de Maintenon, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c70 boss carta, Madame de Maintenon, villain of this world (historical figure), beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c70 recluta chibi, Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c70 recluta carta, Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

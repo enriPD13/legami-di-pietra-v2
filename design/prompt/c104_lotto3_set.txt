@@ -1,0 +1,7 @@
+13. c104 set guerriero, Vespero warrior equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+
+14. c104 set mago, Vespero mage equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+
+15. c104 set arciere, Vespero archer equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+
+16. c104 set ladro, Vespero rogue equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text

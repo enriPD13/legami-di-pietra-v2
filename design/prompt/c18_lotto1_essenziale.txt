@@ -1,0 +1,19 @@
+1. c18 bg, Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c18 map, illustrated fantasy parchment map seen from above, Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c18 mob0, Macedonian phalangite with sarissa, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria
+
+4. c18 mob1, Persian Immortal guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria
+
+5. c18 mob2, Indian war elephant, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria
+
+6. c18 mob3, scroll-wielding Alexandrian scholar, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria
+
+7. c18 boss sprite, Olimpiade d'Epiro, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c18 boss carta, Olimpiade d'Epiro, villain of this world (historical figure), beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c18 recluta chibi, Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c18 recluta carta, Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

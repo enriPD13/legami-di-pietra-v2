@@ -1,0 +1,19 @@
+1. c35 bg, desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c35 map, illustrated fantasy parchment map seen from above, desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c35 mob0, dune raider, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors
+
+4. c35 mob1, sand jinn, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors
+
+5. c35 mob2, hunting falcon, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors
+
+6. c35 mob3, desert lion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors
+
+7. c35 boss sprite, Layla, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c35 boss carta, Layla, villain of this world (historical figure), stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c35 recluta chibi, Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c35 recluta carta, Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

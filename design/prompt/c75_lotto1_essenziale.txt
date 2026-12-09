@@ -1,0 +1,19 @@
+1. c75 bg, Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c75 map, illustrated fantasy parchment map seen from above, Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c75 mob0, galvanic creature, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein
+
+4. c75 mob1, Alpine wolf, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein
+
+5. c75 mob2, castle raven, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein
+
+6. c75 mob3, lab assistant, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein
+
+7. c75 boss sprite, Victor Frankenstein, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c75 boss carta, Victor Frankenstein, villain of this world (historical figure), adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c75 recluta chibi, Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c75 recluta carta, Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

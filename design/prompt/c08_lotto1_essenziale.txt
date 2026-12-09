@@ -1,0 +1,19 @@
+1. c08 bg, Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c08 map, illustrated fantasy parchment map seen from above, Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c08 mob0, Sumerian spearman with bronze helmet, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform
+
+4. c08 mob1, giant canal scorpion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform
+
+5. c08 mob2, animated clay tablet golem, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform
+
+6. c08 mob3, lion with lapis lazuli mane, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform
+
+7. c08 boss sprite, Hammurabi, boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c08 boss carta, Hammurabi, villain of this world (historical figure), adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c08 recluta chibi, Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c08 recluta carta, Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

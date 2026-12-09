@@ -1,0 +1,19 @@
+1. c15 bg, mythological wuxia China, heavenly palace, peach gardens, clouds, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c15 map, illustrated fantasy parchment map seen from above, mythological wuxia China, heavenly palace, peach gardens, clouds, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c15 mob0, heavenly soldier with halberd, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: mythological wuxia China, heavenly palace, peach gardens, clouds
+
+4. c15 mob1, bull demon, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: mythological wuxia China, heavenly palace, peach gardens, clouds
+
+5. c15 mob2, nine-tailed fox spirit, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: mythological wuxia China, heavenly palace, peach gardens, clouds
+
+6. c15 mob3, peach orchard guardian, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: mythological wuxia China, heavenly palace, peach gardens, clouds
+
+7. c15 boss sprite, Xiwangmu, boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c15 boss carta, Xiwangmu, villain of this world (custode delle pesche dell'immortalità  (lui gliele ruba)), stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c15 recluta chibi, Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c15 recluta carta, Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

@@ -1,0 +1,19 @@
+1. c37 bg, Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+
+2. c37 map, illustrated fantasy parchment map seen from above, Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+
+3. c37 mob0, hippogriff, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles
+
+4. c37 mob1, Saracen knight, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles
+
+5. c37 mob2, animated enchanted armor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles
+
+6. c37 mob3, Pyrenees giant, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles
+
+7. c37 boss sprite, Orlando, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+
+8. c37 boss carta, Orlando, villain of this world (historical figure), adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+
+9. c37 recluta chibi, Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+
+10. c37 recluta carta, Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
