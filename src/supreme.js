@@ -21,6 +21,7 @@ const SUP={
  iska:{n:'Nube di Brace',k:'skill',need:3,c:['#ffcf3a','#ff6a1a'],p:'fire',d:'Riempi usando 3 abilità. Colpisce tutti (ATK ×3) e i nemici aspettano 1 turno in più.'},
  catalhoyuk:{n:'Festa del Raccolto',k:'hit',need:4,c:['#2a8aff','#ffe2a0'],p:'water',d:'Riempi subendo 4 attacchi. Cura il 20%, poi il 5% a turno per 3 turni.'},
  selvaggia:{n:'Pugno della Foresta',k:'low',v:.4,c:['#ff3a2a','#ffb04a'],p:'fire',d:'Si carica quando la squadra scende sotto il 40% di vita. Colpo al bersaglio (ATK ×9) e la squadra fa +30% danni per 2 turni.'},
+ enheduanna:{n:'Inno alla Luna',k:'el',el:'water',need:15,c:['#2a6aff','#e8f0ff'],p:'water',d:'Riempi con 15 gemme blu. Colpisce tutti (ATK ×4) e cura il 10%.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
 const supOk=h=>!!SUP[h.id]&&(hr(h)>=3||hev(h)>=3);
 let SUPS={};
@@ -71,6 +72,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'iska':hitAll(3);all.forEach(q=>{q.turns+=1;float(q.x,q.y-q.h-20,'+1','#ffe27a',1)});break;
   case'catalhoyuk':{const v=Math.round(team.max*.2);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1);SUPS.hot=3;SUPS.hotv=.05;break}
   case'selvaggia':if(f)hitFoe(f,dmgVs(f,a*9,u.el),u.el,1);SUPS.atk=3;float(150,340,'+30% danni','#ffb04a',1);break;
+  case'enheduanna':{hitAll(4);const v=Math.round(team.max*.1);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1);break}
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa: parte la Suprema di chi è carico, una alla volta */

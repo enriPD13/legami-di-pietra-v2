@@ -130,7 +130,8 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 /* grafica vera dei capitoli (design/guida-immagini.md): sfondo bg_cNN, mappa map_cNN, nemici spr_cNN_0-3, boss spr_cNN_b */
 const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne'],5:['Raptor da guardia',"Catapulta d'osso",'Triceratopo da soma','Fuochista della tribù'],
  6:['Toro selvatico','Spaventapasseri di spighe','Predone delle colline','Toro dipinto'],
- 7:['Cinghiale sacro','Ninfa di corteccia','Spirito della sorgente','Taglialegna di Ruk']};
+ 7:['Cinghiale sacro','Ninfa di corteccia','Spirito della sorgente','Taglialegna di Ruk'],
+ 8:['Soldato di Lagash','Scorpione del canale','Tavoletta vivente','Leone di Ur']};
 /* capitoli che non hanno ancora le carte dei nemici comuni nel Bestiario (lotto 2) */
 const EP_NOCARD=new Set([]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
