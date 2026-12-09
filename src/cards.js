@@ -6,7 +6,7 @@
    - 5 Punti Busta per ogni busta aperta, da scambiare con una carta precisa
    - Scelta del Destino: si sceglie 1 carta coperta tra le 5 di una busta aperta da un altro collezionista,
      consumando energia (max 5, 1 ogni 12 ore) in base alla carta più rara
-   - Missioni giornaliere: completandone 3 su 5 si ricevono 4 Clessidre
+   - Missioni giornaliere: vedi missioni.js (10 missioni al giorno, 5 forzieri)
    Grafica, nomi e carte sono tutti di questo gioco. */
 const RAR=[null,{s:'◆',n:'Comune'},{s:'◆◆',n:'Non comune'},{s:'◆◆◆',n:'Rara'},{s:'◆◆◆◆',n:'Rarissima'},{s:'★',n:'Illustrazione'},{s:'★★',n:'Illustrazione speciale'},{s:'★★★',n:'Immersiva'},{s:'♛',n:'Corona'}];
 const PTS_COST={1:35,2:70,3:150,4:500,5:400,6:1250,7:1500,8:2500};
@@ -70,14 +70,12 @@ function renderBuste(){const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12
  <h3 class="sub">Scelta del Destino <span class="hearts">${'♥'.repeat(wh)}${'♡'.repeat(5-wh)}</span></h3>
  <p class="note">${wnext?`Prossimo cuore tra <b id="bt2">${fmtT(wnext)}</b> · `:''}Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una.</p>
  <div class="wplist">${wpOffers().map(o=>{const used=c.wpUsed[o.id],cost=WP_COST(Math.max(...o.cards.map(x=>x.r)));return`<button type="button" class="wp${used?' used':''}" data-w="${o.id}"${used?' disabled':''}><span class="wph"><b>${esc(o.who)}</b><span>${used?'scelta fatta':'♥'.repeat(cost)}</span></span><span class="wpc">${o.cards.map(x=>cardFace(x,{small:1})).join('')}</span></button>`}).join('')}</div>
- <h3 class="sub">Missioni giornaliere <span class="note">${done}/5</span></h3>
- <ul class="dm">${MISS.map(([k,t])=>`<li class="${c.dm.done[k]?'ok':''}">${c.dm.done[k]?'✔':'○'} ${t}</li>`).join('')}</ul>
- <button type="button" class="btn2" id="dmClaim"${done>=3&&!c.dm.claimed?'':' disabled'}>${c.dm.claimed?'Ricompensa ritirata · torna domani':'Completane 3: ricevi 4 ⏳ Clessidre e '+DIA_GAIN.daily+' 💎'}</button>`;
+ <button type="button" class="btn2 wide" id="dmOpen">Missioni del giorno ›</button>`;
  $('buste').querySelectorAll('.pk').forEach(b=>b.onclick=()=>{packSel=+b.dataset.i;renderBuste()});
  $('openPk').onclick=()=>openPack(packSel);if($('useHg'))$('useHg').onclick=()=>useHourglass('pack');
  $('ptsX').onclick=ptsExchange;$('rates').onclick=showRates;
  $('buste').querySelectorAll('.wp:not(.used)').forEach(b=>b.onclick=()=>wonderPick(b.dataset.w));
- $('dmClaim').onclick=()=>{c.dm.claimed=1;c.hg+=4;addDia(DIA_GAIN.daily);save();toast('+4 Clessidre busta · +'+DIA_GAIN.daily+' 💎');renderBuste()};
+ $('dmOpen').onclick=()=>openQuests();
  clearInterval(bTimer);bTimer=setInterval(()=>{if(!$('v-summon').classList.contains('on')){clearInterval(bTimer);return}const c2=ensureC();if(Math.floor(c2.pst/H12)!==avail||Math.floor(c2.wst/H12)!==wh){renderBuste();return}
   if($('bt1'))$('bt1').textContent=fmtT(H12-(c2.pst%H12));if($('bt2'))$('bt2').textContent=fmtT(H12-(c2.wst%H12))},1000)}
 function useHourglass(kind){const c=ensureC(),isP=kind==='pack',have=isP?c.hg:c.whg,need=Math.ceil((H12-((isP?c.pst:c.wst)%H12))/H1),use=Math.min(have,need);

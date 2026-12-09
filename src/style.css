@@ -950,3 +950,23 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .snold.snl{translate:-58% 0;rotate:-7deg;transition:translate .8s ease-in,rotate .8s ease-in}
 .snold.snr{translate:58% 0;rotate:7deg;transition:translate .8s ease-in,rotate .8s ease-in}
 .snp.a2 .snold.snl,.snp.a2 .snold.snr{translate:0 0;rotate:0deg}
+/* missioni del giorno */
+.qtop{display:flex;justify-content:space-between;align-items:baseline;margin:2px 4px 6px;color:#fff}.qtop small{color:#cdb8ff}
+.qtrack{position:relative;height:74px;margin:4px 30px 8px 8px}
+.qline{position:absolute;left:0;right:0;top:30px;height:10px;border-radius:6px;background:#0007;box-shadow:inset 0 1px 3px #000}
+.qline i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#39ff6a,#ffd21a);box-shadow:0 0 8px #ffd21a}
+.qch{position:absolute;top:0;transform:translateX(-50%);width:50px;background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;filter:grayscale(.75) brightness(.7)}
+.qch .qchs{width:46px;height:40px}.qch small{font:900 12px Nunito;color:#fff;text-shadow:0 1px 2px #000}
+.qch.rdy{filter:none;animation:qbob 1.1s ease-in-out infinite}.qch.rdy .qchs{filter:drop-shadow(0 0 6px var(--cc)) drop-shadow(0 0 12px #fff8)}
+.qch.got{filter:none;opacity:.75}
+@keyframes qbob{50%{transform:translateX(-50%) translateY(-4px) rotate(-4deg)}}
+.qlist{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
+.qm{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;background:#0005;border:1px solid #ffffff1a}
+.qm.done:not(.got){border-color:#39ff6a;box-shadow:0 0 8px #39ff6a55 inset}.qm.got{opacity:.55}
+.qmt{flex:1;min-width:0}.qmt b{display:block;font:800 13px/1.2 Nunito;color:#fff;margin-bottom:4px}
+.qbar{position:relative;height:13px;border-radius:7px;background:#0008;overflow:hidden}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#2fa8ff,#39ff6a)}
+.qbar span{position:absolute;inset:0;display:grid;place-items:center;font:800 9px Nunito;color:#fff;text-shadow:0 1px 1px #000}
+.qmr{display:flex;flex-direction:column;align-items:center;width:62px;text-align:center}.qmr .dic{width:26px;height:26px}.qmr small{font:700 9px/1.1 Nunito;color:#ffe9a8}
+.qgo{padding:6px 10px;font-size:13px;min-width:0}.qsw{padding:4px 9px;font-size:16px;min-width:0}
+.qok{width:38px;text-align:center;font:900 18px Nunito;color:#39ff6a}.qok.off{color:#ffffff44}

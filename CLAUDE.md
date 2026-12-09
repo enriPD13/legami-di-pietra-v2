@@ -12,7 +12,7 @@ Ogni sessione lavora su **una sola area**. All'inizio leggi questo file e poi il
 |---|---|---|
 | 1. Storia | `design/storia.md` | `src/story.js`, testi in `src/dragon.js`, `src/guest.js`, frasi `q` e `NEWS` in `src/game.js` |
 | 2. Grafica | `design/grafica.md` | `src/style.css`, `src/icons.js`, `src/fx.js`, `docs/img/`, `art-raw/`, `tools/make_*.py`, `tools/cut_*.py` |
-| 3. Meccaniche | `design/meccaniche.md` | `src/game.js`, `src/battle.js`, `src/gear.js`, `src/sets.js`, `src/reclute.js`, `src/evo.js`, `src/energy.js`, `src/hell.js`, `src/daily.js`, `src/supreme.js`, `src/balance.js`, `src/curves.json`, `tools/sim/` |
+| 3. Meccaniche | `design/meccaniche.md` | `src/game.js`, `src/battle.js`, `src/gear.js`, `src/sets.js`, `src/reclute.js`, `src/evo.js`, `src/energy.js`, `src/hell.js`, `src/daily.js`, `src/supreme.js`, `src/missioni.js`, `src/balance.js`, `src/curves.json`, `tools/sim/` |
 
 Se una richiesta tocca un'altra area, falla pure, ma annotalo nel documento di quell'area (sezione "Registro").
 Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con fonti).
