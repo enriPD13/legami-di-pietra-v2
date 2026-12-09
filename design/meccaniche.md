@@ -107,3 +107,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 2026-12-09 (v2, da sessione Grafica): Suprema di Gilgamesh «Colpo di Uruk» (4 colpi subiti, tutti ATK ×5, +30% danni 2 turni) e di Axotas «Salto del Toro» (3 catene da 6+, ATK ×7 al bersaglio, +1 turno di attesa ai nemici). Da bilanciare.
 
 - 2026-12-09 (v2): **nuovo sistema di rarità e fusione** (C → LMAX) per eroi, reclute, Varianti e oggetti; nuova carta personaggio neon; tetto di livello per rarità (curve estese a 70); migrazione dei salvataggi (`S.rk2`: evoluzione E2…E7 → NC…L, copie Immersiva/Corona → Comuni). Da fare: sistema di acquisizione delle carte e bilanciamento dei costi.
+- 2026-12-09 (v2): **ricarica energia con diamanti senza limite**: +30 ⚡ a 10 💎, il prezzo raddoppia a ogni acquisto (10, 20, 40, 80…), torna a 10 ogni giorno; bloccata quando l'energia è già a 99.
