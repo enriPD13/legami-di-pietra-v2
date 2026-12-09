@@ -154,7 +154,7 @@ function shopBuy(i){const sh=shopState(),o=sh.list[i];if(!o||!shopLeft(sh,i)||S.
  else if(o.t==='h'){const h=HERO[o.id];if(o.r===0){const cc=ensureC().cards;cc['h:'+h.id]=(cc['h:'+h.id]||0)+1}else{const a=rkCounts(h,'h');rkSet(h,'h',o.r,a[o.r]+1)}msg=h.name+' '+RK[o.r].k}
  else{const c=CARD[o.id];if(c)grant(c);msg=c?c.n:''}
  save();setGold();toast(msg+' acquistato');renderShop()}
-function shopHTML(){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
+function shopHTML(k){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
  const row=(o,i)=>{const left=shopLeft(sh,i),tot=left+(sh.b[i]||0),sold=!left,can=!sold&&S.gold>=o.p;let bg='',fit='',col='#d6dde8',badge='',name='',sub='',ic='';
   if(o.t==='i'){const it=ITEM[o.id];col=RK[o.s||0].c;bg=ITEM_ART.has(o.id)?`img/item_${o.id}.jpg`:'';if(!bg)ic=`<span class="shic">${icon(it.k)}</span>`;badge=rkLabel(o.s||0)+clsHex(it.cls||0,'cxh sm');name=it.n;sub=`${CLS[it.cls]} · ${it.atk?'ATK +'+Math.round(it.atk*ISTAR[o.s||0]):'HP +'+Math.round(it.hp*ISTAR[o.s||0])}`}
   else if(o.t==='h'){const h=HERO[o.id];col=RK[o.r].c;bg=A[h.card]||A[h.chibi]||'';badge=rkLabel(o.r)+clsHex(h.cls,'cxh sm');name=h.name;sub=`Carta ${RK[o.r].n} · vale ${Math.pow(2,o.r)} ${o.r?'copie Comuni':'copia Comune'}`}
@@ -162,4 +162,4 @@ function shopHTML(){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
   return`<div class="shi${sold?' sold':''}${fit}${o.r>=7||o.s>=7?' lmax':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${ic}<span class="shtop">${badge}</span>
    <div class="shbot"><b>${esc(name)}</b><small>${sub}</small><span class="shq">Disponibili ${left}/${tot}</span><button type="button" class="btn2" data-sb="${i}"${can?'':' disabled'}>${sold?'Esaurito':o.p.toLocaleString('it-IT')+' oro'}</button></div></div>`};
  const sec=(t,k)=>{const l=sh.list.map((o,i)=>[o,i]).filter(([o])=>o.t===k);return l.length?`<h3 class="shh">${t}</h3>${l.map(([o,i])=>row(o,i)).join('')}`:''};
- return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${sec('Carte personaggio','h')}${sec('Equipaggiamento','i')}${sec('Carte da collezione','c')}`}
+ return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${k?sec({h:'Carte personaggio',i:'Equipaggiamento',c:'Carte da collezione'}[k],k):sec('Carte personaggio','h')+sec('Equipaggiamento','i')+sec('Carte da collezione','c')}`}

@@ -504,11 +504,11 @@ document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('mod
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
-let shopTab='buy';
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
+let shopTab='h';
+document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
- if(shopTab==='buy'){$('shop').innerHTML=shopHTML();$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
+ if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
  else $('shop').innerHTML=S.inv.length?S.inv.map(x=>{const it=invItem(x.u),by=equippedBy(x.u);return`<div class="item"><div class="ico">${itemTile(it.id,{u:x.u})}<b>${esc(it.n)}${it.s?' '+'✦'.repeat(it.s):''}</b></div><span class="cls">${CLS[it.cls]}${by?' · su '+by.name:''}</span><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${x.u}">Vendi ${Math.round(it.price/4).toLocaleString('it-IT')}</button></div>`}).join(''):'<p class="note">Ancora nessun oggetto.</p>';
  $('shop').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.id];if(S.gold<it.price)return;S.gold-=it.price;S.inv.push({u:S.uid++,id:it.id});save();setGold();renderShop();toast(it.n+' acquistato')});
  $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=Math.round(it.price/4);save();setGold();renderShop();toast('Venduto')})}

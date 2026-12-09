@@ -1065,13 +1065,26 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .shi .shbot .btn2{margin-top:3px;padding:6px 4px;font-size:13px;border-color:var(--nc)}
 .shi.sold{filter:grayscale(.8) brightness(.6)}
 .shi.lmax{border-image:linear-gradient(135deg,#ff3a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff) 1;animation:rkhue 4s linear infinite}
+/* Bottega: lo sfondo del negozio occupa tutto lo schermo e resta fermo; menu a colonne in alto; listini più piccoli e distanziati */
+#v-shop{background:none!important;border-radius:0;margin:0;padding:0 0 12px}
+body:has(#v-shop.on)::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#120b2240 0,#0000 25%,#0000 60%,#120b2299 100%),url(img/bg_shop.jpg) center/cover no-repeat;filter:saturate(1.2) brightness(1.08)}
+body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
+#v-shop .banner{min-height:54px;padding:0 14px 4px}#v-shop .banner h2{font-size:26px}
+.shtabs{position:sticky;top:0;z-index:5;display:grid!important;grid-template-columns:repeat(5,1fr);gap:4px;margin:0 8px 10px!important;padding:5px;border-radius:14px;background:#120b22b8;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid #e8b85a55}
+.shtabs button{min-height:48px!important;border-radius:10px!important;padding:2px 0!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:11px!important;line-height:1.1}
+.shtabs button i{font-style:normal;font-size:18px}
+#v-shop .items{gap:18px 14px;padding:0 16px}
+#v-shop .shi{width:90%;justify-self:center}
+#v-shop .shn{background:#120b22a8;border-radius:10px;padding:6px 10px}
+#v-shop .shh{display:none}
+#v-shop .item:not(.shi){background:#1a1130d9}
 </style>
 </head>
 <body>
-<div id="verTag">v2.149 · aggiornato il 09/12/2026 20:24</div>
+<div id="verTag">v2.150 · aggiornato il 09/12/2026 20:32</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209202428';if(location.protocol==='file:')return;
+(function(){var B='20261209203222';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1109,7 +1122,7 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 <section id="v-squad"><div id="squad"></div></section>
 <section id="v-summon"><div id="buste"></div></section>
 
-<section id="v-shop"><div class="banner"><h2>Bottega</h2></div><div class="tabs"><button type="button" data-t="buy" aria-pressed="true">Negozio</button><button type="button" data-t="inv" aria-pressed="false">Inventario</button><button type="button" data-t="dia" aria-pressed="false">💎 Diamanti</button></div><div class="items" id="shop"></div></section>
+<section id="v-shop"><div class="banner"><h2>Bottega</h2></div><div class="tabs shtabs"><button type="button" data-t="h" aria-pressed="true"><i>🃏</i>Eroi</button><button type="button" data-t="i" aria-pressed="false"><i>🛡️</i>Oggetti</button><button type="button" data-t="c" aria-pressed="false"><i>📜</i>Collezione</button><button type="button" data-t="inv" aria-pressed="false"><i>🎒</i>Inventario</button><button type="button" data-t="dia" aria-pressed="false"><i>💎</i>Diamanti</button></div><div class="items" id="shop"></div></section>
 
 <nav id="nav" class="hide"><button data-v="lobby" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg><span>Principale</span></button><button data-v="map" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 3v16M15 5v16" stroke="currentColor" stroke-width="2"/></svg><span>Mappa</span></button><button data-v="squad" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><circle cx="16" cy="8" r="3.2" fill="currentColor" opacity=".7"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6zM12 20c0-3 2-6 6-6s4 2 4 6z" fill="currentColor"/></svg><span>Squadra</span></button><button data-v="team" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="3" width="11" height="15" rx="2" fill="currentColor" opacity=".6"/></svg><span>Carte</span></button><button data-v="summon" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4l2.5 8L12 20l-2.5-8z" fill="currentColor"/></svg><span>Buste</span></button><button data-v="shop" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13z" fill="currentColor"/><path d="M8 8a4 4 0 018 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Negozio</span></button></nav>
 </div>
@@ -2986,11 +2999,11 @@ document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('mod
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
-let shopTab='buy';
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
+let shopTab='h';
+document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
- if(shopTab==='buy'){$('shop').innerHTML=shopHTML();$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
+ if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
  else $('shop').innerHTML=S.inv.length?S.inv.map(x=>{const it=invItem(x.u),by=equippedBy(x.u);return`<div class="item"><div class="ico">${itemTile(it.id,{u:x.u})}<b>${esc(it.n)}${it.s?' '+'✦'.repeat(it.s):''}</b></div><span class="cls">${CLS[it.cls]}${by?' · su '+by.name:''}</span><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${x.u}">Vendi ${Math.round(it.price/4).toLocaleString('it-IT')}</button></div>`}).join(''):'<p class="note">Ancora nessun oggetto.</p>';
  $('shop').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.id];if(S.gold<it.price)return;S.gold-=it.price;S.inv.push({u:S.uid++,id:it.id});save();setGold();renderShop();toast(it.n+' acquistato')});
  $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=Math.round(it.price/4);save();setGold();renderShop();toast('Venduto')})}
@@ -3154,7 +3167,7 @@ function shopBuy(i){const sh=shopState(),o=sh.list[i];if(!o||!shopLeft(sh,i)||S.
  else if(o.t==='h'){const h=HERO[o.id];if(o.r===0){const cc=ensureC().cards;cc['h:'+h.id]=(cc['h:'+h.id]||0)+1}else{const a=rkCounts(h,'h');rkSet(h,'h',o.r,a[o.r]+1)}msg=h.name+' '+RK[o.r].k}
  else{const c=CARD[o.id];if(c)grant(c);msg=c?c.n:''}
  save();setGold();toast(msg+' acquistato');renderShop()}
-function shopHTML(){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
+function shopHTML(k){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
  const row=(o,i)=>{const left=shopLeft(sh,i),tot=left+(sh.b[i]||0),sold=!left,can=!sold&&S.gold>=o.p;let bg='',fit='',col='#d6dde8',badge='',name='',sub='',ic='';
   if(o.t==='i'){const it=ITEM[o.id];col=RK[o.s||0].c;bg=ITEM_ART.has(o.id)?`img/item_${o.id}.jpg`:'';if(!bg)ic=`<span class="shic">${icon(it.k)}</span>`;badge=rkLabel(o.s||0)+clsHex(it.cls||0,'cxh sm');name=it.n;sub=`${CLS[it.cls]} · ${it.atk?'ATK +'+Math.round(it.atk*ISTAR[o.s||0]):'HP +'+Math.round(it.hp*ISTAR[o.s||0])}`}
   else if(o.t==='h'){const h=HERO[o.id];col=RK[o.r].c;bg=A[h.card]||A[h.chibi]||'';badge=rkLabel(o.r)+clsHex(h.cls,'cxh sm');name=h.name;sub=`Carta ${RK[o.r].n} · vale ${Math.pow(2,o.r)} ${o.r?'copie Comuni':'copia Comune'}`}
@@ -3162,7 +3175,7 @@ function shopHTML(){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
   return`<div class="shi${sold?' sold':''}${fit}${o.r>=7||o.s>=7?' lmax':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${ic}<span class="shtop">${badge}</span>
    <div class="shbot"><b>${esc(name)}</b><small>${sub}</small><span class="shq">Disponibili ${left}/${tot}</span><button type="button" class="btn2" data-sb="${i}"${can?'':' disabled'}>${sold?'Esaurito':o.p.toLocaleString('it-IT')+' oro'}</button></div></div>`};
  const sec=(t,k)=>{const l=sh.list.map((o,i)=>[o,i]).filter(([o])=>o.t===k);return l.length?`<h3 class="shh">${t}</h3>${l.map(([o,i])=>row(o,i)).join('')}`:''};
- return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${sec('Carte personaggio','h')}${sec('Equipaggiamento','i')}${sec('Carte da collezione','c')}`}
+ return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${k?sec({h:'Carte personaggio',i:'Equipaggiamento',c:'Carte da collezione'}[k],k):sec('Carte personaggio','h')+sec('Equipaggiamento','i')+sec('Carte da collezione','c')}`}
 
 /* ================= EVOLUZIONE DELLE CARTE E SOSTITUZIONI =================
    Personaggi: ogni carta (★ Illustrazione, ★★★ Immersiva, ♛ Corona) conta come copia.

@@ -1047,3 +1047,16 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .shi .shbot .btn2{margin-top:3px;padding:6px 4px;font-size:13px;border-color:var(--nc)}
 .shi.sold{filter:grayscale(.8) brightness(.6)}
 .shi.lmax{border-image:linear-gradient(135deg,#ff3a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff) 1;animation:rkhue 4s linear infinite}
+/* Bottega: lo sfondo del negozio occupa tutto lo schermo e resta fermo; menu a colonne in alto; listini più piccoli e distanziati */
+#v-shop{background:none!important;border-radius:0;margin:0;padding:0 0 12px}
+body:has(#v-shop.on)::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#120b2240 0,#0000 25%,#0000 60%,#120b2299 100%),url(img/bg_shop.jpg) center/cover no-repeat;filter:saturate(1.2) brightness(1.08)}
+body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
+#v-shop .banner{min-height:54px;padding:0 14px 4px}#v-shop .banner h2{font-size:26px}
+.shtabs{position:sticky;top:0;z-index:5;display:grid!important;grid-template-columns:repeat(5,1fr);gap:4px;margin:0 8px 10px!important;padding:5px;border-radius:14px;background:#120b22b8;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid #e8b85a55}
+.shtabs button{min-height:48px!important;border-radius:10px!important;padding:2px 0!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:11px!important;line-height:1.1}
+.shtabs button i{font-style:normal;font-size:18px}
+#v-shop .items{gap:18px 14px;padding:0 16px}
+#v-shop .shi{width:90%;justify-self:center}
+#v-shop .shn{background:#120b22a8;border-radius:10px;padding:6px 10px}
+#v-shop .shh{display:none}
+#v-shop .item:not(.shi){background:#1a1130d9}
