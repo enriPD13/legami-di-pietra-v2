@@ -1099,10 +1099,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 </style>
 </head>
 <body>
-<div id="verTag">v2.159 · aggiornato il 09/12/2026 21:14</div>
+<div id="verTag">v2.160 · aggiornato il 09/12/2026 21:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209211410';if(location.protocol==='file:')return;
+(function(){var B='20261209211521';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4762,7 +4762,7 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
 /* disegno */
 const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].src='img/bg_'+k+'.jpg'});
-function scene(){const wb=WBG[chInfo(stage.ch).bg];const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,430-bh+(bh-430-DYT)*.5),SZ,bh)}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
+function scene(){const wb=WBG[chInfo(stage.ch).bg];const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,365-.585*bh),SZ,bh)/* capitoli 1-3: il bordo anteriore della piattaforma di pietra (58% dell'immagine) sotto i piedi dei personaggi */}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
  const tn=!(wb&&wb.naturalWidth)&&chInfo(stage.ch).tint;if(tn){ctx.save();ctx.globalCompositeOperation='color';ctx.globalAlpha=tn[1];ctx.fillStyle=tn[0];ctx.fillRect(0,-DYT,W,430+DYT);ctx.globalCompositeOperation='soft-light';ctx.globalAlpha=tn[1]*.8;ctx.fillRect(0,-DYT,W,430+DYT);ctx.restore()}
  const v=ctx.createLinearGradient(0,-DYT,0,120-DYT);v.addColorStop(0,'#0008');v.addColorStop(1,'#0000');ctx.fillStyle=v;ctx.fillRect(0,-DYT,W,120);
  for(let i=0;i<9;i++){ctx.fillStyle=`rgba(160,255,230,${.35+.3*Math.sin(t/25+i*2)})`;ctx.beginPath();ctx.arc((i*61+t*.3)%W,180+70*Math.sin(i+t/80),2,0,7);ctx.fill()}}
