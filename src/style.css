@@ -703,8 +703,9 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 .app:has(#v-lobby.on),.app:has(#v-map.on){overflow:hidden}
 #v-lobby.on,#v-map.on{flex:1 1 0;min-height:0;height:auto;display:flex;flex-direction:column}
 #v-lobby.on .lob{flex:1;min-height:0}
-#v-map .map{container-type:size;overflow:hidden;display:grid;place-items:center}
-#v-map .mapin{height:auto;min-width:0;width:min(100cqw,calc(100cqh * 720 / 830))}
+/* la mappa riempie tutto il riquadro in altezza; se è più larga dello schermo si scorre di lato (si centra sulla tappa attuale) */
+#v-map .map{overflow-x:auto;overflow-y:hidden;display:block}
+#v-map .mapin{height:100%;width:auto;aspect-ratio:720/830;min-width:100%;margin:0}
 /* niente scorrimento orizzontale: le file di pulsanti stanno nella larghezza dello schermo */
 .atabs{overflow:visible!important;flex-wrap:wrap!important;justify-content:center}
 #maptabs{display:flex!important;align-items:center;gap:8px;overflow:visible!important;flex-wrap:nowrap!important}

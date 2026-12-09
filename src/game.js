@@ -408,7 +408,9 @@ function renderMap(){
  $('ttl').textContent=chShort(CM[selCh],selCh);/* in alto solo «Capitolo N» / «Epoca N» / «Filler N»: il nome completo sta sopra la mappa */
  $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CM[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
  $('map').querySelectorAll('.node').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!unlocked(i)){toast('Completa prima il livello precedente');return}selStage=i;renderMap();openSheet()});
- renderSheet();requestAnimationFrame(()=>{const m=$('map'),n=m.querySelector('.node.sel')||m.querySelector('.node.next');if(n)m.scrollLeft=n.offsetLeft-m.clientWidth/2})}
+ renderSheet();requestAnimationFrame(()=>{const m=$('map'),ns=[...m.querySelectorAll('.node')],n=m.querySelector('.node.sel')||m.querySelector('.node.next');if(!ns.length)return;
+  /* centra tutte le tappe se ci stanno nello schermo, altrimenti la tappa attuale */
+  const xs=ns.map(e=>e.offsetLeft),a=Math.min(...xs)-40,b=Math.max(...xs)+40;m.scrollLeft=b-a<=m.clientWidth?(a+b)/2-m.clientWidth/2:(n?n.offsetLeft-m.clientWidth/2:0)})}
 function openBonusMap(k){selCh=k;const f=STAGES.findIndex((s,i)=>s.ch===k&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===k);mapKeep=1;show('map')}
 function openSheet(){$('sheet').classList.add('open');$('sheetBg').classList.add('open')}
 function closeSheet(){$('sheet').classList.remove('open');$('sheetBg').classList.remove('open')}
