@@ -1069,3 +1069,11 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .shi .shtop .rkb[style]{color:var(--nc);border-color:var(--nc);font-size:10px;letter-spacing:.5px}
 #v-shop .banner{display:none}/* il titolo «Bottega» sta nella barra in alto */
 #v-shop .shtabs{margin-top:6px!important}
+.shtabs{position:static}/* il menu scorre con la pagina */
+/* illustrazioni che non sono carte (forzieri, oro, buste, clessidre…): schede quadrate più piccole, tre per riga */
+#v-shop .sqrow{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#v-shop .shi.sq{width:100%;aspect-ratio:auto;border-width:2px;border-radius:12px}
+.shi.sq .shbg{bottom:auto;height:auto;aspect-ratio:1}.shi.sq{display:flex;flex-direction:column;justify-content:flex-start}
+.shi.sq .shbg{position:relative;inset:auto;width:100%}.shi.sq .shbg::after{background:linear-gradient(180deg,#0000 55%,#000c)}
+.shi.sq .shbot{padding:4px 5px 6px;background:#0b0716}.shi.sq .shbot b{font-size:11px}.shi.sq .shbot small{font-size:9.5px}
+.shi.sq .shbot .btn2{font-size:11px;padding:4px 2px}.shi.sq .shtop .rkb{display:none}.shi.sq .shq{font-size:10px}
