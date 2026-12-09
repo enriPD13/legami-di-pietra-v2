@@ -29,12 +29,13 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
  ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
  HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest||h.rc?[]:[HP[h.id]],cat:h.guest?'guest':'hero'});
-  addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:h.guest?['valle','antichi','futuri']:[HP[h.id]],cat:'spec',fx:'holo'});
-  addCard({id:'c:'+h.id,t:'hero',r:8,n:h.name+' · corona',hero:h.id,img:A[h.card||h.chibi],pack:['valle','antichi','futuri'],cat:'spec',fx:'gold'})});
+  /* Immersiva e Corona messe da parte per ora: esistono ma non escono e non si vedono */
+  addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:[],cat:'off',fx:'holo'});
+  addCard({id:'c:'+h.id,t:'hero',r:8,n:h.name+' · corona',hero:h.id,img:A[h.card||h.chibi],pack:[],cat:'off',fx:'gold'})});
  [['lumen','Gufo Lumen','valle'],['collezionista','Il Collezionista','antichi'],['gnocco','Gnocco','futuri']].forEach(([k,n,p])=>addCard({id:'p:'+k,t:'npc',r:6,n,img:'img/pt_'+k+'.jpg',pack:[p],cat:'spec'}))})();
 const HERO_EXP={5:400,7:1500,8:4000},HERO_DUP={5:2,7:6,8:12};
 /* le carte di un personaggio escono dalle buste solo dopo averlo reclutato nella storia */
-const cardOk=c=>c.t!=='hero'||owned(HERO[c.hero]);
+const cardOk=c=>c.cat!=='off'&&(c.t!=='hero'||owned(HERO[c.hero]));
 /* ---- stato ---- */
 const H12=12*3600e3,H1=3600e3,DAYKEY=t=>new Date(t-6*H1).toISOString().slice(0,10);
 function ensureC(){const n=Date.now();if(!S.cs)S.cs={cards:{},pts:0,pst:2*H12,pt:n,wst:5*H12,wt:n,hg:6,whg:12,wpUsed:{},dm:null,opened:0,firstFree:1};
@@ -45,16 +46,17 @@ const MISS=[['login','Accedi al gioco'],['open1','Apri 1 busta'],['open2','Apri 
 const fmtT=ms=>{ms=Math.max(0,ms);const h=Math.floor(ms/H1),m=Math.floor(ms%H1/60e3),s=Math.floor(ms%60e3/1e3);return`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`};
 /* ---- estrazione ---- */
 function rollR(tab,rng=Math.random){const tot=Object.values(tab).reduce((a,b)=>a+b,0);let x=rng()*tot;for(const[r,p]of Object.entries(tab)){x-=p;if(x<0)return+r}return+Object.keys(tab).pop()}
-function pickCard(pack,r,rng=Math.random){let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
+function pickCard(pack,r,rng=Math.random){let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===5&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
 function rollPack(pack,rng=Math.random){if(rng()<.0005)return{rare:1,cards:[0,1,2,3,4].map(()=>pickCard(pack,rollR(RARE_P,rng),rng))};
  return{rare:0,cards:[pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,rollR(SLOT4,rng),rng),pickCard(pack,rollR(SLOT5,rng),rng)]}}
 function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof clPts==='function')clPts(1);c.cards[card.id]=(c.cards[card.id]||0)+1;let note='';
  if(card.t==='item'){S.inv.push({u:S.uid++,id:card.item});note='nell\'inventario'}
- if(card.t==='hero'){const h=HEROES.find(x=>x.id===card.hero);if(h){note=`${h.name}: +1 copia (vale ${VER[card.id[0]].v} per l'evoluzione)`}}
+ if(card.t==='hero'){const h=HEROES.find(x=>x.id===card.hero);if(h){note=`${h.name}: +1 copia Comune${card.id[0]==='v'?' della Variante':''} da fondere`}}
  return{isNew,note}}
 /* ---- disegno carta ---- */
 function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
- return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${ev}">${img}<b class="cn">${esc(card.n)}</b><span class="cr">${RAR[card.r].s}</span>${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
+ const rkx=card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
+ return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):`<span class="cr">${RAR[card.r].s}</span>`}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
 function renderBuste(){const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
@@ -111,7 +113,7 @@ function showRates(){const row=(t,r)=>`<tr><td>${RAR[r].s}</td><td>${t[r]!=null?
 /* ---- album: categorie extra ---- */
 const ACAT=[['hero','Eroine'],['guest','Ospiti'],['spec','Speciali'],['best','Bestiario'],['item','Equipaggiamento']];let albCat='hero';
 /* un oggetto conta come posseduto anche se è arrivato da negozio o battaglia */
-const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&itemCopies(x.item)>0);
+const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&itemCopies(x.item)>0)||(x.t==='hero'&&HERO[x.hero]&&owned(HERO[x.hero])&&(x.id[0]==='h'||(x.id[0]==='v'&&rkCounts(HERO[x.hero],'v').some(n=>n>0))));
 function renderAlbumTabs(){const c=ensureC();return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`}
 function renderAlbumCards(cat){const c=ensureC(),list=CARDS.filter(x=>x.cat===cat);
  const groups=cat==='best'?Object.keys(CHAPTERS).map(Number).map(ch=>[CHAPTERS[ch].n,list.filter(x=>x.ch===ch)]):cat==='item'?[...Object.keys(GWORLD).map(Number).map(w=>[`Mondo ${w} · ${(w<=3?CHAPTERS[w]:BCH['B'+w]||CHAPTERS[w]).n}`,list.filter(x=>ITEM[x.item].w===w)]),...Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&(c===4||doneCh(c-1))).map(c=>[CHAPTERS[c].n,list.filter(x=>ITEM[x.item].c===c)])]:[[cat==='v1'?'✦ Variante 1 · solo eventi rari':'Carte speciali',list]];

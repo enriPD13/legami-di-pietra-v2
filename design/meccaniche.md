@@ -32,7 +32,9 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   - `ensureMove` garantisce sempre una mossa.
 - **Classi e colori:** Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore deriva sempre dalla classe (`CLS_EL`).
 - **Eroi:** 4 iniziali, 9 reclute (una per mondo, servono stelle), 1 ospite (Grifo).
-  - Livelli fino a 30, evoluzione in 6 gradi, carte Variante e Corona, Suprema.
+  - **Rarità delle carte (dic 2026)**: eroi, reclute, Varianti e oggetti partono da Comune. Due carte uguali della stessa rarità si fondono nella successiva: C (grigio) → NC (verde) → R (blu) → SR (arancio) → UR (viola) → M (rosso) → L (oro) → LMAX (arcobaleno); stelle da 1 a 8. Ogni rarità: statistiche ×1 / 1,08 / 1,17 / 1,27 / 1,38 / 1,5 / 1,65 / 1,82, tetto livello 30 / 35 / 40 / 45 / 50 / 55 / 60 / 70, costo in oro 500 … 150.000 (da bilanciare). La Variante è una linea a parte (si fonde solo con Varianti), resta il suo +35%. Oggetti: stessa scala (x.s 0-7), statistiche ×1 … ×5,2.
+  - Carta personaggio: bordo neon, sigla in alto a sinistra, esagono della classe in basso a sinistra (pugnale, spada, goccia, arco), 8 pallini degli oggetti col colore della classe dell'oggetto, gemma dell'elemento accanto al nome, stelle della rarità.
+  - Messe da parte: vecchia evoluzione in 6 gradi (con effetti carta), Immersiva e Corona (non escono più dalle buste; le copie possedute sono state convertite in Comuni). Suprema invariata.
 - **Equipaggiamento:**
   - 22 oggetti per mondo, 242 in totale.
   - Ogni mondo ha un completo base e uno raro, ognuno assegnato a una classe che ruota: `setCls`.
@@ -103,3 +105,5 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 2026-12-09 (v2, da sessione Grafica): **Suprema e Variante 1 delle reclute** collegate per chi ha la grafica (`RC_ART` con `sup:1`/`v1:1`: Uomo di Cro-Magnon, Iska, Donna di Çatalhöyük, Selvaggia). Suprema: Caccia del Branco (3 catene da 6+, sei dardi ATK ×2,4), Nube di Brace (3 abilità, tutti ATK ×3 e +1 turno di attesa), Festa del Raccolto (4 colpi subiti, cura 20% + 5% per 3 turni), Pugno della Foresta (sotto il 40% di vita, ATK ×9 e +30% danni per 2 turni). Variante 1: carta nell'Album, chibi `spr_rc_<id>_v1.webp`. Da bilanciare a fine lavoro.
 - 2026-12-09 (v2, da sessione Grafica): Suprema di Enheduanna «Inno alla Luna» (15 gemme blu, tutti ATK ×4 e cura 10%), Variante 1 attiva. Da bilanciare.
 - 2026-12-09 (v2, da sessione Grafica): Suprema di Gilgamesh «Colpo di Uruk» (4 colpi subiti, tutti ATK ×5, +30% danni 2 turni) e di Axotas «Salto del Toro» (3 catene da 6+, ATK ×7 al bersaglio, +1 turno di attesa ai nemici). Da bilanciare.
+
+- 2026-12-09 (v2): **nuovo sistema di rarità e fusione** (C → LMAX) per eroi, reclute, Varianti e oggetti; nuova carta personaggio neon; tetto di livello per rarità (curve estese a 70); migrazione dei salvataggi (`S.rk2`: evoluzione E2…E7 → NC…L, copie Immersiva/Corona → Comuni). Da fare: sistema di acquisizione delle carte e bilanciamento dei costi.

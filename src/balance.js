@@ -12,7 +12,7 @@ const BAL={K:9,ATK_REF:1,HP_REF:1};
 const RANKB={1:[60,700],51:[72,840],101:[86,1000],201:[104,1200],301:[124,1430],401:[148,1700]};
 const lvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
-Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(30)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(30)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(30)].map((_,i)=>XPN(i+1))}});
+Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
 const trainCost=lv=>Math.round(XPN(lv)*.25*(6+lv)/10)*10;
 /* ---- campagna: indice, livello atteso, durata ---- */

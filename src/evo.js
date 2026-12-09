@@ -13,13 +13,13 @@ function doEvolve(h){const e=hev(h);if(!canEvolve(h))return false;const c=ensure
  for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
  S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
-const ISCOPY=[2,2,2],ISGOLD=[300,1200,4000];
+const ISCOPY=[2,2,2,2,2,2,2],ISGOLD=[300,1200,4000,10000,25000,60000,150000];
 const itemCopies=id=>S.inv.filter(x=>x.id===id).length;
 function itemBase(id){return S.inv.filter(x=>x.id===id).sort((a,b)=>(b.s||0)-(a.s||0)||(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0))[0]}
 /* fusione: bastano 2 esemplari con le stesse stelle; si fonde la coppia di livello più alto disponibile.
    Se uno dei due è equipaggiato, il risultato prende il suo posto (resta addosso allo stesso eroe). */
-function itemPair(id){const l=S.inv.filter(x=>x.id===id&&(x.s||0)<3);for(let st=2;st>=0;st--){const g=l.filter(x=>(x.s||0)===st).sort((a,b)=>(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0));if(g.length>=2)return{s:st,keep:g[0],drop:g[1],n:g.length}}return null}
-function itemEvoCost(id){const b=itemBase(id),p=itemPair(id),st=p?p.s:(b&&b.s)||0;return{b,s:st,p,n:2,g:ISGOLD[Math.min(2,st)]*ITEM[id].g}}
+function itemPair(id){const l=S.inv.filter(x=>x.id===id&&(x.s||0)<RKMAX);for(let st=RKMAX-1;st>=0;st--){const g=l.filter(x=>(x.s||0)===st).sort((a,b)=>(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0));if(g.length>=2)return{s:st,keep:g[0],drop:g[1],n:g.length}}return null}
+function itemEvoCost(id){const b=itemBase(id),p=itemPair(id),st=p?p.s:(b&&b.s)||0;return{b,s:st,p,n:2,g:ISGOLD[Math.min(RKMAX-1,st)]*ITEM[id].g}}
 function canEvolveItem(id){const k=itemEvoCost(id);return!!k.p&&S.gold>=k.g}
 function doEvolveItem(id){if(!canEvolveItem(id))return false;const k=itemEvoCost(id),o=k.p.drop;
  HEROES.forEach(h=>{const q=S.heroes[h.id].eq;q.forEach((x,i)=>{if(x===o.u)q[i]=null})});S.inv.splice(S.inv.indexOf(o),1);
@@ -36,37 +36,50 @@ function offersHTML(list,pre){return list.length?`<div class="offers"><b>Puoi mi
 function bindOffers(root,list,pre,after){root.querySelectorAll('[data-offer^="'+pre+'"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=list[+b.dataset.offer.slice(pre.length)];o.f();b.disabled=true;b.textContent='✓ '+o.t;if(after)after()})}
 /* vecchi salvataggi: le copie accumulate diventano carte nell'album; ogni personaggio posseduto ha almeno la sua carta */
 HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();if(st.dup){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+st.dup;st.dup=0}if(owned(h)&&!c.cards['h:'+h.id])c.cards['h:'+h.id]=1});save();
+/* passaggio alle rarità (una volta): l'evoluzione raggiunta diventa la rarità (E2 → NC … E7 → L),
+   le copie di Immersiva e Corona (messe da parte) tornano Comuni secondo il loro valore */
+if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[0,0,0,0,0,0,0,0];st.rkv=st.rkv||[0,0,0,0,0,0,0,0];
+  ['x','c'].forEach(v=>{const n=c.cards[v+':'+h.id]||0;if(n){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+n*VER[v].v;c.cards[v+':'+h.id]=0}});
+  const e=Math.min(6,st.ev||0);if(e>0&&owned(h)){st.rk[e]=1;c.cards['h:'+h.id]=Math.max(0,(c.cards['h:'+h.id]||0)-1)}st.ev=0;
+  if(st.ver==='x'||st.ver==='c')st.ver='h'});S.inv.forEach(x=>{if((x.s||0)>RKMAX)x.s=RKMAX});S.rk2=1;save()}
 /* ---- animazione di evoluzione ---- */
 /* ---- dettaglio carta personaggio, con il tasto Evolvi ---- */
-function heroCardFace(h,v){return cardFace(CARD[(v||hver(h))+':'+h.id],{count:1})}
-function openHeroCard(id,v){const h=HERO[id],c=ensureC(),e=hev(h),st=S.heroes[id];v=v||hver(h);const sp=heroSpare(h);
- const vers=VORD.filter(x=>c.cards[x+':'+id]);
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${heroCardFace(h,v)}</div>
- <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]} · copie possedute: ${heroCopies(h)}</p>${potLine(h)}${supInfo(h)}${typeof ricordiHTML==='function'?ricordiHTML(h):''}
- <div class="vers">${vers.map(x=>`<button type="button" class="vbtn${x===v?' on':''}" data-v="${x}">${RAR[VER[x].r].s}<small>${VER[x].n}×${c.cards[x+':'+id]}</small>${x===hver(h)?'<i>in campo</i>':''}</button>`).join('')}</div>
- ${v!==hver(h)?`<button type="button" class="btn2 wide" id="setver">Metti in campo questa versione (${VER[v].b>VER[hver(h)].b?'+':''}${Math.round((VER[v].b-VER[hver(h)].b)*100)}% statistiche)</button>`:''}
- <div class="evo2"><div class="evh"><b>${EVN[e]} di 7</b><span class="evpips">${'●'.repeat(e+1)}${'○'.repeat(6-e)}</span></div>
- ${e<6?`<div class="evbar"><i style="width:${Math.min(100,sp/EVC[e]*100)}%"></i><span>Copie da fondere ${sp} / ${EVC[e]}</span></div>
- <button type="button" class="btn wide evbtn" id="evgo"${canEvolve(h)?'':' disabled'}>Evolvi · ${EVC[e]} copie + ${EVG[e].toLocaleString('it-IT')} oro</button>
- <p class="note">Prossima: <b>${EVN[e+1]}</b> · statistiche +${Math.round((EVM[e+1]-1)*100)}% in totale · effetto carta «${EVFX[e+1]}». Si tiene sempre una copia di ogni versione; le Immersive valgono 3 copie, le Corona 6.</p>`:'<p class="note">Evoluzione massima raggiunta.</p>'}</div>
+function heroCardFace(h,v){return cardHTML(h,v==='v'?'v':'h')}
+/* scala delle rarità di una linea: copie per rarità e tasti per fondere */
+function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
+ return`<div class="fuse"><div class="fuh"><b>Rarità ${RK[top].n}</b><span class="note">Tetto livello ${RCAP[top]} · statistiche ×${RKM[top]}</span></div>
+ <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>2 → ${RK[r+1].k}<small>${FUSG[r+1].toLocaleString('it-IT')} oro</small></button>`:''}</div>`).join('')}</div>
+ <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
+ <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva. In campo va sempre la più rara.</p></div>`}
+async function fuseGo(h,line,r,after){const fr=cardHTML(h,line);let n=0;
+ if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);n++;go=1;break}}}else if(doFuse(h,line,+r))n=1;
+ if(!n)return;const t=rkOf(h,line);closeModal();await evoAnim(cardHTML(h,line),RK[t].n+'!',h.name+' · '+RK[t].k+' · tetto livello '+RCAP[t],{from:fr,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
+function bindFuse(root,h,after){root.querySelectorAll('[data-fuse]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuse[0],b.dataset.fuse.slice(1),after));root.querySelectorAll('[data-fuseall]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuseall,'all',after))}
+function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];v=v==='v'?'v':(v||(hver(h)==='v'?'v':'h'));
+ const hasV=typeof v1Ok==='function'&&v1Ok(h)&&rkCounts(h,'v').some(n=>n>0),cur=hver(h)==='v'?'v':'h';
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardHTML(h,v)}</div>
+ <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}${typeof ricordiHTML==='function'?ricordiHTML(h):''}
+ ${hasV?`<div class="vers">${['h','v'].map(x=>`<button type="button" class="vbtn${x===v?' on':''}" data-v="${x}">${x==='v'?'✦ Variante':'Carta base'}<small>${RK[rkOf(h,x)].k}</small>${x===cur?'<i>in campo</i>':''}</button>`).join('')}</div>`:''}
+ ${v!==cur?`<button type="button" class="btn2 wide" id="setver">Metti in campo ${v==='v'?'la Variante':'la carta base'}</button>`:''}
+ ${fuseHTML(h,v)}
  <button type="button" class="btn2 wide" id="tosq">Gestisci in Squadra</button>`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  $('modalBox').querySelectorAll('.vbtn').forEach(b=>b.onclick=()=>openHeroCard(id,b.dataset.v));
- if($('setver'))$('setver').onclick=()=>{st.ver=v;save();toast(h.name+': versione '+VER[v].n+' in campo');openHeroCard(id,v)};
+ if($('setver'))$('setver').onclick=()=>{st.ver=v;save();toast(h.name+': '+(v==='v'?'Variante':'carta base')+' in campo');openHeroCard(id,v)};
  $('tosq').onclick=()=>{closeModal();openHero(id)};
- $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
- if($('evgo'))$('evgo').onclick=async()=>{const fr=cardFace(CARD[v+':'+h.id]),nc=EVC[hev(h)];if(!doEvolve(h))return;closeModal();await evoAnim(cardFace(CARD[v+':'+h.id]),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]});openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()}}
+ $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${v==='v'?v1Card(h):heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
+ bindFuse($('modalBox'),h,()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()})}
 /* ---- oggetti in stile «inventario» dei giochi d'azione mobile: riquadri quadrati colorati per rarità ----
    sfondo = grado dell'oggetto (Comune grigio, Non comune verde, Raro blu, Epico viola, Leggendario oro),
    bordo e stelline = evoluzione per fusione; il numero nell'angolo resta quello della collezione */
 const GQ=[null,{n:'Comune',c:'#8d96a8'},{n:'Non comune',c:'#3fbf5c'},{n:'Raro',c:'#2f8fff'},{n:'Epico',c:'#9b55ff'},{n:'Leggendario',c:'#ffb423'}];
 function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=b?b.s||0:0,art=ITEM_ART.has(id)&&!o.miss;
- return`<span class="itl g${it.g}${s&&!o.miss?' is'+s:''}${o.miss?' miss':''}${o.big?' big':''}"><span class="itl-in">${art?`<img src="img/item_${id}.jpg" alt="">`:icon(it.k)}</span>${s&&!o.miss?`<span class="itl-st">${'★'.repeat(s)}</span>`:''}${o.count&&!o.miss&&itemCopies(id)>0?`<span class="ccount">×${itemCopies(id)}</span>`:''}${o.miss?'<span class="itl-q">?</span>':''}${o.who?`<span class="itl-who">${esc(o.who)}</span>`:''}</span>`}
+ return`<span class="itl nk nr${o.miss?0:s} g${it.g}${o.miss?' miss':''}${o.big?' big':''}" style="--nc:${RK[o.miss?0:s].c}"><span class="itl-in">${art?`<img src="img/item_${id}.jpg" alt="">`:icon(it.k)}</span>${!o.miss?rkLabel(s):''}${o.count&&!o.miss&&itemCopies(id)>0?`<span class="ccount">×${itemCopies(id)}</span>`:''}${o.miss?'<span class="itl-q">?</span>':''}${o.who?`<span class="itl-who">${esc(o.who)}</span>`:''}</span>`}
 function itemAlbum(l){return`<div class="igrid">${l.map(x=>{const id=x.item,it=ITEM[id],own=hasCard(x);return own?`<button type="button" class="icell" data-c="${x.id}">${itemTile(id,{count:1})}<small>${esc(it.n)}</small></button>`:`<div class="icell">${itemTile(id,{miss:1})}<small>???</small></div>`}).join('')}</div>`}
 /* ---- dettaglio oggetto ---- */
 function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(id),k=itemEvoCost(id),offers=itemOffers(id),q=GQ[it.g];
  const best=k.b?invItem(k.b.u):null,by=k.b&&equippedBy(k.b.u),cur=best||it;
- const chips=[1,2,3].map(i=>`<span class="${k.b&&k.s>=i?'on':''}">${'★'.repeat(i)}<small>×${ISTAR[i]}</small></span>`).join('');
+ const bs=k.b?k.b.s||0:0,chips=RK.map((x,i)=>`<span class="${k.b&&bs>=i?'on':''}" style="--nc:${x.c}">${x.k}<small>×${ISTAR[i]}</small></span>`).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
  <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}</b><span>${q.n} · ${RAR[x.r].s} · ${CLS[it.cls]}</span></div>
  <div class="idb"><div id="czoom">${itemTile(id,{big:1})}</div><div class="ids">
@@ -74,11 +87,11 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
   <div class="ist"><span>Possedute</span><b>${n}</b></div>
   ${by?`<div class="ist"><span>Su</span><b>${esc(by.name)}</b></div>`:''}
   <div class="iabl">${chips}</div></div></div>
- ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${k.s?'★'.repeat(k.s):'base'} → ${'★'.repeat(k.s+1)}</span></div>
- <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${k.s?'★'.repeat(k.s):'base'} · ${k.g.toLocaleString('it-IT')} oro</button>${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
- :k.b&&(k.b.s||0)<3?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${(k.b.s||0)?'★'.repeat(k.b.s):'base'} per fondere</span></div>`:k.b?'<p class="note">Stelle massime raggiunte.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
+ ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${RK[k.s].k} → ${RK[k.s+1].k}</span></div>
+ <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
+ :k.b&&(k.b.s||0)<RKMAX?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
  ${offers.slice(0,2).map((o,i)=>`<button type="button" class="btn2 wide sm2" data-offer="i${i}">${esc(o.t)}</button>`).join('')}
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ◈ ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));
  $('czoom').onclick=()=>{if(!ITEM_ART.has(id))return;const f=$('fs');f.innerHTML=`<img src="img/item_${id}.jpg" alt="${esc(it.n)}">`;f.classList.add('on')};
- if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),it.n+' '+'★'.repeat(ns),'Statistiche ×'+ISTAR[ns]+(w?' · equipaggiato su '+w.name:''),{from:fr,n:2,item:1,grade:ns,cl:CLP_I[ns]});openItemCard(cid)}}
+ if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),it.n+' · '+RK[ns].n,'Statistiche ×'+ISTAR[ns]+(w?' · equipaggiato su '+w.name:''),{from:fr,n:2,item:1,grade:Math.min(6,ns),cl:CLP_I[Math.min(CLP_I.length-1,ns)]});openItemCard(cid)}}

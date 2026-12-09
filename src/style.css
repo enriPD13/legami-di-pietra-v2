@@ -896,3 +896,43 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .chbox p.ncl{font-size:.82em;text-align:left;line-height:1.45;font-weight:400}.btn.ghost{background:transparent;border:1px solid #f3e6c866;color:#f3e6c8;margin-left:.4em}.ncy2{margin:.6em 0}
 .iset i{display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.35em;vertical-align:-.05em;box-shadow:0 0 0 1px #0006}
 .gsf{max-height:86vh;overflow-y:auto}
+/* ===== rarità neon delle carte (C, NC, R, SR, UR, M, L, LMAX) ===== */
+@keyframes rkhue{to{filter:hue-rotate(360deg)}}@keyframes rkrb{to{background-position:200% 0}}
+.rkb{display:inline-block;font:900 italic 15px/1 Nunito,sans-serif;color:var(--nc);-webkit-text-stroke:1px #000;paint-order:stroke fill;text-shadow:0 0 4px var(--nc),0 0 9px var(--nc),0 2px 2px #000;letter-spacing:-.5px}
+.rkb7{background:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0;text-shadow:none;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 1px 1px #000);animation:rkrb 3s linear infinite}
+.card.nk{container-type:inline-size;padding:0}
+.card.nk .frame{background:var(--nc);box-shadow:0 0 6px var(--nc),0 0 16px var(--nc),inset 0 0 5px #fffa}
+.card.nk .art,.card.nk .holo{inset:3.6cqw}
+.card.nk.nr7 .frame{background:conic-gradient(from 0deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a);box-shadow:0 0 10px #ff6ad5,0 0 20px #6ad0ff;animation:rkhue 4s linear infinite}
+.card.nk .rkb{position:absolute;top:5.5cqw;left:6cqw;z-index:3;font-size:13cqw}
+.card.nk .eqd{position:absolute;left:8.2cqw;bottom:22cqw;z-index:3;display:flex;flex-direction:column;gap:1.8cqw}
+.eqd i{display:block;width:4.8cqw;height:4.8cqw;border-radius:50%;border:max(1px,.8cqw) solid #ffffffb0;background:#0008;box-shadow:0 0 2px #000}
+.eqd i.on{background:var(--dc);border-color:#fff;box-shadow:0 0 1.5cqw var(--dc),0 0 3.5cqw var(--dc)}
+.card.nk .cxh{position:absolute;left:4.5cqw;bottom:4.5cqw;width:17cqw;height:17cqw;z-index:3;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 4px #fff6)}
+.card.nk .plate{left:3.6cqw;right:3.6cqw;bottom:3.6cqw;padding:9cqw 3cqw 3.5cqw 23cqw}
+.card.nk .plate b{display:flex;align-items:center;gap:2cqw;font-size:clamp(9px,8.3cqw,17px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.elgem{width:1.15em;height:1.15em;flex:none;filter:drop-shadow(0 0 3px #0008)}
+.card.nk .rst{color:#ffd21a;font-size:clamp(7px,6.8cqw,14px);letter-spacing:.3cqw;text-shadow:0 0 4px #ff9a1a,0 1px 1px #000;white-space:nowrap}
+.card.nk.v-v1 .frame{box-shadow:0 0 6px var(--nc),0 0 16px var(--nc),0 0 0 3px #ffb3f0}
+/* carte piccole (buste, album) e riquadri oggetto */
+.cc.nk{border-color:var(--nc);box-shadow:0 0 5px var(--nc),0 0 11px var(--nc),0 4px 12px #0008}
+.cc.nk.nr7{border-color:#fff;animation:rkhue 4s linear infinite}
+.cc .rkb{position:absolute;top:4px;left:5px;z-index:2;font-size:13px}
+.cbig .cc .rkb{font-size:20px}
+.cc .rst{position:absolute;right:5px;bottom:3px;font-size:9px;color:#ffd21a;text-shadow:0 0 3px #ff9a1a;letter-spacing:0}
+.cbig .cc .rst{font-size:13px}
+.cc .cxh{position:absolute;left:4px;bottom:3px;width:15px;height:15px;z-index:2}
+.cbig .cc .cxh{width:24px;height:24px}
+.itl.nk{border:2.5px solid var(--nc);box-shadow:0 0 4px var(--nc),0 0 9px var(--nc)}
+.itl.nk.nr7{animation:rkhue 4s linear infinite}
+.itl .rkb{position:absolute;left:4px;top:3px;z-index:2;font-size:12px}
+.itl.big .rkb{font-size:18px}
+.iabl span{--nc:#888}.iabl span.on{color:var(--nc);text-shadow:0 0 5px var(--nc);border-color:var(--nc)}
+/* scala di fusione */
+.fuse{margin:10px 0;padding:10px;border-radius:12px;background:#0006;border:1px solid #ffffff22}
+.fuh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.fus{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
+.fur{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 3px;border-radius:9px;border:1.5px solid #ffffff22;opacity:.55}
+.fur.on{opacity:1;border-color:var(--nc);box-shadow:0 0 6px var(--nc) inset}
+.fur b{font-size:13px}
+.fub{font-size:10px;padding:3px 5px;line-height:1.1}.fub small{display:block;font-size:9px;opacity:.8}

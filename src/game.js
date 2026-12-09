@@ -88,7 +88,23 @@ const hev=h=>(S.heroes[h.id]&&S.heroes[h.id].ev)||0;
 const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''},x:{r:7,n:'Immersiva',b:1.1,v:3,fx:'holo'},c:{r:8,n:'Corona',b:1.2,v:6,fx:'gold'}},VORD=['h','x','c'];
 const hver=h=>(S.heroes[h.id]&&S.heroes[h.id].ver)||'h';
 const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
-const ISTAR=[1,1.3,1.7,2.2];
+/* ===== RARITÀ DELLE CARTE (eroi, reclute, varianti e oggetti) =====
+   Tutte partono da Comune. Due carte uguali della stessa rarità si fondono in una della rarità successiva:
+   C → NC → R → SR → UR → M → L → LMAX. Ogni rarità alza statistiche e tetto di livello.
+   Eroi: le copie Comuni restano in collezione (cards['h:id'] / cards['v:id']), le rarità superiori in S.heroes[id].rk / .rkv.
+   Oggetti: x.s è la rarità dell'esemplare (0 = C … 7 = LMAX). */
+const RK=[{k:'C',n:'Comune',c:'#d6dde8'},{k:'NC',n:'Non comune',c:'#39ff6a'},{k:'R',n:'Rara',c:'#2fa8ff'},{k:'SR',n:'Super rara',c:'#ff9a1a'},{k:'UR',n:'Ultra rara',c:'#c04bff'},{k:'M',n:'Mitica',c:'#ff2a4a'},{k:'L',n:'Leggendaria',c:'#ffd21a'},{k:'LMAX',n:'Leggendaria MAX',c:'#ffffff'}],RKMAX=7;
+const RKM=[1,1.08,1.17,1.27,1.38,1.5,1.65,1.82],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,500,1500,4000,10000,25000,60000,150000];
+const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
+/* copie per rarità di una linea ('h' carta base, 'v' variante) */
+function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
+function rkOf(h,line){line=line||(hver(h)==='v'?'v':'h');const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
+const hrk=h=>rkOf(h),lvCap=h=>RCAP[hrk(h)];
+function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
+const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
+function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
+const rkLabel=r=>`<span class="rkb rkb${r}" style="--nc:${RK[r].c}">${RK[r].k}</span>`,rkStars=r=>'★'.repeat(r+1);
+const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
 const TEAM_POS=['1° · in alto a sinistra','2° · in alto a destra','3° · in basso a sinistra','4° · in basso a destra'];
 /* evoluzione: ogni grado usa la fascia di curve originale successiva (card_atk/card_hp) */
 const KEYS={1:1,2:51,3:101,4:201,5:301,6:401},EVO_COST={1:3000,2:8000,3:20000,4:60000,5:150000},RNAME={1:'Bronzo',2:'Argento',3:'Oro',4:'Platino',5:'Mitico',6:'Divino'},RMAX=6;
@@ -345,10 +361,10 @@ load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u}};
-function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=EVM[hev(h)]*VER[hver(h)].b;let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
+function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*VER[hver(h)].b;let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
-function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;while(st.lv<30&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=30)st.exp=0;return up}
+function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=0;return up}
 const appEl=()=>document.querySelector('.app')||document.scrollingElement;const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
@@ -393,7 +409,19 @@ function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f
  $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro · +${s.exp} EXP</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
  $('sheetX').onclick=closeSheet;$('go').onclick=()=>{closeSheet();startStage(selStage)};if($('story'))$('story').onclick=()=>{const st=STORY[s.id];playDialog([...(S.seen[s.id+'p']?st.pre:[]),...(S.seen[s.id+'o']?st.post:[])])}}
 /* squadra */
-function cardHTML(h){const st=S.heroes[h.id],c=EL[h.el];return`<div class="card r${hr(h)}${evCls(hev(h))}${VER[hver(h)].fx?' v-'+VER[hver(h)].fx:''}" tabindex="0"><div class="frame"></div><div class="art">${h.card?`<img alt="Illustrazione di ${h.name}" src="${A[h.card]}">`:`<div class="soon">Illustrazione in arrivo</div>`}</div><div class="holo"></div><div class="plate"><b>${h.name}</b><div class="stars"><span class="rk rk${hr(h)}">${RNAME[hr(h)]}</span>${evBadge(h)}</div></div><svg class="el" viewBox="0 0 34 34"><polygon points="17,1 31,9 31,25 17,33 3,25 3,9" fill="${c.c}" stroke="#fff" stroke-width="2"/><polygon points="17,8 25,13 25,21 17,26 9,21 9,13" fill="${c.l}" opacity=".7"/></svg></div>`}
+/* carta personaggio: bordo neon della rarità, sigla in alto a sinistra, esagono della classe in basso a sinistra,
+   8 pallini degli oggetti sopra l'esagono (pieni col colore della classe dell'oggetto), gemma dell'elemento e stelle della rarità */
+const CLS_SYM={1:'<path d="M17 5.5l2.4 3V20h-4.8V8.5z"/><path d="M11.5 20h11v2.6h-11z"/><path d="M15.8 22.6h2.4v3.6h-2.4z"/><circle cx="17" cy="27.6" r="1.7"/>',
+ 2:'<path d="M17 6.5S10.3 14.6 10.3 19.4a6.7 6.7 0 0 0 13.4 0C23.7 14.6 17 6.5 17 6.5z"/>',
+ 3:'<path d="M12.3 6.5Q25.5 17 12.3 27.5" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/><path d="M12.3 6.5V27.5" stroke="#000" stroke-width="1.1"/><path d="M8.5 17H23" stroke="#000" stroke-width="1.7"/><path d="M26 17l-3.6-2.4v4.8z"/>',
+ 4:'<path d="M17 7.5q4.6 5.6 1.9 11.6h-3.8Q13.6 13 17 7.5z"/><path d="M12.6 19.1h8.8v2.3h-8.8z"/><path d="M16 21.4h2v3.4h-2z"/><circle cx="17" cy="26.4" r="1.5"/>'};
+const EL_SYM={fire:'<path d="M12 3c2 4 5.5 5.2 4.6 9.6A4.7 4.7 0 0 1 7.4 13c0-3 2.3-4 2.3-6.2C11 8.6 12 8.4 12 3z"/>',water:'<path d="M12 3.5S6.6 10 6.6 13.8a5.4 5.4 0 0 0 10.8 0C17.4 10 12 3.5 12 3.5z"/>',
+ earth:'<path d="M5.5 18.5C5.5 9.5 12.5 5 19 5c0 7.5-4.5 13.8-13.5 13.5z"/><path d="M5.5 18.5L14 10" stroke="#0006" stroke-width="1.2" fill="none"/>',light:'<path d="M12 2.5l2 7.5 7.5 2-7.5 2-2 7.5-2-7.5-7.5-2 7.5-2z"/>'};
+const clsHex=(cls,cl='cxh')=>`<svg class="${cl}" viewBox="0 0 34 34" aria-label="${CLS[cls]}"><polygon points="17,1 31,9 31,25 17,33 3,25 3,9" fill="${NEON[cls]}" stroke="#000" stroke-width="1.6"/><g fill="#000">${CLS_SYM[cls]||''}</g></svg>`;
+const elGem=el=>`<svg class="elgem" viewBox="0 0 24 24" aria-label="${EL[el].n}"><defs><linearGradient id="gg${el}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="${EL[el].c}"/><stop offset="1" stop-color="${EL[el].c}" stop-opacity=".75"/></linearGradient></defs><polygon points="12,1 22,7 22,17 12,23 2,17 2,7" fill="url(#gg${el})" stroke="#fff" stroke-width="1.2"/><g fill="#fff" opacity=".62">${EL_SYM[el]}</g></svg>`;
+function eqDots(h){const st=S.heroes[h.id]||{eq:[]};return`<div class="eqd">${[7,6,5,4,3,2,1,0].map(k=>{const it=st.eq&&st.eq[k]&&invItem(st.eq[k]);return`<i${it?` class="on" style="--dc:${NEON[it.cls||0]}"`:''}></i>`}).join('')}</div>`}
+function cardHTML(h,line){line=line||(hver(h)==='v'?'v':'h');const r=rkOf(h,line),art=line==='v'&&typeof v1Card==='function'?v1Card(h):h.card?A[h.card]:null;
+ return`<div class="card nk nr${r}${line==='v'?' v-v1':''}" style="--nc:${RK[r].c}" tabindex="0"><div class="frame"></div><div class="art">${art?`<img alt="Illustrazione di ${esc(h.name)}" src="${art}">`:`<div class="soon">Illustrazione in arrivo</div>`}</div><div class="holo"></div>${rkLabel(r)}${eqDots(h)}${clsHex(h.cls)}<div class="plate"><b>${elGem(h.el)}${esc(h.name)}</b><div class="rst">${rkStars(r)}</div></div></div>`}
 /* album delle figurine: categorie per elemento, scheda grande, immagine a schermo intero */
 const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
 /* vocabolario unico delle carte personaggio:
@@ -401,7 +429,7 @@ const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
    · Versione (Illustrazione, Immersiva, Corona, Variante 1: collezione, simboli ★ ♛ ✦) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
-function potLine(h){const p=[];if(hev(h))p.push(`${EVN[hev(h)]} +${Math.round((EVM[hev(h)]-1)*100)}%`);if(VER[hver(h)].b>1)p.push(`${VER[hver(h)].n} +${Math.round((VER[hver(h)].b-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} · Rarità ${RNAME[hr(h)]}${p.length?' · '+p.join(' · '):''}</small></div>`}
+function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(VER[hver(h)].b>1)p.push(`${VER[hver(h)].n} +${Math.round((VER[hver(h)].b-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
 function heroArt(h){return h.card?A[h.card]:A[h.chibi]}
 function renderTeam(){if(albCat!=='hero'&&albCat!=='guest'){$('team').innerHTML=renderAlbumTabs()+renderAlbumCards(albCat);bindAlb();return}$('team').innerHTML=renderAlbumTabs()+`<p class="note">Tocca una carta per vederla ed evolverla fondendo le copie. Il numero nell'angolo indica quante copie possiedi.</p>`+ELS.filter(el=>albCat!=='guest'||HEROES.some(h=>h.guest&&h.el===el)).map(el=>{const hs=HEROES.filter(h=>h.el===el&&!!h.guest===(albCat==='guest')),own=hs.filter(owned).length;
   return`<div class="alb"><h3 style="--c:${EL[el].c}"><i></i>${EL[el].n}<span>${own} / ${hs.length}</span></h3><div class="albgrid">${hs.map(h=>{const st=S.heroes[h.id];return owned(h)?`<button type="button" class="fig r${hr(h)}${evCls(hev(h))}${canEvolve(h)?' canev':''}" data-h="${h.id}" aria-label="${h.name}"><span class="fimg" style="background-image:url(${heroArt(h)})"></span><span class="ccount" aria-label="copie possedute">×${ensureC().cards[hver(h)+':'+h.id]||0}</span>${canEvolve(h)?'<span class="evready">Evolvi!</span>':''}<b>${h.name}</b><small>Liv. ${st.lv} · Evo ${hev(h)+1}</small></button>`:`<div class="fig empty"><span class="fimg lockimg" style="background-image:url(${A[h.chibi]})"></span><b>Da reclutare</b><small>${h.guest?'Sfida in Battaglia':'Cap. '+h.ch+' · '+h.need+'★'}</small></div>`}).join('')}</div></div>`}).join('');
