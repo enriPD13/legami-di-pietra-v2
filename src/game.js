@@ -403,7 +403,8 @@ function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';con
 /* capitolo da mostrare aprendo la mappa: quello dell'ultimo livello giocato (se è un capitolo della mappa),
    altrimenti il primo livello ancora da fare. I livelli speciali (Ospiti 'G', Inferi 'H') non hanno mappa. */
 let mapKeep=0;/* aprendo un mondo bonus dal menu Battaglia la mappa resta su quel mondo */
-function pickCurrent(){if(mapKeep){mapKeep=0;return}const main=i=>i>=0&&STAGES[i]&&((!STAGES[i].world&&CHAPTERS[STAGES[i].ch])||BCH[STAGES[i].ch]),lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
+function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano sempre alla storia: i mondi bonus si aprono solo dal menu Battaglia */
+ const main=i=>i>=0&&STAGES[i]&&!STAGES[i].world&&!!CHAPTERS[STAGES[i].ch]&&!BCH[STAGES[i].ch],lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';

@@ -1001,10 +1001,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.95 · aggiornato il 09/12/2026 16:49</div>
+<div id="verTag">v2.96 · aggiornato il 09/12/2026 16:49</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209164909';if(location.protocol==='file:')return;
+(function(){var B='20261209164949';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2818,7 +2818,8 @@ function renderPortals(){const open=chDone(3);$('ttl').textContent='Portali';con
 /* capitolo da mostrare aprendo la mappa: quello dell'ultimo livello giocato (se è un capitolo della mappa),
    altrimenti il primo livello ancora da fare. I livelli speciali (Ospiti 'G', Inferi 'H') non hanno mappa. */
 let mapKeep=0;/* aprendo un mondo bonus dal menu Battaglia la mappa resta su quel mondo */
-function pickCurrent(){if(mapKeep){mapKeep=0;return}const main=i=>i>=0&&STAGES[i]&&((!STAGES[i].world&&CHAPTERS[STAGES[i].ch])||BCH[STAGES[i].ch]),lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
+function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano sempre alla storia: i mondi bonus si aprono solo dal menu Battaglia */
+ const main=i=>i>=0&&STAGES[i]&&!STAGES[i].world&&!!CHAPTERS[STAGES[i].ch]&&!BCH[STAGES[i].ch],lp=(()=>{try{return stage&&STAGES[stageIdx]===stage?stageIdx:-1}catch(_){return -1}})();
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
