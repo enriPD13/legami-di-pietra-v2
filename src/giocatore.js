@@ -5,7 +5,7 @@
    missione 3 · forziere delle missioni 10…50 · fusione: 5 (NC) … 320 (LMAX), gli oggetti metà.
    Ogni livello dà premi che crescono con il livello: oro ed energia sempre, poi diamanti, clessidre,
    carte personaggio ed equipaggiamento sempre migliori; ogni 10 livelli un premio grande. */
-const PL_MAX=200,PLXP=L=>Math.round(12+4*L+.15*L*L);
+const PL_MAX=200,PLXP=L=>Math.round(12+4*L+.1*L*L);/* livello 200 ben dopo la fine della storia (circa 120-130 a fine storia) */
 const PL_FUSE=[0,5,10,20,40,80,160,320];
 function plS(){if(!S.pl){const mx=Math.max(1,...HEROES.filter(owned).map(h=>S.heroes[h.id].lv||1));S.pl={lv:mx,xp:0,pend:[]}}return S.pl}
 const plv=()=>plS().lv;
@@ -40,7 +40,7 @@ lvCap=h=>Math.min(RCAP[hrk(h)],plv());
 /* ---- fonti di esperienza ---- */
 let plTok=0;
 {const ss=startStage;startStage=function(i){plTok=1;return ss(i)}}
-{const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);try{if(win&&plTok&&stage){plTok=0;plXP(10+stage.waves.flat().reduce((a,q)=>{const e=EN[q.k]||{};return a+(e.boss?20:e.elite?6:2)},0))}}catch(e){}return r}}
+{const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);try{if(win&&plTok&&stage){plTok=0;plXP((10+stage.waves.flat().reduce((a,q)=>{const e=EN[q.k]||{};return a+(e.boss?20:e.elite?6:2)},0))*(typeof stage.ch==='number'?1+Math.min(104,stage.ch)/80:1))}}catch(e){}return r}}
 {const hp=hellPay;hellPay=function(f){const r=hp(f);plXP(5+2*f);return r}}
 {const f=doFuse;doFuse=function(h,line,r){const ok=f(h,line,r);if(ok)plXP(PL_FUSE[Math.min(7,r+1)]);return ok}}
 {const f=doEvolveItem;doEvolveItem=function(id){const ok=f(id);if(ok)plXP(PL_FUSE[Math.min(7,ok.s||1)]/2);return ok}}

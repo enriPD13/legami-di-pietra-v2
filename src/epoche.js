@@ -272,6 +272,10 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
 V1_BONUS.forEach(s=>{const c=s.ch,k='B'+c;if(!BCH[k])BCH[k]=Object.assign({},V1_CH[c],{lab:'Mondo bonus'});
  const old=s.id;s.id='B'+old;s.dw=c;s.ch=k;s.world='bonus';s.wi=STAGES.filter(x=>x.ch===k).length;if(V1_STORY[old])STORY[s.id]=V1_STORY[old];STAGES.push(s)});
 HEROES.forEach(h=>{if(h.bonus&&typeof h.ch==='number'){h.ch='B'+h.ch;h.join=h.ch+'-7'}});
+/* difficoltà e premi dei mondi bonus dal modello di potenza: ogni mondo equivale a un punto della storia (Tana del Tasso ≈ cap. 6, Roma ≈ 8 … Stazione Aurora ≈ 95) */
+const BONUS_AT={G:6,B4:8,B5:16,B6:24,B7:34,B8:46,B9:60,B10:76,B11:95};
+STAGES.forEach(st=>{if(st.world!=='bonus'||!BONUS_AT[st.ch])return;const c=BONUS_AT[st.ch],L=STAGES.filter(x=>x.ch===st.ch),s=st.id==='ev-grifo'?6:L.indexOf(st);
+ epBal(st,7,c,s);st.gold=Math.round(pwGold(c)*(1+s*.08)*(st.boss?2:1)/50)*50});
 
 
 /* salvataggi di prima dei filler a 7 livelli: il boss era il livello 5, ora è il 7 */

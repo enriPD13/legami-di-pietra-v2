@@ -15,7 +15,7 @@ const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
 Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
 /* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
-const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*.6/10)*10};
+const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*2.5/10)*10};
 /* ---- campagna: indice, livello atteso, durata ---- */
 const MAIN=STAGES.filter(s=>!s.world);MAIN.forEach((s,i)=>s.mi=i);
 const NMAIN=MAIN.length;
@@ -54,7 +54,7 @@ function rebalance(){
    Boss: un muro, tarato sulla squadra di fine capitolo: spesso si torna dopo essersi potenziati (fusioni, oggetti, ripetizioni). */
 const EPB={K:19,KB:13,HPN:1.05,HPB:1.7,ATN:.85,ATB:1.15,AF:9,AFB:11,XP1:.75};/* tarati con i bot (tools/sim): livelli normali vinti quasi sempre, boss vinti dal bot bravo con la squadra in linea, spesso persi due capitoli indietro */
 const epMoves=(c,s,boss)=>{const g=(Math.min(c,104)-4)/100;return boss?12+4*g:(7.5+2.5*g)*[.9,1,1.05,1,1.1,1.12,1.15][Math.min(s,6)]};
-function epBal(st,N){const c=st.ch,s=+st.id.split('-')[1]-1,boss=!!st.boss,x=boss?c:c-1+s/N,ref=pwTeam(x),T=epMoves(c,s,boss);
+function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-1,boss=!!st.boss,x=boss?c:c-1+s/N,ref=pwTeam(x),T=epMoves(c,s,boss);
  const w=st.waves,hpTot=T*(boss?EPB.KB:EPB.K)*ref.atk*(boss?EPB.HPB:EPB.HPN);
  let sh=w.map(x=>x.reduce((a,f)=>a+f.hp,0));const sum=sh.reduce((a,b)=>a+b,0);sh=sh.map(v=>v/sum);
  if(boss){const bi=w.findIndex(x=>x.some(f=>EN[f.k].boss));if(bi>=0&&sh[bi]<.6){const r=.4/(1-sh[bi]);sh=sh.map((v,k)=>k===bi?.6:v*r)}}
@@ -78,7 +78,7 @@ function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&
 function battleCopies(st,first){let n=0;
  if(typeof st.ch==='number'&&st.ch>=4&&!st.world&&!st.hell){const N=STAGES.filter(x=>x.ch===st.ch&&!x.world).length||7,s=+st.id.split('-')[1]-1,x0=st.ch-1+s/N,x1=x0+1/N;
   n=first?Math.floor(.6*cpTot(x1))-Math.floor(.6*cpTot(x0)):(Math.random()<Math.min(.6,.02*cpNeed(x1))?1:0)}
- else n=Math.random()<(first?.5:.1)?1:0;
+ else n=Math.random()<(first?.25:.05)?1:0;
  return n?cpGive(n):null}
 /* ---- stelle: 1 per la vittoria, 1 entro le mosse, 1 per un obiettivo del livello ---- */
 const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},

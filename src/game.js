@@ -94,7 +94,7 @@ const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
    Eroi: le copie Comuni restano in collezione (cards['h:id'] / cards['v:id']), le rarità superiori in S.heroes[id].rk / .rkv.
    Oggetti: x.s è la rarità dell'esemplare (0 = C … 7 = LMAX). */
 const RK=[{k:'C',n:'Comune',c:'#d6dde8'},{k:'NC',n:'Non comune',c:'#39ff6a'},{k:'R',n:'Rara',c:'#2fa8ff'},{k:'SR',n:'Super rara',c:'#ff9a1a'},{k:'UR',n:'Ultra rara',c:'#c04bff'},{k:'M',n:'Mitica',c:'#ff2a4a'},{k:'L',n:'Leggendaria',c:'#ffd21a'},{k:'LMAX',n:'Leggendaria MAX',c:'#ffffff'}],RKMAX=7;
-const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,200,500,1500,4000,12000,35000,100000];
+const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,500,1500,4000,12000,35000,100000,300000];
 const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
