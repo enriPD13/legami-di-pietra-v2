@@ -248,11 +248,12 @@ nav button:disabled{opacity:.45}
 .pkrow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 16px)/3);overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
 .pk{scroll-snap-align:start}
 .pkx .pkart{inset:6% 6% 24%;background:linear-gradient(180deg,var(--c1),#0009);overflow:hidden}/* copertina: tre triangoli, uno per personaggio */
-.pkx .tri{position:absolute;inset:0}.pkx .tri u{position:absolute;background:center 15%/cover no-repeat}
-.pkx .t0{clip-path:polygon(0 0,100% 0,50% 100%)}.pkx .t0 u{left:10%;width:80%;top:0;height:100%}
-.pkx .t1{clip-path:polygon(0 0,50% 100%,0 100%)}.pkx .t1 u{left:-8%;width:60%;top:16%;height:90%}
-.pkx .t2{clip-path:polygon(100% 0,100% 100%,50% 100%)}.pkx .t2 u{right:-8%;width:60%;top:16%;height:90%}
-.pkx .trs .tri u{background-size:contain;background-position:center bottom}
+.pkx .tri{position:absolute;inset:0}.pkx .tri u{position:absolute;background-repeat:no-repeat}
+/* tre spicchi a Y dal centro: in alto (33%), a sinistra e a destra (un terzo abbondante ciascuno); busto e testa al centro di ogni spicchio */
+.pkx .t0{clip-path:polygon(0 0,100% 0,50% 56%)}.pkx .t0 u{left:0;top:0;width:100%;height:56%;background-size:88% auto;background-position:center 10%}
+.pkx .t1{clip-path:polygon(0 0,50% 56%,50% 100%,0 100%)}.pkx .t1 u{left:0;top:8%;width:50%;height:92%;background-size:auto 165%;background-position:50% 0}
+.pkx .t2{clip-path:polygon(100% 0,100% 100%,50% 100%,50% 56%)}.pkx .t2 u{right:0;top:8%;width:50%;height:92%;background-size:auto 165%;background-position:50% 0}
+.pkx .trs .tri u{background-size:contain!important;background-position:center bottom!important}
 .pkx .pkart svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.pkx .pkart path{fill:none;stroke:var(--c2);stroke-width:1.6;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 2px #000)}
 .pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
