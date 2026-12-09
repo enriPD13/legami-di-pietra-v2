@@ -181,12 +181,12 @@ chDoneT=c=>doneCh(c);
 hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))c=Math.max(c,k)});return c};
 
 /* menu Trama e Ricordi delle reclute */
-{const ot=openTrama;openTrama=function(){ot();const box=$('modalBox'),row2=box.querySelector('.row2');
- const rows=EPOCHE.map((E,j)=>{const c=4+j,ok=chDoneT(c);if(!E.trama)return'';
-  return`<details class="tram${ok?'':' lock'}"><summary><b>${esc(CHAPTERS[c].n)}</b><small>${ok?'Racconta '+esc(SPK[E.trama.pov]?SPK[E.trama.pov].n:E.trama.pov):'🔒 Completa il capitolo'}</small></summary>${ok?`<p>${esc(E.trama.t)}</p>`:''}</details>`}).join('');
- const comp=EPOCHE.filter(E=>recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id])}</b><small>Compagno di viaggio · ${esc(E.kind==='epoca'?'Epoca ':'Filler ')}${E.num}</small></summary><p>${esc(E.rec.join||'')}</p>${E.rec.ric.map((t,i)=>`<p><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
- row2.insertAdjacentHTML('beforebegin',rows+(comp?`<h3 class="trh">Compagni di viaggio</h3>${comp}`:''));
- box.querySelectorAll('.tram.lock summary').forEach(s=>s.onclick=ev=>{ev.preventDefault();toast('Si sblocca completando il capitolo')})}}
+/* racconto di trama delle epoche e dei filler: si legge nel capitolo dentro il menu Trama (vedi openTrama in scelte.js) */
+EPOCHE.forEach((E,j)=>{if(E.trama){PROLOGO.trama=PROLOGO.trama||{};PROLOGO.trama[4+j]=E.trama}});
+/* Compagni di viaggio: le reclute arruolate, con la loro presentazione e i ricordi */
+{const ot=openTrama;openTrama=function(){ot();const box=$('pkov').querySelector('.trw .dlb');if(!box)return;
+ const comp=EPOCHE.filter(E=>E.rec&&recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id]||E.rec.id)}</b><small>Compagno di viaggio · ${esc(E.kind==='epoca'?'Epoca ':'Filler ')}${E.num}</small></summary>${E.rec.join?`<p class="trd">${esc(E.rec.join)}</p>`:''}${(E.rec.ric||[]).map((t,i)=>`<p class="trd"><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
+ if(comp)box.insertAdjacentHTML('beforeend',`<h3 class="trh">Compagni di viaggio</h3>${comp}`)}}
 
 /* svolta di Aurea (epoca 12): se viene cacciata non compare più nella storia finché non rientra (segnalino aurea_rientrata, epoca 20) */
 const aureaOut=()=>{const f=stoS().f;return !!f.aurea_cacciata&&!f.aurea_rientrata};
@@ -219,8 +219,8 @@ function showFinale(){const k=stoS().finale;if(!k)return;const box=document.crea
  box.innerHTML=`<div class="chbox fin"><small>Finale</small><h2>${esc(FINALI[k].t)}</h2>${finaleHTML(k)}<button type="button" class="btn">Chiudi</button><button type="button" class="btn ghost ncy">Ricomincia la storia · Nuovo ciclo</button><em>Lo ritrovi nel menu Trama.</em></div>`;
  document.body.appendChild(box);box.querySelector('.btn').onclick=()=>box.remove();box.querySelector('.ncy').onclick=()=>{box.remove();askCycle()}}
 {const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);const s=stoS();if(s.finaleNew){delete s.finaleNew;save();setTimeout(showFinale,700)}return r}}
-{const ot=openTrama;openTrama=function(){ot();const k=stoS().finale;if(!k)return;const row2=$('modalBox').querySelector('.row2');
- row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Il finale</h3><details class="tram" open><summary><b>${esc(FINALI[k].t)}</b><small>La fine del viaggio</small></summary>${finaleHTML(k)}</details>`)}}
+{const ot=openTrama;openTrama=function(){ot();const k=stoS().finale;if(!k)return;const row2=$('pkov').querySelector('.trw .dlb');if(!row2)return;
+ row2.insertAdjacentHTML('beforeend',`<h3 class="trh">Il finale</h3><details class="tram" open><summary><b>${esc(FINALI[k].t)}</b><small>La fine del viaggio</small></summary>${finaleHTML(k)}</details>`)}}
 
 /* ---- NUOVO CICLO: ricominciare la storia dopo un finale.
    Restano: eroi, livelli, carte, oggetti, reclute, Ricordi e scene del menu Trama già lette, finali visti.
@@ -260,10 +260,10 @@ function startCycle(){const s=stoS();S.finaliVisti=S.finaliVisti||{};if(s.finale
  S.ciclo=CYC()+1;S.sto={f:{nuovo_ciclo:true},aff:{},bil:0,done:{},rec:s.rec||{}};save();location.reload()}
 /* menu Trama: galleria dei finali e pulsante del nuovo ciclo */
 {const ot=openTrama;openTrama=function(){ot();const V=S.finaliVisti||{},ks=Object.keys(FINALI),seen=ks.filter(k=>V[k]);if(!seen.length&&!stoS().finale)return;
- const row2=$('modalBox').querySelector('.row2');
+ const row2=$('pkov').querySelector('.trw .dlb');if(!row2)return;
  const gal=ks.map(k=>V[k]?`<details class="tram"><summary><b>${esc(FINALI[k].t)}</b><small>Raggiunto${V[k]>1?' '+V[k]+' volte':''}</small></summary>${finaleHTML(k)}</details>`:`<div class="tram lock"><summary><b>???</b><small>Finale non ancora raggiunto</small></summary></div>`).join('');
- row2.insertAdjacentHTML('beforebegin',`<h3 class="trh">Finali raggiunti · ${seen.length} su ${ks.length}</h3>${gal}${stoS().finale?'<button type="button" class="btn ncy2">Ricomincia la storia · Nuovo ciclo</button>':''}${CYC()>1?`<p class="note">Stai giocando il ciclo ${ROMAN(CYC())}.</p>`:''}`);
- const b=$('modalBox').querySelector('.ncy2');if(b)b.onclick=askCycle}}
+ row2.insertAdjacentHTML('beforeend',`<h3 class="trh">Finali raggiunti · ${seen.length} su ${ks.length}</h3>${gal}${stoS().finale?'<button type="button" class="btn ncy2">Ricomincia la storia · Nuovo ciclo</button>':''}${CYC()>1?`<p class="note">Stai giocando il ciclo ${ROMAN(CYC())}.</p>`:''}`);
+ const b=row2.querySelector('.ncy2');if(b)b.onclick=()=>{$('pkov').classList.remove('on');askCycle()}}}
 
 /* ---- MONDI BONUS (menu Battaglia) ----
    Gli 8 mondi della v1 (Roma, Egitto, Grecia, Giappone feudale, Hoshizora, Metropoli degli Eroi, Neon, Stazione Aurora),

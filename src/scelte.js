@@ -26,11 +26,19 @@ function askChoice(id,ch){return new Promise(res=>{const box=document.createElem
 
 /* menu Trama: una scena per capitolo, sbloccata finendo il capitolo */
 let chDoneT=c=>(S.stars[c+'-7']||0)>0;
-function openTrama(){const rows=Object.entries(PROLOGO.trama).map(([c,t])=>{const ok=chDoneT(+c);
-  return`<details class="tram${ok?'':' lock'}"${ok?'':' aria-disabled="true"'}><summary><b>Capitolo ${c} · ${esc(chInfo(+c).n)}</b><small>${ok?'Racconta '+esc(SPK[t.pov].n):'🔒 Completa il capitolo '+c}</small></summary>${ok?`<p>${esc(t.t)}</p>`:''}</details>`}).join('');
- $('modalBox').innerHTML=`<h2>Trama</h2><p class="note">Le scene si sbloccano giocando la storia.</p>${rows}<div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;
- $('modal').classList.add('on');$('cls').onclick=closeModal;
- $('modalBox').querySelectorAll('.tram.lock summary').forEach(s=>s.onclick=e=>{e.preventDefault();toast('Si sblocca completando il capitolo')})}
+/* menu Trama: per ogni capitolo raggiunto, la scena di trama (se c'è, sbloccata finendo il capitolo) e le narrazioni già viste
+   (dialoghi prima e dopo ogni livello), da rivedere quando si vuole. I capitoli non ancora raggiunti restano nascosti. */
+function openTrama(){const ov=$('pkov'),T=PROLOGO.trama||{};
+ const chs=Object.keys(CHAPTERS).map(Number).sort((a,b)=>a-b).filter(c=>STAGES.some(x=>x.ch===c&&!x.world&&(S.stars[x.id]||S.seen[x.id+'p'])));
+ const nx=Object.keys(CHAPTERS).map(Number).sort((a,b)=>a-b).find(c=>!chs.includes(c));
+ const chRow=c=>{const C=CHAPTERS[c],done=chDoneT(c),t=T[c],lv=STAGES.filter(x=>x.ch===c&&!x.world),st=lv.map(x=>{const S2=STORY[x.id]||{},a=S.seen[x.id+'p']&&S2.pre&&S2.pre.length,b=S.seen[x.id+'o']&&S2.post&&S2.post.length;return a||b?`<div class="trl"><span><b>${x.id}</b> ${esc(x.n)}</span>${a?`<button type="button" class="btn2" data-tp="${x.id}|pre">Prima ▶</button>`:''}${b?`<button type="button" class="btn2" data-tp="${x.id}|post">Dopo ▶</button>`:''}</div>`:''}).join(''),n=(st.match(/data-tp/g)||[]).length;
+  return`<details class="tram"${c===chs[chs.length-1]?' open':''}><summary><b>${esc(chShort(C,c))} · ${esc(chNameOnly(C))}</b><small>${done?'Capitolo completato':'In corso'} · ${n} ${n===1?'scena':'scene'}</small></summary>
+   ${t?(done?`<div class="trs"><h4>Racconta ${esc(SPK[t.pov]?SPK[t.pov].n:'')}</h4><p>${esc(t.t)}</p></div>`:'<p class="note">🔒 Il racconto del capitolo si sblocca completandolo.</p>'):(C.d?`<p class="trd">${esc(C.d)}</p>`:'')}
+   ${st||'<p class="note">Nessuna scena vista finora.</p>'}</details>`};
+ ov.innerHTML=`<div class="dlw trw"><div class="clh dlh"><b>Trama</b><button type="button" class="clx" id="trx" aria-label="Chiudi">✕</button></div><div class="dlb"><p class="note">Le scene si sbloccano giocando la storia: tocca ▶ per rivederle.</p>${chs.length?chs.map(chRow).join(''):'<p class="note">Gioca il primo livello per iniziare la storia.</p>'}${nx?`<div class="tram lock"><b>🔒 ${esc(chShort(CHAPTERS[nx],nx))}</b><small>Si apre avanzando nella storia</small></div>`:''}</div></div>`;
+ ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;$('trx').onclick=()=>ov.classList.remove('on');
+ ov.querySelectorAll('[data-tp]').forEach(b=>b.onclick=async()=>{const[id,k]=b.dataset.tp.split('|'),L=(STORY[id]||{})[k];if(!L)return;ov.classList.remove('on');await playDialog(L);openTrama()});
+ const op=ov.querySelector('.tram[open]');if(op)setTimeout(()=>op.scrollIntoView({block:'start'}),50)}
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=trama]')){const b=document.createElement('button');b.type='button';b.dataset.side='trama';
  b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z" fill="#f3dfb0"/><path d="M20 4h-5a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h6z" fill="#ffd36b"/><path d="M6 8h5M6 11h5M14 8h4M14 11h4" stroke="#7a4a10" stroke-width="1.5"/></svg><span>Trama</span>';
  b.onclick=()=>openTrama();side.appendChild(b)}}

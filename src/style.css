@@ -1078,3 +1078,14 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .shi.sq .shbot{padding:4px 5px 6px;background:#0b0716}.shi.sq .shbot b{font-size:11px}.shi.sq .shbot small{font-size:9.5px}
 .shi.sq .shbot .btn2{font-size:11px;padding:4px 2px}.shi.sq .shtop .rkb{display:none}.shi.sq .shq{font-size:10px}
 #errbar{position:fixed;left:10px;right:10px;top:calc(env(safe-area-inset-top) + 8px);z-index:99;background:#5a0a1aee;border:1px solid #ff6a8a;border-radius:12px;padding:8px 12px;color:#fff;font:600 13px Nunito,sans-serif;box-shadow:0 6px 18px #000a}
+/* Premi di accesso: due icone in una casella piccola restano dentro */
+.dday:not(.big) .dics{max-width:100%;justify-content:center}.dday:not(.big) .dic{width:32px;height:32px}.dday:not(.big) .dic+.dic{margin-left:-8px}
+/* Trama */
+.trw .dlb{overflow-y:auto;padding:10px 12px 14px;display:flex;flex-direction:column;gap:8px}
+.trw .tram{background:#1a1130d9;border:1px solid #e8b85a55;border-radius:12px;padding:8px 10px}.trw .tram summary{display:flex;flex-direction:column;cursor:pointer;list-style:none}
+.trw .tram summary b{font:900 14px Cinzel,serif;color:#ffd36b}.trw .tram small{font-size:11px;color:var(--mute)}
+.trw .tram.lock{opacity:.6;display:flex;flex-direction:column}
+.trw .trs{margin:8px 0;padding:8px 10px;border-left:3px solid #ffd36b;background:#0004;border-radius:6px}.trw .trs h4{margin:0 0 4px;font:800 12px Nunito;color:#ffd36b}.trw .trs p,.trw .trd{margin:0;font-size:13px;line-height:1.4}
+.trw .trd{margin:8px 0;opacity:.9}
+.trw .trl{display:flex;align-items:center;gap:6px;padding:5px 0;border-top:1px solid #ffffff14}.trw .trl span{flex:1;font-size:12.5px;min-width:0}.trw .trl b{color:#ffd36b;margin-right:4px}
+.trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}
