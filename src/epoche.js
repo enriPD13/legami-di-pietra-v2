@@ -297,7 +297,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
  const rid=E.rec&&E.rec.id,rh=rid&&HERO[rid];if(rh)addTo('h:'+rid);
  ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
  const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
- EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,
+ EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,bg:'img/bg_'+(L.bg||'map')+'.jpg',
   chibi:[spr(L.bs),rcOk?'img/spr_rc_'+rid+'.webp':spr(L.mob[0]),spr(elite)],
   arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
 PACKS.push(...EXP_PACKS);

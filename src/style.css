@@ -247,7 +247,7 @@ nav button:disabled{opacity:.45}
 /* buste di espansione dei capitoli: fila scorrevole, tre personaggi del capitolo sul colore del capitolo */
 .pkrow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 16px)/3);overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
 .pk{scroll-snap-align:start}
-.pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 70%,var(--c2),transparent 70%),linear-gradient(180deg,#ffffff18,#0006);overflow:hidden}
+.pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 85%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 65%),linear-gradient(180deg,#0000 55%,#0008),var(--pbg) center/cover;overflow:hidden}/* copertina: sfondo di battaglia del capitolo */
 .pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
 .pkx .pkc0{left:-14%;width:66%;height:84%}.pkx .pkc2{right:-14%;width:66%;height:84%}.pkx .pkc1{left:12%;width:76%;height:102%;z-index:1}
 .pkx b{font-size:10.5px}
