@@ -936,3 +936,12 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .fur.on{opacity:1;border-color:var(--nc);box-shadow:0 0 6px var(--nc) inset}
 .fur b{font-size:13px}
 .fub{font-size:10px;padding:3px 5px;line-height:1.1}.fub small{display:block;font-size:9px;opacity:.8}
+/* carte equipaggiamento: stessi segni delle carte eroe (dimensioni in proporzione al riquadro) */
+.itl.nk{container-type:inline-size}
+.itl.nk .rkb{left:6cqw;top:5cqw;font-size:clamp(9px,17cqw,24px)}
+.itl.nk .cxh{position:absolute;left:4cqw;bottom:4cqw;width:24cqw;height:24cqw;z-index:2;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 3px #fff6)}
+.itl.nk .rst{position:absolute;left:29cqw;right:2cqw;bottom:6cqw;z-index:2;color:#ffd21a;font-size:clamp(6px,9.5cqw,15px);letter-spacing:0;line-height:1;white-space:nowrap;overflow:hidden;text-shadow:0 0 3px #ff9a1a,0 1px 1px #000,0 0 2px #000}
+.itl.nk .itl-who{bottom:auto;top:0;left:auto;right:0;padding:0 4px;border-radius:0 0 0 6px;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.itl.nk .ccount{top:2px;right:2px;bottom:auto}
+.itl.nk .itl-who~.ccount{top:16px}
+.itl.nk{background:linear-gradient(160deg,#2a1f45,#140c24)}

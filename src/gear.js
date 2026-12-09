@@ -113,7 +113,7 @@ function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${q.c}"><div class="idh"><b>${esc(it.n)}${it.s?' '+'★'.repeat(it.s):''}</b><span>${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
+ <div class="idet" style="--q:${RK[it.s||0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[it.s||0].n} · ${q.n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
  <div class="idb"><div>${itemTile(it.id,{u,big:1})}</div><div class="ids">
   ${row('Attacco',it.atk*m,cu?cu.atk*cm:0)}${row('Vita',it.hp*m,cu?cu.hp*cm:0)}
   ${Object.keys(SECN).map(s=>row(SECN[s][0],s==='rapid'?(m<1?0:sec[s]):Math.round(sec[s]*m),cs?(s==='rapid'?(cm<1?0:cs[s]):Math.round(cs[s]*cm)):0,s==='rapid'?' turni':'%')).join('')}
