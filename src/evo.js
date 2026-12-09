@@ -84,7 +84,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  const best=k.b?invItem(k.b.u):null,by=k.b&&equippedBy(k.b.u),cur=best||it;
  const bs=k.b?k.b.s||0:0,chips=RK.map((x,i)=>`<span class="${k.b&&bs>=i?'on':''}" style="--nc:${x.c}">${x.k}<small>×${ISTAR[i]}</small></span>`).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${q.n} · ${RAR[x.r].s} · ${CLS[it.cls]}</span></div>
+ <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[k.b?k.b.s||0:0].n} · ${q.n} · ${CLS[it.cls]}</span></div>
  <div class="idb"><div id="czoom">${itemTile(id,{big:1})}</div><div class="ids">
   <div class="ist"><span>${it.atk?'Attacco':'Salute'}</span><b>+${it.atk?cur.atk:cur.hp}</b></div>
   <div class="ist"><span>Possedute</span><b>${n}</b></div>

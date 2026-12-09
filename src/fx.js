@@ -52,7 +52,7 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
   ov.innerHTML=`<div class="crv${hi?' hi':''}${top?' top':''}">${o.title?`<h2 class="crt">${esc(o.title)}</h2>`:''}${o.pack?`<p class="crt2">Tocca la carta per passare alla successiva</p>`:''}
    <div class="crs">${hi?'<div class="crays"></div>':''}${Array.from({length:Math.min(left,4)},(_,j)=>`<div class="cback ghost" style="--j:${j+1}"></div>`).join('')}
     <div class="crc${o.chest&&k===0?' fall':''}"><div class="crf">${cardFace(g.card,{isNew:g.isNew})}</div><div class="cback crb"></div></div></div>
-   <div class="crr r${r}"><span>${RAR[r].s}</span><b>${esc(RAR[r].n)}</b></div>
+   ${g.card.t==="hero"||g.card.t==="item"?`<div class="crr">${rkLabel(0)}<b>Comune · da fondere per salire di rarità</b></div>`:`<div class="crr r${r}"><span>${RAR[r].s}</span><b>${esc(RAR[r].n)}</b></div>`}
    <p class="hint">${esc(g.card.n)}${g.note?' · '+esc(g.note):''}${list.length>1?`<br>${k+1} / ${list.length}`:'<br><small>Tocca per continuare</small>'}</p>${list.length>1?'<button type="button" class="linkb crskip" id="crskip">Salta ›</button>':''}</div>`;
   const cc=ov.querySelector('.crc');setTimeout(()=>{cc.classList.add('flip');if(hi)burstFx(ov,cc.getBoundingClientRect(),top?'#ffe27a':'#c89bff',top?34:18,.5)},o.chest&&k===0?700:hi?650:250);
   setTimeout(()=>busy=false,hi?1300:700);

@@ -970,3 +970,11 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .qmr{display:flex;flex-direction:column;align-items:center;width:62px;text-align:center}.qmr .dic{width:26px;height:26px}.qmr small{font:700 9px/1.1 Nunito;color:#ffe9a8}
 .qgo{padding:6px 10px;font-size:13px;min-width:0}.qsw{padding:4px 9px;font-size:16px;min-width:0}
 .qok{width:38px;text-align:center;font:900 18px Nunito;color:#39ff6a}.qok.off{color:#ffffff44}
+/* livello giocatore */
+.plb{display:flex;align-items:center;gap:6px;padding:3px 8px 3px 3px;margin:0 0 6px;border-radius:20px;border:1.5px solid #ffd36b88;background:#1a1030d9;color:#fff;cursor:pointer;width:max-content;max-width:100%}
+.plv{display:grid;place-items:center;width:38px;height:38px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:linear-gradient(#ffe27a,#e08a1a);color:#2a1400;font:900 16px/1 Nunito}
+.plv small{font-size:7px;letter-spacing:.5px;margin-bottom:-6px}
+.plx{position:relative;width:120px;height:14px;border-radius:8px;background:#0009;overflow:hidden}
+.plx i{display:block;height:100%;background:linear-gradient(90deg,#2fa8ff,#39ff6a)}
+.plx b{position:absolute;inset:0;display:grid;place-items:center;font:800 9px Nunito;text-shadow:0 1px 1px #000}
+.crr .rkb{font-size:22px;margin-right:6px}

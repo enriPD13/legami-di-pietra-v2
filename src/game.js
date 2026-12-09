@@ -99,7 +99,7 @@ const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
 function rkOf(h,line){line=line||(hver(h)==='v'?'v':'h');const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
-const hrk=h=>rkOf(h),lvCap=h=>RCAP[hrk(h)];
+const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
@@ -364,7 +364,7 @@ const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[
 function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*VER[hver(h)].b;let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
-function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=0;return up}
+function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
 const appEl=()=>document.querySelector('.app')||document.scrollingElement;const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}

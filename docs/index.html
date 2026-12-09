@@ -988,14 +988,22 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .qmr{display:flex;flex-direction:column;align-items:center;width:62px;text-align:center}.qmr .dic{width:26px;height:26px}.qmr small{font:700 9px/1.1 Nunito;color:#ffe9a8}
 .qgo{padding:6px 10px;font-size:13px;min-width:0}.qsw{padding:4px 9px;font-size:16px;min-width:0}
 .qok{width:38px;text-align:center;font:900 18px Nunito;color:#39ff6a}.qok.off{color:#ffffff44}
+/* livello giocatore */
+.plb{display:flex;align-items:center;gap:6px;padding:3px 8px 3px 3px;margin:0 0 6px;border-radius:20px;border:1.5px solid #ffd36b88;background:#1a1030d9;color:#fff;cursor:pointer;width:max-content;max-width:100%}
+.plv{display:grid;place-items:center;width:38px;height:38px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:linear-gradient(#ffe27a,#e08a1a);color:#2a1400;font:900 16px/1 Nunito}
+.plv small{font-size:7px;letter-spacing:.5px;margin-bottom:-6px}
+.plx{position:relative;width:120px;height:14px;border-radius:8px;background:#0009;overflow:hidden}
+.plx i{display:block;height:100%;background:linear-gradient(90deg,#2fa8ff,#39ff6a)}
+.plx b{position:absolute;inset:0;display:grid;place-items:center;font:800 9px Nunito;text-shadow:0 1px 1px #000}
+.crr .rkb{font-size:22px;margin-right:6px}
 
 </style>
 </head>
 <body>
-<div id="verTag">v2.92 · aggiornato il 09/12/2026 15:30</div>
+<div id="verTag">v2.93 · aggiornato il 09/12/2026 16:40</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209153047';if(location.protocol==='file:')return;
+(function(){var B='20261209164039';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1144,7 +1152,7 @@ const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
 function rkOf(h,line){line=line||(hver(h)==='v'?'v':'h');const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
-const hrk=h=>rkOf(h),lvCap=h=>RCAP[hrk(h)];
+const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
@@ -2770,7 +2778,7 @@ const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[
 function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*VER[hver(h)].b;let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
-function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=0;return up}
+function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
 const appEl=()=>document.querySelector('.app')||document.scrollingElement;const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
@@ -3105,7 +3113,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  const best=k.b?invItem(k.b.u):null,by=k.b&&equippedBy(k.b.u),cur=best||it;
  const bs=k.b?k.b.s||0:0,chips=RK.map((x,i)=>`<span class="${k.b&&bs>=i?'on':''}" style="--nc:${x.c}">${x.k}<small>×${ISTAR[i]}</small></span>`).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${q.n} · ${RAR[x.r].s} · ${CLS[it.cls]}</span></div>
+ <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[k.b?k.b.s||0:0].n} · ${q.n} · ${CLS[it.cls]}</span></div>
  <div class="idb"><div id="czoom">${itemTile(id,{big:1})}</div><div class="ids">
   <div class="ist"><span>${it.atk?'Attacco':'Salute'}</span><b>+${it.atk?cur.atk:cur.hp}</b></div>
   <div class="ist"><span>Possedute</span><b>${n}</b></div>
@@ -3498,7 +3506,7 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
   ov.innerHTML=`<div class="crv${hi?' hi':''}${top?' top':''}">${o.title?`<h2 class="crt">${esc(o.title)}</h2>`:''}${o.pack?`<p class="crt2">Tocca la carta per passare alla successiva</p>`:''}
    <div class="crs">${hi?'<div class="crays"></div>':''}${Array.from({length:Math.min(left,4)},(_,j)=>`<div class="cback ghost" style="--j:${j+1}"></div>`).join('')}
     <div class="crc${o.chest&&k===0?' fall':''}"><div class="crf">${cardFace(g.card,{isNew:g.isNew})}</div><div class="cback crb"></div></div></div>
-   <div class="crr r${r}"><span>${RAR[r].s}</span><b>${esc(RAR[r].n)}</b></div>
+   ${g.card.t==="hero"||g.card.t==="item"?`<div class="crr">${rkLabel(0)}<b>Comune · da fondere per salire di rarità</b></div>`:`<div class="crr r${r}"><span>${RAR[r].s}</span><b>${esc(RAR[r].n)}</b></div>`}
    <p class="hint">${esc(g.card.n)}${g.note?' · '+esc(g.note):''}${list.length>1?`<br>${k+1} / ${list.length}`:'<br><small>Tocca per continuare</small>'}</p>${list.length>1?'<button type="button" class="linkb crskip" id="crskip">Salta ›</button>':''}</div>`;
   const cc=ov.querySelector('.crc');setTimeout(()=>{cc.classList.add('flip');if(hi)burstFx(ov,cc.getBoundingClientRect(),top?'#ffe27a':'#c89bff',top?34:18,.5)},o.chest&&k===0?700:hi?650:250);
   setTimeout(()=>busy=false,hi?1300:700);
@@ -3911,9 +3919,9 @@ function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointe
 {const b=$('orbBattle');if(b)b.onclick=openGuests}
 
 /* ---- Porta degli Inferi: torre settimanale ----
-   10 piani di fila (2 ondate nei piani 1-3, 3 nei 4-7, 4 negli 8-10). La difficoltà parte dal livello del giocatore
-   (l'ultimo boss di capitolo battuto) e sale piano dopo piano; l'ultimo piano è un boss rinforzato del 50%.
-   La vita della squadra si conserva tra i piani (+20% di cura). Se perdi, ti ritiri o chiudi il gioco, si ricomincia dal piano 1.
+   10 piani di fila (1 ondata nei piani 1-4, 2 nei piani 5-10). Vita e attacco dei nemici si calcolano sulla squadra
+   schierata (attacco medio e vita totale, equipaggiamento compreso) e salgono piano dopo piano; l'ultimo piano è il boss.
+   La vita della squadra si conserva tra i piani (+10% di cura). Se perdi, ti ritiri o chiudi il gioco, si ricomincia dal piano 1.
    Ingresso: 6 energia per corsa. Premi:
    - ogni piano vinto paga subito oro (e diamanti dal piano 6);
    - il record della settimana sblocca, una volta sola, i premi ai piani 3, 5, 7, 9;
@@ -3924,27 +3932,34 @@ const hellWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50,t:'50 Diamanti',ic:'dia',tag:'Rara',r:6})},
  5:{t:'Oggetto raro del tuo mondo',g:()=>{const w=Math.min(11,Math.max(1,hellRef())),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
  7:{t:'150 💎 + 6 Clessidre Scelta',g:()=>({k:'dia',v:150,t:'150 Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
- 9:{t:'Carta Corona di un\'eroina',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['c:'+h.id],tag:'Rarissima',r:8}}},
+ 9:{t:'Carta di un\'eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100)},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300)}};
 function hellS(){const w=hellWeek();if(!S.hell||S.hell.w!==w)S.hell={w,best:0,got:{},clears:0};return S.hell}
 /* capitolo di riferimento: l'ultimo il cui boss è stato battuto */
 function hellRef(){let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if((S.stars[k+'-7']||0)>0)c=Math.max(c,k)});return c}
 const hellOpen=()=>hellRef()>=2;
 let HR=null; /* corsa in corso (solo in memoria: chiudere il gioco la annulla) */
-function hellBuild(){const c=Math.min(11,hellRef()),w=hellWeek();for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].hell)STAGES.splice(i,1);
+/* bilanciamento sulla squadra reale: più corta (16 ondate invece di 30) ma più dura piano dopo piano.
+   Vita dei nemici = mosse volute × danno medio della squadra; attacco = quota della Vita della squadra per colpo. */
+const HELL_W=f=>f<=4?1:2;
+function hellRef2(){const ids=[...new Set(S.team)],st=ids.map(id=>stats(HERO[id]));return{atk:st.reduce((a,x)=>a+x.atk,0)/Math.max(1,st.length),hp:st.reduce((a,x)=>a+x.hp,0)}}
+function hellBuild(){const c=Math.min(11,Math.max(2,hellRef())),w=hellWeek(),R=hellRef2();for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].hell)STAGES.splice(i,1);
  let sd=w*97+c*13;const rnd=()=>{sd=(sd*9301+49297)%233280;return sd/233280};
  const pool=STAGES.filter(s=>s.ch===c&&!s.world&&!s.boss).flatMap(s=>s.waves),boss=STAGES.find(s=>s.id===(lastOf(c)||c+'-7'));
  WCH.H=Object.assign({},chInfo(c),{n:'Porta degli Inferi'});
- for(let f=1;f<=HELL_N;f++){const n=f<=3?2:f<=7?3:4,m=.78+.07*(f-1),waves=[];
-  for(let k=0;k<n;k++){const last=f===HELL_N&&k===n-1,src=last?boss.waves[boss.waves.length-1]:pool[rnd()*pool.length|0],mm=last?1.5:m*(k===n-1?1.08:1);
-   waves.push(src.map(q=>({...q,hp:Math.round(q.hp*mm),atk:Math.round(q.atk*(.92+mm*.1))})))}
+ for(let f=1;f<=HELL_N;f++){const n=HELL_W(f),waves=[],dC=2.3+.25*(f-1);
+  for(let k=0;k<n;k++){const last=f===HELL_N&&k===n-1,src=last?boss.waves[boss.waves.length-1]:pool[rnd()*pool.length|0];
+   /* mosse per ondata: 3,5 al piano 1, ~6,5 al piano 10; il boss finale ne vuole il 60% in più */
+   const T=(3.5+.35*(f-1))*(last?1.6:1)*(k===n-1&&!last?1.1:1),hpTot=T*BAL.K*R.atk*1.15,sum=src.reduce((a,q)=>a+q.hp,0)||1;
+   waves.push(src.map(q=>{const e=EN[q.k]||{},hf=e.boss?.16:e.elite?.1:.06;
+    return{...q,hp:Math.max(100,Math.round(hpTot*q.hp/sum/50)*50),atk:Math.max(10,Math.round(hf*dC*2.2*R.hp*(q.cd||2)/10/10)*10),def:e.boss?Math.round(R.atk*.7):e.elite?Math.round(R.atk*.35):(q.def||0)}}))}
   STAGES.push({ch:'H',dw:c,id:'hell-'+f,hell:1,hf:f,world:'hell',wi:0,boss:f===HELL_N?1:0,at:[50,50],n:'Inferi · Piano '+f,d:'',par:99,gold:0,exp:0,foe:boss.foe,waves})}}
 function hellGo(f){const i=STAGES.findIndex(s=>s.id==='hell-'+f);const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
 function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){openEnergy(HELL_COST,hellStartRun);return}
  if(!window.__NOENERGY){e.v-=HELL_COST;if(e.v<EN_MAX&&e.v+HELL_COST>=EN_MAX)e.t=Date.now();save();enDraw()}
  hellBuild();HR={f:1,hp:null};$('pkov').classList.remove('on');hellGo(1)}
 /* la vita si conserva tra i piani */
-{const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.2))));return r}}
+{const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
 function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5);out.push('+5 💎')}
  const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
  if(f===HELL_N){H.clears++;if(H.clears>1){addDia(100);out.push('+100 💎 (torre ripetuta)')}}
@@ -3953,7 +3968,7 @@ function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(
  if(!win){HR=null;box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'} al piano ${f}</h2><p class="note">Negli Inferi non si torna indietro: la corsa riparte dal piano 1. Il tuo record della settimana è il piano ${hellS().best}.</p><div class="row2"><button class="btn2" type="button" id="hOut">Esci</button><button class="btn" type="button" id="hAgain">Riprova (${HELL_COST} ⚡)</button></div>`;
   $('over').classList.add('on');$('hOut').onclick=()=>{show('lobby')};$('hAgain').onclick=()=>{$('over').classList.remove('on');hellStartRun()};return}
  HR.hp=team.hp/team.max;const p=hellPay(f),end=f===HELL_N;
- box.innerHTML=`<h2>${end?'Inferi conquistati!':'Piano '+f+' superato'}</h2>${end?'<p class="note">Hai attraversato tutti i 10 piani della Porta degli Inferi.</p>':`<p class="note">Vita della squadra: ${Math.round(HR.hp*100)}% (+20% al prossimo piano). Se esci, la corsa finisce.</p>`}
+ box.innerHTML=`<h2>${end?'Inferi conquistati!':'Piano '+f+' superato'}</h2>${end?'<p class="note">Hai attraversato tutti i 10 piani della Porta degli Inferi.</p>':`<p class="note">Vita della squadra: ${Math.round(HR.hp*100)}% (+10% al prossimo piano). Se esci, la corsa finisce.</p>`}
   <ul class="rew">${p.out.map(t=>`<li>Premio del piano<b>${t}</b></li>`).join('')}${p.ms.map(m=>`<li>★ Record piano ${m.k}<b>${esc(m.o.card?m.o.card.n:m.o.t)}</b></li>`).join('')}</ul>
   ${p.ms.length?`<div class="hcards">${p.ms.map(m=>wishFace(m.o)).join('')}</div>`:''}
   <div class="row2">${end?'<button class="btn" type="button" id="hOut">Torna al menu</button>':`<button class="btn2" type="button" id="hQuit">Abbandona</button><button class="btn" type="button" id="hNext">Piano ${f+1} ▸</button>`}</div>`;
@@ -3962,8 +3977,8 @@ function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(
 function openHell(){const ov=$('pkov'),H=hellS();ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
  const days=7-((new Date().getDay()+6)%7);
- ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila, sempre più duri. La vita non si ricarica: solo +20% tra un piano e l'altro. Se perdi o ti fermi, si ricomincia dal piano 1. La torre cambia tra ${days} ${days===1?'giorno':'giorni'}.</p>
-  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>{const f=HELL_N-k,ms=HELL_MS[f],done=H.best>=f;return`<div class="hrow${done?' ok':''}${f===HELL_N?' top':''}"><span class="hf">${f}</span><span class="hw">${f<=3?2:f<=7?3:4} ondate</span><span class="hr">${ms?(H.got[f]?'✔ ':'')+esc(ms.t):`${150*f+100} oro${f>=6?' + 5 💎':''}`}</span></div>`}).join('')}</div>
+ ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2><p class="sub">10 piani di fila, sempre più duri. La vita non si ricarica: solo +10% tra un piano e l'altro. Se perdi o ti fermi, si ricomincia dal piano 1. La torre cambia tra ${days} ${days===1?'giorno':'giorni'}.</p>
+  <div class="hlad">${Array.from({length:HELL_N},(_,k)=>{const f=HELL_N-k,ms=HELL_MS[f],done=H.best>=f;return`<div class="hrow${done?' ok':''}${f===HELL_N?' top':''}"><span class="hf">${f}</span><span class="hw">${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</span><span class="hr">${ms?(H.got[f]?'✔ ':'')+esc(ms.t):`${150*f+100} oro${f>=6?' + 5 💎':''}`}</span></div>`}).join('')}</div>
   <p class="sub">Record della settimana: <b>piano ${H.best}</b>${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''}. Ogni piano vinto paga sempre oro; i premi ★ si ottengono una volta a settimana.</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra (${HELL_COST} ⚡)</button></div></div>`;
  ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun}
@@ -4644,6 +4659,61 @@ function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML(
 /* il tasto «Missioni» del menu apre le missioni del giorno; le stelle dei capitoli restano raggiungibili da lì */
 let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(b=>{qOldMissions=b.onclick;b.onclick=()=>openQuests()});
 {const rl=renderLobby;renderLobby=function(){rl();qState();qEv('login');qBadge()}}
+
+/* ================= LIVELLO GIOCATORE =================
+   Il livello giocatore è il tetto entro cui si possono allenare le eroine (insieme al tetto della rarità della carta).
+   Si sale con l'esperienza giocatore (PE), che arriva da tutto ciò che si fa, pesata per rarità dell'evento:
+   nemico 2 · nemico élite 6 · boss 20 · livello vinto 10 · piano degli Inferi 5+2×piano · busta 5 · premio di accesso 10
+   missione 3 · forziere delle missioni 10…50 · fusione: 5 (NC) … 320 (LMAX), gli oggetti metà.
+   Ogni livello dà premi che crescono con il livello: oro ed energia sempre, poi diamanti, clessidre,
+   carte personaggio ed equipaggiamento sempre migliori; ogni 10 livelli un premio grande. */
+const PL_MAX=200,PLXP=L=>Math.round(12+4*L+.15*L*L);
+const PL_FUSE=[0,5,10,20,40,80,160,320];
+function plS(){if(!S.pl){const mx=Math.max(1,...HEROES.filter(owned).map(h=>S.heroes[h.id].lv||1));S.pl={lv:mx,xp:0,pend:[]}}return S.pl}
+const plv=()=>plS().lv;
+/* premi del livello L */
+function plRw(L){const out=[{k:'gold',v:Math.round(150*Math.pow(L,1.1)/50)*50},{k:'en',v:10+Math.floor(L/10)*2}];
+ if(L%3===0)out.push({k:'dia',v:10+2*L});
+ if(L%4===0)out.push({k:'hg',v:1+Math.floor(L/20)});
+ if(L%5===0){for(let i=0;i<1+Math.floor(L/25);i++)out.push({k:'card',v:[5,5]});out.push({k:'item',v:Math.min(5,1+Math.floor(L/10))})}
+ if(L%10===0){out.push({k:'whg',v:3},{k:'dia',v:50+5*L},{k:'card',v:[5,5]})}
+ return out.map(r=>{const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidre Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};return{...r,t:T[r.k](r.v),ic:r.k==='card'?'card2':r.k}})}
+function plXP(n,why){if(!n||!S||!S.heroes)return;const p=plS();if(p.lv>=PL_MAX)return;p.xp+=Math.round(n);let up=0;
+ while(p.lv<PL_MAX&&p.xp>=PLXP(p.lv)){p.xp-=PLXP(p.lv);p.lv++;p.pend.push(p.lv);up++}
+ if(up)HEROES.filter(owned).forEach(h=>gainExp(h,0));save();plDraw();if(up){toast(`⬆ Livello giocatore ${p.lv}!`);setTimeout(plFlush,400)}}
+let plBusy=false;
+async function plFlush(){const p=plS();if(plBusy||!p.pend.length)return;if($('v-battle').classList.contains('on')||$('pkov').classList.contains('on')||$('modal').classList.contains('on'))return;
+ plBusy=true;try{while(p.pend.length){const L=p.pend.shift();save();const list=plRw(L),cards=[];for(const rw of list){const c=await giveRw(rw);if(c)cards.push(c)}save();setGold();
+  $('pkov').classList.add('on');await rwPop(list,`Livello giocatore ${L}!`);if(cards.length){await cardReveal(cards,{title:`Livello ${L}`,chest:1})}$('pkov').classList.remove('on');$('pkov').innerHTML=''}}finally{plBusy=false;plDraw()}}
+/* badge del livello nel menu principale */
+function plDraw(){const p=plS();let b=document.getElementById('plbadge');const top=document.getElementById('topbar');if(!top)return;
+ if(!b){b=document.createElement('button');b.type='button';b.id='plbadge';b.className='plb';b.onclick=plOpen;top.prepend(b)}
+ const need=PLXP(p.lv),pc=p.lv>=PL_MAX?100:Math.round(p.xp/need*100);
+ b.innerHTML=`<span class="plv"><small>LIV</small>${p.lv}</span><span class="plx"><i style="width:${pc}%"></i><b>${p.lv>=PL_MAX?'MAX':p.xp+' / '+need+' PE'}</b></span>`;b.setAttribute('aria-label',`Livello giocatore ${p.lv}`)}
+function plOpen(){const p=plS(),nx=[p.lv+1,p.lv+2,p.lv+3].filter(L=>L<=PL_MAX);
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Livello giocatore ${p.lv}</h2>
+ <p class="note">Le eroine non possono superare il livello giocatore. Si sale con tutto quello che fai: più è raro, più conta.</p>
+ <ul class="rew"><li>Nemico sconfitto<b>2 PE</b></li><li>Nemico élite<b>6 PE</b></li><li>Boss<b>20 PE</b></li><li>Livello vinto<b>10 PE</b></li><li>Piano degli Inferi<b>5 + 2 × piano</b></li><li>Missione · busta · accesso<b>3 · 5 · 10 PE</b></li><li>Forzieri delle missioni<b>10 … 50 PE</b></li><li>Fusione (NC … LMAX)<b>5 … 320 PE</b></li></ul>
+ <h3 class="sub">Prossimi premi</h3>${nx.map(L=>`<p class="note"><b>Livello ${L}</b>: ${plRw(L).map(r=>esc(r.t)).join(' · ')}</p>`).join('')}
+ <button type="button" class="btn wide" id="cls2">Chiudi</button>`;
+ $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal}
+/* tetto di allenamento: il più basso tra rarità della carta e livello giocatore */
+lvCap=h=>Math.min(RCAP[hrk(h)],plv());
+/* ---- fonti di esperienza ---- */
+let plTok=0;
+{const ss=startStage;startStage=function(i){plTok=1;return ss(i)}}
+{const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);try{if(win&&plTok&&stage){plTok=0;plXP(10+stage.waves.flat().reduce((a,q)=>{const e=EN[q.k]||{};return a+(e.boss?20:e.elite?6:2)},0))}}catch(e){}return r}}
+{const hp=hellPay;hellPay=function(f){const r=hp(f);plXP(5+2*f);return r}}
+{const f=doFuse;doFuse=function(h,line,r){const ok=f(h,line,r);if(ok)plXP(PL_FUSE[Math.min(7,r+1)]);return ok}}
+{const f=doEvolveItem;doEvolveItem=function(id){const ok=f(id);if(ok)plXP(PL_FUSE[Math.min(7,ok.s||1)]/2);return ok}}
+{const ms=mission;mission=function(k){ms(k);if(k==='open1')plXP(5)}}
+{const f=dClaim;dClaim=async function(){const was=dState().done;await f();if(!was&&dState().done)plXP(10)}}
+{/* missioni e forzieri: si aggancia ai tasti della schermata */
+ document.addEventListener('click',ev=>{const q=ev.target.closest('#pkov [data-q]'),c=ev.target.closest('#pkov [data-ch]');
+  if(q){const m=qState().list[+q.dataset.q];if(m&&!m.c&&qDone(m))plXP(3)}
+  if(c){const i=+c.dataset.ch,s=qState();if(!s.ch[i]&&qCount()>=QCH[i])plXP(10*(i+1))}},true)}
+{const rl=renderLobby;renderLobby=function(){rl();plDraw();setTimeout(plFlush,700)}}
+{const sh=show;show=function(v){const r=sh(v);if(v!=='battle')setTimeout(plFlush,600);return r}}
 
 show('home');
 }
