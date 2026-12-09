@@ -132,7 +132,8 @@ const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciam
  6:['Toro selvatico','Spaventapasseri di spighe','Predone delle colline','Toro dipinto'],
  7:['Cinghiale sacro','Ninfa di corteccia','Spirito della sorgente','Taglialegna di Ruk'],
  8:['Soldato di Lagash','Scorpione del canale','Tavoletta vivente','Leone di Ur'],
- 9:['Toro alato meccanico','Guardiano dei cedri','Carro a ingranaggi','Scorpione-uomo']};
+ 9:['Toro alato meccanico','Guardiano dei cedri','Carro a ingranaggi','Scorpione-uomo'],
+ 10:['Toro di Creta','Guerriero miceneo','Serpe del santuario','Grifone dipinto']};
 /* capitoli che non hanno ancora le carte dei nemici comuni nel Bestiario (lotto 2) */
 const EP_NOCARD=new Set([]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
