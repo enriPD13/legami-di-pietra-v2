@@ -1106,14 +1106,17 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .trw .trs{margin:8px 0;padding:8px 10px;border-left:3px solid #ffd36b;background:#0004;border-radius:6px}.trw .trs h4{margin:0 0 4px;font:800 12px Nunito;color:#ffd36b}.trw .trs p,.trw .trd{margin:0;font-size:13px;line-height:1.4}
 .trw .trd{margin:8px 0;opacity:.9}
 .trw .trl{display:flex;align-items:center;gap:6px;padding:5px 0;border-top:1px solid #ffffff14}.trw .trl span{flex:1;font-size:12.5px;min-width:0}.trw .trl b{color:#ffd36b;margin-right:4px}
-.trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}
+.trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}/* menu principale: il contenitore dei cerchi (Battaglia, Missione…) sugli schermi bassi copriva i pulsanti laterali; ora lascia passare i tocchi e i pulsanti stanno sopra */
+.orbs{pointer-events:none}.orbs .orb,.orbs button,.orbs a{pointer-events:auto}
+.side{z-index:4}
+
 </style>
 </head>
 <body>
-<div id="verTag">v2.163 · aggiornato il 09/12/2026 21:27</div>
+<div id="verTag">v2.164 · aggiornato il 09/12/2026 22:01</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209212741';if(location.protocol==='file:')return;
+(function(){var B='20261209220148';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();

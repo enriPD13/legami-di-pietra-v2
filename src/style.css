@@ -1088,4 +1088,6 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .trw .trs{margin:8px 0;padding:8px 10px;border-left:3px solid #ffd36b;background:#0004;border-radius:6px}.trw .trs h4{margin:0 0 4px;font:800 12px Nunito;color:#ffd36b}.trw .trs p,.trw .trd{margin:0;font-size:13px;line-height:1.4}
 .trw .trd{margin:8px 0;opacity:.9}
 .trw .trl{display:flex;align-items:center;gap:6px;padding:5px 0;border-top:1px solid #ffffff14}.trw .trl span{flex:1;font-size:12.5px;min-width:0}.trw .trl b{color:#ffd36b;margin-right:4px}
-.trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}
+.trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}/* menu principale: il contenitore dei cerchi (Battaglia, Missione…) sugli schermi bassi copriva i pulsanti laterali; ora lascia passare i tocchi e i pulsanti stanno sopra */
+.orbs{pointer-events:none}.orbs .orb,.orbs button,.orbs a{pointer-events:auto}
+.side{z-index:4}
