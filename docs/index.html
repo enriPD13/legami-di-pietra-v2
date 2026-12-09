@@ -1001,10 +1001,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.97 · aggiornato il 09/12/2026 16:51</div>
+<div id="verTag">v2.98 · aggiornato il 09/12/2026 17:01</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209165140';if(location.protocol==='file:')return;
+(function(){var B='20261209170152';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4570,55 +4570,58 @@ function loop(ts){if(!document.getElementById('v-battle').classList.contains('on
  requestAnimationFrame(loop)}
 /* ================= MISSIONI GIORNALIERE =================
    Ispirate ad Archero (missioni del giorno con barra di attività), Pokémon Pocket e Marvel Snap (forzieri a soglia).
-   - Ogni giorno escono 10 missioni diverse (sempre "Entra nel gioco" + 9 pescate dal mazzo) e una si può cambiare gratis.
+   - Ogni giorno escono 30 missioni (sempre "Entra nel gioco" + 29 pescate dal mazzo di 59: 19 tipi in 3 gradi + 2 singole)
+     e una si può cambiare gratis. Tutti i premi sono triplicati rispetto alla prima versione.
    - Ogni missione completata dà subito un piccolo premio (energia, oro, diamanti, clessidre).
-   - Le missioni completate sbloccano 5 forzieri: a 2, 3, 5, 6 e 8 missioni. Per aprire l'ultimo ne bastano 8 su 10:
+   - Le missioni completate sbloccano 5 forzieri: a 6, 9, 15, 18 e 24 missioni. Per aprire l'ultimo ne bastano 24 su 30:
      il giocatore sceglie quali fare.
    - A mezzanotte tutto si rinnova (missioni non ritirate e forzieri non aperti si perdono). */
-const QPOOL=[
- {k:'login',t:'Entra nel gioco',n:1,rw:{k:'en',v:5}},
+const QBASE=[
+ {k:'login',t:'Entra nel gioco',n:1,rw:{k:'en',v:5},one:1},
  {k:'win',t:'Vinci {n} livelli',n:3,rw:{k:'gold',m:.6}},
  {k:'win3',t:'Vinci {n} livelli con 3 stelle',n:2,rw:{k:'dia',v:5}},
- {k:'boss',t:'Sconfiggi un boss',n:1,rw:{k:'en',v:10}},
+ {k:'boss',t:'Sconfiggi {n} boss',t1:'Sconfiggi un boss',n:1,rw:{k:'en',v:10}},
  {k:'kill',t:'Sconfiggi {n} nemici',n:30,rw:{k:'gold',m:.5}},
  {k:'skill',t:'Usa {n} abilità in battaglia',n:8,rw:{k:'en',v:5}},
  {k:'weak',t:'Colpisci {n} volte un punto debole',n:15,rw:{k:'gold',m:.5}},
  {k:'chain6',t:'Fai una catena da 6 gemme in {n} livelli',n:2,rw:{k:'dia',v:5}},
  {k:'par',t:'Vinci {n} livelli entro le mosse previste',n:2,rw:{k:'gold',m:.6}},
  {k:'hp50',t:'Vinci {n} livelli con più di metà vita',n:2,rw:{k:'en',v:5}},
- {k:'sup',t:'Usa una Mossa Suprema',n:1,rw:{k:'dia',v:5}},
+ {k:'sup',t:'Usa {n} Mosse Supreme',t1:'Usa una Mossa Suprema',n:1,rw:{k:'dia',v:5}},
  {k:'energy',t:'Spendi {n} energia',n:25,rw:{k:'en',v:10}},
- {k:'open',t:'Apri una busta',n:1,rw:{k:'hg',v:1}},
- {k:'wonder',t:'Usa una Scelta del Destino',n:1,rw:{k:'whg',v:1}},
- {k:'fuse',t:'Fondi una carta o un oggetto',n:1,rw:{k:'gold',m:.7}},
- {k:'train',t:'Allena un\'eroina {n} volte',n:2,rw:{k:'en',v:5}},
+ {k:'open',t:'Apri {n} buste',t1:'Apri una busta',n:1,rw:{k:'hg',v:1}},
+ {k:'wonder',t:'Usa {n} Scelte del Destino',t1:'Usa una Scelta del Destino',n:1,rw:{k:'whg',v:1}},
+ {k:'fuse',t:'Fai {n} fusioni di carte o oggetti',t1:'Fondi una carta o un oggetto',n:1,rw:{k:'gold',m:.7}},
+ {k:'train',t:'Allena le eroine {n} volte',n:2,rw:{k:'en',v:5}},
  {k:'equip',t:'Equipaggia {n} oggetti',n:3,rw:{k:'gold',m:.4}},
- {k:'buy',t:'Compra un oggetto nel Negozio',n:1,rw:{k:'dia',v:5}},
+ {k:'buy',t:'Compra {n} oggetti nel Negozio',t1:'Compra un oggetto nel Negozio',n:1,rw:{k:'dia',v:5}},
  {k:'spend',t:'Spendi {n} oro',n:2000,rw:{k:'en',v:10}},
- {k:'bonus',t:'Gioca una battaglia speciale (mondi bonus, ospiti, drago)',n:1,rw:{k:'dia',v:5}},
- {k:'claim',t:'Ritira il premio di accesso',n:1,rw:{k:'gold',m:.4}}];
-const QBY=Object.fromEntries(QPOOL.map(q=>[q.k,q])),QN=10,QCH=[2,3,5,6,8];
+ {k:'bonus',t:'Gioca {n} battaglie speciali (mondi bonus, ospiti, drago)',t1:'Gioca una battaglia speciale (mondi bonus, ospiti, drago)',n:1,rw:{k:'dia',v:5}},
+ {k:'claim',t:'Ritira il premio di accesso',n:1,rw:{k:'gold',m:.4},one:1}];
+/* ogni missione esiste in 3 gradi (obiettivo ×1, ×2, ×3, premio in proporzione); tutti i premi sono triplicati */
+const QRWX=3,QPOOL=QBASE.flatMap(b=>(b.one?[1]:[1,2,3]).map(g=>{const n=b.n*g,rw={...b.rw};if(rw.v)rw.v*=g*QRWX;if(rw.m)rw.m*=g*QRWX;return{...b,id:b.k+'#'+g,g,n,rw,t:n===1&&b.t1?b.t1:b.t}}));
+const QBY=Object.fromEntries(QPOOL.map(q=>[q.id,q])),QN=30,QCH=[6,9,15,18,24];
 const QCHEST=[
- {n:'Forziere di legno',c:'#b07a45',rw:()=>[{k:'gold',m:1.5},{k:'en',v:10}]},
- {n:'Forziere di bronzo',c:'#d08a4a',rw:()=>[{k:'dia',v:15},{k:'item',v:2}]},
- {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'card',v:[5,5]},{k:'gold',m:2},{k:'hg',v:2}]},
- {n:'Forziere d\'oro',c:'#ffd21a',rw:()=>[{k:'dia',v:25},{k:'item',v:3},{k:'en',v:15}]},
- {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'dia',v:50},{k:'item',v:4},{k:'whg',v:3}]}];
+ {n:'Forziere di legno',c:'#b07a45',rw:()=>[{k:'gold',m:4.5},{k:'en',v:30}]},
+ {n:'Forziere di bronzo',c:'#d08a4a',rw:()=>[{k:'dia',v:45},{k:'item',v:2},{k:'item',v:2},{k:'item',v:2}]},
+ {n:'Forziere d\'argento',c:'#c8d4e4',rw:()=>[{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'gold',m:6},{k:'hg',v:6}]},
+ {n:'Forziere d\'oro',c:'#ffd21a',rw:()=>[{k:'dia',v:75},{k:'item',v:3},{k:'item',v:3},{k:'item',v:3},{k:'en',v:45}]},
+ {n:'Forziere leggendario',c:'#c04bff',rw:()=>[...Array(6)].map(()=>({k:'card',v:[5,5]})).concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
 function qRw(r){const x={...r};if(x.k==='gold'){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
  const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};
  x.t=T[x.k](x.v);x.ic=x.k==='card'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));
 /* ---- stato del giorno ---- */
-function qState(){const t=dToday();if(!S.qd||S.qd.day!==t){const rng=seeded(t*7919+17),rest=QPOOL.filter(q=>q.k!=='login').map(q=>q.k);
+function qState(){const t=dToday();if(!S.qd||S.qd.day!==t||S.qd.v!==2){const rng=seeded(t*7919+17),rest=QPOOL.filter(q=>q.k!=='login').map(q=>q.id);
   for(let i=rest.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]]}
-  S.qd={day:t,list:['login',...rest.slice(0,QN-1)].map(k=>({k,p:0,c:0})),ch:[0,0,0,0,0],sw:0};save()}
+  S.qd={day:t,v:2,list:['login#1',...rest.slice(0,QN-1)].map(id=>({id,k:QBY[id].k,p:0,c:0})),ch:[0,0,0,0,0],sw:0};save()}
  return S.qd}
-const qDone=m=>m.p>=QBY[m.k].n,qCount=()=>qState().list.filter(qDone).length;
+const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(qDone).length;
 const qReady=()=>{const s=qState();return s.list.some(m=>qDone(m)&&!m.c)||QCH.some((n,i)=>qCount()>=n&&!s.ch[i])};
 function qBadge(){document.querySelectorAll('[data-side=missions]').forEach(b=>b.classList.toggle('dot',qReady()))}
-function qEv(k,n=1){if(!S||!S.heroes)return;const s=qState(),m=s.list.find(x=>x.k===k);if(!m||qDone(m))return;m.p=Math.min(QBY[k].n,m.p+n);save();
- if(qDone(m)){toast('✔ Missione completata: '+qTxt(QBY[k]));}qBadge()}
+function qEv(k,n=1){if(!S||!S.heroes)return;const s=qState();let any=0;
+ s.list.forEach(m=>{if(m.k!==k||qDone(m))return;m.p=Math.min(QBY[m.id].n,m.p+n);any=1;if(qDone(m))toast('✔ Missione completata: '+qTxt(QBY[m.id]))});if(any){save();qBadge()}}
 /* ---- eventi del gioco ---- */
 {const ms=mission;mission=function(k){ms(k);if(k==='login')qEv('login');else if(k==='open1')qEv('open');else if(k==='wonder')qEv('wonder')}}
 let qTok=0;/* una sola registrazione per battaglia */
@@ -4640,13 +4643,13 @@ const qChestSVG=(c,open)=>`<svg viewBox="0 0 48 40" class="qchs"><path d="M6 16h
 function qLeft(){const d=new Date(),e=new Date(d);e.setHours(24,0,0,0);const m=Math.max(1,Math.ceil((e-d)/6e4));return`${Math.floor(m/60)} h ${m%60} min`}
 function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.length;i++)if(n<QCH[i]){const pv=i?QCH[i-1]:0;pct=(i+(n-pv)/(QCH[i]-pv))/QCH.length*100;break}
  const chests=QCH.map((need,i)=>{const C=QCHEST[i],ok=n>=need,got=s.ch[i];return`<button type="button" class="qch${got?' got':ok?' rdy':''}" data-ch="${i}" style="left:${(i+1)/QCH.length*100}%;--cc:${C.c}" aria-label="${esc(C.n)}: ${need} missioni">${qChestSVG(C.c,got)}<small>${got?'✔':need}</small></button>`}).join('');
- const rows=s.list.map((m,i)=>{const q=QBY[m.k],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
+ const rows=s.list.map((m,i)=>{const q=QBY[m.id],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
   return`<li class="qm${d?' done':''}${m.c?' got':''}"><div class="qmt"><b>${esc(qTxt(q))}</b><div class="qbar"><i style="width:${pc}%"></i><span>${m.p.toLocaleString('it-IT')} / ${q.n.toLocaleString('it-IT')}</span></div></div>
   <div class="qmr">${rwIc(rw)}<small>${esc(rw.t)}</small></div>
-  ${m.c?'<span class="qok">✔</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&m.k!=='login'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`}).join('');
+  ${m.c?'<span class="qok">✔</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`}).join('');
  return`<div class="dlw qw"><div class="clh dlh"><b>Missioni del giorno</b><button type="button" class="clx" id="qx" aria-label="Chiudi">✕</button></div>
  <div class="dlbody">
- <div class="qtop"><span><b>${n} / ${QN}</b> completate</span><small>Si rinnovano tra ${qLeft()}</small></div>
+ <div class="qtop"><span><b>${n}/${QN}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
  <div class="qtrack"><div class="qline"><i style="width:${pct}%"></i></div>${chests}</div>
  <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Puoi cambiare una missione al giorno (↻).</p>
  <ul class="qlist">${rows}</ul>
@@ -4654,8 +4657,11 @@ function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.l
 function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;bind()};
  const close=()=>{ov.classList.remove('on');ov.innerHTML='';qBadge()};
  const bind=()=>{$('qx').onclick=close;$('qstars').onclick=()=>{close();qOldMissions&&qOldMissions()};
-  ov.querySelectorAll('[data-q]').forEach(b=>b.onclick=async()=>{const s=qState(),m=s.list[+b.dataset.q];if(!m||m.c||!qDone(m))return;m.c=1;const rw=qRw(QBY[m.k].rw);await giveRw(rw);save();setGold();await rwPop([rw],'Missione completata');draw()});
-  ov.querySelectorAll('[data-sw]').forEach(b=>b.onclick=()=>{const s=qState();if(s.sw)return;const i=+b.dataset.sw,have=s.list.map(m=>m.k),pool=QPOOL.filter(q=>!have.includes(q.k));if(!pool.length)return;s.list[i]={k:pool[Math.random()*pool.length|0].k,p:0,c:0};s.sw=1;save();draw()});
+  ov.querySelectorAll('[data-q]').forEach(b=>b.onclick=async()=>{const s=qState(),m=s.list[+b.dataset.q];if(!m||m.c||!qDone(m))return;m.c=1;const rw=qRw(QBY[m.id].rw);await giveRw(rw);save();setGold();await rwPop([rw],'Missione completata');draw()});
+  if($('qall'))$('qall').onclick=async()=>{const s=qState(),ms=s.list.filter(m=>qDone(m)&&!m.c);if(!ms.length)return;const tot={};
+   ms.forEach(m=>{m.c=1;const r=QBY[m.id].rw;const key=r.k;tot[key]=tot[key]||{...r,v:0,m:0};if(r.v)tot[key].v+=r.v;if(r.m)tot[key].m+=r.m});
+   const list=Object.values(tot).map(r=>{if(!r.m)delete r.m;if(!r.v)delete r.v;return qRw(r)});for(const rw of list)await giveRw(rw);if(typeof plXP==='function')plXP(3*ms.length);save();setGold();await rwPop(list,ms.length+' missioni completate');draw()};
+  ov.querySelectorAll('[data-sw]').forEach(b=>b.onclick=()=>{const s=qState();if(s.sw)return;const i=+b.dataset.sw,have=s.list.map(m=>m.id),pool=QPOOL.filter(q=>!have.includes(q.id)&&!q.one);if(!pool.length)return;const q=pool[Math.random()*pool.length|0];s.list[i]={id:q.id,k:q.k,p:0,c:0};s.sw=1;save();draw()});
   ov.querySelectorAll('[data-ch]').forEach(b=>b.onclick=async()=>{const s=qState(),i=+b.dataset.ch;if(s.ch[i]){toast(QCHEST[i].n+': già aperto oggi');return}
    if(qCount()<QCH[i]){toast(`${QCHEST[i].n}: servono ${QCH[i]} missioni completate (${qCount()} ora)`);return}
    s.ch[i]=1;save();const list=QCHEST[i].rw().map(qRw),cards=[];for(const rw of list){const c=await giveRw(rw);if(c)cards.push(c)}save();setGold();
