@@ -53,6 +53,3 @@ let plTok=0;
 {const rl=renderLobby;renderLobby=function(){rl();plDraw();setTimeout(plFlush,700)}}
 {const sh=show;show=function(v){const r=sh(v);if(v!=='battle')setTimeout(plFlush,600);return r}}
 
-/* direzione dei personaggi nei dialoghi (impostata per ultima, dopo tutti i file che definiscono SPK): i buoni a sinistra guardano a destra, i cattivi a destra guardano a sinistra; flip:1 = ritratto specchiato */
-['lumen','gnocco','bramante','cesare','cleopatra','elena','tomoe','kaori','rancore','vipra','ix9','grifo','splendore'].forEach(k=>{if(SPK[k])SPK[k].side='l'});
-['lumen','bramante','splendore','coll','coll2','eco','ruk','hammurabi'].forEach(k=>{if(SPK[k])SPK[k].flip=1});

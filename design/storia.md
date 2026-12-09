@@ -116,3 +116,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 2026-12-08 (v2): nomi e descrizioni dei 4 nemici comuni di ogni capitolo in `tools/grafica/guida_dati.txt` (servono alla grafica e poi ai nomi dei nemici nel gioco).
 - 2026-12-09 (v2, da sessione Meccaniche): alleati nei dialoghi (Lumen, Gnocco, eroi del primo gioco, Grifo, Splendore) parlano dal lato sinistro come le eroine; i cattivi restano a destra.
 - 2026-12-09 (v2, da sessione Meccaniche): i filler hanno ora 7 livelli. I livelli 5 e 6 di ogni filler sono generati con titolo e situazione provvisori e **senza dialoghi** (`gen:1` in `E.lv`, epoche.js): da scrivere nell'area Storia (pre/post per 100 livelli). I dialoghi del boss restano sul livello 7.
+- 2026-12-09 (v2): annullato lo spostamento degli alleati a sinistra nei dialoghi: i dialoghi tornano come prima.
