@@ -1060,3 +1060,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #v-shop .shn{background:#120b22a8;border-radius:10px;padding:6px 10px}
 #v-shop .shh{display:none}
 #v-shop .item:not(.shi){background:#1a1130d9}
+/* Diamanti: stessa veste dei listini */
+#v-shop .dhead{grid-column:1/-1;display:flex;gap:12px;align-items:center;background:#0a1a3ac0;border:1px solid #6ad0ff88;border-radius:14px;padding:10px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#v-shop .dhead .note{margin:0;font-size:11.5px}
+#v-shop .dsec{grid-column:1/-1;justify-self:start;margin:4px 0 -6px;padding:3px 12px;border-radius:10px;background:#120b22c8;font:900 16px Cinzel,serif;color:#bfe9ff}
+#v-shop .dsec small{font:600 11px Nunito,sans-serif;color:var(--mute);margin-left:4px}
+.shi.obsf .shbg{filter:hue-rotate(230deg) saturate(1.3) brightness(.85)}
+.shi .shtop .rkb[style]{color:var(--nc);border-color:var(--nc);font-size:10px;letter-spacing:.5px}

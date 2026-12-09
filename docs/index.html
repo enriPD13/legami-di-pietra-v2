@@ -1078,13 +1078,20 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #v-shop .shn{background:#120b22a8;border-radius:10px;padding:6px 10px}
 #v-shop .shh{display:none}
 #v-shop .item:not(.shi){background:#1a1130d9}
+/* Diamanti: stessa veste dei listini */
+#v-shop .dhead{grid-column:1/-1;display:flex;gap:12px;align-items:center;background:#0a1a3ac0;border:1px solid #6ad0ff88;border-radius:14px;padding:10px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#v-shop .dhead .note{margin:0;font-size:11.5px}
+#v-shop .dsec{grid-column:1/-1;justify-self:start;margin:4px 0 -6px;padding:3px 12px;border-radius:10px;background:#120b22c8;font:900 16px Cinzel,serif;color:#bfe9ff}
+#v-shop .dsec small{font:600 11px Nunito,sans-serif;color:var(--mute);margin-left:4px}
+.shi.obsf .shbg{filter:hue-rotate(230deg) saturate(1.3) brightness(.85)}
+.shi .shtop .rkb[style]{color:var(--nc);border-color:var(--nc);font-size:10px;letter-spacing:.5px}
 </style>
 </head>
 <body>
-<div id="verTag">v2.151 · aggiornato il 09/12/2026 20:34</div>
+<div id="verTag">v2.152 · aggiornato il 09/12/2026 20:39</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209203401';if(location.protocol==='file:')return;
+(function(){var B='20261209203903';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3325,18 +3332,21 @@ function buyOffer(o){const d=dshop();if(d.bought[o.id]||!spendDia(o.cost))return
  else{const c=ensureC();c.cards['h:'+o.hero]=(c.cards['h:'+o.hero]||0)+o.n;toast(HERO[o.hero].name+' +'+o.n+' copie')}
  save();renderShop()}
 const goldBag=()=>Math.max(1500,Math.round(goldRef()*5/100)*100);
+/* sezione Diamanti con la stessa veste dei listini di Eroi e Oggetti: carta come sfondo, bordo neon colorato */
+function dCard(o){return`<div class="shi${o.sold?' sold':''}${o.cls?' '+o.cls:''}" style="--nc:${o.col};--sbg:url(${o.bg})"><span class="shbg"></span><span class="shtop">${o.tag?`<span class="rkb" style="--nc:${o.col}">${o.tag}</span>`:'<span></span>'}${o.top||''}</span>
+ <div class="shbot"><b>${o.n}</b><small>${o.d}</small>${o.btn?`<button type="button" class="btn2" ${o.btn}${o.dis?' disabled':''}>${o.p}</button>`:`<span class="shq">${o.p}</span>`}</div></div>`}
 function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),offs=dayOffers();
- return`<div class="dshop">
- <div class="dhead"><span class="dbig"><i class="dia"></i>${dia().toLocaleString('it-IT')}</span><p class="note">I diamanti si guadagnano con le prime vittorie (+${DIA_GAIN.first}), le prime 3 stelle (+${DIA_GAIN.three}), i boss (+${DIA_GAIN.boss}), i capitoli completati a 3 stelle (+${DIA_GAIN.chapter}), le reclute (+${DIA_GAIN.recruit}) e le missioni giornaliere (+${DIA_GAIN.daily}).</p></div>
- <h3 class="sub">Forzieri</h3><div class="chests">
-  <button type="button" class="chest silver" data-dact="silver"${d.silver&&S.gold<SILVER_GOLD?' disabled':''}><span class="cimg"></span><b>Forziere d'argento</b><small>Un oggetto Comune o Non comune</small><em>${d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}</em></button>
-  <button type="button" class="chest obs" data-dact="obs"${dia()<DIA_COST.obsidian?' disabled':''}><span class="cimg"></span><b>Forziere d'ossidiana</b><small>Raro o meglio · Epico garantito entro ${OBS_PITY-d.pity}</small><em>${DIA_COST.obsidian} 💎</em></button></div>
- <h3 class="sub">Offerte del giorno <span class="note">cambiano a mezzanotte</span></h3><div class="offs">${offs.map(o=>{const done=d.bought[o.id];return`<button type="button" class="off" data-off="${o.id}"${done||dia()<o.cost?' disabled':''}>${o.t==='item'?itemTile(o.item,{u:-1}):`<span class="itl g4"><span class="itl-in"><img src="${A[HERO[o.hero].chibi]}" alt="" style="object-fit:contain;box-shadow:none"></span></span>`}<b>${o.t==='item'?esc(ITEM[o.item].n):esc(HERO[o.hero].name)+' ×'+o.n}</b><small>${o.t==='item'?GQ[ITEM[o.item].g].n+' · '+(ITEM[o.item].atk?'ATK +'+ITEM[o.item].atk:'HP +'+ITEM[o.item].hp):'copie per l\'evoluzione'}</small><em>${done?'Comprato':o.cost+' 💎'}</em></button>`}).join('')}</div>
- <h3 class="sub">Scorciatoie</h3><div class="dlist">
-  <button type="button" class="dl" data-dact="bag"${d.bags>=3||dia()<DIA_COST.goldbag?' disabled':''}><b>Sacco d'oro</b><small>+${goldBag().toLocaleString('it-IT')} oro · ancora ${3-d.bags} oggi</small><em>${DIA_COST.goldbag} 💎</em></button>
-  <button type="button" class="dl" data-dact="pack"${pk>=2||dia()<DIA_COST.pack?' disabled':''}><b>Busta pronta subito</b><small>${pk>=2?'Hai già 2 buste pronte':'Salta l\'attesa di una busta'}</small><em>${DIA_COST.pack} 💎</em></button>
-  <button type="button" class="dl" data-dact="hg"${dia()<DIA_COST.hourglass?' disabled':''}><b>5 clessidre busta</b><small>Ognuna toglie 1 ora di attesa</small><em>${DIA_COST.hourglass} 💎</em></button>
-  <div class="dl info"><b>Rianimazione</b><small>Quando la squadra cade in battaglia: metà vita, una volta per livello</small><em>${DIA_COST.revive} 💎</em></div></div></div>`}
+ const chests=[dCard({n:'Forziere d\'argento',d:'Un oggetto Comune o Non comune',bg:'img/rw_item.jpg',col:'#d6dde8',tag:'Forziere',btn:'data-dact="silver"',dis:d.silver&&S.gold<SILVER_GOLD,p:d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}),
+  dCard({n:'Forziere d\'ossidiana',d:`Raro o meglio · Epico garantito entro ${OBS_PITY-d.pity}`,bg:'img/rw_item.jpg',col:'#c04bff',cls:'obsf',tag:'Forziere',btn:'data-dact="obs"',dis:dia()<DIA_COST.obsidian,p:DIA_COST.obsidian+' 💎'})];
+ const day=offs.map(o=>{const done=d.bought[o.id];if(o.t==='item'){const it=ITEM[o.item],col=RK[Math.max(0,Math.min(7,it.g-1))].c;
+   return dCard({n:esc(it.n),d:GQ[it.g].n+' · '+(it.atk?'ATK +'+it.atk:'HP +'+it.hp),bg:ITEM_ART.has(o.item)?`img/item_${o.item}.jpg`:'img/rw_item.jpg',col,tag:GQ[it.g].n,top:clsHex(it.cls||0,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})}
+  const h=HERO[o.hero];return dCard({n:esc(h.name)+' ×'+o.n,d:'Copie per le fusioni',bg:A[h.card]||A[h.chibi],col:'#ffd21a',tag:'Eroe',top:clsHex(h.cls,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})});
+ const cuts=[dCard({n:'Sacco d\'oro',d:`+${goldBag().toLocaleString('it-IT')} oro · ancora ${3-d.bags} oggi`,bg:'img/rw_gold.jpg',col:'#ffd21a',btn:'data-dact="bag"',dis:d.bags>=3||dia()<DIA_COST.goldbag,p:DIA_COST.goldbag+' 💎'}),
+  dCard({n:'Busta pronta subito',d:pk>=2?'Hai già 2 buste pronte':'Salta l\'attesa di una busta',bg:'img/rw_card.jpg',col:'#2fa8ff',btn:'data-dact="pack"',dis:pk>=2||dia()<DIA_COST.pack,p:DIA_COST.pack+' 💎'}),
+  dCard({n:'5 clessidre busta',d:'Ognuna toglie 1 ora di attesa',bg:'img/rw_hg.jpg',col:'#39ff6a',btn:'data-dact="hg"',dis:dia()<DIA_COST.hourglass,p:DIA_COST.hourglass+' 💎'}),
+  dCard({n:'Rianimazione',d:'Quando la squadra cade: metà vita, una volta per livello',bg:'img/rw_dia.jpg',col:'#ff3a6a',p:DIA_COST.revive+' 💎 in battaglia'})];
+ return`<div class="dhead"><span class="dbig"><i class="dia"></i>${dia().toLocaleString('it-IT')}</span><p class="note">I diamanti si guadagnano con le prime vittorie (+${DIA_GAIN.first}), le prime 3 stelle (+${DIA_GAIN.three}), i boss (+${DIA_GAIN.boss}), i capitoli completati a 3 stelle (+${DIA_GAIN.chapter}), le reclute (+${DIA_GAIN.recruit}) e le missioni giornaliere (+${DIA_GAIN.daily}).</p></div>
+ <h3 class="dsec">Forzieri</h3>${chests.join('')}<h3 class="dsec">Offerte del giorno <small>cambiano a mezzanotte</small></h3>${day.join('')}<h3 class="dsec">Scorciatoie</h3>${cuts.join('')}`}
 function bindDiaShop(){const root=$('shop');
  root.querySelectorAll('[data-dact]').forEach(b=>b.onclick=()=>{const a=b.dataset.dact,d=dshop(),c=ensureC();
   if(a==='silver')openChest('silver');else if(a==='obs')openChest('obs');
