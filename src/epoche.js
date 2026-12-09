@@ -129,9 +129,10 @@ Object.entries(EP_SPK).forEach(([k,n],i)=>{const right=k==='budai'||EPOCHE.some(
 
 /* grafica vera dei capitoli (design/guida-immagini.md): sfondo bg_cNN, mappa map_cNN, nemici spr_cNN_0-3, boss spr_cNN_b */
 const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciamano delle zanne'],5:['Raptor da guardia',"Catapulta d'osso",'Triceratopo da soma','Fuochista della tribù'],
- 6:['Toro selvatico','Spaventapasseri di spighe','Predone delle colline','Toro dipinto']};
-/* capitoli che non hanno ancora le carte (Bestiario, ritratti) */
-const EP_NOCARD=new Set([]);
+ 6:['Toro selvatico','Spaventapasseri di spighe','Predone delle colline','Toro dipinto'],
+ 7:['Cinghiale sacro','Ninfa di corteccia','Spirito della sorgente','Taglialegna di Ruk']};
+/* capitoli che non hanno ancora le carte dei nemici comuni nel Bestiario (lotto 2) */
+const EP_NOCARD=new Set([7]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
  [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
@@ -140,8 +141,8 @@ const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
  const LB=E.lab||((E.kind==='epoca'?'Epoca ':'Filler ')+E.num);CHAPTERS[c]={n:LB+' · '+E.n,lab:LB,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
- EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1,...(EP_ART[c]&&!EP_NOCARD.has(c)?{ill:L.bs}:{})};
- if(EP_ART[c]&&!EP_NOCARD.has(c)){const pp='c'+String(c).padStart(2,'0');[[E.boss,'pt_'+pp+'_b'],[E.rec&&E.rec.id,'pt_'+(E.rec&&E.rec.id)]].forEach(([k,im])=>{if(k&&SPK[k]&&(k!==(E.rec&&E.rec.id)||(RC_ART[k]||{}).card)){delete SPK[k].ph;SPK[k].img=im}})}
+ EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1,...(EP_ART[c]?{ill:L.bs}:{})};
+ if(EP_ART[c]){const pp='c'+String(c).padStart(2,'0');[[E.boss,'pt_'+pp+'_b'],[E.rec&&E.rec.id,'pt_'+(E.rec&&E.rec.id)]].forEach(([k,im])=>{if(k&&SPK[k]&&(k!==(E.rec&&E.rec.id)||(RC_ART[k]||{}).card)){delete SPK[k].ph;SPK[k].img=im}})}
  const mob=(i,s,sc,el)=>{const elite=i>=2;return e(L.mob[i],Math.round((elite?6400:3800)*m*sc/50)*50,Math.round((elite?1100:950)*ma*sc/10)*10,elite?3:2,elite?Math.round(90*m):0,el)};
  E.lv.forEach((V,s)=>{const boss=s===N-1,id=c+'-'+(s+1),sc=1+s*.09;let waves;
   if(!boss)waves=[[mob(0,s,sc,wk),mob(2,s,sc,wk2)],[mob(1,s,sc,wk),mob(3,s,sc,wk2),mob(0,s,sc,wk)],[mob(3,s,sc*1.08,wk),mob(1,s,sc,wk2)]].slice(0,s<2?2:3);
