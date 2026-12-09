@@ -94,7 +94,7 @@ const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
    Eroi: le copie Comuni restano in collezione (cards['h:id'] / cards['v:id']), le rarità superiori in S.heroes[id].rk / .rkv.
    Oggetti: x.s è la rarità dell'esemplare (0 = C … 7 = LMAX). */
 const RK=[{k:'C',n:'Comune',c:'#d6dde8'},{k:'NC',n:'Non comune',c:'#39ff6a'},{k:'R',n:'Rara',c:'#2fa8ff'},{k:'SR',n:'Super rara',c:'#ff9a1a'},{k:'UR',n:'Ultra rara',c:'#c04bff'},{k:'M',n:'Mitica',c:'#ff2a4a'},{k:'L',n:'Leggendaria',c:'#ffd21a'},{k:'LMAX',n:'Leggendaria MAX',c:'#ffffff'}],RKMAX=7;
-const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,100,300,1000,3000,10000,30000,100000];
+const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,200,500,1500,4000,12000,35000,100000];
 const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
@@ -118,6 +118,8 @@ const PW={L:[[3,12],[4,14],[8,26],[15,38],[30,48],[50,54],[75,59],[104,68]],/* l
 const pwLvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const pwRk=x=>{const r=pwI(PW.R,x),i=Math.floor(r);return RKM[i]+(RKM[Math.min(7,i+1)]-RKM[i])*(r-i)};
 const pwIs=x=>{const r=pwI(PW.IR,x),i=Math.floor(r);return ISTAR[i]+(ISTAR[Math.min(7,i+1)]-ISTAR[i])*(r-i)};
+/* oro di riferimento di un livello del capitolo c (crescita moderata: ×7 dal capitolo 4 al 104) */
+const pwGold=c=>1500*Math.pow(7,(Math.max(4,c)-4)/100);
 /* un eroe tipico: parte eroe e parte oggetti (per eroe) */
 function pwHero(x){const m=pwLvM(pwI(PW.L,x))*pwRk(x),ha=PW.BA*m,hh=PW.BH*m,sh=pwI(PW.SH,x);return{ha,hh,ia:ha*sh/(1-sh),ih:hh}}
 /* squadra di riferimento (attacco medio e vita totale di 4 eroi) */

@@ -1012,10 +1012,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.113 · aggiornato il 09/12/2026 18:57</div>
+<div id="verTag">v2.114 · aggiornato il 09/12/2026 19:00</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209185719';if(location.protocol==='file:')return;
+(function(){var B='20261209190006';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1159,7 +1159,7 @@ const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
    Eroi: le copie Comuni restano in collezione (cards['h:id'] / cards['v:id']), le rarità superiori in S.heroes[id].rk / .rkv.
    Oggetti: x.s è la rarità dell'esemplare (0 = C … 7 = LMAX). */
 const RK=[{k:'C',n:'Comune',c:'#d6dde8'},{k:'NC',n:'Non comune',c:'#39ff6a'},{k:'R',n:'Rara',c:'#2fa8ff'},{k:'SR',n:'Super rara',c:'#ff9a1a'},{k:'UR',n:'Ultra rara',c:'#c04bff'},{k:'M',n:'Mitica',c:'#ff2a4a'},{k:'L',n:'Leggendaria',c:'#ffd21a'},{k:'LMAX',n:'Leggendaria MAX',c:'#ffffff'}],RKMAX=7;
-const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,100,300,1000,3000,10000,30000,100000];
+const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,200,500,1500,4000,12000,35000,100000];
 const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
@@ -1183,6 +1183,8 @@ const PW={L:[[3,12],[4,14],[8,26],[15,38],[30,48],[50,54],[75,59],[104,68]],/* l
 const pwLvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const pwRk=x=>{const r=pwI(PW.R,x),i=Math.floor(r);return RKM[i]+(RKM[Math.min(7,i+1)]-RKM[i])*(r-i)};
 const pwIs=x=>{const r=pwI(PW.IR,x),i=Math.floor(r);return ISTAR[i]+(ISTAR[Math.min(7,i+1)]-ISTAR[i])*(r-i)};
+/* oro di riferimento di un livello del capitolo c (crescita moderata: ×7 dal capitolo 4 al 104) */
+const pwGold=c=>1500*Math.pow(7,(Math.max(4,c)-4)/100);
 /* un eroe tipico: parte eroe e parte oggetti (per eroe) */
 function pwHero(x){const m=pwLvM(pwI(PW.L,x))*pwRk(x),ha=PW.BA*m,hh=PW.BH*m,sh=pwI(PW.SH,x);return{ha,hh,ia:ha*sh/(1-sh),ih:hh}}
 /* squadra di riferimento (attacco medio e vita totale di 4 eroi) */
@@ -1368,7 +1370,7 @@ const SETS={};
 SETS_TXT.trim().split('\n').forEach(l=>{const p=l.split('|'),c=+p[0];p.slice(1).forEach((x,j)=>{const[n,wn,wk]=x.split(';'),cls=j+1,t=setTierOf(c,cls),T=SET_TIER[t],key='c'+c+'-'+cls,we=3+8*(c-4)/100;
  SETS[key]={key,c,cls,t,n,wn,wk};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,P=pwSet(c),atk=wp?Math.round(P.a*T.m):sl==='gloves'?Math.round(P.a*T.m*.15):0,hp=wp?0:Math.round(P.h*T.m*GHPF[sl]/10)*10;
-  ITEMS.push({id:20000+c*40+j*10+i,g:T.g,cls,atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*T.p,n:(wp?wn:SET_PIECES[cls][i-1])+' '+n,k,c,set:key,rare:t?1:0})})})});
+  ITEMS.push({id:20000+c*40+j*10+i,g:T.g,cls,atk,hp,price:Math.round(pwGold(c)*(wp?2:1)*[1,2.5,5,10][t]/100)*100/* prezzo in Bottega: multipli dell'oro di un livello del capitolo */,n:(wp?wn:SET_PIECES[cls][i-1])+' '+n,k,c,set:key,rare:t?1:0})})})});
 
 const ITEM=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
 /* vecchi oggetti (prima dei set per mondo): servono solo a convertire gli zaini dei salvataggi esistenti */
@@ -3430,7 +3432,8 @@ const lvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
 Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
-const trainCost=lv=>Math.round(XPN(lv)*.25*(6+lv)/10)*10;
+/* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
+const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*.6/10)*10};
 /* ---- campagna: indice, livello atteso, durata ---- */
 const MAIN=STAGES.filter(s=>!s.world);MAIN.forEach((s,i)=>s.mi=i);
 const NMAIN=MAIN.length;
@@ -3506,7 +3509,7 @@ function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */
-function goldRef(){const i=MAIN.findIndex(s=>!S.stars[s.id]);return(MAIN[i<0?MAIN.length-1:i]||MAIN[0]).gold}
+function goldRef(){const x=pwNow();if(x>=3)return pwGold(Math.floor(x)+1);const i=MAIN.findIndex(s=>!S.stars[s.id]&&s.ch<=3);return(MAIN[i<0?20:i]||MAIN[0]).gold}
 /* evoluzioni più raggiungibili: le copie arrivano da ogni prima vittoria, dalle repliche e dalle buste */
 EVC.splice(0,6,2,3,5,8,12,16);EVG.splice(0,6,1500,4000,9000,16000,25000,40000);
 /* buste: carte personaggio un po' più frequenti */
@@ -3708,12 +3711,12 @@ document.querySelectorAll('[data-side=login]').forEach(b=>b.onclick=()=>openDail
 {const rl=renderLobby;renderLobby=function(){rl();dBadge();if(!window.__NODAILY&&!dState().done&&dailyShown!==dToday())setTimeout(()=>{if($('v-lobby').classList.contains('on')&&!$('pkov').classList.contains('on'))openDaily()},500)}}
 
 /* ===== Energia (stile Archero, ma più gentile) =====
-   - massimo 30, si ricarica di 1 ogni 8 minuti (pieno in 4 ore); i premi possono superare il massimo (fino a 99)
+   - massimo 60, si ricarica di 1 ogni 5 minuti (pieno in 5 ore, 288 al giorno); i premi possono superare il massimo (fino a 150)
    - livello nuovo: 5 energia · livello già superato (farming): 3 · capitolo 1: gratis, per imparare senza pensieri
    - sconfitta: si perde solo 1 energia, il resto torna indietro · ritirata prima della prima mossa: rimborso completo
    - ricarica con diamanti senza limite: la prima costa 10 💎 e ogni acquisto raddoppia il prezzo (10, 20, 40, 80…);
      il prezzo torna a 10 ogni giorno a mezzanotte; energia anche nei premi di accesso */
-const EN_MAX=30,EN_CAP=99,EN_MS=8*60e3,EN_BUY0=10,EN_PACK=30;
+const EN_MAX=60,EN_CAP=150,EN_MS=5*60e3,EN_BUY0=10,EN_PACK=60;
 let enSpent=0;
 const enS=()=>{if(!S.en)S.en={v:EN_MAX,t:Date.now(),bd:'',bn:0};const e=S.en,n=Date.now();if(e.v>=EN_MAX)e.t=n;else{const k=Math.floor((n-e.t)/EN_MS);if(k>0){e.v=Math.min(EN_MAX,e.v+k);e.t+=k*EN_MS;if(e.v>=EN_MAX)e.t=n}}return e};
 const enCost=i=>{const s=STAGES[i];if(!s||s.ch===1)return 0;return S.stars[s.id]?3:5};
@@ -3726,7 +3729,7 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  <div class="enbig"><span class="enbolt">⚡</span><b>${e.v}</b><small>/ ${EN_MAX}</small></div>
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
- <p class="note">Si ricarica da sola: 1 ogni 8 minuti, pieno in 4 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
+ <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
  <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP?' disabled':''}>${e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
  $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
@@ -4024,7 +4027,7 @@ function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){open
  hellBuild();HR={f:1,hp:null};$('pkov').classList.remove('on');hellGo(1)}
 /* la vita si conserva tra i piani */
 {const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
-function hellPay(f){const H=hellS(),out=[];const g=150*f+100;S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5);out.push('+5 💎')}
+function hellPay(f){const H=hellS(),out=[];const g=Math.round(goldRef()*(.3+.1*f)/50)*50;/* oro del piano: in proporzione all'oro dei livelli del capitolo raggiunto */S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5);out.push('+5 💎')}
  if(f>H.best&&[4,7,10].includes(f)){const n=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(n);out.push(`+${n} ${n>1?'copie':'copia'} per i titolari`)}/* record della settimana: copie per le fusioni */
  const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
  if(f===HELL_N){H.clears++;if(H.clears>1){addDia(100);out.push('+100 💎 (torre ripetuta)')}}
@@ -4249,7 +4252,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   else waves=[[mob(3,s,1.3,wk),mob(2,s,1.2,wk2)],[e(E.boss,Math.round(44000*m/100)*100,Math.round(2150*ma/10)*10,3,Math.round(200*m),wk),mob(0,s,1.3,wk2)]];
   const ins=(()=>{let k=-1;STAGES.forEach((x,q)=>{if(!x.world)k=q});return k+1})();
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
-   gold:Math.round(3000*Math.pow(1.08,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
+   gold:Math.round(pwGold(c)*(1+s*.08)*(s===N-1?2:1)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
    gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
   STAGES[ins].obj=stObj(c,s,boss);epBal(STAGES[ins],N);/* nemici, mosse ed esperienza dal modello di potenza *//* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;

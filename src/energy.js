@@ -1,10 +1,10 @@
 /* ===== Energia (stile Archero, ma più gentile) =====
-   - massimo 30, si ricarica di 1 ogni 8 minuti (pieno in 4 ore); i premi possono superare il massimo (fino a 99)
+   - massimo 60, si ricarica di 1 ogni 5 minuti (pieno in 5 ore, 288 al giorno); i premi possono superare il massimo (fino a 150)
    - livello nuovo: 5 energia · livello già superato (farming): 3 · capitolo 1: gratis, per imparare senza pensieri
    - sconfitta: si perde solo 1 energia, il resto torna indietro · ritirata prima della prima mossa: rimborso completo
    - ricarica con diamanti senza limite: la prima costa 10 💎 e ogni acquisto raddoppia il prezzo (10, 20, 40, 80…);
      il prezzo torna a 10 ogni giorno a mezzanotte; energia anche nei premi di accesso */
-const EN_MAX=30,EN_CAP=99,EN_MS=8*60e3,EN_BUY0=10,EN_PACK=30;
+const EN_MAX=60,EN_CAP=150,EN_MS=5*60e3,EN_BUY0=10,EN_PACK=60;
 let enSpent=0;
 const enS=()=>{if(!S.en)S.en={v:EN_MAX,t:Date.now(),bd:'',bn:0};const e=S.en,n=Date.now();if(e.v>=EN_MAX)e.t=n;else{const k=Math.floor((n-e.t)/EN_MS);if(k>0){e.v=Math.min(EN_MAX,e.v+k);e.t+=k*EN_MS;if(e.v>=EN_MAX)e.t=n}}return e};
 const enCost=i=>{const s=STAGES[i];if(!s||s.ch===1)return 0;return S.stars[s.id]?3:5};
@@ -17,7 +17,7 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  <div class="enbig"><span class="enbolt">⚡</span><b>${e.v}</b><small>/ ${EN_MAX}</small></div>
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
- <p class="note">Si ricarica da sola: 1 ogni 8 minuti, pieno in 4 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
+ <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
  <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP?' disabled':''}>${e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
  $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}

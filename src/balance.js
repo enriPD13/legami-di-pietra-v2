@@ -14,7 +14,8 @@ const lvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
 Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
-const trainCost=lv=>Math.round(XPN(lv)*.25*(6+lv)/10)*10;
+/* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
+const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*.6/10)*10};
 /* ---- campagna: indice, livello atteso, durata ---- */
 const MAIN=STAGES.filter(s=>!s.world);MAIN.forEach((s,i)=>s.mi=i);
 const NMAIN=MAIN.length;
@@ -90,7 +91,7 @@ function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */
-function goldRef(){const i=MAIN.findIndex(s=>!S.stars[s.id]);return(MAIN[i<0?MAIN.length-1:i]||MAIN[0]).gold}
+function goldRef(){const x=pwNow();if(x>=3)return pwGold(Math.floor(x)+1);const i=MAIN.findIndex(s=>!S.stars[s.id]&&s.ch<=3);return(MAIN[i<0?20:i]||MAIN[0]).gold}
 /* evoluzioni più raggiungibili: le copie arrivano da ogni prima vittoria, dalle repliche e dalle buste */
 EVC.splice(0,6,2,3,5,8,12,16);EVG.splice(0,6,1500,4000,9000,16000,25000,40000);
 /* buste: carte personaggio un po' più frequenti */
