@@ -10,4 +10,4 @@
 
 6. c99 mob3, telepath agent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: magical realism, tropical town, yellow butterflies, mangroves
 
-7. c99 boss sprite, Ravi Anand, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c99 boss sprite, Ravi Anand, boss, adult man, Latin American, caramel skin, dark wavy hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

@@ -10,4 +10,4 @@
 
 6. c87 mob3, mechanical shark, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Jules Verne extraordinary voyages, submarine, balloons, deep sea
 
-7. c87 boss sprite, Mina Harker, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c87 boss sprite, Mina Harker, boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

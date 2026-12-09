@@ -10,4 +10,4 @@
 
 6. c92 mob3, gangster, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Great Depression and totalitarianism, rallies, secret police, exile
 
-7. c92 boss sprite, Il Grande Oratore, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c92 boss sprite, Il Grande Oratore, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

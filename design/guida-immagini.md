@@ -14,8 +14,10 @@
 
 ## Regole fisse (valgono per ogni prompt)
 
-- Personaggi femminili: adulte, glamour, **petto e inguine sempre coperti**. Chibi mai sessualizzate.
-- Figure storiche reali: glamour dignitoso, mai caricaturale. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.
+- **Eroine di fantasia e di leggenda** (filler, miti): adulte, affascinanti e provocanti, forme accentuate, costumi succinti con molta pelle in vista, pose seducenti; **petto e inguine sempre coperti**.
+- **Figure storiche reali** (epoche): glamour dignitoso, mai caricaturale né provocante, con i tratti della loro terra. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.
+- **Chibi mai sessualizzate**: solo carine e grintose.
+- **Tutte le etnie**: le eroine di fantasia ruotano tra africane, asiatiche, latine, nordiche, mediorientali, polinesiane, native americane e altre, con capelli, occhi e labbra in combinazioni coerenti e, una volta su tre, volutamente esagerate (capelli platino con occhi viola, rosso cremisi con occhi dorati…).
 - **Nessuna somiglianza con personaggi protetti** (supereroi, spie, archeologi e hacker famosi del cinema): se il risultato ricorda qualcuno di noto, rigenera.
 - **Eroi rivolti a destra** (carta e chibi), **nemici e boss rivolti a sinistra**.
 - **Colore della classe dominante** in costume, armi e set: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo.
@@ -99,33 +101,33 @@
 ### Boss · Lucy
 - [ ] **c04_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Lucy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Lucy, historical or legendary figure turned boss, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c04_boss_sprite** · sprite di battaglia
   ```
-  Lucy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Lucy, boss, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Uomo di Cro-Magnon (Arciere verde, Argento, abilità «Dardi del branco»)
 - [ ] **c04_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c04_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c04_recluta_suprema** · Mossa Suprema: «Dardi del branco»
   ```
-  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c04_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c04_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Uomo di Cro-Magnon, archer hero, outfit dominated by green, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -204,33 +206,33 @@
 ### Boss · Brunto Pietraccia
 - [ ] **c05_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Brunto Pietraccia, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Brunto Pietraccia, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c05_boss_sprite** · sprite di battaglia
   ```
-  Brunto Pietraccia, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Brunto Pietraccia, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Iska (Ladro giallo, Argento, abilità «Polvere di brace»)
 - [ ] **c05_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Iska, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Iska, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c05_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Iska, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Iska, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c05_recluta_suprema** · Mossa Suprema: «Polvere di brace»
   ```
-  Iska, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Iska, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c05_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Iska, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Iska, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c05_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Iska, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Iska, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -308,33 +310,33 @@
 ### Boss · Ötzi
 - [ ] **c06_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ötzi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ötzi, historical or legendary figure turned boss, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c06_boss_sprite** · sprite di battaglia
   ```
-  Ötzi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ötzi, boss, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Donna di Çatalhöyük (Mago blu, Argento, abilità «Pane del villaggio»)
 - [ ] **c06_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c06_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c06_recluta_suprema** · Mossa Suprema: «Pane del villaggio»
   ```
-  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c06_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c06_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Donna di Çatalhöyük, mage hero, outfit dominated by blue, beautiful adult woman, ancient Eurasian, olive to tan skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -413,33 +415,33 @@
 ### Boss · Ruk
 - [ ] **c07_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ruk, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ruk, historical or legendary figure turned boss, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c07_boss_sprite** · sprite di battaglia
   ```
-  Ruk, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ruk, boss, adult man, ancient Eurasian, olive to tan skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Selvaggia (Guerriero rosso, Argento, abilità «Furia selvaggia»)
 - [ ] **c07_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Selvaggia, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Selvaggia, warrior hero, outfit dominated by red, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c07_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Selvaggia, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Selvaggia, warrior hero, outfit dominated by red, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c07_recluta_suprema** · Mossa Suprema: «Furia selvaggia»
   ```
-  Selvaggia, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Selvaggia, warrior hero, outfit dominated by red, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c07_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Selvaggia, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Selvaggia, warrior hero, outfit dominated by red, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c07_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Selvaggia, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Selvaggia, warrior hero, outfit dominated by red, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -518,33 +520,33 @@
 ### Boss · Hammurabi
 - [ ] **c08_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hammurabi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hammurabi, historical or legendary figure turned boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c08_boss_sprite** · sprite di battaglia
   ```
-  Hammurabi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hammurabi, boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Enheduanna (Mago blu, Argento, abilità «Inno alla luna»)
 - [ ] **c08_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c08_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c08_recluta_suprema** · Mossa Suprema: «Inno alla luna»
   ```
-  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c08_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c08_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Enheduanna, mage hero, outfit dominated by blue, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -623,33 +625,33 @@
 ### Boss · Ishtar
 - [ ] **c09_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ishtar, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ishtar, historical or legendary figure turned boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c09_boss_sprite** · sprite di battaglia
   ```
-  Ishtar, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ishtar, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Gilgamesh (Guerriero rosso, Argento, abilità «Colpo di Uruk»)
 - [ ] **c09_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Gilgamesh, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Gilgamesh, warrior hero, outfit dominated by red, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c09_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Gilgamesh, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Gilgamesh, warrior hero, outfit dominated by red, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c09_recluta_suprema** · Mossa Suprema: «Colpo di Uruk»
   ```
-  Gilgamesh, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Gilgamesh, warrior hero, outfit dominated by red, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c09_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Gilgamesh, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Gilgamesh, warrior hero, outfit dominated by red, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c09_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Gilgamesh, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Gilgamesh, warrior hero, outfit dominated by red, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -727,33 +729,33 @@
 ### Boss · Eritha
 - [ ] **c10_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Eritha, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Eritha, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c10_boss_sprite** · sprite di battaglia
   ```
-  Eritha, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Eritha, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Axotas (Ladro giallo, Argento, abilità «Salto del toro»)
 - [ ] **c10_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Axotas, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Axotas, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c10_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Axotas, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Axotas, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c10_recluta_suprema** · Mossa Suprema: «Salto del toro»
   ```
-  Axotas, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Axotas, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c10_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Axotas, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Axotas, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c10_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Axotas, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Axotas, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -832,33 +834,33 @@
 ### Boss · Ulisse
 - [ ] **c11_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ulisse, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ulisse, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c11_boss_sprite** · sprite di battaglia
   ```
-  Ulisse, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ulisse, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Elena di Troia (Mago blu, Argento, abilità «Mille navi»)
 - [ ] **c11_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c11_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c11_recluta_suprema** · Mossa Suprema: «Mille navi»
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c11_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c11_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -937,33 +939,33 @@
 ### Boss · Didone
 - [ ] **c12_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Didone, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Didone, historical or legendary figure turned boss, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c12_boss_sprite** · sprite di battaglia
   ```
-  Didone, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Didone, boss, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Hiram I (Ladro giallo, Argento, abilità «Oro di Tiro»)
 - [ ] **c12_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Hiram I, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Hiram I, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c12_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Hiram I, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Hiram I, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c12_recluta_suprema** · Mossa Suprema: «Oro di Tiro»
   ```
-  Hiram I, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Hiram I, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c12_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Hiram I, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Hiram I, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c12_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Hiram I, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Hiram I, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1042,33 +1044,33 @@
 ### Boss · Melqart
 - [ ] **c13_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Melqart, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Melqart, historical or legendary figure turned boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c13_boss_sprite** · sprite di battaglia
   ```
-  Melqart, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Melqart, boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Tanit (Mago blu, Argento, abilità «Marea di Tanit»)
 - [ ] **c13_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Tanit, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tanit, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c13_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Tanit, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tanit, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c13_recluta_suprema** · Mossa Suprema: «Marea di Tanit»
   ```
-  Tanit, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Tanit, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c13_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Tanit, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tanit, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c13_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Tanit, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tanit, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1147,33 +1149,33 @@
 ### Boss · Ashoka
 - [ ] **c14_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ashoka, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ashoka, historical or legendary figure turned boss, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c14_boss_sprite** · sprite di battaglia
   ```
-  Ashoka, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ashoka, boss, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Maitreyi (Mago blu, Argento, abilità «Dialogo dell'anima»)
 - [ ] **c14_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c14_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c14_recluta_suprema** · Mossa Suprema: «Dialogo dell'anima»
   ```
-  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c14_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c14_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Altri personaggi che parlano
@@ -1258,33 +1260,33 @@
 ### Boss · Xiwangmu
 - [ ] **c15_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Xiwangmu, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Xiwangmu, historical or legendary figure turned boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c15_boss_sprite** · sprite di battaglia
   ```
-  Xiwangmu, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Xiwangmu, boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Sun Wukong (Ladro giallo, Argento, abilità «Settantadue trasformazioni»)
 - [ ] **c15_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c15_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c15_recluta_suprema** · Mossa Suprema: «Settantadue trasformazioni»
   ```
-  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c15_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c15_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sun Wukong, rogue hero, outfit dominated by yellow, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: mythological wuxia China, heavenly palace, peach gardens, clouds, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1362,33 +1364,33 @@
 ### Boss · Aspasia
 - [ ] **c16_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Aspasia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Aspasia, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c16_boss_sprite** · sprite di battaglia
   ```
-  Aspasia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Aspasia, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Pericle (Guerriero rosso, Argento, abilità «Lunghe mura»)
 - [ ] **c16_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Pericle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Pericle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c16_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Pericle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Pericle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c16_recluta_suprema** · Mossa Suprema: «Lunghe mura»
   ```
-  Pericle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Pericle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c16_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Pericle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Pericle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c16_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Pericle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Pericle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Athens of Pericles, Acropolis under construction, agora, triremes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1467,33 +1469,33 @@
 ### Boss · Atena
 - [ ] **c17_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Atena, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Atena, historical or legendary figure turned boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c17_boss_sprite** · sprite di battaglia
   ```
-  Atena, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Atena, boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Eracle (Guerriero rosso, Argento, abilità «Dodicesima fatica»)
 - [ ] **c17_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Eracle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Eracle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c17_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Eracle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Eracle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c17_recluta_suprema** · Mossa Suprema: «Dodicesima fatica»
   ```
-  Eracle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Eracle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c17_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Eracle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Eracle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c17_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Eracle, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Eracle, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Olympus and Greek tragedy, theatre masks, Nemean lands, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1572,33 +1574,33 @@
 ### Boss · Olimpiade d'Epiro
 - [ ] **c18_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Olimpiade d'Epiro, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Olimpiade d'Epiro, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c18_boss_sprite** · sprite di battaglia
   ```
-  Olimpiade d'Epiro, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Olimpiade d'Epiro, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Alessandro Magno (Guerriero rosso, Argento, abilità «Carica di Gaugamela»)
 - [ ] **c18_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Alessandro Magno, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c18_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Alessandro Magno, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c18_recluta_suprema** · Mossa Suprema: «Carica di Gaugamela»
   ```
-  Alessandro Magno, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c18_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Alessandro Magno, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c18_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Alessandro Magno, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Alessandro Magno, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1677,33 +1679,33 @@
 ### Boss · Efestione
 - [ ] **c19_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Efestione, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander Romance, griffins, water of life, fantastic East, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Efestione, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander Romance, griffins, water of life, fantastic East, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c19_boss_sprite** · sprite di battaglia
   ```
-  Efestione, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Alexander Romance, griffins, water of life, fantastic East, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Efestione, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Alexander Romance, griffins, water of life, fantastic East, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Talestri (Arciere verde, Argento, abilità «Frecce delle Amazzoni»)
 - [ ] **c19_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Talestri, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander Romance, griffins, water of life, fantastic East, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Talestri, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Alexander Romance, griffins, water of life, fantastic East, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c19_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Talestri, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander Romance, griffins, water of life, fantastic East, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Talestri, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Alexander Romance, griffins, water of life, fantastic East, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c19_recluta_suprema** · Mossa Suprema: «Frecce delle Amazzoni»
   ```
-  Talestri, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander Romance, griffins, water of life, fantastic East, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Talestri, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Alexander Romance, griffins, water of life, fantastic East, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c19_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Talestri, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander Romance, griffins, water of life, fantastic East, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Talestri, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Alexander Romance, griffins, water of life, fantastic East, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c19_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Talestri, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Alexander Romance, griffins, water of life, fantastic East, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Talestri, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Alexander Romance, griffins, water of life, fantastic East, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1782,33 +1784,33 @@
 ### Boss · Cornelia
 - [ ] **c20_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Cornelia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Roman Republic, Senate, legions, Forum, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Cornelia, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Roman Republic, Senate, legions, Forum, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c20_boss_sprite** · sprite di battaglia
   ```
-  Cornelia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Roman Republic, Senate, legions, Forum, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Cornelia, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Roman Republic, Senate, legions, Forum, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Giulio Cesare (Guerriero rosso, Argento, abilità «Il dado è tratto»)
 - [ ] **c20_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c20_recluta_suprema** · Mossa Suprema: «Il dado è tratto»
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c20_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1887,33 +1889,33 @@
 ### Boss · Duro di Gergovia
 - [ ] **c21_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Duro di Gergovia, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Duro di Gergovia, historical or legendary figure turned boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c21_boss_sprite** · sprite di battaglia
   ```
-  Duro di Gergovia, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Duro di Gergovia, boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Sofonisba (Ladro giallo, Argento, abilità «Coppa di Cirta»)
 - [ ] **c21_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Sofonisba, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sofonisba, rogue hero, outfit dominated by yellow, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c21_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Sofonisba, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sofonisba, rogue hero, outfit dominated by yellow, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c21_recluta_suprema** · Mossa Suprema: «Coppa di Cirta»
   ```
-  Sofonisba, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Sofonisba, rogue hero, outfit dominated by yellow, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c21_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Sofonisba, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sofonisba, rogue hero, outfit dominated by yellow, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c21_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Sofonisba, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sofonisba, rogue hero, outfit dominated by yellow, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1992,33 +1994,33 @@
 ### Boss · Qin Shi Huang
 - [ ] **c22_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Qin Shi Huang, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Qin Shi Huang, historical or legendary figure turned boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c22_boss_sprite** · sprite di battaglia
   ```
-  Qin Shi Huang, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Qin Shi Huang, boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Vedova Qing (Ladro giallo, Argento, abilità «Vele di cinabro»)
 - [ ] **c22_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c22_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c22_recluta_suprema** · Mossa Suprema: «Vele di cinabro»
   ```
-  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c22_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c22_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Vedova Qing, rogue hero, outfit dominated by yellow, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2097,33 +2099,33 @@
 ### Boss · Spada del Vento
 - [ ] **c23_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Spada del Vento, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Spada del Vento, historical or legendary figure turned boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c23_boss_sprite** · sprite di battaglia
   ```
-  Spada del Vento, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Spada del Vento, boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Fiocco di Giada (Arciere verde, Argento, abilità «Tempesta di neve»)
 - [ ] **c23_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Fiocco di Giada, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Fiocco di Giada, archer hero, outfit dominated by green, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c23_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Fiocco di Giada, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Fiocco di Giada, archer hero, outfit dominated by green, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c23_recluta_suprema** · Mossa Suprema: «Tempesta di neve»
   ```
-  Fiocco di Giada, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Fiocco di Giada, archer hero, outfit dominated by green, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c23_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Fiocco di Giada, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Fiocco di Giada, archer hero, outfit dominated by green, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c23_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Fiocco di Giada, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Fiocco di Giada, archer hero, outfit dominated by green, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: imperial xianxia, jade mountains, flying swords, lotus lakes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2201,33 +2203,33 @@
 ### Boss · Livia Drusilla
 - [ ] **c24_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Livia Drusilla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Livia Drusilla, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c24_boss_sprite** · sprite di battaglia
   ```
-  Livia Drusilla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Livia Drusilla, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ottaviano Augusto (Guerriero rosso, Argento, abilità «Colpo dell'Imperatore»)
 - [ ] **c24_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c24_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c24_recluta_suprema** · Mossa Suprema: «Colpo dell'Imperatore»
   ```
-  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c24_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c24_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ottaviano Augusto, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Pax Romana, imperial Rome, Praetorians, marble palaces, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2306,33 +2308,33 @@
 ### Boss · Lucilla
 - [ ] **c25_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Lucilla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Roman gladiatorial arena, Colosseum, beasts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Lucilla, historical or legendary figure turned boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Roman gladiatorial arena, Colosseum, beasts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c25_boss_sprite** · sprite di battaglia
   ```
-  Lucilla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Roman gladiatorial arena, Colosseum, beasts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Lucilla, boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: Roman gladiatorial arena, Colosseum, beasts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Tito Callido (Guerriero rosso, Argento, abilità «Furia dell'arena»)
 - [ ] **c25_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Tito Callido, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tito Callido, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c25_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Tito Callido, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tito Callido, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c25_recluta_suprema** · Mossa Suprema: «Furia dell'arena»
   ```
-  Tito Callido, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Tito Callido, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c25_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Tito Callido, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tito Callido, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c25_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Tito Callido, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tito Callido, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Roman gladiatorial arena, Colosseum, beasts, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2411,33 +2413,33 @@
 ### Boss · Diaochan
 - [ ] **c26_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Diaochan, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Diaochan, historical or legendary figure turned boss, stunning adult woman, Latina, caramel skin, copper hair, turquoise eyes, berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c26_boss_sprite** · sprite di battaglia
   ```
-  Diaochan, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Diaochan, boss, stunning adult woman, Latina, caramel skin, copper hair, turquoise eyes, berry lips, cute and confident, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Guan Yu (Guerriero rosso, Argento, abilità «Lama della luna verde»)
 - [ ] **c26_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Guan Yu, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Guan Yu, warrior hero, outfit dominated by red, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c26_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Guan Yu, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Guan Yu, warrior hero, outfit dominated by red, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c26_recluta_suprema** · Mossa Suprema: «Lama della luna verde»
   ```
-  Guan Yu, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Guan Yu, warrior hero, outfit dominated by red, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c26_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Guan Yu, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Guan Yu, warrior hero, outfit dominated by red, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c26_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Guan Yu, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Guan Yu, warrior hero, outfit dominated by red, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Three Kingdoms China and Silk Road, river battles, caravans, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2516,33 +2518,33 @@
 ### Boss · Ban Zhao
 - [ ] **c27_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ban Zhao, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Han dynasty China, Silk Road frontier, heavenly horses, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ban Zhao, historical or legendary figure turned boss, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Han dynasty China, Silk Road frontier, heavenly horses, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c27_boss_sprite** · sprite di battaglia
   ```
-  Ban Zhao, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Han dynasty China, Silk Road frontier, heavenly horses, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ban Zhao, boss, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Han dynasty China, Silk Road frontier, heavenly horses, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Zhang Qian (Arciere verde, Argento, abilità «Via della Seta»)
 - [ ] **c27_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Zhang Qian, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Zhang Qian, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c27_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Zhang Qian, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Zhang Qian, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c27_recluta_suprema** · Mossa Suprema: «Via della Seta»
   ```
-  Zhang Qian, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Zhang Qian, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c27_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Zhang Qian, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Zhang Qian, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c27_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Zhang Qian, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Zhang Qian, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Han dynasty China, Silk Road frontier, heavenly horses, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2620,33 +2622,33 @@
 ### Boss · Costantino I
 - [ ] **c28_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Costantino I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Costantino I, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c28_boss_sprite** · sprite di battaglia
   ```
-  Costantino I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Costantino I, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Elena Flavia Giulia (Mago blu, Argento, abilità «Pellegrinaggio»)
 - [ ] **c28_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c28_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c28_recluta_suprema** · Mossa Suprema: «Pellegrinaggio»
   ```
-  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c28_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c28_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elena Flavia Giulia, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Late Antiquity, Constantinople founding, Rhine frontier, early churches, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2725,33 +2727,33 @@
 ### Boss · Cassio Varo
 - [ ] **c29_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Cassio Varo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Cassio Varo, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c29_boss_sprite** · sprite di battaglia
   ```
-  Cassio Varo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Cassio Varo, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ipazia (Mago blu, Argento, abilità «Teorema di Alessandria»)
 - [ ] **c29_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ipazia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ipazia, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c29_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ipazia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ipazia, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c29_recluta_suprema** · Mossa Suprema: «Teorema di Alessandria»
   ```
-  Ipazia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Ipazia, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c29_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ipazia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ipazia, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c29_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ipazia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ipazia, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: dark antiquity Alexandria, burning library, Serapeum, lighthouse, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2829,33 +2831,33 @@
 ### Boss · Galla Placidia
 - [ ] **c30_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Galla Placidia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Galla Placidia, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c30_boss_sprite** · sprite di battaglia
   ```
-  Galla Placidia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Galla Placidia, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Odoacre (Guerriero rosso, Argento, abilità «Fine dell'Impero»)
 - [ ] **c30_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Odoacre, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Odoacre, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c30_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Odoacre, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Odoacre, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c30_recluta_suprema** · Mossa Suprema: «Fine dell'Impero»
   ```
-  Odoacre, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Odoacre, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c30_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Odoacre, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Odoacre, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c30_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Odoacre, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Odoacre, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Western Roman Empire, Ravenna, barbarian kingdoms, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2934,33 +2936,33 @@
 ### Boss · Morgana
 - [ ] **c31_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Morgana, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Morgana, historical or legendary figure turned boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c31_boss_sprite** · sprite di battaglia
   ```
-  Morgana, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Morgana, boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Re Artù (Guerriero rosso, Argento, abilità «Spada della roccia»)
 - [ ] **c31_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Re Artù, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Re Artù, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c31_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Re Artù, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Re Artù, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c31_recluta_suprema** · Mossa Suprema: «Spada della roccia»
   ```
-  Re Artù, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Re Artù, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c31_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Re Artù, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Re Artù, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c31_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Re Artù, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Re Artù, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Arthurian legend, Camelot, misty Avalon, enchanted forests, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3038,33 +3040,33 @@
 ### Boss · Giustiniano I
 - [ ] **c32_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Giustiniano I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Giustiniano I, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c32_boss_sprite** · sprite di battaglia
   ```
-  Giustiniano I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Giustiniano I, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Teodora (Ladro giallo, Argento, abilità «Porpora imperiale»)
 - [ ] **c32_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c32_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c32_recluta_suprema** · Mossa Suprema: «Porpora imperiale»
   ```
-  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c32_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c32_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teodora, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3143,33 +3145,33 @@
 ### Boss · Teodata
 - [ ] **c33_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Teodata, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Teodata, historical or legendary figure turned boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c33_boss_sprite** · sprite di battaglia
   ```
-  Teodata, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Teodata, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Crisanto (Mago blu, Argento, abilità «Mosaico d'acqua»)
 - [ ] **c33_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Crisanto, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c33_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Crisanto, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c33_recluta_suprema** · Mossa Suprema: «Mosaico d'acqua»
   ```
-  Crisanto, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c33_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Crisanto, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c33_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Crisanto, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Crisanto, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fantastic Byzantium, living mosaics, Greek fire, golden automata, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3248,33 +3250,33 @@
 ### Boss · Hassan ibn al-Nu'man
 - [ ] **c34_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hassan ibn al-Nu'man, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hassan ibn al-Nu'man, historical or legendary figure turned boss, adult man, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, heroic and aggressive look, classic armor or period clothing, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c34_boss_sprite** · sprite di battaglia
   ```
-  Hassan ibn al-Nu'man, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hassan ibn al-Nu'man, boss, adult man, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, heroic and aggressive look, classic armor or period clothing, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Dihya «la Kahina» (Guerriero rosso, Oro, abilità «Ultima resistenza»)
 - [ ] **c34_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c34_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c34_recluta_suprema** · Mossa Suprema: «Ultima resistenza»
   ```
-  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c34_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c34_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Dihya «la Kahina», warrior hero, outfit dominated by red, beautiful adult woman, North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: 7th century North Africa, Aurès mountains, Berber tribes, desert, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3353,33 +3355,33 @@
 ### Boss · Layla
 - [ ] **c35_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Layla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Layla, historical or legendary figure turned boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c35_boss_sprite** · sprite di battaglia
   ```
-  Layla, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Layla, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Antarah ibn Shaddad (Arciere verde, Oro, abilità «Versi e frecce»)
 - [ ] **c35_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c35_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c35_recluta_suprema** · Mossa Suprema: «Versi e frecce»
   ```
-  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c35_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c35_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Antarah ibn Shaddad, archer hero, outfit dominated by green, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3457,33 +3459,33 @@
 ### Boss · Carlo Magno
 - [ ] **c36_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Carlo Magno, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Carlo Magno, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c36_boss_sprite** · sprite di battaglia
   ```
-  Carlo Magno, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Carlo Magno, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Dhuoda (Mago blu, Oro, abilità «Manuale per il figlio»)
 - [ ] **c36_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c36_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c36_recluta_suprema** · Mossa Suprema: «Manuale per il figlio»
   ```
-  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c36_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c36_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Dhuoda, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Carolingian Empire, Aachen, monasteries, scriptoriums, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3562,33 +3564,33 @@
 ### Boss · Orlando
 - [ ] **c37_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Orlando, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Orlando, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c37_boss_sprite** · sprite di battaglia
   ```
-  Orlando, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Orlando, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Bradamante (Guerriero rosso, Oro, abilità «Lancia d'oro»)
 - [ ] **c37_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Bradamante, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c37_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Bradamante, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c37_recluta_suprema** · Mossa Suprema: «Lancia d'oro»
   ```
-  Bradamante, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c37_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Bradamante, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c37_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Bradamante, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Bradamante, warrior hero, outfit dominated by red, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3666,33 +3668,33 @@
 ### Boss · Freydís Eiríksdóttir
 - [ ] **c38_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Freydís Eiríksdóttir, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Freydís Eiríksdóttir, historical or legendary figure turned boss, beautiful adult woman, Nordic, pale skin, blond or red hair, blue or grey eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c38_boss_sprite** · sprite di battaglia
   ```
-  Freydís Eiríksdóttir, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Freydís Eiríksdóttir, boss, beautiful adult woman, Nordic, pale skin, blond or red hair, blue or grey eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Leif Erikson (Arciere verde, Oro, abilità «Rotta di Vinland»)
 - [ ] **c38_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Leif Erikson, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Leif Erikson, archer hero, outfit dominated by green, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c38_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Leif Erikson, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Leif Erikson, archer hero, outfit dominated by green, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c38_recluta_suprema** · Mossa Suprema: «Rotta di Vinland»
   ```
-  Leif Erikson, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Leif Erikson, archer hero, outfit dominated by green, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c38_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Leif Erikson, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Leif Erikson, archer hero, outfit dominated by green, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c38_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Leif Erikson, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Leif Erikson, archer hero, outfit dominated by green, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Viking Age, longships, fjords, Vinland coast, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3771,33 +3773,33 @@
 ### Boss · Ragnar Lodbrok
 - [ ] **c39_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ragnar Lodbrok, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ragnar Lodbrok, historical or legendary figure turned boss, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c39_boss_sprite** · sprite di battaglia
   ```
-  Ragnar Lodbrok, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ragnar Lodbrok, boss, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Lagertha (Guerriero rosso, Oro, abilità «Muro di scudi»)
 - [ ] **c39_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Lagertha, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lagertha, warrior hero, outfit dominated by red, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c39_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Lagertha, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lagertha, warrior hero, outfit dominated by red, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c39_recluta_suprema** · Mossa Suprema: «Muro di scudi»
   ```
-  Lagertha, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Lagertha, warrior hero, outfit dominated by red, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c39_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Lagertha, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lagertha, warrior hero, outfit dominated by red, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c39_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Lagertha, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lagertha, warrior hero, outfit dominated by red, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3875,33 +3877,33 @@
 ### Boss · Fatima al-Fihri
 - [ ] **c40_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Fatima al-Fihri, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Fatima al-Fihri, historical or legendary figure turned boss, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c40_boss_sprite** · sprite di battaglia
   ```
-  Fatima al-Fihri, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Fatima al-Fihri, boss, beautiful adult woman, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Al-Khwarizmi (Mago blu, Oro, abilità «Algoritmo»)
 - [ ] **c40_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c40_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c40_recluta_suprema** · Mossa Suprema: «Algoritmo»
   ```
-  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c40_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c40_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Al-Khwarizmi, mage hero, outfit dominated by blue, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -3979,33 +3981,33 @@
 ### Boss · Bi Sheng
 - [ ] **c41_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Bi Sheng, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Bi Sheng, historical or legendary figure turned boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c41_boss_sprite** · sprite di battaglia
   ```
-  Bi Sheng, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Bi Sheng, boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Li Qingzhao (Arciere verde, Oro, abilità «Poesia della pioggia»)
 - [ ] **c41_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c41_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c41_recluta_suprema** · Mossa Suprema: «Poesia della pioggia»
   ```
-  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c41_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c41_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Li Qingzhao, archer hero, outfit dominated by green, beautiful adult woman, East Asian, fair to golden skin, straight black hair, dark almond eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4084,33 +4086,33 @@
 ### Boss · Sindbad
 - [ ] **c42_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Sindbad, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Sindbad, historical or legendary figure turned boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c42_boss_sprite** · sprite di battaglia
   ```
-  Sindbad, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Sindbad, boss, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Sherazade (Mago blu, Oro, abilità «Mille e una notte»)
 - [ ] **c42_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Sherazade, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sherazade, mage hero, outfit dominated by blue, stunning adult woman, Polynesian, bronze skin, platinum white hair, violet eyes, dark cherry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c42_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Sherazade, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sherazade, mage hero, outfit dominated by blue, stunning adult woman, Polynesian, bronze skin, platinum white hair, violet eyes, dark cherry lips, cute and confident, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c42_recluta_suprema** · Mossa Suprema: «Mille e una notte»
   ```
-  Sherazade, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Sherazade, mage hero, outfit dominated by blue, stunning adult woman, Polynesian, bronze skin, platinum white hair, violet eyes, dark cherry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c42_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Sherazade, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sherazade, mage hero, outfit dominated by blue, stunning adult woman, Polynesian, bronze skin, platinum white hair, violet eyes, dark cherry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c42_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Sherazade, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sherazade, mage hero, outfit dominated by blue, stunning adult woman, Polynesian, bronze skin, platinum white hair, violet eyes, dark cherry lips, cute and confident, setting: One Thousand and One Nights, Baghdad of legends, flying carpets, genies, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4189,33 +4191,33 @@
 ### Boss · Hu Sanniang
 - [ ] **c43_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hu Sanniang, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hu Sanniang, historical or legendary figure turned boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c43_boss_sprite** · sprite di battaglia
   ```
-  Hu Sanniang, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hu Sanniang, boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Lin Chong (Arciere verde, Oro, abilità «Lancia della palude»)
 - [ ] **c43_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Lin Chong, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lin Chong, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c43_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Lin Chong, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lin Chong, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c43_recluta_suprema** · Mossa Suprema: «Lancia della palude»
   ```
-  Lin Chong, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Lin Chong, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c43_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Lin Chong, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lin Chong, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c43_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Lin Chong, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lin Chong, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Water Margin outlaws, Liangshan marsh, bandit fortress, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4293,33 +4295,33 @@
 ### Boss · Zoe Porfirogenita
 - [ ] **c44_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Zoe Porfirogenita, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Zoe Porfirogenita, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c44_boss_sprite** · sprite di battaglia
   ```
-  Zoe Porfirogenita, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Zoe Porfirogenita, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Michele Cerulario (Mago blu, Oro, abilità «Liturgia di Santa Sofia»)
 - [ ] **c44_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Michele Cerulario, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Michele Cerulario, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c44_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Michele Cerulario, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Michele Cerulario, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c44_recluta_suprema** · Mossa Suprema: «Liturgia di Santa Sofia»
   ```
-  Michele Cerulario, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Michele Cerulario, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c44_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Michele Cerulario, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Michele Cerulario, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c44_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Michele Cerulario, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Michele Cerulario, mage hero, outfit dominated by blue, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4398,33 +4400,33 @@
 ### Boss · Guglielmo da Volpiano
 - [ ] **c45_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Guglielmo da Volpiano, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Guglielmo da Volpiano, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c45_boss_sprite** · sprite di battaglia
   ```
-  Guglielmo da Volpiano, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Guglielmo da Volpiano, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Teofano (Mago blu, Oro, abilità «Inchiostro proibito»)
 - [ ] **c45_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Teofano, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teofano, mage hero, outfit dominated by blue, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c45_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Teofano, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teofano, mage hero, outfit dominated by blue, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c45_recluta_suprema** · Mossa Suprema: «Inchiostro proibito»
   ```
-  Teofano, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Teofano, mage hero, outfit dominated by blue, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c45_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Teofano, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teofano, mage hero, outfit dominated by blue, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c45_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Teofano, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teofano, mage hero, outfit dominated by blue, stunning adult woman, Latina, caramel skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4502,33 +4504,33 @@
 ### Boss · Eleonora d'Aquitania
 - [ ] **c46_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Eleonora d'Aquitania, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Eleonora d'Aquitania, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c46_boss_sprite** · sprite di battaglia
   ```
-  Eleonora d'Aquitania, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Eleonora d'Aquitania, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Saladino (Guerriero rosso, Oro, abilità «Spada di Hattin»)
 - [ ] **c46_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Saladino, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Saladino, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c46_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Saladino, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Saladino, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c46_recluta_suprema** · Mossa Suprema: «Spada di Hattin»
   ```
-  Saladino, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Saladino, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c46_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Saladino, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Saladino, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c46_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Saladino, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Saladino, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: the Crusades, Jerusalem, desert fortresses, siege of Acre, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4607,33 +4609,33 @@
 ### Boss · Sibilla di Gerusalemme
 - [ ] **c47_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Sibilla di Gerusalemme, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Sibilla di Gerusalemme, historical or legendary figure turned boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c47_boss_sprite** · sprite di battaglia
   ```
-  Sibilla di Gerusalemme, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Sibilla di Gerusalemme, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Rashid il Silenzioso (Ladro giallo, Oro, abilità «Il Silenzioso»)
 - [ ] **c47_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c47_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c47_recluta_suprema** · Mossa Suprema: «Il Silenzioso»
   ```
-  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c47_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c47_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Rashid il Silenzioso, rogue hero, outfit dominated by yellow, adult man, Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes, heroic and aggressive look, classic armor or period clothing, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4711,33 +4713,33 @@
 ### Boss · Federico Barbarossa
 - [ ] **c48_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Federico Barbarossa, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Federico Barbarossa, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c48_boss_sprite** · sprite di battaglia
   ```
-  Federico Barbarossa, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Federico Barbarossa, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Matilde di Canossa (Guerriero rosso, Oro, abilità «Rocca di Canossa»)
 - [ ] **c48_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c48_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c48_recluta_suprema** · Mossa Suprema: «Rocca di Canossa»
   ```
-  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c48_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c48_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Matilde di Canossa, warrior hero, outfit dominated by red, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4816,33 +4818,33 @@
 ### Boss · Ser Smargiasso
 - [ ] **c49_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ser Smargiasso, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: communes and jesters, Lombard court, medieval fairs, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ser Smargiasso, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: communes and jesters, Lombard court, medieval fairs, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c49_boss_sprite** · sprite di battaglia
   ```
-  Ser Smargiasso, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: communes and jesters, Lombard court, medieval fairs, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ser Smargiasso, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: communes and jesters, Lombard court, medieval fairs, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Teodolinda (Mago blu, Oro, abilità «Corona ferrea»)
 - [ ] **c49_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Teodolinda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: communes and jesters, Lombard court, medieval fairs, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teodolinda, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: communes and jesters, Lombard court, medieval fairs, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c49_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Teodolinda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: communes and jesters, Lombard court, medieval fairs, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teodolinda, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: communes and jesters, Lombard court, medieval fairs, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c49_recluta_suprema** · Mossa Suprema: «Corona ferrea»
   ```
-  Teodolinda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: communes and jesters, Lombard court, medieval fairs, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Teodolinda, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: communes and jesters, Lombard court, medieval fairs, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c49_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Teodolinda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: communes and jesters, Lombard court, medieval fairs, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Teodolinda, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: communes and jesters, Lombard court, medieval fairs, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c49_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Teodolinda, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: communes and jesters, Lombard court, medieval fairs, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Teodolinda, mage hero, outfit dominated by blue, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: communes and jesters, Lombard court, medieval fairs, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -4920,33 +4922,33 @@
 ### Boss · Gengis Khan
 - [ ] **c50_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Gengis Khan, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Mongol Empire, steppes, yurts, horse archers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Gengis Khan, historical or legendary figure turned boss, adult man, Central Asian, golden skin, black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Mongol Empire, steppes, yurts, horse archers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c50_boss_sprite** · sprite di battaglia
   ```
-  Gengis Khan, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Mongol Empire, steppes, yurts, horse archers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Gengis Khan, boss, adult man, Central Asian, golden skin, black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Mongol Empire, steppes, yurts, horse archers, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Sorghaghtani Beki (Arciere verde, Oro, abilità «Frecce dell'Orda»)
 - [ ] **c50_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Mongol Empire, steppes, yurts, horse archers, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, Central Asian, golden skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Mongol Empire, steppes, yurts, horse archers, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c50_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Mongol Empire, steppes, yurts, horse archers, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, Central Asian, golden skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Mongol Empire, steppes, yurts, horse archers, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c50_recluta_suprema** · Mossa Suprema: «Frecce dell'Orda»
   ```
-  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Mongol Empire, steppes, yurts, horse archers, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, Central Asian, golden skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Mongol Empire, steppes, yurts, horse archers, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c50_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Mongol Empire, steppes, yurts, horse archers, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, Central Asian, golden skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Mongol Empire, steppes, yurts, horse archers, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c50_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Mongol Empire, steppes, yurts, horse archers, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sorghaghtani Beki, archer hero, outfit dominated by green, beautiful adult woman, Central Asian, golden skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Mongol Empire, steppes, yurts, horse archers, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5025,33 +5027,33 @@
 ### Boss · Khutulun
 - [ ] **c51_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Khutulun, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Khutulun, historical or legendary figure turned boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c51_boss_sprite** · sprite di battaglia
   ```
-  Khutulun, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Khutulun, boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Sō Hayato (Arciere verde, Oro, abilità «Vento divino»)
 - [ ] **c51_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Sō Hayato, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sō Hayato, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c51_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Sō Hayato, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sō Hayato, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c51_recluta_suprema** · Mossa Suprema: «Vento divino»
   ```
-  Sō Hayato, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Sō Hayato, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c51_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Sō Hayato, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Sō Hayato, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c51_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Sō Hayato, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Sō Hayato, archer hero, outfit dominated by green, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5130,33 +5132,33 @@
 ### Boss · Giovanni Boccaccio
 - [ ] **c52_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Giovanni Boccaccio, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Giovanni Boccaccio, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c52_boss_sprite** · sprite di battaglia
   ```
-  Giovanni Boccaccio, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Giovanni Boccaccio, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Caterina da Siena (Mago blu, Oro, abilità «Lettere di fuoco»)
 - [ ] **c52_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c52_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c52_recluta_suprema** · Mossa Suprema: «Lettere di fuoco»
   ```
-  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c52_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c52_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Caterina da Siena, mage hero, outfit dominated by blue, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Black Death in Italy, Siena and Florence, plague doctors, empty streets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5235,33 +5237,33 @@
 ### Boss · Sire Anselmo
 - [ ] **c53_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Sire Anselmo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Sire Anselmo, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c53_boss_sprite** · sprite di battaglia
   ```
-  Sire Anselmo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Sire Anselmo, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Albane de Roche (Arciere verde, Oro, abilità «Fionda di Roche»)
 - [ ] **c53_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Albane de Roche, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: plague gothic, danse macabre, ravens, chess with Death, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Albane de Roche, archer hero, outfit dominated by green, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: plague gothic, danse macabre, ravens, chess with Death, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c53_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Albane de Roche, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: plague gothic, danse macabre, ravens, chess with Death, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Albane de Roche, archer hero, outfit dominated by green, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: plague gothic, danse macabre, ravens, chess with Death, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c53_recluta_suprema** · Mossa Suprema: «Fionda di Roche»
   ```
-  Albane de Roche, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: plague gothic, danse macabre, ravens, chess with Death, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Albane de Roche, archer hero, outfit dominated by green, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: plague gothic, danse macabre, ravens, chess with Death, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c53_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Albane de Roche, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: plague gothic, danse macabre, ravens, chess with Death, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Albane de Roche, archer hero, outfit dominated by green, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: plague gothic, danse macabre, ravens, chess with Death, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c53_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Albane de Roche, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: plague gothic, danse macabre, ravens, chess with Death, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Albane de Roche, archer hero, outfit dominated by green, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: plague gothic, danse macabre, ravens, chess with Death, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5340,33 +5342,33 @@
 ### Boss · Isabella d'Este
 - [ ] **c54_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Isabella d'Este, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Isabella d'Este, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c54_boss_sprite** · sprite di battaglia
   ```
-  Isabella d'Este, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Isabella d'Este, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Leonardo da Vinci (Arciere verde, Oro, abilità «Macchine da guerra»)
 - [ ] **c54_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c54_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c54_recluta_suprema** · Mossa Suprema: «Macchine da guerra»
   ```
-  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c54_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c54_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Leonardo da Vinci, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Renaissance, Florence, Leonardo's workshop, Milan court, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5445,33 +5447,33 @@
 ### Boss · Caterina Sforza
 - [ ] **c55_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Caterina Sforza, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Caterina Sforza, historical or legendary figure turned boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c55_boss_sprite** · sprite di battaglia
   ```
-  Caterina Sforza, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Caterina Sforza, boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Tancredi Vallombrosa (Arciere verde, Oro, abilità «Balestra a ripetizione»)
 - [ ] **c55_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c55_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c55_recluta_suprema** · Mossa Suprema: «Balestra a ripetizione»
   ```
-  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c55_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c55_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Tancredi Vallombrosa, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5549,33 +5551,33 @@
 ### Boss · Maometto II
 - [ ] **c56_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Maometto II, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Maometto II, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c56_boss_sprite** · sprite di battaglia
   ```
-  Maometto II, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Maometto II, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Mara Branković (Ladro giallo, Oro, abilità «Diplomazia serba»)
 - [ ] **c56_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of Constantinople 1453, Theodosian walls, great cannons, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of Constantinople 1453, Theodosian walls, great cannons, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c56_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of Constantinople 1453, Theodosian walls, great cannons, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of Constantinople 1453, Theodosian walls, great cannons, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c56_recluta_suprema** · Mossa Suprema: «Diplomazia serba»
   ```
-  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of Constantinople 1453, Theodosian walls, great cannons, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of Constantinople 1453, Theodosian walls, great cannons, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c56_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of Constantinople 1453, Theodosian walls, great cannons, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of Constantinople 1453, Theodosian walls, great cannons, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c56_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of Constantinople 1453, Theodosian walls, great cannons, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Mara Branković, rogue hero, outfit dominated by yellow, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of Constantinople 1453, Theodosian walls, great cannons, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5654,33 +5656,33 @@
 ### Boss · Anna Notaras
 - [ ] **c57_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Anna Notaras, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Anna Notaras, historical or legendary figure turned boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c57_boss_sprite** · sprite di battaglia
   ```
-  Anna Notaras, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Anna Notaras, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Giovanni Giustiniani Longo (Guerriero rosso, Oro, abilità «Ultime mura»)
 - [ ] **c57_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c57_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c57_recluta_suprema** · Mossa Suprema: «Ultime mura»
   ```
-  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c57_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c57_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Giovanni Giustiniani Longo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Ottoman siege, Golden Horn chain, Genoese defenders, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5758,33 +5760,33 @@
 ### Boss · Isabella di Castiglia
 - [ ] **c58_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Isabella di Castiglia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Isabella di Castiglia, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c58_boss_sprite** · sprite di battaglia
   ```
-  Isabella di Castiglia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Isabella di Castiglia, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Cristoforo Colombo (Arciere verde, Oro, abilità «Terra in vista»)
 - [ ] **c58_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c58_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c58_recluta_suprema** · Mossa Suprema: «Terra in vista»
   ```
-  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c58_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c58_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cristoforo Colombo, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5863,33 +5865,33 @@
 ### Boss · Itzel
 - [ ] **c59_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Itzel, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Itzel, historical or legendary figure turned boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c59_boss_sprite** · sprite di battaglia
   ```
-  Itzel, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Itzel, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: El Dorado myth, golden city, jungle, lake Guatavita, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ramiro Lestofante (Ladro giallo, Oro, abilità «Oro falso»)
 - [ ] **c59_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c59_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c59_recluta_suprema** · Mossa Suprema: «Oro falso»
   ```
-  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c59_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c59_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ramiro Lestofante, rogue hero, outfit dominated by yellow, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: El Dorado myth, golden city, jungle, lake Guatavita, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -5967,33 +5969,33 @@
 ### Boss · Hernán Cortés
 - [ ] **c60_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hernán Cortés, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hernán Cortés, historical or legendary figure turned boss, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c60_boss_sprite** · sprite di battaglia
   ```
-  Hernán Cortés, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hernán Cortés, boss, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · La Malinche (Ladro giallo, Oro, abilità «Lingua di due mondi»)
 - [ ] **c60_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c60_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c60_recluta_suprema** · Mossa Suprema: «Lingua di due mondi»
   ```
-  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c60_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c60_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  La Malinche, rogue hero, outfit dominated by yellow, beautiful adult woman, Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6072,33 +6074,33 @@
 ### Boss · Kan
 - [ ] **c61_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Kan, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: sun empires of the Andes and jungle, Inca terraces, condors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Kan, historical or legendary figure turned boss, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: sun empires of the Andes and jungle, Inca terraces, condors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c61_boss_sprite** · sprite di battaglia
   ```
-  Kan, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: sun empires of the Andes and jungle, Inca terraces, condors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Kan, boss, adult man, Indigenous American, copper-brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: sun empires of the Andes and jungle, Inca terraces, condors, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Nayeli (Arciere verde, Oro, abilità «Raggio del sole»)
 - [ ] **c61_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Nayeli, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sun empires of the Andes and jungle, Inca terraces, condors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nayeli, archer hero, outfit dominated by green, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sun empires of the Andes and jungle, Inca terraces, condors, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c61_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Nayeli, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sun empires of the Andes and jungle, Inca terraces, condors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nayeli, archer hero, outfit dominated by green, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: sun empires of the Andes and jungle, Inca terraces, condors, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c61_recluta_suprema** · Mossa Suprema: «Raggio del sole»
   ```
-  Nayeli, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sun empires of the Andes and jungle, Inca terraces, condors, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Nayeli, archer hero, outfit dominated by green, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sun empires of the Andes and jungle, Inca terraces, condors, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c61_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Nayeli, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sun empires of the Andes and jungle, Inca terraces, condors, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nayeli, archer hero, outfit dominated by green, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: sun empires of the Andes and jungle, Inca terraces, condors, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c61_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Nayeli, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: sun empires of the Andes and jungle, Inca terraces, condors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nayeli, archer hero, outfit dominated by green, stunning adult woman, Slavic, fair skin, long auburn hair, green eyes, rose lips, cute and confident, setting: sun empires of the Andes and jungle, Inca terraces, condors, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6177,33 +6179,33 @@
 ### Boss · Martin Lutero
 - [ ] **c62_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Martin Lutero, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Martin Lutero, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c62_boss_sprite** · sprite di battaglia
   ```
-  Martin Lutero, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Martin Lutero, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Katharina von Bora (Guerriero rosso, Oro, abilità «Tesi sulla porta»)
 - [ ] **c62_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, serene and dignified, modest elegant period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c62_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, serene and dignified, modest elegant period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c62_recluta_suprema** · Mossa Suprema: «Tesi sulla porta»
   ```
-  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, serene and dignified, modest elegant period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c62_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, serene and dignified, modest elegant period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c62_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Katharina von Bora, warrior hero, outfit dominated by red, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, serene and dignified, modest elegant period clothing, setting: Reformation and Counter-Reformation, printing presses, Wittenberg, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6282,33 +6284,33 @@
 ### Boss · Dottor Faust
 - [ ] **c63_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Dottor Faust, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Dottor Faust, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c63_boss_sprite** · sprite di battaglia
   ```
-  Dottor Faust, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Dottor Faust, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: witch hunts, dark forest of Benevento, village trials, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Agnese (Mago blu, Oro, abilità «Erbe di Benevento»)
 - [ ] **c63_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Agnese, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: witch hunts, dark forest of Benevento, village trials, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agnese, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: witch hunts, dark forest of Benevento, village trials, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c63_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Agnese, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: witch hunts, dark forest of Benevento, village trials, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agnese, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: witch hunts, dark forest of Benevento, village trials, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c63_recluta_suprema** · Mossa Suprema: «Erbe di Benevento»
   ```
-  Agnese, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: witch hunts, dark forest of Benevento, village trials, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Agnese, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: witch hunts, dark forest of Benevento, village trials, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c63_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Agnese, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: witch hunts, dark forest of Benevento, village trials, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agnese, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: witch hunts, dark forest of Benevento, village trials, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c63_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Agnese, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: witch hunts, dark forest of Benevento, village trials, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agnese, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: witch hunts, dark forest of Benevento, village trials, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6387,33 +6389,33 @@
 ### Boss · Maria Sibylla Merian
 - [ ] **c64_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c64_boss_sprite** · sprite di battaglia
   ```
-  Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Maria Sibylla Merian, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Galileo Galilei (Arciere verde, Oro, abilità «Eppur si muove»)
 - [ ] **c64_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Galileo Galilei, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c64_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Galileo Galilei, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c64_recluta_suprema** · Mossa Suprema: «Eppur si muove»
   ```
-  Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Galileo Galilei, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c64_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Galileo Galilei, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c64_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Galileo Galilei, archer hero, outfit dominated by green, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Altri personaggi che parlano
@@ -6502,33 +6504,33 @@
 ### Boss · Margaret Cavendish
 - [ ] **c65_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Margaret Cavendish, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Margaret Cavendish, historical or legendary figure turned boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c65_boss_sprite** · sprite di battaglia
   ```
-  Margaret Cavendish, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Margaret Cavendish, boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Barone di Münchhausen (Arciere verde, Oro, abilità «Palla di cannone»)
 - [ ] **c65_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c65_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c65_recluta_suprema** · Mossa Suprema: «Palla di cannone»
   ```
-  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c65_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c65_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Barone di Münchhausen, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6606,33 +6608,33 @@
 ### Boss · Tokugawa Ieyasu
 - [ ] **c66_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Tokugawa Ieyasu, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Tokugawa Ieyasu, historical or legendary figure turned boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c66_boss_sprite** · sprite di battaglia
   ```
-  Tokugawa Ieyasu, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Tokugawa Ieyasu, boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Izumo no Okuni (Ladro giallo, Oro, abilità «Danza kabuki»)
 - [ ] **c66_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, Japanese, fair skin, glossy black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c66_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, Japanese, fair skin, glossy black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c66_recluta_suprema** · Mossa Suprema: «Danza kabuki»
   ```
-  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, Japanese, fair skin, glossy black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c66_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, Japanese, fair skin, glossy black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c66_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Izumo no Okuni, rogue hero, outfit dominated by yellow, beautiful adult woman, Japanese, fair skin, glossy black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Edo Japan, kabuki theatre, Tokugawa castles, samurai, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6711,11 +6713,11 @@
 ### Boss · Miyamoto Musashi
 - [ ] **c67_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Miyamoto Musashi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Edo yōkai folklore, haunted temples, lanterns, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Miyamoto Musashi, historical or legendary figure turned boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Edo yōkai folklore, haunted temples, lanterns, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c67_boss_sprite** · sprite di battaglia
   ```
-  Miyamoto Musashi, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Edo yōkai folklore, haunted temples, lanterns, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Miyamoto Musashi, boss, adult man, Japanese, fair skin, glossy black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Edo yōkai folklore, haunted temples, lanterns, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Altri personaggi che parlano
@@ -6799,33 +6801,33 @@
 ### Boss · Cristina di Svezia
 - [ ] **c68_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Cristina di Svezia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Cristina di Svezia, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c68_boss_sprite** · sprite di battaglia
   ```
-  Cristina di Svezia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Cristina di Svezia, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Cardinale Richelieu (Ladro giallo, Oro, abilità «Ragion di Stato»)
 - [ ] **c68_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c68_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c68_recluta_suprema** · Mossa Suprema: «Ragion di Stato»
   ```
-  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c68_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c68_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cardinale Richelieu, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War, Richelieu's France, musketeers, battlefields, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -6904,33 +6906,33 @@
 ### Boss · Mamma Pagnotta
 - [ ] **c69_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Mamma Pagnotta, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Mamma Pagnotta, historical or legendary figure turned boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c69_boss_sprite** · sprite di battaglia
   ```
-  Mamma Pagnotta, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Mamma Pagnotta, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Simplicius Simplicissimus (Ladro giallo, Oro, abilità «Fortuna del picaro»)
 - [ ] **c69_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c69_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c69_recluta_suprema** · Mossa Suprema: «Fortuna del picaro»
   ```
-  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c69_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c69_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Simplicius Simplicissimus, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7008,33 +7010,33 @@
 ### Boss · Madame de Maintenon
 - [ ] **c70_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Madame de Maintenon, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Madame de Maintenon, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c70_boss_sprite** · sprite di battaglia
   ```
-  Madame de Maintenon, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Madame de Maintenon, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Luigi XIV (Guerriero rosso, Platino, abilità «Lo Stato sono io»)
 - [ ] **c70_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Luigi XIV, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c70_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Luigi XIV, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c70_recluta_suprema** · Mossa Suprema: «Lo Stato sono io»
   ```
-  Luigi XIV, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c70_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Luigi XIV, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c70_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Luigi XIV, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Luigi XIV, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Louis XIV, Versailles, hall of mirrors, royal hunts, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7113,33 +7115,33 @@
 ### Boss · Milady de Winter
 - [ ] **c71_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Milady de Winter, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Milady de Winter, historical or legendary figure turned boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c71_boss_sprite** · sprite di battaglia
   ```
-  Milady de Winter, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Milady de Winter, boss, stunning adult woman, Polynesian, bronze skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · D'Artagnan (Guerriero rosso, Platino, abilità «Uno per tutti»)
 - [ ] **c71_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  D'Artagnan, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  D'Artagnan, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c71_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  D'Artagnan, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  D'Artagnan, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c71_recluta_suprema** · Mossa Suprema: «Uno per tutti»
   ```
-  D'Artagnan, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  D'Artagnan, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, unleashing a spectacular special attack, one devastating blow on a single enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c71_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  D'Artagnan, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  D'Artagnan, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c71_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  D'Artagnan, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  D'Artagnan, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7217,33 +7219,33 @@
 ### Boss · Émilie du Châtelet
 - [ ] **c72_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Émilie du Châtelet, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Enlightenment, salons, encyclopedias, Ferney, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Émilie du Châtelet, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Enlightenment, salons, encyclopedias, Ferney, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c72_boss_sprite** · sprite di battaglia
   ```
-  Émilie du Châtelet, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Enlightenment, salons, encyclopedias, Ferney, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Émilie du Châtelet, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Enlightenment, salons, encyclopedias, Ferney, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Voltaire (Ladro giallo, Platino, abilità «Candido sarcasmo»)
 - [ ] **c72_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Voltaire, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Voltaire, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c72_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Voltaire, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Voltaire, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c72_recluta_suprema** · Mossa Suprema: «Candido sarcasmo»
   ```
-  Voltaire, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Voltaire, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c72_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Voltaire, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Voltaire, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c72_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Voltaire, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Voltaire, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Enlightenment, salons, encyclopedias, Ferney, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7322,33 +7324,33 @@
 ### Boss · Regina di Brobdingnag
 - [ ] **c73_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Regina di Brobdingnag, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Regina di Brobdingnag, historical or legendary figure turned boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c73_boss_sprite** · sprite di battaglia
   ```
-  Regina di Brobdingnag, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Regina di Brobdingnag, boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Lemuel Gulliver (Arciere verde, Platino, abilità «Gigante tra i lillipuziani»)
 - [ ] **c73_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c73_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c73_recluta_suprema** · Mossa Suprema: «Gigante tra i lillipuziani»
   ```
-  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, unleashing a spectacular special attack, summoning glowing arrow sigils, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c73_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c73_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Lemuel Gulliver, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7427,33 +7429,33 @@
 ### Boss · James Watt
 - [ ] **c74_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  James Watt, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: First Industrial Revolution, factories, steam engines, prisons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  James Watt, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: First Industrial Revolution, factories, steam engines, prisons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c74_boss_sprite** · sprite di battaglia
   ```
-  James Watt, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: First Industrial Revolution, factories, steam engines, prisons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  James Watt, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: First Industrial Revolution, factories, steam engines, prisons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Elizabeth Fry (Mago blu, Platino, abilità «Riforma delle carceri»)
 - [ ] **c74_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: First Industrial Revolution, factories, steam engines, prisons, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: First Industrial Revolution, factories, steam engines, prisons, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c74_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: First Industrial Revolution, factories, steam engines, prisons, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: First Industrial Revolution, factories, steam engines, prisons, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c74_recluta_suprema** · Mossa Suprema: «Riforma delle carceri»
   ```
-  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: First Industrial Revolution, factories, steam engines, prisons, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: First Industrial Revolution, factories, steam engines, prisons, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c74_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: First Industrial Revolution, factories, steam engines, prisons, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: First Industrial Revolution, factories, steam engines, prisons, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c74_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: First Industrial Revolution, factories, steam engines, prisons, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elizabeth Fry, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: First Industrial Revolution, factories, steam engines, prisons, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7532,33 +7534,33 @@
 ### Boss · Victor Frankenstein
 - [ ] **c75_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Victor Frankenstein, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Victor Frankenstein, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c75_boss_sprite** · sprite di battaglia
   ```
-  Victor Frankenstein, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Victor Frankenstein, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Elizabeth Lavenza (Mago blu, Platino, abilità «Ombre di Ginevra»)
 - [ ] **c75_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Elizabeth Lavenza, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c75_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Elizabeth Lavenza, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c75_recluta_suprema** · Mossa Suprema: «Ombre di Ginevra»
   ```
-  Elizabeth Lavenza, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c75_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Elizabeth Lavenza, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c75_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Elizabeth Lavenza, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Elizabeth Lavenza, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7636,33 +7638,33 @@
 ### Boss · Abigail Adams
 - [ ] **c76_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Abigail Adams, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Abigail Adams, historical or legendary figure turned boss, beautiful adult woman, North American, fair to tan skin, brown hair, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c76_boss_sprite** · sprite di battaglia
   ```
-  Abigail Adams, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Abigail Adams, boss, beautiful adult woman, North American, fair to tan skin, brown hair, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · George Washington (Guerriero rosso, Platino, abilità «Traversata del Delaware»)
 - [ ] **c76_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  George Washington, warrior hero, outfit dominated by red, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c76_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  George Washington, warrior hero, outfit dominated by red, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c76_recluta_suprema** · Mossa Suprema: «Traversata del Delaware»
   ```
-  George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  George Washington, warrior hero, outfit dominated by red, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c76_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  George Washington, warrior hero, outfit dominated by red, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c76_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  George Washington, warrior hero, outfit dominated by red, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7741,33 +7743,33 @@
 ### Boss · Katrina Van Tassel
 - [ ] **c77_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Katrina Van Tassel, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: colonial folklore, Sleepy Hollow, haunted woods, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Katrina Van Tassel, historical or legendary figure turned boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: colonial folklore, Sleepy Hollow, haunted woods, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c77_boss_sprite** · sprite di battaglia
   ```
-  Katrina Van Tassel, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: colonial folklore, Sleepy Hollow, haunted woods, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Katrina Van Tassel, boss, stunning adult woman, West African, deep ebony skin, silver-lavender hair, ice blue eyes, mauve lips, cute and confident, setting: colonial folklore, Sleepy Hollow, haunted woods, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ichabod Crane (Ladro giallo, Platino, abilità «Fuga da Sleepy Hollow»)
 - [ ] **c77_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c77_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c77_recluta_suprema** · Mossa Suprema: «Fuga da Sleepy Hollow»
   ```
-  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c77_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c77_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ichabod Crane, rogue hero, outfit dominated by yellow, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: colonial folklore, Sleepy Hollow, haunted woods, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7845,33 +7847,33 @@
 ### Boss · Napoleone Bonaparte
 - [ ] **c78_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Napoleone Bonaparte, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: French Revolution and Napoleon, barricades, Grande Armée, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Napoleone Bonaparte, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: French Revolution and Napoleon, barricades, Grande Armée, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c78_boss_sprite** · sprite di battaglia
   ```
-  Napoleone Bonaparte, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: French Revolution and Napoleon, barricades, Grande Armée, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Napoleone Bonaparte, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: French Revolution and Napoleon, barricades, Grande Armée, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Olympe de Gouges (Ladro giallo, Platino, abilità «Diritti della cittadina»)
 - [ ] **c78_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: French Revolution and Napoleon, barricades, Grande Armée, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: French Revolution and Napoleon, barricades, Grande Armée, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c78_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: French Revolution and Napoleon, barricades, Grande Armée, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: French Revolution and Napoleon, barricades, Grande Armée, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c78_recluta_suprema** · Mossa Suprema: «Diritti della cittadina»
   ```
-  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: French Revolution and Napoleon, barricades, Grande Armée, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: French Revolution and Napoleon, barricades, Grande Armée, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c78_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: French Revolution and Napoleon, barricades, Grande Armée, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: French Revolution and Napoleon, barricades, Grande Armée, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c78_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: French Revolution and Napoleon, barricades, Grande Armée, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Olympe de Gouges, rogue hero, outfit dominated by yellow, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: French Revolution and Napoleon, barricades, Grande Armée, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -7950,33 +7952,33 @@
 ### Boss · Edmond Dantès
 - [ ] **c79_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Edmond Dantès, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Edmond Dantès, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c79_boss_sprite** · sprite di battaglia
   ```
-  Edmond Dantès, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Edmond Dantès, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Aurore de Valmont (Arciere verde, Platino, abilità «Carabina incantata»)
 - [ ] **c79_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Aurore de Valmont, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Aurore de Valmont, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c79_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Aurore de Valmont, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Aurore de Valmont, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c79_recluta_suprema** · Mossa Suprema: «Carabina incantata»
   ```
-  Aurore de Valmont, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Aurore de Valmont, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c79_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Aurore de Valmont, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Aurore de Valmont, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c79_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Aurore de Valmont, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Aurore de Valmont, archer hero, outfit dominated by green, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8054,33 +8056,33 @@
 ### Boss · Klemens von Metternich
 - [ ] **c80_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Klemens von Metternich, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Klemens von Metternich, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c80_boss_sprite** · sprite di battaglia
   ```
-  Klemens von Metternich, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Klemens von Metternich, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Cristina di Belgiojoso (Arciere verde, Platino, abilità «Fucile dei moti»)
 - [ ] **c80_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c80_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c80_recluta_suprema** · Mossa Suprema: «Fucile dei moti»
   ```
-  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c80_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c80_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cristina di Belgiojoso, archer hero, outfit dominated by green, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8159,33 +8161,33 @@
 ### Boss · Javert
 - [ ] **c81_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Javert, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Javert, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c81_boss_sprite** · sprite di battaglia
   ```
-  Javert, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Javert, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Jean Valjean (Guerriero rosso, Platino, abilità «Forza del forzato»)
 - [ ] **c81_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Jean Valjean, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Jean Valjean, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c81_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Jean Valjean, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Jean Valjean, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c81_recluta_suprema** · Mossa Suprema: «Forza del forzato»
   ```
-  Jean Valjean, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Jean Valjean, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, unleashing a spectacular special attack, an explosive aura punch, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c81_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Jean Valjean, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Jean Valjean, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c81_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Jean Valjean, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Jean Valjean, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Paris barricades of Les Misérables, sewers, cobblestones, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8264,33 +8266,33 @@
 ### Boss · Anita Garibaldi
 - [ ] **c82_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Anita Garibaldi, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Anita Garibaldi, historical or legendary figure turned boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c82_boss_sprite** · sprite di battaglia
   ```
-  Anita Garibaldi, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Anita Garibaldi, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Camillo Benso di Cavour (Ladro giallo, Platino, abilità «Il Tessitore»)
 - [ ] **c82_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c82_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c82_recluta_suprema** · Mossa Suprema: «Il Tessitore»
   ```
-  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c82_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c82_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Camillo Benso di Cavour, rogue hero, outfit dominated by yellow, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8369,33 +8371,33 @@
 ### Boss · Principe di Montefalco
 - [ ] **c83_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Principe di Montefalco, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Principe di Montefalco, historical or legendary figure turned boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c83_boss_sprite** · sprite di battaglia
   ```
-  Principe di Montefalco, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Principe di Montefalco, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Rosalia (Ladro giallo, Platino, abilità «Ballo di palazzo»)
 - [ ] **c83_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Rosalia, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Rosalia, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c83_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Rosalia, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Rosalia, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c83_recluta_suprema** · Mossa Suprema: «Ballo di palazzo»
   ```
-  Rosalia, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Rosalia, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c83_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Rosalia, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Rosalia, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c83_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Rosalia, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Rosalia, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: aristocratic decadence, Sicilian palaces, ballrooms, decline, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8474,33 +8476,33 @@
 ### Boss · Gen. Cornelius Ferrocatene
 - [ ] **c84_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Gen. Cornelius Ferrocatene, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Civil War, Underground Railroad, plantations, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Gen. Cornelius Ferrocatene, historical or legendary figure turned boss, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Civil War, Underground Railroad, plantations, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c84_boss_sprite** · sprite di battaglia
   ```
-  Gen. Cornelius Ferrocatene, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Civil War, Underground Railroad, plantations, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Gen. Cornelius Ferrocatene, boss, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: American Civil War, Underground Railroad, plantations, battlefields, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Harriet Tubman (Arciere verde, Platino, abilità «Stella polare»)
 - [ ] **c84_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Civil War, Underground Railroad, plantations, battlefields, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, African American, deep brown skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Civil War, Underground Railroad, plantations, battlefields, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c84_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Civil War, Underground Railroad, plantations, battlefields, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, African American, deep brown skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Civil War, Underground Railroad, plantations, battlefields, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c84_recluta_suprema** · Mossa Suprema: «Stella polare»
   ```
-  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Civil War, Underground Railroad, plantations, battlefields, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, African American, deep brown skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Civil War, Underground Railroad, plantations, battlefields, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c84_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Civil War, Underground Railroad, plantations, battlefields, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, African American, deep brown skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Civil War, Underground Railroad, plantations, battlefields, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c84_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Civil War, Underground Railroad, plantations, battlefields, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Harriet Tubman, archer hero, outfit dominated by green, beautiful adult woman, African American, deep brown skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: American Civil War, Underground Railroad, plantations, battlefields, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8579,33 +8581,33 @@
 ### Boss · Rosamunda Delacroix
 - [ ] **c85_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Rosamunda Delacroix, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Weird West, haunted canyons, ghost towns, railroads, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Rosamunda Delacroix, historical or legendary figure turned boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Weird West, haunted canyons, ghost towns, railroads, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c85_boss_sprite** · sprite di battaglia
   ```
-  Rosamunda Delacroix, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Weird West, haunted canyons, ghost towns, railroads, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Rosamunda Delacroix, boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: Weird West, haunted canyons, ghost towns, railroads, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Cole Harlan (Arciere verde, Platino, abilità «Sei colpi»)
 - [ ] **c85_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Cole Harlan, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cole Harlan, archer hero, outfit dominated by green, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c85_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Cole Harlan, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cole Harlan, archer hero, outfit dominated by green, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c85_recluta_suprema** · Mossa Suprema: «Sei colpi»
   ```
-  Cole Harlan, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Cole Harlan, archer hero, outfit dominated by green, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c85_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Cole Harlan, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Cole Harlan, archer hero, outfit dominated by green, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c85_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Cole Harlan, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Cole Harlan, archer hero, outfit dominated by green, adult man, North American, fair to tan skin, brown hair, heroic and aggressive look, classic armor or period clothing, setting: Weird West, haunted canyons, ghost towns, railroads, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8683,33 +8685,33 @@
 ### Boss · Thomas Edison
 - [ ] **c86_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Thomas Edison, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Thomas Edison, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c86_boss_sprite** · sprite di battaglia
   ```
-  Thomas Edison, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Thomas Edison, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Marie Curie (Mago blu, Platino, abilità «Radiazione»)
 - [ ] **c86_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c86_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c86_recluta_suprema** · Mossa Suprema: «Radiazione»
   ```
-  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c86_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c86_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Marie Curie, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8788,33 +8790,33 @@
 ### Boss · Mina Harker
 - [ ] **c87_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Mina Harker, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Mina Harker, historical or legendary figure turned boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c87_boss_sprite** · sprite di battaglia
   ```
-  Mina Harker, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Mina Harker, boss, stunning adult woman, Native American, copper skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Capitano Nemo (Guerriero rosso, Platino, abilità «Rostro del Nautilus»)
 - [ ] **c87_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Capitano Nemo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Capitano Nemo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c87_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Capitano Nemo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Capitano Nemo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c87_recluta_suprema** · Mossa Suprema: «Rostro del Nautilus»
   ```
-  Capitano Nemo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Capitano Nemo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c87_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Capitano Nemo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Capitano Nemo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c87_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Capitano Nemo, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Capitano Nemo, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Jules Verne extraordinary voyages, submarine, balloons, deep sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8893,33 +8895,33 @@
 ### Boss · Kaiser Baffobronzo
 - [ ] **c88_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Kaiser Baffobronzo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Kaiser Baffobronzo, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c88_boss_sprite** · sprite di battaglia
   ```
-  Kaiser Baffobronzo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Kaiser Baffobronzo, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Woodrow Wilson (Guerriero rosso, Platino, abilità «Quattordici punti»)
 - [ ] **c88_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c88_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c88_recluta_suprema** · Mossa Suprema: «Quattordici punti»
   ```
-  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c88_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c88_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Woodrow Wilson, warrior hero, outfit dominated by red, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War I, trenches, no man's land, biplanes, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -8998,33 +9000,33 @@
 ### Boss · Hans Lindner
 - [ ] **c89_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hans Lindner, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: dieselpunk trenches, mechs, gas masks, zeppelins, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hans Lindner, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: dieselpunk trenches, mechs, gas masks, zeppelins, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c89_boss_sprite** · sprite di battaglia
   ```
-  Hans Lindner, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: dieselpunk trenches, mechs, gas masks, zeppelins, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hans Lindner, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: dieselpunk trenches, mechs, gas masks, zeppelins, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ida Croce (Mago blu, Platino, abilità «Corsia da campo»)
 - [ ] **c89_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ida Croce, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dieselpunk trenches, mechs, gas masks, zeppelins, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ida Croce, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dieselpunk trenches, mechs, gas masks, zeppelins, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c89_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ida Croce, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dieselpunk trenches, mechs, gas masks, zeppelins, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ida Croce, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: dieselpunk trenches, mechs, gas masks, zeppelins, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c89_recluta_suprema** · Mossa Suprema: «Corsia da campo»
   ```
-  Ida Croce, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dieselpunk trenches, mechs, gas masks, zeppelins, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Ida Croce, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dieselpunk trenches, mechs, gas masks, zeppelins, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c89_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ida Croce, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dieselpunk trenches, mechs, gas masks, zeppelins, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ida Croce, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: dieselpunk trenches, mechs, gas masks, zeppelins, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c89_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ida Croce, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: dieselpunk trenches, mechs, gas masks, zeppelins, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ida Croce, mage hero, outfit dominated by blue, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: dieselpunk trenches, mechs, gas masks, zeppelins, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9102,33 +9104,33 @@
 ### Boss · Vladimir Lenin
 - [ ] **c90_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Vladimir Lenin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Vladimir Lenin, historical or legendary figure turned boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c90_boss_sprite** · sprite di battaglia
   ```
-  Vladimir Lenin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Vladimir Lenin, boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Aleksandra Kollontaj (Guerriero rosso, Platino, abilità «Assalto rosso»)
 - [ ] **c90_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, Slavic, fair skin, light brown or blond hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c90_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, Slavic, fair skin, light brown or blond hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c90_recluta_suprema** · Mossa Suprema: «Assalto rosso»
   ```
-  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, Slavic, fair skin, light brown or blond hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c90_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, Slavic, fair skin, light brown or blond hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c90_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Aleksandra Kollontaj, warrior hero, outfit dominated by red, beautiful adult woman, Slavic, fair skin, light brown or blond hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9207,33 +9209,33 @@
 ### Boss · Rasputin
 - [ ] **c91_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Rasputin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Rasputin, historical or legendary figure turned boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, classic armor or period clothing, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c91_boss_sprite** · sprite di battaglia
   ```
-  Rasputin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Rasputin, boss, adult man, Slavic, fair skin, light brown or blond hair, blue eyes, heroic and aggressive look, classic armor or period clothing, setting: red fantasy, snowy taiga, folklore witches, iron bears, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Vera Snežnaja (Mago blu, Platino, abilità «Treno ospedale»)
 - [ ] **c91_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Vera Snežnaja, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: red fantasy, snowy taiga, folklore witches, iron bears, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Vera Snežnaja, mage hero, outfit dominated by blue, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: red fantasy, snowy taiga, folklore witches, iron bears, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c91_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Vera Snežnaja, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: red fantasy, snowy taiga, folklore witches, iron bears, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Vera Snežnaja, mage hero, outfit dominated by blue, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: red fantasy, snowy taiga, folklore witches, iron bears, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c91_recluta_suprema** · Mossa Suprema: «Treno ospedale»
   ```
-  Vera Snežnaja, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: red fantasy, snowy taiga, folklore witches, iron bears, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Vera Snežnaja, mage hero, outfit dominated by blue, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: red fantasy, snowy taiga, folklore witches, iron bears, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c91_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Vera Snežnaja, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: red fantasy, snowy taiga, folklore witches, iron bears, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Vera Snežnaja, mage hero, outfit dominated by blue, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: red fantasy, snowy taiga, folklore witches, iron bears, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c91_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Vera Snežnaja, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: red fantasy, snowy taiga, folklore witches, iron bears, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Vera Snežnaja, mage hero, outfit dominated by blue, stunning adult woman, East Asian, porcelain skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: red fantasy, snowy taiga, folklore witches, iron bears, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9312,33 +9314,33 @@
 ### Boss · Il Grande Oratore
 - [ ] **c92_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Il Grande Oratore, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Il Grande Oratore, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c92_boss_sprite** · sprite di battaglia
   ```
-  Il Grande Oratore, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Il Grande Oratore, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Great Depression and totalitarianism, rallies, secret police, exile, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Hannah Arendt (Mago blu, Platino, abilità «Vita activa»)
 - [ ] **c92_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Great Depression and totalitarianism, rallies, secret police, exile, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Great Depression and totalitarianism, rallies, secret police, exile, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c92_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Great Depression and totalitarianism, rallies, secret police, exile, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Great Depression and totalitarianism, rallies, secret police, exile, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c92_recluta_suprema** · Mossa Suprema: «Vita activa»
   ```
-  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Great Depression and totalitarianism, rallies, secret police, exile, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Great Depression and totalitarianism, rallies, secret police, exile, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c92_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Great Depression and totalitarianism, rallies, secret police, exile, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Great Depression and totalitarianism, rallies, secret police, exile, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c92_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Great Depression and totalitarianism, rallies, secret police, exile, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Hannah Arendt, mage hero, outfit dominated by blue, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Great Depression and totalitarianism, rallies, secret police, exile, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9417,33 +9419,33 @@
 ### Boss · Rita Malloy
 - [ ] **c93_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Rita Malloy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Rita Malloy, historical or legendary figure turned boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c93_boss_sprite** · sprite di battaglia
   ```
-  Rita Malloy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Rita Malloy, boss, stunning adult woman, Nordic, pale ivory skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Prof. Jack Calloway (Ladro giallo, Platino, abilità «Idolo d'oro»)
 - [ ] **c93_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c93_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c93_recluta_suprema** · Mossa Suprema: «Idolo d'oro»
   ```
-  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, unleashing a spectacular special attack, turning gems golden with a flourish, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c93_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c93_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Prof. Jack Calloway, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: pulp 1930s adventure, lost temples, seaplanes, idols, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9522,33 +9524,33 @@
 ### Boss · Winston Churchill
 - [ ] **c94_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Winston Churchill, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Winston Churchill, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c94_boss_sprite** · sprite di battaglia
   ```
-  Winston Churchill, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Winston Churchill, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Nancy Wake (Ladro giallo, Platino, abilità «Topo bianco»)
 - [ ] **c94_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: World War II, French Resistance, paratroopers, occupied villages, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, New Zealander, fair skin, dark brown hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: World War II, French Resistance, paratroopers, occupied villages, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c94_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: World War II, French Resistance, paratroopers, occupied villages, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, New Zealander, fair skin, dark brown hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: World War II, French Resistance, paratroopers, occupied villages, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c94_recluta_suprema** · Mossa Suprema: «Topo bianco»
   ```
-  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: World War II, French Resistance, paratroopers, occupied villages, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, New Zealander, fair skin, dark brown hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: World War II, French Resistance, paratroopers, occupied villages, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c94_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: World War II, French Resistance, paratroopers, occupied villages, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, New Zealander, fair skin, dark brown hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: World War II, French Resistance, paratroopers, occupied villages, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c94_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: World War II, French Resistance, paratroopers, occupied villages, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nancy Wake, rogue hero, outfit dominated by yellow, beautiful adult woman, New Zealander, fair skin, dark brown hair, blue eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: World War II, French Resistance, paratroopers, occupied villages, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9627,33 +9629,33 @@
 ### Boss · Tom Valiant
 - [ ] **c95_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Tom Valiant, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Tom Valiant, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c95_boss_sprite** · sprite di battaglia
   ```
-  Tom Valiant, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Tom Valiant, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: weird WWII, occult experiments, super soldiers, mecha, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Agente Margot Laine (Ladro giallo, Platino, abilità «Agente doppio»)
 - [ ] **c95_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Agente Margot Laine, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: weird WWII, occult experiments, super soldiers, mecha, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agente Margot Laine, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: weird WWII, occult experiments, super soldiers, mecha, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c95_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Agente Margot Laine, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: weird WWII, occult experiments, super soldiers, mecha, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agente Margot Laine, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: weird WWII, occult experiments, super soldiers, mecha, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c95_recluta_suprema** · Mossa Suprema: «Agente doppio»
   ```
-  Agente Margot Laine, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: weird WWII, occult experiments, super soldiers, mecha, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Agente Margot Laine, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: weird WWII, occult experiments, super soldiers, mecha, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c95_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Agente Margot Laine, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: weird WWII, occult experiments, super soldiers, mecha, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agente Margot Laine, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: weird WWII, occult experiments, super soldiers, mecha, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c95_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Agente Margot Laine, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: weird WWII, occult experiments, super soldiers, mecha, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agente Margot Laine, rogue hero, outfit dominated by yellow, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, cute and confident, setting: weird WWII, occult experiments, super soldiers, mecha, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9732,33 +9734,33 @@
 ### Boss · Comandante Čajka
 - [ ] **c96_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Comandante Čajka, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Comandante Čajka, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c96_boss_sprite** · sprite di battaglia
   ```
-  Comandante Čajka, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Comandante Čajka, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Cold War, Berlin, space race, spies, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · John F. Kennedy (Arciere verde, Platino, abilità «Nuova frontiera»)
 - [ ] **c96_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  John F. Kennedy, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  John F. Kennedy, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c96_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  John F. Kennedy, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  John F. Kennedy, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c96_recluta_suprema** · Mossa Suprema: «Nuova frontiera»
   ```
-  John F. Kennedy, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
+  John F. Kennedy, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, unleashing a spectacular special attack, a rapid volley of shots, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c96_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  John F. Kennedy, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  John F. Kennedy, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c96_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  John F. Kennedy, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  John F. Kennedy, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Cold War, Berlin, space race, spies, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9837,33 +9839,33 @@
 ### Boss · Amara Sol
 - [ ] **c97_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Amara Sol, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Amara Sol, historical or legendary figure turned boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c97_boss_sprite** · sprite di battaglia
   ```
-  Amara Sol, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Amara Sol, boss, stunning adult woman, Afro-Caribbean, rich brown skin, glossy black hair, dark brown eyes, deep berry lips, cute and confident, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Agente Rex Valentine (Arciere verde, Platino, abilità «Gadget atomico»)
 - [ ] **c97_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c97_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c97_recluta_suprema** · Mossa Suprema: «Gadget atomico»
   ```
-  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c97_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c97_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Agente Rex Valentine, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: atompunk spies, ray guns, secret labs, 1950s gadgets, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -9941,33 +9943,33 @@
 ### Boss · Indira Gandhi
 - [ ] **c98_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Indira Gandhi, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: decolonization, India salt march, Algiers casbah, independence, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Indira Gandhi, historical or legendary figure turned boss, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: decolonization, India salt march, Algiers casbah, independence, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c98_boss_sprite** · sprite di battaglia
   ```
-  Indira Gandhi, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: decolonization, India salt march, Algiers casbah, independence, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Indira Gandhi, boss, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: decolonization, India salt march, Algiers casbah, independence, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Mahatma Gandhi (Mago blu, Platino, abilità «Marcia del sale»)
 - [ ] **c98_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c98_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c98_recluta_suprema** · Mossa Suprema: «Marcia del sale»
   ```
-  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, unleashing a spectacular special attack, a wave of healing light over the team, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c98_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c98_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Mahatma Gandhi, mage hero, outfit dominated by blue, adult man, South Asian, warm brown skin, long black hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: decolonization, India salt march, Algiers casbah, independence, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10046,33 +10048,33 @@
 ### Boss · Ravi Anand
 - [ ] **c99_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Ravi Anand, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Ravi Anand, historical or legendary figure turned boss, adult man, Latin American, caramel skin, dark wavy hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c99_boss_sprite** · sprite di battaglia
   ```
-  Ravi Anand, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Ravi Anand, boss, adult man, Latin American, caramel skin, dark wavy hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: magical realism, tropical town, yellow butterflies, mangroves, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Nia (Mago blu, Platino, abilità «Farfalle gialle»)
 - [ ] **c99_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Nia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: magical realism, tropical town, yellow butterflies, mangroves, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nia, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: magical realism, tropical town, yellow butterflies, mangroves, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c99_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Nia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: magical realism, tropical town, yellow butterflies, mangroves, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nia, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: magical realism, tropical town, yellow butterflies, mangroves, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c99_recluta_suprema** · Mossa Suprema: «Farfalle gialle»
   ```
-  Nia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: magical realism, tropical town, yellow butterflies, mangroves, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Nia, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: magical realism, tropical town, yellow butterflies, mangroves, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c99_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Nia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: magical realism, tropical town, yellow butterflies, mangroves, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nia, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: magical realism, tropical town, yellow butterflies, mangroves, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c99_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Nia, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: magical realism, tropical town, yellow butterflies, mangroves, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nia, mage hero, outfit dominated by blue, stunning adult woman, Southeast Asian, honey skin, emerald green hair, amber eyes, deep plum lips, cute and confident, setting: magical realism, tropical town, yellow butterflies, mangroves, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10151,33 +10153,33 @@
 ### Boss · Kanzlerin Rautenmutti
 - [ ] **c100_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Kanzlerin Rautenmutti, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Kanzlerin Rautenmutti, historical or legendary figure turned boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c100_boss_sprite** · sprite di battaglia
   ```
-  Kanzlerin Rautenmutti, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Kanzlerin Rautenmutti, boss, beautiful adult woman, European, fair skin, brown or blond hair, light eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: fall of the Berlin Wall, checkpoints, East and West, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Michail Gorbačëv (Ladro giallo, Platino, abilità «Glasnost»)
 - [ ] **c100_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c100_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c100_recluta_suprema** · Mossa Suprema: «Glasnost»
   ```
-  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, unleashing a spectacular special attack, a hypnotic charm that freezes enemies, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c100_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c100_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Michail Gorbačëv, rogue hero, outfit dominated by yellow, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: fall of the Berlin Wall, checkpoints, East and West, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10256,33 +10258,33 @@
 ### Boss · Lukas Brandt
 - [ ] **c101_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Lukas Brandt, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: noir Berlin after the Wall, rainy nights, neon, double agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Lukas Brandt, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: noir Berlin after the Wall, rainy nights, neon, double agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c101_boss_sprite** · sprite di battaglia
   ```
-  Lukas Brandt, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: noir Berlin after the Wall, rainy nights, neon, double agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Lukas Brandt, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: noir Berlin after the Wall, rainy nights, neon, double agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Ilse Frost (Ladro giallo, Platino, abilità «Colpo dal tetto»)
 - [ ] **c101_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Ilse Frost, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: noir Berlin after the Wall, rainy nights, neon, double agents, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ilse Frost, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: noir Berlin after the Wall, rainy nights, neon, double agents, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c101_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Ilse Frost, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: noir Berlin after the Wall, rainy nights, neon, double agents, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ilse Frost, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: noir Berlin after the Wall, rainy nights, neon, double agents, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c101_recluta_suprema** · Mossa Suprema: «Colpo dal tetto»
   ```
-  Ilse Frost, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: noir Berlin after the Wall, rainy nights, neon, double agents, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
+  Ilse Frost, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: noir Berlin after the Wall, rainy nights, neon, double agents, unleashing a spectacular special attack, a smoke bomb with flashing blades, yellow energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c101_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Ilse Frost, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: noir Berlin after the Wall, rainy nights, neon, double agents, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Ilse Frost, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: noir Berlin after the Wall, rainy nights, neon, double agents, alternative festive outfit, still mostly yellow, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c101_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Ilse Frost, rogue hero, outfit dominated by yellow, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: noir Berlin after the Wall, rainy nights, neon, double agents, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Ilse Frost, rogue hero, outfit dominated by yellow, stunning adult woman, Mediterranean, olive skin, long auburn hair, green eyes, rose lips, cute and confident, setting: noir Berlin after the Wall, rainy nights, neon, double agents, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10361,33 +10363,33 @@
 ### Boss · Sir Tim Ragnatela
 - [ ] **c102_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Sir Tim Ragnatela, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Digital Revolution, servers, early internet, glowing networks, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Sir Tim Ragnatela, historical or legendary figure turned boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Digital Revolution, servers, early internet, glowing networks, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c102_boss_sprite** · sprite di battaglia
   ```
-  Sir Tim Ragnatela, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Digital Revolution, servers, early internet, glowing networks, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Sir Tim Ragnatela, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Digital Revolution, servers, early internet, glowing networks, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Malika Pennadoro (Mago blu, Platino, abilità «Penna d'oro»)
 - [ ] **c102_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Digital Revolution, servers, early internet, glowing networks, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, Pakistani Pashtun, light brown skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Digital Revolution, servers, early internet, glowing networks, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c102_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Digital Revolution, servers, early internet, glowing networks, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, Pakistani Pashtun, light brown skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Digital Revolution, servers, early internet, glowing networks, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c102_recluta_suprema** · Mossa Suprema: «Penna d'oro»
   ```
-  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Digital Revolution, servers, early internet, glowing networks, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, Pakistani Pashtun, light brown skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Digital Revolution, servers, early internet, glowing networks, unleashing a spectacular special attack, shattering seals and blocks with arcane runes, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c102_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Digital Revolution, servers, early internet, glowing networks, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, Pakistani Pashtun, light brown skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Digital Revolution, servers, early internet, glowing networks, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c102_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Digital Revolution, servers, early internet, glowing networks, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Malika Pennadoro, mage hero, outfit dominated by blue, beautiful adult woman, Pakistani Pashtun, light brown skin, black hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Digital Revolution, servers, early internet, glowing networks, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10466,33 +10468,33 @@
 ### Boss · Hex
 - [ ] **c103_boss_carta** · carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)
   ```
-  Hex, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+  Hex, historical or legendary figure turned boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
   ```
 - [ ] **c103_boss_sprite** · sprite di battaglia
   ```
-  Hex, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Hex, boss, stunning adult woman, South Asian, warm brown skin, honey blonde hair, blue eyes, coral lips, cute and confident, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Recluta · Zero (Arciere verde, Platino, abilità «Codice zero»)
 - [ ] **c103_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Zero, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Zero, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c103_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Zero, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Zero, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c103_recluta_suprema** · Mossa Suprema: «Codice zero»
   ```
-  Zero, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+  Zero, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c103_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Zero, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Zero, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c103_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Zero, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Zero, archer hero, outfit dominated by green, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: cyberpunk simulation, neon megacity, glitches, agents, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -10574,7 +10576,7 @@
   ```
 - [ ] **c104_boss_sprite** · sprite di battaglia
   ```
-  Teodoro, il Collezionista, historical or legendary figure turned boss, adult character, period clothing, setting: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+  Teodoro, il Collezionista, boss, adult character, period clothing, setting: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
 ### Set di armature

@@ -10,4 +10,4 @@
 
 6. c16 mob3, trireme rower, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
 
-7. c16 boss sprite, Aspasia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c16 boss sprite, Aspasia, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, glamorous yet dignified, elegant period outfit, chest and hips covered, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

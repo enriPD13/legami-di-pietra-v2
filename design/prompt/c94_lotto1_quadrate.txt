@@ -10,4 +10,4 @@
 
 6. c94 mob3, guard dog, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: World War II, French Resistance, paratroopers, occupied villages
 
-7. c94 boss sprite, Winston Churchill, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c94 boss sprite, Winston Churchill, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: World War II, French Resistance, paratroopers, occupied villages, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

@@ -10,4 +10,4 @@
 
 6. c53 mob3, living chess pawn, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: plague gothic, danse macabre, ravens, chess with Death
 
-7. c53 boss sprite, Sire Anselmo, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c53 boss sprite, Sire Anselmo, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: plague gothic, danse macabre, ravens, chess with Death, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

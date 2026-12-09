@@ -10,4 +10,4 @@
 
 6. c22 mob3, terracotta horse, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Qin dynasty China, terracotta army, Great Wall, alchemists
 
-7. c22 boss sprite, Qin Shi Huang, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c22 boss sprite, Qin Shi Huang, boss, adult man, East Asian, fair to golden skin, straight black hair, dark almond eyes, heroic and aggressive look, classic armor or period clothing, setting: Qin dynasty China, terracotta army, Great Wall, alchemists, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

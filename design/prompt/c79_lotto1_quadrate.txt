@@ -10,4 +10,4 @@
 
 6. c79 mob3, imperial spy, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles
 
-7. c79 boss sprite, Edmond Dantès, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c79 boss sprite, Edmond Dantès, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

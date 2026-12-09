@@ -10,4 +10,4 @@
 
 6. c80 mob3, conspirator, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
 
-7. c80 boss sprite, Klemens von Metternich, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c80 boss sprite, Klemens von Metternich, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

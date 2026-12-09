@@ -10,4 +10,4 @@
 
 6. c39 mob3, corrupted valkyrie, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Norse mythology, Yggdrasil, frost giants, Valhalla
 
-7. c39 boss sprite, Ragnar Lodbrok, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c39 boss sprite, Ragnar Lodbrok, boss, adult man, Nordic, pale skin, blond or red hair, blue or grey eyes, heroic and aggressive look, classic armor or period clothing, setting: Norse mythology, Yggdrasil, frost giants, Valhalla, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

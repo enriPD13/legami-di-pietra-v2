@@ -10,4 +10,4 @@
 
 6. c86 mob3, glowing radium specter, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Second Industrial Revolution, electric lights, Paris world fair, laboratories
 
-7. c86 boss sprite, Thomas Edison, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c86 boss sprite, Thomas Edison, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: Second Industrial Revolution, electric lights, Paris world fair, laboratories, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

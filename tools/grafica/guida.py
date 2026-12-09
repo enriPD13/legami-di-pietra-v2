@@ -50,11 +50,48 @@ def data():
 def has_img(k, sp):
     return (sp['img'] and sp['img'] in IMG) or ('pt_' + k) in IMG or ('dlg_' + k) in IMG
 
-def person(sex, name, role, setting, boss=False):
+# aspetto per area: le figure storiche hanno i tratti della loro terra
+REGION = [(r'Qin|Han dynasty|Song dynasty|Three Kingdoms|wuxia|xianxia|Water Margin|Xanadu', 'East Asian, fair to golden skin, straight black hair, dark almond eyes'),
+ (r'Edo|Tsushima|Japan', 'Japanese, fair skin, glossy black hair, dark eyes'),
+ (r'India|Ganges|salt march', 'South Asian, warm brown skin, long black hair, dark eyes'),
+ (r'Sumer|Mesopotamia|Babylon|Phoenicia|Tyre|Carthage|Baghdad|Arabia|Nights|Islamic|desert epic|Alamut', 'Middle Eastern, olive to bronze skin, black hair, dark kohl-lined eyes'),
+ (r'North Africa|Berber|Aur|Numidia|Algiers|casbah', 'North African Amazigh, tan to brown skin, dark curly hair, sometimes light eyes'),
+ (r'Aztec|Tenochtitlan|Andes|Inca|El Dorado|Guatavita|Americas', 'Indigenous American, copper-brown skin, long black hair, dark eyes'),
+ (r'Viking|Norse|Vinland', 'Nordic, pale skin, blond or red hair, blue or grey eyes'),
+ (r'Mongol|steppe', 'Central Asian, golden skin, black hair, dark eyes'),
+ (r'Russian|Petrograd|taiga|red fantasy', 'Slavic, fair skin, light brown or blond hair, blue eyes'),
+ (r'Civil War|Underground Railroad|American Revolution|Weird West|Sleepy Hollow', 'North American, fair to tan skin, brown hair'),
+ (r'magical realism|tropical', 'Latin American, caramel skin, dark wavy hair, dark eyes'),
+ (r'Greek|Athens|Troy|Aegean|Minoan|Mycenae|Knossos|Olympus|Alexander|Rom|Byzant|Constantinople|Italian|Florence|Venice|Sicil|Risorgimento|Renaissance', 'Mediterranean, olive skin, dark hair, dark eyes'),
+ (r'Paleolithic|Neolithic|Çatalhöyük|Mother Goddess', 'ancient Eurasian, olive to tan skin, dark hair, dark eyes')]
+# personaggi reali con tratti diversi da quelli dell'ambientazione
+LOOK_OVR = {'Harriet Tubman': 'African American, deep brown skin, dark hair, dark eyes', 'Malika Pennadoro': 'Pakistani Pashtun, light brown skin, black hair, dark eyes',
+ 'Nancy Wake': 'New Zealander, fair skin, dark brown hair, blue eyes', 'La Malinche': 'Nahua Indigenous Mexican, copper-brown skin, long black hair, dark eyes'}
+def region(setting, name=''):
+    if name in LOOK_OVR: return LOOK_OVR[name]
+    for pat, look in REGION:
+        if re.search(pat, setting): return look
+    return 'European, fair skin, brown or blond hair, light eyes'
+# eroine di fantasia: tutte le etnie, a rotazione, con colori a volte esagerati ma coerenti
+ETHN = ['West African, deep ebony skin', 'East Asian, porcelain skin', 'South Asian, warm brown skin', 'Latina, caramel skin', 'Nordic, pale ivory skin', 'Middle Eastern, golden olive skin',
+        'Polynesian, bronze skin', 'Slavic, fair skin', 'Afro-Caribbean, rich brown skin', 'Southeast Asian, honey skin', 'Native American, copper skin', 'Mediterranean, olive skin']
+NAT = [('glossy black hair', 'dark brown eyes', 'deep berry lips'), ('long auburn hair', 'green eyes', 'rose lips'), ('honey blonde hair', 'blue eyes', 'coral lips'), ('dark curly hair', 'amber eyes', 'plum lips')]
+EXA = [('platinum white hair', 'violet eyes', 'dark cherry lips'), ('crimson red hair', 'golden eyes', 'glossy red lips'), ('silver-lavender hair', 'ice blue eyes', 'mauve lips'),
+       ('emerald green hair', 'amber eyes', 'deep plum lips'), ('jet black hair with blue sheen', 'jade eyes', 'scarlet lips'), ('copper hair', 'turquoise eyes', 'berry lips')]
+def heroine(c, seed):
+    e = ETHN[(c * 7 + seed) % len(ETHN)]
+    h, ey, li = (EXA if (c + seed) % 3 == 0 else NAT)[(c + seed * 3) % (len(EXA) if (c + seed) % 3 == 0 else len(NAT))]
+    return f'{e}, {h}, {ey}, {li}'
+
+def person(sex, name, role, setting, boss=False, kind='epoca', c=0, note='', chibi=False, seed=0):
+    sober = re.search(r'religios|sobri|santa|mistic', note, re.I)
     if sex == 'F':
-        look = 'beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips'
+        if kind == 'epoca':  # figura storica reale: glamour dignitoso, tratti della sua terra
+            look = f'beautiful adult woman, {region(setting, name)}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous yet dignified, elegant period outfit, chest and hips covered')
+        else:  # personaggio di fantasia o leggenda
+            look = f'stunning adult woman, {heroine(c, seed)}, ' + ('cute and confident' if chibi else 'alluring and charming, curvy figure with exaggerated proportions, revealing fantasy outfit with lots of bare skin, chest and groin fully covered, captivating seductive pose')
     elif sex == 'M':
-        look = 'adult man, heroic and aggressive look, classic armor or period clothing'
+        look = f'adult man, {region(setting, name)}, heroic and aggressive look, classic armor or period clothing'
     else:
         look = 'adult character, period clothing'
     shard = ', a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression' if boss else ''
@@ -85,8 +122,10 @@ async def main():
     w('4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.')
     w('5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
     w('## Regole fisse (valgono per ogni prompt)\n')
-    w('- Personaggi femminili: adulte, glamour, **petto e inguine sempre coperti**. Chibi mai sessualizzate.')
-    w('- Figure storiche reali: glamour dignitoso, mai caricaturale. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.')
+    w('- **Eroine di fantasia e di leggenda** (filler, miti): adulte, affascinanti e provocanti, forme accentuate, costumi succinti con molta pelle in vista, pose seducenti; **petto e inguine sempre coperti**.')
+    w('- **Figure storiche reali** (epoche): glamour dignitoso, mai caricaturale né provocante, con i tratti della loro terra. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.')
+    w('- **Chibi mai sessualizzate**: solo carine e grintose.')
+    w('- **Tutte le etnie**: le eroine di fantasia ruotano tra africane, asiatiche, latine, nordiche, mediorientali, polinesiane, native americane e altre, con capelli, occhi e labbra in combinazioni coerenti e, una volta su tre, volutamente esagerate (capelli platino con occhi viola, rosso cremisi con occhi dorati…).')
     w('- **Nessuna somiglianza con personaggi protetti** (supereroi, spie, archeologi e hacker famosi del cinema): se il risultato ricorda qualcuno di noto, rigenera.')
     w('- **Eroi rivolti a destra** (carta e chibi), **nemici e boss rivolti a sinistra**.')
     w('- **Colore della classe dominante** in costume, armi e set: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo.')
@@ -127,19 +166,20 @@ async def main():
         if C['boss']:
             bn = C['spk'].get(C['boss'], {}).get('n', tb.get('bt', C['boss']))
             w('\n### Boss · %s' % bn)
-            bdesc = person(tb.get('bs', '?'), bn, 'historical or legendary figure turned boss', setting, boss=True)
+            bkind = C['kind']; bdesc = person(tb.get('bs', '?'), bn, 'historical or legendary figure turned boss', setting, boss=True, kind=bkind, c=c, note=tb.get('note', ''), seed=1)
             item(pre + '_boss_carta', 'carta del Bestiario (da qui anche ritratto e ritaglio per i dialoghi)', f'{bdesc}, {STYLE_CARD}, facing left')
-            item(pre + '_boss_sprite', 'sprite di battaglia', f'{bdesc}, {STYLE_SPR}')
+            item(pre + '_boss_sprite', 'sprite di battaglia', f'{person(tb.get("bs", "?"), bn, "boss", setting, boss=True, kind=bkind, c=c, note=tb.get("note", ""), chibi=True, seed=1)}, {STYLE_SPR}')
         H = C['hero']
         if H:
             cn, ci, ce = CLS[H['cls']]
             w('\n### Recluta · %s (%s %s, %s, abilità «%s»)' % (H['name'], cn, ci, H['r'], H['sk']))
-            rdesc = person(tb.get('rs', '?'), H['name'], f'{CLS_EN[H["cls"]]} hero, outfit dominated by {ce}', setting)
+            rargs = (tb.get('rs', '?'), H['name'], f'{CLS_EN[H["cls"]]} hero, outfit dominated by {ce}', setting); rkw = dict(kind=C['kind'], c=c, note=tb.get('note', ''))
+            rdesc = person(*rargs, **rkw); rchibi = person(*rargs, chibi=True, **rkw)
             item(pre + '_recluta_carta', 'carta (da qui ritratto e ritaglio per i dialoghi)', f'{rdesc}, {STYLE_CARD}, facing right')
-            item(pre + '_recluta_chibi', 'chibi di battaglia (stesso costume della carta)', f'{rdesc}, {STYLE_CHIBI}')
+            item(pre + '_recluta_chibi', 'chibi di battaglia (stesso costume della carta)', f'{rchibi}, {STYLE_CHIBI}')
             item(pre + '_recluta_suprema', 'Mossa Suprema: «%s»' % H['sk'], f'{rdesc}, unleashing a spectacular special attack, {SK_EN[H["ski"]]}, {ce} energy effects, epic anime key visual, portrait format 2:3, no text')
             item(pre + '_recluta_v1_carta', 'Variante 1: carta con costume alternativo', f'{rdesc}, alternative festive outfit, still mostly {ce}, {STYLE_CARD}, facing right')
-            item(pre + '_recluta_v1_chibi', 'Variante 1: chibi con lo stesso costume alternativo', f'{rdesc}, alternative festive outfit, {STYLE_CHIBI}')
+            item(pre + '_recluta_v1_chibi', 'Variante 1: chibi con lo stesso costume alternativo', f'{rchibi}, alternative festive outfit, {STYLE_CHIBI}')
         mine = [k for k in C['cnt'] if own.get(k, c) == c and k not in (C['rec'], C['boss'])]
         new = [k for k in sorted(mine, key=lambda k: -C['cnt'][k]) if k not in seen and not has_img(k, C['spk'][k])]
         seen.update(mine); seen.update([C['rec'], C['boss']])

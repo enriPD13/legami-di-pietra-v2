@@ -10,4 +10,4 @@
 
 6. c75 mob3, lab assistant, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein
 
-7. c75 boss sprite, Victor Frankenstein, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c75 boss sprite, Victor Frankenstein, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, heroic and aggressive look, classic armor or period clothing, setting: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

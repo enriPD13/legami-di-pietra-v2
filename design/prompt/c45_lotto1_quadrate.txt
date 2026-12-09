@@ -10,4 +10,4 @@
 
 6. c45 mob3, inquisitor with lantern, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium
 
-7. c45 boss sprite, Guglielmo da Volpiano, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c45 boss sprite, Guglielmo da Volpiano, boss, adult man, European, fair skin, brown or blond hair, light eyes, heroic and aggressive look, classic armor or period clothing, setting: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
