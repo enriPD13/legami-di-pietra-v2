@@ -48,6 +48,21 @@ function rebalance(){
   st.exp=Math.max(10,Math.round(xpTo(lvAt(i))-xpTo(lvAt(i-1))));
   st.gold=Math.round(400*Math.pow(1.06,i)*(boss?2.5:1)/50)*50;
   st.obj=stObj(c,s,boss)})}
+/* ---- capitoli 4-104: nemici costruiti dal modello di potenza (PW in game.js) ----
+   Livelli normali: facili per una squadra in linea con il capitolo (si vincono anche un po' indietro).
+   Boss: un muro, tarato sulla squadra di fine capitolo: spesso si torna dopo essersi potenziati (fusioni, oggetti, ripetizioni). */
+const EPB={K:19,KB:13,HPN:1.05,HPB:1.7,ATN:.85,ATB:1.15,AF:9,AFB:11,XP1:.75};/* tarati con i bot (tools/sim): livelli normali vinti quasi sempre, boss vinti dal bot bravo con la squadra in linea, spesso persi due capitoli indietro */
+const epMoves=(c,s,boss)=>{const g=(Math.min(c,104)-4)/100;return boss?12+4*g:(7.5+2.5*g)*[.9,1,1.05,1,1.1,1.12,1.15][Math.min(s,6)]};
+function epBal(st,N){const c=st.ch,s=+st.id.split('-')[1]-1,boss=!!st.boss,x=boss?c:c-1+s/N,ref=pwTeam(x),T=epMoves(c,s,boss);
+ const w=st.waves,hpTot=T*(boss?EPB.KB:EPB.K)*ref.atk*(boss?EPB.HPB:EPB.HPN);
+ let sh=w.map(x=>x.reduce((a,f)=>a+f.hp,0));const sum=sh.reduce((a,b)=>a+b,0);sh=sh.map(v=>v/sum);
+ if(boss){const bi=w.findIndex(x=>x.some(f=>EN[f.k].boss));if(bi>=0&&sh[bi]<.6){const r=.4/(1-sh[bi]);sh=sh.map((v,k)=>k===bi?.6:v*r)}}
+ w.forEach((y,k)=>{const ws=y.reduce((a,f)=>a+f.hp,0);y.forEach(f=>{f.hp=Math.max(100,Math.round(hpTot*sh[k]*f.hp/ws/50)*50)})});
+ const dC=(1+.4*(c-4)/100)*(boss?EPB.ATB:EPB.ATN);
+ w.flat().forEach(f=>{const e=EN[f.k],hf=e.boss?.16:e.elite?.1:.06;f.atk=Math.max(10,Math.round(hf*dC*(boss?EPB.AFB:EPB.AF)*ref.hp*f.cd/10/10)*10);f.def=e.boss?Math.round(ref.atk*.5):e.elite?Math.round(ref.atk*.25):0});
+ st.T=T;st.par=Math.ceil(T*1.3);
+ /* esperienza: la prima vittoria porta il 75% della crescita prevista per quel livello; il resto arriva dalle ripetizioni e dagli altri modi di giocare */
+ const L0=pwI(PW.L,c-1+s/N),L1=pwI(PW.L,c-1+(s+1)/N);st.exp=Math.max(50,Math.round(EPB.XP1*(xpTo(L1)-xpTo(L0))/10)*10)}
 /* ---- stelle: 1 per la vittoria, 1 entro le mosse, 1 per un obiettivo del livello ---- */
 const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},
  chain:{t:v=>`Fai una catena da ${v} gemme`,ok:(b,v)=>b.chain>=v},

@@ -117,5 +117,5 @@ const setTierOf=(c,cls)=>(cls-1+c-4)%4;
 const SETS={};
 SETS_TXT.trim().split('\n').forEach(l=>{const p=l.split('|'),c=+p[0];p.slice(1).forEach((x,j)=>{const[n,wn,wk]=x.split(';'),cls=j+1,t=setTierOf(c,cls),T=SET_TIER[t],key='c'+c+'-'+cls,we=3+8*(c-4)/100;
  SETS[key]={key,c,cls,t,n,wn,wk};
- GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,atk=wp?Math.round(gAtk(we)*T.m):sl==='gloves'?Math.round(gAtk(we)*T.m*.15):0,hp=wp?0:Math.round(gHp(we)*T.m*GHPF[sl]/10)*10;
+ GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,P=pwSet(c),atk=wp?Math.round(P.a*T.m):sl==='gloves'?Math.round(P.a*T.m*.15):0,hp=wp?0:Math.round(P.h*T.m*GHPF[sl]/10)*10;
   ITEMS.push({id:20000+c*40+j*10+i,g:T.g,cls,atk,hp,price:Math.max(300,Math.round(150*Math.pow(Math.max(atk,hp/45),1.25)/100)*100)*T.p,n:(wp?wn:SET_PIECES[cls][i-1])+' '+n,k,c,set:key,rare:t?1:0})})})});

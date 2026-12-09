@@ -159,7 +159,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
    gold:Math.round(3000*Math.pow(1.08,c-3)*(1+s*.12)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
    gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
-  STAGES[ins].obj=stObj(c,s,boss);/* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
+  STAGES[ins].obj=stObj(c,s,boss);epBal(STAGES[ins],N);/* nemici, mosse ed esperienza dal modello di potenza *//* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
   const pre=[...V.pre],post=[...V.post];
   if(s===0){const P=EPOCHE[j-1];if(P&&P.after)pre.unshift(...P.after);if(E.pres)pre.push(...E.pres)}
@@ -236,10 +236,10 @@ const teamPow=()=>{const L=TEAM.length?TEAM:(S.team||[]).filter(id=>HERO[id]).ma
 function cycleK(ch){const n=CYC(),b=1+.15*(n-1),P=S.cpow||{},tp=teamPow();let r=P[ch];
  /* senza un dato per questo capitolo si usa il più vicino entro 5 capitoli, corretto con la crescita dei nemici (hp 9%, attacco 7% a capitolo);
     più lontano non si stima: restano solo l'aumento del ciclo e il tetto della difficoltà finale */
- if(!r){const ks=Object.keys(P).map(Number).filter(k=>Math.abs(k-ch)<=5).sort((x,y)=>Math.abs(x-ch)-Math.abs(y-ch));if(ks.length){const k=ks[0],d=ch-k;r=[P[k][0]*Math.pow(1.09,d),P[k][1]*Math.pow(1.07,d)]}}
+ if(!r){const ks=Object.keys(P).map(Number).filter(k=>Math.abs(k-ch)<=5).sort((x,y)=>Math.abs(x-ch)-Math.abs(y-ch));if(ks.length){const k=ks[0],d=ch-k;const A=pwTeam(ch),B=pwTeam(k);r=[P[k][0]*A.atk/B.atk,P[k][1]*A.hp/B.hp]}}
  let kh=1,ka=1;
  if(r&&tp){kh=Math.max(1,tp[0]/r[0]);ka=Math.max(1,tp[1]/r[1])}
- {const top=Math.max(ch,...Object.keys(S.pastCh||{}).map(Number).filter(c=>c<=EP_FIN)),d=Math.max(0,top-Math.max(ch,4));kh=Math.min(kh,Math.pow(1.09,d));ka=Math.min(ka,Math.pow(1.07,d))}
+ {const top=Math.max(ch,...Object.keys(S.pastCh||{}).map(Number).filter(c=>c<=EP_FIN)),d=Math.max(0,top-Math.max(ch,4));const A=pwTeam(top),B=pwTeam(Math.max(ch,4));kh=Math.min(kh,A.atk/B.atk);ka=Math.min(ka,A.hp/B.hp)}
  return{hp:kh*b,atk:ka*b}}
 /* nemici più forti nel nuovo ciclo; oro ed esperienza maggiorati */
 {const lw=loadWave;loadWave=function(){lw();if(CYC()<2||!stage||!storySt(stage))return;const k=cycleK(stage.ch);

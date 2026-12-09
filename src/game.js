@@ -94,7 +94,7 @@ const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
    Eroi: le copie Comuni restano in collezione (cards['h:id'] / cards['v:id']), le rarità superiori in S.heroes[id].rk / .rkv.
    Oggetti: x.s è la rarità dell'esemplare (0 = C … 7 = LMAX). */
 const RK=[{k:'C',n:'Comune',c:'#d6dde8'},{k:'NC',n:'Non comune',c:'#39ff6a'},{k:'R',n:'Rara',c:'#2fa8ff'},{k:'SR',n:'Super rara',c:'#ff9a1a'},{k:'UR',n:'Ultra rara',c:'#c04bff'},{k:'M',n:'Mitica',c:'#ff2a4a'},{k:'L',n:'Leggendaria',c:'#ffd21a'},{k:'LMAX',n:'Leggendaria MAX',c:'#ffffff'}],RKMAX=7;
-const RKM=[1,1.08,1.17,1.27,1.38,1.5,1.65,1.82],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,100,300,1000,3000,10000,30000,100000];
+const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],FUSG=[0,100,300,1000,3000,10000,30000,100000];
 const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
@@ -105,6 +105,25 @@ const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
 const rkLabel=r=>`<span class="rkb rkb${r}" style="--nc:${RK[r].c}">${RK[r].k}</span>`,rkStars=r=>'★'.repeat(r+1);
 const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
+/* ===== MODELLO DI POTENZA (dic 2026) =====
+   Per ogni punto della storia (capitolo c, anche frazionario: 4.5 = metà del capitolo 4) dice come dovrebbe essere la squadra
+   di un giocatore che gioca ogni giorno (storia completa in circa 3 mesi): livello degli eroi, rarità media dei titolari,
+   rango medio degli oggetti. I nemici dei capitoli 4-104 e le statistiche dei set dei capitoli si calcolano da qui. */
+const pwI=(A,x)=>{if(x<=A[0][0])return A[0][1];for(let i=1;i<A.length;i++)if(x<=A[i][0]){const[a,u]=A[i-1],[b,v]=A[i];return u+(v-u)*(x-a)/(b-a)}return A[A.length-1][1]};
+const PW={L:[[3,12],[4,14],[8,26],[15,38],[30,48],[50,54],[75,59],[104,68]],/* livello medio degli eroi (tetti di rarità 30/35/40/45/50/55/60/70) */
+ R:[[3,0],[8,1],[11,2],[15,3],[30,4],[50,5],[75,6],[100,7],[104,7]],/* rarità media dei titolari: SR verso il cap. 15, LMAX a fine storia */
+ IR:[[4,0],[20,1],[45,2],[75,3],[104,4]],/* rango medio degli oggetti indossati */
+ SH:[[4,.15],[15,.5],[104,.5]],/* quota dell'attacco che viene dagli oggetti: metà e metà dal capitolo 15 */
+ BA:72,BH:840,TIER:1.3};
+const pwLvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
+const pwRk=x=>{const r=pwI(PW.R,x),i=Math.floor(r);return RKM[i]+(RKM[Math.min(7,i+1)]-RKM[i])*(r-i)};
+const pwIs=x=>{const r=pwI(PW.IR,x),i=Math.floor(r);return ISTAR[i]+(ISTAR[Math.min(7,i+1)]-ISTAR[i])*(r-i)};
+/* un eroe tipico: parte eroe e parte oggetti (per eroe) */
+function pwHero(x){const m=pwLvM(pwI(PW.L,x))*pwRk(x),ha=PW.BA*m,hh=PW.BH*m,sh=pwI(PW.SH,x);return{ha,hh,ia:ha*sh/(1-sh),ih:hh}}
+/* squadra di riferimento (attacco medio e vita totale di 4 eroi) */
+function pwTeam(x){const h=pwHero(x);return{atk:h.ha+h.ia,hp:4*(h.hh+h.ih)}}
+/* statistiche base del set del capitolo c (pensate per essere usate nel capitolo successivo, al rango medio) */
+function pwSet(c){const x=c+1,h=pwHero(x),k=PW.TIER*pwIs(x);return{a:h.ia/1.15/k,h:h.ih/5.7/k}}
 const TEAM_POS=['1° · in alto a sinistra','2° · in alto a destra','3° · in basso a sinistra','4° · in basso a destra'];
 /* evoluzione: ogni grado usa la fascia di curve originale successiva (card_atk/card_hp) */
 const KEYS={1:1,2:51,3:101,4:201,5:301,6:401},EVO_COST={1:3000,2:8000,3:20000,4:60000,5:150000},RNAME={1:'Bronzo',2:'Argento',3:'Oro',4:'Platino',5:'Mitico',6:'Divino'},RMAX=6;
