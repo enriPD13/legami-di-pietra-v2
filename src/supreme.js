@@ -17,6 +17,10 @@ const SUP={
  rancore:{n:'Notte Eterna',k:'low',v:.3,c:['#3a2a00','#ffd34a'],p:'neon',d:'Si carica quando la squadra scende sotto il 30% di vita. Per 2 turni non si può cadere, rigenera il 5% a turno, colpo (ATK ×5).'},
  vipra:{n:'Virus',k:'clean',need:4,c:['#ff2ad5','#2ad5ff'],p:'neon',d:'Riempi rimuovendo 4 sigilli, muri o bombe. Libera la board e avvelena tutti per 4 turni.'},
  grifo:{n:'Furia degli Artigli',k:'el',el:'fire',need:14,c:['#9a3aff','#ff8a2a'],p:'fire',d:'Riempi con 14 gemme rosse. Raffica di 6 tagli su nemici a caso (ATK ×2,2): ogni taglio ha il 50% di probabilità di far sanguinare per 3 turni.'},
+ cromagn:{n:'Caccia del Branco',k:'long',need:3,c:['#3fbf5c','#e8d6a8'],p:'leaf',d:'Riempi con 3 catene da 6 gemme o più. Sei dardi su nemici a caso (ATK ×2,4 ciascuno).'},
+ iska:{n:'Nube di Brace',k:'skill',need:3,c:['#ffcf3a','#ff6a1a'],p:'fire',d:'Riempi usando 3 abilità. Colpisce tutti (ATK ×3) e i nemici aspettano 1 turno in più.'},
+ catalhoyuk:{n:'Festa del Raccolto',k:'hit',need:4,c:['#2a8aff','#ffe2a0'],p:'water',d:'Riempi subendo 4 attacchi. Cura il 20%, poi il 5% a turno per 3 turni.'},
+ selvaggia:{n:'Pugno della Foresta',k:'low',v:.4,c:['#ff3a2a','#ffb04a'],p:'fire',d:'Si carica quando la squadra scende sotto il 40% di vita. Colpo al bersaglio (ATK ×9) e la squadra fa +30% danni per 2 turni.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
 const supOk=h=>!!SUP[h.id]&&(hr(h)>=3||hev(h)>=3);
 let SUPS={};
@@ -63,13 +67,17 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'rancore':SUPS.und=3;SUPS.hot=3;SUPS.hotv=.05;if(f)hitFoe(f,dmgVs(f,a*5,u.el),u.el,1);float(150,340,'Non può cadere','#7dff4a',1);break;
   case'vipra':supClean();all.forEach(q=>supDot(q,Math.round(a*1.6),4,'water','Virus'));float(240,470,'Board ripulita','#ff6ad5',1);break;
   case'grifo':for(let k=0;k<6;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-40,x1:q.x,y1:q.y-q.h*.5,col:'#c07aff',l:1});hitFoe(q,dmgVs(q,a*2.2,u.el),u.el,1);if(Math.random()<.5){supDot(q,Math.round(a*.6),3,'earth','Sanguina');float(q.x,q.y-q.h-30,'Sanguina','#ff6a8a',1)}shake=8;await sleep(110)}break;
+  case'cromagn':for(let k=0;k<6;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-40,x1:q.x,y1:q.y-q.h*.5,col:'#c6ff7a',l:1});hitFoe(q,dmgVs(q,a*2.4,u.el),u.el,1);shake=8;await sleep(110)}break;
+  case'iska':hitAll(3);all.forEach(q=>{q.turns+=1;float(q.x,q.y-q.h-20,'+1','#ffe27a',1)});break;
+  case'catalhoyuk':{const v=Math.round(team.max*.2);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1);SUPS.hot=3;SUPS.hotv=.05;break}
+  case'selvaggia':if(f)hitFoe(f,dmgVs(f,a*9,u.el),u.el,1);SUPS.atk=3;float(150,340,'+30% danni','#ffb04a',1);break;
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa: parte la Suprema di chi è carico, una alla volta */
 async function supAfterMove(){if(!TEAM.length)return;for(const u of TEAM){if(!u.supOn||u.sp<1||!alive().length||SUPS.wave===wave)continue;SUPS.wave=wave;u.sp=0;u.spc=0;u.spCol=new Set();u.spM*=2;await supCut(u);await supDo(u)}}
 /* ---- la scena a tutto schermo ---- */
 const SUP_ART=new Set(['aurea','brace','bramante','cesare','cleopatra','elena','ix9','kaori','nerea','rancore','silvana','tomoe','vipra']);
-const supArt=h=>SUP_ART.has(h.id)?'img/sup_'+h.id+'.jpg':heroArt(h);
+const supArt=h=>SUP_ART.has(h.id)||(h.rc&&RC_ART[h.id]&&RC_ART[h.id].sup)?'img/sup_'+h.id+'.jpg':heroArt(h);
 function supCut(u){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=SUP[u.id],h=u.h;S.supSeen=S.supSeen||{};const full=!S.supSeen[h.id];S.supSeen[h.id]=1;save();
  const el=document.createElement('div');el.className='supov p-'+s.p+(full?' full':' quick');el.style.setProperty('--c1',s.c[0]);el.style.setProperty('--c2',s.c[1]);
  const parts=Array.from({length:full?34:18},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--d:${(.6+Math.random()*1.4).toFixed(2)}s;--dl:${(Math.random()*.8).toFixed(2)}s;--s:${(.5+Math.random()*1.3).toFixed(2)}"></i>`).join('');

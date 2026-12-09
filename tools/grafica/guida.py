@@ -215,7 +215,7 @@ async def main():
         for q in sorted(C['sets'], key=lambda q: q['cls']):
             cn, ci, ce = CLS[q['cls']]
             item(f'{pre}_set_{cn.lower()}', f'Set {q["n"]} · {cn} {ci} · {q["t"]} · arma: {q["wn"]}',
-                 f'{setting.split(",")[0]} {CLS_EN[q["cls"]]} equipment set, themed on: {setting}: {WK_EN[q["wk"]]}, {", ".join(PIECES_EN[q["cls"]])}, all dyed {ce}, {TIER_EN[q["ti"]]}, game item sheet, 8 separate items on plain white background, no text')
+                 f'{setting.split(",")[0]} {CLS_EN[q["cls"]]} equipment set, made with the materials and craft typical of {setting}, empty objects without any person: {WK_EN[q["wk"]]}, {", ".join(PIECES_EN[q["cls"]])}, all dyed {ce}, {TIER_EN[q["ti"]]}, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text')
         w('\n*Totale capitolo: %d immagini da generare.*' % len(items)); tot += len(items)
     w('\n---\n\n## Finali (dopo il capitolo 104)\n')
     for k, t in fin:

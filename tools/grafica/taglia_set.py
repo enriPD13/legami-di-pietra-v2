@@ -37,7 +37,7 @@ def trova(path, dst):
     im, bx = boxes(path)
     big = im.resize((im.width * 2, im.height * 2))
     d = ImageDraw.Draw(big)
-    for i, (x0, y0, x1, y1) in enumerate(bx):
+    for i, (x0, y0, x1, y1, _) in enumerate(bx):
         d.rectangle([x0 * 2, y0 * 2, x1 * 2, y1 * 2], outline=(255, 0, 0), width=2)
         d.rectangle([x0 * 2, y0 * 2, x0 * 2 + 26, y0 * 2 + 20], fill=(255, 0, 0))
         d.text((x0 * 2 + 4, y0 * 2 + 3), str(i), fill=(255, 255, 255))
@@ -70,6 +70,10 @@ def piece(im, bx, ids, rect=None):
     alpha = ndimage.binary_erosion(~tr, iterations=1)
     if keep is not None:
         alpha &= keep[y0:y1, x0:x1]
+    al, an = ndimage.label(alpha)
+    if an > 1:
+        sz = ndimage.sum(alpha, al, range(1, an + 1))
+        alpha &= np.isin(al, [i + 1 for i, v in enumerate(sz) if v >= sz.max() * .03])
     alpha = alpha * 255
     alpha = Image.fromarray(alpha.astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     c = c.convert('RGBA'); c.putalpha(alpha)

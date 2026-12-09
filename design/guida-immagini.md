@@ -135,19 +135,19 @@
 ### Set di armature
 - [ ] **c04_set_guerriero** · Set del Cacciatore di mammut · Guerriero rosso · Comune · arma: Lancia di selce
   ```
-  Upper Paleolithic warrior equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Upper Paleolithic warrior equipment set, made with the materials and craft typical of Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c04_set_mago** · Set della Sciamana delle grotte · Mago blu · Raro · arma: Bastone d'osso
   ```
-  Upper Paleolithic mage equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Upper Paleolithic mage equipment set, made with the materials and craft typical of Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c04_set_arciere** · Set del Cacciatore di renne · Arciere verde · Epico · arma: Propulsore e dardi
   ```
-  Upper Paleolithic archer equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Upper Paleolithic archer equipment set, made with the materials and craft typical of Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c04_set_ladro** · Set del Lupo grigio · Ladro giallo · Leggendario · arma: Lama d'ossidiana
   ```
-  Upper Paleolithic rogue equipment set, themed on: Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Upper Paleolithic rogue equipment set, made with the materials and craft typical of Upper Paleolithic, glacial valley with pine forests, caves with ochre paintings, mammoth hunters, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -240,19 +240,19 @@
 ### Set di armature
 - [ ] **c05_set_guerriero** · Set del Domatore di triceratopi · Guerriero rosso · Raro · arma: Clava a zanna
   ```
-  stonepunk prehistory warrior equipment set, themed on: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  stonepunk prehistory warrior equipment set, made with the materials and craft typical of stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c05_set_mago** · Set della Veggente del vulcano · Mago blu · Epico · arma: Sfera d'ambra
   ```
-  stonepunk prehistory mage equipment set, themed on: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  stonepunk prehistory mage equipment set, made with the materials and craft typical of stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c05_set_arciere** · Set del Cavaliere di pterodattilo · Arciere verde · Leggendario · arma: Arco a tendine
   ```
-  stonepunk prehistory archer equipment set, themed on: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  stonepunk prehistory archer equipment set, made with the materials and craft typical of stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c05_set_ladro** · Set del Raptor · Ladro giallo · Comune · arma: Artigli di raptor
   ```
-  stonepunk prehistory rogue equipment set, themed on: stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  stonepunk prehistory rogue equipment set, made with the materials and craft typical of stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -344,19 +344,19 @@
 ### Set di armature
 - [ ] **c06_set_guerriero** · Set del Guardiano del villaggio · Guerriero rosso · Epico · arma: Ascia levigata
   ```
-  Neolithic revolution warrior equipment set, themed on: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Neolithic revolution warrior equipment set, made with the materials and craft typical of Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c06_set_mago** · Set della Madre del grano · Mago blu · Leggendario · arma: Bastone di spighe
   ```
-  Neolithic revolution mage equipment set, themed on: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Neolithic revolution mage equipment set, made with the materials and craft typical of Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c06_set_arciere** · Set del Pastore errante · Arciere verde · Comune · arma: Fionda di lana
   ```
-  Neolithic revolution archer equipment set, themed on: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Neolithic revolution archer equipment set, made with the materials and craft typical of Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c06_set_ladro** · Set del Ladro di sementi · Ladro giallo · Raro · arma: Falcetto di selce
   ```
-  Neolithic revolution rogue equipment set, themed on: Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Neolithic revolution rogue equipment set, made with the materials and craft typical of Neolithic revolution, Çatalhöyük mud-brick rooftops, wheat fields, first villages, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -449,19 +449,19 @@
 ### Set di armature
 - [ ] **c07_set_guerriero** · Set della Custode del santuario · Guerriero rosso · Leggendario · arma: Labrys d'oro
   ```
-  mythic golden age of the Mother Goddess warrior equipment set, themed on: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  mythic golden age of the Mother Goddess warrior equipment set, made with the materials and craft typical of mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c07_set_mago** · Set della Dea Madre · Mago blu · Comune · arma: Sfera di luna
   ```
-  mythic golden age of the Mother Goddess mage equipment set, themed on: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  mythic golden age of the Mother Goddess mage equipment set, made with the materials and craft typical of mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c07_set_arciere** · Set della Cacciatrice dell'età dell'oro · Arciere verde · Raro · arma: Arco di corno
   ```
-  mythic golden age of the Mother Goddess archer equipment set, themed on: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  mythic golden age of the Mother Goddess archer equipment set, made with the materials and craft typical of mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c07_set_ladro** · Set dell'Ombra del bosco sacro · Ladro giallo · Epico · arma: Pugnale lunare
   ```
-  mythic golden age of the Mother Goddess rogue equipment set, themed on: mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  mythic golden age of the Mother Goddess rogue equipment set, made with the materials and craft typical of mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -554,19 +554,19 @@
 ### Set di armature
 - [ ] **c08_set_guerriero** · Set del Soldato di Lagash · Guerriero rosso · Comune · arma: Lancia di bronzo
   ```
-  Bronze Age Sumer warrior equipment set, themed on: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Bronze Age Sumer warrior equipment set, made with the materials and craft typical of Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c08_set_mago** · Set della Sacerdotessa di Ur · Mago blu · Raro · arma: Tavoletta della luna
   ```
-  Bronze Age Sumer mage equipment set, themed on: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Bronze Age Sumer mage equipment set, made with the materials and craft typical of Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c08_set_arciere** · Set dell'Arciere sumero · Arciere verde · Epico · arma: Arco composito
   ```
-  Bronze Age Sumer archer equipment set, themed on: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Bronze Age Sumer archer equipment set, made with the materials and craft typical of Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c08_set_ladro** · Set dello Scriba furtivo · Ladro giallo · Leggendario · arma: Stilo affilato
   ```
-  Bronze Age Sumer rogue equipment set, themed on: Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Bronze Age Sumer rogue equipment set, made with the materials and craft typical of Bronze Age Sumer, ziggurats, reed marshes, clay tablets and cuneiform, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -659,19 +659,19 @@
 ### Set di armature
 - [ ] **c09_set_guerriero** · Set di Uruk · Guerriero rosso · Raro · arma: Ascia a mezzaluna
   ```
-  sandalpunk Mesopotamia warrior equipment set, themed on: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  sandalpunk Mesopotamia warrior equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c09_set_mago** · Set dell'Oracolo di Babilonia · Mago blu · Epico · arma: Tavole del destino
   ```
-  sandalpunk Mesopotamia mage equipment set, themed on: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  sandalpunk Mesopotamia mage equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c09_set_arciere** · Set del Carro alato · Arciere verde · Leggendario · arma: Balestra a ingranaggi
   ```
-  sandalpunk Mesopotamia archer equipment set, themed on: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  sandalpunk Mesopotamia archer equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c09_set_ladro** · Set del Cedro di Humbaba · Ladro giallo · Comune · arma: Lame di cedro
   ```
-  sandalpunk Mesopotamia rogue equipment set, themed on: sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  sandalpunk Mesopotamia rogue equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -763,19 +763,19 @@
 ### Set di armature
 - [ ] **c10_set_guerriero** · Set di Micene · Guerriero rosso · Epico · arma: Spada a lingua di bue
   ```
-  Minoan and Mycenaean Bronze Age warrior equipment set, themed on: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Minoan and Mycenaean Bronze Age warrior equipment set, made with the materials and craft typical of Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c10_set_mago** · Set della Sacerdotessa dei serpenti · Mago blu · Leggendario · arma: Bastone a doppia ascia
   ```
-  Minoan and Mycenaean Bronze Age mage equipment set, themed on: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Minoan and Mycenaean Bronze Age mage equipment set, made with the materials and craft typical of Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c10_set_arciere** · Set del Saltatore di tori · Arciere verde · Comune · arma: Arco di Creta
   ```
-  Minoan and Mycenaean Bronze Age archer equipment set, themed on: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Minoan and Mycenaean Bronze Age archer equipment set, made with the materials and craft typical of Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c10_set_ladro** · Set del Labirinto · Ladro giallo · Raro · arma: Pugnale d'oro
   ```
-  Minoan and Mycenaean Bronze Age rogue equipment set, themed on: Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Minoan and Mycenaean Bronze Age rogue equipment set, made with the materials and craft typical of Minoan and Mycenaean Bronze Age, Knossos palace, bull leaping, labyrinth, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -868,19 +868,19 @@
 ### Set di armature
 - [ ] **c11_set_guerriero** · Set di Troia · Guerriero rosso · Leggendario · arma: Lancia troiana
   ```
-  Greek myth warrior equipment set, themed on: Greek myth, the walls of Troy, wooden horse, Aegean sea: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Greek myth warrior equipment set, made with the materials and craft typical of Greek myth, the walls of Troy, wooden horse, Aegean sea, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c11_set_mago** · Set della Sibilla · Mago blu · Comune · arma: Sfera della profezia
   ```
-  Greek myth mage equipment set, themed on: Greek myth, the walls of Troy, wooden horse, Aegean sea: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Greek myth mage equipment set, made with the materials and craft typical of Greek myth, the walls of Troy, wooden horse, Aegean sea, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c11_set_arciere** · Set della Cacciatrice di Artemide · Arciere verde · Raro · arma: Arco d'argento
   ```
-  Greek myth archer equipment set, themed on: Greek myth, the walls of Troy, wooden horse, Aegean sea: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Greek myth archer equipment set, made with the materials and craft typical of Greek myth, the walls of Troy, wooden horse, Aegean sea, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c11_set_ladro** · Set del Cavallo di legno · Ladro giallo · Epico · arma: Pugnale acheo
   ```
-  Greek myth rogue equipment set, themed on: Greek myth, the walls of Troy, wooden horse, Aegean sea: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Greek myth rogue equipment set, made with the materials and craft typical of Greek myth, the walls of Troy, wooden horse, Aegean sea, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -973,19 +973,19 @@
 ### Set di armature
 - [ ] **c12_set_guerriero** · Set di Tiro · Guerriero rosso · Comune · arma: Spada di ferro
   ```
-  Iron Age Phoenicia warrior equipment set, themed on: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Iron Age Phoenicia warrior equipment set, made with the materials and craft typical of Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c12_set_mago** · Set della Porpora · Mago blu · Raro · arma: Sfera di vetro fenicio
   ```
-  Iron Age Phoenicia mage equipment set, themed on: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Iron Age Phoenicia mage equipment set, made with the materials and craft typical of Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c12_set_arciere** · Set del Navigatore fenicio · Arciere verde · Epico · arma: Arco di cedro
   ```
-  Iron Age Phoenicia archer equipment set, themed on: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Iron Age Phoenicia archer equipment set, made with the materials and craft typical of Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c12_set_ladro** · Set del Mercante di Sidone · Ladro giallo · Leggendario · arma: Coltello ricurvo
   ```
-  Iron Age Phoenicia rogue equipment set, themed on: Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Iron Age Phoenicia rogue equipment set, made with the materials and craft typical of Iron Age Phoenicia, Tyre harbor, purple dye vats, cedar ships, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1078,19 +1078,19 @@
 ### Set di armature
 - [ ] **c13_set_guerriero** · Set dell'Ammiraglio di Cartagine · Guerriero rosso · Raro · arma: Ancora da guerra
   ```
-  Phoenician thalassocracy warrior equipment set, themed on: Phoenician thalassocracy, Carthage war harbor, sea gods, storms: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Phoenician thalassocracy warrior equipment set, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c13_set_mago** · Set di Tanit · Mago blu · Epico · arma: Scettro delle maree
   ```
-  Phoenician thalassocracy mage equipment set, themed on: Phoenician thalassocracy, Carthage war harbor, sea gods, storms: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Phoenician thalassocracy mage equipment set, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c13_set_arciere** · Set della Vedetta del faro · Arciere verde · Leggendario · arma: Arpione
   ```
-  Phoenician thalassocracy archer equipment set, themed on: Phoenician thalassocracy, Carthage war harbor, sea gods, storms: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Phoenician thalassocracy archer equipment set, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c13_set_ladro** · Set del Corsaro del Mare di Mezzo · Ladro giallo · Comune · arma: Stelle di conchiglia
   ```
-  Phoenician thalassocracy rogue equipment set, themed on: Phoenician thalassocracy, Carthage war harbor, sea gods, storms: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Phoenician thalassocracy rogue equipment set, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1189,19 +1189,19 @@
 ### Set di armature
 - [ ] **c14_set_guerriero** · Set del Kshatriya · Guerriero rosso · Epico · arma: Spada khanda
   ```
-  Axial Age India warrior equipment set, themed on: Axial Age India, forest hermitages, Mauryan war elephants, Ganges: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Axial Age India warrior equipment set, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c14_set_mago** · Set del Saggio della foresta · Mago blu · Leggendario · arma: Rotolo delle Upanishad
   ```
-  Axial Age India mage equipment set, themed on: Axial Age India, forest hermitages, Mauryan war elephants, Ganges: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Axial Age India mage equipment set, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c14_set_arciere** · Set dell'Arciere del Gange · Arciere verde · Comune · arma: Arco di bambù
   ```
-  Axial Age India archer equipment set, themed on: Axial Age India, forest hermitages, Mauryan war elephants, Ganges: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Axial Age India archer equipment set, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c14_set_ladro** · Set del Monaco errante · Ladro giallo · Raro · arma: Lama nel bastone
   ```
-  Axial Age India rogue equipment set, themed on: Axial Age India, forest hermitages, Mauryan war elephants, Ganges: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Axial Age India rogue equipment set, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 22 immagini da generare.*
@@ -1294,19 +1294,19 @@
 ### Set di armature
 - [ ] **c15_set_guerriero** · Set del Generale celeste · Guerriero rosso · Leggendario · arma: Alabarda a mezzaluna
   ```
-  mythological wuxia China warrior equipment set, themed on: mythological wuxia China, heavenly palace, peach gardens, clouds: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  mythological wuxia China warrior equipment set, made with the materials and craft typical of mythological wuxia China, heavenly palace, peach gardens, clouds, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c15_set_mago** · Set dell'Immortale della nuvola · Mago blu · Comune · arma: Ventaglio di piume
   ```
-  mythological wuxia China mage equipment set, themed on: mythological wuxia China, heavenly palace, peach gardens, clouds: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  mythological wuxia China mage equipment set, made with the materials and craft typical of mythological wuxia China, heavenly palace, peach gardens, clouds, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c15_set_arciere** · Set dei Dieci Soli · Arciere verde · Raro · arma: Arco dei dieci soli
   ```
-  mythological wuxia China archer equipment set, themed on: mythological wuxia China, heavenly palace, peach gardens, clouds: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  mythological wuxia China archer equipment set, made with the materials and craft typical of mythological wuxia China, heavenly palace, peach gardens, clouds, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c15_set_ladro** · Set della Scimmia di pietra · Ladro giallo · Epico · arma: Aghi di giada
   ```
-  mythological wuxia China rogue equipment set, themed on: mythological wuxia China, heavenly palace, peach gardens, clouds: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  mythological wuxia China rogue equipment set, made with the materials and craft typical of mythological wuxia China, heavenly palace, peach gardens, clouds, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1398,19 +1398,19 @@
 ### Set di armature
 - [ ] **c16_set_guerriero** · Set dell'Oplita ateniese · Guerriero rosso · Comune · arma: Dory
   ```
-  Athens of Pericles warrior equipment set, themed on: Athens of Pericles, Acropolis under construction, agora, triremes: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Athens of Pericles warrior equipment set, made with the materials and craft typical of Athens of Pericles, Acropolis under construction, agora, triremes, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c16_set_mago** · Set della Filosofa dell'Agorà · Mago blu · Raro · arma: Pergamena di Atene
   ```
-  Athens of Pericles mage equipment set, themed on: Athens of Pericles, Acropolis under construction, agora, triremes: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Athens of Pericles mage equipment set, made with the materials and craft typical of Athens of Pericles, Acropolis under construction, agora, triremes, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c16_set_arciere** · Set dello Scita di guardia · Arciere verde · Epico · arma: Arco scitico
   ```
-  Athens of Pericles archer equipment set, themed on: Athens of Pericles, Acropolis under construction, agora, triremes: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Athens of Pericles archer equipment set, made with the materials and craft typical of Athens of Pericles, Acropolis under construction, agora, triremes, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c16_set_ladro** · Set dell'Ostracismo · Ladro giallo · Leggendario · arma: Coccio affilato
   ```
-  Athens of Pericles rogue equipment set, themed on: Athens of Pericles, Acropolis under construction, agora, triremes: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Athens of Pericles rogue equipment set, made with the materials and craft typical of Athens of Pericles, Acropolis under construction, agora, triremes, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1503,19 +1503,19 @@
 ### Set di armature
 - [ ] **c17_set_guerriero** · Set delle Dodici Fatiche · Guerriero rosso · Raro · arma: Clava d'olivo
   ```
-  Olympus and Greek tragedy warrior equipment set, themed on: Olympus and Greek tragedy, theatre masks, Nemean lands: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Olympus and Greek tragedy warrior equipment set, made with the materials and craft typical of Olympus and Greek tragedy, theatre masks, Nemean lands, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c17_set_mago** · Set del Coro tragico · Mago blu · Epico · arma: Lira dell'oracolo
   ```
-  Olympus and Greek tragedy mage equipment set, themed on: Olympus and Greek tragedy, theatre masks, Nemean lands: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Olympus and Greek tragedy mage equipment set, made with the materials and craft typical of Olympus and Greek tragedy, theatre masks, Nemean lands, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c17_set_arciere** · Set del Centauro · Arciere verde · Leggendario · arma: Arco del centauro
   ```
-  Olympus and Greek tragedy archer equipment set, themed on: Olympus and Greek tragedy, theatre masks, Nemean lands: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Olympus and Greek tragedy archer equipment set, made with the materials and craft typical of Olympus and Greek tragedy, theatre masks, Nemean lands, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c17_set_ladro** · Set del Messaggero alato · Ladro giallo · Comune · arma: Caduceo affilato
   ```
-  Olympus and Greek tragedy rogue equipment set, themed on: Olympus and Greek tragedy, theatre masks, Nemean lands: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Olympus and Greek tragedy rogue equipment set, made with the materials and craft typical of Olympus and Greek tragedy, theatre masks, Nemean lands, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1608,19 +1608,19 @@
 ### Set di armature
 - [ ] **c18_set_guerriero** · Set della Falange macedone · Guerriero rosso · Epico · arma: Sarissa
   ```
-  Alexander the Great and Hellenism warrior equipment set, themed on: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Alexander the Great and Hellenism warrior equipment set, made with the materials and craft typical of Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c18_set_mago** · Set della Biblioteca di Alessandria · Mago blu · Leggendario · arma: Codice di papiro
   ```
-  Alexander the Great and Hellenism mage equipment set, themed on: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Alexander the Great and Hellenism mage equipment set, made with the materials and craft typical of Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c18_set_arciere** · Set dell'Arciere cretese · Arciere verde · Comune · arma: Arco di corno di capra
   ```
-  Alexander the Great and Hellenism archer equipment set, themed on: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Alexander the Great and Hellenism archer equipment set, made with the materials and craft typical of Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c18_set_ladro** · Set del Nodo di Gordio · Ladro giallo · Raro · arma: Lama di Gordio
   ```
-  Alexander the Great and Hellenism rogue equipment set, themed on: Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Alexander the Great and Hellenism rogue equipment set, made with the materials and craft typical of Alexander the Great and Hellenism, Macedonian phalanx, Persian palaces, Alexandria, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1713,19 +1713,19 @@
 ### Set di armature
 - [ ] **c19_set_guerriero** · Set della Regina delle Amazzoni · Guerriero rosso · Leggendario · arma: Ascia bipenne
   ```
-  Alexander Romance warrior equipment set, themed on: Alexander Romance, griffins, water of life, fantastic East: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Alexander Romance warrior equipment set, made with the materials and craft typical of Alexander Romance, griffins, water of life, fantastic East, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c19_set_mago** · Set del Grifone volante · Mago blu · Comune · arma: Sfera del cielo
   ```
-  Alexander Romance mage equipment set, themed on: Alexander Romance, griffins, water of life, fantastic East: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Alexander Romance mage equipment set, made with the materials and craft typical of Alexander Romance, griffins, water of life, fantastic East, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c19_set_arciere** · Set dell'Amazzone · Arciere verde · Raro · arma: Arco lunato
   ```
-  Alexander Romance archer equipment set, themed on: Alexander Romance, griffins, water of life, fantastic East: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Alexander Romance archer equipment set, made with the materials and craft typical of Alexander Romance, griffins, water of life, fantastic East, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c19_set_ladro** · Set dell'Acqua di vita · Ladro giallo · Epico · arma: Pugnale di cristallo
   ```
-  Alexander Romance rogue equipment set, themed on: Alexander Romance, griffins, water of life, fantastic East: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Alexander Romance rogue equipment set, made with the materials and craft typical of Alexander Romance, griffins, water of life, fantastic East, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1818,19 +1818,19 @@
 ### Set di armature
 - [ ] **c20_set_guerriero** · Set del Legionario · Guerriero rosso · Comune · arma: Gladio
   ```
-  Roman Republic warrior equipment set, themed on: Roman Republic, Senate, legions, Forum: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Roman Republic warrior equipment set, made with the materials and craft typical of Roman Republic, Senate, legions, Forum, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c20_set_mago** · Set dell'Aruspice · Mago blu · Raro · arma: Lituo
   ```
-  Roman Republic mage equipment set, themed on: Roman Republic, Senate, legions, Forum: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Roman Republic mage equipment set, made with the materials and craft typical of Roman Republic, Senate, legions, Forum, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c20_set_arciere** · Set del Velite · Arciere verde · Epico · arma: Fionda balearica
   ```
-  Roman Republic archer equipment set, themed on: Roman Republic, Senate, legions, Forum: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Roman Republic archer equipment set, made with the materials and craft typical of Roman Republic, Senate, legions, Forum, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c20_set_ladro** · Set della Congiura · Ladro giallo · Leggendario · arma: Pugio
   ```
-  Roman Republic rogue equipment set, themed on: Roman Republic, Senate, legions, Forum: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Roman Republic rogue equipment set, made with the materials and craft typical of Roman Republic, Senate, legions, Forum, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -1923,19 +1923,19 @@
 ### Set di armature
 - [ ] **c21_set_guerriero** · Set di Cartagine · Guerriero rosso · Raro · arma: Falcata
   ```
-  sword-and-sandal Republic warrior equipment set, themed on: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  sword-and-sandal Republic warrior equipment set, made with the materials and craft typical of sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c21_set_mago** · Set della Regina di Numidia · Mago blu · Epico · arma: Sfera numidica
   ```
-  sword-and-sandal Republic mage equipment set, themed on: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  sword-and-sandal Republic mage equipment set, made with the materials and craft typical of sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c21_set_arciere** · Set del Cavaliere numida · Arciere verde · Leggendario · arma: Giavellotti numidi
   ```
-  sword-and-sandal Republic archer equipment set, themed on: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  sword-and-sandal Republic archer equipment set, made with the materials and craft typical of sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c21_set_ladro** · Set del Veleno di Cirta · Ladro giallo · Comune · arma: Stiletto di Cirta
   ```
-  sword-and-sandal Republic rogue equipment set, themed on: sword-and-sandal Republic, Carthage and Numidia, war elephants, desert: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  sword-and-sandal Republic rogue equipment set, made with the materials and craft typical of sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2028,19 +2028,19 @@
 ### Set di armature
 - [ ] **c22_set_guerriero** · Set dell'Esercito di terracotta · Guerriero rosso · Epico · arma: Spada di bronzo Qin
   ```
-  Qin dynasty China warrior equipment set, themed on: Qin dynasty China, terracotta army, Great Wall, alchemists: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Qin dynasty China warrior equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c22_set_mago** · Set dell'Alchimista dell'immortalità · Mago blu · Leggendario · arma: Elisir di cinabro
   ```
-  Qin dynasty China mage equipment set, themed on: Qin dynasty China, terracotta army, Great Wall, alchemists: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Qin dynasty China mage equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c22_set_arciere** · Set della Balestra imperiale · Arciere verde · Comune · arma: Balestra a grilletto
   ```
-  Qin dynasty China archer equipment set, themed on: Qin dynasty China, terracotta army, Great Wall, alchemists: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Qin dynasty China archer equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c22_set_ladro** · Set della Vedova del cinabro · Ladro giallo · Raro · arma: Lame di cinabro
   ```
-  Qin dynasty China rogue equipment set, themed on: Qin dynasty China, terracotta army, Great Wall, alchemists: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Qin dynasty China rogue equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2133,19 +2133,19 @@
 ### Set di armature
 - [ ] **c23_set_guerriero** · Set del Drago di giada · Guerriero rosso · Leggendario · arma: Guandao di giada
   ```
-  imperial xianxia warrior equipment set, themed on: imperial xianxia, jade mountains, flying swords, lotus lakes: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  imperial xianxia warrior equipment set, made with the materials and craft typical of imperial xianxia, jade mountains, flying swords, lotus lakes, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c23_set_mago** · Set del Coltivatore celeste · Mago blu · Comune · arma: Bastone delle nuvole
   ```
-  imperial xianxia mage equipment set, themed on: imperial xianxia, jade mountains, flying swords, lotus lakes: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  imperial xianxia mage equipment set, made with the materials and craft typical of imperial xianxia, jade mountains, flying swords, lotus lakes, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c23_set_arciere** · Set della Fenice · Arciere verde · Raro · arma: Arco di fiamma
   ```
-  imperial xianxia archer equipment set, themed on: imperial xianxia, jade mountains, flying swords, lotus lakes: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  imperial xianxia archer equipment set, made with the materials and craft typical of imperial xianxia, jade mountains, flying swords, lotus lakes, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c23_set_ladro** · Set del Loto nero · Ladro giallo · Epico · arma: Aghi di loto
   ```
-  imperial xianxia rogue equipment set, themed on: imperial xianxia, jade mountains, flying swords, lotus lakes: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  imperial xianxia rogue equipment set, made with the materials and craft typical of imperial xianxia, jade mountains, flying swords, lotus lakes, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2237,19 +2237,19 @@
 ### Set di armature
 - [ ] **c24_set_guerriero** · Set del Pretoriano · Guerriero rosso · Comune · arma: Spatha
   ```
-  Pax Romana warrior equipment set, themed on: Pax Romana, imperial Rome, Praetorians, marble palaces: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Pax Romana warrior equipment set, made with the materials and craft typical of Pax Romana, imperial Rome, Praetorians, marble palaces, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c24_set_mago** · Set del Pontefice massimo · Mago blu · Raro · arma: Scettro d'avorio
   ```
-  Pax Romana mage equipment set, themed on: Pax Romana, imperial Rome, Praetorians, marble palaces: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Pax Romana mage equipment set, made with the materials and craft typical of Pax Romana, imperial Rome, Praetorians, marble palaces, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c24_set_arciere** · Set della Coorte ausiliaria · Arciere verde · Epico · arma: Arco ausiliario
   ```
-  Pax Romana archer equipment set, themed on: Pax Romana, imperial Rome, Praetorians, marble palaces: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Pax Romana archer equipment set, made with the materials and craft typical of Pax Romana, imperial Rome, Praetorians, marble palaces, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c24_set_ladro** · Set dei Vicoli della Suburra · Ladro giallo · Leggendario · arma: Coltello della Suburra
   ```
-  Pax Romana rogue equipment set, themed on: Pax Romana, imperial Rome, Praetorians, marble palaces: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Pax Romana rogue equipment set, made with the materials and craft typical of Pax Romana, imperial Rome, Praetorians, marble palaces, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2342,19 +2342,19 @@
 ### Set di armature
 - [ ] **c25_set_guerriero** · Set del Mirmillone · Guerriero rosso · Raro · arma: Gladio d'arena
   ```
-  Roman gladiatorial arena warrior equipment set, themed on: Roman gladiatorial arena, Colosseum, beasts: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Roman gladiatorial arena warrior equipment set, made with the materials and craft typical of Roman gladiatorial arena, Colosseum, beasts, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c25_set_mago** · Set della Sacerdotessa di Nemesi · Mago blu · Epico · arma: Sfera di Nemesi
   ```
-  Roman gladiatorial arena mage equipment set, themed on: Roman gladiatorial arena, Colosseum, beasts: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Roman gladiatorial arena mage equipment set, made with the materials and craft typical of Roman gladiatorial arena, Colosseum, beasts, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c25_set_arciere** · Set del Sagittario d'arena · Arciere verde · Leggendario · arma: Arco d'arena
   ```
-  Roman gladiatorial arena archer equipment set, themed on: Roman gladiatorial arena, Colosseum, beasts: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Roman gladiatorial arena archer equipment set, made with the materials and craft typical of Roman gladiatorial arena, Colosseum, beasts, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c25_set_ladro** · Set del Reziario · Ladro giallo · Comune · arma: Tridente corto
   ```
-  Roman gladiatorial arena rogue equipment set, themed on: Roman gladiatorial arena, Colosseum, beasts: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Roman gladiatorial arena rogue equipment set, made with the materials and craft typical of Roman gladiatorial arena, Colosseum, beasts, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2447,19 +2447,19 @@
 ### Set di armature
 - [ ] **c26_set_guerriero** · Set del Generale dalla barba lunga · Guerriero rosso · Epico · arma: Falce della luna verde
   ```
-  Three Kingdoms China and Silk Road warrior equipment set, themed on: Three Kingdoms China and Silk Road, river battles, caravans: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Three Kingdoms China and Silk Road warrior equipment set, made with the materials and craft typical of Three Kingdoms China and Silk Road, river battles, caravans, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c26_set_mago** · Set dello Stratega del ventaglio · Mago blu · Leggendario · arma: Ventaglio di piume di gru
   ```
-  Three Kingdoms China and Silk Road mage equipment set, themed on: Three Kingdoms China and Silk Road, river battles, caravans: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Three Kingdoms China and Silk Road mage equipment set, made with the materials and craft typical of Three Kingdoms China and Silk Road, river battles, caravans, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c26_set_arciere** · Set della Carovana della seta · Arciere verde · Comune · arma: Arco della steppa
   ```
-  Three Kingdoms China and Silk Road archer equipment set, themed on: Three Kingdoms China and Silk Road, river battles, caravans: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Three Kingdoms China and Silk Road archer equipment set, made with the materials and craft typical of Three Kingdoms China and Silk Road, river battles, caravans, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c26_set_ladro** · Set del Mercante di seta · Ladro giallo · Raro · arma: Lame di seta
   ```
-  Three Kingdoms China and Silk Road rogue equipment set, themed on: Three Kingdoms China and Silk Road, river battles, caravans: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Three Kingdoms China and Silk Road rogue equipment set, made with the materials and craft typical of Three Kingdoms China and Silk Road, river battles, caravans, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2552,19 +2552,19 @@
 ### Set di armature
 - [ ] **c27_set_guerriero** · Set del Generale delle frontiere · Guerriero rosso · Leggendario · arma: Alabarda ji
   ```
-  Han dynasty China warrior equipment set, themed on: Han dynasty China, Silk Road frontier, heavenly horses: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Han dynasty China warrior equipment set, made with the materials and craft typical of Han dynasty China, Silk Road frontier, heavenly horses, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c27_set_mago** · Set dell'Ambasciatore d'Occidente · Mago blu · Comune · arma: Bastone da ambasciatore
   ```
-  Han dynasty China mage equipment set, themed on: Han dynasty China, Silk Road frontier, heavenly horses: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Han dynasty China mage equipment set, made with the materials and craft typical of Han dynasty China, Silk Road frontier, heavenly horses, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c27_set_arciere** · Set dei Cavalli celesti · Arciere verde · Raro · arma: Arco di Ferghana
   ```
-  Han dynasty China archer equipment set, themed on: Han dynasty China, Silk Road frontier, heavenly horses: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Han dynasty China archer equipment set, made with the materials and craft typical of Han dynasty China, Silk Road frontier, heavenly horses, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c27_set_ladro** · Set della Carta segreta · Ladro giallo · Epico · arma: Taglierino di bambù
   ```
-  Han dynasty China rogue equipment set, themed on: Han dynasty China, Silk Road frontier, heavenly horses: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Han dynasty China rogue equipment set, made with the materials and craft typical of Han dynasty China, Silk Road frontier, heavenly horses, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2656,19 +2656,19 @@
 ### Set di armature
 - [ ] **c28_set_guerriero** · Set del Catafratto · Guerriero rosso · Comune · arma: Kontos
   ```
-  Late Antiquity warrior equipment set, themed on: Late Antiquity, Constantinople founding, Rhine frontier, early churches: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Late Antiquity warrior equipment set, made with the materials and craft typical of Late Antiquity, Constantinople founding, Rhine frontier, early churches, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c28_set_mago** · Set della Croce di Elena · Mago blu · Raro · arma: Reliquiario
   ```
-  Late Antiquity mage equipment set, themed on: Late Antiquity, Constantinople founding, Rhine frontier, early churches: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Late Antiquity mage equipment set, made with the materials and craft typical of Late Antiquity, Constantinople founding, Rhine frontier, early churches, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c28_set_arciere** · Set del Limes renano · Arciere verde · Epico · arma: Arco di frontiera
   ```
-  Late Antiquity archer equipment set, themed on: Late Antiquity, Constantinople founding, Rhine frontier, early churches: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Late Antiquity archer equipment set, made with the materials and craft typical of Late Antiquity, Constantinople founding, Rhine frontier, early churches, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c28_set_ladro** · Set del Mercato di Nicomedia · Ladro giallo · Leggendario · arma: Pugnale di Nicomedia
   ```
-  Late Antiquity rogue equipment set, themed on: Late Antiquity, Constantinople founding, Rhine frontier, early churches: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Late Antiquity rogue equipment set, made with the materials and craft typical of Late Antiquity, Constantinople founding, Rhine frontier, early churches, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2761,19 +2761,19 @@
 ### Set di armature
 - [ ] **c29_set_guerriero** · Set del Serapeo · Guerriero rosso · Raro · arma: Mazza del Serapeo
   ```
-  dark antiquity Alexandria warrior equipment set, themed on: dark antiquity Alexandria, burning library, Serapeum, lighthouse: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  dark antiquity Alexandria warrior equipment set, made with the materials and craft typical of dark antiquity Alexandria, burning library, Serapeum, lighthouse, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c29_set_mago** · Set dell'Astrolabio d'Alessandria · Mago blu · Epico · arma: Astrolabio
   ```
-  dark antiquity Alexandria mage equipment set, themed on: dark antiquity Alexandria, burning library, Serapeum, lighthouse: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  dark antiquity Alexandria mage equipment set, made with the materials and craft typical of dark antiquity Alexandria, burning library, Serapeum, lighthouse, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c29_set_arciere** · Set del Faro di Alessandria · Arciere verde · Leggendario · arma: Arco del faro
   ```
-  dark antiquity Alexandria archer equipment set, themed on: dark antiquity Alexandria, burning library, Serapeum, lighthouse: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  dark antiquity Alexandria archer equipment set, made with the materials and craft typical of dark antiquity Alexandria, burning library, Serapeum, lighthouse, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c29_set_ladro** · Set della Biblioteca in fiamme · Ladro giallo · Comune · arma: Lama di brace
   ```
-  dark antiquity Alexandria rogue equipment set, themed on: dark antiquity Alexandria, burning library, Serapeum, lighthouse: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  dark antiquity Alexandria rogue equipment set, made with the materials and craft typical of dark antiquity Alexandria, burning library, Serapeum, lighthouse, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2865,19 +2865,19 @@
 ### Set di armature
 - [ ] **c30_set_guerriero** · Set del Federato · Guerriero rosso · Epico · arma: Spatha germanica
   ```
-  fall of the Western Roman Empire warrior equipment set, themed on: fall of the Western Roman Empire, Ravenna, barbarian kingdoms: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  fall of the Western Roman Empire warrior equipment set, made with the materials and craft typical of fall of the Western Roman Empire, Ravenna, barbarian kingdoms, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c30_set_mago** · Set dell'Ultimo Augure · Mago blu · Leggendario · arma: Libro sibillino
   ```
-  fall of the Western Roman Empire mage equipment set, themed on: fall of the Western Roman Empire, Ravenna, barbarian kingdoms: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  fall of the Western Roman Empire mage equipment set, made with the materials and craft typical of fall of the Western Roman Empire, Ravenna, barbarian kingdoms, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c30_set_arciere** · Set dell'Arciere unno · Arciere verde · Comune · arma: Arco unno
   ```
-  fall of the Western Roman Empire archer equipment set, themed on: fall of the Western Roman Empire, Ravenna, barbarian kingdoms: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  fall of the Western Roman Empire archer equipment set, made with the materials and craft typical of fall of the Western Roman Empire, Ravenna, barbarian kingdoms, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c30_set_ladro** · Set del Saccheggio · Ladro giallo · Raro · arma: Asce da lancio
   ```
-  fall of the Western Roman Empire rogue equipment set, themed on: fall of the Western Roman Empire, Ravenna, barbarian kingdoms: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  fall of the Western Roman Empire rogue equipment set, made with the materials and craft typical of fall of the Western Roman Empire, Ravenna, barbarian kingdoms, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -2970,19 +2970,19 @@
 ### Set di armature
 - [ ] **c31_set_guerriero** · Set della Tavola Rotonda · Guerriero rosso · Leggendario · arma: Spada della roccia
   ```
-  Arthurian legend warrior equipment set, themed on: Arthurian legend, Camelot, misty Avalon, enchanted forests: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Arthurian legend warrior equipment set, made with the materials and craft typical of Arthurian legend, Camelot, misty Avalon, enchanted forests, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c31_set_mago** · Set del Mago di Avalon · Mago blu · Comune · arma: Bastone di quercia sacra
   ```
-  Arthurian legend mage equipment set, themed on: Arthurian legend, Camelot, misty Avalon, enchanted forests: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Arthurian legend mage equipment set, made with the materials and craft typical of Arthurian legend, Camelot, misty Avalon, enchanted forests, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c31_set_arciere** · Set della Foresta di Broceliande · Arciere verde · Raro · arma: Arco di tasso
   ```
-  Arthurian legend archer equipment set, themed on: Arthurian legend, Camelot, misty Avalon, enchanted forests: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Arthurian legend archer equipment set, made with the materials and craft typical of Arthurian legend, Camelot, misty Avalon, enchanted forests, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c31_set_ladro** · Set della Dama del Lago · Ladro giallo · Epico · arma: Pugnale d'acqua
   ```
-  Arthurian legend rogue equipment set, themed on: Arthurian legend, Camelot, misty Avalon, enchanted forests: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Arthurian legend rogue equipment set, made with the materials and craft typical of Arthurian legend, Camelot, misty Avalon, enchanted forests, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3074,19 +3074,19 @@
 ### Set di armature
 - [ ] **c32_set_guerriero** · Set della Guardia scolaria · Guerriero rosso · Comune · arma: Spada bizantina
   ```
-  Byzantium of Justinian warrior equipment set, themed on: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Byzantium of Justinian warrior equipment set, made with the materials and craft typical of Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c32_set_mago** · Set dell'Imperatrice del Codice · Mago blu · Raro · arma: Codice di Giustiniano
   ```
-  Byzantium of Justinian mage equipment set, themed on: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Byzantium of Justinian mage equipment set, made with the materials and craft typical of Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c32_set_arciere** · Set del Catafratto arciere · Arciere verde · Epico · arma: Arco bizantino
   ```
-  Byzantium of Justinian archer equipment set, themed on: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Byzantium of Justinian archer equipment set, made with the materials and craft typical of Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c32_set_ladro** · Set dell'Ippodromo · Ladro giallo · Leggendario · arma: Lame dei Verdi
   ```
-  Byzantium of Justinian rogue equipment set, themed on: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Byzantium of Justinian rogue equipment set, made with the materials and craft typical of Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3179,19 +3179,19 @@
 ### Set di armature
 - [ ] **c33_set_guerriero** · Set del Fuoco greco · Guerriero rosso · Raro · arma: Sifone di fuoco greco
   ```
-  fantastic Byzantium warrior equipment set, themed on: fantastic Byzantium, living mosaics, Greek fire, golden automata: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  fantastic Byzantium warrior equipment set, made with the materials and craft typical of fantastic Byzantium, living mosaics, Greek fire, golden automata, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c33_set_mago** · Set del Mosaico vivente · Mago blu · Epico · arma: Sfera d'oro bizantina
   ```
-  fantastic Byzantium mage equipment set, themed on: fantastic Byzantium, living mosaics, Greek fire, golden automata: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  fantastic Byzantium mage equipment set, made with the materials and craft typical of fantastic Byzantium, living mosaics, Greek fire, golden automata, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c33_set_arciere** · Set del Leone meccanico · Arciere verde · Leggendario · arma: Balestra automatica
   ```
-  fantastic Byzantium archer equipment set, themed on: fantastic Byzantium, living mosaics, Greek fire, golden automata: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  fantastic Byzantium archer equipment set, made with the materials and craft typical of fantastic Byzantium, living mosaics, Greek fire, golden automata, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c33_set_ladro** · Set dell'Eunuco di palazzo · Ladro giallo · Comune · arma: Stiletto d'avorio
   ```
-  fantastic Byzantium rogue equipment set, themed on: fantastic Byzantium, living mosaics, Greek fire, golden automata: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  fantastic Byzantium rogue equipment set, made with the materials and craft typical of fantastic Byzantium, living mosaics, Greek fire, golden automata, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3284,19 +3284,19 @@
 ### Set di armature
 - [ ] **c34_set_guerriero** · Set della Kahina · Guerriero rosso · Epico · arma: Scimitarra berbera
   ```
-  7th century North Africa warrior equipment set, themed on: 7th century North Africa, Aurès mountains, Berber tribes, desert: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  7th century North Africa warrior equipment set, made with the materials and craft typical of 7th century North Africa, Aurès mountains, Berber tribes, desert, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c34_set_mago** · Set del Calligrafo · Mago blu · Leggendario · arma: Codice miniato
   ```
-  7th century North Africa mage equipment set, themed on: 7th century North Africa, Aurès mountains, Berber tribes, desert: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  7th century North Africa mage equipment set, made with the materials and craft typical of 7th century North Africa, Aurès mountains, Berber tribes, desert, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c34_set_arciere** · Set del Deserto · Arciere verde · Comune · arma: Arco dei beduini
   ```
-  7th century North Africa archer equipment set, themed on: 7th century North Africa, Aurès mountains, Berber tribes, desert: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  7th century North Africa archer equipment set, made with the materials and craft typical of 7th century North Africa, Aurès mountains, Berber tribes, desert, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c34_set_ladro** · Set del Carovaniere · Ladro giallo · Raro · arma: Jambiya
   ```
-  7th century North Africa rogue equipment set, themed on: 7th century North Africa, Aurès mountains, Berber tribes, desert: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  7th century North Africa rogue equipment set, made with the materials and craft typical of 7th century North Africa, Aurès mountains, Berber tribes, desert, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3389,19 +3389,19 @@
 ### Set di armature
 - [ ] **c35_set_guerriero** · Set del Poeta guerriero · Guerriero rosso · Leggendario · arma: Sciabola del poeta
   ```
-  desert epic of pre-Islamic Arabia warrior equipment set, themed on: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  desert epic of pre-Islamic Arabia warrior equipment set, made with the materials and craft typical of desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c35_set_mago** · Set dello Jinn · Mago blu · Comune · arma: Lampada dello jinn
   ```
-  desert epic of pre-Islamic Arabia mage equipment set, themed on: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  desert epic of pre-Islamic Arabia mage equipment set, made with the materials and craft typical of desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c35_set_arciere** · Set del Falco del deserto · Arciere verde · Raro · arma: Arco del falco
   ```
-  desert epic of pre-Islamic Arabia archer equipment set, themed on: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  desert epic of pre-Islamic Arabia archer equipment set, made with the materials and craft typical of desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c35_set_ladro** · Set della Duna che cammina · Ladro giallo · Epico · arma: Lame di sabbia
   ```
-  desert epic of pre-Islamic Arabia rogue equipment set, themed on: desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  desert epic of pre-Islamic Arabia rogue equipment set, made with the materials and craft typical of desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3493,19 +3493,19 @@
 ### Set di armature
 - [ ] **c36_set_guerriero** · Set del Paladino franco · Guerriero rosso · Comune · arma: Spada franca
   ```
-  Carolingian Empire warrior equipment set, themed on: Carolingian Empire, Aachen, monasteries, scriptoriums: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Carolingian Empire warrior equipment set, made with the materials and craft typical of Carolingian Empire, Aachen, monasteries, scriptoriums, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c36_set_mago** · Set della Scuola Palatina · Mago blu · Raro · arma: Salterio miniato
   ```
-  Carolingian Empire mage equipment set, themed on: Carolingian Empire, Aachen, monasteries, scriptoriums: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Carolingian Empire mage equipment set, made with the materials and craft typical of Carolingian Empire, Aachen, monasteries, scriptoriums, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c36_set_arciere** · Set della Marca di frontiera · Arciere verde · Epico · arma: Arco di Aquisgrana
   ```
-  Carolingian Empire archer equipment set, themed on: Carolingian Empire, Aachen, monasteries, scriptoriums: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Carolingian Empire archer equipment set, made with the materials and craft typical of Carolingian Empire, Aachen, monasteries, scriptoriums, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c36_set_ladro** · Set dello Scrittorio · Ladro giallo · Leggendario · arma: Temperino del copista
   ```
-  Carolingian Empire rogue equipment set, themed on: Carolingian Empire, Aachen, monasteries, scriptoriums: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Carolingian Empire rogue equipment set, made with the materials and craft typical of Carolingian Empire, Aachen, monasteries, scriptoriums, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3598,19 +3598,19 @@
 ### Set di armature
 - [ ] **c37_set_guerriero** · Set di Roncisvalle · Guerriero rosso · Raro · arma: Spada di Roncisvalle
   ```
-  Carolingian chivalric cycle warrior equipment set, themed on: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Carolingian chivalric cycle warrior equipment set, made with the materials and craft typical of Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c37_set_mago** · Set del Mago Atlante · Mago blu · Epico · arma: Grimorio di Atlante
   ```
-  Carolingian chivalric cycle mage equipment set, themed on: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Carolingian chivalric cycle mage equipment set, made with the materials and craft typical of Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c37_set_arciere** · Set dell'Ippogrifo · Arciere verde · Leggendario · arma: Arco dell'ippogrifo
   ```
-  Carolingian chivalric cycle archer equipment set, themed on: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Carolingian chivalric cycle archer equipment set, made with the materials and craft typical of Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c37_set_ladro** · Set del Saraceno furtivo · Ladro giallo · Comune · arma: Pugnale saraceno
   ```
-  Carolingian chivalric cycle rogue equipment set, themed on: Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Carolingian chivalric cycle rogue equipment set, made with the materials and craft typical of Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3702,19 +3702,19 @@
 ### Set di armature
 - [ ] **c38_set_guerriero** · Set dello Jarl · Guerriero rosso · Epico · arma: Ascia danese
   ```
-  Viking Age warrior equipment set, themed on: Viking Age, longships, fjords, Vinland coast: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Viking Age warrior equipment set, made with the materials and craft typical of Viking Age, longships, fjords, Vinland coast, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c38_set_mago** · Set della Völva · Mago blu · Leggendario · arma: Bastone runico
   ```
-  Viking Age mage equipment set, themed on: Viking Age, longships, fjords, Vinland coast: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Viking Age mage equipment set, made with the materials and craft typical of Viking Age, longships, fjords, Vinland coast, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c38_set_arciere** · Set del Navigatore di Vinland · Arciere verde · Comune · arma: Arco di tasso norreno
   ```
-  Viking Age archer equipment set, themed on: Viking Age, longships, fjords, Vinland coast: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Viking Age archer equipment set, made with the materials and craft typical of Viking Age, longships, fjords, Vinland coast, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c38_set_ladro** · Set del Razziatore · Ladro giallo · Raro · arma: Seax
   ```
-  Viking Age rogue equipment set, themed on: Viking Age, longships, fjords, Vinland coast: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Viking Age rogue equipment set, made with the materials and craft typical of Viking Age, longships, fjords, Vinland coast, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3807,19 +3807,19 @@
 ### Set di armature
 - [ ] **c39_set_guerriero** · Set della Valchiria · Guerriero rosso · Leggendario · arma: Lancia del Valhalla
   ```
-  Norse mythology warrior equipment set, themed on: Norse mythology, Yggdrasil, frost giants, Valhalla: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Norse mythology warrior equipment set, made with the materials and craft typical of Norse mythology, Yggdrasil, frost giants, Valhalla, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c39_set_mago** · Set dei Corvi di Odino · Mago blu · Comune · arma: Rune di frassino
   ```
-  Norse mythology mage equipment set, themed on: Norse mythology, Yggdrasil, frost giants, Valhalla: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Norse mythology mage equipment set, made with the materials and craft typical of Norse mythology, Yggdrasil, frost giants, Valhalla, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c39_set_arciere** · Set di Skadi · Arciere verde · Raro · arma: Arco di ghiaccio
   ```
-  Norse mythology archer equipment set, themed on: Norse mythology, Yggdrasil, frost giants, Valhalla: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Norse mythology archer equipment set, made with the materials and craft typical of Norse mythology, Yggdrasil, frost giants, Valhalla, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c39_set_ladro** · Set del Serpente del mondo · Ladro giallo · Epico · arma: Zanne di serpente
   ```
-  Norse mythology rogue equipment set, themed on: Norse mythology, Yggdrasil, frost giants, Valhalla: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Norse mythology rogue equipment set, made with the materials and craft typical of Norse mythology, Yggdrasil, frost giants, Valhalla, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -3911,19 +3911,19 @@
 ### Set di armature
 - [ ] **c40_set_guerriero** · Set della Guardia di Baghdad · Guerriero rosso · Comune · arma: Scimitarra di Damasco
   ```
-  Islamic Golden Age Baghdad warrior equipment set, themed on: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Islamic Golden Age Baghdad warrior equipment set, made with the materials and craft typical of Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c40_set_mago** · Set della Casa della Saggezza · Mago blu · Raro · arma: Tavole dell'algebra
   ```
-  Islamic Golden Age Baghdad mage equipment set, themed on: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Islamic Golden Age Baghdad mage equipment set, made with the materials and craft typical of Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c40_set_arciere** · Set dell'Osservatorio · Arciere verde · Epico · arma: Balestra di Baghdad
   ```
-  Islamic Golden Age Baghdad archer equipment set, themed on: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Islamic Golden Age Baghdad archer equipment set, made with the materials and craft typical of Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c40_set_ladro** · Set del Bazar di Baghdad · Ladro giallo · Leggendario · arma: Pugnale damascato
   ```
-  Islamic Golden Age Baghdad rogue equipment set, themed on: Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Islamic Golden Age Baghdad rogue equipment set, made with the materials and craft typical of Islamic Golden Age Baghdad, House of Wisdom, observatories, bazaars, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4015,19 +4015,19 @@
 ### Set di armature
 - [ ] **c41_set_guerriero** · Set della Guardia imperiale Song · Guerriero rosso · Raro · arma: Dao
   ```
-  Song dynasty China warrior equipment set, themed on: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Song dynasty China warrior equipment set, made with the materials and craft typical of Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c41_set_mago** · Set della Poetessa · Mago blu · Epico · arma: Pennello di giada
   ```
-  Song dynasty China mage equipment set, themed on: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Song dynasty China mage equipment set, made with the materials and craft typical of Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c41_set_arciere** · Set della Polvere nera · Arciere verde · Leggendario · arma: Frecce di fuoco
   ```
-  Song dynasty China archer equipment set, themed on: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Song dynasty China archer equipment set, made with the materials and craft typical of Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c41_set_ladro** · Set del Mercato di Kaifeng · Ladro giallo · Comune · arma: Coltelli da lancio
   ```
-  Song dynasty China rogue equipment set, themed on: Song dynasty China, Kaifeng, movable type printing, gunpowder rockets: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Song dynasty China rogue equipment set, made with the materials and craft typical of Song dynasty China, Kaifeng, movable type printing, gunpowder rockets, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4120,19 +4120,19 @@
 ### Set di armature
 - [ ] **c42_set_guerriero** · Set del Sultano · Guerriero rosso · Epico · arma: Scimitarra d'oro
   ```
-  One Thousand and One Nights warrior equipment set, themed on: One Thousand and One Nights, Baghdad of legends, flying carpets, genies: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  One Thousand and One Nights warrior equipment set, made with the materials and craft typical of One Thousand and One Nights, Baghdad of legends, flying carpets, genies, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c42_set_mago** · Set della Narratrice · Mago blu · Leggendario · arma: Lampada delle storie
   ```
-  One Thousand and One Nights mage equipment set, themed on: One Thousand and One Nights, Baghdad of legends, flying carpets, genies: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  One Thousand and One Nights mage equipment set, made with the materials and craft typical of One Thousand and One Nights, Baghdad of legends, flying carpets, genies, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c42_set_arciere** · Set del Tappeto volante · Arciere verde · Comune · arma: Arco di Bassora
   ```
-  One Thousand and One Nights archer equipment set, themed on: One Thousand and One Nights, Baghdad of legends, flying carpets, genies: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  One Thousand and One Nights archer equipment set, made with the materials and craft typical of One Thousand and One Nights, Baghdad of legends, flying carpets, genies, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c42_set_ladro** · Set dei Quaranta ladroni · Ladro giallo · Raro · arma: Pugnale dei ladroni
   ```
-  One Thousand and One Nights rogue equipment set, themed on: One Thousand and One Nights, Baghdad of legends, flying carpets, genies: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  One Thousand and One Nights rogue equipment set, made with the materials and craft typical of One Thousand and One Nights, Baghdad of legends, flying carpets, genies, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4225,19 +4225,19 @@
 ### Set di armature
 - [ ] **c43_set_guerriero** · Set di Liangshan · Guerriero rosso · Leggendario · arma: Lancia a serpente
   ```
-  Water Margin outlaws warrior equipment set, themed on: Water Margin outlaws, Liangshan marsh, bandit fortress: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Water Margin outlaws warrior equipment set, made with the materials and craft typical of Water Margin outlaws, Liangshan marsh, bandit fortress, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c43_set_mago** · Set dello Stratega della palude · Mago blu · Comune · arma: Ventaglio di bambù
   ```
-  Water Margin outlaws mage equipment set, themed on: Water Margin outlaws, Liangshan marsh, bandit fortress: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Water Margin outlaws mage equipment set, made with the materials and craft typical of Water Margin outlaws, Liangshan marsh, bandit fortress, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c43_set_arciere** · Set dei Centootto · Arciere verde · Raro · arma: Arco dei briganti
   ```
-  Water Margin outlaws archer equipment set, themed on: Water Margin outlaws, Liangshan marsh, bandit fortress: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Water Margin outlaws archer equipment set, made with the materials and craft typical of Water Margin outlaws, Liangshan marsh, bandit fortress, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c43_set_ladro** · Set del Topo delle tegole · Ladro giallo · Epico · arma: Freccette di ferro
   ```
-  Water Margin outlaws rogue equipment set, themed on: Water Margin outlaws, Liangshan marsh, bandit fortress: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Water Margin outlaws rogue equipment set, made with the materials and craft typical of Water Margin outlaws, Liangshan marsh, bandit fortress, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4329,19 +4329,19 @@
 ### Set di armature
 - [ ] **c44_set_guerriero** · Set del Varangiano · Guerriero rosso · Comune · arma: Ascia varangiana
   ```
-  East-West Schism warrior equipment set, themed on: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  East-West Schism warrior equipment set, made with the materials and craft typical of East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c44_set_mago** · Set del Patriarca · Mago blu · Raro · arma: Incensiere d'oro
   ```
-  East-West Schism mage equipment set, themed on: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  East-West Schism mage equipment set, made with the materials and craft typical of East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c44_set_arciere** · Set di Santa Sofia · Arciere verde · Epico · arma: Arco del patriarca
   ```
-  East-West Schism archer equipment set, themed on: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  East-West Schism archer equipment set, made with the materials and craft typical of East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c44_set_ladro** · Set della Scomunica · Ladro giallo · Leggendario · arma: Sigillo affilato
   ```
-  East-West Schism rogue equipment set, themed on: East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  East-West Schism rogue equipment set, made with the materials and craft typical of East-West Schism, Constantinople and Rome, cathedrals, Varangian Guard, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4434,19 +4434,19 @@
 ### Set di armature
 - [ ] **c45_set_guerriero** · Set del Monaco guerriero · Guerriero rosso · Raro · arma: Bastone ferrato
   ```
-  medieval abbeys and forbidden manuscripts warrior equipment set, themed on: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  medieval abbeys and forbidden manuscripts warrior equipment set, made with the materials and craft typical of medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c45_set_mago** · Set del Manoscritto proibito · Mago blu · Epico · arma: Codice avvelenato
   ```
-  medieval abbeys and forbidden manuscripts mage equipment set, themed on: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  medieval abbeys and forbidden manuscripts mage equipment set, made with the materials and craft typical of medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c45_set_arciere** · Set del Campanile · Arciere verde · Leggendario · arma: Arco del campanile
   ```
-  medieval abbeys and forbidden manuscripts archer equipment set, themed on: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  medieval abbeys and forbidden manuscripts archer equipment set, made with the materials and craft typical of medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c45_set_ladro** · Set dell'Abate in nero · Ladro giallo · Comune · arma: Coltello del refettorio
   ```
-  medieval abbeys and forbidden manuscripts rogue equipment set, themed on: medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  medieval abbeys and forbidden manuscripts rogue equipment set, made with the materials and craft typical of medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4538,19 +4538,19 @@
 ### Set di armature
 - [ ] **c46_set_guerriero** · Set del Crociato · Guerriero rosso · Epico · arma: Spada crociata
   ```
-  the Crusades warrior equipment set, themed on: the Crusades, Jerusalem, desert fortresses, siege of Acre: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  the Crusades warrior equipment set, made with the materials and craft typical of the Crusades, Jerusalem, desert fortresses, siege of Acre, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c46_set_mago** · Set di Gerusalemme · Mago blu · Leggendario · arma: Rosario di luce
   ```
-  the Crusades mage equipment set, themed on: the Crusades, Jerusalem, desert fortresses, siege of Acre: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  the Crusades mage equipment set, made with the materials and craft typical of the Crusades, Jerusalem, desert fortresses, siege of Acre, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c46_set_arciere** · Set del Mamelucco · Arciere verde · Comune · arma: Arco mamelucco
   ```
-  the Crusades archer equipment set, themed on: the Crusades, Jerusalem, desert fortresses, siege of Acre: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  the Crusades archer equipment set, made with the materials and craft typical of the Crusades, Jerusalem, desert fortresses, siege of Acre, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c46_set_ladro** · Set dell'Assedio di Acri · Ladro giallo · Raro · arma: Lame di Acri
   ```
-  the Crusades rogue equipment set, themed on: the Crusades, Jerusalem, desert fortresses, siege of Acre: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  the Crusades rogue equipment set, made with the materials and craft typical of the Crusades, Jerusalem, desert fortresses, siege of Acre, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4643,19 +4643,19 @@
 ### Set di armature
 - [ ] **c47_set_guerriero** · Set del Templare · Guerriero rosso · Leggendario · arma: Spada del Tempio
   ```
-  Templars and secret sect warrior equipment set, themed on: Templars and secret sect, Alamut fortress, hidden sanctuaries: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Templars and secret sect warrior equipment set, made with the materials and craft typical of Templars and secret sect, Alamut fortress, hidden sanctuaries, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c47_set_mago** · Set del Graal nascosto · Mago blu · Comune · arma: Calice d'argento
   ```
-  Templars and secret sect mage equipment set, themed on: Templars and secret sect, Alamut fortress, hidden sanctuaries: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Templars and secret sect mage equipment set, made with the materials and craft typical of Templars and secret sect, Alamut fortress, hidden sanctuaries, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c47_set_arciere** · Set della Rocca di Alamut · Arciere verde · Raro · arma: Balestra di Alamut
   ```
-  Templars and secret sect archer equipment set, themed on: Templars and secret sect, Alamut fortress, hidden sanctuaries: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Templars and secret sect archer equipment set, made with the materials and craft typical of Templars and secret sect, Alamut fortress, hidden sanctuaries, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c47_set_ladro** · Set del Vecchio della Montagna · Ladro giallo · Epico · arma: Pugnale del Vecchio
   ```
-  Templars and secret sect rogue equipment set, themed on: Templars and secret sect, Alamut fortress, hidden sanctuaries: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Templars and secret sect rogue equipment set, made with the materials and craft typical of Templars and secret sect, Alamut fortress, hidden sanctuaries, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4747,19 +4747,19 @@
 ### Set di armature
 - [ ] **c48_set_guerriero** · Set del Carroccio · Guerriero rosso · Comune · arma: Spada comunale
   ```
-  Italian communes and Maritime Republics warrior equipment set, themed on: Italian communes and Maritime Republics, Venice, Genoa, Canossa: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Italian communes and Maritime Republics warrior equipment set, made with the materials and craft typical of Italian communes and Maritime Republics, Venice, Genoa, Canossa, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c48_set_mago** · Set della Gran Contessa · Mago blu · Raro · arma: Bastone pastorale
   ```
-  Italian communes and Maritime Republics mage equipment set, themed on: Italian communes and Maritime Republics, Venice, Genoa, Canossa: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Italian communes and Maritime Republics mage equipment set, made with the materials and craft typical of Italian communes and Maritime Republics, Venice, Genoa, Canossa, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c48_set_arciere** · Set del Balestriere genovese · Arciere verde · Epico · arma: Balestra genovese
   ```
-  Italian communes and Maritime Republics archer equipment set, themed on: Italian communes and Maritime Republics, Venice, Genoa, Canossa: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Italian communes and Maritime Republics archer equipment set, made with the materials and craft typical of Italian communes and Maritime Republics, Venice, Genoa, Canossa, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c48_set_ladro** · Set della Serenissima · Ladro giallo · Leggendario · arma: Stiletto veneziano
   ```
-  Italian communes and Maritime Republics rogue equipment set, themed on: Italian communes and Maritime Republics, Venice, Genoa, Canossa: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Italian communes and Maritime Republics rogue equipment set, made with the materials and craft typical of Italian communes and Maritime Republics, Venice, Genoa, Canossa, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4852,19 +4852,19 @@
 ### Set di armature
 - [ ] **c49_set_guerriero** · Set della Regina longobarda · Guerriero rosso · Raro · arma: Spada di Monza
   ```
-  communes and jesters warrior equipment set, themed on: communes and jesters, Lombard court, medieval fairs: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  communes and jesters warrior equipment set, made with the materials and craft typical of communes and jesters, Lombard court, medieval fairs, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c49_set_mago** · Set del Giullare · Mago blu · Epico · arma: Sfera da giocoliere
   ```
-  communes and jesters mage equipment set, themed on: communes and jesters, Lombard court, medieval fairs: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  communes and jesters mage equipment set, made with the materials and craft typical of communes and jesters, Lombard court, medieval fairs, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c49_set_arciere** · Set del Palio · Arciere verde · Leggendario · arma: Arco del palio
   ```
-  communes and jesters archer equipment set, themed on: communes and jesters, Lombard court, medieval fairs: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  communes and jesters archer equipment set, made with the materials and craft typical of communes and jesters, Lombard court, medieval fairs, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c49_set_ladro** · Set del Cantastorie · Ladro giallo · Comune · arma: Coltelli da giocoliere
   ```
-  communes and jesters rogue equipment set, themed on: communes and jesters, Lombard court, medieval fairs: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  communes and jesters rogue equipment set, made with the materials and craft typical of communes and jesters, Lombard court, medieval fairs, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -4956,19 +4956,19 @@
 ### Set di armature
 - [ ] **c50_set_guerriero** · Set del Khan · Guerriero rosso · Epico · arma: Sciabola della steppa
   ```
-  Mongol Empire warrior equipment set, themed on: Mongol Empire, steppes, yurts, horse archers: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Mongol Empire warrior equipment set, made with the materials and craft typical of Mongol Empire, steppes, yurts, horse archers, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c50_set_mago** · Set della Madre dei Khan · Mago blu · Leggendario · arma: Bastone dello sciamano
   ```
-  Mongol Empire mage equipment set, themed on: Mongol Empire, steppes, yurts, horse archers: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Mongol Empire mage equipment set, made with the materials and craft typical of Mongol Empire, steppes, yurts, horse archers, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c50_set_arciere** · Set dell'Orda · Arciere verde · Comune · arma: Arco mongolo
   ```
-  Mongol Empire archer equipment set, themed on: Mongol Empire, steppes, yurts, horse archers: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Mongol Empire archer equipment set, made with the materials and craft typical of Mongol Empire, steppes, yurts, horse archers, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c50_set_ladro** · Set del Messaggero della steppa · Ladro giallo · Raro · arma: Lame da lancio
   ```
-  Mongol Empire rogue equipment set, themed on: Mongol Empire, steppes, yurts, horse archers: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Mongol Empire rogue equipment set, made with the materials and craft typical of Mongol Empire, steppes, yurts, horse archers, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5061,19 +5061,19 @@
 ### Set di armature
 - [ ] **c51_set_guerriero** · Set di Tsushima · Guerriero rosso · Leggendario · arma: Tachi
   ```
-  steppes and Xanadu warrior equipment set, themed on: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  steppes and Xanadu warrior equipment set, made with the materials and craft typical of steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c51_set_mago** · Set di Xanadu · Mago blu · Comune · arma: Sfera della cupola
   ```
-  steppes and Xanadu mage equipment set, themed on: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  steppes and Xanadu mage equipment set, made with the materials and craft typical of steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c51_set_arciere** · Set del Vento divino · Arciere verde · Raro · arma: Yumi della tempesta
   ```
-  steppes and Xanadu archer equipment set, themed on: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  steppes and Xanadu archer equipment set, made with the materials and craft typical of steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c51_set_ladro** · Set del Palazzo di bambù · Ladro giallo · Epico · arma: Tantō
   ```
-  steppes and Xanadu rogue equipment set, themed on: steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  steppes and Xanadu rogue equipment set, made with the materials and craft typical of steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5166,19 +5166,19 @@
 ### Set di armature
 - [ ] **c52_set_guerriero** · Set della Compagnia di ventura · Guerriero rosso · Comune · arma: Mazza ferrata
   ```
-  Black Death in Italy warrior equipment set, themed on: Black Death in Italy, Siena and Florence, plague doctors, empty streets: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Black Death in Italy warrior equipment set, made with the materials and craft typical of Black Death in Italy, Siena and Florence, plague doctors, empty streets, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c52_set_mago** · Set della Mistica di Siena · Mago blu · Raro · arma: Breviario
   ```
-  Black Death in Italy mage equipment set, themed on: Black Death in Italy, Siena and Florence, plague doctors, empty streets: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Black Death in Italy mage equipment set, made with the materials and craft typical of Black Death in Italy, Siena and Florence, plague doctors, empty streets, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c52_set_arciere** · Set del Medico della peste · Arciere verde · Epico · arma: Balestra del lazzaretto
   ```
-  Black Death in Italy archer equipment set, themed on: Black Death in Italy, Siena and Florence, plague doctors, empty streets: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Black Death in Italy archer equipment set, made with the materials and craft typical of Black Death in Italy, Siena and Florence, plague doctors, empty streets, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c52_set_ladro** · Set del Becchino · Ladro giallo · Leggendario · arma: Falcetto del becchino
   ```
-  Black Death in Italy rogue equipment set, themed on: Black Death in Italy, Siena and Florence, plague doctors, empty streets: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Black Death in Italy rogue equipment set, made with the materials and craft typical of Black Death in Italy, Siena and Florence, plague doctors, empty streets, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5271,19 +5271,19 @@
 ### Set di armature
 - [ ] **c53_set_guerriero** · Set della Danza macabra · Guerriero rosso · Raro · arma: Falce macabra
   ```
-  plague gothic warrior equipment set, themed on: plague gothic, danse macabre, ravens, chess with Death: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  plague gothic warrior equipment set, made with the materials and craft typical of plague gothic, danse macabre, ravens, chess with Death, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c53_set_mago** · Set della Badessa nera · Mago blu · Epico · arma: Lanterna dei morti
   ```
-  plague gothic mage equipment set, themed on: plague gothic, danse macabre, ravens, chess with Death: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  plague gothic mage equipment set, made with the materials and craft typical of plague gothic, danse macabre, ravens, chess with Death, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c53_set_arciere** · Set del Cacciatore di topi · Arciere verde · Leggendario · arma: Balestra a dardi d'argento
   ```
-  plague gothic archer equipment set, themed on: plague gothic, danse macabre, ravens, chess with Death: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  plague gothic archer equipment set, made with the materials and craft typical of plague gothic, danse macabre, ravens, chess with Death, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c53_set_ladro** · Set del Mantello di corvo · Ladro giallo · Comune · arma: Artigli di corvo
   ```
-  plague gothic rogue equipment set, themed on: plague gothic, danse macabre, ravens, chess with Death: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  plague gothic rogue equipment set, made with the materials and craft typical of plague gothic, danse macabre, ravens, chess with Death, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5376,19 +5376,19 @@
 ### Set di armature
 - [ ] **c54_set_guerriero** · Set del Condottiero · Guerriero rosso · Epico · arma: Spada del condottiero
   ```
-  Italian Renaissance warrior equipment set, themed on: Italian Renaissance, Florence, Leonardo's workshop, Milan court: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Italian Renaissance warrior equipment set, made with the materials and craft typical of Italian Renaissance, Florence, Leonardo's workshop, Milan court, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c54_set_mago** · Set della Bottega · Mago blu · Leggendario · arma: Codice di macchine
   ```
-  Italian Renaissance mage equipment set, themed on: Italian Renaissance, Florence, Leonardo's workshop, Milan court: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Italian Renaissance mage equipment set, made with the materials and craft typical of Italian Renaissance, Florence, Leonardo's workshop, Milan court, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c54_set_arciere** · Set del Balestriere fiorentino · Arciere verde · Comune · arma: Balestra a manovella
   ```
-  Italian Renaissance archer equipment set, themed on: Italian Renaissance, Florence, Leonardo's workshop, Milan court: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Italian Renaissance archer equipment set, made with the materials and craft typical of Italian Renaissance, Florence, Leonardo's workshop, Milan court, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c54_set_ladro** · Set della Congiura dei Pazzi · Ladro giallo · Raro · arma: Stiletto dei Pazzi
   ```
-  Italian Renaissance rogue equipment set, themed on: Italian Renaissance, Florence, Leonardo's workshop, Milan court: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Italian Renaissance rogue equipment set, made with the materials and craft typical of Italian Renaissance, Florence, Leonardo's workshop, Milan court, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5481,19 +5481,19 @@
 ### Set di armature
 - [ ] **c55_set_guerriero** · Set dell'Automa da guerra · Guerriero rosso · Leggendario · arma: Martello a molla
   ```
-  clockpunk Renaissance warrior equipment set, themed on: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  clockpunk Renaissance warrior equipment set, made with the materials and craft typical of clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c55_set_mago** · Set dell'Ornitottero · Mago blu · Comune · arma: Sfera a ingranaggi
   ```
-  clockpunk Renaissance mage equipment set, themed on: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  clockpunk Renaissance mage equipment set, made with the materials and craft typical of clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c55_set_arciere** · Set dell'Arciere a orologeria · Arciere verde · Raro · arma: Balestra a ripetizione
   ```
-  clockpunk Renaissance archer equipment set, themed on: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  clockpunk Renaissance archer equipment set, made with the materials and craft typical of clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c55_set_ladro** · Set della Maschera d'ottone · Ladro giallo · Epico · arma: Lame a scatto
   ```
-  clockpunk Renaissance rogue equipment set, themed on: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  clockpunk Renaissance rogue equipment set, made with the materials and craft typical of clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5585,19 +5585,19 @@
 ### Set di armature
 - [ ] **c56_set_guerriero** · Set dell'Ultimo Basileus · Guerriero rosso · Comune · arma: Spada di porpora
   ```
-  fall of Constantinople 1453 warrior equipment set, themed on: fall of Constantinople 1453, Theodosian walls, great cannons: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  fall of Constantinople 1453 warrior equipment set, made with the materials and craft typical of fall of Constantinople 1453, Theodosian walls, great cannons, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c56_set_mago** · Set della Principessa serba · Mago blu · Raro · arma: Icona d'oro
   ```
-  fall of Constantinople 1453 mage equipment set, themed on: fall of Constantinople 1453, Theodosian walls, great cannons: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  fall of Constantinople 1453 mage equipment set, made with the materials and craft typical of fall of Constantinople 1453, Theodosian walls, great cannons, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c56_set_arciere** · Set delle Mura di Teodosio · Arciere verde · Epico · arma: Arco delle mura
   ```
-  fall of Constantinople 1453 archer equipment set, themed on: fall of Constantinople 1453, Theodosian walls, great cannons: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  fall of Constantinople 1453 archer equipment set, made with the materials and craft typical of fall of Constantinople 1453, Theodosian walls, great cannons, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c56_set_ladro** · Set della Cisterna · Ladro giallo · Leggendario · arma: Pugnale della cisterna
   ```
-  fall of Constantinople 1453 rogue equipment set, themed on: fall of Constantinople 1453, Theodosian walls, great cannons: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  fall of Constantinople 1453 rogue equipment set, made with the materials and craft typical of fall of Constantinople 1453, Theodosian walls, great cannons, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5690,19 +5690,19 @@
 ### Set di armature
 - [ ] **c57_set_guerriero** · Set del Giannizzero · Guerriero rosso · Raro · arma: Yatağan
   ```
-  Ottoman siege warrior equipment set, themed on: Ottoman siege, Golden Horn chain, Genoese defenders: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Ottoman siege warrior equipment set, made with the materials and craft typical of Ottoman siege, Golden Horn chain, Genoese defenders, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c57_set_mago** · Set del Derviscio · Mago blu · Epico · arma: Sfera del derviscio
   ```
-  Ottoman siege mage equipment set, themed on: Ottoman siege, Golden Horn chain, Genoese defenders: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Ottoman siege mage equipment set, made with the materials and craft typical of Ottoman siege, Golden Horn chain, Genoese defenders, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c57_set_arciere** · Set dei Difensori genovesi · Arciere verde · Leggendario · arma: Balestra della catena
   ```
-  Ottoman siege archer equipment set, themed on: Ottoman siege, Golden Horn chain, Genoese defenders: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Ottoman siege archer equipment set, made with the materials and craft typical of Ottoman siege, Golden Horn chain, Genoese defenders, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c57_set_ladro** · Set del Corno d'Oro · Ladro giallo · Comune · arma: Lame della catena
   ```
-  Ottoman siege rogue equipment set, themed on: Ottoman siege, Golden Horn chain, Genoese defenders: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Ottoman siege rogue equipment set, made with the materials and craft typical of Ottoman siege, Golden Horn chain, Genoese defenders, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5794,19 +5794,19 @@
 ### Set di armature
 - [ ] **c58_set_guerriero** · Set del Capitano di caravella · Guerriero rosso · Epico · arma: Spada di Toledo
   ```
-  Age of Discovery warrior equipment set, themed on: Age of Discovery, caravels, Atlantic ocean, Spanish court: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Age of Discovery warrior equipment set, made with the materials and craft typical of Age of Discovery, caravels, Atlantic ocean, Spanish court, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c58_set_mago** · Set del Cartografo · Mago blu · Leggendario · arma: Mappamondo
   ```
-  Age of Discovery mage equipment set, themed on: Age of Discovery, caravels, Atlantic ocean, Spanish court: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Age of Discovery mage equipment set, made with the materials and craft typical of Age of Discovery, caravels, Atlantic ocean, Spanish court, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c58_set_arciere** · Set della Vedetta di coffa · Arciere verde · Comune · arma: Balestra di bordo
   ```
-  Age of Discovery archer equipment set, themed on: Age of Discovery, caravels, Atlantic ocean, Spanish court: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Age of Discovery archer equipment set, made with the materials and craft typical of Age of Discovery, caravels, Atlantic ocean, Spanish court, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c58_set_ladro** · Set del Mozzo clandestino · Ladro giallo · Raro · arma: Coltello da marinaio
   ```
-  Age of Discovery rogue equipment set, themed on: Age of Discovery, caravels, Atlantic ocean, Spanish court: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Age of Discovery rogue equipment set, made with the materials and craft typical of Age of Discovery, caravels, Atlantic ocean, Spanish court, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -5899,19 +5899,19 @@
 ### Set di armature
 - [ ] **c59_set_guerriero** · Set del Conquistador dorato · Guerriero rosso · Leggendario · arma: Spada dorata
   ```
-  El Dorado myth warrior equipment set, themed on: El Dorado myth, golden city, jungle, lake Guatavita: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  El Dorado myth warrior equipment set, made with the materials and craft typical of El Dorado myth, golden city, jungle, lake Guatavita, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c59_set_mago** · Set del Lago Guatavita · Mago blu · Comune · arma: Sfera d'oro muisca
   ```
-  El Dorado myth mage equipment set, themed on: El Dorado myth, golden city, jungle, lake Guatavita: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  El Dorado myth mage equipment set, made with the materials and craft typical of El Dorado myth, golden city, jungle, lake Guatavita, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c59_set_arciere** · Set della Giungla · Arciere verde · Raro · arma: Cerbottana
   ```
-  El Dorado myth archer equipment set, themed on: El Dorado myth, golden city, jungle, lake Guatavita: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  El Dorado myth archer equipment set, made with the materials and craft typical of El Dorado myth, golden city, jungle, lake Guatavita, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c59_set_ladro** · Set del Lestofante · Ladro giallo · Epico · arma: Pugnale del truffatore
   ```
-  El Dorado myth rogue equipment set, themed on: El Dorado myth, golden city, jungle, lake Guatavita: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  El Dorado myth rogue equipment set, made with the materials and craft typical of El Dorado myth, golden city, jungle, lake Guatavita, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6003,19 +6003,19 @@
 ### Set di armature
 - [ ] **c60_set_guerriero** · Set del Guerriero giaguaro · Guerriero rosso · Comune · arma: Macuahuitl
   ```
-  conquest of the Americas warrior equipment set, themed on: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  conquest of the Americas warrior equipment set, made with the materials and craft typical of conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c60_set_mago** · Set dell'Interprete · Mago blu · Raro · arma: Codice azteco
   ```
-  conquest of the Americas mage equipment set, themed on: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  conquest of the Americas mage equipment set, made with the materials and craft typical of conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c60_set_arciere** · Set del Guerriero aquila · Arciere verde · Epico · arma: Atlatl
   ```
-  conquest of the Americas archer equipment set, themed on: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  conquest of the Americas archer equipment set, made with the materials and craft typical of conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c60_set_ladro** · Set di Tenochtitlan · Ladro giallo · Leggendario · arma: Lame d'ossidiana
   ```
-  conquest of the Americas rogue equipment set, themed on: conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  conquest of the Americas rogue equipment set, made with the materials and craft typical of conquest of the Americas, Tenochtitlan, Aztec warriors, conquistadors, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6108,19 +6108,19 @@
 ### Set di armature
 - [ ] **c61_set_guerriero** · Set del Figlio del sole · Guerriero rosso · Raro · arma: Mazza a stella
   ```
-  sun empires of the Andes and jungle warrior equipment set, themed on: sun empires of the Andes and jungle, Inca terraces, condors: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  sun empires of the Andes and jungle warrior equipment set, made with the materials and craft typical of sun empires of the Andes and jungle, Inca terraces, condors, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c61_set_mago** · Set della Sacerdotessa del sole · Mago blu · Epico · arma: Quipu magico
   ```
-  sun empires of the Andes and jungle mage equipment set, themed on: sun empires of the Andes and jungle, Inca terraces, condors: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  sun empires of the Andes and jungle mage equipment set, made with the materials and craft typical of sun empires of the Andes and jungle, Inca terraces, condors, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c61_set_arciere** · Set delle Ande · Arciere verde · Leggendario · arma: Fionda andina
   ```
-  sun empires of the Andes and jungle archer equipment set, themed on: sun empires of the Andes and jungle, Inca terraces, condors: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  sun empires of the Andes and jungle archer equipment set, made with the materials and craft typical of sun empires of the Andes and jungle, Inca terraces, condors, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c61_set_ladro** · Set del Condor · Ladro giallo · Comune · arma: Tumi
   ```
-  sun empires of the Andes and jungle rogue equipment set, themed on: sun empires of the Andes and jungle, Inca terraces, condors: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  sun empires of the Andes and jungle rogue equipment set, made with the materials and craft typical of sun empires of the Andes and jungle, Inca terraces, condors, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6213,19 +6213,19 @@
 ### Set di armature
 - [ ] **c62_set_guerriero** · Set del Lanzichenecco · Guerriero rosso · Epico · arma: Spadone a due mani
   ```
-  Reformation and Counter-Reformation warrior equipment set, themed on: Reformation and Counter-Reformation, printing presses, Wittenberg: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Reformation and Counter-Reformation warrior equipment set, made with the materials and craft typical of Reformation and Counter-Reformation, printing presses, Wittenberg, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c62_set_mago** · Set della Monaca fuggitiva · Mago blu · Leggendario · arma: Bibbia a stampa
   ```
-  Reformation and Counter-Reformation mage equipment set, themed on: Reformation and Counter-Reformation, printing presses, Wittenberg: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Reformation and Counter-Reformation mage equipment set, made with the materials and craft typical of Reformation and Counter-Reformation, printing presses, Wittenberg, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c62_set_arciere** · Set dell'Archibugiere · Arciere verde · Comune · arma: Archibugio a miccia
   ```
-  Reformation and Counter-Reformation archer equipment set, themed on: Reformation and Counter-Reformation, printing presses, Wittenberg: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Reformation and Counter-Reformation archer equipment set, made with the materials and craft typical of Reformation and Counter-Reformation, printing presses, Wittenberg, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c62_set_ladro** · Set della Stamperia · Ladro giallo · Raro · arma: Taglierino da tipografo
   ```
-  Reformation and Counter-Reformation rogue equipment set, themed on: Reformation and Counter-Reformation, printing presses, Wittenberg: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Reformation and Counter-Reformation rogue equipment set, made with the materials and craft typical of Reformation and Counter-Reformation, printing presses, Wittenberg, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6318,19 +6318,19 @@
 ### Set di armature
 - [ ] **c63_set_guerriero** · Set del Cacciatore di streghe · Guerriero rosso · Leggendario · arma: Spada dell'inquisitore
   ```
-  witch hunts warrior equipment set, themed on: witch hunts, dark forest of Benevento, village trials: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  witch hunts warrior equipment set, made with the materials and craft typical of witch hunts, dark forest of Benevento, village trials, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c63_set_mago** · Set della Strega del bosco · Mago blu · Comune · arma: Sfera di erbe
   ```
-  witch hunts mage equipment set, themed on: witch hunts, dark forest of Benevento, village trials: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  witch hunts mage equipment set, made with the materials and craft typical of witch hunts, dark forest of Benevento, village trials, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c63_set_arciere** · Set del Bosco di Benevento · Arciere verde · Raro · arma: Arco di noce
   ```
-  witch hunts archer equipment set, themed on: witch hunts, dark forest of Benevento, village trials: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  witch hunts archer equipment set, made with the materials and craft typical of witch hunts, dark forest of Benevento, village trials, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c63_set_ladro** · Set della Notte delle streghe · Ladro giallo · Epico · arma: Spilloni da strega
   ```
-  witch hunts rogue equipment set, themed on: witch hunts, dark forest of Benevento, village trials: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  witch hunts rogue equipment set, made with the materials and craft typical of witch hunts, dark forest of Benevento, village trials, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6433,19 +6433,19 @@
 ### Set di armature
 - [ ] **c64_set_guerriero** · Set della Guardia medicea · Guerriero rosso · Comune · arma: Spada medicea
   ```
-  Scientific Revolution warrior equipment set, themed on: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Scientific Revolution warrior equipment set, made with the materials and craft typical of Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c64_set_mago** · Set del Cannocchiale · Mago blu · Raro · arma: Cannocchiale
   ```
-  Scientific Revolution mage equipment set, themed on: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Scientific Revolution mage equipment set, made with the materials and craft typical of Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c64_set_arciere** · Set del Piano inclinato · Arciere verde · Epico · arma: Balestra a pendolo
   ```
-  Scientific Revolution archer equipment set, themed on: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Scientific Revolution archer equipment set, made with the materials and craft typical of Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c64_set_ladro** · Set dell'Indice · Ladro giallo · Leggendario · arma: Penna d'oca affilata
   ```
-  Scientific Revolution rogue equipment set, themed on: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Scientific Revolution rogue equipment set, made with the materials and craft typical of Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 23 immagini da generare.*
@@ -6538,19 +6538,19 @@
 ### Set di armature
 - [ ] **c65_set_guerriero** · Set della Palla di cannone · Guerriero rosso · Raro · arma: Cannone a mano
   ```
-  clockpunk astronomy warrior equipment set, themed on: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  clockpunk astronomy warrior equipment set, made with the materials and craft typical of clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c65_set_mago** · Set dell'Orrery · Mago blu · Epico · arma: Planetario tascabile
   ```
-  clockpunk astronomy mage equipment set, themed on: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  clockpunk astronomy mage equipment set, made with the materials and craft typical of clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c65_set_arciere** · Set della Luna · Arciere verde · Leggendario · arma: Arco lunare
   ```
-  clockpunk astronomy archer equipment set, themed on: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  clockpunk astronomy archer equipment set, made with the materials and craft typical of clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c65_set_ladro** · Set del Barone bugiardo · Ladro giallo · Comune · arma: Coltello del barone
   ```
-  clockpunk astronomy rogue equipment set, themed on: clockpunk astronomy, moon voyages, brass telescopes, cannonball flights: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  clockpunk astronomy rogue equipment set, made with the materials and craft typical of clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6642,19 +6642,19 @@
 ### Set di armature
 - [ ] **c66_set_guerriero** · Set del Samurai · Guerriero rosso · Epico · arma: Katana
   ```
-  Edo Japan warrior equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Edo Japan warrior equipment set, made with the materials and craft typical of Edo Japan, kabuki theatre, Tokugawa castles, samurai, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c66_set_mago** · Set del Kabuki · Mago blu · Leggendario · arma: Ventaglio del kabuki
   ```
-  Edo Japan mage equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Edo Japan mage equipment set, made with the materials and craft typical of Edo Japan, kabuki theatre, Tokugawa castles, samurai, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c66_set_arciere** · Set del Kyūdō · Arciere verde · Comune · arma: Yumi
   ```
-  Edo Japan archer equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Edo Japan archer equipment set, made with the materials and craft typical of Edo Japan, kabuki theatre, Tokugawa castles, samurai, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c66_set_ladro** · Set del Ninja di Iga · Ladro giallo · Raro · arma: Shuriken
   ```
-  Edo Japan rogue equipment set, themed on: Edo Japan, kabuki theatre, Tokugawa castles, samurai: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Edo Japan rogue equipment set, made with the materials and craft typical of Edo Japan, kabuki theatre, Tokugawa castles, samurai, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6731,19 +6731,19 @@
 ### Set di armature
 - [ ] **c67_set_guerriero** · Set dell'Oni · Guerriero rosso · Leggendario · arma: Kanabō
   ```
-  Edo yōkai folklore warrior equipment set, themed on: Edo yōkai folklore, haunted temples, lanterns: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Edo yōkai folklore warrior equipment set, made with the materials and craft typical of Edo yōkai folklore, haunted temples, lanterns, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c67_set_mago** · Set della Kitsune · Mago blu · Comune · arma: Sfera di volpe
   ```
-  Edo yōkai folklore mage equipment set, themed on: Edo yōkai folklore, haunted temples, lanterns: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Edo yōkai folklore mage equipment set, made with the materials and craft typical of Edo yōkai folklore, haunted temples, lanterns, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c67_set_arciere** · Set del Tengu · Arciere verde · Raro · arma: Arco del tengu
   ```
-  Edo yōkai folklore archer equipment set, themed on: Edo yōkai folklore, haunted temples, lanterns: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Edo yōkai folklore archer equipment set, made with the materials and craft typical of Edo yōkai folklore, haunted temples, lanterns, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c67_set_ladro** · Set del Kappa · Ladro giallo · Epico · arma: Kunai
   ```
-  Edo yōkai folklore rogue equipment set, themed on: Edo yōkai folklore, haunted temples, lanterns: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Edo yōkai folklore rogue equipment set, made with the materials and craft typical of Edo yōkai folklore, haunted temples, lanterns, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 17 immagini da generare.*
@@ -6835,19 +6835,19 @@
 ### Set di armature
 - [ ] **c68_set_guerriero** · Set del Corazziere · Guerriero rosso · Comune · arma: Spada da cavalleria
   ```
-  Thirty Years' War warrior equipment set, themed on: Thirty Years' War, Richelieu's France, musketeers, battlefields: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War warrior equipment set, made with the materials and craft typical of Thirty Years' War, Richelieu's France, musketeers, battlefields, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c68_set_mago** · Set dell'Eminenza rossa · Mago blu · Raro · arma: Breviario del cardinale
   ```
-  Thirty Years' War mage equipment set, themed on: Thirty Years' War, Richelieu's France, musketeers, battlefields: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War mage equipment set, made with the materials and craft typical of Thirty Years' War, Richelieu's France, musketeers, battlefields, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c68_set_arciere** · Set del Moschettiere svedese · Arciere verde · Epico · arma: Moschetto
   ```
-  Thirty Years' War archer equipment set, themed on: Thirty Years' War, Richelieu's France, musketeers, battlefields: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War archer equipment set, made with the materials and craft typical of Thirty Years' War, Richelieu's France, musketeers, battlefields, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c68_set_ladro** · Set della Ragion di Stato · Ladro giallo · Leggendario · arma: Pugnale del sicario
   ```
-  Thirty Years' War rogue equipment set, themed on: Thirty Years' War, Richelieu's France, musketeers, battlefields: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War rogue equipment set, made with the materials and craft typical of Thirty Years' War, Richelieu's France, musketeers, battlefields, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -6940,19 +6940,19 @@
 ### Set di armature
 - [ ] **c69_set_guerriero** · Set del Soldato di ventura · Guerriero rosso · Raro · arma: Alabarda
   ```
-  Thirty Years' War picaresque warrior equipment set, themed on: Thirty Years' War picaresque, burned villages, camp followers, golem: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War picaresque warrior equipment set, made with the materials and craft typical of Thirty Years' War picaresque, burned villages, camp followers, golem, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c69_set_mago** · Set dell'Eremita · Mago blu · Epico · arma: Bastone dell'eremita
   ```
-  Thirty Years' War picaresque mage equipment set, themed on: Thirty Years' War picaresque, burned villages, camp followers, golem: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War picaresque mage equipment set, made with the materials and craft typical of Thirty Years' War picaresque, burned villages, camp followers, golem, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c69_set_arciere** · Set del Cacciatore di Soest · Arciere verde · Leggendario · arma: Archibugio a ruota
   ```
-  Thirty Years' War picaresque archer equipment set, themed on: Thirty Years' War picaresque, burned villages, camp followers, golem: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War picaresque archer equipment set, made with the materials and craft typical of Thirty Years' War picaresque, burned villages, camp followers, golem, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c69_set_ladro** · Set del Picaro · Ladro giallo · Comune · arma: Coltello del picaro
   ```
-  Thirty Years' War picaresque rogue equipment set, themed on: Thirty Years' War picaresque, burned villages, camp followers, golem: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Thirty Years' War picaresque rogue equipment set, made with the materials and craft typical of Thirty Years' War picaresque, burned villages, camp followers, golem, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7044,19 +7044,19 @@
 ### Set di armature
 - [ ] **c70_set_guerriero** · Set della Guardia svizzera · Guerriero rosso · Epico · arma: Spada di corte
   ```
-  Louis XIV warrior equipment set, themed on: Louis XIV, Versailles, hall of mirrors, royal hunts: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Louis XIV warrior equipment set, made with the materials and craft typical of Louis XIV, Versailles, hall of mirrors, royal hunts, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c70_set_mago** · Set del Re Sole · Mago blu · Leggendario · arma: Scettro solare
   ```
-  Louis XIV mage equipment set, themed on: Louis XIV, Versailles, hall of mirrors, royal hunts: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Louis XIV mage equipment set, made with the materials and craft typical of Louis XIV, Versailles, hall of mirrors, royal hunts, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c70_set_arciere** · Set della Caccia reale · Arciere verde · Comune · arma: Fucile da caccia reale
   ```
-  Louis XIV archer equipment set, themed on: Louis XIV, Versailles, hall of mirrors, royal hunts: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Louis XIV archer equipment set, made with the materials and craft typical of Louis XIV, Versailles, hall of mirrors, royal hunts, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c70_set_ladro** · Set degli Specchi · Ladro giallo · Raro · arma: Stiletto di Versailles
   ```
-  Louis XIV rogue equipment set, themed on: Louis XIV, Versailles, hall of mirrors, royal hunts: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Louis XIV rogue equipment set, made with the materials and craft typical of Louis XIV, Versailles, hall of mirrors, royal hunts, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7149,19 +7149,19 @@
 ### Set di armature
 - [ ] **c71_set_guerriero** · Set del Moschettiere · Guerriero rosso · Leggendario · arma: Stocco
   ```
-  swashbuckling cloak and dagger warrior equipment set, themed on: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  swashbuckling cloak and dagger warrior equipment set, made with the materials and craft typical of swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c71_set_mago** · Set della Regina di Francia · Mago blu · Comune · arma: Sfera di diamante
   ```
-  swashbuckling cloak and dagger mage equipment set, themed on: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  swashbuckling cloak and dagger mage equipment set, made with the materials and craft typical of swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c71_set_arciere** · Set della Guardia del Cardinale · Arciere verde · Raro · arma: Pistola a pietra focaia
   ```
-  swashbuckling cloak and dagger archer equipment set, themed on: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  swashbuckling cloak and dagger archer equipment set, made with the materials and craft typical of swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c71_set_ladro** · Set di Milady · Ladro giallo · Epico · arma: Pugnale avvelenato
   ```
-  swashbuckling cloak and dagger rogue equipment set, themed on: swashbuckling cloak and dagger, Paris rooftops, cardinal's guards: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  swashbuckling cloak and dagger rogue equipment set, made with the materials and craft typical of swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7253,19 +7253,19 @@
 ### Set di armature
 - [ ] **c72_set_guerriero** · Set del Granatiere · Guerriero rosso · Comune · arma: Sciabola
   ```
-  Enlightenment warrior equipment set, themed on: Enlightenment, salons, encyclopedias, Ferney: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Enlightenment warrior equipment set, made with the materials and craft typical of Enlightenment, salons, encyclopedias, Ferney, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c72_set_mago** · Set dell'Enciclopedia · Mago blu · Raro · arma: Enciclopedia
   ```
-  Enlightenment mage equipment set, themed on: Enlightenment, salons, encyclopedias, Ferney: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Enlightenment mage equipment set, made with the materials and craft typical of Enlightenment, salons, encyclopedias, Ferney, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c72_set_arciere** · Set del Cacciatore di Ferney · Arciere verde · Epico · arma: Fucile di Ferney
   ```
-  Enlightenment archer equipment set, themed on: Enlightenment, salons, encyclopedias, Ferney: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Enlightenment archer equipment set, made with the materials and craft typical of Enlightenment, salons, encyclopedias, Ferney, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c72_set_ladro** · Set del Pamphlet · Ladro giallo · Leggendario · arma: Penna satirica
   ```
-  Enlightenment rogue equipment set, themed on: Enlightenment, salons, encyclopedias, Ferney: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Enlightenment rogue equipment set, made with the materials and craft typical of Enlightenment, salons, encyclopedias, Ferney, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7358,19 +7358,19 @@
 ### Set di armature
 - [ ] **c73_set_guerriero** · Set del Gigante di Brobdingnag · Guerriero rosso · Raro · arma: Mazza gigante
   ```
-  impossible voyages of Gulliver warrior equipment set, themed on: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  impossible voyages of Gulliver warrior equipment set, made with the materials and craft typical of impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c73_set_mago** · Set dell'Isola volante · Mago blu · Epico · arma: Sfera di Laputa
   ```
-  impossible voyages of Gulliver mage equipment set, themed on: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  impossible voyages of Gulliver mage equipment set, made with the materials and craft typical of impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c73_set_arciere** · Set di Lilliput · Arciere verde · Leggendario · arma: Arco di Lilliput
   ```
-  impossible voyages of Gulliver archer equipment set, themed on: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  impossible voyages of Gulliver archer equipment set, made with the materials and craft typical of impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c73_set_ladro** · Set degli Yahoo · Ladro giallo · Comune · arma: Coltellino da viaggio
   ```
-  impossible voyages of Gulliver rogue equipment set, themed on: impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  impossible voyages of Gulliver rogue equipment set, made with the materials and craft typical of impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7463,19 +7463,19 @@
 ### Set di armature
 - [ ] **c74_set_guerriero** · Set della Fonderia · Guerriero rosso · Epico · arma: Martello a vapore
   ```
-  First Industrial Revolution warrior equipment set, themed on: First Industrial Revolution, factories, steam engines, prisons: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  First Industrial Revolution warrior equipment set, made with the materials and craft typical of First Industrial Revolution, factories, steam engines, prisons, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c74_set_mago** · Set della Riformatrice · Mago blu · Leggendario · arma: Registro di Newgate
   ```
-  First Industrial Revolution mage equipment set, themed on: First Industrial Revolution, factories, steam engines, prisons: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  First Industrial Revolution mage equipment set, made with the materials and craft typical of First Industrial Revolution, factories, steam engines, prisons, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c74_set_arciere** · Set del Telaio meccanico · Arciere verde · Comune · arma: Balestra a navetta
   ```
-  First Industrial Revolution archer equipment set, themed on: First Industrial Revolution, factories, steam engines, prisons: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  First Industrial Revolution archer equipment set, made with the materials and craft typical of First Industrial Revolution, factories, steam engines, prisons, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c74_set_ladro** · Set dello Spazzacamino · Ladro giallo · Raro · arma: Raschietto da camino
   ```
-  First Industrial Revolution rogue equipment set, themed on: First Industrial Revolution, factories, steam engines, prisons: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  First Industrial Revolution rogue equipment set, made with the materials and craft typical of First Industrial Revolution, factories, steam engines, prisons, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7568,19 +7568,19 @@
 ### Set di armature
 - [ ] **c75_set_guerriero** · Set della Creatura · Guerriero rosso · Leggendario · arma: Mazza galvanica
   ```
-  Gothic Romanticism warrior equipment set, themed on: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Gothic Romanticism warrior equipment set, made with the materials and craft typical of Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c75_set_mago** · Set della Sposa di Ginevra · Mago blu · Comune · arma: Sfera galvanica
   ```
-  Gothic Romanticism mage equipment set, themed on: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Gothic Romanticism mage equipment set, made with the materials and craft typical of Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c75_set_arciere** · Set del Ghiacciaio artico · Arciere verde · Raro · arma: Fucile artico
   ```
-  Gothic Romanticism archer equipment set, themed on: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Gothic Romanticism archer equipment set, made with the materials and craft typical of Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c75_set_ladro** · Set del Castello in rovina · Ladro giallo · Epico · arma: Stiletto gotico
   ```
-  Gothic Romanticism rogue equipment set, themed on: Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Gothic Romanticism rogue equipment set, made with the materials and craft typical of Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7672,19 +7672,19 @@
 ### Set di armature
 - [ ] **c76_set_guerriero** · Set del Continentale · Guerriero rosso · Comune · arma: Baionetta
   ```
-  American Revolution warrior equipment set, themed on: American Revolution, Boston, Continental Army, redcoats: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  American Revolution warrior equipment set, made with the materials and craft typical of American Revolution, Boston, Continental Army, redcoats, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c76_set_mago** · Set della Dichiarazione · Mago blu · Raro · arma: Pergamena della libertà
   ```
-  American Revolution mage equipment set, themed on: American Revolution, Boston, Continental Army, redcoats: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  American Revolution mage equipment set, made with the materials and craft typical of American Revolution, Boston, Continental Army, redcoats, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c76_set_arciere** · Set del Minuteman · Arciere verde · Epico · arma: Fucile Kentucky
   ```
-  American Revolution archer equipment set, themed on: American Revolution, Boston, Continental Army, redcoats: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  American Revolution archer equipment set, made with the materials and craft typical of American Revolution, Boston, Continental Army, redcoats, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c76_set_ladro** · Set del Tè di Boston · Ladro giallo · Leggendario · arma: Accette da lancio
   ```
-  American Revolution rogue equipment set, themed on: American Revolution, Boston, Continental Army, redcoats: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  American Revolution rogue equipment set, made with the materials and craft typical of American Revolution, Boston, Continental Army, redcoats, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7777,19 +7777,19 @@
 ### Set di armature
 - [ ] **c77_set_guerriero** · Set del Cavaliere senza testa · Guerriero rosso · Raro · arma: Sciabola dell'Assia
   ```
-  colonial folklore warrior equipment set, themed on: colonial folklore, Sleepy Hollow, haunted woods: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  colonial folklore warrior equipment set, made with the materials and craft typical of colonial folklore, Sleepy Hollow, haunted woods, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c77_set_mago** · Set del Maestro di Sleepy Hollow · Mago blu · Epico · arma: Almanacco stregato
   ```
-  colonial folklore mage equipment set, themed on: colonial folklore, Sleepy Hollow, haunted woods: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  colonial folklore mage equipment set, made with the materials and craft typical of colonial folklore, Sleepy Hollow, haunted woods, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c77_set_arciere** · Set del Bosco di Sleepy Hollow · Arciere verde · Leggendario · arma: Fucile coloniale
   ```
-  colonial folklore archer equipment set, themed on: colonial folklore, Sleepy Hollow, haunted woods: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  colonial folklore archer equipment set, made with the materials and craft typical of colonial folklore, Sleepy Hollow, haunted woods, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c77_set_ladro** · Set della Zucca · Ladro giallo · Comune · arma: Falcetto da zucca
   ```
-  colonial folklore rogue equipment set, themed on: colonial folklore, Sleepy Hollow, haunted woods: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  colonial folklore rogue equipment set, made with the materials and craft typical of colonial folklore, Sleepy Hollow, haunted woods, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7881,19 +7881,19 @@
 ### Set di armature
 - [ ] **c78_set_guerriero** · Set della Vecchia Guardia · Guerriero rosso · Epico · arma: Sciabola napoleonica
   ```
-  French Revolution and Napoleon warrior equipment set, themed on: French Revolution and Napoleon, barricades, Grande Armée: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  French Revolution and Napoleon warrior equipment set, made with the materials and craft typical of French Revolution and Napoleon, barricades, Grande Armée, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c78_set_mago** · Set dei Diritti della Donna · Mago blu · Leggendario · arma: Dichiarazione della cittadina
   ```
-  French Revolution and Napoleon mage equipment set, themed on: French Revolution and Napoleon, barricades, Grande Armée: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  French Revolution and Napoleon mage equipment set, made with the materials and craft typical of French Revolution and Napoleon, barricades, Grande Armée, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c78_set_arciere** · Set del Tirailleur · Arciere verde · Comune · arma: Carabina
   ```
-  French Revolution and Napoleon archer equipment set, themed on: French Revolution and Napoleon, barricades, Grande Armée: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  French Revolution and Napoleon archer equipment set, made with the materials and craft typical of French Revolution and Napoleon, barricades, Grande Armée, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c78_set_ladro** · Set della Ghigliottina · Ladro giallo · Raro · arma: Lama della ghigliottina
   ```
-  French Revolution and Napoleon rogue equipment set, themed on: French Revolution and Napoleon, barricades, Grande Armée: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  French Revolution and Napoleon rogue equipment set, made with the materials and craft typical of French Revolution and Napoleon, barricades, Grande Armée, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -7986,19 +7986,19 @@
 ### Set di armature
 - [ ] **c79_set_guerriero** · Set dei Dragoni di Valmont · Guerriero rosso · Leggendario · arma: Sciabola del drago
   ```
-  Napoleonic fantasy warrior equipment set, themed on: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Napoleonic fantasy warrior equipment set, made with the materials and craft typical of Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c79_set_mago** · Set dell'Aquila imperiale · Mago blu · Comune · arma: Sfera dell'aquila
   ```
-  Napoleonic fantasy mage equipment set, themed on: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Napoleonic fantasy mage equipment set, made with the materials and craft typical of Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c79_set_arciere** · Set dell'Ussaro alato · Arciere verde · Raro · arma: Carabina incantata
   ```
-  Napoleonic fantasy archer equipment set, themed on: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Napoleonic fantasy archer equipment set, made with the materials and craft typical of Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c79_set_ladro** · Set della Spia dell'Imperatore · Ladro giallo · Epico · arma: Pugnale del cifrario
   ```
-  Napoleonic fantasy rogue equipment set, themed on: Napoleonic fantasy, dragons in the Grande Armée, imperial eagles: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Napoleonic fantasy rogue equipment set, made with the materials and craft typical of Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8090,19 +8090,19 @@
 ### Set di armature
 - [ ] **c80_set_guerriero** · Set del Carbonaro · Guerriero rosso · Comune · arma: Sciabola del carbonaro
   ```
-  Restoration and uprisings warrior equipment set, themed on: Restoration and uprisings, Milan, Carbonari, Metternich's police: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Restoration and uprisings warrior equipment set, made with the materials and craft typical of Restoration and uprisings, Milan, Carbonari, Metternich's police, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c80_set_mago** · Set della Principessa rivoluzionaria · Mago blu · Raro · arma: Gazzetta clandestina
   ```
-  Restoration and uprisings mage equipment set, themed on: Restoration and uprisings, Milan, Carbonari, Metternich's police: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Restoration and uprisings mage equipment set, made with the materials and craft typical of Restoration and uprisings, Milan, Carbonari, Metternich's police, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c80_set_arciere** · Set dei Moti · Arciere verde · Epico · arma: Fucile dei moti
   ```
-  Restoration and uprisings archer equipment set, themed on: Restoration and uprisings, Milan, Carbonari, Metternich's police: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Restoration and uprisings archer equipment set, made with the materials and craft typical of Restoration and uprisings, Milan, Carbonari, Metternich's police, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c80_set_ladro** · Set della Vendita segreta · Ladro giallo · Leggendario · arma: Pugnale carbonaro
   ```
-  Restoration and uprisings rogue equipment set, themed on: Restoration and uprisings, Milan, Carbonari, Metternich's police: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Restoration and uprisings rogue equipment set, made with the materials and craft typical of Restoration and uprisings, Milan, Carbonari, Metternich's police, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8195,19 +8195,19 @@
 ### Set di armature
 - [ ] **c81_set_guerriero** · Set della Barricata · Guerriero rosso · Raro · arma: Asta della bandiera
   ```
-  Paris barricades of Les Misérables warrior equipment set, themed on: Paris barricades of Les Misérables, sewers, cobblestones: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Paris barricades of Les Misérables warrior equipment set, made with the materials and craft typical of Paris barricades of Les Misérables, sewers, cobblestones, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c81_set_mago** · Set del Vescovo di Digne · Mago blu · Epico · arma: Candelabro d'argento
   ```
-  Paris barricades of Les Misérables mage equipment set, themed on: Paris barricades of Les Misérables, sewers, cobblestones: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Paris barricades of Les Misérables mage equipment set, made with the materials and craft typical of Paris barricades of Les Misérables, sewers, cobblestones, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c81_set_arciere** · Set del Monello di Parigi · Arciere verde · Leggendario · arma: Fionda di Parigi
   ```
-  Paris barricades of Les Misérables archer equipment set, themed on: Paris barricades of Les Misérables, sewers, cobblestones: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Paris barricades of Les Misérables archer equipment set, made with the materials and craft typical of Paris barricades of Les Misérables, sewers, cobblestones, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c81_set_ladro** · Set delle Fogne di Parigi · Ladro giallo · Comune · arma: Coltello della fogna
   ```
-  Paris barricades of Les Misérables rogue equipment set, themed on: Paris barricades of Les Misérables, sewers, cobblestones: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Paris barricades of Les Misérables rogue equipment set, made with the materials and craft typical of Paris barricades of Les Misérables, sewers, cobblestones, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8300,19 +8300,19 @@
 ### Set di armature
 - [ ] **c82_set_guerriero** · Set della Camicia rossa · Guerriero rosso · Epico · arma: Sciabola garibaldina
   ```
-  Italian Risorgimento warrior equipment set, themed on: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Italian Risorgimento warrior equipment set, made with the materials and craft typical of Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c82_set_mago** · Set del Tessitore · Mago blu · Leggendario · arma: Trattato di Plombières
   ```
-  Italian Risorgimento mage equipment set, themed on: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Italian Risorgimento mage equipment set, made with the materials and craft typical of Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c82_set_arciere** · Set del Bersagliere · Arciere verde · Comune · arma: Carabina da bersagliere
   ```
-  Italian Risorgimento archer equipment set, themed on: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Italian Risorgimento archer equipment set, made with the materials and craft typical of Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c82_set_ladro** · Set della Spedizione · Ladro giallo · Raro · arma: Pugnale di Calatafimi
   ```
-  Italian Risorgimento rogue equipment set, themed on: Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Italian Risorgimento rogue equipment set, made with the materials and craft typical of Italian Risorgimento, Garibaldi's red shirts, Piedmont, Sicily, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8405,19 +8405,19 @@
 ### Set di armature
 - [ ] **c83_set_guerriero** · Set del Principe siciliano · Guerriero rosso · Leggendario · arma: Spada da parata
   ```
-  aristocratic decadence warrior equipment set, themed on: aristocratic decadence, Sicilian palaces, ballrooms, decline: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  aristocratic decadence warrior equipment set, made with the materials and craft typical of aristocratic decadence, Sicilian palaces, ballrooms, decline, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c83_set_mago** · Set del Ballo di palazzo · Mago blu · Comune · arma: Ventaglio di pizzo
   ```
-  aristocratic decadence mage equipment set, themed on: aristocratic decadence, Sicilian palaces, ballrooms, decline: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  aristocratic decadence mage equipment set, made with the materials and craft typical of aristocratic decadence, Sicilian palaces, ballrooms, decline, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c83_set_arciere** · Set della Caccia nobile · Arciere verde · Raro · arma: Fucile da caccia nobile
   ```
-  aristocratic decadence archer equipment set, themed on: aristocratic decadence, Sicilian palaces, ballrooms, decline: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  aristocratic decadence archer equipment set, made with the materials and craft typical of aristocratic decadence, Sicilian palaces, ballrooms, decline, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c83_set_ladro** · Set della Villa in rovina · Ladro giallo · Epico · arma: Stiletto d'argento
   ```
-  aristocratic decadence rogue equipment set, themed on: aristocratic decadence, Sicilian palaces, ballrooms, decline: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  aristocratic decadence rogue equipment set, made with the materials and craft typical of aristocratic decadence, Sicilian palaces, ballrooms, decline, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8510,19 +8510,19 @@
 ### Set di armature
 - [ ] **c84_set_guerriero** · Set dell'Unione · Guerriero rosso · Comune · arma: Sciabola da cavalleria
   ```
-  American Civil War warrior equipment set, themed on: American Civil War, Underground Railroad, plantations, battlefields: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  American Civil War warrior equipment set, made with the materials and craft typical of American Civil War, Underground Railroad, plantations, battlefields, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c84_set_mago** · Set della Ferrovia sotterranea · Mago blu · Raro · arma: Lanterna della fuga
   ```
-  American Civil War mage equipment set, themed on: American Civil War, Underground Railroad, plantations, battlefields: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  American Civil War mage equipment set, made with the materials and craft typical of American Civil War, Underground Railroad, plantations, battlefields, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c84_set_arciere** · Set del Tiratore scelto · Arciere verde · Epico · arma: Fucile Springfield
   ```
-  American Civil War archer equipment set, themed on: American Civil War, Underground Railroad, plantations, battlefields: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  American Civil War archer equipment set, made with the materials and craft typical of American Civil War, Underground Railroad, plantations, battlefields, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c84_set_ladro** · Set della Fuga notturna · Ladro giallo · Leggendario · arma: Coltello Bowie
   ```
-  American Civil War rogue equipment set, themed on: American Civil War, Underground Railroad, plantations, battlefields: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  American Civil War rogue equipment set, made with the materials and craft typical of American Civil War, Underground Railroad, plantations, battlefields, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8615,19 +8615,19 @@
 ### Set di armature
 - [ ] **c85_set_guerriero** · Set del Pioniere · Guerriero rosso · Raro · arma: Accetta del pioniere
   ```
-  Weird West warrior equipment set, themed on: Weird West, haunted canyons, ghost towns, railroads: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Weird West warrior equipment set, made with the materials and craft typical of Weird West, haunted canyons, ghost towns, railroads, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c85_set_mago** · Set dello Sciamano del canyon · Mago blu · Epico · arma: Bastone del canyon
   ```
-  Weird West mage equipment set, themed on: Weird West, haunted canyons, ghost towns, railroads: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Weird West mage equipment set, made with the materials and craft typical of Weird West, haunted canyons, ghost towns, railroads, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c85_set_arciere** · Set del Pistolero · Arciere verde · Leggendario · arma: Revolver d'argento
   ```
-  Weird West archer equipment set, themed on: Weird West, haunted canyons, ghost towns, railroads: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Weird West archer equipment set, made with the materials and craft typical of Weird West, haunted canyons, ghost towns, railroads, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c85_set_ladro** · Set del Bandito senza volto · Ladro giallo · Comune · arma: Coltello del bandito
   ```
-  Weird West rogue equipment set, themed on: Weird West, haunted canyons, ghost towns, railroads: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Weird West rogue equipment set, made with the materials and craft typical of Weird West, haunted canyons, ghost towns, railroads, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8719,19 +8719,19 @@
 ### Set di armature
 - [ ] **c86_set_guerriero** · Set dell'Acciaieria · Guerriero rosso · Epico · arma: Maglio d'acciaio
   ```
-  Second Industrial Revolution warrior equipment set, themed on: Second Industrial Revolution, electric lights, Paris world fair, laboratories: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Second Industrial Revolution warrior equipment set, made with the materials and craft typical of Second Industrial Revolution, electric lights, Paris world fair, laboratories, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c86_set_mago** · Set del Radio · Mago blu · Leggendario · arma: Sfera di radio
   ```
-  Second Industrial Revolution mage equipment set, themed on: Second Industrial Revolution, electric lights, Paris world fair, laboratories: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Second Industrial Revolution mage equipment set, made with the materials and craft typical of Second Industrial Revolution, electric lights, Paris world fair, laboratories, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c86_set_arciere** · Set dell'Esposizione universale · Arciere verde · Comune · arma: Carabina elettrica
   ```
-  Second Industrial Revolution archer equipment set, themed on: Second Industrial Revolution, electric lights, Paris world fair, laboratories: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Second Industrial Revolution archer equipment set, made with the materials and craft typical of Second Industrial Revolution, electric lights, Paris world fair, laboratories, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c86_set_ladro** · Set del Gasometro · Ladro giallo · Raro · arma: Coltello del gasometro
   ```
-  Second Industrial Revolution rogue equipment set, themed on: Second Industrial Revolution, electric lights, Paris world fair, laboratories: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Second Industrial Revolution rogue equipment set, made with the materials and craft typical of Second Industrial Revolution, electric lights, Paris world fair, laboratories, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8824,19 +8824,19 @@
 ### Set di armature
 - [ ] **c87_set_guerriero** · Set del Palombaro · Guerriero rosso · Leggendario · arma: Arpione del palombaro
   ```
-  Jules Verne extraordinary voyages warrior equipment set, themed on: Jules Verne extraordinary voyages, submarine, balloons, deep sea: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Jules Verne extraordinary voyages warrior equipment set, made with the materials and craft typical of Jules Verne extraordinary voyages, submarine, balloons, deep sea, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c87_set_mago** · Set del Nautilus · Mago blu · Comune · arma: Sfera dell'abisso
   ```
-  Jules Verne extraordinary voyages mage equipment set, themed on: Jules Verne extraordinary voyages, submarine, balloons, deep sea: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Jules Verne extraordinary voyages mage equipment set, made with the materials and craft typical of Jules Verne extraordinary voyages, submarine, balloons, deep sea, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c87_set_arciere** · Set del Pallone aerostatico · Arciere verde · Raro · arma: Fucile elettrico
   ```
-  Jules Verne extraordinary voyages archer equipment set, themed on: Jules Verne extraordinary voyages, submarine, balloons, deep sea: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Jules Verne extraordinary voyages archer equipment set, made with the materials and craft typical of Jules Verne extraordinary voyages, submarine, balloons, deep sea, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c87_set_ladro** · Set del Giro del mondo · Ladro giallo · Epico · arma: Pugnale del giramondo
   ```
-  Jules Verne extraordinary voyages rogue equipment set, themed on: Jules Verne extraordinary voyages, submarine, balloons, deep sea: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Jules Verne extraordinary voyages rogue equipment set, made with the materials and craft typical of Jules Verne extraordinary voyages, submarine, balloons, deep sea, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -8929,19 +8929,19 @@
 ### Set di armature
 - [ ] **c88_set_guerriero** · Set della Trincea · Guerriero rosso · Comune · arma: Baionetta da trincea
   ```
-  World War I warrior equipment set, themed on: World War I, trenches, no man's land, biplanes: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  World War I warrior equipment set, made with the materials and craft typical of World War I, trenches, no man's land, biplanes, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c88_set_mago** · Set dei Quattordici Punti · Mago blu · Raro · arma: Trattato di pace
   ```
-  World War I mage equipment set, themed on: World War I, trenches, no man's land, biplanes: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  World War I mage equipment set, made with the materials and craft typical of World War I, trenches, no man's land, biplanes, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c88_set_arciere** · Set dell'Asso del cielo · Arciere verde · Epico · arma: Fucile da trincea
   ```
-  World War I archer equipment set, themed on: World War I, trenches, no man's land, biplanes: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  World War I archer equipment set, made with the materials and craft typical of World War I, trenches, no man's land, biplanes, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c88_set_ladro** · Set della Terra di nessuno · Ladro giallo · Leggendario · arma: Coltello da trincea
   ```
-  World War I rogue equipment set, themed on: World War I, trenches, no man's land, biplanes: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  World War I rogue equipment set, made with the materials and craft typical of World War I, trenches, no man's land, biplanes, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9034,19 +9034,19 @@
 ### Set di armature
 - [ ] **c89_set_guerriero** · Set del Corazzato · Guerriero rosso · Raro · arma: Pugno idraulico
   ```
-  dieselpunk trenches warrior equipment set, themed on: dieselpunk trenches, mechs, gas masks, zeppelins: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  dieselpunk trenches warrior equipment set, made with the materials and craft typical of dieselpunk trenches, mechs, gas masks, zeppelins, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c89_set_mago** · Set dello Zeppelin · Mago blu · Epico · arma: Sfera a diesel
   ```
-  dieselpunk trenches mage equipment set, themed on: dieselpunk trenches, mechs, gas masks, zeppelins: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  dieselpunk trenches mage equipment set, made with the materials and craft typical of dieselpunk trenches, mechs, gas masks, zeppelins, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c89_set_arciere** · Set dell'Ardito · Arciere verde · Leggendario · arma: Moschetto a pistoni
   ```
-  dieselpunk trenches archer equipment set, themed on: dieselpunk trenches, mechs, gas masks, zeppelins: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  dieselpunk trenches archer equipment set, made with the materials and craft typical of dieselpunk trenches, mechs, gas masks, zeppelins, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c89_set_ladro** · Set della Maschera antigas · Ladro giallo · Comune · arma: Lame dentate
   ```
-  dieselpunk trenches rogue equipment set, themed on: dieselpunk trenches, mechs, gas masks, zeppelins: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  dieselpunk trenches rogue equipment set, made with the materials and craft typical of dieselpunk trenches, mechs, gas masks, zeppelins, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9138,19 +9138,19 @@
 ### Set di armature
 - [ ] **c90_set_guerriero** · Set della Guardia rossa · Guerriero rosso · Epico · arma: Sciabola cosacca
   ```
-  Russian Revolution warrior equipment set, themed on: Russian Revolution, Petrograd, Winter Palace, armored trains: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Russian Revolution warrior equipment set, made with the materials and craft typical of Russian Revolution, Petrograd, Winter Palace, armored trains, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c90_set_mago** · Set della Commissaria · Mago blu · Leggendario · arma: Manifesto
   ```
-  Russian Revolution mage equipment set, themed on: Russian Revolution, Petrograd, Winter Palace, armored trains: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Russian Revolution mage equipment set, made with the materials and craft typical of Russian Revolution, Petrograd, Winter Palace, armored trains, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c90_set_arciere** · Set dell'Incrociatore Aurora · Arciere verde · Comune · arma: Fucile Mosin
   ```
-  Russian Revolution archer equipment set, themed on: Russian Revolution, Petrograd, Winter Palace, armored trains: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Russian Revolution archer equipment set, made with the materials and craft typical of Russian Revolution, Petrograd, Winter Palace, armored trains, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c90_set_ladro** · Set del Palazzo d'Inverno · Ladro giallo · Raro · arma: Coltello dello zar
   ```
-  Russian Revolution rogue equipment set, themed on: Russian Revolution, Petrograd, Winter Palace, armored trains: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Russian Revolution rogue equipment set, made with the materials and craft typical of Russian Revolution, Petrograd, Winter Palace, armored trains, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9243,19 +9243,19 @@
 ### Set di armature
 - [ ] **c91_set_guerriero** · Set dell'Orso di ferro · Guerriero rosso · Leggendario · arma: Martello stellato
   ```
-  red fantasy warrior equipment set, themed on: red fantasy, snowy taiga, folklore witches, iron bears: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  red fantasy warrior equipment set, made with the materials and craft typical of red fantasy, snowy taiga, folklore witches, iron bears, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c91_set_mago** · Set della Strega della neve · Mago blu · Comune · arma: Sfera di ghiaccio
   ```
-  red fantasy mage equipment set, themed on: red fantasy, snowy taiga, folklore witches, iron bears: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  red fantasy mage equipment set, made with the materials and craft typical of red fantasy, snowy taiga, folklore witches, iron bears, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c91_set_arciere** · Set della Steppa bianca · Arciere verde · Raro · arma: Arco di betulla
   ```
-  red fantasy archer equipment set, themed on: red fantasy, snowy taiga, folklore witches, iron bears: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  red fantasy archer equipment set, made with the materials and craft typical of red fantasy, snowy taiga, folklore witches, iron bears, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c91_set_ladro** · Set della Strega della foresta · Ladro giallo · Epico · arma: Artigli della strega
   ```
-  red fantasy rogue equipment set, themed on: red fantasy, snowy taiga, folklore witches, iron bears: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  red fantasy rogue equipment set, made with the materials and craft typical of red fantasy, snowy taiga, folklore witches, iron bears, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9348,19 +9348,19 @@
 ### Set di armature
 - [ ] **c92_set_guerriero** · Set della Brigata internazionale · Guerriero rosso · Comune · arma: Baionetta di Spagna
   ```
-  Great Depression and totalitarianism warrior equipment set, themed on: Great Depression and totalitarianism, rallies, secret police, exile: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Great Depression and totalitarianism warrior equipment set, made with the materials and craft typical of Great Depression and totalitarianism, rallies, secret police, exile, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c92_set_mago** · Set della Pensatrice esule · Mago blu · Raro · arma: Taccuino dell'esule
   ```
-  Great Depression and totalitarianism mage equipment set, themed on: Great Depression and totalitarianism, rallies, secret police, exile: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Great Depression and totalitarianism mage equipment set, made with the materials and craft typical of Great Depression and totalitarianism, rallies, secret police, exile, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c92_set_arciere** · Set della Resistenza · Arciere verde · Epico · arma: Fucile della resistenza
   ```
-  Great Depression and totalitarianism archer equipment set, themed on: Great Depression and totalitarianism, rallies, secret police, exile: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Great Depression and totalitarianism archer equipment set, made with the materials and craft typical of Great Depression and totalitarianism, rallies, secret police, exile, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c92_set_ladro** · Set del Visto falso · Ladro giallo · Leggendario · arma: Taglierino del falsario
   ```
-  Great Depression and totalitarianism rogue equipment set, themed on: Great Depression and totalitarianism, rallies, secret police, exile: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Great Depression and totalitarianism rogue equipment set, made with the materials and craft typical of Great Depression and totalitarianism, rallies, secret police, exile, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9453,19 +9453,19 @@
 ### Set di armature
 - [ ] **c93_set_guerriero** · Set dell'Esploratore · Guerriero rosso · Raro · arma: Machete
   ```
-  pulp 1930s adventure warrior equipment set, themed on: pulp 1930s adventure, lost temples, seaplanes, idols: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  pulp 1930s adventure warrior equipment set, made with the materials and craft typical of pulp 1930s adventure, lost temples, seaplanes, idols, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c93_set_mago** · Set dell'Idolo d'oro · Mago blu · Epico · arma: Idolo d'oro
   ```
-  pulp 1930s adventure mage equipment set, themed on: pulp 1930s adventure, lost temples, seaplanes, idols: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  pulp 1930s adventure mage equipment set, made with the materials and craft typical of pulp 1930s adventure, lost temples, seaplanes, idols, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c93_set_arciere** · Set del Pilota d'idrovolante · Arciere verde · Leggendario · arma: Pistola da segnalazione
   ```
-  pulp 1930s adventure archer equipment set, themed on: pulp 1930s adventure, lost temples, seaplanes, idols: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  pulp 1930s adventure archer equipment set, made with the materials and craft typical of pulp 1930s adventure, lost temples, seaplanes, idols, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c93_set_ladro** · Set del Tempio perduto · Ladro giallo · Comune · arma: Coltello del tempio
   ```
-  pulp 1930s adventure rogue equipment set, themed on: pulp 1930s adventure, lost temples, seaplanes, idols: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  pulp 1930s adventure rogue equipment set, made with the materials and craft typical of pulp 1930s adventure, lost temples, seaplanes, idols, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9558,19 +9558,19 @@
 ### Set di armature
 - [ ] **c94_set_guerriero** · Set del Commando · Guerriero rosso · Epico · arma: Machete da giungla
   ```
-  World War II warrior equipment set, themed on: World War II, French Resistance, paratroopers, occupied villages: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  World War II warrior equipment set, made with the materials and craft typical of World War II, French Resistance, paratroopers, occupied villages, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c94_set_mago** · Set della Radio clandestina · Mago blu · Leggendario · arma: Radio da campo
   ```
-  World War II mage equipment set, themed on: World War II, French Resistance, paratroopers, occupied villages: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  World War II mage equipment set, made with the materials and craft typical of World War II, French Resistance, paratroopers, occupied villages, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c94_set_arciere** · Set del Cecchino · Arciere verde · Comune · arma: Fucile da cecchino
   ```
-  World War II archer equipment set, themed on: World War II, French Resistance, paratroopers, occupied villages: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  World War II archer equipment set, made with the materials and craft typical of World War II, French Resistance, paratroopers, occupied villages, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c94_set_ladro** · Set del Topo bianco · Ladro giallo · Raro · arma: Pugnale della resistenza
   ```
-  World War II rogue equipment set, themed on: World War II, French Resistance, paratroopers, occupied villages: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  World War II rogue equipment set, made with the materials and craft typical of World War II, French Resistance, paratroopers, occupied villages, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9663,19 +9663,19 @@
 ### Set di armature
 - [ ] **c95_set_guerriero** · Set dell'Esoscheletro · Guerriero rosso · Leggendario · arma: Pugno corazzato
   ```
-  weird WWII warrior equipment set, themed on: weird WWII, occult experiments, super soldiers, mecha: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  weird WWII warrior equipment set, made with the materials and craft typical of weird WWII, occult experiments, super soldiers, mecha, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c95_set_mago** · Set dell'Occultista · Mago blu · Comune · arma: Tomo occulto
   ```
-  weird WWII mage equipment set, themed on: weird WWII, occult experiments, super soldiers, mecha: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  weird WWII mage equipment set, made with the materials and craft typical of weird WWII, occult experiments, super soldiers, mecha, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c95_set_arciere** · Set della Contraerea · Arciere verde · Raro · arma: Fucile a raggi
   ```
-  weird WWII archer equipment set, themed on: weird WWII, occult experiments, super soldiers, mecha: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  weird WWII archer equipment set, made with the materials and craft typical of weird WWII, occult experiments, super soldiers, mecha, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c95_set_ladro** · Set dell'Agente doppio · Ladro giallo · Epico · arma: Penna pugnale
   ```
-  weird WWII rogue equipment set, themed on: weird WWII, occult experiments, super soldiers, mecha: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  weird WWII rogue equipment set, made with the materials and craft typical of weird WWII, occult experiments, super soldiers, mecha, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9768,19 +9768,19 @@
 ### Set di armature
 - [ ] **c96_set_guerriero** · Set della Cortina di ferro · Guerriero rosso · Comune · arma: Manganello d'acciaio
   ```
-  Cold War warrior equipment set, themed on: Cold War, Berlin, space race, spies: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Cold War warrior equipment set, made with the materials and craft typical of Cold War, Berlin, space race, spies, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c96_set_mago** · Set della Corsa allo spazio · Mago blu · Raro · arma: Sfera orbitale
   ```
-  Cold War mage equipment set, themed on: Cold War, Berlin, space race, spies: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Cold War mage equipment set, made with the materials and craft typical of Cold War, Berlin, space race, spies, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c96_set_arciere** · Set di Berlino Ovest · Arciere verde · Epico · arma: Fucile di precisione
   ```
-  Cold War archer equipment set, themed on: Cold War, Berlin, space race, spies: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Cold War archer equipment set, made with the materials and craft typical of Cold War, Berlin, space race, spies, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c96_set_ladro** · Set del Telefono rosso · Ladro giallo · Leggendario · arma: Coltello a scatto
   ```
-  Cold War rogue equipment set, themed on: Cold War, Berlin, space race, spies: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Cold War rogue equipment set, made with the materials and craft typical of Cold War, Berlin, space race, spies, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9873,19 +9873,19 @@
 ### Set di armature
 - [ ] **c97_set_guerriero** · Set dell'Atomo · Guerriero rosso · Raro · arma: Martello atomico
   ```
-  atompunk spies warrior equipment set, themed on: atompunk spies, ray guns, secret labs, 1950s gadgets: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  atompunk spies warrior equipment set, made with the materials and craft typical of atompunk spies, ray guns, secret labs, 1950s gadgets, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c97_set_mago** · Set del Laboratorio segreto · Mago blu · Epico · arma: Sfera all'uranio
   ```
-  atompunk spies mage equipment set, themed on: atompunk spies, ray guns, secret labs, 1950s gadgets: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  atompunk spies mage equipment set, made with the materials and craft typical of atompunk spies, ray guns, secret labs, 1950s gadgets, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c97_set_arciere** · Set del Raggio della morte · Arciere verde · Leggendario · arma: Pistola a raggi
   ```
-  atompunk spies archer equipment set, themed on: atompunk spies, ray guns, secret labs, 1950s gadgets: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  atompunk spies archer equipment set, made with the materials and craft typical of atompunk spies, ray guns, secret labs, 1950s gadgets, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c97_set_ladro** · Set della Spia in smoking · Ladro giallo · Comune · arma: Lama nell'ombrello
   ```
-  atompunk spies rogue equipment set, themed on: atompunk spies, ray guns, secret labs, 1950s gadgets: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  atompunk spies rogue equipment set, made with the materials and craft typical of atompunk spies, ray guns, secret labs, 1950s gadgets, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -9977,19 +9977,19 @@
 ### Set di armature
 - [ ] **c98_set_guerriero** · Set della Marcia del sale · Guerriero rosso · Epico · arma: Lathi
   ```
-  decolonization warrior equipment set, themed on: decolonization, India salt march, Algiers casbah, independence: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  decolonization warrior equipment set, made with the materials and craft typical of decolonization, India salt march, Algiers casbah, independence, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c98_set_mago** · Set dell'Arcolaio · Mago blu · Leggendario · arma: Arcolaio
   ```
-  decolonization mage equipment set, themed on: decolonization, India salt march, Algiers casbah, independence: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  decolonization mage equipment set, made with the materials and craft typical of decolonization, India salt march, Algiers casbah, independence, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c98_set_arciere** · Set della Liberazione · Arciere verde · Comune · arma: Fucile della liberazione
   ```
-  decolonization archer equipment set, themed on: decolonization, India salt march, Algiers casbah, independence: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  decolonization archer equipment set, made with the materials and craft typical of decolonization, India salt march, Algiers casbah, independence, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c98_set_ladro** · Set della Casbah · Ladro giallo · Raro · arma: Pugnale della Casbah
   ```
-  decolonization rogue equipment set, themed on: decolonization, India salt march, Algiers casbah, independence: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  decolonization rogue equipment set, made with the materials and craft typical of decolonization, India salt march, Algiers casbah, independence, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10082,19 +10082,19 @@
 ### Set di armature
 - [ ] **c99_set_guerriero** · Set della Piantagione · Guerriero rosso · Leggendario · arma: Machete fiorito
   ```
-  magical realism warrior equipment set, themed on: magical realism, tropical town, yellow butterflies, mangroves: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  magical realism warrior equipment set, made with the materials and craft typical of magical realism, tropical town, yellow butterflies, mangroves, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c99_set_mago** · Set della Nonna veggente · Mago blu · Comune · arma: Sfera di fiori
   ```
-  magical realism mage equipment set, themed on: magical realism, tropical town, yellow butterflies, mangroves: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  magical realism mage equipment set, made with the materials and craft typical of magical realism, tropical town, yellow butterflies, mangroves, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c99_set_arciere** · Set delle Mangrovie · Arciere verde · Raro · arma: Arco di mangrovia
   ```
-  magical realism archer equipment set, themed on: magical realism, tropical town, yellow butterflies, mangroves: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  magical realism archer equipment set, made with the materials and craft typical of magical realism, tropical town, yellow butterflies, mangroves, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c99_set_ladro** · Set del Circo ambulante · Ladro giallo · Epico · arma: Coltelli del circo
   ```
-  magical realism rogue equipment set, themed on: magical realism, tropical town, yellow butterflies, mangroves: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  magical realism rogue equipment set, made with the materials and craft typical of magical realism, tropical town, yellow butterflies, mangroves, empty objects without any person: throwing weapons, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10187,19 +10187,19 @@
 ### Set di armature
 - [ ] **c100_set_guerriero** · Set del Checkpoint · Guerriero rosso · Comune · arma: Piccone del Muro
   ```
-  fall of the Berlin Wall warrior equipment set, themed on: fall of the Berlin Wall, checkpoints, East and West: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  fall of the Berlin Wall warrior equipment set, made with the materials and craft typical of fall of the Berlin Wall, checkpoints, East and West, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c100_set_mago** · Set della Glasnost · Mago blu · Raro · arma: Dossier aperto
   ```
-  fall of the Berlin Wall mage equipment set, themed on: fall of the Berlin Wall, checkpoints, East and West: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  fall of the Berlin Wall mage equipment set, made with the materials and craft typical of fall of the Berlin Wall, checkpoints, East and West, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c100_set_arciere** · Set della Torretta · Arciere verde · Epico · arma: Fucile della torretta
   ```
-  fall of the Berlin Wall archer equipment set, themed on: fall of the Berlin Wall, checkpoints, East and West: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  fall of the Berlin Wall archer equipment set, made with the materials and craft typical of fall of the Berlin Wall, checkpoints, East and West, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c100_set_ladro** · Set del Tunnel · Ladro giallo · Leggendario · arma: Coltello del tunnel
   ```
-  fall of the Berlin Wall rogue equipment set, themed on: fall of the Berlin Wall, checkpoints, East and West: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  fall of the Berlin Wall rogue equipment set, made with the materials and craft typical of fall of the Berlin Wall, checkpoints, East and West, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10292,19 +10292,19 @@
 ### Set di armature
 - [ ] **c101_set_guerriero** · Set dell'Ispettore in impermeabile · Guerriero rosso · Raro · arma: Manganello noir
   ```
-  noir Berlin after the Wall warrior equipment set, themed on: noir Berlin after the Wall, rainy nights, neon, double agents: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  noir Berlin after the Wall warrior equipment set, made with the materials and craft typical of noir Berlin after the Wall, rainy nights, neon, double agents, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c101_set_mago** · Set della Cantante del cabaret · Mago blu · Epico · arma: Sfera di fumo
   ```
-  noir Berlin after the Wall mage equipment set, themed on: noir Berlin after the Wall, rainy nights, neon, double agents: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  noir Berlin after the Wall mage equipment set, made with the materials and craft typical of noir Berlin after the Wall, rainy nights, neon, double agents, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c101_set_arciere** · Set del Tetto bagnato · Arciere verde · Leggendario · arma: Pistola col silenziatore
   ```
-  noir Berlin after the Wall archer equipment set, themed on: noir Berlin after the Wall, rainy nights, neon, double agents: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  noir Berlin after the Wall archer equipment set, made with the materials and craft typical of noir Berlin after the Wall, rainy nights, neon, double agents, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c101_set_ladro** · Set della Donna di ghiaccio · Ladro giallo · Comune · arma: Stiletto di ghiaccio
   ```
-  noir Berlin after the Wall rogue equipment set, themed on: noir Berlin after the Wall, rainy nights, neon, double agents: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  noir Berlin after the Wall rogue equipment set, made with the materials and craft typical of noir Berlin after the Wall, rainy nights, neon, double agents, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10397,19 +10397,19 @@
 ### Set di armature
 - [ ] **c102_set_guerriero** · Set del Server · Guerriero rosso · Epico · arma: Spada in fibra ottica
   ```
-  Digital Revolution warrior equipment set, themed on: Digital Revolution, servers, early internet, glowing networks: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Digital Revolution warrior equipment set, made with the materials and craft typical of Digital Revolution, servers, early internet, glowing networks, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c102_set_mago** · Set dell'Algoritmo · Mago blu · Leggendario · arma: Tablet arcano
   ```
-  Digital Revolution mage equipment set, themed on: Digital Revolution, servers, early internet, glowing networks: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Digital Revolution mage equipment set, made with the materials and craft typical of Digital Revolution, servers, early internet, glowing networks, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c102_set_arciere** · Set del Drone · Arciere verde · Comune · arma: Fucile a impulsi
   ```
-  Digital Revolution archer equipment set, themed on: Digital Revolution, servers, early internet, glowing networks: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Digital Revolution archer equipment set, made with the materials and craft typical of Digital Revolution, servers, early internet, glowing networks, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c102_set_ladro** · Set dell'Hacker · Ladro giallo · Raro · arma: Chiavetta affilata
   ```
-  Digital Revolution rogue equipment set, themed on: Digital Revolution, servers, early internet, glowing networks: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Digital Revolution rogue equipment set, made with the materials and craft typical of Digital Revolution, servers, early internet, glowing networks, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10502,19 +10502,19 @@
 ### Set di armature
 - [ ] **c103_set_guerriero** · Set del Samurai cromato · Guerriero rosso · Leggendario · arma: Katana termica
   ```
-  cyberpunk simulation warrior equipment set, themed on: cyberpunk simulation, neon megacity, glitches, agents: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  cyberpunk simulation warrior equipment set, made with the materials and craft typical of cyberpunk simulation, neon megacity, glitches, agents, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c103_set_mago** · Set della Simulazione · Mago blu · Comune · arma: Sfera olografica
   ```
-  cyberpunk simulation mage equipment set, themed on: cyberpunk simulation, neon megacity, glitches, agents: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  cyberpunk simulation mage equipment set, made with the materials and craft typical of cyberpunk simulation, neon megacity, glitches, agents, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c103_set_arciere** · Set del Cecchino al neon · Arciere verde · Raro · arma: Fucile a rotaia
   ```
-  cyberpunk simulation archer equipment set, themed on: cyberpunk simulation, neon megacity, glitches, agents: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  cyberpunk simulation archer equipment set, made with the materials and craft typical of cyberpunk simulation, neon megacity, glitches, agents, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c103_set_ladro** · Set del Netrunner · Ladro giallo · Epico · arma: Lame monofilo
   ```
-  cyberpunk simulation rogue equipment set, themed on: cyberpunk simulation, neon megacity, glitches, agents: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  cyberpunk simulation rogue equipment set, made with the materials and craft typical of cyberpunk simulation, neon megacity, glitches, agents, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 21 immagini da generare.*
@@ -10584,19 +10584,19 @@
 ### Set di armature
 - [ ] **c104_set_guerriero** · Set del Vespero · Guerriero rosso · Comune · arma: Spada del tramonto
   ```
-  Vespero warrior equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items on plain white background, no text
+  Vespero warrior equipment set, made with the materials and craft typical of Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c104_set_mago** · Set della Teca infranta · Mago blu · Raro · arma: Sfera dell'ultima luce
   ```
-  Vespero mage equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items on plain white background, no text
+  Vespero mage equipment set, made with the materials and craft typical of Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c104_set_arciere** · Set dell'Ultima stella · Arciere verde · Epico · arma: Arco della sera
   ```
-  Vespero archer equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items on plain white background, no text
+  Vespero archer equipment set, made with the materials and craft typical of Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c104_set_ladro** · Set dell'Ombra del Collezionista · Ladro giallo · Leggendario · arma: Pugnale del crepuscolo
   ```
-  Vespero rogue equipment set, themed on: Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items on plain white background, no text
+  Vespero rogue equipment set, made with the materials and craft typical of Vespero, a pale ash world of cracked spirit stones, empty glass display cases, silent twilight, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
 *Totale capitolo: 16 immagini da generare.*
