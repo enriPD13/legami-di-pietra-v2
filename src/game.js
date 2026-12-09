@@ -397,13 +397,15 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.
 /* mappa */
 const unlocked=i=>i===0||(STAGES[i].world==='bonus'&&!bonusOk(STAGES[i].ch)?false:(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0);
 let selStage=0,selCh=1;
+/* titolo corto del capitolo (barra in alto) e nome senza l'etichetta (sopra la mappa) */
+const chShort=(C,k)=>((C.lab||'Capitolo '+k).split(' · ')[0]),chNameOnly=C=>C.lab&&C.n.includes(' · ')?C.n.split(' · ').slice(1).join(' · '):C.n;
 function renderMap(){
  const CM=BCH[selCh]?BCH:CHAPTERS,chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k),open=c=>unlocked(STAGES.findIndex(s=>s.ch===c));
  {const i=chs.indexOf(selCh),pv=chs[i-1],nx=chs[i+1],nxo=nx!==undefined&&open(nx),lastOpen=chs.filter(open).length;
-  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${CM[selCh].lab||'Capitolo '+selCh}</b><small>${lastOpen} su ${chs.length} aperti</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
+  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pv===undefined?' disabled':''} aria-label="Capitolo precedente">‹</button><span class="chl"><b>${esc(chNameOnly(CM[selCh]))}</b><small>${lastOpen} su ${chs.length} aperti${/Ciclo/.test(CM[selCh].lab||'')?' · '+esc((CM[selCh].lab||'').split(' · ').slice(1).join(' · ')):''}</small></span><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`}
  $('maptabs').querySelectorAll('button:not([disabled])').forEach(b=>b.onclick=()=>{selCh=CM===CHAPTERS?+b.dataset.c:b.dataset.c;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.findIndex(s=>s.ch===selCh);renderMap()});
  if(!CM[selCh])selCh=1;
- $('ttl').textContent=CM[selCh].n;
+ $('ttl').textContent=chShort(CM[selCh],selCh);/* in alto solo «Capitolo N» / «Epoca N» / «Filler N»: il nome completo sta sopra la mappa */
  $('map').innerHTML='<div class="mapin" id="mapin" style="background-image:url(img/'+(CM[selCh].map||'bg_map')+'.jpg)">'+STAGES.map((s,i)=>{if(s.ch!==selCh)return'';const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st;return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${i===selStage?' sel':''}" style="left:${s.at[0]}%;top:${s.at[1]}%" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?'♛':s.id}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div>';
  $('map').querySelectorAll('.node').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!unlocked(i)){toast('Completa prima il livello precedente');return}selStage=i;renderMap();openSheet()});
  renderSheet();requestAnimationFrame(()=>{const m=$('map'),n=m.querySelector('.node.sel')||m.querySelector('.node.next');if(n)m.scrollLeft=n.offsetLeft-m.clientWidth/2})}
