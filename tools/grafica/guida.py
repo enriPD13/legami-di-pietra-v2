@@ -83,17 +83,38 @@ def heroine(c, seed):
     h, ey, li = (EXA if (c + seed) % 3 == 0 else NAT)[(c + seed * 3) % (len(EXA) if (c + seed) % 3 == 0 else len(NAT))]
     return f'{e}, {h}, {ey}, {li}'
 
+# tratti unici per personaggio (stessi tra carta, chibi e ritratto): scelti in modo fisso dal nome
+import hashlib
+def _pick(name, key, L):
+    return L[int(hashlib.md5((name + key).encode()).hexdigest(), 16) % len(L)]
+FACE = ['oval face', 'heart-shaped face', 'square jaw', 'round face', 'long angular face', 'diamond-shaped face with high cheekbones', 'soft triangular face']
+EYES_SHAPE = ['almond eyes', 'large round eyes', 'narrow sharp eyes', 'hooded eyes', 'upturned cat-like eyes', 'deep-set eyes']
+NOSE = ['small upturned nose', 'aquiline nose', 'broad nose', 'straight narrow nose', 'button nose', 'strong roman nose']
+MARK_F = ['beauty mark above the lip', 'freckles across the nose', 'thin scar on the eyebrow', 'delicate tribal tattoo on the shoulder', 'painted dots under the eyes', 'gold nose ring', 'tattooed vines along the arm', 'one braided lock with beads', 'heterochromia', 'small tattoo on the collarbone']
+MARK_M = ['scar across the cheek', 'tribal tattoos on the arms', 'broken nose', 'missing ear tip', 'tattooed face markings', 'gold earrings', 'burn scar on the neck', 'deep laugh lines', 'one milky scarred eye', 'shaved side of the head']
+HAIR_F = ['very long wavy hair', 'short pixie cut', 'high ponytail', 'thick braids', 'voluminous curls', 'straight hair with blunt bangs', 'messy bob', 'twin buns', 'side-swept hair', 'shaved undercut with long top']
+HAIR_M = ['long hair tied back', 'shaved head', 'short cropped hair', 'wild shaggy mane', 'topknot', 'braided hair', 'slicked back hair', 'curly hair']
+BEARD = ['full thick beard', 'short stubble', 'clean shaven', 'braided beard', 'long goatee', 'thick mustache', 'sideburns and stubble', 'clean shaven with a scar on the chin']
+BUILD_M = ['towering muscular build', 'lean wiry build', 'broad stocky build', 'tall slender build', 'heavy powerful build', 'athletic build']
+AGE_M = ['young adult', 'man in his thirties', 'mature man with grey streaks', 'weathered veteran']
+def traits(name, sex):
+    t = [_pick(name, 'f', FACE), _pick(name, 'e', EYES_SHAPE), _pick(name, 'n', NOSE)]
+    if sex == 'F': t += [_pick(name, 'h', HAIR_F), _pick(name, 'm', MARK_F)]
+    elif sex == 'M': t += [_pick(name, 'a', AGE_M), _pick(name, 'b', BUILD_M), _pick(name, 'h', HAIR_M), _pick(name, 'd', BEARD), _pick(name, 'm', MARK_M)]
+    return ', '.join(t)
+
 def person(sex, name, role, setting, boss=False, kind='epoca', c=0, note='', chibi=False, seed=0):
     sober = re.search(r'religios|sobri|santa|mistic', note, re.I)
+    tr = traits(name, sex)
     if sex == 'F':
         if kind == 'epoca':  # figura storica reale: glamour dignitoso, tratti della sua terra
-            look = f'beautiful adult woman, {region(setting, name)}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous yet dignified, elegant outfit typical of the setting, chest and hips covered')
-        else:  # personaggio di fantasia o leggenda
-            look = f'stunning adult woman, {heroine(c, seed)}, ' + ('cute and confident' if chibi else 'alluring and charming, curvy figure with exaggerated proportions, revealing outfit in the style of the setting with lots of bare skin, chest and groin fully covered, captivating seductive pose')
+            look = f'beautiful adult woman, {region(setting, name)}, {tr}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous and elegant, outfit typical of the setting, chest and hips covered, confident pose')
+        else:  # personaggio di fantasia o leggenda: il massimo di sensualità consentito dalle regole del gioco
+            look = f'stunning adult woman, {heroine(c, seed)}, {tr}, ' + ('cute and confident' if chibi else 'very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration')
     elif sex == 'M':
-        look = f'adult man, {region(setting, name)}, heroic and aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval'
+        look = f'adult man, {region(setting, name)}, {tr}, charismatic and striking, ' + ('fierce menacing presence' if boss else 'heroic aggressive look') + ', clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting'
     else:
-        look = 'adult character, period clothing'
+        look = f'adult character, {tr}, clothing typical of the setting'
     shard = ', a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression' if boss else ''
     return f'{name}, {role}, {look}, setting: {setting}{shard}'
 
@@ -122,7 +143,9 @@ async def main():
     w('4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.')
     w('5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
     w('## Regole fisse (valgono per ogni prompt)\n')
-    w('- **Eroine di fantasia e di leggenda** (filler, miti): adulte, affascinanti e provocanti, forme accentuate, costumi succinti con molta pelle in vista, pose seducenti; **petto e inguine sempre coperti**.')
+    w('- **Eroine di fantasia e di leggenda** (filler, miti): adulte, molto sensuali, forme generose, costumi minimi e succinti nello stile dell\'epoca, pose seducenti, illustrazioni curate; **petto e inguine sempre coperti**.')
+    w('- **Uomini:** carismatici e d\'impatto, con luci drammatiche; i boss minacciosi.')
+    w('- **Ogni personaggio è unico:** forma del viso, occhi, naso, capelli, barba, età, corporatura e un segno particolare (cicatrice, tatuaggio, lentiggini, orecchini…) sono scelti in modo fisso dal nome, quindi restano uguali tra carta, chibi e ritratto.')
     w('- **Figure storiche reali** (epoche): glamour dignitoso, mai caricaturale né provocante, con i tratti della loro terra. Figure religiose (sante, riformatori, mistici, Guan Yu, Budai): stile sobrio.')
     w('- **Chibi mai sessualizzate**: solo carine e grintose.')
     w('- **Tutte le etnie**: le eroine di fantasia ruotano tra africane, asiatiche, latine, nordiche, mediorientali, polinesiane, native americane e altre, con capelli, occhi e labbra in combinazioni coerenti e, una volta su tre, volutamente esagerate (capelli platino con occhi viola, rosso cremisi con occhi dorati…).')
