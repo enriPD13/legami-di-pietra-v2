@@ -1,5 +1,5 @@
 /* ================= MOSSA SUPREMA =================
-   Si aggiunge all'abilità attiva. Ce l'hanno i personaggi di rarità Oro e Platino; gli altri la sbloccano a Evoluzione 4.
+   Si aggiunge all'abilità attiva. Si sblocca quando la carta raggiunge la rarità Super Rara (SR).
    Ogni personaggio ha un anello di carica (ai piedi della chibi) che si riempie con una condizione sua.
    Quando l'anello è pieno, alla fine della mossa parte da sola: scena a tutto schermo (si salta toccando), poi l'effetto.
    La prima volta per personaggio la scena è completa, poi è in versione rapida. */
@@ -25,7 +25,7 @@ const SUP={
  gilgamesh:{n:'Colpo di Uruk',k:'hit',need:4,c:['#ff3a2a','#ffcf3a'],p:'fire',d:'Riempi subendo 4 attacchi. Colpisce tutti (ATK ×5) e la squadra fa +30% danni per 2 turni.'},
  axotas:{n:'Salto del Toro',k:'long',need:3,c:['#ffd21a','#fff3b0'],p:'light',d:'Riempi con 3 catene da 6 gemme o più. Colpo al bersaglio (ATK ×7) e i nemici restano storditi 1 turno.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
-const supOk=h=>!!SUP[h.id]&&(hr(h)>=3||hev(h)>=3);
+const supOk=h=>!!SUP[h.id]&&hrk(h)>=3;/* si sblocca dalla rarità Super Rara (SR) in su */
 let SUPS={};
 function supReset(){SUPS={atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1};TEAM.forEach(u=>{u.sp=0;u.spc=0;u.spCol=new Set();u.spLow=0;u.spM=1;u.supOn=supOk(u.h)})}
 const supAtkM=()=>SUPS.atk>0?1.3:1,supCritOn=()=>SUPS.crit>0;
@@ -93,4 +93,4 @@ function supCut(u){return new Promise(res=>{if(window.__NOSUPCUT){res();return}c
  document.body.appendChild(el);let done=false;const end=()=>{if(done)return;done=true;el.classList.add('out');setTimeout(()=>{el.remove();res()},220)};
  el.onclick=end;setTimeout(end,full?2700:1500)})}
 /* descrizione nella scheda del personaggio */
-function supInfo(h){const s=SUP[h.id];if(!s)return'';const ok=supOk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a Evoluzione 4)</span>'}<small>${esc(s.d)}</small></div>`}
+function supInfo(h){const s=SUP[h.id];if(!s)return'';const ok=supOk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a rarità SR)</span>'}<small>${esc(s.d)}</small></div>`}
