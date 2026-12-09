@@ -1,13 +1,13 @@
-1. Thirty Years' War picaresque, burned villages, camp followers, golem, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c69 bg, Thirty Years' War picaresque, burned villages, camp followers, golem, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Thirty Years' War picaresque, burned villages, camp followers, golem, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c69 map, illustrated fantasy parchment map seen from above, Thirty Years' War picaresque, burned villages, camp followers, golem, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. mercenary soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
+3. c69 mob0, mercenary soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
 
-4. clay golem, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
+4. c69 mob1, clay golem, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
 
-5. starving wolf, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
+5. c69 mob2, starving wolf, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
 
-6. looter, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
+6. c69 mob3, looter, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Thirty Years' War picaresque, burned villages, camp followers, golem
 
-7. Mamma Pagnotta, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c69 boss sprite, Mamma Pagnotta, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Thirty Years' War picaresque, burned villages, camp followers, golem, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

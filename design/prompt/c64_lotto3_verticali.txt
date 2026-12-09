@@ -1,19 +1,19 @@
-14. inquisitor, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
+14. c64 mob0 carta, inquisitor, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
 
-15. planetary orrery golem, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
+15. c64 mob1 carta, planetary orrery golem, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
 
-16. Medici guard, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
+16. c64 mob2 carta, Medici guard, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
 
-17. giant collector's beetle, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
+17. c64 mob3 carta, giant collector's beetle, fantasy creature card illustration, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition in the background, dramatic, portrait format 2:3, no text
 
-18. Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+18. c64 boss carta, Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
 
-19. Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+19. c64 recluta carta, Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
 
-20. Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
+20. c64 recluta suprema, Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, unleashing a spectacular special attack, three barrages raining on all enemies, green energy effects, epic anime key visual, portrait format 2:3, no text
 
-21. Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+21. c64 recluta v1 carta, Galileo Galilei, archer hero, outfit dominated by green, adult man, heroic and aggressive look, classic armor or period clothing, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, alternative festive outfit, still mostly green, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
 
-22. Orfeo, Custode della Valle, from Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text
+22. c64 orfeo, Orfeo, Custode della Valle, from Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text
 
-23. Talia, Custode della Valle, from Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text
+23. c64 talia, Talia, Custode della Valle, from Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text

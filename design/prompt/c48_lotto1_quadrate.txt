@@ -1,13 +1,13 @@
-1. Italian communes and Maritime Republics, Venice, Genoa, Canossa, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c48 bg, Italian communes and Maritime Republics, Venice, Genoa, Canossa, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Italian communes and Maritime Republics, Venice, Genoa, Canossa, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c48 map, illustrated fantasy parchment map seen from above, Italian communes and Maritime Republics, Venice, Genoa, Canossa, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Genoese crossbowman, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
+3. c48 mob0, Genoese crossbowman, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
 
-4. imperial German knight, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
+4. c48 mob1, imperial German knight, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
 
-5. Venetian sailor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
+5. c48 mob2, Venetian sailor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
 
-6. communal militia, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
+6. c48 mob3, communal militia, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Italian communes and Maritime Republics, Venice, Genoa, Canossa
 
-7. Federico Barbarossa, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c48 boss sprite, Federico Barbarossa, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Italian communes and Maritime Republics, Venice, Genoa, Canossa, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

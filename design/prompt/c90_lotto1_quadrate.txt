@@ -1,13 +1,13 @@
-1. Russian Revolution, Petrograd, Winter Palace, armored trains, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c90 bg, Russian Revolution, Petrograd, Winter Palace, armored trains, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Russian Revolution, Petrograd, Winter Palace, armored trains, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c90 map, illustrated fantasy parchment map seen from above, Russian Revolution, Petrograd, Winter Palace, armored trains, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Cossack cavalry, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
+3. c90 mob0, Cossack cavalry, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
 
-4. Red Guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
+4. c90 mob1, Red Guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
 
-5. White Army officer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
+5. c90 mob2, White Army officer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
 
-6. armored train, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
+6. c90 mob3, armored train, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Russian Revolution, Petrograd, Winter Palace, armored trains
 
-7. Vladimir Lenin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c90 boss sprite, Vladimir Lenin, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Russian Revolution, Petrograd, Winter Palace, armored trains, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

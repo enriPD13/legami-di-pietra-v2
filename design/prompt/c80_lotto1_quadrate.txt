@@ -1,13 +1,13 @@
-1. Restoration and uprisings, Milan, Carbonari, Metternich's police, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c80 bg, Restoration and uprisings, Milan, Carbonari, Metternich's police, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Restoration and uprisings, Milan, Carbonari, Metternich's police, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c80 map, illustrated fantasy parchment map seen from above, Restoration and uprisings, Milan, Carbonari, Metternich's police, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Austrian police, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
+3. c80 mob0, Austrian police, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
 
-4. Carbonaro rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
+4. c80 mob1, Carbonaro rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
 
-5. gendarme, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
+5. c80 mob2, gendarme, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
 
-6. conspirator, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
+6. c80 mob3, conspirator, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Restoration and uprisings, Milan, Carbonari, Metternich's police
 
-7. Klemens von Metternich, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c80 boss sprite, Klemens von Metternich, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Restoration and uprisings, Milan, Carbonari, Metternich's police, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

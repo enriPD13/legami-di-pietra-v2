@@ -1,13 +1,13 @@
-1. Athens of Pericles, Acropolis under construction, agora, triremes, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c16 bg, Athens of Pericles, Acropolis under construction, agora, triremes, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Athens of Pericles, Acropolis under construction, agora, triremes, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c16 map, illustrated fantasy parchment map seen from above, Athens of Pericles, Acropolis under construction, agora, triremes, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Athenian hoplite, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
+3. c16 mob0, Athenian hoplite, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
 
-4. angry sophist with scroll, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
+4. c16 mob1, angry sophist with scroll, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
 
-5. bronze owl automaton, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
+5. c16 mob2, bronze owl automaton, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
 
-6. trireme rower, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
+6. c16 mob3, trireme rower, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Athens of Pericles, Acropolis under construction, agora, triremes
 
-7. Aspasia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c16 boss sprite, Aspasia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Athens of Pericles, Acropolis under construction, agora, triremes, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

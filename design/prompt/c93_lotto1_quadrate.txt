@@ -1,13 +1,13 @@
-1. pulp 1930s adventure, lost temples, seaplanes, idols, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c93 bg, pulp 1930s adventure, lost temples, seaplanes, idols, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, pulp 1930s adventure, lost temples, seaplanes, idols, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c93 map, illustrated fantasy parchment map seen from above, pulp 1930s adventure, lost temples, seaplanes, idols, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. mummy, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
+3. c93 mob0, mummy, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
 
-4. pulp mercenary, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
+4. c93 mob1, pulp mercenary, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
 
-5. living idol, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
+5. c93 mob2, living idol, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
 
-6. temple snake, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
+6. c93 mob3, temple snake, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: pulp 1930s adventure, lost temples, seaplanes, idols
 
-7. Rita Malloy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c93 boss sprite, Rita Malloy, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: pulp 1930s adventure, lost temples, seaplanes, idols, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

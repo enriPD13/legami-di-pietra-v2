@@ -1,13 +1,13 @@
-1. cyberpunk simulation, neon megacity, glitches, agents, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c103 bg, cyberpunk simulation, neon megacity, glitches, agents, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, cyberpunk simulation, neon megacity, glitches, agents, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c103 map, illustrated fantasy parchment map seen from above, cyberpunk simulation, neon megacity, glitches, agents, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. simulation agent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
+3. c103 mob0, simulation agent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
 
-4. glitch creature, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
+4. c103 mob1, glitch creature, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
 
-5. street cyborg, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
+5. c103 mob2, street cyborg, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
 
-6. surveillance drone, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
+6. c103 mob3, surveillance drone, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: cyberpunk simulation, neon megacity, glitches, agents
 
-7. Hex, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c103 boss sprite, Hex, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: cyberpunk simulation, neon megacity, glitches, agents, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

@@ -1,13 +1,13 @@
-1. Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c32 bg, Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c32 map, illustrated fantasy parchment map seen from above, Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Green faction charioteer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
+3. c32 mob0, Green faction charioteer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
 
-4. Nika riot rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
+4. c32 mob1, Nika riot rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
 
-5. Byzantine scholae guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
+5. c32 mob2, Byzantine scholae guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
 
-6. golden mechanical lion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
+6. c32 mob3, golden mechanical lion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races
 
-7. Giustiniano I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c32 boss sprite, Giustiniano I, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Byzantium of Justinian, Hagia Sophia, Hippodrome chariot races, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

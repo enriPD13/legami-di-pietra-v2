@@ -1,13 +1,13 @@
-1. Ottoman siege, Golden Horn chain, Genoese defenders, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c57 bg, Ottoman siege, Golden Horn chain, Genoese defenders, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Ottoman siege, Golden Horn chain, Genoese defenders, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c57 map, illustrated fantasy parchment map seen from above, Ottoman siege, Golden Horn chain, Genoese defenders, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Ottoman bombardier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
+3. c57 mob0, Ottoman bombardier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
 
-4. Genoese marine, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
+4. c57 mob1, Genoese marine, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
 
-5. living galley prow, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
+5. c57 mob2, living galley prow, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
 
-6. whirling dervish, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
+6. c57 mob3, whirling dervish, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Ottoman siege, Golden Horn chain, Genoese defenders
 
-7. Anna Notaras, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c57 boss sprite, Anna Notaras, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Ottoman siege, Golden Horn chain, Genoese defenders, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

@@ -80,7 +80,7 @@ async def main():
     w('> Generata da `tools/grafica/guida.py` (dati: il gioco, `tools/grafica/guida_dati.txt`, `design/epoche.md`, `design/filler.md`). Non modificare a mano: cambia i dati e rigenera.\n')
     w('## Come si usa\n')
     w('1. **Un capitolo alla volta**, nell\'ordine della guida. Ogni capitolo ha una lista di controllo con tutte le immagini, il nome del file e il prompt.')
-    w('2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono lotti pronti in `design/prompt/` da al massimo 10 prompt: `cNN_lottoK_quadrate.txt` (forma Square) e `cNN_lottoK_verticali.txt` (forma Portrait), prompt numerati da 1 per tutto il capitolo, con l\'elenco numero → nome del file in `cNN_nomi.txt`. Si incollano in un\'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.')
+    w('2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono lotti pronti in `design/prompt/` da al massimo 10 prompt: `cNN_lottoK_quadrate.txt` (forma Square) e `cNN_lottoK_verticali.txt` (forma Portrait), prompt numerati da 1 per tutto il capitolo e che cominciano con il codice del file (es. «c04 mob0»: l\'estensione usa l\'inizio del prompt come nome del file, così Claude riconosce ogni immagine), con l\'elenco numero → nome del file in `cNN_nomi.txt`. Si incollano in un\'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.')
     w('3. **Scelta:** se per un prompt escono più immagini, si tiene la migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.')
     w('4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.')
     w('5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.\n')
@@ -152,7 +152,7 @@ async def main():
         for q in sorted(C['sets'], key=lambda q: q['cls']):
             cn, ci, ce = CLS[q['cls']]
             item(f'{pre}_set_{cn.lower()}', f'Set {q["n"]} · {cn} {ci} · {q["t"]} · arma: {q["wn"]}',
-                 f'game item sheet, 8 separate items on a plain white background in a 4x2 grid: {WK_EN[q["wk"]]}, {", ".join(PIECES_EN[q["cls"]])}, matching {CLS_EN[q["cls"]]} equipment set, dominant color {ce}, {TIER_EN[q["ti"]]}, theme: {setting}, no text')
+                 f'{setting.split(",")[0]} {CLS_EN[q["cls"]]} equipment set, themed on: {setting}: {WK_EN[q["wk"]]}, {", ".join(PIECES_EN[q["cls"]])}, all dyed {ce}, {TIER_EN[q["ti"]]}, game item sheet, 8 separate items on plain white background, no text')
         w('\n*Totale capitolo: %d immagini da generare.*' % len(items)); tot += len(items)
     w('\n---\n\n## Finali (dopo il capitolo 104)\n')
     for k, t in fin:
@@ -178,7 +178,7 @@ async def main():
             for P in parts:
                 k += 1; lines = []
                 for f, pr in P:
-                    n += 1; lines.append(f'{n}. {pr}'); nomi.append(f'{n}\t{f}\tlotto {k} ({forma})')
+                    n += 1; lines.append(f'{n}. {f.replace("_", " ")}, {pr}'); nomi.append(f'{n}\t{f}\tlotto {k} ({forma})')
                 (d / f'{pre}_lotto{k}_{forma}.txt').write_text('\n\n'.join(lines) + '\n')
         (d / f'{pre}_nomi.txt').write_text('\n'.join(nomi) + '\n')
 asyncio.run(main())

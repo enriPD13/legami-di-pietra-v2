@@ -1,13 +1,13 @@
-1. Viking Age, longships, fjords, Vinland coast, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c38 bg, Viking Age, longships, fjords, Vinland coast, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Viking Age, longships, fjords, Vinland coast, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c38 map, illustrated fantasy parchment map seen from above, Viking Age, longships, fjords, Vinland coast, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Viking raider, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
+3. c38 mob0, Viking raider, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
 
-4. berserker in bear skin, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
+4. c38 mob1, berserker in bear skin, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
 
-5. fjord wolf, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
+5. c38 mob2, fjord wolf, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
 
-6. Vinland coastal warrior, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
+6. c38 mob3, Vinland coastal warrior, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Viking Age, longships, fjords, Vinland coast
 
-7. Freydís Eiríksdóttir, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c38 boss sprite, Freydís Eiríksdóttir, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Viking Age, longships, fjords, Vinland coast, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

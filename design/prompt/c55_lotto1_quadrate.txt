@@ -1,13 +1,13 @@
-1. clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c55 bg, clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c55 map, illustrated fantasy parchment map seen from above, clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. brass clockwork soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
+3. c55 mob0, brass clockwork soldier, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
 
-4. ornithopter, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
+4. c55 mob1, ornithopter, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
 
-5. clockwork duelist, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
+5. c55 mob2, clockwork duelist, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
 
-6. mechanical lion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
+6. c55 mob3, mechanical lion, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops
 
-7. Caterina Sforza, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c55 boss sprite, Caterina Sforza, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

@@ -1,15 +1,15 @@
-14. British redcoat, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
+14. c76 mob0 carta, British redcoat, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
 
-15. minuteman, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
+15. c76 mob1 carta, minuteman, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
 
-16. Hessian soldier, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
+16. c76 mob2 carta, Hessian soldier, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
 
-17. Boston cannon crew, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
+17. c76 mob3 carta, Boston cannon crew, fantasy creature card illustration, American Revolution, Boston, Continental Army, redcoats in the background, dramatic, portrait format 2:3, no text
 
-18. Abigail Adams, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
+18. c76 boss carta, Abigail Adams, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: American Revolution, Boston, Continental Army, redcoats, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left
 
-19. George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+19. c76 recluta carta, George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
 
-20. George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
+20. c76 recluta suprema, George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, unleashing a spectacular special attack, a shining protective barrier over the team, red energy effects, epic anime key visual, portrait format 2:3, no text
 
-21. George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+21. c76 recluta v1 carta, George Washington, warrior hero, outfit dominated by red, adult man, heroic and aggressive look, classic armor or period clothing, setting: American Revolution, Boston, Continental Army, redcoats, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right

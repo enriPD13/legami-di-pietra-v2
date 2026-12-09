@@ -1,13 +1,13 @@
-1. fall of Constantinople 1453, Theodosian walls, great cannons, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c56 bg, fall of Constantinople 1453, Theodosian walls, great cannons, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, fall of Constantinople 1453, Theodosian walls, great cannons, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c56 map, illustrated fantasy parchment map seen from above, fall of Constantinople 1453, Theodosian walls, great cannons, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Janissary, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
+3. c56 mob0, Janissary, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
 
-4. living bombard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
+4. c56 mob1, living bombard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
 
-5. Byzantine wall defender, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
+5. c56 mob2, Byzantine wall defender, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
 
-6. Ottoman spahi cavalry, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
+6. c56 mob3, Ottoman spahi cavalry, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: fall of Constantinople 1453, Theodosian walls, great cannons
 
-7. Maometto II, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c56 boss sprite, Maometto II, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: fall of Constantinople 1453, Theodosian walls, great cannons, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

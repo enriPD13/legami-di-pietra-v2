@@ -1,13 +1,13 @@
-1. Three Kingdoms China and Silk Road, river battles, caravans, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c26 bg, Three Kingdoms China and Silk Road, river battles, caravans, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Three Kingdoms China and Silk Road, river battles, caravans, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c26 map, illustrated fantasy parchment map seen from above, Three Kingdoms China and Silk Road, river battles, caravans, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. Yellow Turban rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
+3. c26 mob0, Yellow Turban rebel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
 
-4. steppe horse archer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
+4. c26 mob1, steppe horse archer, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
 
-5. desert caravan raider, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
+5. c26 mob2, desert caravan raider, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
 
-6. paper talisman strategist, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
+6. c26 mob3, paper talisman strategist, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Three Kingdoms China and Silk Road, river battles, caravans
 
-7. Diaochan, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c26 boss sprite, Diaochan, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Three Kingdoms China and Silk Road, river battles, caravans, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

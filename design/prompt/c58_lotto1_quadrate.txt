@@ -1,13 +1,13 @@
-1. Age of Discovery, caravels, Atlantic ocean, Spanish court, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c58 bg, Age of Discovery, caravels, Atlantic ocean, Spanish court, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Age of Discovery, caravels, Atlantic ocean, Spanish court, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c58 map, illustrated fantasy parchment map seen from above, Age of Discovery, caravels, Atlantic ocean, Spanish court, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. mutinous sailor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
+3. c58 mob0, mutinous sailor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
 
-4. sea serpent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
+4. c58 mob1, sea serpent, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
 
-5. conquistador, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
+5. c58 mob2, conquistador, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
 
-6. giant parrot, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
+6. c58 mob3, giant parrot, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Age of Discovery, caravels, Atlantic ocean, Spanish court
 
-7. Isabella di Castiglia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c58 boss sprite, Isabella di Castiglia, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Age of Discovery, caravels, Atlantic ocean, Spanish court, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

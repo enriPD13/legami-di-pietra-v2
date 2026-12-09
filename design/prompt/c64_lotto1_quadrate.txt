@@ -1,13 +1,13 @@
-1. Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c64 bg, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c64 map, illustrated fantasy parchment map seen from above, Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. inquisitor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
+3. c64 mob0, inquisitor, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
 
-4. planetary orrery golem, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
+4. c64 mob1, planetary orrery golem, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
 
-5. Medici guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
+5. c64 mob2, Medici guard, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
 
-6. giant collector's beetle, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
+6. c64 mob3, giant collector's beetle, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition
 
-7. Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c64 boss sprite, Maria Sibylla Merian, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Scientific Revolution, Galileo's Pisa and Florence, telescopes, inquisition, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

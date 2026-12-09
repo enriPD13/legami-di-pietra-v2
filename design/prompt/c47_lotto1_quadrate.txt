@@ -1,13 +1,13 @@
-1. Templars and secret sect, Alamut fortress, hidden sanctuaries, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c47 bg, Templars and secret sect, Alamut fortress, hidden sanctuaries, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Templars and secret sect, Alamut fortress, hidden sanctuaries, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c47 map, illustrated fantasy parchment map seen from above, Templars and secret sect, Alamut fortress, hidden sanctuaries, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. hidden-blade fedayin, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
+3. c47 mob0, hidden-blade fedayin, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
 
-4. Templar guardian, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
+4. c47 mob1, Templar guardian, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
 
-5. Alamut sentinel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
+5. c47 mob2, Alamut sentinel, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
 
-6. grail shadow wraith, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
+6. c47 mob3, grail shadow wraith, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Templars and secret sect, Alamut fortress, hidden sanctuaries
 
-7. Sibilla di Gerusalemme, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c47 boss sprite, Sibilla di Gerusalemme, historical or legendary figure turned boss, beautiful adult woman, glamorous and dignified, elegant outfit that fully covers chest and hips, setting: Templars and secret sect, Alamut fortress, hidden sanctuaries, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text

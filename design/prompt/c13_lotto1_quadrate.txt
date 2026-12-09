@@ -1,13 +1,13 @@
-1. Phoenician thalassocracy, Carthage war harbor, sea gods, storms, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
+1. c13 bg, Phoenician thalassocracy, Carthage war harbor, sea gods, storms, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. illustrated fantasy parchment map seen from above, Phoenician thalassocracy, Carthage war harbor, sea gods, storms, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c13 map, illustrated fantasy parchment map seen from above, Phoenician thalassocracy, Carthage war harbor, sea gods, storms, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
-3. hippocampus sea horse, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
+3. c13 mob0, hippocampus sea horse, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
 
-4. Mediterranean pirate, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
+4. c13 mob1, Mediterranean pirate, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
 
-5. giant tide jellyfish, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
+5. c13 mob2, giant tide jellyfish, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
 
-6. Carthaginian marine, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
+6. c13 mob3, Carthaginian marine, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: Phoenician thalassocracy, Carthage war harbor, sea gods, storms
 
-7. Melqart, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
+7. c13 boss sprite, Melqart, historical or legendary figure turned boss, adult man, heroic and aggressive look, classic armor or period clothing, setting: Phoenician thalassocracy, Carthage war harbor, sea gods, storms, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
