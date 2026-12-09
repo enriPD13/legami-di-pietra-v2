@@ -979,3 +979,15 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .plx b{position:absolute;inset:0;display:grid;place-items:center;font:800 9px Nunito;text-shadow:0 1px 1px #000}
 .crr .rkb{font-size:22px;margin-right:6px}
 .pt.flip{transform:scaleX(-1)}
+/* traguardi */
+#topbar .plb,#topbar .tgbtn{display:inline-flex;vertical-align:middle}
+.tgbtn{position:relative;align-items:center;gap:5px;margin:0 0 6px 6px;padding:5px 10px;border-radius:20px;border:1.5px solid #ffd36b88;background:#1a1030d9;color:#ffe9a8;font:800 13px Nunito;cursor:pointer}
+.tgbtn .tgi{font-size:17px}.tgbtn.dot::after{content:'';position:absolute;top:-2px;right:-2px;width:11px;height:11px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
+.tgb{width:44px;height:48px;flex:none;filter:drop-shadow(0 0 4px #0008)}.tgb.off{opacity:.65}
+.tgr .tgb:not(.off){filter:drop-shadow(0 0 5px #fff6) drop-shadow(0 0 3px #000)}
+.tgr{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;background:#0005;border:1px solid #ffffff1a}
+.tgr.rdy{border-color:#ffd21a;box-shadow:0 0 8px #ffd21a55 inset}
+.tgt{flex:1;min-width:0}.tgt b{display:block;font:800 13px/1.2 Nunito;color:#fff}.tgt small{display:block;font:700 10px Nunito;color:#cdb8ff;margin:1px 0 4px}
+.plrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}.plrow .plb,.plrow .tgbtn{margin:0}
+.tgbtn{display:inline-flex;width:max-content}
+.tgb.rb{animation:rkhue 3s linear infinite}

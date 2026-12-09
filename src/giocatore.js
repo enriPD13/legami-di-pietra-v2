@@ -25,7 +25,7 @@ async function plFlush(){const p=plS();if(plBusy||!p.pend.length)return;if($('v-
   $('pkov').classList.add('on');await rwPop(list,`Livello giocatore ${L}!`);if(cards.length){await cardReveal(cards,{title:`Livello ${L}`,chest:1})}$('pkov').classList.remove('on');$('pkov').innerHTML=''}}finally{plBusy=false;plDraw()}}
 /* badge del livello nel menu principale */
 function plDraw(){const p=plS();let b=document.getElementById('plbadge');const top=document.getElementById('topbar');if(!top)return;
- if(!b){b=document.createElement('button');b.type='button';b.id='plbadge';b.className='plb';b.onclick=plOpen;top.prepend(b)}
+ if(!b){let row=document.getElementById('plrow');if(!row){row=document.createElement('div');row.id='plrow';row.className='plrow';top.prepend(row)}b=document.createElement('button');b.type='button';b.id='plbadge';b.className='plb';b.onclick=plOpen;row.prepend(b)}
  const need=PLXP(p.lv),pc=p.lv>=PL_MAX?100:Math.round(p.xp/need*100);
  b.innerHTML=`<span class="plv"><small>LIV</small>${p.lv}</span><span class="plx"><i style="width:${pc}%"></i><b>${p.lv>=PL_MAX?'MAX':p.xp+' / '+need+' PE'}</b></span>`;b.setAttribute('aria-label',`Livello giocatore ${p.lv}`)}
 function plOpen(){const p=plS(),nx=[p.lv+1,p.lv+2,p.lv+3].filter(L=>L<=PL_MAX);
