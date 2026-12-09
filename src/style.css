@@ -1031,5 +1031,19 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .items .shn,.items .shh{grid-column:1/-1;margin:2px 0 0}.items .shh{font:900 16px Cinzel,serif;color:#ffd36b;margin-top:6px}
 .shc{position:relative;flex:none;width:46px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;border:2px solid var(--nc,#e8b85a88);box-shadow:0 0 8px var(--nc,#0000)}
 .shc img{width:100%;height:100%;object-fit:cover}.shc.mob{background:#1a1130}.shc.mob img{object-fit:contain}.shc .rkb{position:absolute;top:1px;left:1px;font-size:9px}
-.shi.sold{opacity:.55}
+
 .shq{font-size:12px;font-weight:800;color:#ffd36b}
+/* schedine del negozio: bordo neon del colore della rarità, la carta come sfondo */
+.shi{position:relative;aspect-ratio:3/4.3;border-radius:14px;overflow:hidden;border:3px solid var(--nc);background:#140c26;
+ box-shadow:0 0 0 1px #000,0 0 14px color-mix(in srgb,var(--nc) 70%,transparent),inset 0 0 18px color-mix(in srgb,var(--nc) 45%,transparent);display:flex;flex-direction:column;justify-content:flex-end}
+.shi .shbg{position:absolute;inset:0;background:var(--sbg) center 18%/cover no-repeat}
+.shi.fit .shbg{background-size:contain;background-position:center 30%;background-color:#1f1438}
+.shi .shbg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0000 38%,#0009 58%,#000e 100%)}
+.shi .shic{position:absolute;inset:14% 22% 46%;display:grid;place-items:center}.shi .shic svg{width:100%;height:100%}
+.shi .shtop{position:absolute;top:5px;left:5px;right:5px;display:flex;justify-content:space-between;align-items:flex-start;z-index:1}
+.shi .shtop .rkb{font-size:12px}.shi .shtop .cxh{position:static;width:22px;height:22px}
+.shi .shbot{position:relative;padding:6px 7px 7px;display:flex;flex-direction:column;gap:2px;text-shadow:0 1px 3px #000}
+.shi .shbot b{font:900 13px/1.15 Cinzel,serif;color:#fff}.shi .shbot small{font-size:11px;opacity:.9;line-height:1.2}
+.shi .shbot .btn2{margin-top:3px;padding:6px 4px;font-size:13px;border-color:var(--nc)}
+.shi.sold{filter:grayscale(.8) brightness(.6)}
+.shi.lmax{border-image:linear-gradient(135deg,#ff3a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff) 1;animation:rkhue 4s linear infinite}
