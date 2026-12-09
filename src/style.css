@@ -249,7 +249,7 @@ nav button:disabled{opacity:.45}
 .pk{scroll-snap-align:start}
 .pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 85%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 65%),linear-gradient(180deg,#0000 55%,#0008),var(--pbg) center/cover;overflow:hidden}/* copertina: sfondo di battaglia del capitolo */
 .pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
-.pkx .pkc0{left:-14%;width:66%;height:84%}.pkx .pkc2{right:-14%;width:66%;height:84%}.pkx .pkc1{left:12%;width:76%;height:102%;z-index:1}
+.pkx .pkc0{left:-10%;width:66%;height:96%;z-index:1}.pkx .pkc1{right:-10%;width:66%;height:96%}
 .pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
 .stam{margin:6px 0 10px}.sbar{position:relative;height:12px;border-radius:8px;background:#0006;overflow:hidden;border:1px solid #e8b85a55}.sbar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#6ad0ff,#ffd36a)}.sbar .tick{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#000a}

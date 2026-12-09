@@ -267,7 +267,7 @@ nav button:disabled{opacity:.45}
 .pk{scroll-snap-align:start}
 .pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 85%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 65%),linear-gradient(180deg,#0000 55%,#0008),var(--pbg) center/cover;overflow:hidden}/* copertina: sfondo di battaglia del capitolo */
 .pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
-.pkx .pkc0{left:-14%;width:66%;height:84%}.pkx .pkc2{right:-14%;width:66%;height:84%}.pkx .pkc1{left:12%;width:76%;height:102%;z-index:1}
+.pkx .pkc0{left:-10%;width:66%;height:96%;z-index:1}.pkx .pkc1{right:-10%;width:66%;height:96%}
 .pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
 .stam{margin:6px 0 10px}.sbar{position:relative;height:12px;border-radius:8px;background:#0006;overflow:hidden;border:1px solid #e8b85a55}.sbar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#6ad0ff,#ffd36a)}.sbar .tick{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#000a}
@@ -1042,10 +1042,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.133 · aggiornato il 09/12/2026 19:30</div>
+<div id="verTag">v2.134 · aggiornato il 09/12/2026 19:30</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209193002';if(location.protocol==='file:')return;
+(function(){var B='20261209193043';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3032,7 +3032,7 @@ let packSel=0,bTimer=null;
 function renderBuste(){if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
  $('buste').innerHTML=`<div class="bres"><span title="Clessidre busta">⏳ ${c.hg}</span><span title="Clessidre Scelta">⌛ ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
- <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.exp?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.exp?`<span class="pkart" style="--pbg:url(${p.bg})">${p.chibi.map((u,k)=>`<i class="pkc${k}" style="background-image:url(${u})"></i>`).join('')}</span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
+ <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.chibi?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.chibi?`<span class="pkart" style="--pbg:url(${p.bg})">${p.chibi.map((u,k)=>`<i class="pkc${k}" style="background-image:url(${u})"></i>`).join('')}</span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
  <div class="row2"><button type="button" class="btn" id="openPk"${avail<1?' disabled':''}>Apri ${esc(P.n.replace('Busta ','busta '))}</button>${avail<1?`<button type="button" class="btn2" id="useHg"${c.hg<1?' disabled':''}>Usa clessidre</button>`:''}</div>
@@ -4433,9 +4433,11 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
  ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
  const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp?v=6',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
  EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,bg:'img/bg_'+(L.bg||'map')+'.jpg',
-  chibi:[spr(L.bs),rcOk?'img/spr_rc_'+rid+'.webp?v=6':spr(L.mob[0]),spr(elite)],
+  chibi:[rcOk?'img/spr_rc_'+rid+'.webp?v=6':spr(L.mob[0]),spr(L.bs)],/* i due personaggi principali: recluta (a sinistra, guarda a destra) e boss */
   arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
 PACKS.push(...EXP_PACKS);
+/* le tre buste base con la stessa veste: sfondo di battaglia e due eroine di quella busta */
+[['valle','bg_battle',['warriorChibi','archerChibi']],['antichi','bg_roma',['rogueChibi','cleopatraChibi']],['futuri','bg_neon',['mageChibi','kaoriChibi']]].forEach(([id,bg,ch])=>{const P=PACKS.find(p=>p.id===id);if(P){P.bg='img/'+bg+'.jpg';P.chibi=ch.map(k=>A[k]).filter(Boolean)}});
 const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 
