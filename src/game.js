@@ -468,8 +468,8 @@ let newsAn=null,newsK='';function newsTick(){const sp=$('newsTxt');if(!sp)return
  if(!bw||!sw)return;if(newsAn&&newsK===k&&newsAn.playState==='running')return;if(newsAn)newsAn.cancel();newsK=k;
  /* animazione sul compositor: niente calcoli a ogni fotogramma */
  newsAn=sp.animate([{transform:`translate3d(${bw}px,0,0)`},{transform:`translate3d(${-sw}px,0,0)`}],{duration:(bw+sw)/45*1000,iterations:Infinity})}
-function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,s)=>a+(S.stars[s.id]||0),0),lv=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/4),stones=[1,2,3].filter(chDone).length;
- $('res').innerHTML=`<span><i>⚔</i>Liv. squadra ${lv}</span><span><i>★</i>${tot} / ${MAIN.length*3}</span><span><i>◆</i>Pietre ${stones} / 3</span>`;
+function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,s)=>a+(S.stars[s.id]||0),0),lv=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/4),CHS=Object.keys(CHAPTERS).map(Number).filter(n=>n>0),stones=CHS.filter(chDone).length;/* un frammento della Pietra Madre per ogni capitolo completato */
+ $('res').innerHTML=`<span><i>⚔</i>Liv. squadra ${lv}</span><span><i>★</i>${tot} / ${MAIN.length*3}</span><span title="Frammenti della Pietra Madre: uno per ogni capitolo completato"><i>◆</i>Frammenti ${stones} / ${CHS.length}</span>`;
  $('newsTxt').textContent=NEWS.join('   ·   ');newsTick();requestAnimationFrame(()=>{document.querySelector('.lob').style.setProperty('--st',($('topbar').offsetHeight+18)+'px')})}
 $('oQuest').onclick=()=>show('map');
 document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('Prossimamente: nel gioco originale era una modalità online'));
