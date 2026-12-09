@@ -265,9 +265,13 @@ nav button:disabled{opacity:.45}
 /* buste di espansione dei capitoli: fila scorrevole, tre personaggi del capitolo sul colore del capitolo */
 .pkrow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 16px)/3);overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
 .pk{scroll-snap-align:start}
-.pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 85%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 65%),linear-gradient(180deg,#0000 55%,#0008),var(--pbg) center/cover;overflow:hidden}/* copertina: sfondo di battaglia del capitolo */
-.pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
-.pkx .pkc0{left:-10%;width:66%;height:96%;z-index:1}.pkx .pkc1{right:-10%;width:66%;height:96%}
+.pkx .pkart{inset:6% 6% 24%;background:linear-gradient(180deg,var(--c1),#0009);overflow:hidden}/* copertina: tre triangoli, uno per personaggio */
+.pkx .tri{position:absolute;inset:0}.pkx .tri u{position:absolute;background:center 15%/cover no-repeat}
+.pkx .t0{clip-path:polygon(0 0,100% 0,50% 100%)}.pkx .t0 u{left:10%;width:80%;top:0;height:100%}
+.pkx .t1{clip-path:polygon(0 0,50% 100%,0 100%)}.pkx .t1 u{left:-8%;width:60%;top:16%;height:90%}
+.pkx .t2{clip-path:polygon(100% 0,100% 100%,50% 100%)}.pkx .t2 u{right:-8%;width:60%;top:16%;height:90%}
+.pkx .trs .tri u{background-size:contain;background-position:center bottom}
+.pkx .pkart svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.pkx .pkart path{fill:none;stroke:var(--c2);stroke-width:1.6;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 2px #000)}
 .pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
 .stam{margin:6px 0 10px}.sbar{position:relative;height:12px;border-radius:8px;background:#0006;overflow:hidden;border:1px solid #e8b85a55}.sbar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#6ad0ff,#ffd36a)}.sbar .tick{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#000a}
@@ -1042,10 +1046,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.135 · aggiornato il 09/12/2026 19:32</div>
+<div id="verTag">v2.136 · aggiornato il 09/12/2026 19:37</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209193221';if(location.protocol==='file:')return;
+(function(){var B='20261209193752';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3032,7 +3036,7 @@ let packSel=0,bTimer=null;
 function renderBuste(){if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
  $('buste').innerHTML=`<div class="bres"><span title="Clessidre busta">⏳ ${c.hg}</span><span title="Clessidre Scelta">⌛ ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
- <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.chibi?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.chibi?`<span class="pkart" style="--pbg:url(${p.bg})">${p.chibi.map((u,k)=>`<i class="pkc${k}" style="background-image:url(${u})"></i>`).join('')}</span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
+ <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.tri?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.tri?`<span class="pkart${p.trs?' trs':''}">${p.tri.map((u,k)=>`<i class="tri t${k}"><u style="background-image:url(${u})"></u></i>`).join('')}<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0L50 100L100 0"/></svg></span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
  <div class="row2"><button type="button" class="btn" id="openPk"${avail<1?' disabled':''}>Apri ${esc(P.n.replace('Busta ','busta '))}</button>${avail<1?`<button type="button" class="btn2" id="useHg"${c.hg<1?' disabled':''}>Usa clessidre</button>`:''}</div>
@@ -4433,11 +4437,11 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
  ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
  const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp?v=6',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
  EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,bg:'img/bg_'+(L.bg||'map')+'.jpg',
-  chibi:[rcOk?'img/spr_rc_'+rid+'.webp?v=6':spr(L.mob[0]),spr(L.bs)],/* i due personaggi principali: recluta (a sinistra, guarda a destra) e boss */
+  tri:art?[rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${L.bs}.jpg`,`img/ill_${elite}.jpg`]:[rcOk?'img/spr_rc_'+rid+'.webp?v=6':spr(L.mob[0]),spr(L.bs),spr(elite)],trs:!art,/* copertina in 3 triangoli: recluta al centro, boss a sinistra, nemico a destra (immagini illustrate; chibi dove la grafica manca) */
   arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
 PACKS.push(...EXP_PACKS);
-/* le tre buste base con la stessa veste: sfondo di battaglia e due eroine di quella busta */
-[['valle','bg_battle',['warriorChibi','archerChibi']],['antichi','bg_roma',['rogueChibi','cleopatraChibi']],['futuri','bg_neon',['mageChibi','kaoriChibi']]].forEach(([id,bg,ch])=>{const P=PACKS.find(p=>p.id===id);if(P){P.bg='img/'+bg+'.jpg';P.chibi=ch.map(k=>A[k]).filter(Boolean)}});
+/* le tre buste base con la stessa copertina a 3 triangoli: Valle = Silvana, Treant, goblin; Portali Antichi = Cleopatra, Cesare, Tomoe; Portali Futuri = Kaori, Ix-9, Vipra */
+[['valle',[A.archerCard,'img/ill_treant.jpg','img/ill_goblin.jpg']],['antichi',[A.cleopatraCard,A.cesareCard,A.tomoeCard]],['futuri',[A.kaoriCard,A.ix9Card,A.vipraCard]]].forEach(([id,t])=>{const P=PACKS.find(p=>p.id===id);if(P&&t.every(Boolean))P.tri=t});
 const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 

@@ -247,9 +247,13 @@ nav button:disabled{opacity:.45}
 /* buste di espansione dei capitoli: fila scorrevole, tre personaggi del capitolo sul colore del capitolo */
 .pkrow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 16px)/3);overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
 .pk{scroll-snap-align:start}
-.pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 85%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 65%),linear-gradient(180deg,#0000 55%,#0008),var(--pbg) center/cover;overflow:hidden}/* copertina: sfondo di battaglia del capitolo */
-.pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
-.pkx .pkc0{left:-10%;width:66%;height:96%;z-index:1}.pkx .pkc1{right:-10%;width:66%;height:96%}
+.pkx .pkart{inset:6% 6% 24%;background:linear-gradient(180deg,var(--c1),#0009);overflow:hidden}/* copertina: tre triangoli, uno per personaggio */
+.pkx .tri{position:absolute;inset:0}.pkx .tri u{position:absolute;background:center 15%/cover no-repeat}
+.pkx .t0{clip-path:polygon(0 0,100% 0,50% 100%)}.pkx .t0 u{left:10%;width:80%;top:0;height:100%}
+.pkx .t1{clip-path:polygon(0 0,50% 100%,0 100%)}.pkx .t1 u{left:-8%;width:60%;top:16%;height:90%}
+.pkx .t2{clip-path:polygon(100% 0,100% 100%,50% 100%)}.pkx .t2 u{right:-8%;width:60%;top:16%;height:90%}
+.pkx .trs .tri u{background-size:contain;background-position:center bottom}
+.pkx .pkart svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.pkx .pkart path{fill:none;stroke:var(--c2);stroke-width:1.6;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 2px #000)}
 .pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
 .stam{margin:6px 0 10px}.sbar{position:relative;height:12px;border-radius:8px;background:#0006;overflow:hidden;border:1px solid #e8b85a55}.sbar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#6ad0ff,#ffd36a)}.sbar .tick{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#000a}
