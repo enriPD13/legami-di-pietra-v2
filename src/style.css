@@ -1077,3 +1077,4 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .shi.sq .shbg{position:relative;inset:auto;width:100%}.shi.sq .shbg::after{background:linear-gradient(180deg,#0000 55%,#000c)}
 .shi.sq .shbot{padding:4px 5px 6px;background:#0b0716}.shi.sq .shbot b{font-size:11px}.shi.sq .shbot small{font-size:9.5px}
 .shi.sq .shbot .btn2{font-size:11px;padding:4px 2px}.shi.sq .shtop .rkb{display:none}.shi.sq .shq{font-size:10px}
+#errbar{position:fixed;left:10px;right:10px;top:calc(env(safe-area-inset-top) + 8px);z-index:99;background:#5a0a1aee;border:1px solid #ff6a8a;border-radius:12px;padding:8px 12px;color:#fff;font:600 13px Nunito,sans-serif;box-shadow:0 6px 18px #000a}

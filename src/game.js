@@ -388,6 +388,9 @@ function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*VER[hv
 function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
 const appEl=()=>document.querySelector('.app')||document.scrollingElement;const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+/* errori: invece di bloccare in silenzio, mostra un avviso con il motivo (utile per le segnalazioni) */
+function errBar(m){try{let b=document.getElementById('errbar');if(!b){b=document.createElement('div');b.id='errbar';b.onclick=()=>b.remove();document.body.appendChild(b)}b.textContent='⚠ Qualcosa non ha funzionato: '+String(m).slice(0,160)+' (tocca per chiudere)';clearTimeout(errBar.h);errBar.h=setTimeout(()=>b.remove(),12000)}catch(_){}}
+addEventListener('error',e=>errBar(e.message||e.error));addEventListener('unhandledrejection',e=>errBar(e.reason&&(e.reason.message||e.reason)));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
 function setGold(){$('goldv').textContent=S.gold.toLocaleString('it-IT');if($('diav'))$('diav').textContent=(S.dia==null?100:S.dia).toLocaleString('it-IT')}
 /* navigazione */
