@@ -1085,13 +1085,15 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #v-shop .dsec small{font:600 11px Nunito,sans-serif;color:var(--mute);margin-left:4px}
 .shi.obsf .shbg{filter:hue-rotate(230deg) saturate(1.3) brightness(.85)}
 .shi .shtop .rkb[style]{color:var(--nc);border-color:var(--nc);font-size:10px;letter-spacing:.5px}
+#v-shop .banner{display:none}/* il titolo «Bottega» sta nella barra in alto */
+#v-shop .shtabs{margin-top:6px!important}
 </style>
 </head>
 <body>
-<div id="verTag">v2.153 · aggiornato il 09/12/2026 20:40</div>
+<div id="verTag">v2.154 · aggiornato il 09/12/2026 20:41</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209204033';if(location.protocol==='file:')return;
+(function(){var B='20261209204106';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2894,7 +2896,7 @@ function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clear
 function setGold(){$('goldv').textContent=S.gold.toLocaleString('it-IT');if($('diav'))$('diav').textContent=(S.dia==null?100:S.dia).toLocaleString('it-IT')}
 /* navigazione */
 function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
- if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop')renderShop();setGold();appEl().scrollTop=0}
+ if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
 const unlocked=i=>i===0||(STAGES[i].world==='bonus'&&!bonusOk(STAGES[i].ch)?false:(STAGES[i].world?STAGES[i].wi===0:false)||(S.stars[STAGES[i-1].id]||0)>0);

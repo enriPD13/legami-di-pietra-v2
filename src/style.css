@@ -1067,3 +1067,5 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #v-shop .dsec small{font:600 11px Nunito,sans-serif;color:var(--mute);margin-left:4px}
 .shi.obsf .shbg{filter:hue-rotate(230deg) saturate(1.3) brightness(.85)}
 .shi .shtop .rkb[style]{color:var(--nc);border-color:var(--nc);font-size:10px;letter-spacing:.5px}
+#v-shop .banner{display:none}/* il titolo «Bottega» sta nella barra in alto */
+#v-shop .shtabs{margin-top:6px!important}
