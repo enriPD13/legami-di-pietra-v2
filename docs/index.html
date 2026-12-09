@@ -262,6 +262,13 @@ nav button:disabled{opacity:.45}
 .pk.sel{border-color:var(--c2);transform:translateY(-6px);box-shadow:0 10px 24px #000a,0 0 18px var(--c2)}
 .pkart{position:absolute;inset:14% 10% 34%;border-radius:8px;background:var(--img) center/cover;box-shadow:0 0 0 2px #ffffff55}
 .pk b{position:relative;font:900 12px/1.15 Cinzel;text-shadow:0 2px 4px #000}
+/* buste di espansione dei capitoli: fila scorrevole, tre personaggi del capitolo sul colore del capitolo */
+.pkrow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 16px)/3);overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
+.pk{scroll-snap-align:start}
+.pkx .pkart{inset:6% 6% 24%;background:radial-gradient(circle at 50% 70%,var(--c2),transparent 70%),linear-gradient(180deg,#ffffff18,#0006);overflow:hidden}
+.pkx .pkart i{position:absolute;bottom:0;background:center bottom/contain no-repeat;filter:drop-shadow(0 2px 3px #000a)}
+.pkx .pkc0{left:-14%;width:66%;height:84%}.pkx .pkc2{right:-14%;width:66%;height:84%}.pkx .pkc1{left:12%;width:76%;height:102%;z-index:1}
+.pkx b{font-size:10.5px}
 .pkd{margin:8px 2px}
 .stam{margin:6px 0 10px}.sbar{position:relative;height:12px;border-radius:8px;background:#0006;overflow:hidden;border:1px solid #e8b85a55}.sbar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#6ad0ff,#ffd36a)}.sbar .tick{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#000a}
 .stxt{font-size:13px;margin-top:4px}
@@ -1012,10 +1019,10 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 </style>
 </head>
 <body>
-<div id="verTag">v2.121 · aggiornato il 09/12/2026 19:11</div>
+<div id="verTag">v2.122 · aggiornato il 09/12/2026 19:13</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261209191148';if(location.protocol==='file:')return;
+(function(){var B='20261209191350';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2999,10 +3006,10 @@ function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(en
  return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):`<span class="cr">${RAR[card.r].s}</span>`}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
-function renderBuste(){const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
+function renderBuste(){if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
  $('buste').innerHTML=`<div class="bres"><span title="Clessidre busta">⏳ ${c.hg}</span><span title="Clessidre Scelta">⌛ ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
- <div class="pkrow">${PACKS.map((p,i)=>`<button type="button" class="pk${i===packSel?' sel':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})"><span class="pkart"></span><b>${esc(p.n)}</b></button>`).join('')}</div>
+ <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.exp?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.exp?`<span class="pkart">${p.chibi.map((u,k)=>`<i class="pkc${k}" style="background-image:url(${u})"></i>`).join('')}</span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
  <div class="row2"><button type="button" class="btn" id="openPk"${avail<1?' disabled':''}>Apri ${esc(P.n.replace('Busta ','busta '))}</button>${avail<1?`<button type="button" class="btn2" id="useHg"${c.hg<1?' disabled':''}>Usa clessidre</button>`:''}</div>
@@ -4376,6 +4383,26 @@ STAGES.forEach(st=>{if(st.world!=='bonus'||!BONUS_AT[st.ch])return;const c=BONUS
 /* salvataggi di prima dei filler a 7 livelli: il boss era il livello 5, ora è il 7 */
 if(!S.fl7){EPOCHE.forEach((E,j)=>{if(E.kind!=='filler')return;const c=4+j,o=c+'-5',n=c+'-7';
  if(S.stars[o]!=null&&S.stars[n]==null){S.stars[n]=S.stars[o];delete S.stars[o];['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}});S.fl7=1;save()}
+
+/* ---- BUSTE DI ESPANSIONE: una per capitolo 4-104, si sblocca quando il capitolo è raggiungibile ----
+   Contengono le carte del capitolo: nemici, boss, la recluta e i set di equipaggiamento.
+   Grafica: due colori propri del capitolo (tonalità distribuite con l'angolo aureo, così capitoli vicini restano distinguibili)
+   e tre personaggi rappresentativi: boss, recluta e nemico scelto. */
+const EXP_PACKS=[];
+EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPTERS[c];if(!C)return;
+ const hu=Math.round(c*137.508)%360,c1=`hsl(${hu},62%,34%)`,c2=`hsl(${(hu+38)%360},92%,62%)`,art=!!EP_ART[c];
+ const addTo=(cid,make)=>{if(CARD[cid]){if(!CARD[cid].pack.includes(id))CARD[cid].pack.push(id)}else if(make)addCard(make)};
+ L.mob.forEach((k,i)=>{const e=EN[k];if(e)addTo('m:'+k,{id:'m:'+k,t:'mob',r:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=5',pack:[id],ch:c,cat:'best'})});
+ const eb=EN[E.boss];if(eb)addTo('m:'+E.boss,{id:'m:'+E.boss,t:'boss',r:3,n:eb.n,img:'img/spr_'+L.bs+'.webp?v=5',pack:[id],ch:c,cat:'best'});
+ const rid=E.rec&&E.rec.id,rh=rid&&HERO[rid];if(rh)addTo('h:'+rid);
+ ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
+ const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp?v=5',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
+ EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,
+  chibi:[spr(L.bs),rcOk?'img/spr_rc_'+rid+'.webp?v=5':spr(L.mob[0]),spr(elite)],
+  arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
+PACKS.push(...EXP_PACKS);
+const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
+{const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 
 
 /* meccaniche della board (lockTurn / Ignite / door_crash del motore originale) */

@@ -281,3 +281,23 @@ STAGES.forEach(st=>{if(st.world!=='bonus'||!BONUS_AT[st.ch])return;const c=BONUS
 /* salvataggi di prima dei filler a 7 livelli: il boss era il livello 5, ora è il 7 */
 if(!S.fl7){EPOCHE.forEach((E,j)=>{if(E.kind!=='filler')return;const c=4+j,o=c+'-5',n=c+'-7';
  if(S.stars[o]!=null&&S.stars[n]==null){S.stars[n]=S.stars[o];delete S.stars[o];['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}});S.fl7=1;save()}
+
+/* ---- BUSTE DI ESPANSIONE: una per capitolo 4-104, si sblocca quando il capitolo è raggiungibile ----
+   Contengono le carte del capitolo: nemici, boss, la recluta e i set di equipaggiamento.
+   Grafica: due colori propri del capitolo (tonalità distribuite con l'angolo aureo, così capitoli vicini restano distinguibili)
+   e tre personaggi rappresentativi: boss, recluta e nemico scelto. */
+const EXP_PACKS=[];
+EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPTERS[c];if(!C)return;
+ const hu=Math.round(c*137.508)%360,c1=`hsl(${hu},62%,34%)`,c2=`hsl(${(hu+38)%360},92%,62%)`,art=!!EP_ART[c];
+ const addTo=(cid,make)=>{if(CARD[cid]){if(!CARD[cid].pack.includes(id))CARD[cid].pack.push(id)}else if(make)addCard(make)};
+ L.mob.forEach((k,i)=>{const e=EN[k];if(e)addTo('m:'+k,{id:'m:'+k,t:'mob',r:1,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[id],ch:c,cat:'best'})});
+ const eb=EN[E.boss];if(eb)addTo('m:'+E.boss,{id:'m:'+E.boss,t:'boss',r:3,n:eb.n,img:'img/spr_'+L.bs+'.webp',pack:[id],ch:c,cat:'best'});
+ const rid=E.rec&&E.rec.id,rh=rid&&HERO[rid];if(rh)addTo('h:'+rid);
+ ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
+ const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
+ EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,
+  chibi:[spr(L.bs),rcOk?'img/spr_rc_'+rid+'.webp':spr(L.mob[0]),spr(elite)],
+  arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
+PACKS.push(...EXP_PACKS);
+const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
+{const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
