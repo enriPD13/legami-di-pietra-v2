@@ -13,7 +13,7 @@ function doEvolve(h){const e=hev(h);if(!canEvolve(h))return false;const c=ensure
  for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
  S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
-const ISCOPY=[2,2,2,2,2,2,2],ISGOLD=[300,1200,4000,10000,25000,60000,150000];
+const ISCOPY=[2,2,2,2,2,2,2],ISGOLD=[50,150,500,1500,5000,15000,50000];
 const itemCopies=id=>S.inv.filter(x=>x.id===id).length;
 function itemBase(id){return S.inv.filter(x=>x.id===id).sort((a,b)=>(b.s||0)-(a.s||0)||(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0))[0]}
 /* fusione: bastano 2 esemplari con le stesse stelle; si fonde la coppia di livello più alto disponibile.
@@ -29,13 +29,14 @@ function itemVal(it,h){const m=clsM(it,h),g=itemSec(it),ab=ABIL[it.id]&&m===1?40
 function itemOffers(id){const out=[];const best=S.inv.filter(x=>x.id===id&&!equippedBy(x.u)).sort((a,b)=>(b.s||0)-(a.s||0))[0];if(!best)return out;const it=invItem(best.u),k=slotOf(it);if(k<0)return out;
  [...new Set(S.team)].forEach(hid=>{const h=HERO[hid],st=S.heroes[hid];if(it.cls&&it.cls!==h.cls)return;const cu=st.eq[k]&&invItem(st.eq[k]);
   if(!cu||itemVal(it,h)>itemVal(cu,h))out.push({h:hid,k,v:itemVal(it,h),t:`Equipaggia su ${h.name}${cu?' al posto di '+cu.n:' ('+GSLOT[k].n.toLowerCase()+')'}`,f:()=>{equipOn(h,best.u);save();toast(it.n+' su '+h.name)}})});return out}
-function verOffer(card){if(card.t!=='hero')return null;const h=HERO[card.hero],v=card.id[0];if(!owned(h)||VORD.indexOf(v)<=VORD.indexOf(hver(h)))return null;
- return{t:`Metti in campo ${h.name} ${VER[v].n} (+${Math.round((VER[v].b-1)*100)}% statistiche)`,f:()=>{S.heroes[h.id].ver=v;save();toast(h.name+': versione '+VER[v].n+' in campo')}}}
-function offersFor(cards){const seen=new Set(),out=[],best={};cards.forEach(card=>{if(seen.has(card.id))return;seen.add(card.id);const o=verOffer(card);if(o)out.push(o);if(card.t==='item')itemOffers(card.item).forEach(x=>{const key=x.h+'.'+x.k;if(!best[key]||x.v>best[key].v)best[key]=x})});return out.concat(Object.values(best).sort((a,b)=>b.v-a.v).slice(0,4))}
+function verOffer(card){if(card.t!=='hero')return null;const h=HERO[card.hero],line=card.id[0]==='v'?'v':'h';if(!h||!owned(h))return null;
+ const r=rkCounts(h,line).findIndex((n,k)=>k<RKMAX&&n>=2);if(r<0)return null;
+ return{t:`Fondi 2 carte ${RK[r].k} di ${h.name}${line==='v'?' (Variante)':''} → ${RK[r+1].k}${S.gold<FUSG[r+1]?' · servono '+FUSG[r+1]+' oro':''}`,f:()=>{if(doFuse(h,line,r))toast(h.name+': ora '+RK[rkOf(h,line)].n);else toast('Oro insufficiente')}}}
+function offersFor(cards){const seen=new Set(),out=[],best={};cards.forEach(card=>{if(seen.has(card.id))return;seen.add(card.id);const o=verOffer(card);if(o)out.push(o);if(card.t==='item'&&itemPair(card.item)){const it=ITEM[card.item],k=itemEvoCost(card.item);out.push({t:`Fondi 2 ${it.n} ${RK[k.s].k} → ${RK[k.s+1].k}${S.gold<k.g?' · servono '+k.g+' oro':''}`,f:()=>{const r=doEvolveItem(card.item);toast(r?it.n+': ora '+RK[r.s].n:'Oro insufficiente')}})}if(card.t==='item')itemOffers(card.item).forEach(x=>{const key=x.h+'.'+x.k;if(!best[key]||x.v>best[key].v)best[key]=x})});return out.concat(Object.values(best).sort((a,b)=>b.v-a.v).slice(0,4))}
 function offersHTML(list,pre){return list.length?`<div class="offers"><b>Puoi migliorare la squadra</b>${list.map((o,i)=>`<button type="button" class="btn2 wide" data-offer="${pre}${i}">${esc(o.t)}</button>`).join('')}</div>`:''}
 function bindOffers(root,list,pre,after){root.querySelectorAll('[data-offer^="'+pre+'"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=list[+b.dataset.offer.slice(pre.length)];o.f();b.disabled=true;b.textContent='✓ '+o.t;if(after)after()})}
 /* vecchi salvataggi: le copie accumulate diventano carte nell'album; ogni personaggio posseduto ha almeno la sua carta */
-HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();if(st.dup){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+st.dup;st.dup=0}if(owned(h)&&!c.cards['h:'+h.id])c.cards['h:'+h.id]=1});save();
+HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();if(st.dup){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+st.dup;st.dup=0}if(owned(h)&&!c.cards['h:'+h.id]&&!(st.rk||[]).some(n=>n>0))c.cards['h:'+h.id]=1});save();
 /* passaggio alle rarità (una volta): l'evoluzione raggiunta diventa la rarità (E2 → NC … E7 → L),
    le copie di Immersiva e Corona (messe da parte) tornano Comuni secondo il loro valore */
 if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[0,0,0,0,0,0,0,0];st.rkv=st.rkv||[0,0,0,0,0,0,0,0];
@@ -48,7 +49,7 @@ function heroCardFace(h,v){return cardHTML(h,v==='v'?'v':'h')}
 /* scala delle rarità di una linea: copie per rarità e tasti per fondere */
 function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
  return`<div class="fuse"><div class="fuh"><b>Rarità ${RK[top].n}</b><span class="note">Tetto livello ${RCAP[top]} · statistiche ×${RKM[top]}</span></div>
- <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>2 → ${RK[r+1].k}<small>${FUSG[r+1].toLocaleString('it-IT')} oro</small></button>`:''}</div>`).join('')}</div>
+ <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=2?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>2 → ${RK[r+1].k}<small>${a[r]>=2&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
  <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
  <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva. In campo va sempre la più rara.</p></div>`}
 async function fuseGo(h,line,r,after){const fr=cardHTML(h,line);let n=0;
@@ -87,8 +88,9 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
   <div class="ist"><span>Possedute</span><b>${n}</b></div>
   ${by?`<div class="ist"><span>Su</span><b>${esc(by.name)}</b></div>`:''}
   <div class="iabl">${chips}</div></div></div>
+ <p class="note">Le tue copie: ${RK.map((x,r)=>[x.k,S.inv.filter(y=>y.id===id&&(y.s||0)===r).length]).filter(z=>z[1]).map(z=>z[1]+' '+z[0]).join(' · ')||'nessuna'}. Si fondono due copie della stessa rarità.</p>
  ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${RK[k.s].k} → ${RK[k.s+1].k}</span></div>
- <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
+ <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${S.gold<k.g?`<p class="dwarn">Mancano ${(k.g-S.gold).toLocaleString('it-IT')} oro per fondere.</p>`:''}${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
  :k.b&&(k.b.s||0)<RKMAX?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
  ${offers.slice(0,2).map((o,i)=>`<button type="button" class="btn2 wide sm2" data-offer="i${i}">${esc(o.t)}</button>`).join('')}
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ◈ ${PTS_COST[x.r]}</p></div>`;

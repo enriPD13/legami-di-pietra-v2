@@ -945,3 +945,4 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .itl.nk .ccount{top:2px;right:2px;bottom:auto}
 .itl.nk .itl-who~.ccount{top:16px}
 .itl.nk{background:linear-gradient(160deg,#2a1f45,#140c24)}
+.fub.ready:not(:disabled){border-color:#ffd21a;box-shadow:0 0 6px #ffd21a;animation:pulse 1.4s ease-in-out infinite}
