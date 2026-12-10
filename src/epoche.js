@@ -135,7 +135,8 @@ const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciam
  9:['Toro alato meccanico','Guardiano dei cedri','Carro a ingranaggi','Scorpione-uomo'],
  10:['Toro di Creta','Guerriero miceneo','Serpe del santuario','Grifone dipinto'],
  11:['Oplita acheo','Arpia del mare','Sirena degli scogli','Soldato del cavallo'],
- 12:['Marinaio di Tiro','Granchio della porpora','Sentinella di cedro','Mercante armato']};
+ 12:['Marinaio di Tiro','Granchio della porpora','Sentinella di cedro','Mercante armato'],
+ 13:['Ippocampo','Pirata del Mare di Mezzo','Medusa delle maree','Marinaio di Cartagine']};
 /* capitoli che non hanno ancora le carte dei nemici comuni nel Bestiario (lotto 2) */
 const EP_NOCARD=new Set([]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');

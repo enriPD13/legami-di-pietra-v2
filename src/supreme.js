@@ -26,6 +26,7 @@ const SUP={
  axotas:{n:'Salto del Toro',k:'long',need:3,c:['#ffd21a','#fff3b0'],p:'light',d:'Riempi con 3 catene da 6 gemme o più. Colpo al bersaglio (ATK ×7) e i nemici restano storditi 1 turno.'},
  nausicaa:{n:'Onda dei Feaci',k:'skill',need:3,c:['#2a8aff','#e8f6ff'],p:'water',d:'Riempi usando 3 abilità. Un\'onda colpisce tutti (ATK ×3,5) e ripulisce la board da sigilli, muri e bombe.'},
  hiram:{n:'Tesoro di Tiro',k:'el',el:'light',need:14,c:['#ffd21a','#a04aff'],p:'light',d:'Riempi con 14 gemme gialle. Una pioggia d\'oro colpisce tutti (ATK ×4) e per 2 turni i colpi sono sempre critici.'},
+ tanit:{n:'Marea di Tanit',k:'clean',need:4,c:['#2a8aff','#e8f0ff'],p:'water',d:'Riempi rimuovendo 4 sigilli, muri o bombe. La luna libera la board, colpisce tutti (ATK ×3) e cura il 10%.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
 const supOk=h=>!!SUP[h.id]&&hrk(h)>=3;/* si sblocca dalla rarità Super Rara (SR) in su */
 let SUPS={};
@@ -81,6 +82,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'axotas':if(f)hitFoe(f,dmgVs(f,a*7,u.el),u.el,1);all.forEach(q=>{q.turns+=1;float(q.x,q.y-q.h-20,'stordito','#ffe27a',1)});break;
   case'nausicaa':hitAll(3.5);supClean();float(240,470,'Board ripulita','#8ad8ff',1);break;
   case'hiram':hitAll(4);SUPS.crit=2;float(150,340,'Critici garantiti','#ffe27a',1);break;
+  case'tanit':supClean();hitAll(3);{const v=Math.round(team.max*.1);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1)}break;
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa: parte la Suprema di chi è carico, una alla volta */
