@@ -408,7 +408,7 @@ function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clear
 const sellVal=x=>{const it=ITEM[x.id];return Math.round(it.price*Math.pow(2,x.s||0)*.5/10)*10};
 function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=g;if($('diav'))$('diav').textContent=d;if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
-function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
+function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');newsStop();if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
@@ -518,10 +518,12 @@ function newsNow(){const out=[],days=7-((new Date().getDay()+6)%7),dd=days===1?'
  try{if(typeof enOxLeft==='function'&&enOxLeft())out.push('Hai energia oltre il massimo: usala entro '+enOxLeft()+' minuti')}catch(e){}
  return[...out,...NEWS]}
 /* barra delle novità: scorre via script (l'animazione CSS si ferma su alcuni iPhone) */
-let newsAn=null,newsK='';function newsTick(){const sp=$('newsTxt');if(!sp)return;const tx=newsNow().join('   ·   ');if(sp.textContent!==tx)sp.textContent=tx;const box=sp.parentNode,lab=box.querySelector('b'),bw=box.clientWidth-(lab?lab.offsetWidth:0),sw=sp.scrollWidth,k=tx+'|'+bw;
+/* regola: la scritta scorre solo nella schermata principale; uscendo si ferma, tornando riparte sempre dall'inizio */
+let newsAn=null,newsK='';function newsStop(){if(newsAn){newsAn.cancel();newsAn=null}newsK=''}
+function newsTick(){const sp=$('newsTxt');if(!sp)return;const lob=$('v-lobby');if(!lob||!lob.classList.contains('on')){newsStop();return}const tx=newsNow().join('   ·   ');if(sp.textContent!==tx)sp.textContent=tx;const box=sp.parentNode,lab=box.querySelector('b'),bw=box.clientWidth-(lab?lab.offsetWidth:0),sw=sp.scrollWidth,k=tx+'|'+bw;
  if(!bw||!sw)return;if(newsAn&&newsK===k&&newsAn.playState==='running')return;
  /* se cambia solo il testo riparte dal punto in cui era, così non salta */
- const t0=newsAn&&newsAn.currentTime!=null?newsAn.currentTime:0;if(newsAn)newsAn.cancel();newsK=k;
+ const t0=newsAn&&newsAn.currentTime!=null&&newsK.split('|')[1]===String(bw)?newsAn.currentTime:0;if(newsAn)newsAn.cancel();newsK=k;
  /* animazione sul compositor: niente calcoli a ogni fotogramma */
  const dur=(bw+sw)/45*1000;newsAn=sp.animate([{transform:`translate3d(${bw}px,0,0)`},{transform:`translate3d(${-sw}px,0,0)`}],{duration:dur,iterations:Infinity});newsAn.currentTime=t0%dur}
 /* controllo continuo: la barra non deve fermarsi mai (iPhone mette in pausa le animazioni quando l'app va in secondo piano, si blocca lo schermo o cambia la vista) */
