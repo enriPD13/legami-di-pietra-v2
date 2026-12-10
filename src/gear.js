@@ -95,8 +95,8 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <p class="note">▲ = migliore di quello che ${esc(h.name)} indossa ora · ⚡ abilità attiva · ◆ abilità passiva · in arancio gli oggetti di un'altra classe: valori dimezzati, niente poteri né bonus di set.</p>`}
  else if(gTab==='eroe'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
-  <div class="lv">Liv. ${st.lv}<span class="xp"><i style="width:${st.lv>=lvCap(h)?100:Math.round(st.exp/need*100)}%"></i></span><span class="note">${st.lv>=lvCap(h)?'max '+lvCap(h):st.exp+'/'+need}</span></div>
-  ${st.lv<lvCap(h)?`<button type="button" class="btn2 wide" data-act="train"${S.gold<tc?' disabled':''}>Allenamento: +${Math.round(need*.25)} EXP · ${tc.toLocaleString('it-IT')} oro</button>`:''}</div></div>
+  <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
+  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
   ${fuseHTML(h,hver(h)==='v'?'v':'h')}
   <p class="note"><button type="button" class="linkb" data-act="card">vedi la carta${typeof v1Ok==='function'&&v1Ok(h)?' e la Variante':''}</button></p><p class="note">${esc(h.bio||'')}</p>`}
  else if(gTab==='form'){const els=S.team.map(id=>HERO[id].el),miss=ELS.filter(e=>!els.includes(e));
@@ -138,7 +138,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='cancel')sqSlot=null;
  else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
- else if(act==='train'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],cost=trainCost(st.lv);if(S.gold<cost)return;S.gold-=cost;const up=gainExp(h,Math.round(need*.25));save();setGold();if(up)toast(h.name+' sale al livello '+st.lv+'!')}
+ else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
  const y=appEl().scrollTop;renderSquad();appEl().scrollTop=y});

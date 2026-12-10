@@ -1139,10 +1139,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 </style>
 </head>
 <body>
-<div id="verTag">v2.177 · aggiornato il 10/12/2026 11:29</div>
+<div id="verTag">v2.178 · aggiornato il 10/12/2026 12:53</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210112948';if(location.protocol==='file:')return;
+(function(){var B='20261210125307';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2988,7 +2988,7 @@ function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano 
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
- $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=7" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro · +${s.exp} EXP</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
+ $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=7" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
  $('sheetX').onclick=closeSheet;$('go').onclick=()=>{closeSheet();startStage(selStage)};if($('story'))$('story').onclick=()=>{const st=STORY[s.id];playDialog([...(S.seen[s.id+'p']?st.pre:[]),...(S.seen[s.id+'o']?st.post:[])])}}
 /* squadra */
 /* carta personaggio: bordo neon della rarità, sigla in alto a sinistra, esagono della classe in basso a sinistra,
@@ -3548,8 +3548,8 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <p class="note">▲ = migliore di quello che ${esc(h.name)} indossa ora · ⚡ abilità attiva · ◆ abilità passiva · in arancio gli oggetti di un'altra classe: valori dimezzati, niente poteri né bonus di set.</p>`}
  else if(gTab==='eroe'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
-  <div class="lv">Liv. ${st.lv}<span class="xp"><i style="width:${st.lv>=lvCap(h)?100:Math.round(st.exp/need*100)}%"></i></span><span class="note">${st.lv>=lvCap(h)?'max '+lvCap(h):st.exp+'/'+need}</span></div>
-  ${st.lv<lvCap(h)?`<button type="button" class="btn2 wide" data-act="train"${S.gold<tc?' disabled':''}>Allenamento: +${Math.round(need*.25)} EXP · ${tc.toLocaleString('it-IT')} oro</button>`:''}</div></div>
+  <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
+  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
   ${fuseHTML(h,hver(h)==='v'?'v':'h')}
   <p class="note"><button type="button" class="linkb" data-act="card">vedi la carta${typeof v1Ok==='function'&&v1Ok(h)?' e la Variante':''}</button></p><p class="note">${esc(h.bio||'')}</p>`}
  else if(gTab==='form'){const els=S.team.map(id=>HERO[id].el),miss=ELS.filter(e=>!els.includes(e));
@@ -3591,7 +3591,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='cancel')sqSlot=null;
  else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
- else if(act==='train'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],cost=trainCost(st.lv);if(S.gold<cost)return;S.gold-=cost;const up=gainExp(h,Math.round(need*.25));save();setGold();if(up)toast(h.name+' sale al livello '+st.lv+'!')}
+ else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
  const y=appEl().scrollTop;renderSquad();appEl().scrollTop=y});
@@ -3617,6 +3617,7 @@ const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
 Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
 /* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
+/* (vecchio addestramento a quarti di livello, non più usato dalla scheda dell'eroe) */
 const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*2.5/10)*10};
 /* ---- campagna: indice, livello atteso, durata ---- */
 const MAIN=STAGES.filter(s=>!s.world);MAIN.forEach((s,i)=>s.mi=i);
@@ -3701,6 +3702,18 @@ SLOT4[5]=4;SLOT5[5]=14;SLOT5[2]=56.6;
 /* reclute: bastano 10 stelle nei livelli 1-5 del loro capitolo (8 per Bramante) */
 HEROES.forEach(h=>{if(h.need)h.need=Math.min(h.need,10)});
 rebalance();
+
+/* ---- livelli degli eroi con l'oro (dic 2026) ----
+   Un livello costa 950 × 1,07^livello (2.450 al 14, 7.200 al 30, 24.300 al 48, 64.800 al 60, 95.000 al 68):
+   più o meno l'oro di un livello di storia del capitolo in cui quel livello è previsto (modello PW).
+   1 → 68 costa circa 1,4 milioni a eroe. Metà prezzo per chi è più di 10 livelli sotto il tuo eroe più forte (recupero delle riserve). */
+const LVG_A=950,LVG_B=1.07;
+const lvGoldBase=L=>Math.max(100,Math.round(LVG_A*Math.pow(LVG_B,L)/10)*10);
+const lvTopOwned=()=>HEROES.filter(owned).reduce((m,x)=>Math.max(m,(S.heroes[x.id]||{}).lv||1),1);
+function lvGold(h,L){L=L||S.heroes[h.id].lv;const c=lvGoldBase(L);return L<=lvTopOwned()-10?Math.round(c/2/10)*10:c}
+/* quanti livelli si possono comprare adesso e a che prezzo totale (fino al tetto di rarità/livello giocatore e all'oro disponibile) */
+function lvMaxBuy(h){const st=S.heroes[h.id],cap=lvCap(h);let L=st.lv,g=0,n=0;while(L<cap){const c=lvGold(h,L);if(g+c>S.gold)break;g+=c;L++;n++}return{n,g}}
+function lvBuy(h,max){const st=S.heroes[h.id],cap=lvCap(h);let n=0;do{if(st.lv>=cap)break;const c=lvGold(h,st.lv);if(S.gold<c)break;S.gold-=c;st.lv++;st.exp=0;n++}while(max);return n}
 
 /* ---- effetti grafici: apertura buste in stile GCC Pocket, scoperta del bottino, fusione delle carte ----
    Apertura busta: 1) carosello 3D di buste che ruota, scegli quella che vuoi; 2) la busta scelta viene al centro;
@@ -4637,6 +4650,10 @@ function rcSwap(){if(S.rcSwap1)return;const st=stoS();[['elena','nausicaa','elen
  S.rcSwap1=1;save()}
 rcSwap();
 
+/* dic 2026: l'esperienza già accumulata dagli eroi (livello parziale) diventa oro al prezzo nuovo del livello */
+function lvgMig(){if(S.lvg1)return;let g=0;HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st||!st.exp)return;const c=CURVES[hkey(h)],need=c&&c.exp[st.lv-1];if(need)g+=Math.round(Math.min(1,st.exp/need)*lvGoldBase(st.lv));st.exp=0});if(g){S.gold+=g;S.lvgRefund=g}S.lvg1=1;save()}
+lvgMig();
+
 
 /* meccaniche della board (lockTurn / Ignite / door_crash del motore originale) */
 function blockIcon(r){const cv2=document.createElement('canvas'),s=r*2+16;cv2.width=cv2.height=s;const g=cv2.getContext('2d'),m=s/2;
@@ -4831,14 +4848,14 @@ function finish(win,retired){busy=true;const st=STORY[stage.id];
 function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[],drop=null,dropNew=false,cp=null;
  if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'}</h2><p class="note">${retired?'La squadra torna alla mappa.':'La squadra è stata sopraffatta. Prova a equipaggiarla meglio o a livellare.'}</p><div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button><button class="btn" type="button" id="again">Riprova</button></div>`}
  else{BS.hp=Math.round(team.hp/team.max*100);const okM=moves<=stage.par,okO=!stage.obj||OBJ[stage.obj[0]].ok(BS,stage.obj[1]),st=1+(okM?1:0)+(okO?1:0),prev=S.stars[stage.id]||0,first=!prev;mission('win');if(first)ensureC().hg+=1;S.stars[stage.id]=Math.max(prev,st);
-  const gold=first?stage.gold:Math.round(stage.gold/2);S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[...new Set(S.team)].map(id=>[HERO[id],gainExp(HERO[id],first?stage.exp:Math.round(stage.exp/2))]).filter(x=>x[1]);
+  const gold=first?stage.gold:Math.round(stage.gold/2);S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[];/* dic 2026: gli eroi salgono di livello solo con l'oro (scheda dell'eroe); l'esperienza delle battaglie va al livello giocatore */
   if(Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
    const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
   else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
   cp=battleCopies(stage,first);/* copie per le fusioni: vedi cpGive in balance.js */
   save();setGold();const nx=STAGES[stageIdx+1],nextI=nx&&(stage.world?nx.ch===stage.ch:!nx.world)?stageIdx+1:-1;
   bOffs=drop?itemOffers(drop.id):[];
-  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}<li>EXP alla squadra<b>+${first?stage.exp:Math.round(stage.exp/2)}${first?'':' (ripetizione)'}</b></li>${cp?cp.map(([h,n])=>`<li>Copie per la fusione<b>${esc(h.name)} +${n}</b></li>`).join(''):''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
+  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}${cp?cp.map(([h,n])=>`<li>Copie per la fusione<b>${esc(h.name)} +${n}</b></li>`).join(''):''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
  bindOffers(box,bOffs,'b');const loot=[];if(win&&cp)cp.forEach(([h,n])=>{if(CARD['h:'+h.id])loot.push({card:CARD['h:'+h.id],isNew:false,note:'+'+n+(n>1?' copie':' copia')+' per la fusione'})});if(win&&drop&&CARD['i:'+drop.id])loot.push({card:CARD['i:'+drop.id],isNew:dropNew,note:(drop.atk?'Attacco +'+drop.atk:'Vita +'+drop.hp)+' · '+GSLOT[slotOf(drop)].n});
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
@@ -4929,7 +4946,7 @@ const QBASE=[
  {k:'open',t:'Apri {n} buste',t1:'Apri una busta',n:1,rw:{k:'hg',v:1}},
  {k:'wonder',t:'Usa {n} Scelte del Destino',t1:'Usa una Scelta del Destino',n:1,rw:{k:'whg',v:1}},
  {k:'fuse',t:'Fai {n} fusioni di carte o oggetti',t1:'Fondi una carta o un oggetto',n:1,rw:{k:'gold',m:.7}},
- {k:'train',t:'Allena le eroine {n} volte',n:2,rw:{k:'en',v:5}},
+ {k:'train',t:'Fai salire di livello le eroine {n} volte',n:2,rw:{k:'en',v:5}},
  {k:'equip',t:'Equipaggia {n} oggetti',n:3,rw:{k:'gold',m:.4}},
  {k:'buy',t:'Compra {n} oggetti nel Negozio',t1:'Compra un oggetto nel Negozio',n:1,rw:{k:'dia',v:5}},
  {k:'spend',t:'Spendi {n} oro',n:2000,rw:{k:'en',v:10}},
@@ -4973,7 +4990,7 @@ let qTok=0;/* una sola registrazione per battaglia */
 {const f=equipOn;equipOn=function(...a){const r=f(...a);qEv('equip');return r}}
 {const f=dClaim;dClaim=async function(){const was=dState().done;await f();if(!was&&dState().done)qEv('claim')}}
 {const sg=setGold;let last=null;setGold=function(){sg();if(!S)return;if(last!=null&&S.gold<last){qEv('spend',last-S.gold);if($('v-shop')&&$('v-shop').classList.contains('on'))qEv('buy')}last=S.gold}}
-$('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act=train]');if(!b||b.disabled)return;const g=S.gold;setTimeout(()=>{if(S.gold<g)qEv('train')},0)},true);
+$('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act=train],[data-act=trainmax]');if(!b||b.disabled)return;const g=S.gold;setTimeout(()=>{if(S.gold<g)qEv('train')},0)},true);
 /* ---- grafica: forziere disegnato ---- */
 const qChestSVG=(c,open)=>`<svg viewBox="0 0 48 40" class="qchs"><path d="M6 16h36v20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" fill="${c}" stroke="#2a1a10" stroke-width="2"/>${open?`<path d="M6 16 L10 4h28l4 12z" fill="${c}" stroke="#2a1a10" stroke-width="2" opacity=".85" transform="translate(0,-5) rotate(-12 6 16)"/><circle cx="24" cy="18" r="9" fill="#fff6c8" opacity=".55"/>`:`<path d="M6 16a18 11 0 0 1 36 0z" fill="${c}" stroke="#2a1a10" stroke-width="2"/>`}<path d="M6 22h36" stroke="#2a1a10" stroke-width="2" opacity=".6"/><rect x="20" y="18" width="8" height="9" rx="1.5" fill="#ffd36b" stroke="#2a1a10" stroke-width="1.5"/><path d="M14 16v22M34 16v22" stroke="#00000044" stroke-width="3"/></svg>`;
 /* ---- schermata ---- */

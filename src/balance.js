@@ -15,6 +15,7 @@ const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
 Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
 /* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
+/* (vecchio addestramento a quarti di livello, non più usato dalla scheda dell'eroe) */
 const trainCost=lv=>{if(lv<14)return Math.round(XPN(lv)*.25*(6+lv)/10)*10;let c=3;while(c<104&&pwI(PW.L,c)<lv)c+=.25;return Math.round(pwGold(c)*2.5/10)*10};
 /* ---- campagna: indice, livello atteso, durata ---- */
 const MAIN=STAGES.filter(s=>!s.world);MAIN.forEach((s,i)=>s.mi=i);
@@ -99,3 +100,15 @@ SLOT4[5]=4;SLOT5[5]=14;SLOT5[2]=56.6;
 /* reclute: bastano 10 stelle nei livelli 1-5 del loro capitolo (8 per Bramante) */
 HEROES.forEach(h=>{if(h.need)h.need=Math.min(h.need,10)});
 rebalance();
+
+/* ---- livelli degli eroi con l'oro (dic 2026) ----
+   Un livello costa 950 × 1,07^livello (2.450 al 14, 7.200 al 30, 24.300 al 48, 64.800 al 60, 95.000 al 68):
+   più o meno l'oro di un livello di storia del capitolo in cui quel livello è previsto (modello PW).
+   1 → 68 costa circa 1,4 milioni a eroe. Metà prezzo per chi è più di 10 livelli sotto il tuo eroe più forte (recupero delle riserve). */
+const LVG_A=950,LVG_B=1.07;
+const lvGoldBase=L=>Math.max(100,Math.round(LVG_A*Math.pow(LVG_B,L)/10)*10);
+const lvTopOwned=()=>HEROES.filter(owned).reduce((m,x)=>Math.max(m,(S.heroes[x.id]||{}).lv||1),1);
+function lvGold(h,L){L=L||S.heroes[h.id].lv;const c=lvGoldBase(L);return L<=lvTopOwned()-10?Math.round(c/2/10)*10:c}
+/* quanti livelli si possono comprare adesso e a che prezzo totale (fino al tetto di rarità/livello giocatore e all'oro disponibile) */
+function lvMaxBuy(h){const st=S.heroes[h.id],cap=lvCap(h);let L=st.lv,g=0,n=0;while(L<cap){const c=lvGold(h,L);if(g+c>S.gold)break;g+=c;L++;n++}return{n,g}}
+function lvBuy(h,max){const st=S.heroes[h.id],cap=lvCap(h);let n=0;do{if(st.lv>=cap)break;const c=lvGold(h,st.lv);if(S.gold<c)break;S.gold-=c;st.lv++;st.exp=0;n++}while(max);return n}

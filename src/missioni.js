@@ -22,7 +22,7 @@ const QBASE=[
  {k:'open',t:'Apri {n} buste',t1:'Apri una busta',n:1,rw:{k:'hg',v:1}},
  {k:'wonder',t:'Usa {n} Scelte del Destino',t1:'Usa una Scelta del Destino',n:1,rw:{k:'whg',v:1}},
  {k:'fuse',t:'Fai {n} fusioni di carte o oggetti',t1:'Fondi una carta o un oggetto',n:1,rw:{k:'gold',m:.7}},
- {k:'train',t:'Allena le eroine {n} volte',n:2,rw:{k:'en',v:5}},
+ {k:'train',t:'Fai salire di livello le eroine {n} volte',n:2,rw:{k:'en',v:5}},
  {k:'equip',t:'Equipaggia {n} oggetti',n:3,rw:{k:'gold',m:.4}},
  {k:'buy',t:'Compra {n} oggetti nel Negozio',t1:'Compra un oggetto nel Negozio',n:1,rw:{k:'dia',v:5}},
  {k:'spend',t:'Spendi {n} oro',n:2000,rw:{k:'en',v:10}},
@@ -66,7 +66,7 @@ let qTok=0;/* una sola registrazione per battaglia */
 {const f=equipOn;equipOn=function(...a){const r=f(...a);qEv('equip');return r}}
 {const f=dClaim;dClaim=async function(){const was=dState().done;await f();if(!was&&dState().done)qEv('claim')}}
 {const sg=setGold;let last=null;setGold=function(){sg();if(!S)return;if(last!=null&&S.gold<last){qEv('spend',last-S.gold);if($('v-shop')&&$('v-shop').classList.contains('on'))qEv('buy')}last=S.gold}}
-$('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act=train]');if(!b||b.disabled)return;const g=S.gold;setTimeout(()=>{if(S.gold<g)qEv('train')},0)},true);
+$('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act=train],[data-act=trainmax]');if(!b||b.disabled)return;const g=S.gold;setTimeout(()=>{if(S.gold<g)qEv('train')},0)},true);
 /* ---- grafica: forziere disegnato ---- */
 const qChestSVG=(c,open)=>`<svg viewBox="0 0 48 40" class="qchs"><path d="M6 16h36v20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" fill="${c}" stroke="#2a1a10" stroke-width="2"/>${open?`<path d="M6 16 L10 4h28l4 12z" fill="${c}" stroke="#2a1a10" stroke-width="2" opacity=".85" transform="translate(0,-5) rotate(-12 6 16)"/><circle cx="24" cy="18" r="9" fill="#fff6c8" opacity=".55"/>`:`<path d="M6 16a18 11 0 0 1 36 0z" fill="${c}" stroke="#2a1a10" stroke-width="2"/>`}<path d="M6 22h36" stroke="#2a1a10" stroke-width="2" opacity=".6"/><rect x="20" y="18" width="8" height="9" rx="1.5" fill="#ffd36b" stroke="#2a1a10" stroke-width="1.5"/><path d="M14 16v22M34 16v22" stroke="#00000044" stroke-width="3"/></svg>`;
 /* ---- schermata ---- */

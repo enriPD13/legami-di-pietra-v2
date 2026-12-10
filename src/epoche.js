@@ -318,3 +318,7 @@ function rcSwap(){if(S.rcSwap1)return;const st=stoS();[['elena','nausicaa','elen
   const cc=(S.cs||{}).cards||{};['h:','v:'].forEach(p=>{if(cc[p+oid]!=null){cc[p+n]=(cc[p+n]||0)+cc[p+oid];delete cc[p+oid]}})});
  S.rcSwap1=1;save()}
 rcSwap();
+
+/* dic 2026: l'esperienza già accumulata dagli eroi (livello parziale) diventa oro al prezzo nuovo del livello */
+function lvgMig(){if(S.lvg1)return;let g=0;HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st||!st.exp)return;const c=CURVES[hkey(h)],need=c&&c.exp[st.lv-1];if(need)g+=Math.round(Math.min(1,st.exp/need)*lvGoldBase(st.lv));st.exp=0});if(g){S.gold+=g;S.lvgRefund=g}S.lvg1=1;save()}
+lvgMig();
