@@ -1160,8 +1160,9 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .bonp .brow:active{transform:scale(.98)}
 .gtabs{position:static}/* il menu della Squadra scorre con la pagina */
 /* Buste: sfondo a tutto schermo sfumato come la Bottega, con il sentiero nel bosco (bg_c07) */
-body:has(#v-summon.on)::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#120b2266 0,#120b2210 22%,#120b2233 55%,#120b22cc 100%),url(img/bg_c07.jpg) center/cover no-repeat;filter:saturate(1.1) brightness(.95)}
-body:has(#v-summon.on),body:has(#v-summon.on) .app{background:transparent}
+/* sfondo delle Buste su un livello fisso vero (#vbg), non su body::before: su alcuni iPhone lo pseudo-elemento restava coperto */
+#vbg{position:fixed;inset:0;z-index:0;pointer-events:none;display:none;background:linear-gradient(180deg,#120b2266 0,#120b2210 22%,#120b2233 55%,#120b22cc 100%),url(img/bg_c07.jpg) center/cover no-repeat;filter:saturate(1.1) brightness(.95)}
+body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-summon .app{position:relative;z-index:1;background:transparent}
 #v-summon .note,#v-summon .pkd{background:#120b22a8;border-radius:10px;padding:6px 10px}
 #v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
 #v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
@@ -1169,11 +1170,11 @@ body:has(#v-summon.on),body:has(#v-summon.on) .app{background:transparent}
 
 </style>
 </head>
-<body>
-<div id="verTag">v2.207 · aggiornato il 10/12/2026 15:07</div>
+<body><div id="vbg" aria-hidden="true"></div>
+<div id="verTag">v2.208 · aggiornato il 10/12/2026 15:08</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210150705';if(location.protocol==='file:')return;
+(function(){var B='20261210150822';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2992,7 +2993,7 @@ function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clear
 const sellVal=x=>{const it=ITEM[x.id];return Math.round(it.price*Math.pow(2,x.s||0)*.5/10)*10};
 function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=g;if($('diav'))$('diav').textContent=d;if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
-function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
+function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */

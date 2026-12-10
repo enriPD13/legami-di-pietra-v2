@@ -143,3 +143,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-10: menu Battaglia › Mondi bonus nella veste della Torre degli Inferi: schermata ferma, una schedina per mondo (sfondo del mondo, neon dall'oro al viola salendo di difficoltà, numero grande, recluta a sinistra e boss a destra), mondi chiusi in grigio con il capitolo che li apre (`bonusRow` in guest.js).
 - 2026-12-10: menu Formazione/Zaino/Eroe/Personaggi non più fisso in alto: scorre con la pagina.
 - 2026-12-10: schermata Buste con sfondo a tutto schermo sfumato come la Bottega (bg_c07, sentiero nel bosco); testi su riquadri scuri semitrasparenti.
+- 2026-12-10: sfondo delle Buste spostato su un livello fisso vero (`#vbg`, classe `body.vbg-summon`) invece di body::before, che su iPhone restava coperto.
