@@ -86,7 +86,7 @@ const CLP_H=[0,1,2,4,6,8,10],CLP_I=[0,1,2,4],CL_STEP=5;
 const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};
 function clPts(n){clS().xp+=n}
 function clReward(m){const r=m%8,t=Math.floor((m-1)/8);
- const g1=Math.round(goldRef()*2/50)*50,g2=Math.round(goldRef()*3/50)*50;
+ const g1=Math.round(goldRw(2)/50)*50,g2=Math.round(goldRw(3)/50)*50;
  return r===1?{k:'gold',v:g1,t:`${g1.toLocaleString('it-IT')} oro`,ic:'gold'}:r===2?{k:'hg',v:2,t:'2 Clessidre busta',ic:'hg'}:r===3?{k:'card',v:[3,4],t:'Carta misteriosa',ic:'card'}:r===4?{k:'dia',v:15+5*t,t:`${15+5*t} Diamanti`,ic:'dia'}
  :r===5?{k:'gold',v:g2,t:`${g2.toLocaleString('it-IT')} oro`,ic:'gold'}:r===6?{k:'whg',v:3,t:'3 Clessidre Scelta',ic:'whg'}:r===7?{k:'card',v:[5,6],t:'Carta misteriosa rara',ic:'card2'}:{k:'item',v:Math.min(5,3+t),t:`Equipaggiamento ${GQ[Math.min(5,3+t)].n.toLowerCase()}`,ic:'item'}}
 async function clClaim(m){const c=clS(),rw=clReward(m),cs=ensureC();if(c.got>=m)return;c.got=m;

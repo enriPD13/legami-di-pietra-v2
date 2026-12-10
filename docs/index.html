@@ -1139,10 +1139,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 </style>
 </head>
 <body>
-<div id="verTag">v2.179 · aggiornato il 10/12/2026 12:53</div>
+<div id="verTag">v2.180 · aggiornato il 10/12/2026 12:59</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210125310';if(location.protocol==='file:')return;
+(function(){var B='20261210125955';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2945,6 +2945,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 function errBar(m){try{let b=document.getElementById('errbar');if(!b){b=document.createElement('div');b.id='errbar';b.onclick=()=>b.remove();document.body.appendChild(b)}b.textContent='⚠ Qualcosa non ha funzionato: '+String(m).slice(0,160)+' (tocca per chiudere)';clearTimeout(errBar.h);errBar.h=setTimeout(()=>b.remove(),12000)}catch(_){}}
 addEventListener('error',e=>errBar(e.message||e.error));addEventListener('unhandledrejection',e=>errBar(e.reason&&(e.reason.message||e.reason)));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
+/* vendita: metà del prezzo di Bottega, raddoppiato a ogni rango dell'oggetto */
+const sellVal=x=>{const it=ITEM[x.id];return Math.round(it.price*Math.pow(2,x.s||0)*.5/10)*10};
 function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=g;if($('diav'))$('diav').textContent=d;if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
 function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
@@ -3067,9 +3069,9 @@ document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
  if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
- else $('shop').innerHTML=S.inv.length?S.inv.map(x=>{const it=invItem(x.u),by=equippedBy(x.u);return`<div class="item"><div class="ico">${itemTile(it.id,{u:x.u})}<b>${esc(it.n)}${it.s?' '+'✦'.repeat(it.s):''}</b></div><span class="cls">${CLS[it.cls]}${by?' · su '+by.name:''}</span><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${x.u}">Vendi ${Math.round(it.price/4).toLocaleString('it-IT')}</button></div>`}).join(''):'<p class="note">Ancora nessun oggetto.</p>';
+ else $('shop').innerHTML=S.inv.length?S.inv.map(x=>{const it=invItem(x.u),by=equippedBy(x.u);return`<div class="item"><div class="ico">${itemTile(it.id,{u:x.u})}<b>${esc(it.n)}${it.s?' '+'✦'.repeat(it.s):''}</b></div><span class="cls">${CLS[it.cls]}${by?' · su '+by.name:''}</span><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${x.u}">Vendi ${sellVal(x).toLocaleString('it-IT')}</button></div>`}).join(''):'<p class="note">Ancora nessun oggetto.</p>';
  $('shop').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.id];if(S.gold<it.price)return;S.gold-=it.price;S.inv.push({u:S.uid++,id:it.id});save();setGold();renderShop();toast(it.n+' acquistato')});
- $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=Math.round(it.price/4);save();setGold();renderShop();toast('Venduto')})}
+ $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=sellVal(x);save();setGold();renderShop();toast('Venduto')})}
 /* azzeramento: salvataggio nuovo e ricarica della pagina, così ogni sistema riparte pulito */
 $('wipe').onclick=()=>{if($('wipe').dataset.sure){S=fresh();save();try{sessionStorage.clear()}catch(_){}location.reload();return;delete $('wipe').dataset.sure;$('wipe').textContent='Azzera progressi';renderTeam();setGold();toast('Progressi azzerati')}else{$('wipe').dataset.sure=1;$('wipe').textContent='Tocca di nuovo per confermare'}};
 function tilt(root){root.querySelectorAll('.card').forEach(c=>{c.addEventListener('pointermove',ev=>{const b=c.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width,y=(ev.clientY-b.top)/b.height;c.style.setProperty('--ry',(x-.5)*22+'deg');c.style.setProperty('--rx',(.5-y)*22+'deg');c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.classList.add('tilt')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');c.classList.remove('tilt')})})}
@@ -3694,6 +3696,8 @@ function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */
+/* premi in oro (missioni, forzieri, accesso, collezione, traguardi): il doppio dell'oro di un livello del capitolo raggiunto per ogni unità, così l'oro arriva in abbondanza */
+const GOLD_RW=2;const goldRw=m=>goldRef()*m*GOLD_RW;
 function goldRef(){const x=pwNow();if(x>=3)return pwGold(Math.floor(x)+1);const i=MAIN.findIndex(s=>!S.stars[s.id]&&s.ch<=3);return(MAIN[i<0?20:i]||MAIN[0]).gold}
 /* evoluzioni più raggiungibili: le copie arrivano da ogni prima vittoria, dalle repliche e dalle buste */
 EVC.splice(0,6,2,3,5,8,12,16);EVG.splice(0,6,1500,4000,9000,16000,25000,40000);
@@ -3803,7 +3807,7 @@ const CLP_H=[0,1,2,4,6,8,10],CLP_I=[0,1,2,4],CL_STEP=5;
 const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};
 function clPts(n){clS().xp+=n}
 function clReward(m){const r=m%8,t=Math.floor((m-1)/8);
- const g1=Math.round(goldRef()*2/50)*50,g2=Math.round(goldRef()*3/50)*50;
+ const g1=Math.round(goldRw(2)/50)*50,g2=Math.round(goldRw(3)/50)*50;
  return r===1?{k:'gold',v:g1,t:`${g1.toLocaleString('it-IT')} oro`,ic:'gold'}:r===2?{k:'hg',v:2,t:'2 Clessidre busta',ic:'hg'}:r===3?{k:'card',v:[3,4],t:'Carta misteriosa',ic:'card'}:r===4?{k:'dia',v:15+5*t,t:`${15+5*t} Diamanti`,ic:'dia'}
  :r===5?{k:'gold',v:g2,t:`${g2.toLocaleString('it-IT')} oro`,ic:'gold'}:r===6?{k:'whg',v:3,t:'3 Clessidre Scelta',ic:'whg'}:r===7?{k:'card',v:[5,6],t:'Carta misteriosa rara',ic:'card2'}:{k:'item',v:Math.min(5,3+t),t:`Equipaggiamento ${GQ[Math.min(5,3+t)].n.toLowerCase()}`,ic:'item'}}
 async function clClaim(m){const c=clS(),rw=clReward(m),cs=ensureC();if(c.got>=m)return;c.got=m;
@@ -3843,11 +3847,11 @@ function dState(){const d=dS(),t=dToday();
  return{done:false,streak:0,broken:d.streak>0}}
 /* premio del giorno i (0..6) nella settimana w (0 = prima) */
 function dayRw(i,w){const m=DMUL[Math.min(w,3)],x=Math.min(w,3);
- return[(g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:10+5*x,t:`${10+5*x} Energia`,ic:'en'}])(Math.round(goldRef()*1.5*m/50)*50),
+ return[(g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:10+5*x,t:`${10+5*x} Energia`,ic:'en'}])(Math.round(goldRw(1.5*m)/50)*50),
  [{k:'hg',v:2+x,t:`${2+x} Clessidre busta`,ic:'hg'}],
  [{k:'dia',v:Math.round(20*m),t:`${dfmt(20*m)} Diamanti`,ic:'dia'}],
  [{k:'card',v:w<2?[3,4]:[4,5],t:w<2?'Carta misteriosa':'Carta misteriosa rara',ic:w<2?'card':'card2'}],
- (g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:15+5*x,t:`${15+5*x} Energia`,ic:'en'}])(Math.round(goldRef()*2.5*m/50)*50),
+ (g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:15+5*x,t:`${15+5*x} Energia`,ic:'en'}])(Math.round(goldRw(2.5*m)/50)*50),
  [{k:'whg',v:3+x,t:`${3+x} Clessidre Scelta`,ic:'whg'}],
  [{k:'item',v:Math.min(5,3+w),t:`Equipaggiamento ${GQ[Math.min(5,3+w)].n.toLowerCase()}`,ic:'item'},{k:'dia',v:Math.round(40*m),t:`${dfmt(40*m)} Diamanti`,ic:'dia'}]][i]}
 /* scrigno della settimana w completata */
@@ -4240,7 +4244,7 @@ function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){open
 /* la vita si conserva tra i piani */
 {const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
 /* oro del piano: oro di un livello del punto della storia del piano × (0,3 + 0,1 × piano) */
-const hellGold=(d,f)=>Math.round(pwGold(hellX(d,f))*(.3+.1*f)/50)*50;
+const hellGold=(d,f)=>Math.round(pwGold(hellX(d,f))*(.45+.15*f)/50)*50;
 function hellPay(f){const H=hellS(),out=[];const g=hellGold(HR.d,f);S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5*(HR.d+1));out.push('+'+5*(HR.d+1)+' 💎')}
  if(f>H.best&&[4,7,10].includes(f)){const n=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(n);out.push(`+${n} ${n>1?'copie':'copia'} per i titolari`)}/* record della settimana: copie per le fusioni */
  const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
@@ -4488,7 +4492,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
   else waves=[[mob(3,s,1.3,wk),mob(2,s,1.2,wk2)],[e(E.boss,Math.round(44000*m/100)*100,Math.round(2150*ma/10)*10,3,Math.round(200*m),wk),mob(0,s,1.3,wk2)]];
   const ins=(()=>{let k=-1;STAGES.forEach((x,q)=>{if(!x.world)k=q});return k+1})();
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
-   gold:Math.round(pwGold(c)*(1+s*.08)*(s===N-1?2:1)/50)*50,exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
+   gold:Math.round(1.5*pwGold(c)*(1+s*.08)*(s===N-1?2:1)/50)*50,/* ×1,5: oro abbondante dai livelli */exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
    gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
   STAGES[ins].obj=stObj(c,s,boss);epBal(STAGES[ins],N);/* nemici, mosse ed esperienza dal modello di potenza *//* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
@@ -4848,7 +4852,7 @@ function finish(win,retired){busy=true;const st=STORY[stage.id];
 function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[],drop=null,dropNew=false,cp=null;
  if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'}</h2><p class="note">${retired?'La squadra torna alla mappa.':'La squadra è stata sopraffatta. Prova a equipaggiarla meglio o a livellare.'}</p><div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button><button class="btn" type="button" id="again">Riprova</button></div>`}
  else{BS.hp=Math.round(team.hp/team.max*100);const okM=moves<=stage.par,okO=!stage.obj||OBJ[stage.obj[0]].ok(BS,stage.obj[1]),st=1+(okM?1:0)+(okO?1:0),prev=S.stars[stage.id]||0,first=!prev;mission('win');if(first)ensureC().hg+=1;S.stars[stage.id]=Math.max(prev,st);
-  const gold=first?stage.gold:Math.round(stage.gold/2);S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[];/* dic 2026: gli eroi salgono di livello solo con l'oro (scheda dell'eroe); l'esperienza delle battaglie va al livello giocatore */
+  const gold=first?stage.gold:Math.round(stage.gold*.6);/* ripetizioni: 60% dell'oro */S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[];/* dic 2026: gli eroi salgono di livello solo con l'oro (scheda dell'eroe); l'esperienza delle battaglie va al livello giocatore */
   if(Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
    const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
   else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
@@ -4962,7 +4966,7 @@ const QCHEST=[
  {n:'Forziere d\'oro',c:'#ffd21a',rw:()=>[{k:'dia',v:75},{k:'item',v:3},{k:'item',v:3},{k:'item',v:3},{k:'en',v:45}]},
  {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'copy',m:.2},...[...Array(4)].map(()=>({k:'card',v:[5,5]}))].concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
-function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){const v=x.m*cpNeed(pwNow());if(v<.75){x.k='card';x.v=[5,5];delete x.m}else x.v=Math.round(v)}/* a inizio storia servono poche copie: al loro posto una carta personaggio */if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRef()*x.m/50)*50)}
+function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){const v=x.m*cpNeed(pwNow());if(v<.75){x.k='card';x.v=[5,5];delete x.m}else x.v=Math.round(v)}/* a inizio storia servono poche copie: al loro posto una carta personaggio */if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRw(x.m)/50)*50)}
  const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
  x.t=T[x.k](x.v);x.ic=x.k==='card'||x.k==='copy'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));

@@ -11,11 +11,11 @@ function dState(){const d=dS(),t=dToday();
  return{done:false,streak:0,broken:d.streak>0}}
 /* premio del giorno i (0..6) nella settimana w (0 = prima) */
 function dayRw(i,w){const m=DMUL[Math.min(w,3)],x=Math.min(w,3);
- return[(g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:10+5*x,t:`${10+5*x} Energia`,ic:'en'}])(Math.round(goldRef()*1.5*m/50)*50),
+ return[(g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:10+5*x,t:`${10+5*x} Energia`,ic:'en'}])(Math.round(goldRw(1.5*m)/50)*50),
  [{k:'hg',v:2+x,t:`${2+x} Clessidre busta`,ic:'hg'}],
  [{k:'dia',v:Math.round(20*m),t:`${dfmt(20*m)} Diamanti`,ic:'dia'}],
  [{k:'card',v:w<2?[3,4]:[4,5],t:w<2?'Carta misteriosa':'Carta misteriosa rara',ic:w<2?'card':'card2'}],
- (g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:15+5*x,t:`${15+5*x} Energia`,ic:'en'}])(Math.round(goldRef()*2.5*m/50)*50),
+ (g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:15+5*x,t:`${15+5*x} Energia`,ic:'en'}])(Math.round(goldRw(2.5*m)/50)*50),
  [{k:'whg',v:3+x,t:`${3+x} Clessidre Scelta`,ic:'whg'}],
  [{k:'item',v:Math.min(5,3+w),t:`Equipaggiamento ${GQ[Math.min(5,3+w)].n.toLowerCase()}`,ic:'item'},{k:'dia',v:Math.round(40*m),t:`${dfmt(40*m)} Diamanti`,ic:'dia'}]][i]}
 /* scrigno della settimana w completata */

@@ -92,6 +92,8 @@ function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */
+/* premi in oro (missioni, forzieri, accesso, collezione, traguardi): il doppio dell'oro di un livello del capitolo raggiunto per ogni unità, così l'oro arriva in abbondanza */
+const GOLD_RW=2;const goldRw=m=>goldRef()*m*GOLD_RW;
 function goldRef(){const x=pwNow();if(x>=3)return pwGold(Math.floor(x)+1);const i=MAIN.findIndex(s=>!S.stars[s.id]&&s.ch<=3);return(MAIN[i<0?20:i]||MAIN[0]).gold}
 /* evoluzioni più raggiungibili: le copie arrivano da ogni prima vittoria, dalle repliche e dalle buste */
 EVC.splice(0,6,2,3,5,8,12,16);EVG.splice(0,6,1500,4000,9000,16000,25000,40000);
