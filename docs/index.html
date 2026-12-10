@@ -1154,10 +1154,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 </style>
 </head>
 <body>
-<div id="verTag">v2.189 · aggiornato il 10/12/2026 13:42</div>
+<div id="verTag">v2.190 · aggiornato il 10/12/2026 13:52</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210134207';if(location.protocol==='file:')return;
+(function(){var B='20261210135232';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1203,7 +1203,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 <div class="toast" id="toast"></div>
 <div class="dlg" id="dlg" role="dialog" aria-live="polite"></div>
 <script>
-const A={"rogueChibi": "img/hero_rogueChibi.png?v=8", "archerChibi": "img/hero_archerChibi.png?v=8", "mageChibi": "img/hero_mageChibi.png?v=8", "warriorChibi": "img/hero_warriorChibi.png?v=8", "warriorCard": "img/hero_warriorCard.jpg?v=2", "rogueCard": "img/hero_rogueCard.jpg?v=2", "archerCard": "img/hero_archerCard.jpg?v=2", "mageCard": "img/hero_mageCard.jpg"};
+const A={"rogueChibi": "img/hero_rogueChibi.png?v=9", "archerChibi": "img/hero_archerChibi.png?v=9", "mageChibi": "img/hero_mageChibi.png?v=9", "warriorChibi": "img/hero_warriorChibi.png?v=9", "warriorCard": "img/hero_warriorCard.jpg?v=2", "rogueCard": "img/hero_rogueCard.jpg?v=2", "archerCard": "img/hero_archerCard.jpg?v=2", "mageCard": "img/hero_mageCard.jpg"};
 const CURVES={"1": {"atk": [48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106], "hp": [580, 600, 605, 610, 615, 620, 625, 630, 635, 640, 645, 650, 655, 660, 665, 670, 675, 680, 685, 690, 696, 701, 706, 712, 717, 722, 727, 733, 738, 743], "exp": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]}, "51": {"atk": [132, 135, 138, 141, 144, 147, 150, 153, 156, 159, 162, 165, 168, 171, 174, 177, 180, 183, 186, 189, 192, 195, 198, 201, 204, 207, 210, 213, 216, 219], "hp": [1789, 1798, 1807, 1816, 1825, 1834, 1843, 1852, 1861, 1870, 1879, 1888, 1897, 1906, 1915, 1924, 1933, 1942, 1951, 1960, 1969, 1978, 1987, 1996, 2005, 2014, 2023, 2032, 2041, 2050], "exp": [51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77, 79, 81, 83, 85, 87, 89, 91, 93, 95, 97, 99, 101, 103, 105, 107, 109]}, "101": {"atk": [232, 235, 238, 241, 244, 247, 250, 253, 256, 259, 262, 265, 268, 271, 274, 277, 280, 283, 286, 289, 292, 295, 298, 301, 304, 307, 310, 313, 316, 319], "hp": [3239, 3252, 3265, 3278, 3291, 3304, 3317, 3330, 3343, 3356, 3369, 3382, 3395, 3408, 3421, 3434, 3447, 3460, 3473, 3486, 3499, 3512, 3525, 3538, 3551, 3564, 3577, 3590, 3603, 3616], "exp": [101, 103, 105, 107, 109, 111, 113, 115, 117, 119, 121, 123, 125, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 147, 149, 151, 153, 155, 157, 159]}, "201": {"atk": [432, 437, 442, 447, 452, 457, 462, 467, 472, 477, 482, 487, 492, 497, 502, 507, 512, 517, 522, 527, 532, 537, 542, 547, 552, 557, 562, 567, 572, 577], "hp": [6139, 6157, 6175, 6193, 6211, 6229, 6247, 6265, 6283, 6301, 6319, 6337, 6355, 6373, 6391, 6409, 6427, 6445, 6463, 6481, 6499, 6517, 6535, 6553, 6571, 6589, 6607, 6625, 6643, 6661], "exp": [201, 204, 207, 210, 213, 216, 219, 222, 225, 228, 231, 234, 237, 240, 243, 246, 249, 252, 255, 258, 261, 264, 267, 270, 273, 276, 279, 282, 285, 288]}};
 {
 const EL={fire:{n:'Fuoco',c:'#ff5a2a',d:'#8f1a08',l:'#ffd0a0'},light:{n:'Luce',c:'#ffc531',d:'#8a5a00',l:'#fff5c4'},earth:{n:'Terra',c:'#4fd16a',d:'#11602a',l:'#d4ffd0'},water:{n:'Acqua',c:'#3aa0ff',d:'#0a3a8a',l:'#cfeaff'}};
@@ -1611,7 +1611,7 @@ const STAGES=[
  {ch:3,id:'3-4',at:[30,44],n:'Torre della Campana',d:'Ogni volta che la campana suona, un\'isola si sposta. Nerea vuole sapere chi tira la corda.',par:13,gold:3300,exp:580,foe:'mudS',waves:[[e('goblinS',3400,1000,2,0,'earth'),e('goblinS',3400,1000,2,0,'earth'),e('mudS',4600,960,3,0,'light')],[e('orcS',7400,1160,3,100,'light'),e('orcS',7400,1160,3,100,'light')],[e('mudK',5200,1020,2,60,'earth'),e('mudS',5200,1020,2,60,'light')]]},
  {ch:3,id:'3-5',at:[51,13],n:'Guglia di Cristallo',d:'La guglia canta quando la tocchi. Il canto arriva fino al palazzo al centro del cielo.',par:14,gold:3700,exp:640,foe:'orcS',waves:[[e('mudK',5000,1040,3,0,'earth'),e('goblinS',3600,1060,2,0,'earth'),e('mudS',5000,1040,3,0,'light')],[e('orcS',8200,1240,3,110,'light'),e('mudK',5000,1040,3,0,'earth')],[e('orcS',9600,1320,2,130,'light')]]},
  {ch:3,id:'3-6',at:[48,37],n:'Palazzo Sospeso',d:'Il Treant di cristallo è nato dai semi del primo Treant, portati dal vento fin quassù. Custodisce la terza Pietra.',par:16,gold:6000,exp:720,boss:1,foe:'treantC',waves:[[e('orcS',8000,1200,3,100,'light'),e('mudS',5200,1060,3,0,'light')],[e('treantC',42000,2100,3,200,'light'),e('goblinS',3800,1080,2,0,'earth')]]}];
-Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].src='img/spr_'+f.img+'.webp?v=8'}});
+Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].src='img/spr_'+f.img+'.webp?v=9'}});
 function spriteOf(f){const b=IMG[f.img];return b&&b.complete&&b.naturalWidth?b:null}
 /* ===== STORIA =====
    Tutti i testi narrativi del gioco: chi parla (SPK), dialoghi dei capitoli 1-3 (STORY), dei mondi 4-11 (WSTORY, CH_EXTRA),
@@ -2853,7 +2853,7 @@ RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),
  const q=lines.length>=3?[lines[0],lines[Math.floor(lines.length/2)],lines[lines.length-1]]:lines.length?lines:['Eccomi.'];
  const h={id,rid,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
   sk:{id:sk,n:skn,d:RC_SK[sk][0],cd:RC_SK[sk][1]},ps:{id:ps,d:RC_PS[ps],...(ps==='bias'?{el:RC_EL[cls]}:{})},bio:E.rec.join||'',q};
- A[h.chibi]=RC_ART[id]&&RC_ART[id].chibi?'img/spr_rc_'+id+'.webp?v=8':rcPh(name,cls,240,300);A[h.card]=RC_ART[id]&&RC_ART[id].card?'img/hero_'+id+'Card.jpg':rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
+ A[h.chibi]=RC_ART[id]&&RC_ART[id].chibi?'img/spr_rc_'+id+'.webp?v=9':rcPh(name,cls,240,300);A[h.card]=RC_ART[id]&&RC_ART[id].card?'img/hero_'+id+'Card.jpg':rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
 
 /* mondi oltre i portali: ogni mondo è un episodio di 3 livelli con nemici e scenario propri */
 const GIM={lock:{d:'non si possono collegare finché il contatore non scade, oppure finché una catena le tocca'},
@@ -2884,10 +2884,10 @@ const WCH={
  sengoku:{n:'Giappone feudale',t:'Epoche storiche',tint:['#c83a3a',.32],gim:'lock',gn:'Sigilli del clan',ga:'ai sigilli del clan',wk:'earth',g:'linear-gradient(135deg,#2a0a0a,#c83a3a 50%,#f0d8a0)',
   d:'Castelli, risaie e clan in guerra. Il Collezionista si è fatto assumere come consigliere di un signore della guerra.',foes:'ashigaru, ronin, tengu; boss: il Signore senza volto',
   mob:['Ashigaru','Ronin','Tengu','Samurai corazzato'],boss:'Signore senza volto'}};
-['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=8'}});
+['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=9'}});
 const BCH={};/* mondi bonus del menu Battaglia (riempito in epoche.js e guest.js) */
 const chInfo=ch=>CHAPTERS[ch]||BCH[ch]||WCH[ch];
-Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp?v=8'}})});
+Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp?v=9'}})});
 /* i mondi diventano i capitoli 4-11, in ordine di difficoltà crescente */
 Object.assign(SPK,{eco:{n:'Eco del Collezionista',img:'pt_collezionista',cut:1,side:'r'}});
 const CH_ORDER=['roma','egitto','grecia','sengoku','anime','heroes','neon','orbit'];
@@ -3015,7 +3015,7 @@ function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano 
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
- $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=8" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
+ $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=9" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
  $('sheetX').onclick=closeSheet;$('go').onclick=()=>{closeSheet();startStage(selStage)};if($('story'))$('story').onclick=()=>{const st=STORY[s.id];playDialog([...(S.seen[s.id+'p']?st.pre:[]),...(S.seen[s.id+'o']?st.post:[])])}}
 /* squadra */
 /* carta personaggio: bordo neon della rarità, sigla in alto a sinistra, esagono della classe in basso a sinistra,
@@ -3132,7 +3132,7 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
  const packOfCh=ch=>Object.keys(PACK_WORLD).find(p=>PACK_WORLD[p].includes(ch)||PACK_WORLD[p].some(w=>CHAPTERS[ch]&&CHAPTERS[ch].bg===w));
  const seen=new Set();
  Object.keys(CHAPTERS).map(Number).sort((a,b)=>a-b).forEach(ch=>{const p=packOfCh(ch);[...(mobsByCh[ch]||[])].forEach(k=>{if(seen.has(k))return;seen.add(k);const e=EN[k];
-   addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=8',pack:[p],ch,cat:'best'})})});
+   addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=9',pack:[p],ch,cat:'best'})})});
  ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
  HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:h.rc?['valle','antichi','futuri']:[HP[h.id]],cat:h.guest?'guest':'hero'});
@@ -3987,7 +3987,7 @@ RAR[9]={s:'✦',n:'Variante 1'};PTS_COST[9]=99999;
 VER.v={r:9,n:'Variante 1',b:1.35,v:10,fx:'v1'};VORD.push('v');
 const V1_PACK=.003,V1_BOSS=10,V1_MONTH=28;
 const v1Ok=h=>!h.guest&&(!h.rc||!!(RC_ART[h.id]&&RC_ART[h.id].v1));
-const v1Chibi=h=>h.rc?'img/spr_rc_'+h.id+'_v1.webp?v=8':'img/v1_'+h.id+'Chibi.png?v=8',v1Card=h=>'img/v1_'+h.id+'Card.jpg';
+const v1Chibi=h=>h.rc?'img/spr_rc_'+h.id+'_v1.webp?v=9':'img/v1_'+h.id+'Chibi.png?v=9',v1Card=h=>'img/v1_'+h.id+'Card.jpg';
 HEROES.filter(v1Ok).forEach(h=>addCard({id:'v:'+h.id,t:'hero',r:9,n:h.name+' · Variante 1',hero:h.id,img:v1Card(h),pack:[],cat:'v1',fx:'v1'}));
 /* arte: la versione in campo decide illustrazione e chibi */
 const _ha=heroArt;heroArt=function(h){return hver(h)==='v'?v1Card(h):_ha(h)};
@@ -4305,7 +4305,7 @@ function hellCard(f,H,d){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.
  const K=HELL_D[d].rw,mt=ms?ms.t.replace(/(\d+) 💎/g,(_,n)=>n*K+' 💎'):'',rw=ms?(H.got[f]?'✔ ':'★ ')+esc(mt):`${dfmt(hellGold(d,f))} oro${f>=6?' + '+5*(d+1)+' 💎':''}`;
  return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
   <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}${last?'':` <small>· ${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</small>`}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
-  <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp?v=8)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
+  <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp?v=9)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
 function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
  if(!STAGES.some(s=>s.hell&&s.hd!=null))hellBuild();
@@ -4509,7 +4509,7 @@ const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciam
 const EP_NOCARD=new Set([]);
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
- [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=8'}})});
+ [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=9'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 /* ogni capitolo, anche i filler, ha 7 livelli: ai filler (5 livelli) se ne aggiungono 2 prima del boss.
@@ -4663,13 +4663,13 @@ const EXP_PACKS=[];
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPTERS[c];if(!C)return;
  const hu=Math.round(c*137.508)%360,c1=`hsl(${hu},62%,34%)`,c2=`hsl(${(hu+38)%360},92%,62%)`,art=!!EP_ART[c];
  const addTo=(cid,make)=>{if(CARD[cid]){if(!CARD[cid].pack.includes(id))CARD[cid].pack.push(id)}else if(make)addCard(make)};
- L.mob.forEach((k,i)=>{const e=EN[k];if(e)addTo('m:'+k,{id:'m:'+k,t:'mob',r:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=8',pack:[id],ch:c,cat:'best'})});
- const eb=EN[E.boss];if(eb)addTo('m:'+E.boss,{id:'m:'+E.boss,t:'boss',r:3,n:eb.n,img:'img/spr_'+L.bs+'.webp?v=8',pack:[id],ch:c,cat:'best'});
+ L.mob.forEach((k,i)=>{const e=EN[k];if(e)addTo('m:'+k,{id:'m:'+k,t:'mob',r:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=9',pack:[id],ch:c,cat:'best'})});
+ const eb=EN[E.boss];if(eb)addTo('m:'+E.boss,{id:'m:'+E.boss,t:'boss',r:3,n:eb.n,img:'img/spr_'+L.bs+'.webp?v=9',pack:[id],ch:c,cat:'best'});
  const rid=E.rec&&E.rec.id,rh=rid&&HERO[rid];if(rh)addTo('h:'+rid);
  ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});
- const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp?v=8',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
+ const elite=L.mob[3]||L.mob[0],spr=k=>'img/spr_'+k+'.webp?v=9',rcOk=rh&&RC_ART[rid]&&RC_ART[rid].chibi;
  EXP_PACKS.push({id,c,n:'Espansione · '+(C.lab||'Capitolo '+c),d:C.n,c1,c2,exp:1,bg:'img/bg_'+(L.bg||'map')+'.jpg',
-  tri:art?[rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${L.bs}.jpg`,`img/ill_${elite}.jpg`]:[rcOk?'img/spr_rc_'+rid+'.webp?v=8':spr(L.mob[0]),spr(L.bs),spr(elite)],trs:!art,/* copertina in 3 triangoli: recluta al centro, boss a sinistra, nemico a destra (immagini illustrate; chibi dove la grafica manca) */
+  tri:art?[rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${L.bs}.jpg`,`img/ill_${elite}.jpg`]:[rcOk?'img/spr_rc_'+rid+'.webp?v=9':spr(L.mob[0]),spr(L.bs),spr(elite)],trs:!art,/* copertina in 3 triangoli: recluta al centro, boss a sinistra, nemico a destra (immagini illustrate; chibi dove la grafica manca) */
   arts:art?[`img/ill_${L.bs}.jpg`,rcOk&&RC_ART[rid].card&&A[rh.card]?A[rh.card]:`img/ill_${L.mob[0]}.jpg`,`img/ill_${elite}.jpg`]:null})});
 PACKS.push(...EXP_PACKS);
 /* le tre buste base con la stessa copertina a 3 triangoli: Valle = Silvana, Treant, goblin; Portali Antichi = Cleopatra, Cesare, Tomoe; Portali Futuri = Kaori, Ix-9, Vipra */
@@ -4752,7 +4752,7 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  foes=w.map((f,i)=>{const d=EN[f.k],b=d.boss,p=big?(b?[398,1,344]:[[322,.66,358],[456,.62,360]][mi++]):SLOTS[w.length][i];const s=p[1];
   return{...f,...d,max:f.hp,turns:f.cd,x:p[0],y:p[2],s,h:(b?232:d.elite?185:150)*s,hit:0,atkA:0,in:0,dead:0,ph:Math.random()*7}});
  target=foes.findIndex(f=>f.boss);if(target<0)target=0;
- const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=8" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
+ const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=9" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
 function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
