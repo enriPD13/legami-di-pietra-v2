@@ -1103,3 +1103,8 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .hellp .hdiff button{display:flex;flex-direction:column;align-items:center;gap:0;padding:5px 2px;border-radius:10px;border:2px solid color-mix(in srgb,var(--dc) 45%,transparent);background:#1a1130;color:#fff;font:inherit}
 .hellp .hdiff button b{font:900 13px Cinzel,serif;color:var(--dc)}.hellp .hdiff button small{font-size:10px;opacity:.8}
 .hellp .hdiff button[aria-pressed="true"]{border-color:var(--dc);background:color-mix(in srgb,var(--dc) 22%,#1a1130);box-shadow:0 0 10px color-mix(in srgb,var(--dc) 60%,transparent)}
+
+/* album delle eroine: bordo neon del colore della rarità più alta posseduta */
+.fig.fnk{border:2px solid var(--nc)!important;box-shadow:0 0 0 1px #000,0 0 10px color-mix(in srgb,var(--nc) 75%,transparent),inset 0 0 12px color-mix(in srgb,var(--nc) 40%,transparent)!important}
+.fig.fnk .rkb{position:absolute;top:4px;left:5px;z-index:2;font-size:11px}
+.fig.fmax{animation:rkhue 4s linear infinite}
