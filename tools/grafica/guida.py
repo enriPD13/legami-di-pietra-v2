@@ -95,7 +95,7 @@ MARK_M = ['scar across the cheek', 'tribal tattoos on the arms', 'broken nose', 
 HAIR_F = ['very long wavy hair', 'short pixie cut', 'high ponytail', 'thick braids', 'voluminous curls', 'straight hair with blunt bangs', 'messy bob', 'twin buns', 'side-swept hair', 'shaved undercut with long top']
 HAIR_M = ['long hair tied back', 'shaved head', 'short cropped hair', 'wild shaggy mane', 'topknot', 'braided hair', 'slicked back hair', 'curly hair']
 BEARD = ['full thick beard', 'short stubble', 'clean shaven', 'braided beard', 'long goatee', 'thick mustache', 'sideburns and stubble', 'clean shaven with a scar on the chin']
-BUILD_M = ['towering muscular build', 'lean wiry build', 'broad stocky build', 'tall slender build', 'heavy powerful build', 'athletic build']
+BUILD_M = ['skinny lanky build', 'plump build with a round belly', 'average ordinary build', 'tall slender build', 'short stocky build', 'heavyset fat build', 'wiry build', 'athletic build']  # fisici vari, non per forza muscolosi
 AGE_M = ['young adult', 'man in his thirties', 'mature man with grey streaks', 'weathered veteran']
 def traits(name, sex):
     t = [_pick(name, 'f', FACE), _pick(name, 'e', EYES_SHAPE), _pick(name, 'n', NOSE)]
@@ -108,19 +108,22 @@ def person(sex, name, role, setting, boss=False, kind='epoca', c=0, note='', chi
     tr = traits(name, sex)
     if sex == 'F':
         if kind == 'epoca':  # figura storica reale: glamour dignitoso, tratti della sua terra
-            look = f'beautiful adult woman, {region(setting, name)}, {tr}, ' + ('serene and dignified, modest elegant period clothing' if sober else 'glamorous and elegant, outfit typical of the setting, chest and hips covered, confident pose')
+            look = f'beautiful adult woman, {region(setting, name)}, {tr}, ' + ('serene and dignified, modest elegant period clothing' if sober else ('cute and confident' if chibi else SEXY))
         else:  # personaggio di fantasia o leggenda: il massimo di sensualità consentito dalle regole del gioco
-            look = f'stunning adult woman, {heroine(c, seed)}, {tr}, ' + ('cute and confident' if chibi else 'very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration')
+            look = f'stunning adult woman, {heroine(c, seed)}, {tr}, ' + ('cute and confident' if chibi else SEXY)
     elif sex == 'M':
-        look = f'adult man, {region(setting, name)}, {tr}, charismatic and striking, ' + ('fierce menacing presence' if boss else 'heroic aggressive look') + ', clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting'
+        look = f'adult man, {region(setting, name)}, {tr}, charismatic and captivating, full of personality, dynamic action pose, ' + ('fierce menacing presence' if boss else 'heroic bold look') + ', not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting'
     else:
         look = f'adult character, {tr}, clothing typical of the setting'
     shard = ', a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression' if boss else ''
     return f'{name}, {role}, {look}, setting: {setting}{shard}'
 
 STYLE_CARD = 'anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3'
-STYLE_CHIBI = 'cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text'
-STYLE_SPR = 'chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text'
+# regole grafiche (dic 2026): donne il più succinte possibile in pose sensuali da pin-up, sempre adulte, petto e inguine coperti, nessun nudo;
+# uomini accattivanti e dinamici con fisici vari; chibi super deformed a testa grande, fedeli alla carta (stesso costume, colori, accessori), mai sessualizzati
+SEXY = 'very sensual and seductive, voluptuous curvy figure, the most skimpy minimal outfit possible in the style of the setting showing lots of bare skin, chest and groin always covered, no nudity, provocative sensual pin-up pose, beautifully detailed glamour illustration'
+STYLE_CHIBI = 'super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text'
+STYLE_SPR = 'super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text'
 
 async def main():
     async with async_playwright() as p:

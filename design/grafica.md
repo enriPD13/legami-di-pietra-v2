@@ -52,6 +52,12 @@ Tutto ciò che il giocatore vede: stile delle immagini, interfaccia, animazioni,
 ## Regole dell'area
 Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessualizzati, Kaori vestita, niente personaggi protetti, eroi rivolti a destra. In più:
 - Le immagini dei personaggi devono essere coerenti tra carta, chibi e ritratto, con stessi colori e stesso costume.
+- **Regole delle immagini (dic 2026, Enrico):**
+  - Chibi in stile super deformed ben definito: testa molto grande (circa metà dell'altezza), corpo piccolo; vale per eroi e nemici.
+  - Il chibi è il più fedele possibile alla carta: stesso costume, colori, capelli e accessori (nel prompt del chibi si descrive il costume uscito nella carta). I chibi non sono mai sessualizzati.
+  - Figure femminili nelle illustrazioni: il più succinte possibile, in pose sensuali da pin-up; sempre adulte, petto e inguine coperti, nessun nudo (regola fissa di CLAUDE.md). Eccezione: figure religiose (sante, mistiche) restano sobrie.
+  - Figure maschili: accattivanti e dinamiche, con fisici vari (magri, grassi, normali, robusti), non per forza muscolose.
+  - Regole applicate nei prompt da `tools/grafica/guida.py` (`SEXY`, `BUILD_M`, `STYLE_CHIBI`, `STYLE_SPR`).
 - Le soglie di leggibilità sono in `linee-guida.md`, ambito 2:
   - target toccabili di almeno 44×44 pt;
   - testo di almeno 11 pt (17 pt per il testo normale);
@@ -148,3 +154,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-10: **capitolo 11 (Filler 4, Mito egeo) completato** con due schede di Perchance in parallelo: sfondo, mappa, 4 nemici con carte (Oplita acheo, Arpia del mare, Sirena degli scogli, Soldato del cavallo), Ulisse (sprite, carta, ritratto), Nausicaa (carta, chibi, ritratto, Suprema «Onda dei Feaci», Variante 1 carta e chibi), e i 32 oggetti dei 4 set generati uno per uno (`item_20440-20477`, prompt in `/home/claude/gen/c11/items.py`). Scontorno controllato: bianchi di occhi e vesti conservati. Le immagini nuove sono solo su GitHub Pages (anteprima Claude al limite di 512 file).
 - 2026-12-10: barra in alto: in Squadra, Buste e Bottega niente titolo (`body.nottl`), energia/oro/diamanti su tre colonne a tutta larghezza; cifre compatte (`shortN`: 12,3 Mln, 345 mila). Accanto ai fulmini orologio `.enclk` con il conto alla rovescia alla prossima ricarica (o arancio: minuti prima che scada l'energia in più), aggiornato ogni secondo, nascosto a energia piena; anche nel menu principale. Mappa: titolo su una riga, orologio nascosto.
 - 2026-12-10: **capitolo 12 (Epoca 5, Fenici) completato**: sfondo del porto di Tiro, mappa, 4 nemici con carte (Marinaio di Tiro, Granchio della porpora, Sentinella di cedro, Mercante armato), Didone (sprite, carta, ritratto), Hiram I (carta, chibi, ritratto, Suprema «Tesoro di Tiro», Variante 1 carta e chibi), 32 oggetti generati uno per uno (`item_20480-20517`, prompt da `/home/claude/gen/jobs.py`). Due schede di Perchance in parallelo, 3-4 immagini per comando.
+- 2026-12-10: nuove regole delle immagini nei prompt (chibi super deformed fedeli alla carta, donne il più succinte possibile in pose pin-up entro le regole fisse, uomini dinamici con fisici vari); guida e lotti rigenerati.
