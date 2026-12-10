@@ -307,3 +307,14 @@ const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 
 function bonusOk(k){try{return chDone(bonusNeed(k))}catch(e){return true}}
+
+/* dic 2026: nella storia Elena di Troia e Giulio Cesare sono sostituiti da Nausicaa e Clelia (quelli dei mondi bonus restano).
+   Salvataggi: chi li aveva già arruolati nella storia ritrova Nausicaa e Clelia con livello, copie, rarità e oggetti. */
+function rcSwap(){if(S.rcSwap1)return;const st=stoS();[['elena','nausicaa','elena2'],['cesare','clelia','cesare2']].forEach(([o,n,oid])=>{
+  if(st.rec&&st.rec[o]){st.rec[n]=st.rec[o];delete st.rec[o]}
+  if(st.f&&st.f['morto_'+o]!=null){st.f['morto_'+n]=st.f['morto_'+o];delete st.f['morto_'+o]}
+  if(S.heroes[oid]){S.heroes[n]=Object.assign(S.heroes[n]||{},S.heroes[oid]);delete S.heroes[oid]}
+  S.team=(S.team||[]).map(x=>x===oid?n:x);if(S.bench)S.bench=S.bench.map(x=>x===oid?n:x);
+  const cc=(S.cs||{}).cards||{};['h:','v:'].forEach(p=>{if(cc[p+oid]!=null){cc[p+n]=(cc[p+n]||0)+cc[p+oid];delete cc[p+oid]}})});
+ S.rcSwap1=1;save()}
+rcSwap();
