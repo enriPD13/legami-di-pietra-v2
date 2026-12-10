@@ -1,6 +1,6 @@
 1. c97 bg, atompunk spies, ray guns, secret labs, 1950s gadgets, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
 
-2. c97 map, illustrated fantasy parchment map seen from above, atompunk spies, ray guns, secret labs, 1950s gadgets, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+2. c97 map, illustrated fantasy parchment map seen from above, atompunk spies, ray guns, secret labs, 1950s gadgets, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
 
 3. c97 mob0, atomic robot, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: atompunk spies, ray guns, secret labs, 1950s gadgets
 

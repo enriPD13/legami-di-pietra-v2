@@ -24,6 +24,7 @@ const SUP={
  enheduanna:{n:'Inno alla Luna',k:'el',el:'water',need:15,c:['#2a6aff','#e8f0ff'],p:'water',d:'Riempi con 15 gemme blu. Colpisce tutti (ATK ×4) e cura il 10%.'},
  gilgamesh:{n:'Colpo di Uruk',k:'hit',need:4,c:['#ff3a2a','#ffcf3a'],p:'fire',d:'Riempi subendo 4 attacchi. Colpisce tutti (ATK ×5) e la squadra fa +30% danni per 2 turni.'},
  axotas:{n:'Salto del Toro',k:'long',need:3,c:['#ffd21a','#fff3b0'],p:'light',d:'Riempi con 3 catene da 6 gemme o più. Colpo al bersaglio (ATK ×7) e i nemici restano storditi 1 turno.'},
+ nausicaa:{n:'Onda dei Feaci',k:'skill',need:3,c:['#2a8aff','#e8f6ff'],p:'water',d:'Riempi usando 3 abilità. Un\'onda colpisce tutti (ATK ×3,5) e ripulisce la board da sigilli, muri e bombe.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
 const supOk=h=>!!SUP[h.id]&&hrk(h)>=3;/* si sblocca dalla rarità Super Rara (SR) in su */
 let SUPS={};
@@ -77,6 +78,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'enheduanna':{hitAll(4);const v=Math.round(team.max*.1);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1);break}
   case'gilgamesh':hitAll(5);SUPS.atk=3;float(150,340,'+30% danni','#ffcf3a',1);break;
   case'axotas':if(f)hitFoe(f,dmgVs(f,a*7,u.el),u.el,1);all.forEach(q=>{q.turns+=1;float(q.x,q.y-q.h-20,'stordito','#ffe27a',1)});break;
+  case'nausicaa':hitAll(3.5);supClean();float(240,470,'Board ripulita','#8ad8ff',1);break;
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa: parte la Suprema di chi è carico, una alla volta */

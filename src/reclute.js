@@ -161,7 +161,7 @@ function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
 /* reclute con la grafica vera: chibi di battaglia spr_rc_<id>.webp, carta hero_<id>Card.jpg, ritratto pt_<id>.jpg
    sup:1 → Mossa Suprema con scena sup_<id>.jpg (effetto in supreme.js), v1:1 → Variante 1 con v1_<id>Card.jpg e spr_rc_<id>_v1.webp */
-const RC_ART={cromagn:{chibi:1,card:1,sup:1,v1:1},iska:{chibi:1,card:1,sup:1,v1:1},catalhoyuk:{chibi:1,card:1,sup:1,v1:1},selvaggia:{chibi:1,card:1,sup:1,v1:1},enheduanna:{chibi:1,card:1,sup:1,v1:1},gilgamesh:{chibi:1,card:1,sup:1,v1:1},axotas:{chibi:1,card:1,sup:1,v1:1}};
+const RC_ART={cromagn:{chibi:1,card:1,sup:1,v1:1},iska:{chibi:1,card:1,sup:1,v1:1},catalhoyuk:{chibi:1,card:1,sup:1,v1:1},selvaggia:{chibi:1,card:1,sup:1,v1:1},enheduanna:{chibi:1,card:1,sup:1,v1:1},gilgamesh:{chibi:1,card:1,sup:1,v1:1},axotas:{chibi:1,card:1,sup:1,v1:1},nausicaa:{chibi:1,card:1,sup:1,v1:1}};
 const RECLUTE=[];
 RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),cls=+cs,j=EPOCHE.findIndex(E=>E.rec&&E.rec.id===rid);if(j<0)return;const c=4+j,E=EPOCHE[j],id=HERO[rid]?rid+'2':rid;
  const r=c<=33?2:c<=69?3:4,name=EP_SPK[rid]||rid;

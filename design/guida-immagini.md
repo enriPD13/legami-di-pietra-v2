@@ -159,16 +159,16 @@
 
 **Ambientazione:** stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village.
 **Dalla bibbia:** recluta Iska, cacciatrice che ruba il fuoco alla tribù rivale ♀ · boss Brunto Pietraccia, capotribù fanfarone ♂
-**Tappe della mappa:** Ossa, pulegge e grandi lucertoloni → Il furto della brace rubata → Discussioni attorno alle scorte → Il tamburo di pietra di Brunto → Brunto Pietraccia, capotribù fanfarone.
+**Tappe della mappa:** Ossa, pulegge e grandi lucertoloni → Il furto della brace rubata → Discussioni attorno alle scorte → Il tamburo di pietra di Brunto → L'agguato lungo la strada → L'ultima difesa → Brunto Pietraccia, capotribù fanfarone.
 
 ### Scenario
 - [ ] **c05_bg** · sfondo di battaglia
   ```
   stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c05_map** · mappa (5 tappe)
+- [ ] **c05_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, stonepunk prehistory, dinosaurs living with stone-and-bone machines, volcano village, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -368,16 +368,16 @@
 
 **Ambientazione:** mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers.
 **Dalla bibbia:** recluta Selvaggia, cresciuta dagli spiriti della foresta ♀ · boss Ruk, capotribù che vuole abbattere la foresta ♂
-**Tappe della mappa:** Frutti d'oro e radici antiche → La ragazza cresciuta dagli spiriti → Il tramonto tra i rami → Le asce contro il tronco sacro → Ruk, il capotribù che vuole abbattere la foresta.
+**Tappe della mappa:** Frutti d'oro e radici antiche → La ragazza cresciuta dagli spiriti → Il tramonto tra i rami → Le asce contro il tronco sacro → L'agguato lungo la strada → L'ultima difesa → Ruk, il capotribù che vuole abbattere la foresta.
 
 ### Scenario
 - [ ] **c07_bg** · sfondo di battaglia
   ```
   mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c07_map** · mappa (5 tappe)
+- [ ] **c07_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, mythic golden age of the Mother Goddess, sacred forest, stone circles, giant flowers, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -578,16 +578,16 @@
 
 **Ambientazione:** sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest.
 **Dalla bibbia:** recluta Gilgamesh ♂ · boss Ishtar ♀ (nel mito gli scaglia contro il Toro Celeste)
-**Tappe della mappa:** Sabbia, bronzo e ingranaggi del deserto → Il re che cerca l'orizzonte → Il peso di chi non vuoi perdere → Il respiro del Toro Celeste → Ishtar, posseduta dall'orgoglio e dal possesso.
+**Tappe della mappa:** Sabbia, bronzo e ingranaggi del deserto → Il re che cerca l'orizzonte → Il peso di chi non vuoi perdere → Il respiro del Toro Celeste → L'agguato lungo la strada → L'ultima difesa → Ishtar, posseduta dall'orgoglio e dal possesso.
 
 ### Scenario
 - [ ] **c09_bg** · sfondo di battaglia
   ```
   sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c09_map** · mappa (5 tappe)
+- [ ] **c09_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -787,16 +787,16 @@
 
 **Ambientazione:** Greek myth, the walls of Troy, wooden horse, Aegean sea.
 **Dalla bibbia:** recluta Elena di Troia ♀ (nuova versione: la carta Elena attuale resta nel Bonus) · boss Ulisse ♂ (il Cavallo)
-**Tappe della mappa:** Le onde tra le isole del mito → L'ombra del Cavallo → La voce di Elena → Il varco tra le rocce → Ulisse, dominato dal calcolo possessivo.
+**Tappe della mappa:** Le onde tra le isole del mito → L'ombra del Cavallo → La spiaggia di Nausicaa → Il varco tra le rocce → L'agguato lungo la strada → L'ultima difesa → Ulisse, dominato dal calcolo possessivo.
 
 ### Scenario
 - [ ] **c11_bg** · sfondo di battaglia
   ```
   Greek myth, the walls of Troy, wooden horse, Aegean sea, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c11_map** · mappa (5 tappe)
+- [ ] **c11_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Greek myth, the walls of Troy, wooden horse, Aegean sea, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Greek myth, the walls of Troy, wooden horse, Aegean sea, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -843,26 +843,26 @@
   Ulisse, boss, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, almond eyes, broad nose, weathered veteran, broad stocky build, curly hair, short stubble, broken nose, charismatic and striking, fierce menacing presence, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
-### Recluta · Elena di Troia (Mago blu, Argento, abilità «Mille navi»)
+### Recluta · Nausicaa (Mago blu, Argento, abilità «Onda dei Feaci»)
 - [ ] **c11_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, oval face, large round eyes, button nose, high ponytail, painted dots under the eyes, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nausicaa, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, diamond-shaped face with high cheekbones, hooded eyes, aquiline nose, short pixie cut, beauty mark above the lip, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c11_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, oval face, large round eyes, button nose, high ponytail, painted dots under the eyes, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nausicaa, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, diamond-shaped face with high cheekbones, hooded eyes, aquiline nose, short pixie cut, beauty mark above the lip, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
-- [ ] **c11_recluta_suprema** · Mossa Suprema: «Mille navi»
+- [ ] **c11_recluta_suprema** · Mossa Suprema: «Onda dei Feaci»
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, oval face, large round eyes, button nose, high ponytail, painted dots under the eyes, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
+  Nausicaa, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, diamond-shaped face with high cheekbones, hooded eyes, aquiline nose, short pixie cut, beauty mark above the lip, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, unleashing a spectacular special attack, a swirling tide of blue gems, blue energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c11_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, oval face, large round eyes, button nose, high ponytail, painted dots under the eyes, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Nausicaa, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, diamond-shaped face with high cheekbones, hooded eyes, aquiline nose, short pixie cut, beauty mark above the lip, very sensual and seductive, voluptuous curvy figure with generous proportions, extremely skimpy minimal outfit in the style of the setting showing lots of bare skin, chest and groin always covered, alluring seductive pose, beautifully detailed glamour illustration, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, still mostly blue, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c11_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Elena di Troia, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, oval face, large round eyes, button nose, high ponytail, painted dots under the eyes, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Nausicaa, mage hero, outfit dominated by blue, stunning adult woman, Middle Eastern, golden olive skin, dark curly hair, amber eyes, plum lips, diamond-shaped face with high cheekbones, hooded eyes, aquiline nose, short pixie cut, beauty mark above the lip, cute and confident, setting: Greek myth, the walls of Troy, wooden horse, Aegean sea, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -997,16 +997,16 @@
 
 **Ambientazione:** Phoenician thalassocracy, Carthage war harbor, sea gods, storms.
 **Dalla bibbia:** recluta Tanit ♀ · boss Melqart ♂
-**Tappe della mappa:** Vele sulle acque di corallo → La voce di Tanit sull'onda → Il silenzio tra le vele → Il faro di bronzo → Melqart, dominato dal frammento.
+**Tappe della mappa:** Vele sulle acque di corallo → La voce di Tanit sull'onda → Il silenzio tra le vele → Il faro di bronzo → L'agguato lungo la strada → L'ultima difesa → Melqart, dominato dal frammento.
 
 ### Scenario
 - [ ] **c13_bg** · sfondo di battaglia
   ```
   Phoenician thalassocracy, Carthage war harbor, sea gods, storms, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c13_map** · mappa (5 tappe)
+- [ ] **c13_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Phoenician thalassocracy, Carthage war harbor, sea gods, storms, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Phoenician thalassocracy, Carthage war harbor, sea gods, storms, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -1213,16 +1213,16 @@
 
 **Ambientazione:** mythological wuxia China, heavenly palace, peach gardens, clouds.
 **Dalla bibbia:** recluta Sun Wukong, il Re Scimmia ♂ · boss Xiwangmu, custode delle pesche dell'immortalità ♀ (lui gliele ruba)
-**Tappe della mappa:** Nuvole e ponti sulle cime → Il furto acrobatico del Re Scimmia → Il giardino delle pesche recintate → Le guardie delle vette d'ambra → Xiwangmu, custode posseduta delle pesche.
+**Tappe della mappa:** Nuvole e ponti sulle cime → Il furto acrobatico del Re Scimmia → Il giardino delle pesche recintate → Le guardie delle vette d'ambra → L'agguato lungo la strada → L'ultima difesa → Xiwangmu, custode posseduta delle pesche.
 
 ### Scenario
 - [ ] **c15_bg** · sfondo di battaglia
   ```
   mythological wuxia China, heavenly palace, peach gardens, clouds, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c15_map** · mappa (5 tappe)
+- [ ] **c15_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, mythological wuxia China, heavenly palace, peach gardens, clouds, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, mythological wuxia China, heavenly palace, peach gardens, clouds, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -1422,16 +1422,16 @@
 
 **Ambientazione:** Olympus and Greek tragedy, theatre masks, Nemean lands.
 **Dalla bibbia:** recluta Eracle ♂ (dal mito, non dal film Disney) · boss Atena ♀
-**Tappe della mappa:** Sentieri scoscesi tra le nuvole → Il peso sulle spalle di Eracle → La stanchezza di chi regge il cielo → Le colonne del santuario → Atena, dominata dal controllo rigido.
+**Tappe della mappa:** Sentieri scoscesi tra le nuvole → Il peso sulle spalle di Eracle → La stanchezza di chi regge il cielo → Le colonne del santuario → L'agguato lungo la strada → L'ultima difesa → Atena, dominata dal controllo rigido.
 
 ### Scenario
 - [ ] **c17_bg** · sfondo di battaglia
   ```
   Olympus and Greek tragedy, theatre masks, Nemean lands, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c17_map** · mappa (5 tappe)
+- [ ] **c17_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Olympus and Greek tragedy, theatre masks, Nemean lands, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Olympus and Greek tragedy, theatre masks, Nemean lands, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -1632,16 +1632,16 @@
 
 **Ambientazione:** Alexander Romance, griffins, water of life, fantastic East.
 **Dalla bibbia:** recluta Talestri, regina delle Amazzoni ♀ · boss Efestione ♂
-**Tappe della mappa:** Ai margini del regno leggendario → La sfida di Talestri → Il peso di non saper delegare → Le difese sull'altopiano → Efestione, dominato dalla fedeltà possessiva.
+**Tappe della mappa:** Ai margini del regno leggendario → La sfida di Talestri → Il peso di non saper delegare → Le difese sull'altopiano → L'agguato lungo la strada → L'ultima difesa → Efestione, dominato dalla fedeltà possessiva.
 
 ### Scenario
 - [ ] **c19_bg** · sfondo di battaglia
   ```
   Alexander Romance, griffins, water of life, fantastic East, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c19_map** · mappa (5 tappe)
+- [ ] **c19_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Alexander Romance, griffins, water of life, fantastic East, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Alexander Romance, griffins, water of life, fantastic East, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -1737,7 +1737,7 @@
 
 **Ambientazione:** Roman Republic, Senate, legions, Forum.
 **Note dalla bibbia:** La carta Cesare attuale resta nel Bonus (possibile contenuto premium); qui serve una nuova versione di Cesare per la storia principale
-**Tappe della mappa:** Le vie della Repubblica → L'ombra del dubbio di Aurea → Il bivio tra clemenza e cautela → Le mura della memoria familiare → Il richiamo del Collezionista → L'ultima soglia prima della matrona → Cornelia, la matrona del controllo rigido.
+**Tappe della mappa:** Le vie della Repubblica → L'ombra del dubbio di Aurea → Il guado del coraggio → Le mura della memoria familiare → Il richiamo del Collezionista → L'ultima soglia prima della matrona → Cornelia, la matrona del controllo rigido.
 
 ### Scenario
 - [ ] **c20_bg** · sfondo di battaglia
@@ -1793,26 +1793,26 @@
   Cornelia, boss, beautiful adult woman, Mediterranean, olive skin, dark hair, dark eyes, square jaw, large round eyes, button nose, thick braids, painted dots under the eyes, glamorous and elegant, outfit typical of the setting, chest and hips covered, confident pose, setting: Roman Republic, Senate, legions, Forum, a glowing crystal shard embedded in the outfit with cracks of cold light, possessed and obsessive expression, chibi game enemy sprite, full body, menacing pose, facing left, plain white background, no shadow, no text
   ```
 
-### Recluta · Giulio Cesare (Guerriero rosso, Argento, abilità «Il dado è tratto»)
+### Recluta · Clelia (Guerriero rosso, Argento, abilità «Il guado del Tevere»)
 - [ ] **c20_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, upturned cat-like eyes, aquiline nose, mature man with grey streaks, broad stocky build, short cropped hair, long goatee, burn scar on the neck, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Clelia, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, heavy powerful build, curly hair, thick mustache, one milky scarred eye, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, upturned cat-like eyes, aquiline nose, mature man with grey streaks, broad stocky build, short cropped hair, long goatee, burn scar on the neck, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Clelia, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, heavy powerful build, curly hair, thick mustache, one milky scarred eye, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
-- [ ] **c20_recluta_suprema** · Mossa Suprema: «Il dado è tratto»
+- [ ] **c20_recluta_suprema** · Mossa Suprema: «Il guado del Tevere»
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, upturned cat-like eyes, aquiline nose, mature man with grey streaks, broad stocky build, short cropped hair, long goatee, burn scar on the neck, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Clelia, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, heavy powerful build, curly hair, thick mustache, one milky scarred eye, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c20_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, upturned cat-like eyes, aquiline nose, mature man with grey streaks, broad stocky build, short cropped hair, long goatee, burn scar on the neck, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Clelia, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, heavy powerful build, curly hair, thick mustache, one milky scarred eye, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Giulio Cesare, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, diamond-shaped face with high cheekbones, upturned cat-like eyes, aquiline nose, mature man with grey streaks, broad stocky build, short cropped hair, long goatee, burn scar on the neck, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
+  Clelia, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, heavy powerful build, curly hair, thick mustache, one milky scarred eye, charismatic and striking, heroic aggressive look, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, cute chibi game sprite, full body, big head, aggressive battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -1842,16 +1842,16 @@
 
 **Ambientazione:** sword-and-sandal Republic, Carthage and Numidia, war elephants, desert.
 **Dalla bibbia:** recluta Sofonisba ♀ · boss Duro di Gergovia, campione gallico ♂
-**Tappe della mappa:** Sole sull'arena e polvere dorata → L'etichetta smarrita di Gnocco → La scelta libera di Sofonisba → Le difese sull'altura del campo → Duro di Gergovia, il campione possessivo.
+**Tappe della mappa:** Sole sull'arena e polvere dorata → L'etichetta smarrita di Gnocco → La scelta libera di Sofonisba → Le difese sull'altura del campo → L'agguato lungo la strada → L'ultima difesa → Duro di Gergovia, il campione possessivo.
 
 ### Scenario
 - [ ] **c21_bg** · sfondo di battaglia
   ```
   sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c21_map** · mappa (5 tappe)
+- [ ] **c21_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, sword-and-sandal Republic, Carthage and Numidia, war elephants, desert, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -2052,16 +2052,16 @@
 
 **Ambientazione:** imperial xianxia, jade mountains, flying swords, lotus lakes.
 **Dalla bibbia:** recluta Fiocco di Giada, assassina poetessa ♀ · boss Spada del Vento, spadaccino errante ♂
-**Tappe della mappa:** Cascate di giada e nebbie d'altura → I versi silenziosi di Fiocco di Giada → Il legame trattenuto dal dovere → Il vento tra le gole → Spada del Vento, dominato dal possesso trattenuto.
+**Tappe della mappa:** Cascate di giada e nebbie d'altura → I versi silenziosi di Fiocco di Giada → Il legame trattenuto dal dovere → Il vento tra le gole → L'agguato lungo la strada → L'ultima difesa → Spada del Vento, dominato dal possesso trattenuto.
 
 ### Scenario
 - [ ] **c23_bg** · sfondo di battaglia
   ```
   imperial xianxia, jade mountains, flying swords, lotus lakes, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c23_map** · mappa (5 tappe)
+- [ ] **c23_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, imperial xianxia, jade mountains, flying swords, lotus lakes, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, imperial xianxia, jade mountains, flying swords, lotus lakes, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -2261,16 +2261,16 @@
 
 **Ambientazione:** Roman gladiatorial arena, Colosseum, beasts.
 **Dalla bibbia:** recluta Tito Callido, generale caduto e gladiatore ♂ · boss Lucilla ♀ (figura storica)
-**Tappe della mappa:** Corridoi di sabbia e ruggiti lontani → Il passo stanco di Tito Callido → Combattere per non perdere → Le sbarre verso il centro della sabbia → Lucilla, dominata dal controllo possessivo.
+**Tappe della mappa:** Corridoi di sabbia e ruggiti lontani → Il passo stanco di Tito Callido → Combattere per non perdere → Le sbarre verso il centro della sabbia → L'agguato lungo la strada → L'ultima difesa → Lucilla, dominata dal controllo possessivo.
 
 ### Scenario
 - [ ] **c25_bg** · sfondo di battaglia
   ```
   Roman gladiatorial arena, Colosseum, beasts, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c25_map** · mappa (5 tappe)
+- [ ] **c25_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Roman gladiatorial arena, Colosseum, beasts, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Roman gladiatorial arena, Colosseum, beasts, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -2366,16 +2366,16 @@
 
 **Ambientazione:** Three Kingdoms China and Silk Road, river battles, caravans.
 **Dalla bibbia:** recluta Guan Yu ♂ (con rispetto: è venerato) · boss Diaochan ♀
-**Tappe della mappa:** Carovane tra seta e polvere → Il giuramento incrollabile di Guan Yu → Il peso di un debito non detto → Le difese sul passo dei Tre Regni → Diaochan, dominata dal legame possessivo.
+**Tappe della mappa:** Carovane tra seta e polvere → Il giuramento incrollabile di Guan Yu → Il peso di un debito non detto → Le difese sul passo dei Tre Regni → L'agguato lungo la strada → L'ultima difesa → Diaochan, dominata dal legame possessivo.
 
 ### Scenario
 - [ ] **c26_bg** · sfondo di battaglia
   ```
   Three Kingdoms China and Silk Road, river battles, caravans, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c26_map** · mappa (5 tappe)
+- [ ] **c26_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Three Kingdoms China and Silk Road, river battles, caravans, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Three Kingdoms China and Silk Road, river battles, caravans, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -2680,16 +2680,16 @@
 
 **Ambientazione:** dark antiquity Alexandria, burning library, Serapeum, lighthouse.
 **Dalla bibbia:** recluta Ipazia ♀ (la filosofa storica) · boss Cassio Varo, ultimo comandante di Britannia ♂
-**Tappe della mappa:** Nebbie sui confini di pietra → La luce di Ipazia tra i rotoli → Il peso della fiducia e del perdono → Le difese sull'ultimo vallo → Cassio Varo, l'ultimo comandante possessivo.
+**Tappe della mappa:** Nebbie sui confini di pietra → La luce di Ipazia tra i rotoli → Il peso della fiducia e del perdono → Le difese sull'ultimo vallo → L'agguato lungo la strada → L'ultima difesa → Cassio Varo, l'ultimo comandante possessivo.
 
 ### Scenario
 - [ ] **c29_bg** · sfondo di battaglia
   ```
   dark antiquity Alexandria, burning library, Serapeum, lighthouse, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c29_map** · mappa (5 tappe)
+- [ ] **c29_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, dark antiquity Alexandria, burning library, Serapeum, lighthouse, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, dark antiquity Alexandria, burning library, Serapeum, lighthouse, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -2889,16 +2889,16 @@
 
 **Ambientazione:** Arthurian legend, Camelot, misty Avalon, enchanted forests.
 **Dalla bibbia:** recluta Re Artù ♂ · boss Morgana ♀
-**Tappe della mappa:** Boschi antichi e brume di cavalleria → Il senso della tavola comune → L'ombra della madre tra i ricordi → Le difese verso la torre → Morgana, dominata dal controllo possessivo.
+**Tappe della mappa:** Boschi antichi e brume di cavalleria → Il senso della tavola comune → L'ombra della madre tra i ricordi → Le difese verso la torre → L'agguato lungo la strada → L'ultima difesa → Morgana, dominata dal controllo possessivo.
 
 ### Scenario
 - [ ] **c31_bg** · sfondo di battaglia
   ```
   Arthurian legend, Camelot, misty Avalon, enchanted forests, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c31_map** · mappa (5 tappe)
+- [ ] **c31_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Arthurian legend, Camelot, misty Avalon, enchanted forests, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Arthurian legend, Camelot, misty Avalon, enchanted forests, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -3098,16 +3098,16 @@
 
 **Ambientazione:** fantastic Byzantium, living mosaics, Greek fire, golden automata.
 **Dalla bibbia:** recluta Crisanto, maestro dei mosaici viventi ♂ · boss Teodata, imperatrice-attrice dell'Ippodromo ♀
-**Tappe della mappa:** Tessere d'oro e figure in movimento → L'arte viva di Crisanto → Il respiro tra le tessere → Le difese verso l'Ippodromo → Teodata, dominata dal controllo possessivo.
+**Tappe della mappa:** Tessere d'oro e figure in movimento → L'arte viva di Crisanto → Il respiro tra le tessere → Le difese verso l'Ippodromo → L'agguato lungo la strada → L'ultima difesa → Teodata, dominata dal controllo possessivo.
 
 ### Scenario
 - [ ] **c33_bg** · sfondo di battaglia
   ```
   fantastic Byzantium, living mosaics, Greek fire, golden automata, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c33_map** · mappa (5 tappe)
+- [ ] **c33_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, fantastic Byzantium, living mosaics, Greek fire, golden automata, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, fantastic Byzantium, living mosaics, Greek fire, golden automata, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -3308,16 +3308,16 @@
 
 **Ambientazione:** desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors.
 **Dalla bibbia:** recluta Antarah ibn Shaddad ♂ · boss Layla ♀
-**Tappe della mappa:** Dune calde e canti d'accampamento → La fierezza di Antarah ibn Shaddad → Il coraggio di esporsi → Le tende fortificate del passo → Layla, prigioniera della promessa immobile.
+**Tappe della mappa:** Dune calde e canti d'accampamento → La fierezza di Antarah ibn Shaddad → Il coraggio di esporsi → Le tende fortificate del passo → L'agguato lungo la strada → L'ultima difesa → Layla, prigioniera della promessa immobile.
 
 ### Scenario
 - [ ] **c35_bg** · sfondo di battaglia
   ```
   desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c35_map** · mappa (5 tappe)
+- [ ] **c35_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, desert epic of pre-Islamic Arabia, dunes, oases, poets and warriors, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -3517,16 +3517,16 @@
 
 **Ambientazione:** Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles.
 **Dalla bibbia:** recluta Bradamante ♀ · boss Orlando furioso ♂ (la follia d'amore è il frammento)
-**Tappe della mappa:** Sentieri d'arme e rami fioriti → La fermezza di Bradamante → Il coraggio senza cecità → Le tracce della furia lungo il passo → Orlando furioso, travolto dalla follia d'amore.
+**Tappe della mappa:** Sentieri d'arme e rami fioriti → La fermezza di Bradamante → Il coraggio senza cecità → Le tracce della furia lungo il passo → L'agguato lungo la strada → L'ultima difesa → Orlando furioso, travolto dalla follia d'amore.
 
 ### Scenario
 - [ ] **c37_bg** · sfondo di battaglia
   ```
   Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c37_map** · mappa (5 tappe)
+- [ ] **c37_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Carolingian chivalric cycle, Roncesvalles, hippogriffs, enchanted castles, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -3726,16 +3726,16 @@
 
 **Ambientazione:** Norse mythology, Yggdrasil, frost giants, Valhalla.
 **Dalla bibbia:** recluta Lagertha ♀ (dalle saghe, non dalla serie TV) · boss Ragnar Lodbrok ♂
-**Tappe della mappa:** Sentieri di brina tra i fiordi → La fierezza di Lagertha → Il focolare e la rotta aperta → Le difese del poggiolo roccioso → Ragnar Lodbrok, travolto dalla brama di conquista.
+**Tappe della mappa:** Sentieri di brina tra i fiordi → La fierezza di Lagertha → Il focolare e la rotta aperta → Le difese del poggiolo roccioso → L'agguato lungo la strada → L'ultima difesa → Ragnar Lodbrok, travolto dalla brama di conquista.
 
 ### Scenario
 - [ ] **c39_bg** · sfondo di battaglia
   ```
   Norse mythology, Yggdrasil, frost giants, Valhalla, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c39_map** · mappa (5 tappe)
+- [ ] **c39_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Norse mythology, Yggdrasil, frost giants, Valhalla, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Norse mythology, Yggdrasil, frost giants, Valhalla, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4039,16 +4039,16 @@
 
 **Ambientazione:** One Thousand and One Nights, Baghdad of legends, flying carpets, genies.
 **Dalla bibbia:** recluta Sherazade ♀ · boss Sindbad ♂
-**Tappe della mappa:** Bazar notturni e lanterne sospese → Il filo vivo di Sherazade → Il porto che sa aspettare → Le mura della darsena → Sindbad, il navigatore che non depone l'ancora.
+**Tappe della mappa:** Bazar notturni e lanterne sospese → Il filo vivo di Sherazade → Il porto che sa aspettare → Le mura della darsena → L'agguato lungo la strada → L'ultima difesa → Sindbad, il navigatore che non depone l'ancora.
 
 ### Scenario
 - [ ] **c42_bg** · sfondo di battaglia
   ```
   One Thousand and One Nights, Baghdad of legends, flying carpets, genies, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c42_map** · mappa (5 tappe)
+- [ ] **c42_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, One Thousand and One Nights, Baghdad of legends, flying carpets, genies, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, One Thousand and One Nights, Baghdad of legends, flying carpets, genies, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4144,16 +4144,16 @@
 
 **Ambientazione:** Water Margin outlaws, Liangshan marsh, bandit fortress.
 **Dalla bibbia:** recluta Lin Chong ♂ · boss Hu Sanniang ♀
-**Tappe della mappa:** Canneti e argini nella nebbia → La lealtà ruvida di Lin Chong → Custodire senza chiudere il passo → Le torri d'osservazione sull'acqua → Hu Sanniang, la custode inflessibile del rifugio.
+**Tappe della mappa:** Canneti e argini nella nebbia → La lealtà ruvida di Lin Chong → Custodire senza chiudere il passo → Le torri d'osservazione sull'acqua → L'agguato lungo la strada → L'ultima difesa → Hu Sanniang, la custode inflessibile del rifugio.
 
 ### Scenario
 - [ ] **c43_bg** · sfondo di battaglia
   ```
   Water Margin outlaws, Liangshan marsh, bandit fortress, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c43_map** · mappa (5 tappe)
+- [ ] **c43_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Water Margin outlaws, Liangshan marsh, bandit fortress, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Water Margin outlaws, Liangshan marsh, bandit fortress, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4353,16 +4353,16 @@
 
 **Ambientazione:** medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium.
 **Dalla bibbia:** recluta Teofano, badessa dei manoscritti ♀ · boss Guglielmo da Volpiano ♂
-**Tappe della mappa:** Chiostri d'ombra e leggii antichi → La pazienza di Teofano, badessa dei manoscritti → Il peso del segreto custodito → Le scaffalature sigillate dell'archivio → Guglielmo da Volpiano, il riformatore delle mura immobili.
+**Tappe della mappa:** Chiostri d'ombra e leggii antichi → La pazienza di Teofano, badessa dei manoscritti → Il peso del segreto custodito → Le scaffalature sigillate dell'archivio → L'agguato lungo la strada → L'ultima difesa → Guglielmo da Volpiano, il riformatore delle mura immobili.
 
 ### Scenario
 - [ ] **c45_bg** · sfondo di battaglia
   ```
   medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c45_map** · mappa (5 tappe)
+- [ ] **c45_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, medieval abbeys and forbidden manuscripts, labyrinth library, scriptorium, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4562,16 +4562,16 @@
 
 **Ambientazione:** Templars and secret sect, Alamut fortress, hidden sanctuaries.
 **Dalla bibbia:** recluta Rashid il Silenzioso, maestro della setta ♂ · boss Sibilla di Gerusalemme ♀
-**Tappe della mappa:** Cripte di pietra e simboli incisi → La discrezione di Rashid il Silenzioso → Il limite tra segreto e fiducia → I chiavistelli della sala del capitolo → Sibilla di Gerusalemme, la custode della corona trattenuta.
+**Tappe della mappa:** Cripte di pietra e simboli incisi → La discrezione di Rashid il Silenzioso → Il limite tra segreto e fiducia → I chiavistelli della sala del capitolo → L'agguato lungo la strada → L'ultima difesa → Sibilla di Gerusalemme, la custode della corona trattenuta.
 
 ### Scenario
 - [ ] **c47_bg** · sfondo di battaglia
   ```
   Templars and secret sect, Alamut fortress, hidden sanctuaries, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c47_map** · mappa (5 tappe)
+- [ ] **c47_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Templars and secret sect, Alamut fortress, hidden sanctuaries, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Templars and secret sect, Alamut fortress, hidden sanctuaries, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4771,16 +4771,16 @@
 
 **Ambientazione:** communes and jesters, Lombard court, medieval fairs.
 **Dalla bibbia:** recluta Teodolinda ♀ (la regina longobarda) · boss Ser Smargiasso, cavaliere errante squattrinato ♂
-**Tappe della mappa:** Piazze di mercato e palchi traballanti → La lungimiranza di Teodolinda → Il peso di fare la parte del grande → Le assi e le corde del teatro di piazza → Ser Smargiasso, il cavaliere della ribalta immobile.
+**Tappe della mappa:** Piazze di mercato e palchi traballanti → La lungimiranza di Teodolinda → Il peso di fare la parte del grande → Le assi e le corde del teatro di piazza → L'agguato lungo la strada → L'ultima difesa → Ser Smargiasso, il cavaliere della ribalta immobile.
 
 ### Scenario
 - [ ] **c49_bg** · sfondo di battaglia
   ```
   communes and jesters, Lombard court, medieval fairs, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c49_map** · mappa (5 tappe)
+- [ ] **c49_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, communes and jesters, Lombard court, medieval fairs, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, communes and jesters, Lombard court, medieval fairs, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -4980,16 +4980,16 @@
 
 **Ambientazione:** steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind.
 **Dalla bibbia:** recluta Sō Hayato, samurai solitario di Tsushima ♂ · boss Khutulun ♀ (sfidava a lotta i pretendenti)
-**Tappe della mappa:** Praterie d'argento e padiglioni lontani → La disciplina silenziosa di Sō Hayato → Il valore della sfida leale → Le corde del campo di prova → Khutulun, la lottatrice della presa immobile.
+**Tappe della mappa:** Praterie d'argento e padiglioni lontani → La disciplina silenziosa di Sō Hayato → Il valore della sfida leale → Le corde del campo di prova → L'agguato lungo la strada → L'ultima difesa → Khutulun, la lottatrice della presa immobile.
 
 ### Scenario
 - [ ] **c51_bg** · sfondo di battaglia
   ```
   steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c51_map** · mappa (5 tappe)
+- [ ] **c51_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, steppes and Xanadu, Kublai palace, Tsushima samurai, divine wind, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -5190,16 +5190,16 @@
 
 **Ambientazione:** plague gothic, danse macabre, ravens, chess with Death.
 **Dalla bibbia:** recluta Albane de Roche, in fuga con la fionda ♀ · boss Sire Anselmo, cavaliere che gioca a scacchi con la Morte ♂
-**Tappe della mappa:** Guglie nella nebbia e lanterne d'ambra → L'agilità di Albane de Roche con la fionda → Oltre la scacchiera immobile → Le cancellate del chiostro gotico → Sire Anselmo, il cavaliere della scacchiera immobile.
+**Tappe della mappa:** Guglie nella nebbia e lanterne d'ambra → L'agilità di Albane de Roche con la fionda → Oltre la scacchiera immobile → Le cancellate del chiostro gotico → L'agguato lungo la strada → L'ultima difesa → Sire Anselmo, il cavaliere della scacchiera immobile.
 
 ### Scenario
 - [ ] **c53_bg** · sfondo di battaglia
   ```
   plague gothic, danse macabre, ravens, chess with Death, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c53_map** · mappa (5 tappe)
+- [ ] **c53_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, plague gothic, danse macabre, ravens, chess with Death, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, plague gothic, danse macabre, ravens, chess with Death, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -5400,16 +5400,16 @@
 
 **Ambientazione:** clockpunk Renaissance, brass automata, ornithopters, Florence rooftops.
 **Dalla bibbia:** recluta Tancredi Vallombrosa, spadaccino fiorentino ♂ · boss Caterina Sforza, la «tigre di Forlì» ♀
-**Tappe della mappa:** Ingranaggi d'ottone e vicoli d'orologeria → La scherma agile di Tancredi Vallombrosa → Il limite tra fierezza e gabbia → Le paratie a molla della torre → Caterina Sforza, la tigre del meccanismo immobile.
+**Tappe della mappa:** Ingranaggi d'ottone e vicoli d'orologeria → La scherma agile di Tancredi Vallombrosa → Il limite tra fierezza e gabbia → Le paratie a molla della torre → L'agguato lungo la strada → L'ultima difesa → Caterina Sforza, la tigre del meccanismo immobile.
 
 ### Scenario
 - [ ] **c55_bg** · sfondo di battaglia
   ```
   clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c55_map** · mappa (5 tappe)
+- [ ] **c55_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, clockpunk Renaissance, brass automata, ornithopters, Florence rooftops, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -5609,16 +5609,16 @@
 
 **Ambientazione:** Ottoman siege, Golden Horn chain, Genoese defenders.
 **Dalla bibbia:** recluta Giovanni Giustiniani Longo ♂ · boss Anna Notaras ♀
-**Tappe della mappa:** Terrapieni e bastioni sul mare → La tenacia di Giovanni Giustiniani Longo → Il peso di trattenere per paura → Le palizzate e la breccia costiera → Anna Notaras, la custode della casa immobile.
+**Tappe della mappa:** Terrapieni e bastioni sul mare → La tenacia di Giovanni Giustiniani Longo → Il peso di trattenere per paura → Le palizzate e la breccia costiera → L'agguato lungo la strada → L'ultima difesa → Anna Notaras, la custode della casa immobile.
 
 ### Scenario
 - [ ] **c57_bg** · sfondo di battaglia
   ```
   Ottoman siege, Golden Horn chain, Genoese defenders, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c57_map** · mappa (5 tappe)
+- [ ] **c57_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Ottoman siege, Golden Horn chain, Genoese defenders, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Ottoman siege, Golden Horn chain, Genoese defenders, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -5818,16 +5818,16 @@
 
 **Ambientazione:** El Dorado myth, golden city, jungle, lake Guatavita.
 **Dalla bibbia:** recluta Ramiro Lestofante, avventuriero ♂ · boss Itzel, signora della città d'oro ♀
-**Tappe della mappa:** Sentieri d'oro e foglie umide → L'astuzia leggera di Ramiro Lestofante → Il valore di ciò che non si ruba → I cancelli di pietra della città d'oro → Itzel, la signora del recinto dorato.
+**Tappe della mappa:** Sentieri d'oro e foglie umide → L'astuzia leggera di Ramiro Lestofante → Il valore di ciò che non si ruba → I cancelli di pietra della città d'oro → L'agguato lungo la strada → L'ultima difesa → Itzel, la signora del recinto dorato.
 
 ### Scenario
 - [ ] **c59_bg** · sfondo di battaglia
   ```
   El Dorado myth, golden city, jungle, lake Guatavita, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c59_map** · mappa (5 tappe)
+- [ ] **c59_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, El Dorado myth, golden city, jungle, lake Guatavita, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, El Dorado myth, golden city, jungle, lake Guatavita, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -6027,16 +6027,16 @@
 
 **Ambientazione:** sun empires of the Andes and jungle, Inca terraces, condors.
 **Dalla bibbia:** recluta Nayeli, principessa guerriera ♀ · boss Kan, cacciatore della giungla ♂
-**Tappe della mappa:** Terrazze di pietra e luce del sole → La fierezza di Nayeli, principessa guerriera → Il confine tra custodire e trattenere → I sentieri intrecciati della giungla → Kan, il cacciatore del perimetro immobile.
+**Tappe della mappa:** Terrazze di pietra e luce del sole → La fierezza di Nayeli, principessa guerriera → Il confine tra custodire e trattenere → I sentieri intrecciati della giungla → L'agguato lungo la strada → L'ultima difesa → Kan, il cacciatore del perimetro immobile.
 
 ### Scenario
 - [ ] **c61_bg** · sfondo di battaglia
   ```
   sun empires of the Andes and jungle, Inca terraces, condors, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c61_map** · mappa (5 tappe)
+- [ ] **c61_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, sun empires of the Andes and jungle, Inca terraces, condors, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, sun empires of the Andes and jungle, Inca terraces, condors, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -6237,16 +6237,16 @@
 
 **Ambientazione:** witch hunts, dark forest of Benevento, village trials.
 **Dalla bibbia:** recluta Agnese, accusata di stregoneria ♀ · boss Dottor Faust ♂
-**Tappe della mappa:** Vicoli bui e lanterne tremanti → Il coraggio di Agnese → Il prezzo del patto illimitato → I cancelli e i simboli dello studio → Dottor Faust, il prigioniero del patto immobile.
+**Tappe della mappa:** Vicoli bui e lanterne tremanti → Il coraggio di Agnese → Il prezzo del patto illimitato → I cancelli e i simboli dello studio → L'agguato lungo la strada → L'ultima difesa → Dottor Faust, il prigioniero del patto immobile.
 
 ### Scenario
 - [ ] **c63_bg** · sfondo di battaglia
   ```
   witch hunts, dark forest of Benevento, village trials, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c63_map** · mappa (5 tappe)
+- [ ] **c63_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, witch hunts, dark forest of Benevento, village trials, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, witch hunts, dark forest of Benevento, village trials, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -6457,16 +6457,16 @@
 
 **Ambientazione:** clockpunk astronomy, moon voyages, brass telescopes, cannonball flights.
 **Dalla bibbia:** recluta Barone di Münchhausen ♂ · boss Margaret Cavendish, imperatrice del Mondo Sfavillante ♀
-**Tappe della mappa:** Sfere d'ottone e terrazze celesti → L'ironia audace del Barone di Münchhausen → Il confine tra immaginazione e prigione → Le scale degli astrolabi → Margaret Cavendish, l'imperatrice del regno immobile.
+**Tappe della mappa:** Sfere d'ottone e terrazze celesti → L'ironia audace del Barone di Münchhausen → Il confine tra immaginazione e prigione → Le scale degli astrolabi → L'agguato lungo la strada → L'ultima difesa → Margaret Cavendish, l'imperatrice del regno immobile.
 
 ### Scenario
 - [ ] **c65_bg** · sfondo di battaglia
   ```
   clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c65_map** · mappa (5 tappe)
+- [ ] **c65_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, clockpunk astronomy, moon voyages, brass telescopes, cannonball flights, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -6666,16 +6666,16 @@
 
 **Ambientazione:** Edo yōkai folklore, haunted temples, lanterns.
 **Dalla bibbia:** recluta Hotaru, sacerdotessa arciera ♀ · boss Miyamoto Musashi ♂
-**Tappe della mappa:** Boschi di cedri e lanterne nella nebbia → La mira ferma di Hotaru, sacerdotessa arciera → Il peso di proteggere chi cammina con noi → Le torri di legno sul crinale → Miyamoto Musashi, il duellante della lama immobile (Morte di Hotaru).
+**Tappe della mappa:** Boschi di cedri e lanterne nella nebbia → La mira ferma di Hotaru, sacerdotessa arciera → Il peso di proteggere chi cammina con noi → Le torri di legno sul crinale → L'agguato lungo la strada → L'ultima difesa → Miyamoto Musashi, il duellante della lama immobile (Morte di Hotaru).
 
 ### Scenario
 - [ ] **c67_bg** · sfondo di battaglia
   ```
   Edo yōkai folklore, haunted temples, lanterns, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c67_map** · mappa (5 tappe)
+- [ ] **c67_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Edo yōkai folklore, haunted temples, lanterns, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Edo yōkai folklore, haunted temples, lanterns, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -6859,16 +6859,16 @@
 
 **Ambientazione:** Thirty Years' War picaresque, burned villages, camp followers, golem.
 **Dalla bibbia:** recluta Simplicius Simplicissimus ♂ · boss Mamma Pagnotta, vivandiera (+ il Golem) ♀
-**Tappe della mappa:** Carri di rifornimento e fango del campo → L'ingenuità acuta di Simplicius Simplicissimus → Il Golem e la cura che si fa stretta → Le barriere intorno ai magazzini → Mamma Pagnotta e il Golem del recinto immobile.
+**Tappe della mappa:** Carri di rifornimento e fango del campo → L'ingenuità acuta di Simplicius Simplicissimus → Il Golem e la cura che si fa stretta → Le barriere intorno ai magazzini → L'agguato lungo la strada → L'ultima difesa → Mamma Pagnotta e il Golem del recinto immobile.
 
 ### Scenario
 - [ ] **c69_bg** · sfondo di battaglia
   ```
   Thirty Years' War picaresque, burned villages, camp followers, golem, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c69_map** · mappa (5 tappe)
+- [ ] **c69_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Thirty Years' War picaresque, burned villages, camp followers, golem, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Thirty Years' War picaresque, burned villages, camp followers, golem, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -7068,16 +7068,16 @@
 
 **Ambientazione:** swashbuckling cloak and dagger, Paris rooftops, cardinal's guards.
 **Dalla bibbia:** recluta D'Artagnan ♂ · boss Milady de Winter ♀
-**Tappe della mappa:** Vicoli acciottolati e lanterne d'ombra → Lo slancio leale di D'Artagnan → Il valore della parola leale → Le cancellate del cortile interno → Milady de Winter, la tessitrice del vincolo immobile.
+**Tappe della mappa:** Vicoli acciottolati e lanterne d'ombra → Lo slancio leale di D'Artagnan → Il valore della parola leale → Le cancellate del cortile interno → L'agguato lungo la strada → L'ultima difesa → Milady de Winter, la tessitrice del vincolo immobile.
 
 ### Scenario
 - [ ] **c71_bg** · sfondo di battaglia
   ```
   swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c71_map** · mappa (5 tappe)
+- [ ] **c71_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, swashbuckling cloak and dagger, Paris rooftops, cardinal's guards, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -7277,16 +7277,16 @@
 
 **Ambientazione:** impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa.
 **Dalla bibbia:** recluta Lemuel Gulliver ♂ · boss la Regina di Brobdingnag ♀ (Glumdalclitch nel libro è una bambina)
-**Tappe della mappa:** Sentieri alti e pietre gigantesche → Lo stupore lucido di Lemuel Gulliver → Grandezza e misura del cuore → Le sbarre della terrazza reale → Regina di Brobdingnag, la sovrana del recinto immobile.
+**Tappe della mappa:** Sentieri alti e pietre gigantesche → Lo stupore lucido di Lemuel Gulliver → Grandezza e misura del cuore → Le sbarre della terrazza reale → L'agguato lungo la strada → L'ultima difesa → Regina di Brobdingnag, la sovrana del recinto immobile.
 
 ### Scenario
 - [ ] **c73_bg** · sfondo di battaglia
   ```
   impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c73_map** · mappa (5 tappe)
+- [ ] **c73_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, impossible voyages of Gulliver, Lilliput, Brobdingnag, Laputa, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -7487,16 +7487,16 @@
 
 **Ambientazione:** Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein.
 **Dalla bibbia:** recluta Elizabeth Lavenza ♀ · boss Victor Frankenstein ♂
-**Tappe della mappa:** Corridoi di pietra e nebbia notturna → La lucidità coraggiosa di Elizabeth Lavenza → Il limite tra creare e trattenere → Le porte del laboratorio notturno → Victor Frankenstein, il creatore del vincolo immobile.
+**Tappe della mappa:** Corridoi di pietra e nebbia notturna → La lucidità coraggiosa di Elizabeth Lavenza → Il limite tra creare e trattenere → Le porte del laboratorio notturno → L'agguato lungo la strada → L'ultima difesa → Victor Frankenstein, il creatore del vincolo immobile.
 
 ### Scenario
 - [ ] **c75_bg** · sfondo di battaglia
   ```
   Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c75_map** · mappa (5 tappe)
+- [ ] **c75_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Gothic Romanticism, Geneva, Alps, laboratory of Frankenstein, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -7696,16 +7696,16 @@
 
 **Ambientazione:** colonial folklore, Sleepy Hollow, haunted woods.
 **Dalla bibbia:** recluta Ichabod Crane ♂ · boss Katrina Van Tassel ♀ (+ il Cavaliere senza testa)
-**Tappe della mappa:** Boschi d'autunno e ponti sulla nebbia → L'ardore superstizioso di Ichabod Crane → Il confine tra fascino e prigione → Le barriere verso la radura → Katrina Van Tassel e il Cavaliere senza testa, il cerchio immobile.
+**Tappe della mappa:** Boschi d'autunno e ponti sulla nebbia → L'ardore superstizioso di Ichabod Crane → Il confine tra fascino e prigione → Le barriere verso la radura → L'agguato lungo la strada → L'ultima difesa → Katrina Van Tassel e il Cavaliere senza testa, il cerchio immobile.
 
 ### Scenario
 - [ ] **c77_bg** · sfondo di battaglia
   ```
   colonial folklore, Sleepy Hollow, haunted woods, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c77_map** · mappa (5 tappe)
+- [ ] **c77_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, colonial folklore, Sleepy Hollow, haunted woods, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, colonial folklore, Sleepy Hollow, haunted woods, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -7905,16 +7905,16 @@
 
 **Ambientazione:** Napoleonic fantasy, dragons in the Grande Armée, imperial eagles.
 **Dalla bibbia:** recluta Aurore de Valmont, comandante della guardia ♀ · boss Edmond Dantès, conte di Montecristo ♂
-**Tappe della mappa:** Bastioni d'inverno e lanterne di fuoco → La disciplina leale di Aurore de Valmont → Il confine tra giustizia e gabbia → Le porte del salone d'inverno → Edmond Dantès, il conte del vincolo immobile.
+**Tappe della mappa:** Bastioni d'inverno e lanterne di fuoco → La disciplina leale di Aurore de Valmont → Il confine tra giustizia e gabbia → Le porte del salone d'inverno → L'agguato lungo la strada → L'ultima difesa → Edmond Dantès, il conte del vincolo immobile.
 
 ### Scenario
 - [ ] **c79_bg** · sfondo di battaglia
   ```
   Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c79_map** · mappa (5 tappe)
+- [ ] **c79_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Napoleonic fantasy, dragons in the Grande Armée, imperial eagles, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -8114,16 +8114,16 @@
 
 **Ambientazione:** Paris barricades of Les Misérables, sewers, cobblestones.
 **Dalla bibbia:** recluta Jean Valjean ♂ · boss Javert ♂ al posto di Cosette, che nel romanzo è minorenne. Fantine compare nel menu Trama
-**Tappe della mappa:** Ciottoli sollevati e vicoli della notte → La compassione salda di Jean Valjean → Il peso di ciò che resta da custodire → Le travi e le sbarre lungo la via → Javert, l'esecutore della regola immobile.
+**Tappe della mappa:** Ciottoli sollevati e vicoli della notte → La compassione salda di Jean Valjean → Il peso di ciò che resta da custodire → Le travi e le sbarre lungo la via → L'agguato lungo la strada → L'ultima difesa → Javert, l'esecutore della regola immobile.
 
 ### Scenario
 - [ ] **c81_bg** · sfondo di battaglia
   ```
   Paris barricades of Les Misérables, sewers, cobblestones, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c81_map** · mappa (5 tappe)
+- [ ] **c81_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Paris barricades of Les Misérables, sewers, cobblestones, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Paris barricades of Les Misérables, sewers, cobblestones, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -8324,16 +8324,16 @@
 
 **Ambientazione:** aristocratic decadence, Sicilian palaces, ballrooms, decline.
 **Dalla bibbia:** recluta Rosalia, ragazza della nuova borghesia ♀ · boss Principe di Montefalco, nobile al tramonto ♂
-**Tappe della mappa:** Viali d'edera e ville al tramonto → La freschezza tenace di Rosalia → Il valore di ciò che si costruisce → Le porte del salone delle feste → Il Principe di Montefalco, il signore del salone immobile.
+**Tappe della mappa:** Viali d'edera e ville al tramonto → La freschezza tenace di Rosalia → Il valore di ciò che si costruisce → Le porte del salone delle feste → L'agguato lungo la strada → L'ultima difesa → Il Principe di Montefalco, il signore del salone immobile.
 
 ### Scenario
 - [ ] **c83_bg** · sfondo di battaglia
   ```
   aristocratic decadence, Sicilian palaces, ballrooms, decline, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c83_map** · mappa (5 tappe)
+- [ ] **c83_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, aristocratic decadence, Sicilian palaces, ballrooms, decline, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, aristocratic decadence, Sicilian palaces, ballrooms, decline, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -8534,16 +8534,16 @@
 
 **Ambientazione:** Weird West, haunted canyons, ghost towns, railroads.
 **Dalla bibbia:** recluta Cole Harlan, pistolero ♂ · boss Rosamunda Delacroix, ereditiera del Sud ♀
-**Tappe della mappa:** Canyon di polvere e rotaie nel vento → Il sangue freddo di Cole Harlan → Cosa resta quando cala la polvere → Le staccionate del ranch → Rosamunda Delacroix, l'ereditiera del dominio immobile.
+**Tappe della mappa:** Canyon di polvere e rotaie nel vento → Il sangue freddo di Cole Harlan → Cosa resta quando cala la polvere → Le staccionate del ranch → L'agguato lungo la strada → L'ultima difesa → Rosamunda Delacroix, l'ereditiera del dominio immobile.
 
 ### Scenario
 - [ ] **c85_bg** · sfondo di battaglia
   ```
   Weird West, haunted canyons, ghost towns, railroads, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c85_map** · mappa (5 tappe)
+- [ ] **c85_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Weird West, haunted canyons, ghost towns, railroads, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Weird West, haunted canyons, ghost towns, railroads, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -8743,16 +8743,16 @@
 
 **Ambientazione:** Jules Verne extraordinary voyages, submarine, balloons, deep sea.
 **Dalla bibbia:** recluta Capitano Nemo ♂ · boss Mina Harker ♀ (posseduta da Dracula: tema pieno)
-**Tappe della mappa:** Passerelle d'acciaio e abissi illuminati → L'orgoglio solitario del Capitano Nemo → Il confine tra rifugio e isolamento → Le paratie della sala d'osservazione → Mina Harker, posseduta dal vincolo immobile.
+**Tappe della mappa:** Passerelle d'acciaio e abissi illuminati → L'orgoglio solitario del Capitano Nemo → Il confine tra rifugio e isolamento → Le paratie della sala d'osservazione → L'agguato lungo la strada → L'ultima difesa → Mina Harker, posseduta dal vincolo immobile.
 
 ### Scenario
 - [ ] **c87_bg** · sfondo di battaglia
   ```
   Jules Verne extraordinary voyages, submarine, balloons, deep sea, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c87_map** · mappa (5 tappe)
+- [ ] **c87_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, Jules Verne extraordinary voyages, submarine, balloons, deep sea, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, Jules Verne extraordinary voyages, submarine, balloons, deep sea, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -8953,16 +8953,16 @@
 
 **Ambientazione:** dieselpunk trenches, mechs, gas masks, zeppelins.
 **Dalla bibbia:** recluta Ida Croce, infermiera in armatura dieselpunk ♀ · boss Hans Lindner, soldato diventato macchina ♂
-**Tappe della mappa:** Passerelle di ferro e vapori di gasolio → La cura protettiva di Ida Croce → Il confine tra corazza e umanità → Le sbarre della sala motori → Hans Lindner, il soldato della macchina immobile.
+**Tappe della mappa:** Passerelle di ferro e vapori di gasolio → La cura protettiva di Ida Croce → Il confine tra corazza e umanità → Le sbarre della sala motori → L'agguato lungo la strada → L'ultima difesa → Hans Lindner, il soldato della macchina immobile.
 
 ### Scenario
 - [ ] **c89_bg** · sfondo di battaglia
   ```
   dieselpunk trenches, mechs, gas masks, zeppelins, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c89_map** · mappa (5 tappe)
+- [ ] **c89_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, dieselpunk trenches, mechs, gas masks, zeppelins, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, dieselpunk trenches, mechs, gas masks, zeppelins, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -9162,16 +9162,16 @@
 
 **Ambientazione:** red fantasy, snowy taiga, folklore witches, iron bears.
 **Dalla bibbia:** recluta Vera Snežnaja, medico sul treno blindato ♀ · boss Rasputin ♂ (storico, al posto di Živago)
-**Tappe della mappa:** Vagoni blindati e binari nella neve → La lucidità medica di Vera Snežnaja → Il confine tra cura e dominio → Le porte blindate tra i vagoni → Rasputin, il signore del vincolo immobile.
+**Tappe della mappa:** Vagoni blindati e binari nella neve → La lucidità medica di Vera Snežnaja → Il confine tra cura e dominio → Le porte blindate tra i vagoni → L'agguato lungo la strada → L'ultima difesa → Rasputin, il signore del vincolo immobile.
 
 ### Scenario
 - [ ] **c91_bg** · sfondo di battaglia
   ```
   red fantasy, snowy taiga, folklore witches, iron bears, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c91_map** · mappa (5 tappe)
+- [ ] **c91_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, red fantasy, snowy taiga, folklore witches, iron bears, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, red fantasy, snowy taiga, folklore witches, iron bears, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -9372,16 +9372,16 @@
 
 **Ambientazione:** pulp 1930s adventure, lost temples, seaplanes, idols.
 **Dalla bibbia:** recluta Prof. Jack Calloway, archeologo avventuriero ♂ · boss Rita Malloy, aviatrice contrabbandiera che colleziona reliquie ♀
-**Tappe della mappa:** Sentieri tra le rovine e eliche nel vento → Lo spirito d'avventura del Prof. Jack Calloway → Il valore di ciò che non si nasconde → Le sbarre del deposito → Rita Malloy, l'aviatrice del forziere immobile.
+**Tappe della mappa:** Sentieri tra le rovine e eliche nel vento → Lo spirito d'avventura del Prof. Jack Calloway → Il valore di ciò che non si nasconde → Le sbarre del deposito → L'agguato lungo la strada → L'ultima difesa → Rita Malloy, l'aviatrice del forziere immobile.
 
 ### Scenario
 - [ ] **c93_bg** · sfondo di battaglia
   ```
   pulp 1930s adventure, lost temples, seaplanes, idols, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c93_map** · mappa (5 tappe)
+- [ ] **c93_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, pulp 1930s adventure, lost temples, seaplanes, idols, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, pulp 1930s adventure, lost temples, seaplanes, idols, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -9582,16 +9582,16 @@
 
 **Ambientazione:** weird WWII, occult experiments, super soldiers, mecha.
 **Dalla bibbia:** recluta Agente Margot Laine ♀ · boss Tom Valiant, supersoldato senza bandiera ♂
-**Tappe della mappa:** Corridoi di bunker e lampade bizzarre → L'intuito freddo dell'Agente Margot Laine → Il limite della forza senza misura → Le porte blindate del laboratorio → Tom Valiant, il supersoldato del blocco immobile.
+**Tappe della mappa:** Corridoi di bunker e lampade bizzarre → L'intuito freddo dell'Agente Margot Laine → Il limite della forza senza misura → Le porte blindate del laboratorio → L'agguato lungo la strada → L'ultima difesa → Tom Valiant, il supersoldato del blocco immobile.
 
 ### Scenario
 - [ ] **c95_bg** · sfondo di battaglia
   ```
   weird WWII, occult experiments, super soldiers, mecha, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c95_map** · mappa (5 tappe)
+- [ ] **c95_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, weird WWII, occult experiments, super soldiers, mecha, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, weird WWII, occult experiments, super soldiers, mecha, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -9792,16 +9792,16 @@
 
 **Ambientazione:** atompunk spies, ray guns, secret labs, 1950s gadgets.
 **Dalla bibbia:** recluta Agente Rex Valentine, spia dai mille gadget ♂ · boss Amara Sol, ufficiale delle comunicazioni ♀
-**Tappe della mappa:** Corridoi rétro e pannelli luminosi → L'ingegno svelto dell'Agente Rex Valentine → Il limite tra segreto e chiusura → Le porte dell'archivio → Amara Sol, l'ufficiale del segnale immobile.
+**Tappe della mappa:** Corridoi rétro e pannelli luminosi → L'ingegno svelto dell'Agente Rex Valentine → Il limite tra segreto e chiusura → Le porte dell'archivio → L'agguato lungo la strada → L'ultima difesa → Amara Sol, l'ufficiale del segnale immobile.
 
 ### Scenario
 - [ ] **c97_bg** · sfondo di battaglia
   ```
   atompunk spies, ray guns, secret labs, 1950s gadgets, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c97_map** · mappa (5 tappe)
+- [ ] **c97_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, atompunk spies, ray guns, secret labs, 1950s gadgets, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, atompunk spies, ray guns, secret labs, 1950s gadgets, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -10001,16 +10001,16 @@
 
 **Ambientazione:** magical realism, tropical town, yellow butterflies, mangroves.
 **Dalla bibbia:** recluta Nia, scienziata di un regno appena nato ♀ · boss Ravi Anand, telepate ♂
-**Tappe della mappa:** Cortili fioriti e vicoli sospesi → La curiosità concreta di Nia → Il confine tra ascolto e invasione → Le barriere del padiglione → Ravi Anand, il telepate del pensiero immobile.
+**Tappe della mappa:** Cortili fioriti e vicoli sospesi → La curiosità concreta di Nia → Il confine tra ascolto e invasione → Le barriere del padiglione → L'agguato lungo la strada → L'ultima difesa → Ravi Anand, il telepate del pensiero immobile.
 
 ### Scenario
 - [ ] **c99_bg** · sfondo di battaglia
   ```
   magical realism, tropical town, yellow butterflies, mangroves, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c99_map** · mappa (5 tappe)
+- [ ] **c99_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, magical realism, tropical town, yellow butterflies, mangroves, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, magical realism, tropical town, yellow butterflies, mangroves, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -10211,16 +10211,16 @@
 
 **Ambientazione:** noir Berlin after the Wall, rainy nights, neon, double agents.
 **Dalla bibbia:** recluta Ilse Frost, agente doppiogiochista ♀ · boss Lukas Brandt, l'uomo che finge che il Muro esista ancora ♂
-**Tappe della mappa:** Vicoli nebbiosi e lampioni gialli → Il sangue freddo di Ilse Frost → Il peso di ciò che si finge che esista → Le barriere del passaggio → Lukas Brandt, l'uomo del confine immaginario immobile.
+**Tappe della mappa:** Vicoli nebbiosi e lampioni gialli → Il sangue freddo di Ilse Frost → Il peso di ciò che si finge che esista → Le barriere del passaggio → L'agguato lungo la strada → L'ultima difesa → Lukas Brandt, l'uomo del confine immaginario immobile.
 
 ### Scenario
 - [ ] **c101_bg** · sfondo di battaglia
   ```
   noir Berlin after the Wall, rainy nights, neon, double agents, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c101_map** · mappa (5 tappe)
+- [ ] **c101_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, noir Berlin after the Wall, rainy nights, neon, double agents, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, noir Berlin after the Wall, rainy nights, neon, double agents, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
@@ -10421,16 +10421,16 @@
 
 **Ambientazione:** cyberpunk simulation, neon megacity, glitches, agents.
 **Dalla bibbia:** recluta Zero, l'«eletto» che si sveglia dalla simulazione ♂ · boss Hex, hacker che vuole restare nella simulazione ♀
-**Tappe della mappa:** Passerelle al neon e corridoi virtuali → Lo sguardo lucido di Zero → Il confine tra rifugio virtuale e vita vera → Le barriere del server centrale → Hex, l'hacker della simulazione immobile.
+**Tappe della mappa:** Passerelle al neon e corridoi virtuali → Lo sguardo lucido di Zero → Il confine tra rifugio virtuale e vita vera → Le barriere del server centrale → L'agguato lungo la strada → L'ultima difesa → Hex, l'hacker della simulazione immobile.
 
 ### Scenario
 - [ ] **c103_bg** · sfondo di battaglia
   ```
   cyberpunk simulation, neon megacity, glitches, agents, wide fantasy anime background painting, empty open ground in the lower third, no people, dramatic lighting, vibrant colors, high detail, no text
   ```
-- [ ] **c103_map** · mappa (5 tappe)
+- [ ] **c103_map** · mappa (7 tappe)
   ```
-  illustrated fantasy parchment map seen from above, cyberpunk simulation, neon megacity, glitches, agents, 5 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
+  illustrated fantasy parchment map seen from above, cyberpunk simulation, neon megacity, glitches, agents, 7 distinct landmarks connected by one winding path from bottom to top, hand-painted, no text, no labels
   ```
 
 ### Nemici comuni
