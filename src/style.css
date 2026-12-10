@@ -1091,3 +1091,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .trw .trl .btn2{flex:none;min-height:30px;padding:2px 10px;font-size:12px}/* menu principale: il contenitore dei cerchi (Battaglia, Missione…) sugli schermi bassi copriva i pulsanti laterali; ora lascia passare i tocchi e i pulsanti stanno sopra */
 .orbs{pointer-events:none}.orbs .orb,.orbs button,.orbs a{pointer-events:auto}
 .side{z-index:4}
+/* finestra dei premi (forzieri, livelli, accesso): se la lista è lunga scorre, e il pulsante per chiudere resta sempre visibile in fondo */
+.dpop{position:fixed;padding:calc(env(safe-area-inset-top) + 14px) 10px calc(env(safe-area-inset-bottom) + 14px);box-sizing:border-box}
+.dpin{max-height:100%;min-height:0;box-sizing:border-box}
+.dpin .dpt{flex:none}.dpin #dpok{flex:none}
+.dpl{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:6px 2px;width:100%}
+.dpl:has(.dpi:nth-child(5)) .dpi .dic{width:64px;height:64px;border-radius:14px}.dpl:has(.dpi:nth-child(5)) .dpi b{font-size:13px}
+.dpl:has(.dpi:nth-child(5)){gap:10px}.dpl:has(.dpi:nth-child(5)) .dpi{width:30%}
