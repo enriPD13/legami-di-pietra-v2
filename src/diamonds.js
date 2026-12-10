@@ -11,7 +11,8 @@ function addDia(n){dia();S.dia+=n;setGold()}
 function spendDia(n){if(dia()<n)return false;S.dia-=n;save();setGold();return true}
 const dayKey=()=>{const d=new Date();return d.getFullYear()*1e4+(d.getMonth()+1)*100+d.getDate()};
 function dshop(){const k=dayKey();if(!S.ds||S.ds.day!==k)S.ds={day:k,silver:0,bags:0,bought:{},pity:(S.ds&&S.ds.pity)||0};return S.ds}
-const maxCh=()=>Math.max(1,...Object.keys(S.stars).filter(k=>S.stars[k]).map(k=>+k.split('-')[0]));
+/* capitolo più alto con almeno una vittoria: solo capitoli numerati (i livelli bonus e degli Inferi hanno id non numerici, che davano NaN e bloccavano il forziere d'argento) */
+const maxCh=()=>Math.max(1,...STAGES.filter(s=>typeof s.ch==='number'&&S.stars[s.id]).map(s=>s.ch));
 /* premi in diamanti alla vittoria: prima vittoria, prime 3 stelle, boss, capitolo completato a 3 stelle */
 function diaRewards(prev,st){let n=0;const why=[];
  if(!prev){n+=DIA_GAIN.first;why.push('prima vittoria')}
@@ -31,8 +32,8 @@ function defeat(){if(revived||dia()<DIA_COST.revive){finish(0);return}
 function rollGrade(w){let r=Math.random()*w.reduce((a,x)=>a+x[1],0);for(const[g,p]of w){if((r-=p)<0)return g}return w[0][0]}
 function giveItem(g){const top=maxCh(),all=ITEMS.filter(i=>i.g===g),near=all.filter(i=>i.w<=Math.max(2,top+1)),pool=near.length?near:all;const it=pool[Math.random()*pool.length|0];S.inv.push({u:S.uid++,id:it.id});save();return it}
 async function openChest(kind){const d=dshop();let g;
- if(kind==='silver'){if(d.silver){if(S.gold<SILVER_GOLD)return;S.gold-=SILVER_GOLD}d.silver++;const top=Math.min(3,1+Math.floor(maxCh()/3));g=rollGrade([[Math.max(1,top-1),70],[top,30]])}
- else{if(!spendDia(DIA_COST.obsidian))return;d.pity++;g=d.pity>=OBS_PITY?rollGrade([[4,85],[5,15]]):rollGrade([[3,70],[4,25],[5,5]]);if(g>=4)d.pity=0}
+ if(kind==='silver'){if(d.silver){if(S.gold<SILVER_GOLD){toast('Servono '+SILVER_GOLD.toLocaleString('it-IT')+' oro: ne hai '+S.gold.toLocaleString('it-IT'));return}S.gold-=SILVER_GOLD}d.silver++;const top=Math.min(3,1+Math.floor(maxCh()/3));g=rollGrade([[Math.max(1,top-1),70],[top,30]])}
+ else{if(!spendDia(DIA_COST.obsidian)){toast('Servono '+DIA_COST.obsidian+' 💎');return}d.pity++;g=d.pity>=OBS_PITY?rollGrade([[4,85],[5,15]]):rollGrade([[3,70],[4,25],[5,5]]);if(g>=4)d.pity=0}
  const it=giveItem(g);setGold();save();await evoAnim(itemTile(it.id,{big:1}),it.n,GQ[g].n+' · nel tuo inventario');renderShop()}
 /* offerte del giorno: 3 posti che cambiano a mezzanotte, ognuno si compra una volta */
 function rngDay(seed){let s=seed%2147483647;return()=>(s=s*16807%2147483647)/2147483647}
@@ -49,7 +50,7 @@ const goldBag=()=>Math.max(1500,Math.round(goldRef()*5/100)*100);
 function dCard(o){return`<div class="shi${o.sq?' sq':''}${o.sold?' sold':''}${o.cls?' '+o.cls:''}" style="--nc:${o.col};--sbg:url(${o.bg})"><span class="shbg"></span><span class="shtop">${o.tag?`<span class="rkb" style="--nc:${o.col}">${o.tag}</span>`:'<span></span>'}${o.top||''}</span>
  <div class="shbot"><b>${o.n}</b><small>${o.d}</small>${o.btn?`<button type="button" class="btn2" ${o.btn}${o.dis?' disabled':''}>${o.p}</button>`:`<span class="shq">${o.p}</span>`}</div></div>`}
 function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),offs=dayOffers();
- const chests=[dCard({sq:1,n:'Forziere d\'argento',d:'Un oggetto Comune o Non comune',bg:'img/rw_item.jpg',col:'#d6dde8',tag:'Forziere',btn:'data-dact="silver"',dis:d.silver&&S.gold<SILVER_GOLD,p:d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}),
+ const chests=[dCard({sq:1,n:'Forziere d\'argento',d:'Un oggetto Comune o Non comune',bg:'img/rw_item.jpg',col:'#d6dde8',tag:'Forziere',btn:'data-dact="silver"',p:d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}),
   dCard({sq:1,n:'Forziere d\'ossidiana',d:`Raro o meglio · Epico garantito entro ${OBS_PITY-d.pity}`,bg:'img/rw_item.jpg',col:'#c04bff',cls:'obsf',tag:'Forziere',btn:'data-dact="obs"',dis:dia()<DIA_COST.obsidian,p:DIA_COST.obsidian+' 💎'})];
  const day=offs.map(o=>{const done=d.bought[o.id];if(o.t==='item'){const it=ITEM[o.item],col=RK[Math.max(0,Math.min(7,it.g-1))].c;
    return dCard({n:esc(it.n),d:GQ[it.g].n+' · '+(it.atk?'ATK +'+it.atk:'HP +'+it.hp),bg:ITEM_ART.has(o.item)?`img/item_${o.item}.jpg`:'img/rw_item.jpg',col,tag:GQ[it.g].n,top:clsHex(it.cls||0,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})}
@@ -63,7 +64,7 @@ function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),of
  <h3 class="dsec">Forzieri</h3><div class="sqrow">${chests.join('')}</div><h3 class="dsec">Offerte del giorno <small>cambiano a mezzanotte</small></h3>${day.join('')}<h3 class="dsec">Scorciatoie</h3><div class="sqrow">${cuts.join('')}</div>`}
 function bindDiaShop(){const root=$('shop');
  root.querySelectorAll('[data-dact]').forEach(b=>b.onclick=()=>{const a=b.dataset.dact,d=dshop(),c=ensureC();
-  if(a==='silver')openChest('silver');else if(a==='obs')openChest('obs');
+  if(a==='silver'||a==='obs'){if(b.dataset.busy)return;b.dataset.busy=1;openChest(a).catch(x=>{toast('Errore nel forziere: '+x.message);console.error(x)}).finally(()=>{delete b.dataset.busy;renderShop()})}
   else if(a==='bag'){if(d.bags>=3||!spendDia(DIA_COST.goldbag))return;d.bags++;S.gold+=goldBag();save();setGold();toast('+'+goldBag().toLocaleString('it-IT')+' oro');renderShop()}
   else if(a==='pack'){if(Math.floor(c.pst/H12)>=2||!spendDia(DIA_COST.pack))return;c.pst=Math.min(2*H12,c.pst+H12);save();toast('Una busta è pronta');renderShop()}
   else if(a==='hg'){if(!spendDia(DIA_COST.hourglass))return;c.hg+=5;save();toast('+5 ⏳');renderShop()}});
