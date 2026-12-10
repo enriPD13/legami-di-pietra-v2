@@ -508,22 +508,34 @@ function playDialog(lines){return new Promise(res=>{let i=0;const d=$('dlg');
   d.querySelector('.skip').onclick=ev=>{ev.stopPropagation();i=lines.length;step()}};
  d.onclick=step;d.classList.add('on');step()})}
 /* menu principale */
-const NEWS=['Nove nuovi personaggi da reclutare, uno per mondo: completa il capitolo con abbastanza stelle','Nuova sezione Squadra: formazione, livello, evoluzione ed equipaggiamento','Evoluzione a copie: ogni grado cambia la cornice della carta','Oltre i portali: 8 nuovi capitoli, da Roma alla stazione orbitale','Nuovi gradi di evoluzione: Mitica e Leggendaria','Ogni capitolo nuovo ha una meccanica: gemme bloccate, gemme a tempo o barriere','Capitolo 3: le Isole del Cielo sono aperte','Le eroine al livello 30 possono evolvere nella Sala delle Rune','I blocchi Super nascono a 3 e 5 combo','Ogni nemico ha una debolezza: guarda l\'esagono colorato accanto alla sua barra','Nuovi oggetti in Bottega dopo ogni capitolo completato'];
+/* barra «Novità»: prima le notizie del momento (calcolate a ogni giro), poi le ultime novità del gioco, dalla più recente.
+   Quando si aggiunge una funzione importante, metterla in cima a NEWS e togliere in fondo le più vecchie (restano ~10) */
+const NEWS=['Forziere mitico in Bottega: un oggetto già potenziato (R, SR o UR) e una carta eroe SR o UR','Clessidre d\'argento: ognuna toglie 3 ore alla ricarica dei cuori della Scelta del Destino','Energia fino a 150: quella in più dei premi dura un\'ora','Bottega, sezione Diamanti: fulmini, clessidre, oro e diamanti ogni giorno','Oggetti con una sola rarità, da C a LMAX, come le carte eroe','Mondi bonus rinnovati: si aprono avanzando nella storia','Gli eroi salgono di livello con l\'oro, fino al livello del giocatore','Torre degli Inferi: tre difficoltà e nemici nuovi ogni settimana','Nuove reclute nella storia: Nausicaa e Clelia','Bottega settimanale: carte di ogni rarità ed equipaggiamento a rotazione'];
+function newsNow(){const out=[],days=7-((new Date().getDay()+6)%7),dd=days===1?'domani':'tra '+days+' giorni';
+ try{if(typeof dshop==='function'&&!dshop().silver)out.push('Forziere d\'argento gratis oggi in Bottega')}catch(e){}
+ try{if(typeof hellOpen==='function'&&hellOpen())out.push('Torre degli Inferi: nemici di '+chInfo(hellWeekCh()).n+', cambiano '+dd)}catch(e){}
+ out.push('Merce nuova in Bottega '+dd);
+ try{if(typeof enOxLeft==='function'&&enOxLeft())out.push('Hai energia oltre il massimo: usala entro '+enOxLeft()+' minuti')}catch(e){}
+ return[...out,...NEWS]}
 /* barra delle novità: scorre via script (l'animazione CSS si ferma su alcuni iPhone) */
-let newsAn=null,newsK='';function newsTick(){const sp=$('newsTxt');if(!sp)return;const box=sp.parentNode,lab=box.querySelector('b'),bw=box.clientWidth-(lab?lab.offsetWidth:0),sw=sp.scrollWidth,k=sp.textContent+'|'+bw;
- if(!bw||!sw)return;if(newsAn&&newsK===k&&newsAn.playState==='running')return;if(newsAn)newsAn.cancel();newsK=k;
+let newsAn=null,newsK='';function newsTick(){const sp=$('newsTxt');if(!sp)return;const tx=newsNow().join('   ·   ');if(sp.textContent!==tx)sp.textContent=tx;const box=sp.parentNode,lab=box.querySelector('b'),bw=box.clientWidth-(lab?lab.offsetWidth:0),sw=sp.scrollWidth,k=tx+'|'+bw;
+ if(!bw||!sw)return;if(newsAn&&newsK===k&&newsAn.playState==='running')return;
+ /* se cambia solo il testo riparte dal punto in cui era, così non salta */
+ const t0=newsAn&&newsAn.currentTime!=null?newsAn.currentTime:0;if(newsAn)newsAn.cancel();newsK=k;
  /* animazione sul compositor: niente calcoli a ogni fotogramma */
- newsAn=sp.animate([{transform:`translate3d(${bw}px,0,0)`},{transform:`translate3d(${-sw}px,0,0)`}],{duration:(bw+sw)/45*1000,iterations:Infinity})}
+ const dur=(bw+sw)/45*1000;newsAn=sp.animate([{transform:`translate3d(${bw}px,0,0)`},{transform:`translate3d(${-sw}px,0,0)`}],{duration:dur,iterations:Infinity});newsAn.currentTime=t0%dur}
+/* controllo continuo: la barra non deve fermarsi mai (iPhone mette in pausa le animazioni quando l'app va in secondo piano, si blocca lo schermo o cambia la vista) */
+setInterval(newsTick,2000);['visibilitychange','pageshow','focus','orientationchange','resize'].forEach(ev=>window.addEventListener(ev,()=>setTimeout(newsTick,60)));document.addEventListener('visibilitychange',()=>setTimeout(newsTick,60));
 function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,s)=>a+(S.stars[s.id]||0),0),lv=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/4),CHS=Object.keys(CHAPTERS).map(Number).filter(n=>n>0),stones=CHS.filter(chDone).length;/* un frammento della Pietra Madre per ogni capitolo completato */
  /* in alto: prima le risorse da spendere (energia, oro, diamanti), poi i progressi (squadra, stelle, frammenti) */
  $('res').innerHTML=`<div class="rrow rcur"><span class="ren" title="Energia"><i>⚡</i><b id="len">${typeof enS==='function'?enS().v+'/'+EN_MAX:''}</b></span><span class="rgo" title="Oro"><i class="coin"></i><b id="lgold">${S.gold.toLocaleString('it-IT')}</b></span><span class="rdi" title="Diamanti"><i class="dia"></i><b id="ldia">${(S.dia==null?100:S.dia).toLocaleString('it-IT')}</b></span></div>
  <div class="rrow rprog"><span title="Livello della squadra"><i>⚔</i>Squadra ${lv}</span><span title="Stelle"><i>★</i>${tot}/${MAIN.length*3}</span><span title="Frammenti della Pietra Madre: uno per ogni capitolo completato"><i>◆</i>${stones}/${CHS.length}</span></div>`;
- $('newsTxt').textContent=NEWS.join('   ·   ');newsTick();requestAnimationFrame(()=>{document.querySelector('.lob').style.setProperty('--st',($('topbar').offsetHeight+18)+'px')})}
+ newsTick();requestAnimationFrame(()=>{document.querySelector('.lob').style.setProperty('--st',($('topbar').offsetHeight+18)+'px')})}
 $('oQuest').onclick=()=>show('map');
 document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('Prossimamente: nel gioco originale era una modalità online'));
 document.querySelectorAll('[data-side=missions]').forEach(b=>b.onclick=()=>{const rows=Object.entries(CHAPTERS).map(([c,ch])=>{const ss=STAGES.filter(s=>s.ch==c&&!s.world),st=ss.reduce((a,s)=>a+(S.stars[s.id]||0),0);return`<li>${esc(ch.n)}<b>${st} / ${ss.length*3} ★</b></li>`}).join('');
  $('modalBox').innerHTML=`<h2>Missioni</h2><ul class="rew" style="max-width:none">${rows}<li>Personaggi reclutati<b>${HEROES.filter(owned).length} / ${HEROES.length}</b></li><li>Personaggi evoluti<b>${HEROES.filter(h=>hev(h)>0).length}</b></li><li>Oggetti posseduti<b>${S.inv.length}</b></li></ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
-document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('modalBox').innerHTML=`<h2>Avvisi</h2><ul class="rew" style="max-width:none">${NEWS.map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
+document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('modalBox').innerHTML=`<h2>Avvisi</h2><ul class="rew" style="max-width:none">${newsNow().map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
