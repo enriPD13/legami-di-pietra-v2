@@ -144,3 +144,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-10: menu Formazione/Zaino/Eroe/Personaggi non più fisso in alto: scorre con la pagina.
 - 2026-12-10: schermata Buste con sfondo a tutto schermo sfumato come la Bottega (bg_c07, sentiero nel bosco); testi su riquadri scuri semitrasparenti.
 - 2026-12-10: sfondo delle Buste spostato su un livello fisso vero (`#vbg`, classe `body.vbg-summon`) invece di body::before, che su iPhone restava coperto.
+- 2026-12-10: fix: la regola dello sfondo Buste rendeva .app position:relative e bloccava lo scorrimento (.app è il contenitore fisso che scorre); ora solo z-index.

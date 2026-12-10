@@ -1162,7 +1162,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 /* Buste: sfondo a tutto schermo sfumato come la Bottega, con il sentiero nel bosco (bg_c07) */
 /* sfondo delle Buste su un livello fisso vero (#vbg), non su body::before: su alcuni iPhone lo pseudo-elemento restava coperto */
 #vbg{position:fixed;inset:0;z-index:0;pointer-events:none;display:none;background:linear-gradient(180deg,#120b2266 0,#120b2210 22%,#120b2233 55%,#120b22cc 100%),url(img/bg_c07.jpg) center/cover no-repeat;filter:saturate(1.1) brightness(.95)}
-body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-summon .app{position:relative;z-index:1;background:transparent}
+body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-summon .app{z-index:1;background:transparent}/* .app è già fixed e scorre: non cambiarne la posizione */
 #v-summon .note,#v-summon .pkd{background:#120b22a8;border-radius:10px;padding:6px 10px}
 #v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
 #v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
@@ -1171,10 +1171,10 @@ body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-s
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.211 · aggiornato il 10/12/2026 15:13</div>
+<div id="verTag">v2.212 · aggiornato il 10/12/2026 15:14</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210151300';if(location.protocol==='file:')return;
+(function(){var B='20261210151405';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
