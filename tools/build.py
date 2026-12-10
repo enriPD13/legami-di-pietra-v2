@@ -13,10 +13,11 @@ V2BASE=89  # commit della v1 al momento del passaggio alla v2: la v2 riparte da 
 VER='2.%d'%max(0,NC-V2BASE);BUILD=NOW.strftime('%Y%m%d%H%M%S');VDATE=NOW.strftime('%d/%m/%Y %H:%M')
 html=S('head.html').replace('/*@STYLE*/',S('style.css'),1).replace('__VER__',VER).replace('__BUILD__',BUILD).replace('__VDATE__',VDATE)+S('game.js').replace('/*@STORY*/',S('story.js'),1).replace('/*@SETS*/',S('sets.js'),1).replace('/*@RECLUTE*/',S('reclute.js'),1).replace('/*ITEM_ART_IDS*/','const ITEM_ART_IDS=%s;'%ART,1)+'\n'+S('cards.js')+'\n'+S('evo.js')+'\n'+S('diamonds.js')+'\n'+S('gems.js')+S('icons.js')+'\n'+S('gear.js')+'\n'+S('balance.js')+'\n'+S('fx.js')+'\n'+S('daily.js')+'\n'+S('energy.js')+'\n'+S('variant.js')+'\n'+S('supreme.js')+'\n'+S('dragon.js')+'\n'+S('guest.js')+'\n'+S('hell.js')+'\n'+S('scelte.js')+'\n'+S('epoche.js')+'\n'+(lambda b:b[:b.rindex("show('home');")]+S('missioni.js')+'\n'+S('giocatore.js')+'\n'+S('traguardi.js')+'\n'+b[b.rindex("show('home');"):])(S('battle.js'))+'\n</script>\n</body>\n</html>\n'
 # versione delle immagini degli sprite e dei chibi: aumentarla quando si modificano (es. specchiate), così i browser non usano la copia vecchia
-IMGV='7'
+IMGV='8'
 import re as _re
 html=_re.sub(r"(img/spr_[^'\"`<>]*?\.webp)(?!\?)",r"\1?v="+IMGV,html)
 html=_re.sub(r"(img/spr_[a-z_]*'\+[^+;]{1,40}\+'[_a-z0-9]*\.webp)'",r"\1?v="+IMGV+"'",html)
+html=html.replace("+'Chibi.png'","+'Chibi.png?v="+IMGV+"'")
 html=html.replace('/*ASSETS*/{}',json.dumps(json.loads(S('assets.json'))).replace('Chibi.png?v=3','Chibi.png?v='+IMGV)).replace('/*CURVES*/{}',json.dumps(json.loads(S('curves.json'))))
 if '--test' in sys.argv:
     hooks="""window.__NODAILY=1;window.__NODRAGON=1;window.__NOENERGY=1;window.__ev=s=>eval(s);show('home');window.__daily=()=>{openDaily()};window.__dayOff=n=>{dayOff=n};window.__dState=()=>({...dState(),d:S.daily});
