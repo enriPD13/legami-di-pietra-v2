@@ -1118,3 +1118,8 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:22px;margin:1px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10)}
 #res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
 @media(max-width:380px){#res .rrow span{font-size:13px}}
+/* riepilogo squadra: grafici attacco e vita, pallini dei bonus */
+.tch{margin:8px 0;padding:8px 10px;background:#1a1130;border-radius:10px;display:flex;flex-direction:column;gap:4px}.tch-h{display:flex;justify-content:space-between;align-items:baseline}.tch-h span{font-size:12px;color:var(--mute);font-weight:800}.tch-h b{font:900 20px Cinzel,serif;color:#ffe08a}
+.tch-st{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;margin-bottom:3px}.tch-st em{background:var(--c);min-width:3px}
+.tch .tel{grid-template-columns:78px 1fr 70px}.tch .tel span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tdots{flex:none;display:flex;width:24px;flex-wrap:wrap;gap:3px;padding-top:3px}.tdots i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px #0008,0 0 5px var(--c)}

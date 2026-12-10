@@ -469,14 +469,18 @@ function bindAlb(){$('team').querySelectorAll('[data-a]').forEach(b=>b.onclick=(
 /* ===== SQUADRA: formazione, livello, evoluzione, equipaggiamento (tutto in una pagina, senza finestre sovrapposte) ===== */
 let sqHero='brace',sqSlot=null;
 /* riepilogo della squadra: attacco e vita totali, attacco per colore, abilità e bonus attivi */
-function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),nC=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf').length,nD=us.filter(u=>u.h.ps&&u.h.ps.id==='def').length,ab=1+.1*nC;
- const atk=Math.round(us.reduce((a,u)=>a+u.s.atk,0)*ab),hp=us.reduce((a,u)=>a+u.s.hp,0),byEl=ELS.map(el=>[el,Math.round(us.filter(u=>u.h.el===el).reduce((a,u)=>a+u.s.atk,0)*ab)]),mx=Math.max(1,...byEl.map(x=>x[1])),half=Math.round(atk/4*.5);
- const bon=[];if(nC)bon.push(`ATK di tutta la squadra +${10*nC}% (Giulio Cesare)`);if(nD)bon.push(`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}% (Sir Bramante)`);
- us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id))bon.push(u.h.ps.d.replace(/^Passiva[^:]*: /,'')+` (${u.h.name})`);if(hev(u.h))bon.push(`${u.h.name}: ${EVN[hev(u.h)]}, +${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`);if(VER[hver(u.h)].b>1)bon.push(`${u.h.name}: versione ${VER[hver(u.h)].n}, +${Math.round((VER[hver(u.h)].b-1)*100)}%`)});bon.push(...gearTeamLines());
- return`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3><div class="tsum-top"><div><span>Attacco totale</span><b>${atk.toLocaleString('it-IT')}</b></div><div><span>Vita totale</span><b>${hp.toLocaleString('it-IT')}</b></div></div>
- <div class="tsum-el">${byEl.map(([el,v])=>`<div class="tel" style="--c:${EL[el].c}"><span>${EL[el].n}</span><i><em style="width:${v?Math.max(4,v/mx*100):0}%"></em></i><b>${v?v.toLocaleString('it-IT'):'0 · nessuno'}</b></div>`).join('')}</div>
+const PSN={atkbuf:'Comando',def:'Scudo',bias:'Richiamo delle gemme',clean:'Purificazione',firstcrit:'Primo colpo',lowhp:'Furia',multi:'Colpo multiplo',regen:'Rigenerazione',stun:'Stordimento'};
+function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),cs=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf'),ds=us.filter(u=>u.h.ps&&u.h.ps.id==='def'),nC=cs.length,nD=ds.length,ab=1+.1*nC;
+ const ua=us.map(u=>Math.round(u.s.atk*ab)),atk=ua.reduce((a,b)=>a+b,0),hp=us.reduce((a,u)=>a+u.s.hp,0),num=v=>v.toLocaleString('it-IT');
+ /* grafico a barre: una barra per titolare, del colore della sua classe */
+ const chart=(tit,tot,vals)=>{const mx=Math.max(1,...vals);return`<div class="tch"><div class="tch-h"><span>${tit}</span><b>${num(tot)}</b></div><div class="tch-st">${us.map((u,i)=>`<em style="--c:${EL[u.h.el].c};flex:${vals[i]||0}"></em>`).join('')}</div>${us.map((u,i)=>`<div class="tel" style="--c:${EL[u.h.el].c}"><span>${esc(u.h.name)}</span><i><em style="width:${Math.max(3,vals[i]/mx*100)}%"></em></i><b>${num(vals[i])}</b></div>`).join('')}</div>`};
+ const dots=hs=>`<span class="tdots">${hs.map(h=>`<i style="--c:${EL[h.el].c}" title="${esc(h.name)}"></i>`).join('')}</span>`,nm=hs=>hs.map(h=>h.name).join(', ');
+ const bon=[];if(nC)bon.push({who:cs.map(u=>u.h),t:'Comando',d:`ATK di tutta la squadra +${10*nC}%`});if(nD)bon.push({who:ds.map(u=>u.h),t:'Scudo',d:`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}%`});
+ us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,'')})}
+  if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(VER[hver(u.h)].b>1)bon.push({who:[u.h],t:'Versione '+VER[hver(u.h)].n,d:`+${Math.round((VER[hver(u.h)].b-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
+ return`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}
  <div class="tsum-sk"><b>Abilità attive</b>${us.map((u,i)=>`<div class="tsk" style="--c:${EL[u.h.el].c}"><span class="n">${i+1}</span><span><b>${esc(u.h.name)} · ${esc(u.h.sk.n)}</b><small>${esc(u.h.sk.d)} Ricarica ${u.h.sk.cd} turni.</small></span></div>`).join('')}</div>
- <div class="tsum-bn"><b>Poteri e bonus</b>${bon.length?`<ul>${bon.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div></div>`}
+ <div class="tsum-sk"><b>Poteri e bonus</b>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div></div>`}
 /* inventario raggruppato: esemplari uguali e liberi in una riga con il numero di copie */
 function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u),by=equippedBy(x.u);if(by){out.push({...it,cnt:1});return}const key=x.id+'.'+(x.s||0);if(seen[key]){seen[key].cnt++;return}seen[key]={...it,cnt:1};out.push(seen[key])});return out}
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
