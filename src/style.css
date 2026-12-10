@@ -1108,3 +1108,13 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .fig.fnk{border:2px solid var(--nc)!important;box-shadow:0 0 0 1px #000,0 0 10px color-mix(in srgb,var(--nc) 75%,transparent),inset 0 0 12px color-mix(in srgb,var(--nc) 40%,transparent)!important}
 .fig.fnk .rkb{position:absolute;top:4px;left:5px;z-index:2;font-size:11px}
 .fig.fmax{animation:rkhue 4s linear infinite}
+/* menu principale, in alto: risorse (energia, oro, diamanti) e progressi su due righe compatte */
+#res.res{flex-direction:column;gap:6px;flex-wrap:nowrap}
+#res .rrow{display:flex;gap:6px;flex-wrap:nowrap}
+#res .rrow span{flex:0 1 auto;min-width:0}
+#res .rcur span{padding:3px 10px 3px 3px;background:linear-gradient(#24163ee6,#120b22e6);border-color:#e8b85a99}
+#res .rcur b{font-weight:900}
+#res .rcur .ren{color:#c8ffd6;border-color:#3dff8a88}#res .ren i{background:radial-gradient(circle at 35% 30%,#eaffef,#2ec36a 60%,#0f5a2c);color:#fff8b0}
+#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:22px;margin:1px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10)}
+#res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
+@media(max-width:380px){#res .rrow span{font-size:13px}}

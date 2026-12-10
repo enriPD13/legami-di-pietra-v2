@@ -10,7 +10,7 @@ const enS=()=>{if(!S.en)S.en={v:EN_MAX,t:Date.now(),bd:'',bn:0};const e=S.en,n=D
 const enCost=i=>{const s=STAGES[i];if(!s||s.ch===1)return 0;return S.stars[s.id]?3:5};
 function enAdd(n){const e=enS();e.v=Math.min(EN_CAP,e.v+n);save();enDraw()}
 function enLeft(){const e=enS();if(e.v>=EN_MAX)return'';const ms=EN_MS-(Date.now()-e.t),full=ms+(EN_MAX-e.v-1)*EN_MS,f=x=>{const m=Math.ceil(x/6e4);return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};return{next:f(ms),full:f(full)}}
-function enDraw(){const b=$('env');if(b)b.textContent=enS().v+'/'+EN_MAX}
+function enDraw(){const t=enS().v+'/'+EN_MAX,b=$('env');if(b)b.textContent=t;const l=$('len');if(l)l.textContent=t}
 function enBuyCost(){const e=enS(),d=new Date().toDateString();if(e.bd!==d){e.bd=d;e.bn=0}return EN_BUY0*Math.pow(2,e.bn)}
 function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Energia</h2>

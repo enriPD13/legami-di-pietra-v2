@@ -1126,13 +1126,23 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .fig.fnk{border:2px solid var(--nc)!important;box-shadow:0 0 0 1px #000,0 0 10px color-mix(in srgb,var(--nc) 75%,transparent),inset 0 0 12px color-mix(in srgb,var(--nc) 40%,transparent)!important}
 .fig.fnk .rkb{position:absolute;top:4px;left:5px;z-index:2;font-size:11px}
 .fig.fmax{animation:rkhue 4s linear infinite}
+/* menu principale, in alto: risorse (energia, oro, diamanti) e progressi su due righe compatte */
+#res.res{flex-direction:column;gap:6px;flex-wrap:nowrap}
+#res .rrow{display:flex;gap:6px;flex-wrap:nowrap}
+#res .rrow span{flex:0 1 auto;min-width:0}
+#res .rcur span{padding:3px 10px 3px 3px;background:linear-gradient(#24163ee6,#120b22e6);border-color:#e8b85a99}
+#res .rcur b{font-weight:900}
+#res .rcur .ren{color:#c8ffd6;border-color:#3dff8a88}#res .ren i{background:radial-gradient(circle at 35% 30%,#eaffef,#2ec36a 60%,#0f5a2c);color:#fff8b0}
+#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:22px;margin:1px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10)}
+#res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
+@media(max-width:380px){#res .rrow span{font-size:13px}}
 </style>
 </head>
 <body>
-<div id="verTag">v2.175 · aggiornato il 10/12/2026 11:26</div>
+<div id="verTag">v2.176 · aggiornato il 10/12/2026 11:28</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210112627';if(location.protocol==='file:')return;
+(function(){var B='20261210112814';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2935,7 +2945,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 function errBar(m){try{let b=document.getElementById('errbar');if(!b){b=document.createElement('div');b.id='errbar';b.onclick=()=>b.remove();document.body.appendChild(b)}b.textContent='⚠ Qualcosa non ha funzionato: '+String(m).slice(0,160)+' (tocca per chiudere)';clearTimeout(errBar.h);errBar.h=setTimeout(()=>b.remove(),12000)}catch(_){}}
 addEventListener('error',e=>errBar(e.message||e.error));addEventListener('unhandledrejection',e=>errBar(e.reason&&(e.reason.message||e.reason)));
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
-function setGold(){$('goldv').textContent=S.gold.toLocaleString('it-IT');if($('diav'))$('diav').textContent=(S.dia==null?100:S.dia).toLocaleString('it-IT')}
+function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=g;if($('diav'))$('diav').textContent=d;if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
 function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
@@ -3040,7 +3050,9 @@ let newsAn=null,newsK='';function newsTick(){const sp=$('newsTxt');if(!sp)return
  /* animazione sul compositor: niente calcoli a ogni fotogramma */
  newsAn=sp.animate([{transform:`translate3d(${bw}px,0,0)`},{transform:`translate3d(${-sw}px,0,0)`}],{duration:(bw+sw)/45*1000,iterations:Infinity})}
 function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,s)=>a+(S.stars[s.id]||0),0),lv=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/4),CHS=Object.keys(CHAPTERS).map(Number).filter(n=>n>0),stones=CHS.filter(chDone).length;/* un frammento della Pietra Madre per ogni capitolo completato */
- $('res').innerHTML=`<span><i>⚔</i>Liv. squadra ${lv}</span><span><i>★</i>${tot} / ${MAIN.length*3}</span><span title="Frammenti della Pietra Madre: uno per ogni capitolo completato"><i>◆</i>Frammenti ${stones} / ${CHS.length}</span>`;
+ /* in alto: prima le risorse da spendere (energia, oro, diamanti), poi i progressi (squadra, stelle, frammenti) */
+ $('res').innerHTML=`<div class="rrow rcur"><span class="ren" title="Energia"><i>⚡</i><b id="len">${typeof enS==='function'?enS().v+'/'+EN_MAX:''}</b></span><span class="rgo" title="Oro"><i class="coin"></i><b id="lgold">${S.gold.toLocaleString('it-IT')}</b></span><span class="rdi" title="Diamanti"><i class="dia"></i><b id="ldia">${(S.dia==null?100:S.dia).toLocaleString('it-IT')}</b></span></div>
+ <div class="rrow rprog"><span title="Livello della squadra"><i>⚔</i>Squadra ${lv}</span><span title="Stelle"><i>★</i>${tot}/${MAIN.length*3}</span><span title="Frammenti della Pietra Madre: uno per ogni capitolo completato"><i>◆</i>${stones}/${CHS.length}</span></div>`;
  $('newsTxt').textContent=NEWS.join('   ·   ');newsTick();requestAnimationFrame(()=>{document.querySelector('.lob').style.setProperty('--st',($('topbar').offsetHeight+18)+'px')})}
 $('oQuest').onclick=()=>show('map');
 document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('Prossimamente: nel gioco originale era una modalità online'));
@@ -3894,7 +3906,7 @@ const enS=()=>{if(!S.en)S.en={v:EN_MAX,t:Date.now(),bd:'',bn:0};const e=S.en,n=D
 const enCost=i=>{const s=STAGES[i];if(!s||s.ch===1)return 0;return S.stars[s.id]?3:5};
 function enAdd(n){const e=enS();e.v=Math.min(EN_CAP,e.v+n);save();enDraw()}
 function enLeft(){const e=enS();if(e.v>=EN_MAX)return'';const ms=EN_MS-(Date.now()-e.t),full=ms+(EN_MAX-e.v-1)*EN_MS,f=x=>{const m=Math.ceil(x/6e4);return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};return{next:f(ms),full:f(full)}}
-function enDraw(){const b=$('env');if(b)b.textContent=enS().v+'/'+EN_MAX}
+function enDraw(){const t=enS().v+'/'+EN_MAX,b=$('env');if(b)b.textContent=t;const l=$('len');if(l)l.textContent=t}
 function enBuyCost(){const e=enS(),d=new Date().toDateString();if(e.bd!==d){e.bd=d;e.bn=0}return EN_BUY0*Math.pow(2,e.bn)}
 function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Energia</h2>
