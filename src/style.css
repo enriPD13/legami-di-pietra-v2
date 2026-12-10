@@ -1098,3 +1098,8 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .dpl{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:6px 2px;width:100%}
 .dpl:has(.dpi:nth-child(5)) .dpi .dic{width:64px;height:64px;border-radius:14px}.dpl:has(.dpi:nth-child(5)) .dpi b{font-size:13px}
 .dpl:has(.dpi:nth-child(5)){gap:10px}.dpl:has(.dpi:nth-child(5)) .dpi{width:30%}
+/* Inferi: scelta della difficoltà */
+.hellp .hdiff{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:2px 0 4px}
+.hellp .hdiff button{display:flex;flex-direction:column;align-items:center;gap:0;padding:5px 2px;border-radius:10px;border:2px solid color-mix(in srgb,var(--dc) 45%,transparent);background:#1a1130;color:#fff;font:inherit}
+.hellp .hdiff button b{font:900 13px Cinzel,serif;color:var(--dc)}.hellp .hdiff button small{font-size:10px;opacity:.8}
+.hellp .hdiff button[aria-pressed="true"]{border-color:var(--dc);background:color-mix(in srgb,var(--dc) 22%,#1a1130);box-shadow:0 0 10px color-mix(in srgb,var(--dc) 60%,transparent)}
