@@ -59,29 +59,35 @@ function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(en
  return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):`<span class="cr">${RAR[card.r].s}</span>`}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
-function renderBuste(){if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
+function renderBuste(){const pr=$('buste').querySelector('.pkrow'),psl=pr?pr.scrollLeft:null;if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
- $('buste').innerHTML=`<div class="bres"><span title="Clessidre busta">⏳ ${c.hg}</span><span title="Clessidre Scelta">⌛ ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
+ $('buste').innerHTML=`<div class="bres"><span title="Clessidre d'oro: buste">${UIC.hgG} ${c.hg}</span><span title="Clessidre d'argento: Scelta del Destino">${UIC.hgS} ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
  <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.tri?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.tri?`<span class="pkart${p.trs?' trs':''}">${p.tri.map((u,k)=>`<i class="tri t${k}"><u style="background-image:url(${u})"></u></i>`).join('')}<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0L50 56L100 0M50 56L50 100"/></svg></span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
  <div class="row2"><button type="button" class="btn" id="openPk"${avail<1?' disabled':''}>Apri ${esc(P.n.replace('Busta ','busta '))}</button>${avail<1?`<button type="button" class="btn2" id="useHg"${c.hg<1?' disabled':''}>Usa clessidre</button>`:''}</div>
  <div class="row2"><button type="button" class="btn2" id="ptsX">Scambia punti ◈</button><button type="button" class="btn2" id="rates">Probabilità</button></div>
  <h3 class="sub">Scelta del Destino <span class="hearts">${'♥'.repeat(wh)}${'♡'.repeat(5-wh)}</span></h3>
- <p class="note">${wnext?`Prossimo cuore tra <b id="bt2">${fmtT(wnext)}</b> · `:''}Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una.</p>
+ ${wh<5?`<div class="row2"><button type="button" class="btn2" id="useWhg"${c.whg<1?' disabled':''}>${UIC.hgS} Usa clessidre d'argento (${c.whg})</button></div>`:''}<p class="note">${wnext?`Prossimo cuore tra <b id="bt2">${fmtT(wnext)}</b> · `:''}Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una.</p>
  <div class="wplist">${wpOffers().map(o=>{const used=c.wpUsed[o.id],cost=WP_COST(Math.max(...o.cards.map(x=>x.r)));return`<button type="button" class="wp${used?' used':''}" data-w="${o.id}"${used?' disabled':''}><span class="wph"><b>${esc(o.who)}</b><span>${used?'scelta fatta':'♥'.repeat(cost)}</span></span><span class="wpc">${o.cards.map(x=>cardFace(x,{small:1})).join('')}</span></button>`}).join('')}</div>
  <button type="button" class="btn2 wide" id="dmOpen">Missioni del giorno ›</button>`;
  $('buste').querySelectorAll('.pk').forEach(b=>b.onclick=()=>{packSel=+b.dataset.i;renderBuste()});
- $('openPk').onclick=()=>openPack(packSel);if($('useHg'))$('useHg').onclick=()=>useHourglass('pack');
+ $('openPk').onclick=()=>openPack(packSel);if($('useHg'))$('useHg').onclick=()=>useHourglass('pack');if($('useWhg'))$('useWhg').onclick=()=>useHourglass('wish');
+ /* la fila delle buste resta dove l'avevi lasciata; alla prima apertura mostra quella selezionata */
+ {const r2=$('buste').querySelector('.pkrow');if(r2){if(psl!=null)r2.scrollLeft=psl;else{const sb=r2.querySelector('.pk.sel');if(sb)r2.scrollLeft=Math.max(0,sb.offsetLeft-(r2.clientWidth-sb.offsetWidth)/2)}}}
  $('ptsX').onclick=ptsExchange;$('rates').onclick=showRates;
  $('buste').querySelectorAll('.wp:not(.used)').forEach(b=>b.onclick=()=>wonderPick(b.dataset.w));
  $('dmOpen').onclick=()=>openQuests();
  clearInterval(bTimer);bTimer=setInterval(()=>{if(!$('v-summon').classList.contains('on')){clearInterval(bTimer);return}const c2=ensureC();if(Math.floor(c2.pst/H12)!==avail||Math.floor(c2.wst/H12)!==wh){renderBuste();return}
   if($('bt1'))$('bt1').textContent=fmtT(H12-(c2.pst%H12));if($('bt2'))$('bt2').textContent=fmtT(H12-(c2.wst%H12))},1000)}
-function useHourglass(kind){const c=ensureC(),isP=kind==='pack',have=isP?c.hg:c.whg,need=Math.ceil((H12-((isP?c.pst:c.wst)%H12))/H1),use=Math.min(have,need);
- $('modalBox').innerHTML=`<h2>Usa clessidre</h2><p>Ogni clessidra toglie 1 ora all'attesa. Mancano circa ${need} ore: puoi usarne fino a ${use}.</p><div class="qty"><button type="button" class="btn2" id="qm">−</button><b id="qv">${use}</b><button type="button" class="btn2" id="qp">+</button></div><div class="row2"><button type="button" class="btn2" id="cls">Annulla</button><button type="button" class="btn" id="qok"${use<1?' disabled':''}>Usa</button></div>`;
- $('modal').classList.add('on');let q=use;const upd=()=>$('qv').textContent=q;$('qm').onclick=()=>{q=Math.max(1,q-1);upd()};$('qp').onclick=()=>{q=Math.min(use,q+1);upd()};$('cls').onclick=closeModal;
- $('qok').onclick=()=>{if(isP){c.hg-=q;c.pst=Math.min(2*H12,c.pst+q*H1)}else{c.whg-=q;c.wst=Math.min(5*H12,c.wst+q*H1)}save();closeModal();renderBuste()}}
+/* clessidre d'oro: −1 ora sull'attesa della busta (fino alla busta successiva);
+   clessidre d'argento: −3 ore sulla ricarica dei cuori della Scelta del Destino, fino a riempire tutti e 5 i cuori; con 5 cuori pieni non si usano */
+const WHG_H=3;
+function useHourglass(kind){const c=ensureC(),isP=kind==='pack',have=isP?c.hg:c.whg,step=isP?H1:WHG_H*H1,need=isP?Math.ceil((H12-(c.pst%H12))/H1):Math.ceil((5*H12-c.wst)/step),use=Math.min(have,Math.max(0,need));
+ if(!isP&&c.wst>=5*H12){toast('Hai già 5 cuori pieni');return}
+ $('modalBox').innerHTML=`<h2>${isP?UIC.hgG+' Clessidre d\'oro':UIC.hgS+' Clessidre d\'argento'}</h2><p>${isP?`Ogni clessidra toglie 1 ora all'attesa della busta. Mancano circa ${need} ore: puoi usarne fino a ${use}.`:`Ogni clessidra toglie ${WHG_H} ore alla ricarica dei cuori. Per riempire tutti e 5 i cuori ne servono ${need}: puoi usarne fino a ${use}.`}</p><div class="qty"><button type="button" class="btn2" id="qm">−</button><b id="qv">${use}</b><button type="button" class="btn2" id="qp">+</button></div><p class="note" id="qinfo"></p><div class="row2"><button type="button" class="btn2" id="cls">Annulla</button><button type="button" class="btn" id="qok"${use<1?' disabled':''}>Usa</button></div>`;
+ $('modal').classList.add('on');let q=use;const upd=()=>{$('qv').textContent=q;if(!isP)$('qinfo').textContent=`Cuori dopo l'uso: ${Math.floor(Math.min(5*H12,c.wst+q*step)/H12)} / 5`};upd();$('qm').onclick=()=>{q=Math.max(1,q-1);upd()};$('qp').onclick=()=>{q=Math.min(use,q+1);upd()};$('cls').onclick=closeModal;
+ $('qok').onclick=()=>{if(isP){c.hg-=q;c.pst=Math.min(2*H12,c.pst+q*H1)}else{c.whg-=q;c.wst=Math.min(5*H12,c.wst+q*step)}save();closeModal();renderBuste()}}
 /* ---- Scelta del Destino: buste simulate di altri collezionisti, nuove ogni 3 ore, valide 24 ore ---- */
 const WHO=['Marta_PD','Lucciola88','Giulio.Spadone','NonnaRuna','Ciro_il_Mago','Elfa_di_Vigonza','Pietrolino','Saetta_92','Bea_Cristallo','Il_Gatto_Arciere','Tobia_Neon','Sofi.Portali'];
 function seeded(s){return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}

@@ -1132,3 +1132,5 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .gtabs button[aria-pressed=true] i,.shtabs button[aria-pressed=true] i{color:#2a1a05;filter:none!important}
 /* Inferi: la riga sotto le difficoltà occupa sempre 3 righe, così i piani hanno la stessa altezza in Facile, Intermedio e Difficile */
 .hellp .hdiff+.sub{height:3.9em;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hgi{width:1.25em;height:1.25em;vertical-align:-.28em;filter:drop-shadow(0 0 3px #0008)}
+.bres .hgi{width:20px;height:20px}#useWhg .hgi{margin-right:4px}

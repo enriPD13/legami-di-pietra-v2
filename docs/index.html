@@ -1150,14 +1150,16 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .gtabs button[aria-pressed=true] i,.shtabs button[aria-pressed=true] i{color:#2a1a05;filter:none!important}
 /* Inferi: la riga sotto le difficoltà occupa sempre 3 righe, così i piani hanno la stessa altezza in Facile, Intermedio e Difficile */
 .hellp .hdiff+.sub{height:3.9em;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hgi{width:1.25em;height:1.25em;vertical-align:-.28em;filter:drop-shadow(0 0 3px #0008)}
+.bres .hgi{width:20px;height:20px}#useWhg .hgi{margin-right:4px}
 
 </style>
 </head>
 <body>
-<div id="verTag">v2.195 · aggiornato il 10/12/2026 14:06</div>
+<div id="verTag">v2.196 · aggiornato il 10/12/2026 14:46</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210140624';if(location.protocol==='file:')return;
+(function(){var B='20261210144646';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1217,6 +1219,8 @@ const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{cons
   carte:sv(`<rect x="5.5" y="3" width="13" height="18" rx="2.5"/><path d="M12 8.2l1.3 2.6 2.8.4-2 2 .5 2.8-2.6-1.4-2.6 1.4.5-2.8-2-2 2.8-.4z" ${F}/>`),
   ogg:sv(`<path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z" ${F}/><path d="M12 7.5v9M8.5 11h7"/>`),
   coll:sv(`<path d="M3 6c3-1.6 6-1.6 9 .6 3-2.2 6-2.2 9-.6v12.2c-3-1.6-6-1.6-9 .6-3-2.2-6-2.2-9-.6z"/><path d="M12 6.6V19.2"/><path d="M5.5 9.5c1.6-.6 3-.6 4.3.1M14.2 9.6c1.3-.7 2.7-.7 4.3-.1" opacity=".7"/>`),
+  hgG:`<svg class="hgi" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hgGg" x1="0" x2="1"><stop offset="0" stop-color="#ffe9a0"/><stop offset=".5" stop-color="#ffc531"/><stop offset="1" stop-color="#b97a10"/></linearGradient></defs><path d="M6 2.5h12v2.2c0 3-2.4 4.9-4.2 6.3v2c1.8 1.4 4.2 3.3 4.2 6.3v2.2H6v-2.2c0-3 2.4-4.9 4.2-6.3v-2C8.4 9.6 6 7.7 6 4.7z" fill="url(#hgGg)" stroke="#6a4208" stroke-width="1.2" stroke-linejoin="round"/><path d="M8.6 5.5h6.8c-.5 1.6-2 2.7-3.4 3.6-1.4-.9-2.9-2-3.4-3.6zM8.4 19c.5-1.9 2.1-3 3.6-3.8 1.5.8 3.1 1.9 3.6 3.8z" fill="#7a3a00" opacity=".55"/></svg>`,
+  hgS:`<svg class="hgi" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hgSg" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9d3e2"/><stop offset="1" stop-color="#6e7a8e"/></linearGradient></defs><path d="M6 2.5h12v2.2c0 3-2.4 4.9-4.2 6.3v2c1.8 1.4 4.2 3.3 4.2 6.3v2.2H6v-2.2c0-3 2.4-4.9 4.2-6.3v-2C8.4 9.6 6 7.7 6 4.7z" fill="url(#hgSg)" stroke="#3a4250" stroke-width="1.2" stroke-linejoin="round"/><path d="M8.6 5.5h6.8c-.5 1.6-2 2.7-3.4 3.6-1.4-.9-2.9-2-3.4-3.6zM8.4 19c.5-1.9 2.1-3 3.6-3.8 1.5.8 3.1 1.9 3.6 3.8z" fill="#2a3446" opacity=".5"/></svg>`,
   dia:sv(`<path d="M7 4h10l4 5-9 11L3 9z" ${F}/><path d="M3 9h18M12 20 8.5 9 10 4M12 20l3.5-11L14 4"/>`)}})();
 /* classi originali: 1 Guerriero (rosso), 2 Mago (blu), 3 Arciere (verde), 4 Ladro (giallo), 0 tutte */
 const CLS={0:'Tutte le classi',1:'Guerriero',2:'Mago',3:'Arciere',4:'Ladro'};
@@ -3166,29 +3170,35 @@ function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(en
  return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):`<span class="cr">${RAR[card.r].s}</span>`}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
-function renderBuste(){if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
+function renderBuste(){const pr=$('buste').querySelector('.pkrow'),psl=pr?pr.scrollLeft:null;if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
- $('buste').innerHTML=`<div class="bres"><span title="Clessidre busta">⏳ ${c.hg}</span><span title="Clessidre Scelta">⌛ ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
+ $('buste').innerHTML=`<div class="bres"><span title="Clessidre d'oro: buste">${UIC.hgG} ${c.hg}</span><span title="Clessidre d'argento: Scelta del Destino">${UIC.hgS} ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
  <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.tri?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.tri?`<span class="pkart${p.trs?' trs':''}">${p.tri.map((u,k)=>`<i class="tri t${k}"><u style="background-image:url(${u})"></u></i>`).join('')}<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0L50 56L100 0M50 56L50 100"/></svg></span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
  <div class="row2"><button type="button" class="btn" id="openPk"${avail<1?' disabled':''}>Apri ${esc(P.n.replace('Busta ','busta '))}</button>${avail<1?`<button type="button" class="btn2" id="useHg"${c.hg<1?' disabled':''}>Usa clessidre</button>`:''}</div>
  <div class="row2"><button type="button" class="btn2" id="ptsX">Scambia punti ◈</button><button type="button" class="btn2" id="rates">Probabilità</button></div>
  <h3 class="sub">Scelta del Destino <span class="hearts">${'♥'.repeat(wh)}${'♡'.repeat(5-wh)}</span></h3>
- <p class="note">${wnext?`Prossimo cuore tra <b id="bt2">${fmtT(wnext)}</b> · `:''}Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una.</p>
+ ${wh<5?`<div class="row2"><button type="button" class="btn2" id="useWhg"${c.whg<1?' disabled':''}>${UIC.hgS} Usa clessidre d'argento (${c.whg})</button></div>`:''}<p class="note">${wnext?`Prossimo cuore tra <b id="bt2">${fmtT(wnext)}</b> · `:''}Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una.</p>
  <div class="wplist">${wpOffers().map(o=>{const used=c.wpUsed[o.id],cost=WP_COST(Math.max(...o.cards.map(x=>x.r)));return`<button type="button" class="wp${used?' used':''}" data-w="${o.id}"${used?' disabled':''}><span class="wph"><b>${esc(o.who)}</b><span>${used?'scelta fatta':'♥'.repeat(cost)}</span></span><span class="wpc">${o.cards.map(x=>cardFace(x,{small:1})).join('')}</span></button>`}).join('')}</div>
  <button type="button" class="btn2 wide" id="dmOpen">Missioni del giorno ›</button>`;
  $('buste').querySelectorAll('.pk').forEach(b=>b.onclick=()=>{packSel=+b.dataset.i;renderBuste()});
- $('openPk').onclick=()=>openPack(packSel);if($('useHg'))$('useHg').onclick=()=>useHourglass('pack');
+ $('openPk').onclick=()=>openPack(packSel);if($('useHg'))$('useHg').onclick=()=>useHourglass('pack');if($('useWhg'))$('useWhg').onclick=()=>useHourglass('wish');
+ /* la fila delle buste resta dove l'avevi lasciata; alla prima apertura mostra quella selezionata */
+ {const r2=$('buste').querySelector('.pkrow');if(r2){if(psl!=null)r2.scrollLeft=psl;else{const sb=r2.querySelector('.pk.sel');if(sb)r2.scrollLeft=Math.max(0,sb.offsetLeft-(r2.clientWidth-sb.offsetWidth)/2)}}}
  $('ptsX').onclick=ptsExchange;$('rates').onclick=showRates;
  $('buste').querySelectorAll('.wp:not(.used)').forEach(b=>b.onclick=()=>wonderPick(b.dataset.w));
  $('dmOpen').onclick=()=>openQuests();
  clearInterval(bTimer);bTimer=setInterval(()=>{if(!$('v-summon').classList.contains('on')){clearInterval(bTimer);return}const c2=ensureC();if(Math.floor(c2.pst/H12)!==avail||Math.floor(c2.wst/H12)!==wh){renderBuste();return}
   if($('bt1'))$('bt1').textContent=fmtT(H12-(c2.pst%H12));if($('bt2'))$('bt2').textContent=fmtT(H12-(c2.wst%H12))},1000)}
-function useHourglass(kind){const c=ensureC(),isP=kind==='pack',have=isP?c.hg:c.whg,need=Math.ceil((H12-((isP?c.pst:c.wst)%H12))/H1),use=Math.min(have,need);
- $('modalBox').innerHTML=`<h2>Usa clessidre</h2><p>Ogni clessidra toglie 1 ora all'attesa. Mancano circa ${need} ore: puoi usarne fino a ${use}.</p><div class="qty"><button type="button" class="btn2" id="qm">−</button><b id="qv">${use}</b><button type="button" class="btn2" id="qp">+</button></div><div class="row2"><button type="button" class="btn2" id="cls">Annulla</button><button type="button" class="btn" id="qok"${use<1?' disabled':''}>Usa</button></div>`;
- $('modal').classList.add('on');let q=use;const upd=()=>$('qv').textContent=q;$('qm').onclick=()=>{q=Math.max(1,q-1);upd()};$('qp').onclick=()=>{q=Math.min(use,q+1);upd()};$('cls').onclick=closeModal;
- $('qok').onclick=()=>{if(isP){c.hg-=q;c.pst=Math.min(2*H12,c.pst+q*H1)}else{c.whg-=q;c.wst=Math.min(5*H12,c.wst+q*H1)}save();closeModal();renderBuste()}}
+/* clessidre d'oro: −1 ora sull'attesa della busta (fino alla busta successiva);
+   clessidre d'argento: −3 ore sulla ricarica dei cuori della Scelta del Destino, fino a riempire tutti e 5 i cuori; con 5 cuori pieni non si usano */
+const WHG_H=3;
+function useHourglass(kind){const c=ensureC(),isP=kind==='pack',have=isP?c.hg:c.whg,step=isP?H1:WHG_H*H1,need=isP?Math.ceil((H12-(c.pst%H12))/H1):Math.ceil((5*H12-c.wst)/step),use=Math.min(have,Math.max(0,need));
+ if(!isP&&c.wst>=5*H12){toast('Hai già 5 cuori pieni');return}
+ $('modalBox').innerHTML=`<h2>${isP?UIC.hgG+' Clessidre d\'oro':UIC.hgS+' Clessidre d\'argento'}</h2><p>${isP?`Ogni clessidra toglie 1 ora all'attesa della busta. Mancano circa ${need} ore: puoi usarne fino a ${use}.`:`Ogni clessidra toglie ${WHG_H} ore alla ricarica dei cuori. Per riempire tutti e 5 i cuori ne servono ${need}: puoi usarne fino a ${use}.`}</p><div class="qty"><button type="button" class="btn2" id="qm">−</button><b id="qv">${use}</b><button type="button" class="btn2" id="qp">+</button></div><p class="note" id="qinfo"></p><div class="row2"><button type="button" class="btn2" id="cls">Annulla</button><button type="button" class="btn" id="qok"${use<1?' disabled':''}>Usa</button></div>`;
+ $('modal').classList.add('on');let q=use;const upd=()=>{$('qv').textContent=q;if(!isP)$('qinfo').textContent=`Cuori dopo l'uso: ${Math.floor(Math.min(5*H12,c.wst+q*step)/H12)} / 5`};upd();$('qm').onclick=()=>{q=Math.max(1,q-1);upd()};$('qp').onclick=()=>{q=Math.min(use,q+1);upd()};$('cls').onclick=closeModal;
+ $('qok').onclick=()=>{if(isP){c.hg-=q;c.pst=Math.min(2*H12,c.pst+q*H1)}else{c.whg-=q;c.wst=Math.min(5*H12,c.wst+q*step)}save();closeModal();renderBuste()}}
 /* ---- Scelta del Destino: buste simulate di altri collezionisti, nuove ogni 3 ore, valide 24 ore ---- */
 const WHO=['Marta_PD','Lucciola88','Giulio.Spadone','NonnaRuna','Ciro_il_Mago','Elfa_di_Vigonza','Pietrolino','Saetta_92','Bea_Cristallo','Il_Gatto_Arciere','Tobia_Neon','Sofi.Portali'];
 function seeded(s){return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
@@ -3438,8 +3448,8 @@ function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),of
  const ENBG="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="g"><stop offset="0" stop-color="#3a6a3a"/><stop offset="1" stop-color="#0c1a10"/></radialGradient></defs><rect width="100" height="100" fill="url(#g)"/><path d="M56 12 30 56h18l-6 32 28-46H52z" fill="#8dff7a" stroke="#eaffd8" stroke-width="2.5" stroke-linejoin="round"/></svg>').replace(/[()']/g,c=>'%'+c.charCodeAt(0).toString(16)),
   eb=enS(),eLeft=SHOP_LIM.en-(typeof enBuyCost==='function'?(enBuyCost(),eb.bn):0),eCost=enBuyCost(),left=(k,n)=>`ancora ${Math.max(0,n)} oggi`;
  const cuts=[dCard({sq:1,n:`${EN_PACK} fulmini`,d:`Energia subito · ${left(0,eLeft)}`,bg:ENBG,col:'#8dff7a',btn:'data-dact="en"',dis:eLeft<=0||eb.v>=EN_CAP||dia()<eCost,p:eLeft<=0?'Finiti per oggi':eb.v>=EN_CAP?'Energia piena':eCost+' 💎'}),
-  dCard({sq:1,n:'5 clessidre busta',d:`Ognuna toglie 1 ora di attesa · ${left(0,SHOP_LIM.hg-(d.hg||0))}`,bg:'img/rw_hg.jpg',col:'#39ff6a',btn:'data-dact="hg"',dis:(d.hg||0)>=SHOP_LIM.hg||dia()<DIA_COST.hourglass,p:(d.hg||0)>=SHOP_LIM.hg?'Finite per oggi':DIA_COST.hourglass+' 💎'}),
-  dCard({sq:1,n:'5 clessidre Scelta',d:`Accorciano l'attesa dei cuori · ${left(0,SHOP_LIM.whg-(d.whg||0))}`,bg:'img/rw_whg.jpg',col:'#ff6ad5',btn:'data-dact="whg"',dis:(d.whg||0)>=SHOP_LIM.whg||dia()<DIA_COST.whg,p:(d.whg||0)>=SHOP_LIM.whg?'Finite per oggi':DIA_COST.whg+' 💎'}),
+  dCard({sq:1,n:'5 clessidre d\'oro',d:`Buste: −1 ora ciascuna · ${left(0,SHOP_LIM.hg-(d.hg||0))}`,bg:'img/rw_hg.jpg',col:'#ffc531',btn:'data-dact="hg"',dis:(d.hg||0)>=SHOP_LIM.hg||dia()<DIA_COST.hourglass,p:(d.hg||0)>=SHOP_LIM.hg?'Finite per oggi':DIA_COST.hourglass+' 💎'}),
+  dCard({sq:1,n:'5 clessidre d\'argento',d:`Cuori: −3 ore ciascuna · ${left(0,SHOP_LIM.whg-(d.whg||0))}`,bg:'img/rw_whg.jpg',col:'#dfe7f2',btn:'data-dact="whg"',dis:(d.whg||0)>=SHOP_LIM.whg||dia()<DIA_COST.whg,p:(d.whg||0)>=SHOP_LIM.whg?'Finite per oggi':DIA_COST.whg+' 💎'}),
   dCard({sq:1,n:'Sacco d\'oro',d:`+${goldBag().toLocaleString('it-IT')} oro · ${left(0,SHOP_LIM.bag-d.bags)}`,bg:'img/rw_gold.jpg',col:'#ffd21a',btn:'data-dact="bag"',dis:d.bags>=SHOP_LIM.bag||dia()<DIA_COST.goldbag,p:d.bags>=SHOP_LIM.bag?'Finiti per oggi':DIA_COST.goldbag+' 💎'}),
   dCard({sq:1,n:`${DBUY_N} diamanti`,d:`Con l'oro · ${left(0,SHOP_LIM.dbuy-(d.dbuy||0))}`,bg:'img/rw_dia.jpg',col:'#7de3ff',btn:'data-dact="dbuy"',dis:(d.dbuy||0)>=SHOP_LIM.dbuy||S.gold<dbuyGold(),p:(d.dbuy||0)>=SHOP_LIM.dbuy?'Finiti per oggi':dbuyGold().toLocaleString('it-IT')+' oro'}),
   dCard({sq:1,n:'Busta pronta subito',d:pk>=2?'Hai già 2 buste pronte':'Salta l\'attesa di una busta',bg:'img/rw_card.jpg',col:'#2fa8ff',btn:'data-dact="pack"',dis:pk>=2||dia()<DIA_COST.pack,p:DIA_COST.pack+' 💎'}),
@@ -3451,8 +3461,8 @@ function bindDiaShop(){const root=$('shop');
   if(a==='silver'||a==='obs'){if(b.dataset.busy)return;b.dataset.busy=1;openChest(a).catch(x=>{toast('Errore nel forziere: '+x.message);console.error(x)}).finally(()=>{delete b.dataset.busy;renderShop()})}
   else if(a==='bag'){if(d.bags>=SHOP_LIM.bag||!spendDia(DIA_COST.goldbag))return;d.bags++;S.gold+=goldBag();save();setGold();toast('+'+goldBag().toLocaleString('it-IT')+' oro');renderShop()}
   else if(a==='pack'){if(Math.floor(c.pst/H12)>=2||!spendDia(DIA_COST.pack))return;c.pst=Math.min(2*H12,c.pst+H12);save();toast('Una busta è pronta');renderShop()}
-  else if(a==='hg'){if((d.hg||0)>=SHOP_LIM.hg||!spendDia(DIA_COST.hourglass))return;d.hg=(d.hg||0)+1;c.hg+=5;save();toast('+5 ⏳ clessidre busta');renderShop()}
-  else if(a==='whg'){if((d.whg||0)>=SHOP_LIM.whg||!spendDia(DIA_COST.whg))return;d.whg=(d.whg||0)+1;c.whg+=5;save();toast('+5 ⌛ clessidre Scelta');renderShop()}
+  else if(a==='hg'){if((d.hg||0)>=SHOP_LIM.hg||!spendDia(DIA_COST.hourglass))return;d.hg=(d.hg||0)+1;c.hg+=5;save();toast('+5 clessidre d\'oro');renderShop()}
+  else if(a==='whg'){if((d.whg||0)>=SHOP_LIM.whg||!spendDia(DIA_COST.whg))return;d.whg=(d.whg||0)+1;c.whg+=5;save();toast('+5 clessidre d\'argento');renderShop()}
   else if(a==='dbuy'){const g=dbuyGold();if((d.dbuy||0)>=SHOP_LIM.dbuy||S.gold<g)return;S.gold-=g;d.dbuy=(d.dbuy||0)+1;addDia(DBUY_N);save();setGold();toast('+'+DBUY_N+' 💎');renderShop()}
   else if(a==='en'){const e=enS(),k=enBuyCost();if(e.bn>=SHOP_LIM.en||e.v>=EN_CAP||!spendDia(k))return;e.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' ⚡');renderShop()}});
  root.querySelectorAll('[data-off]').forEach(b=>b.onclick=()=>{const o=dayOffers().find(x=>x.id===b.dataset.off);if(o)buyOffer(o)})}
@@ -3856,8 +3866,8 @@ const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};
 function clPts(n){clS().xp+=n}
 function clReward(m){const r=m%8,t=Math.floor((m-1)/8);
  const g1=Math.round(goldRw(2)/50)*50,g2=Math.round(goldRw(3)/50)*50;
- return r===1?{k:'gold',v:g1,t:`${g1.toLocaleString('it-IT')} oro`,ic:'gold'}:r===2?{k:'hg',v:2,t:'2 Clessidre busta',ic:'hg'}:r===3?{k:'card',v:[3,4],t:'Carta misteriosa',ic:'card'}:r===4?{k:'dia',v:15+5*t,t:`${15+5*t} Diamanti`,ic:'dia'}
- :r===5?{k:'gold',v:g2,t:`${g2.toLocaleString('it-IT')} oro`,ic:'gold'}:r===6?{k:'whg',v:3,t:'3 Clessidre Scelta',ic:'whg'}:r===7?{k:'card',v:[5,6],t:'Carta misteriosa rara',ic:'card2'}:{k:'item',v:Math.min(5,3+t),t:`Equipaggiamento ${GQ[Math.min(5,3+t)].n.toLowerCase()}`,ic:'item'}}
+ return r===1?{k:'gold',v:g1,t:`${g1.toLocaleString('it-IT')} oro`,ic:'gold'}:r===2?{k:'hg',v:2,t:'2 Clessidre d\'oro',ic:'hg'}:r===3?{k:'card',v:[3,4],t:'Carta misteriosa',ic:'card'}:r===4?{k:'dia',v:15+5*t,t:`${15+5*t} Diamanti`,ic:'dia'}
+ :r===5?{k:'gold',v:g2,t:`${g2.toLocaleString('it-IT')} oro`,ic:'gold'}:r===6?{k:'whg',v:3,t:'3 Clessidre d\'argento',ic:'whg'}:r===7?{k:'card',v:[5,6],t:'Carta misteriosa rara',ic:'card2'}:{k:'item',v:Math.min(5,3+t),t:`Equipaggiamento ${GQ[Math.min(5,3+t)].n.toLowerCase()}`,ic:'item'}}
 async function clClaim(m){const c=clS(),rw=clReward(m),cs=ensureC();if(c.got>=m)return;c.got=m;
  if(rw.k==='gold'){S.gold+=rw.v;setGold();toast('+'+rw.t)}else if(rw.k==='hg'){cs.hg+=rw.v;toast('+'+rw.t)}else if(rw.k==='whg'){cs.whg+=rw.v;toast('+'+rw.t)}else if(rw.k==='dia'){addDia(rw.v);setGold();toast('+'+rw.t)}
  else if(rw.k==='card'){let pool=CARDS.filter(x=>x.r>=rw.v[0]&&x.r<=rw.v[1]&&cardOk(x)&&x.t!=='item');const nw=pool.filter(x=>!cs.cards[x.id]);if(nw.length)pool=nw;const card=pool[Math.random()*pool.length|0];save();if(card){const gr=grant(card);save();await cardReveal([{card,isNew:gr.isNew,note:gr.note}],{title:'Carta misteriosa',chest:1})}}
@@ -3896,15 +3906,15 @@ function dState(){const d=dS(),t=dToday();
 /* premio del giorno i (0..6) nella settimana w (0 = prima) */
 function dayRw(i,w){const m=DMUL[Math.min(w,3)],x=Math.min(w,3);
  return[(g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:10+5*x,t:`${10+5*x} Energia`,ic:'en'}])(Math.round(goldRw(1.5*m)/50)*50),
- [{k:'hg',v:2+x,t:`${2+x} Clessidre busta`,ic:'hg'}],
+ [{k:'hg',v:2+x,t:`${2+x} Clessidre d'oro`,ic:'hg'}],
  [{k:'dia',v:Math.round(20*m),t:`${dfmt(20*m)} Diamanti`,ic:'dia'}],
  [{k:'card',v:w<2?[3,4]:[4,5],t:w<2?'Carta misteriosa':'Carta misteriosa rara',ic:w<2?'card':'card2'}],
  (g=>[{k:'gold',v:g,t:`${dfmt(g)} oro`,ic:'gold'},{k:'en',v:15+5*x,t:`${15+5*x} Energia`,ic:'en'}])(Math.round(goldRw(2.5*m)/50)*50),
- [{k:'whg',v:3+x,t:`${3+x} Clessidre Scelta`,ic:'whg'}],
+ [{k:'whg',v:3+x,t:`${3+x} Clessidre d'argento`,ic:'whg'}],
  [{k:'item',v:Math.min(5,3+w),t:`Equipaggiamento ${GQ[Math.min(5,3+w)].n.toLowerCase()}`,ic:'item'},{k:'dia',v:Math.round(40*m),t:`${dfmt(40*m)} Diamanti`,ic:'dia'}]][i]}
 /* scrigno della settimana w completata */
 function weekRw(w){return[[{k:'card',v:[5,6],t:'Carta misteriosa illustrata',ic:'card2'}],
- [{k:'dia',v:100,t:'100 Diamanti',ic:'dia'},{k:'whg',v:5,t:'5 Clessidre Scelta',ic:'whg'}],
+ [{k:'dia',v:100,t:'100 Diamanti',ic:'dia'},{k:'whg',v:5,t:'5 Clessidre d\'argento',ic:'whg'}],
  [{k:'item',v:5,t:'Equipaggiamento eccezionale',ic:'item'}],
  [{k:'card',v:[6,7],t:'Carta misteriosa speciale',ic:'card2'},{k:'dia',v:150,t:'150 Diamanti',ic:'dia'}]][Math.min(w,3)]}
 const WNAME=['Scrigno di bronzo','Scrigno d\'argento','Scrigno d\'oro','Scrigno leggendario'];
@@ -3960,12 +3970,12 @@ document.querySelectorAll('[data-side=login]').forEach(b=>b.onclick=()=>openDail
 {const rl=renderLobby;renderLobby=function(){rl();dBadge();if(!window.__NODAILY&&!dState().done&&dailyShown!==dToday())setTimeout(()=>{if($('v-lobby').classList.contains('on')&&!$('pkov').classList.contains('on'))openDaily()},500)}}
 
 /* ===== Energia (stile Archero, ma più gentile) =====
-   - massimo 60, si ricarica di 1 ogni 5 minuti (pieno in 5 ore, 288 al giorno); i premi possono superare il massimo (fino a 150)
+   - massimo 150, si ricarica di 1 ogni 5 minuti (pieno in 12 ore e mezza, 288 al giorno); premi e acquisti possono superare il massimo (fino a 300)
    - livello nuovo: 5 energia · livello già superato (farming): 3 · capitolo 1: gratis, per imparare senza pensieri
    - sconfitta: si perde solo 1 energia, il resto torna indietro · ritirata prima della prima mossa: rimborso completo
    - ricarica con diamanti senza limite: la prima costa 10 💎 e ogni acquisto raddoppia il prezzo (10, 20, 40, 80…);
      il prezzo torna a 10 ogni giorno a mezzanotte; energia anche nei premi di accesso */
-const EN_MAX=60,EN_CAP=150,EN_MS=5*60e3,EN_BUY0=10,EN_PACK=60;
+const EN_MAX=150,EN_CAP=300,EN_MS=5*60e3,EN_BUY0=10,EN_PACK=60;
 let enSpent=0;
 const enS=()=>{if(!S.en)S.en={v:EN_MAX,t:Date.now(),bd:'',bn:0};const e=S.en,n=Date.now();if(e.v>=EN_MAX)e.t=n;else{const k=Math.floor((n-e.t)/EN_MS);if(k>0){e.v=Math.min(EN_MAX,e.v+k);e.t+=k*EN_MS;if(e.v>=EN_MAX)e.t=n}}return e};
 const enCost=i=>{const s=STAGES[i];if(!s||s.ch===1)return 0;return S.stars[s.id]?3:5};
@@ -3978,7 +3988,7 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  <div class="enbig"><span class="enbolt">⚡</span><b>${e.v}</b><small>/ ${EN_MAX}</small></div>
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
- <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatte ${e.bn} su ${SHOP_LIM.en}); domani si riparte da ${EN_BUY0}.</p>
+ <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in ${Math.floor(EN_MAX*5/60)} ore${EN_MAX*5%60?' e mezza':''}. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatte ${e.bn} su ${SHOP_LIM.en}); domani si riparte da ${EN_BUY0}.</p>
  <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP||e.bn>=SHOP_LIM.en?' disabled':''}>${e.bn>=SHOP_LIM.en?'Ricariche finite per oggi':e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
  $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||enS().bn>=SHOP_LIM.en||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
@@ -4175,7 +4185,7 @@ function wishPool(ch){ch=ch||1;const own=HEROES.filter(owned),c=ensureC(),pick=a
   [14,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch)&&i.rare)).id],tag:'Rarissima',r:8})],
   [20,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch+1)&&!i.rare)).id],tag:'Rara',r:6})],
   [16,()=>{const m=pick([1,1.5,2.4]),v=dv(m);return{k:'dia',v,t:v+' Diamanti',ic:'dia',tag:m>2?'Rarissima':'Rara',r:m>2?8:6}}],
-  [12,()=>{const v=5+ch;return{k:'whg',v,t:v+' Clessidre Scelta',ic:'whg',tag:'Rara',r:6}}],
+  [12,()=>{const v=5+ch;return{k:'whg',v,t:v+' Clessidre d\'argento',ic:'whg',tag:'Rara',r:6}}],
   [10,()=>({k:'gold',v:gd,t:gd.toLocaleString('it-IT')+' Oro',ic:'gold',tag:'Rara',r:6})]];
  const tot=tries.reduce((a,t)=>a+t[0],0);let guard=0;
  while(out.length<3&&guard++<60){let x=Math.random()*tot,f=null;for(const t of tries){x-=t[0];if(x<0){f=t[1];break}}const r=f&&f();if(!r)continue;const key=r.card?r.card.id:r.k;if(out.some(o=>(o.card?o.card.id:o.k)===key))continue;out.push(r)}
@@ -4254,7 +4264,7 @@ const hellWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const HR_K=()=>HELL_D[HR&&HR.d!=null?HR.d:hellDsel()].rw;
 const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50*HR_K(),t:50*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:6})},
  5:{t:'Oggetto raro',g:()=>{const w=Math.min(11,Math.max(1,hellRef()||1)),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
- 7:{t:'150 💎 + 6 ⌛ Scelta',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
+ 7:{t:'150 💎 + 6 clessidre d\'argento',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
  9:{t:'Carta eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100*HR_K())},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300*HR_K())}};
 function hellAll(){const w=hellWeek();if(!S.hell||S.hell.w!==w||!S.hell.d)S.hell={w,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))};return S.hell}
@@ -5015,7 +5025,7 @@ const QCHEST=[
  {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'copy',m:.2},...[...Array(4)].map(()=>({k:'card',v:[5,5]}))].concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
 function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){const v=x.m*cpNeed(pwNow());if(v<.75){x.k='card';x.v=[5,5];delete x.m}else x.v=Math.round(v)}/* a inizio storia servono poche copie: al loro posto una carta personaggio */if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRw(x.m)/50)*50)}
- const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
+ const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} d'oro`,whg:v=>`${v} Clessidr${v>1?'e':'a'} d'argento`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
  x.t=T[x.k](x.v);x.ic=x.k==='card'||x.k==='copy'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));
 /* ---- stato del giorno ---- */
@@ -5094,7 +5104,7 @@ function plRw(L){const out=[{k:'gold',v:Math.round(150*Math.pow(L,1.1)/50)*50},{
  if(L%4===0)out.push({k:'hg',v:1+Math.floor(L/20)});
  if(L%5===0){for(let i=0;i<1+Math.floor(L/25);i++)out.push({k:'card',v:[5,5]});out.push({k:'item',v:Math.min(5,1+Math.floor(L/10))})}
  if(L%10===0){out.push({k:'whg',v:3},{k:'dia',v:50+5*L},{k:'card',v:[5,5]})}
- return out.map(r=>{const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidre Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};return{...r,t:T[r.k](r.v),ic:r.k==='card'?'card2':r.k}})}
+ return out.map(r=>{const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} d'oro`,whg:v=>`${v} Clessidre d'argento`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};return{...r,t:T[r.k](r.v),ic:r.k==='card'?'card2':r.k}})}
 function plXP(n,why){if(!n||!S||!S.heroes)return;const p=plS();if(p.lv>=PL_MAX)return;p.xp+=Math.round(n);let up=0;
  while(p.lv<PL_MAX&&p.xp>=PLXP(p.lv)){p.xp-=PLXP(p.lv);p.lv++;p.pend.push(p.lv);up++}
  if(up)HEROES.filter(owned).forEach(h=>gainExp(h,0));save();plDraw();if(up){toast(`⬆ Livello giocatore ${p.lv}!`);setTimeout(plFlush,400)}}

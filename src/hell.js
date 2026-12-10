@@ -18,7 +18,7 @@ const hellWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const HR_K=()=>HELL_D[HR&&HR.d!=null?HR.d:hellDsel()].rw;
 const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50*HR_K(),t:50*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:6})},
  5:{t:'Oggetto raro',g:()=>{const w=Math.min(11,Math.max(1,hellRef()||1)),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
- 7:{t:'150 💎 + 6 ⌛ Scelta',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
+ 7:{t:'150 💎 + 6 clessidre d\'argento',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
  9:{t:'Carta eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100*HR_K())},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300*HR_K())}};
 function hellAll(){const w=hellWeek();if(!S.hell||S.hell.w!==w||!S.hell.d)S.hell={w,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))};return S.hell}

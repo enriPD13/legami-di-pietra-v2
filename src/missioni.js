@@ -39,7 +39,7 @@ const QCHEST=[
  {n:'Forziere leggendario',c:'#c04bff',rw:()=>[{k:'copy',m:.2},...[...Array(4)].map(()=>({k:'card',v:[5,5]}))].concat([{k:'dia',v:150},{k:'item',v:4},{k:'item',v:4},{k:'item',v:4},{k:'whg',v:9}])}];
 /* premio con testo e icona, nel formato di giveRw/rwPop */
 function qRw(r){const x={...r};if(x.k==='copy'&&x.m!=null){const v=x.m*cpNeed(pwNow());if(v<.75){x.k='card';x.v=[5,5];delete x.m}else x.v=Math.round(v)}/* a inizio storia servono poche copie: al loro posto una carta personaggio */if(x.k==='gold'&&x.m!=null){x.v=Math.max(50,Math.round(goldRw(x.m)/50)*50)}
- const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidr${v>1?'e':'a'} Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
+ const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} d'oro`,whg:v=>`${v} Clessidr${v>1?'e':'a'} d'argento`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio',copy:v=>`${v} ${v>1?'copie':'copia'} per i titolari`};
  x.t=T[x.k](x.v);x.ic=x.k==='card'||x.k==='copy'?'card2':x.k;return x}
 const qTxt=q=>q.t.replace('{n}',q.n.toLocaleString('it-IT'));
 /* ---- stato del giorno ---- */

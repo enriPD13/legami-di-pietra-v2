@@ -15,7 +15,7 @@ function plRw(L){const out=[{k:'gold',v:Math.round(150*Math.pow(L,1.1)/50)*50},{
  if(L%4===0)out.push({k:'hg',v:1+Math.floor(L/20)});
  if(L%5===0){for(let i=0;i<1+Math.floor(L/25);i++)out.push({k:'card',v:[5,5]});out.push({k:'item',v:Math.min(5,1+Math.floor(L/10))})}
  if(L%10===0){out.push({k:'whg',v:3},{k:'dia',v:50+5*L},{k:'card',v:[5,5]})}
- return out.map(r=>{const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} busta`,whg:v=>`${v} Clessidre Scelta`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};return{...r,t:T[r.k](r.v),ic:r.k==='card'?'card2':r.k}})}
+ return out.map(r=>{const T={gold:v=>`${dfmt(v)} oro`,en:v=>`${v} Energia`,dia:v=>`${v} Diamanti`,hg:v=>`${v} Clessidr${v>1?'e':'a'} d'oro`,whg:v=>`${v} Clessidre d'argento`,item:v=>`Equipaggiamento ${GQ[v].n.toLowerCase()}`,card:()=>'Carta personaggio'};return{...r,t:T[r.k](r.v),ic:r.k==='card'?'card2':r.k}})}
 function plXP(n,why){if(!n||!S||!S.heroes)return;const p=plS();if(p.lv>=PL_MAX)return;p.xp+=Math.round(n);let up=0;
  while(p.lv<PL_MAX&&p.xp>=PLXP(p.lv)){p.xp-=PLXP(p.lv);p.lv++;p.pend.push(p.lv);up++}
  if(up)HEROES.filter(owned).forEach(h=>gainExp(h,0));save();plDraw();if(up){toast(`⬆ Livello giocatore ${p.lv}!`);setTimeout(plFlush,400)}}
