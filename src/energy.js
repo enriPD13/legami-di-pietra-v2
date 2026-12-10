@@ -14,7 +14,10 @@ function enAdd(n){const e=enS(),was=e.v;e.v=Math.min(EN_CAP,e.v+n);if(was<=EN_MA
 /* minuti che restano prima che si perda l'energia oltre il massimo */
 const enOxLeft=()=>{const e=enS();return e.v>EN_MAX&&e.ox?Math.max(1,Math.ceil((e.ox-Date.now())/6e4)):0};
 function enLeft(){const e=enS();if(e.v>=EN_MAX)return'';const ms=EN_MS-(Date.now()-e.t),full=ms+(EN_MAX-e.v-1)*EN_MS,f=x=>{const m=Math.ceil(x/6e4);return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};return{next:f(ms),full:f(full)}}
-function enDraw(){const t=enS().v+'/'+EN_MAX+(enOxLeft()?' ⏱'+enOxLeft()+'′':''),b=$('env');if(b)b.textContent=t;const l=$('len');if(l)l.textContent=t}
+/* orologio accanto ai fulmini: tempo alla prossima ricarica (sotto il massimo) o minuti prima che si perda l'energia in più; sparisce a energia piena */
+function enClock(){const e=enS(),n=Date.now(),f=ms=>{const s=Math.max(0,Math.ceil(ms/1e3));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+ if(e.v>EN_MAX&&e.ox)return{t:f(e.ox-n),c:'ox'};if(e.v<EN_MAX)return{t:f(EN_MS-(n-e.t)),c:''};return null}
+function enDraw(){const t=enS().v+'/'+EN_MAX,k=enClock();['env','len'].forEach(id=>{const b=$(id);if(!b)return;b.textContent=t;let c=b.nextElementSibling;if(!c||!c.classList.contains('enclk')){c=document.createElement('small');c.className='enclk';b.after(c)}c.className='enclk'+(k&&k.c?' '+k.c:'');c.hidden=!k;c.textContent=k?'⏱ '+k.t:''})}
 function enBuyCost(){const e=enS(),d=new Date().toDateString();if(e.bd!==d){e.bd=d;e.bn=0}return EN_BUY0*Math.pow(2,e.bn)}
 function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Energia</h2>
@@ -29,4 +32,4 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
 {const ss=startStage;startStage=function(i){if(window.__NOENERGY)return ss(i);const c=enCost(i),e=enS();if(e.v<c){openEnergy(c,()=>startStage(i));return}e.v-=c;if(e.v<EN_MAX&&e.v+c>=EN_MAX)e.t=Date.now();enSpent=c;save();enDraw();return ss(i)}}
 {const fi=finish;finish=function(win,retired){if(!win&&enSpent){const r=retired&&moves===0?enSpent:enSpent-1;if(r>0)enAdd(r)}enSpent=0;return fi(win,retired)}}
 {const h=document.querySelector('header .cur');if(h&&!$('env')){const b=document.createElement('button');b.type='button';b.className='gold engy';b.id='enb';b.setAttribute('aria-label','Energia');b.innerHTML='<span class="enbolt">⚡</span><span id="env"></span>';h.prepend(b);b.onclick=()=>openEnergy()}}
-enDraw();setInterval(enDraw,30e3);
+enDraw();setInterval(enDraw,1000);

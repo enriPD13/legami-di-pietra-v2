@@ -1167,14 +1167,26 @@ body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-s
 #v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
 #v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
 .shi.mytf .shbg{filter:hue-rotate(300deg) saturate(1.6) brightness(.95)}.shi.mytf{box-shadow:0 0 14px #ff2a4a,0 0 28px #ffd21a66}
+/* barra in alto: in Squadra, Buste e Bottega niente titolo, le risorse usano tutta la larghezza */
+body.nottl header #ttl{display:none}
+body.nottl header .cur{flex:1;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px}
+body.nottl header .cur .gold{justify-content:center;min-width:0;padding:4px 8px}
+header .cur .gold{min-width:0}header .coin{flex:none}
+.enclk{font:800 11px Nunito;color:#bfffd0;opacity:.9;white-space:nowrap}.enclk.ox{color:#ffb04a}.enclk[hidden]{display:none}
+header .engy .enclk{margin-left:2px}
+#res .ren .enclk{margin-left:4px;align-self:center}
+/* mappa: titolo «Capitolo N» compatto su una riga accanto alle risorse */
+header #ttl{white-space:nowrap;flex:none}body:not(.nottl) header #ttl{font-size:clamp(17px,5vw,24px)}
+body:not(.nottl) header .cur{flex:1;justify-content:flex-end;min-width:0}body:not(.nottl) header .cur .gold{padding:4px 8px;font-size:13.5px;gap:4px}
+body:not(.nottl) header .engy .enclk{display:none}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.217 · aggiornato il 10/12/2026 15:55</div>
+<div id="verTag">v2.218 · aggiornato il 10/12/2026 16:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210155516';if(location.protocol==='file:')return;
+(function(){var B='20261210160455';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2991,9 +3003,11 @@ addEventListener('error',e=>errBar(e.message||e.error));addEventListener('unhand
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
 /* vendita: metà del prezzo di Bottega, raddoppiato a ogni rango dell'oggetto */
 const sellVal=x=>{const it=ITEM[x.id];return Math.round(it.price*Math.pow(2,x.s||0)*.5/10)*10};
-function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=g;if($('diav'))$('diav').textContent=d;if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
+/* cifre compatte nella barra in alto (oltre 100.000: 1,2 Mln / 345 mila), così stanno nelle cornici */
+const shortN=v=>v>=1e6?(v/1e6).toLocaleString('it-IT',{maximumFractionDigits:v>=1e8?0:1})+' Mln':v>=1e5?Math.floor(v/1e3)+' mila':v.toLocaleString('it-IT');
+function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=shortN(S.gold);if($('diav'))$('diav').textContent=shortN(S.dia==null?100:S.dia);if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
-function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');newsStop();if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
+function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');document.body.classList.toggle('nottl',['squad','summon','shop','team'].includes(v));newsStop();if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
@@ -4023,7 +4037,10 @@ function enAdd(n){const e=enS(),was=e.v;e.v=Math.min(EN_CAP,e.v+n);if(was<=EN_MA
 /* minuti che restano prima che si perda l'energia oltre il massimo */
 const enOxLeft=()=>{const e=enS();return e.v>EN_MAX&&e.ox?Math.max(1,Math.ceil((e.ox-Date.now())/6e4)):0};
 function enLeft(){const e=enS();if(e.v>=EN_MAX)return'';const ms=EN_MS-(Date.now()-e.t),full=ms+(EN_MAX-e.v-1)*EN_MS,f=x=>{const m=Math.ceil(x/6e4);return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};return{next:f(ms),full:f(full)}}
-function enDraw(){const t=enS().v+'/'+EN_MAX+(enOxLeft()?' ⏱'+enOxLeft()+'′':''),b=$('env');if(b)b.textContent=t;const l=$('len');if(l)l.textContent=t}
+/* orologio accanto ai fulmini: tempo alla prossima ricarica (sotto il massimo) o minuti prima che si perda l'energia in più; sparisce a energia piena */
+function enClock(){const e=enS(),n=Date.now(),f=ms=>{const s=Math.max(0,Math.ceil(ms/1e3));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+ if(e.v>EN_MAX&&e.ox)return{t:f(e.ox-n),c:'ox'};if(e.v<EN_MAX)return{t:f(EN_MS-(n-e.t)),c:''};return null}
+function enDraw(){const t=enS().v+'/'+EN_MAX,k=enClock();['env','len'].forEach(id=>{const b=$(id);if(!b)return;b.textContent=t;let c=b.nextElementSibling;if(!c||!c.classList.contains('enclk')){c=document.createElement('small');c.className='enclk';b.after(c)}c.className='enclk'+(k&&k.c?' '+k.c:'');c.hidden=!k;c.textContent=k?'⏱ '+k.t:''})}
 function enBuyCost(){const e=enS(),d=new Date().toDateString();if(e.bd!==d){e.bd=d;e.bn=0}return EN_BUY0*Math.pow(2,e.bn)}
 function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Energia</h2>
@@ -4038,7 +4055,7 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
 {const ss=startStage;startStage=function(i){if(window.__NOENERGY)return ss(i);const c=enCost(i),e=enS();if(e.v<c){openEnergy(c,()=>startStage(i));return}e.v-=c;if(e.v<EN_MAX&&e.v+c>=EN_MAX)e.t=Date.now();enSpent=c;save();enDraw();return ss(i)}}
 {const fi=finish;finish=function(win,retired){if(!win&&enSpent){const r=retired&&moves===0?enSpent:enSpent-1;if(r>0)enAdd(r)}enSpent=0;return fi(win,retired)}}
 {const h=document.querySelector('header .cur');if(h&&!$('env')){const b=document.createElement('button');b.type='button';b.className='gold engy';b.id='enb';b.setAttribute('aria-label','Energia');b.innerHTML='<span class="enbolt">⚡</span><span id="env"></span>';h.prepend(b);b.onclick=()=>openEnergy()}}
-enDraw();setInterval(enDraw,30e3);
+enDraw();setInterval(enDraw,1000);
 
 /* ================= VARIANTE 1 =================
    Una versione speciale per ogni personaggio: illustrazione e chibi nuove, statistiche +35%.

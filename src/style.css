@@ -1149,3 +1149,15 @@ body.vbg-summon #vbg{display:block}body.vbg-summon{background:#120b22}body.vbg-s
 #v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
 #v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
 .shi.mytf .shbg{filter:hue-rotate(300deg) saturate(1.6) brightness(.95)}.shi.mytf{box-shadow:0 0 14px #ff2a4a,0 0 28px #ffd21a66}
+/* barra in alto: in Squadra, Buste e Bottega niente titolo, le risorse usano tutta la larghezza */
+body.nottl header #ttl{display:none}
+body.nottl header .cur{flex:1;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px}
+body.nottl header .cur .gold{justify-content:center;min-width:0;padding:4px 8px}
+header .cur .gold{min-width:0}header .coin{flex:none}
+.enclk{font:800 11px Nunito;color:#bfffd0;opacity:.9;white-space:nowrap}.enclk.ox{color:#ffb04a}.enclk[hidden]{display:none}
+header .engy .enclk{margin-left:2px}
+#res .ren .enclk{margin-left:4px;align-self:center}
+/* mappa: titolo «Capitolo N» compatto su una riga accanto alle risorse */
+header #ttl{white-space:nowrap;flex:none}body:not(.nottl) header #ttl{font-size:clamp(17px,5vw,24px)}
+body:not(.nottl) header .cur{flex:1;justify-content:flex-end;min-width:0}body:not(.nottl) header .cur .gold{padding:4px 8px;font-size:13.5px;gap:4px}
+body:not(.nottl) header .engy .enclk{display:none}
