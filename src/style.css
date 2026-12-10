@@ -1123,3 +1123,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .tch-st{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;margin-bottom:3px}.tch-st em{background:var(--c);min-width:3px}
 .tch .tel{grid-template-columns:78px 1fr 70px}.tch .tel span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tdots{flex:none;display:flex;width:24px;flex-wrap:wrap;gap:3px;padding-top:3px}.tdots i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px #0008,0 0 5px var(--c)}
+
+/* Squadra: cornice neon del colore della rarità più alta posseduta; icone minimal dei menu */
+.gstage{border:1.5px solid var(--rc,#e8b85a);box-shadow:0 0 7px var(--rc,#e8b85a),0 0 16px color-mix(in srgb,var(--rc,#e8b85a) 45%,transparent),inset 0 0 8px color-mix(in srgb,var(--rc,#e8b85a) 40%,transparent),0 6px 18px #0007}
+.gcount{font:800 11px Nunito;color:#fff;background:#0008;border:1px solid var(--c);padding:1px 8px;border-radius:9px}
+.uic{width:22px;height:22px;display:block}
+.gtabs button i,.shtabs button i{display:grid;place-items:center;height:24px;color:#ffd98a;filter:drop-shadow(0 0 3px #e8b85a66)!important}
+.gtabs button[aria-pressed=true] i,.shtabs button[aria-pressed=true] i{color:#2a1a05;filter:none!important}

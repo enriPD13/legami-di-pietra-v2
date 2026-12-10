@@ -1142,13 +1142,20 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .tch .tel{grid-template-columns:78px 1fr 70px}.tch .tel span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tdots{flex:none;display:flex;width:24px;flex-wrap:wrap;gap:3px;padding-top:3px}.tdots i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px #0008,0 0 5px var(--c)}
 
+/* Squadra: cornice neon del colore della rarità più alta posseduta; icone minimal dei menu */
+.gstage{border:1.5px solid var(--rc,#e8b85a);box-shadow:0 0 7px var(--rc,#e8b85a),0 0 16px color-mix(in srgb,var(--rc,#e8b85a) 45%,transparent),inset 0 0 8px color-mix(in srgb,var(--rc,#e8b85a) 40%,transparent),0 6px 18px #0007}
+.gcount{font:800 11px Nunito;color:#fff;background:#0008;border:1px solid var(--c);padding:1px 8px;border-radius:9px}
+.uic{width:22px;height:22px;display:block}
+.gtabs button i,.shtabs button i{display:grid;place-items:center;height:24px;color:#ffd98a;filter:drop-shadow(0 0 3px #e8b85a66)!important}
+.gtabs button[aria-pressed=true] i,.shtabs button[aria-pressed=true] i{color:#2a1a05;filter:none!important}
+
 </style>
 </head>
 <body>
-<div id="verTag">v2.185 · aggiornato il 10/12/2026 13:20</div>
+<div id="verTag">v2.186 · aggiornato il 10/12/2026 13:29</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210132025';if(location.protocol==='file:')return;
+(function(){var B='20261210132957';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1186,7 +1193,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 <section id="v-squad"><div id="squad"></div></section>
 <section id="v-summon"><div id="buste"></div></section>
 
-<section id="v-shop"><div class="banner"><h2>Bottega</h2></div><div class="tabs shtabs"><button type="button" data-t="h" aria-pressed="true"><i>🃏</i>Eroi</button><button type="button" data-t="i" aria-pressed="false"><i>🛡️</i>Oggetti</button><button type="button" data-t="c" aria-pressed="false"><i>📜</i>Collezione</button><button type="button" data-t="inv" aria-pressed="false"><i>🎒</i>Inventario</button><button type="button" data-t="dia" aria-pressed="false"><i>💎</i>Diamanti</button></div><div class="items" id="shop"></div></section>
+<section id="v-shop"><div class="banner"><h2>Bottega</h2></div><div class="tabs shtabs"><button type="button" data-t="h" aria-pressed="true"><i>🃏</i>Eroi</button><button type="button" data-t="i" aria-pressed="false"><i>🛡️</i>Oggetti</button><button type="button" data-t="c" aria-pressed="false"><i>📜</i>Collezione</button><button type="button" data-t="inv" aria-pressed="false"><i>🎒</i>Zaino</button><button type="button" data-t="dia" aria-pressed="false"><i>💎</i>Diamanti</button></div><div class="items" id="shop"></div></section>
 
 <nav id="nav" class="hide"><button data-v="lobby" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg><span>Principale</span></button><button data-v="map" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 3v16M15 5v16" stroke="currentColor" stroke-width="2"/></svg><span>Mappa</span></button><button data-v="squad" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><circle cx="16" cy="8" r="3.2" fill="currentColor" opacity=".7"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6zM12 20c0-3 2-6 6-6s4 2 4 6z" fill="currentColor"/></svg><span>Squadra</span></button><button data-v="team" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="3" width="11" height="15" rx="2" fill="currentColor" opacity=".6"/></svg><span>Carte</span></button><button data-v="summon" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4l2.5 8L12 20l-2.5-8z" fill="currentColor"/></svg><span>Buste</span></button><button data-v="shop" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13z" fill="currentColor"/><path d="M8 8a4 4 0 018 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Negozio</span></button></nav>
 </div>
@@ -1199,6 +1206,16 @@ const CURVES={"1": {"atk": [48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 
 {
 const EL={fire:{n:'Fuoco',c:'#ff5a2a',d:'#8f1a08',l:'#ffd0a0'},light:{n:'Luce',c:'#ffc531',d:'#8a5a00',l:'#fff5c4'},earth:{n:'Terra',c:'#4fd16a',d:'#11602a',l:'#d4ffd0'},water:{n:'Acqua',c:'#3aa0ff',d:'#0a3a8a',l:'#cfeaff'}};
 const ELS=Object.keys(EL);
+/* icone minimal dei menu (Squadra e Bottega): tratto oro sottile, piccole campiture */
+const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return(x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}"/>`,sv=b=>`<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`,F='fill="currentColor" fill-opacity=".28"';
+ return{form:sv(`<g ${F}>${hx(12,5.2,3.6)}${hx(5.6,12,3.6)}${hx(18.4,12,3.6)}${hx(12,18.8,3.6)}</g>`),
+  zaino:sv(`<path d="M8.5 7V5.8a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4.5"/><path d="M8 13.5h8v4H8z" ${F}/><path d="M12 13.5v1.6"/>`),
+  eroe:sv(`<path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" ${F}/>`),
+  pers:sv(`<circle cx="9" cy="8.3" r="3.3" ${F}/><path d="M3.3 19.5c.6-3.7 2.9-5.7 5.7-5.7s5.1 2 5.7 5.7"/><circle cx="16.8" cy="9.3" r="2.6"/><path d="M15.6 13.9c2.7-.3 4.6 1.5 5.1 4.6"/>`),
+  carte:sv(`<rect x="5.5" y="3" width="13" height="18" rx="2.5"/><path d="M12 8.2l1.3 2.6 2.8.4-2 2 .5 2.8-2.6-1.4-2.6 1.4.5-2.8-2-2 2.8-.4z" ${F}/>`),
+  ogg:sv(`<path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z" ${F}/><path d="M12 7.5v9M8.5 11h7"/>`),
+  coll:sv(`<path d="M3 6c3-1.6 6-1.6 9 .6 3-2.2 6-2.2 9-.6v12.2c-3-1.6-6-1.6-9 .6-3-2.2-6-2.2-9-.6z"/><path d="M12 6.6V19.2"/><path d="M5.5 9.5c1.6-.6 3-.6 4.3.1M14.2 9.6c1.3-.7 2.7-.7 4.3-.1" opacity=".7"/>`),
+  dia:sv(`<path d="M7 4h10l4 5-9 11L3 9z" ${F}/><path d="M3 9h18M12 20 8.5 9 10 4M12 20l3.5-11L14 4"/>`)}})();
 /* classi originali: 1 Guerriero (rosso), 2 Mago (blu), 3 Arciere (verde), 4 Ladro (giallo), 0 tutte */
 const CLS={0:'Tutte le classi',1:'Guerriero',2:'Mago',3:'Arciere',4:'Ladro'};
 /* colore fisso di ogni classe: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo */
@@ -3075,7 +3092,7 @@ function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
 let shopTab='h';
-document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
+document.querySelectorAll('.shtabs button').forEach(b=>{const k={h:'carte',i:'ogg',c:'coll',inv:'zaino',dia:'dia'}[b.dataset.t],i=b.querySelector('i');if(k&&i)i.innerHTML=UIC[k]});document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
  if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
@@ -3534,28 +3551,30 @@ HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st||(st.eq&&st.eq.length===8))ret
 const migrate8=migrate;migrate=function(){migrate8();HEROES.forEach(h=>{const st=S.heroes[h.id];if(st&&(!st.eq||st.eq.length!==8))st.eq=Array(8).fill(null)})};
 
 /* ---- pagina Squadra: vetrina dell'eroe con gli 8 slot, poi schede Zaino / Eroe / Formazione / Personaggi ---- */
-let gTab='zaino',gSort='q',gFilt=-1,gMine=0;
+let gTab='form',gSort='q',gFilt=-1,gMine=0;
 function openHero(id){sqHero=id;sqSlot=null;show('squad')}
 const fmt=n=>Math.round(n).toLocaleString('it-IT');
 function gslotHTML(h,k){const u=S.heroes[h.id].eq[k],it=u&&invItem(u),ab=it&&ABIL[it.id];
  return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${icon(GSLOT[k].ic)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}<small>${GSLOT[k].n}</small></button>`}
 function secChips(g){return Object.keys(SECN).filter(k=>g[k]).map(k=>`<span class="gchip">${SECN[k][0]} <b>${k==='rapid'?'−'+g[k]+' turni':g[k]+'%'}</b></span>`).join('')}
 function better(it,h){const k=slotOf(it);if(k<0||(it.cls&&it.cls!==h.cls))return false;const cu=S.heroes[h.id].eq[k];if(cu===it.u)return false;const c=cu&&invItem(cu);return!c||itemVal(it,h)>itemVal(c,h)}
-function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];const h=HERO[sqHero],st=S.heroes[h.id],s=stats(h),g=s.g,ti=S.team.indexOf(h.id);
+/* eroi che si scorrono con le frecce: in Formazione solo i titolari, nelle altre schede tutti i posseduti (titolari per primi) */
+const sqList=()=>gTab==='form'?S.team.slice():[...S.team,...HEROES.filter(x=>owned(x)&&!S.team.includes(x.id)).map(x=>x.id)];
+function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];const h=HERO[sqHero],st=S.heroes[h.id],s=stats(h),g=s.g,ti=S.team.indexOf(h.id),lst=sqList(),li=lst.indexOf(h.id),mr=Math.max(rkOf(h,'h'),rkOf(h,'v'));
  const abl=[`<div class="gak sk"><i>⚡</i><div><b>${esc(h.sk.n)}</b><span>${esc(h.sk.d)} Ricarica ${Math.max(0,h.sk.cd-g.rapid)} turni${g.rapid?` (−${g.rapid} dagli stivali)`:''}.</span></div></div>`,
   h.ps?`<div class="gak ps"><i>◆</i><div><b>Passiva dell'eroe</b><span>${esc(h.ps.d.replace(/^Passiva[^:]*: /,''))}</span></div></div>`:'',
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
- const top=`<div class="gstage" style="--c:${EL[h.el].c}">
+ const top=`<div class="gstage" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
   <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
-    <div class="gdots">${S.team.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div></div>
+    ${lst.length<=8?`<div class="gdots">${lst.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div>`:`<div class="gdots"><span class="gcount">${li+1} / ${lst.length}</span></div>`}</div>
    <div class="gcol">${[4,5,6,7].map(k=>gslotHTML(h,k)).join('')}</div></div>
   <div class="gstats"><div class="gs atk"><i>⚔</i><span>Attacco</span><b>${fmt(s.atk)}</b>${s.ea?`<em>+${fmt(s.ea)}</em>`:''}</div><div class="gs hp"><i>❤</i><span>Vita</span><b>${fmt(s.hp)}</b>${s.eh?`<em>+${fmt(s.eh)}</em>`:''}</div></div>
   ${secChips(g)?`<div class="gchips">${secChips(g)}</div>`:''}
   <details class="gabl"><summary><span class="gab2 sk">⚡ ${esc(h.sk.n)}</span>${h.ps?'<span class="gab2 p">◆ Passiva</span>':''}${g.ab.map(a=>`<span class="gab2 ${a.t}">${a.t==='a'?'⚡':'◆'} ${esc(a.n)}</span>`).join('')}<em>dettagli ▾</em></summary>${abl}</details></div>`;
- const tabs=`<div class="gtabs">${[['zaino','🎒','Zaino'],['eroe','⭐','Eroe'],['form','🛡','Formazione'],['pers','👥','Personaggi']].map(([k,ic,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${ic}</i>${n}</button>`).join('')}</div>`;
+ const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['eroe','Eroe'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
  let body='';
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>b.g-a.g||(b.s||0)-(a.s||0)||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
@@ -3598,7 +3617,7 @@ function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S
  if($('gun'))$('gun').onclick=()=>{st.eq[k]=null;save();closeModal();toast('Oggetto tolto');renderSquad()};
  $('gcard').onclick=()=>{closeModal();openItemCard('i:'+it.id)}}
 $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act,h=HERO[sqHero],st=S.heroes[sqHero];
- if(act==='gprev'||act==='gnext'){const l=S.team,i=l.indexOf(sqHero);sqHero=l[i<0?0:(i+(act==='gnext'?1:l.length-1))%l.length]}
+ if(act==='gprev'||act==='gnext'){const l=sqList(),i=l.indexOf(sqHero);sqHero=l[i<0?0:(i+(act==='gnext'?1:l.length-1))%l.length]}
  else if(act==='gslot'){const k=+b.dataset.k,u=st.eq[k];if(u){openGear(u);return}gTab='zaino';gFilt=k;renderSquad();const gb=document.querySelector('.gtabs');if(gb)gb.scrollIntoView({behavior:'smooth',block:'start'});return}
  else if(act==='gitem'){openGear(+b.dataset.u);return}
  else if(act==='tab'){gTab=b.dataset.t;sqSlot=null}

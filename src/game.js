@@ -1,6 +1,16 @@
 {
 const EL={fire:{n:'Fuoco',c:'#ff5a2a',d:'#8f1a08',l:'#ffd0a0'},light:{n:'Luce',c:'#ffc531',d:'#8a5a00',l:'#fff5c4'},earth:{n:'Terra',c:'#4fd16a',d:'#11602a',l:'#d4ffd0'},water:{n:'Acqua',c:'#3aa0ff',d:'#0a3a8a',l:'#cfeaff'}};
 const ELS=Object.keys(EL);
+/* icone minimal dei menu (Squadra e Bottega): tratto oro sottile, piccole campiture */
+const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return(x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}"/>`,sv=b=>`<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`,F='fill="currentColor" fill-opacity=".28"';
+ return{form:sv(`<g ${F}>${hx(12,5.2,3.6)}${hx(5.6,12,3.6)}${hx(18.4,12,3.6)}${hx(12,18.8,3.6)}</g>`),
+  zaino:sv(`<path d="M8.5 7V5.8a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4.5"/><path d="M8 13.5h8v4H8z" ${F}/><path d="M12 13.5v1.6"/>`),
+  eroe:sv(`<path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" ${F}/>`),
+  pers:sv(`<circle cx="9" cy="8.3" r="3.3" ${F}/><path d="M3.3 19.5c.6-3.7 2.9-5.7 5.7-5.7s5.1 2 5.7 5.7"/><circle cx="16.8" cy="9.3" r="2.6"/><path d="M15.6 13.9c2.7-.3 4.6 1.5 5.1 4.6"/>`),
+  carte:sv(`<rect x="5.5" y="3" width="13" height="18" rx="2.5"/><path d="M12 8.2l1.3 2.6 2.8.4-2 2 .5 2.8-2.6-1.4-2.6 1.4.5-2.8-2-2 2.8-.4z" ${F}/>`),
+  ogg:sv(`<path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z" ${F}/><path d="M12 7.5v9M8.5 11h7"/>`),
+  coll:sv(`<path d="M3 6c3-1.6 6-1.6 9 .6 3-2.2 6-2.2 9-.6v12.2c-3-1.6-6-1.6-9 .6-3-2.2-6-2.2-9-.6z"/><path d="M12 6.6V19.2"/><path d="M5.5 9.5c1.6-.6 3-.6 4.3.1M14.2 9.6c1.3-.7 2.7-.7 4.3-.1" opacity=".7"/>`),
+  dia:sv(`<path d="M7 4h10l4 5-9 11L3 9z" ${F}/><path d="M3 9h18M12 20 8.5 9 10 4M12 20l3.5-11L14 4"/>`)}})();
 /* classi originali: 1 Guerriero (rosso), 2 Mago (blu), 3 Arciere (verde), 4 Ladro (giallo), 0 tutte */
 const CLS={0:'Tutte le classi',1:'Guerriero',2:'Mago',3:'Arciere',4:'Ladro'};
 /* colore fisso di ogni classe: Guerriero rosso, Mago blu, Arciere verde, Ladro giallo */
@@ -516,7 +526,7 @@ function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
 let shopTab='h';
-document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
+document.querySelectorAll('.shtabs button').forEach(b=>{const k={h:'carte',i:'ogg',c:'coll',inv:'zaino',dia:'dia'}[b.dataset.t],i=b.querySelector('i');if(k&&i)i.innerHTML=UIC[k]});document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
  if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
