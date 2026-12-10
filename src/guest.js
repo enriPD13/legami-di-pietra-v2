@@ -25,11 +25,18 @@ RSTORY.grifo={join:[['grifo','Hm. Picchiate meglio di quanto sembrate. E sembrat
  wait:[['grifo','Ancora qui? Tornate quando saprete tenere il passo.']]};
 /* menu Battaglia: mondi bonus (Tana del Tasso di Grifo + gli 8 mondi della v1). Ognuno si apre completato il capitolo prima del suo punto di difficoltà (BONUS_AT in epoche.js). */
 const BONUS_ORDER=['G','B4','B5','B6','B7','B8','B9','B10','B11'];
+/* stessa veste della Torre degli Inferi: una schedina per mondo con lo sfondo del mondo, bordo al neon (dall'oro al viola, più difficile più in alto),
+   la recluta a sinistra rivolta a destra e il boss a destra rivolto a sinistra; schermata ferma, tutte le schede in vista */
+function bonusRow(k,i,n){const W=BCH[k];if(!W)return'';const ok=bonusOk(k),L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),done=got>=L.length*3,
+  h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h),bs=L.find(s=>s.boss),bk=bs&&bs.waves?[...new Set(bs.waves.flat().map(q=>q.k))].find(q=>EN[q]&&EN[q].boss):null,hu=(405-i*15)%360;
+ return`<button type="button" class="hrow brow${ok?'':' lockd'}${done?' ok':''}" data-b="${k}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(img/${W.map||'bg_map'}.jpg)"${ok?'':' aria-disabled="true"'}>
+  <span class="hf">${ok?i+1:'🔒'}</span><span class="hin"><b>${esc(W.n)}</b><small>${ok?`${L.length} livelli · ★ ${got}/${L.length*3}${h&&!own&&h.need?` · recluta a ${h.need}★`:''}`:`Si apre col capitolo ${bonusNeed(k)}`}</small><span class="hr">${h?(own?esc(h.name)+' in squadra ✔':'Recluta: '+esc(h.name)):''}</span></span>
+  <span class="hch">${h?`<i class="bme" style="background-image:url(${heroChibi(h)})"></i>`:''}${bk?`<i style="background-image:url(img/spr_${EN[bk].img}.webp)"></i>`:''}</span>${done?'<span class="hok">✔</span>':''}</button>`}
 function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- const card=k=>{const W=BCH[k];if(!W)return'';const ok=bonusOk(k);const L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h);
-  return`<div class="gch bw${ok?'':' lock'}" style="--bg:url(img/${W.map||'bg_map'}.jpg)"><img src="${h&&A[h.card]?A[h.card]:'img/'+(W.map||'bg_map')+'.jpg'}" alt=""><div><b>${esc(W.n)}</b><p>${esc(W.d||'')}</p>
-  <small>${L.length} livelli · ★ ${got}/${L.length*3}${h?` · ${own?esc(h.name)+' in squadra ✔':'Recluta: '+esc(h.name)+(h.need?' ('+h.need+'★)':'')}`:''}</small>${ok?`<button class="btn" type="button" data-b="${k}">Entra</button>`:`<small>🔒 Si apre completando il capitolo ${bonusNeed(k)}</small>`}</div></div>`};
- ov.innerHTML=`<div class="pkbox gsf"><h2>Battaglia · Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia principale, ognuno con 7 livelli e una recluta. Si aprono man mano che avanzi nella storia, in ordine di difficoltà. I progressi restano anche nel nuovo ciclo.</p>${BONUS_ORDER.map(card).join('')}<button class="btn2" type="button" id="gclose">Chiudi</button></div>`;
+ const ks=BONUS_ORDER.filter(k=>BCH[k]),open=ks.filter(bonusOk).length;
+ ov.innerHTML=`<div class="pkbox gsf hellp bonp"><h2>Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia, 7 livelli e una recluta ciascuno · si aprono avanzando nella storia, in ordine di difficoltà · aperti <b>${open} su ${ks.length}</b></p>
+  <div class="hlad">${ks.slice().reverse().map(k=>bonusRow(k,ks.indexOf(k),ks.length)).join('')}</div>
+  <div class="row2"><button class="btn2" type="button" id="gclose">Chiudi</button></div></div>`;
  ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');
- ov.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{ov.classList.remove('on');openBonusMap(b.dataset.b)})}
+ ov.querySelectorAll('.brow[data-b]').forEach(b=>b.onclick=()=>{const k=b.dataset.b;if(!bonusOk(k)){toast('Si apre completando il capitolo '+bonusNeed(k));return}ov.classList.remove('on');openBonusMap(k)})}
 {const b=$('orbBattle');if(b)b.onclick=openGuests}
