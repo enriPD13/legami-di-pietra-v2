@@ -1141,3 +1141,9 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .bonp .brow.lockd{filter:grayscale(.85) brightness(.6);border-color:#888}.bonp .brow.lockd .hf{font-size:clamp(14px,3vh,20px)}
 .bonp .brow:active{transform:scale(.98)}
 .gtabs{position:static}/* il menu della Squadra scorre con la pagina */
+/* Buste: sfondo a tutto schermo sfumato come la Bottega, con il sentiero nel bosco (bg_c07) */
+body:has(#v-summon.on)::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#120b2266 0,#120b2210 22%,#120b2233 55%,#120b22cc 100%),url(img/bg_c07.jpg) center/cover no-repeat;filter:saturate(1.1) brightness(.95)}
+body:has(#v-summon.on),body:has(#v-summon.on) .app{background:transparent}
+#v-summon .note,#v-summon .pkd{background:#120b22a8;border-radius:10px;padding:6px 10px}
+#v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
+#v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
