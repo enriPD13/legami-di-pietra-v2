@@ -17,10 +17,10 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  <div class="enbig"><span class="enbolt">⚡</span><b>${e.v}</b><small>/ ${EN_MAX}</small></div>
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
- <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
- <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP?' disabled':''}>${e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
+ <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatte ${e.bn} su ${SHOP_LIM.en}); domani si riparte da ${EN_BUY0}.</p>
+ <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP||e.bn>=SHOP_LIM.en?' disabled':''}>${e.bn>=SHOP_LIM.en?'Ricariche finite per oggi':e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
- $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
+ $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||enS().bn>=SHOP_LIM.en||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
 /* il costo si paga all'avvio; la sconfitta ne restituisce quasi tutto */
 {const ss=startStage;startStage=function(i){if(window.__NOENERGY)return ss(i);const c=enCost(i),e=enS();if(e.v<c){openEnergy(c,()=>startStage(i));return}e.v-=c;if(e.v<EN_MAX&&e.v+c>=EN_MAX)e.t=Date.now();enSpent=c;save();enDraw();return ss(i)}}
 {const fi=finish;finish=function(win,retired){if(!win&&enSpent){const r=retired&&moves===0?enSpent:enSpent-1;if(r>0)enAdd(r)}enSpent=0;return fi(win,retired)}}

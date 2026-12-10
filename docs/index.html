@@ -1154,10 +1154,10 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 </style>
 </head>
 <body>
-<div id="verTag">v2.193 · aggiornato il 10/12/2026 14:03</div>
+<div id="verTag">v2.194 · aggiornato il 10/12/2026 14:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210140320';if(location.protocol==='file:')return;
+(function(){var B='20261210140444';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3379,7 +3379,11 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
    - DIAMANTI, pochi e guadagnati solo con traguardi: comprano cose rare e scorciatoie.
    Niente acquisti con soldi veri: i diamanti si guadagnano soltanto giocando. */
 const DIA_GAIN={first:5,three:10,boss:30,chapter:50,recruit:20,daily:15};
-const DIA_COST={revive:30,obsidian:150,pack:40,goldbag:50,offer:{4:120,5:220},copies:80,hourglass:50};
+const DIA_COST={revive:30,obsidian:150,pack:40,goldbag:50,offer:{4:120,5:220},copies:80,hourglass:50,whg:60};
+/* risorse fisse della Bottega (non settimanali), con un limite al giorno che riparte a mezzanotte:
+   energia (prezzo che raddoppia, come dalla finestra Energia), clessidre busta e Scelta, oro con i diamanti, diamanti con l'oro.
+   Cambio volutamente sbilanciato: 1 💎 compra ~0,1 livelli d'oro, ma ne costa ~0,4 → i diamanti restano la valuta rara */
+const SHOP_LIM={en:4,hg:3,whg:3,bag:3,dbuy:2},DBUY_N=20,dbuyGold=()=>Math.max(4000,Math.round(goldRef()*8/100)*100);
 const OBS_PITY=10,SILVER_GOLD=2000;
 const dia=()=>{if(S.dia==null)S.dia=100;return S.dia};
 function addDia(n){dia();S.dia+=n;setGold()}
@@ -3431,18 +3435,26 @@ function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),of
    return dCard({n:esc(it.n),d:CLS[it.cls]+' · '+(it.atk?'ATK +'+it.atk:'HP +'+it.hp),bg:ITEM_ART.has(o.item)?`img/item_${o.item}.jpg`:'img/rw_item.jpg',col,tag:'Oggetto',top:clsHex(it.cls||0,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})}
   const h=HERO[o.hero];if(o.t==='card')return dCard({n:esc(h.name),d:`Carta ${RK[o.r].n} · vale ${Math.pow(2,o.r)} copie Comuni`,bg:A[h.card]||A[h.chibi],col:RK[o.r].c,tag:RK[o.r].k,top:clsHex(h.cls,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'});
   return dCard({n:esc(h.name)+' ×'+o.n,d:'Copie per le fusioni',bg:A[h.card]||A[h.chibi],col:'#ffd21a',tag:'Eroe',top:clsHex(h.cls,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})});
- const cuts=[dCard({sq:1,n:'Sacco d\'oro',d:`+${goldBag().toLocaleString('it-IT')} oro · ancora ${3-d.bags} oggi`,bg:'img/rw_gold.jpg',col:'#ffd21a',btn:'data-dact="bag"',dis:d.bags>=3||dia()<DIA_COST.goldbag,p:DIA_COST.goldbag+' 💎'}),
+ const ENBG="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="g"><stop offset="0" stop-color="#3a6a3a"/><stop offset="1" stop-color="#0c1a10"/></radialGradient></defs><rect width="100" height="100" fill="url(#g)"/><path d="M56 12 30 56h18l-6 32 28-46H52z" fill="#8dff7a" stroke="#eaffd8" stroke-width="2.5" stroke-linejoin="round"/></svg>').replace(/[()']/g,c=>'%'+c.charCodeAt(0).toString(16)),
+  eb=enS(),eLeft=SHOP_LIM.en-(typeof enBuyCost==='function'?(enBuyCost(),eb.bn):0),eCost=enBuyCost(),left=(k,n)=>`ancora ${Math.max(0,n)} oggi`;
+ const cuts=[dCard({sq:1,n:`${EN_PACK} fulmini`,d:`Energia subito · ${left(0,eLeft)}`,bg:ENBG,col:'#8dff7a',btn:'data-dact="en"',dis:eLeft<=0||eb.v>=EN_CAP||dia()<eCost,p:eLeft<=0?'Finiti per oggi':eb.v>=EN_CAP?'Energia piena':eCost+' 💎'}),
+  dCard({sq:1,n:'5 clessidre busta',d:`Ognuna toglie 1 ora di attesa · ${left(0,SHOP_LIM.hg-(d.hg||0))}`,bg:'img/rw_hg.jpg',col:'#39ff6a',btn:'data-dact="hg"',dis:(d.hg||0)>=SHOP_LIM.hg||dia()<DIA_COST.hourglass,p:(d.hg||0)>=SHOP_LIM.hg?'Finite per oggi':DIA_COST.hourglass+' 💎'}),
+  dCard({sq:1,n:'5 clessidre Scelta',d:`Accorciano l'attesa dei cuori · ${left(0,SHOP_LIM.whg-(d.whg||0))}`,bg:'img/rw_whg.jpg',col:'#ff6ad5',btn:'data-dact="whg"',dis:(d.whg||0)>=SHOP_LIM.whg||dia()<DIA_COST.whg,p:(d.whg||0)>=SHOP_LIM.whg?'Finite per oggi':DIA_COST.whg+' 💎'}),
+  dCard({sq:1,n:'Sacco d\'oro',d:`+${goldBag().toLocaleString('it-IT')} oro · ${left(0,SHOP_LIM.bag-d.bags)}`,bg:'img/rw_gold.jpg',col:'#ffd21a',btn:'data-dact="bag"',dis:d.bags>=SHOP_LIM.bag||dia()<DIA_COST.goldbag,p:d.bags>=SHOP_LIM.bag?'Finiti per oggi':DIA_COST.goldbag+' 💎'}),
+  dCard({sq:1,n:`${DBUY_N} diamanti`,d:`Con l'oro · ${left(0,SHOP_LIM.dbuy-(d.dbuy||0))}`,bg:'img/rw_dia.jpg',col:'#7de3ff',btn:'data-dact="dbuy"',dis:(d.dbuy||0)>=SHOP_LIM.dbuy||S.gold<dbuyGold(),p:(d.dbuy||0)>=SHOP_LIM.dbuy?'Finiti per oggi':dbuyGold().toLocaleString('it-IT')+' oro'}),
   dCard({sq:1,n:'Busta pronta subito',d:pk>=2?'Hai già 2 buste pronte':'Salta l\'attesa di una busta',bg:'img/rw_card.jpg',col:'#2fa8ff',btn:'data-dact="pack"',dis:pk>=2||dia()<DIA_COST.pack,p:DIA_COST.pack+' 💎'}),
-  dCard({sq:1,n:'5 clessidre busta',d:'Ognuna toglie 1 ora di attesa',bg:'img/rw_hg.jpg',col:'#39ff6a',btn:'data-dact="hg"',dis:dia()<DIA_COST.hourglass,p:DIA_COST.hourglass+' 💎'}),
   dCard({sq:1,n:'Rianimazione',d:'Quando la squadra cade: metà vita, una volta per livello',bg:'img/rw_dia.jpg',col:'#ff3a6a',p:DIA_COST.revive+' 💎 in battaglia'})];
  return`<div class="dhead"><span class="dbig"><i class="dia"></i>${dia().toLocaleString('it-IT')}</span><p class="note">I diamanti si guadagnano con le prime vittorie (+${DIA_GAIN.first}), le prime 3 stelle (+${DIA_GAIN.three}), i boss (+${DIA_GAIN.boss}), i capitoli completati a 3 stelle (+${DIA_GAIN.chapter}), le reclute (+${DIA_GAIN.recruit}) e le missioni giornaliere (+${DIA_GAIN.daily}).</p></div>
- <h3 class="dsec">Forzieri</h3><div class="sqrow">${chests.join('')}</div><h3 class="dsec">Offerte del giorno <small>cambiano a mezzanotte</small></h3>${day.join('')}<h3 class="dsec">Scorciatoie</h3><div class="sqrow">${cuts.join('')}</div>`}
+ <h3 class="dsec">Forzieri</h3><div class="sqrow">${chests.join('')}</div><h3 class="dsec">Offerte del giorno <small>cambiano a mezzanotte</small></h3>${day.join('')}<h3 class="dsec">Risorse <small>sempre disponibili · limiti giornalieri</small></h3><div class="sqrow">${cuts.join('')}</div>`}
 function bindDiaShop(){const root=$('shop');
  root.querySelectorAll('[data-dact]').forEach(b=>b.onclick=()=>{const a=b.dataset.dact,d=dshop(),c=ensureC();
   if(a==='silver'||a==='obs'){if(b.dataset.busy)return;b.dataset.busy=1;openChest(a).catch(x=>{toast('Errore nel forziere: '+x.message);console.error(x)}).finally(()=>{delete b.dataset.busy;renderShop()})}
-  else if(a==='bag'){if(d.bags>=3||!spendDia(DIA_COST.goldbag))return;d.bags++;S.gold+=goldBag();save();setGold();toast('+'+goldBag().toLocaleString('it-IT')+' oro');renderShop()}
+  else if(a==='bag'){if(d.bags>=SHOP_LIM.bag||!spendDia(DIA_COST.goldbag))return;d.bags++;S.gold+=goldBag();save();setGold();toast('+'+goldBag().toLocaleString('it-IT')+' oro');renderShop()}
   else if(a==='pack'){if(Math.floor(c.pst/H12)>=2||!spendDia(DIA_COST.pack))return;c.pst=Math.min(2*H12,c.pst+H12);save();toast('Una busta è pronta');renderShop()}
-  else if(a==='hg'){if(!spendDia(DIA_COST.hourglass))return;c.hg+=5;save();toast('+5 ⏳');renderShop()}});
+  else if(a==='hg'){if((d.hg||0)>=SHOP_LIM.hg||!spendDia(DIA_COST.hourglass))return;d.hg=(d.hg||0)+1;c.hg+=5;save();toast('+5 ⏳ clessidre busta');renderShop()}
+  else if(a==='whg'){if((d.whg||0)>=SHOP_LIM.whg||!spendDia(DIA_COST.whg))return;d.whg=(d.whg||0)+1;c.whg+=5;save();toast('+5 ⌛ clessidre Scelta');renderShop()}
+  else if(a==='dbuy'){const g=dbuyGold();if((d.dbuy||0)>=SHOP_LIM.dbuy||S.gold<g)return;S.gold-=g;d.dbuy=(d.dbuy||0)+1;addDia(DBUY_N);save();setGold();toast('+'+DBUY_N+' 💎');renderShop()}
+  else if(a==='en'){const e=enS(),k=enBuyCost();if(e.bn>=SHOP_LIM.en||e.v>=EN_CAP||!spendDia(k))return;e.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' ⚡');renderShop()}});
  root.querySelectorAll('[data-off]').forEach(b=>b.onclick=()=>{const o=dayOffers().find(x=>x.id===b.dataset.off);if(o)buyOffer(o)})}
 
 /* disegno delle gemme esagonali */
@@ -3966,10 +3978,10 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  <div class="enbig"><span class="enbolt">⚡</span><b>${e.v}</b><small>/ ${EN_MAX}</small></div>
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
- <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatti ${e.bn}); domani si riparte da ${EN_BUY0}.</p>
- <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP?' disabled':''}>${e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
+ <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in 5 ore. Altra energia arriva dai premi di accesso. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatte ${e.bn} su ${SHOP_LIM.en}); domani si riparte da ${EN_BUY0}.</p>
+ <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP||e.bn>=SHOP_LIM.en?' disabled':''}>${e.bn>=SHOP_LIM.en?'Ricariche finite per oggi':e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
- $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
+ $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||enS().bn>=SHOP_LIM.en||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
 /* il costo si paga all'avvio; la sconfitta ne restituisce quasi tutto */
 {const ss=startStage;startStage=function(i){if(window.__NOENERGY)return ss(i);const c=enCost(i),e=enS();if(e.v<c){openEnergy(c,()=>startStage(i));return}e.v-=c;if(e.v<EN_MAX&&e.v+c>=EN_MAX)e.t=Date.now();enSpent=c;save();enDraw();return ss(i)}}
 {const fi=finish;finish=function(win,retired){if(!win&&enSpent){const r=retired&&moves===0?enSpent:enSpent-1;if(r>0)enAdd(r)}enSpent=0;return fi(win,retired)}}
