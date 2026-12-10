@@ -1158,14 +1158,15 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .bonp .brow .hch{gap:0}.bonp .brow .hch i{width:46%;margin-left:-8%}.bonp .brow .hch i.bme{margin-left:0}
 .bonp .brow.lockd{filter:grayscale(.85) brightness(.6);border-color:#888}.bonp .brow.lockd .hf{font-size:clamp(14px,3vh,20px)}
 .bonp .brow:active{transform:scale(.98)}
+.gtabs{position:static}/* il menu della Squadra scorre con la pagina */
 
 </style>
 </head>
 <body>
-<div id="verTag">v2.201 · aggiornato il 10/12/2026 14:59</div>
+<div id="verTag">v2.202 · aggiornato il 10/12/2026 14:59</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261210145909';if(location.protocol==='file:')return;
+(function(){var B='20261210145925';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();

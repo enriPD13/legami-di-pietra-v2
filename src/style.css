@@ -1140,3 +1140,4 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 .bonp .brow .hch{gap:0}.bonp .brow .hch i{width:46%;margin-left:-8%}.bonp .brow .hch i.bme{margin-left:0}
 .bonp .brow.lockd{filter:grayscale(.85) brightness(.6);border-color:#888}.bonp .brow.lockd .hf{font-size:clamp(14px,3vh,20px)}
 .bonp .brow:active{transform:scale(.98)}
+.gtabs{position:static}/* il menu della Squadra scorre con la pagina */

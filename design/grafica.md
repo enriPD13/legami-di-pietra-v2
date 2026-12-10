@@ -141,3 +141,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 2026-12-10: spr_rc_gilgamesh riportato all'originale (era giusto, indicazione di Enrico); IMGV 9.
 - 2026-12-10: icone SVG delle clessidre (`UIC.hgG` oro, `UIC.hgS` argento) al posto delle emoji; rw_whg.jpg ricolorata in argento, rw_hg.jpg più satura.
 - 2026-12-10: menu Battaglia › Mondi bonus nella veste della Torre degli Inferi: schermata ferma, una schedina per mondo (sfondo del mondo, neon dall'oro al viola salendo di difficoltà, numero grande, recluta a sinistra e boss a destra), mondi chiusi in grigio con il capitolo che li apre (`bonusRow` in guest.js).
+- 2026-12-10: menu Formazione/Zaino/Eroe/Personaggi non più fisso in alto: scorre con la pagina.
