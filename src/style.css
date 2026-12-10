@@ -1147,3 +1147,4 @@ body:has(#v-summon.on),body:has(#v-summon.on) .app{background:transparent}
 #v-summon .note,#v-summon .pkd{background:#120b22a8;border-radius:10px;padding:6px 10px}
 #v-summon .stam{background:#120b22a8;border-radius:12px;padding:6px 10px}
 #v-summon h3.sub{display:inline-block;background:#120b22b8;border-radius:10px;padding:3px 10px}
+.shi.mytf .shbg{filter:hue-rotate(300deg) saturate(1.6) brightness(.95)}.shi.mytf{box-shadow:0 0 14px #ff2a4a,0 0 28px #ffd21a66}

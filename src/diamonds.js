@@ -10,6 +10,9 @@ const DIA_COST={revive:30,obsidian:150,pack:40,goldbag:50,offer:{4:120,5:220},co
    Cambio volutamente sbilanciato: 1 💎 compra ~0,1 livelli d'oro, ma ne costa ~0,4 → i diamanti restano la valuta rara */
 const SHOP_LIM={en:4,hg:3,whg:3,bag:3,dbuy:2},DBUY_N=20,dbuyGold=()=>Math.max(4000,Math.round(goldRef()*8/100)*100);
 const OBS_PITY=10,SILVER_GOLD=2000;
+/* forziere mitico: si paga con oro E diamanti, uno al giorno. Contiene un oggetto prezioso o eccezionale che arriva già
+   di rarità R, SR o UR (risparmia 2-4 fusioni) e una carta eroe SR o UR di un titolare */
+const MYTH_DIA=250,MYTH_LIM=1,mythGold=()=>Math.max(30000,Math.round(goldRef()*20/1000)*1000);
 const dia=()=>{if(S.dia==null)S.dia=100;return S.dia};
 function addDia(n){dia();S.dia+=n;setGold()}
 function spendDia(n){if(dia()<n)return false;S.dia-=n;save();setGold();return true}
@@ -34,8 +37,13 @@ function defeat(){if(revived||dia()<DIA_COST.revive){finish(0);return}
  $('revive').onclick=()=>{if(!spendDia(DIA_COST.revive))return;revived=true;$('over').classList.remove('on');team.hp=Math.round(team.max*.5);TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,'#8dffb0',16,4));float(150,340,'Rianimati!','#8dffb0',1);busy=false}}
 /* forzieri */
 function rollGrade(w){let r=Math.random()*w.reduce((a,x)=>a+x[1],0);for(const[g,p]of w){if((r-=p)<0)return g}return w[0][0]}
-function giveItem(g){const top=maxCh(),all=ITEMS.filter(i=>i.g===g),near=all.filter(i=>i.w<=Math.max(2,top+1)),pool=near.length?near:all;const it=pool[Math.random()*pool.length|0];S.inv.push({u:S.uid++,id:it.id});save();return it}
+function giveItem(g,s){const top=maxCh(),all=ITEMS.filter(i=>i.g===g),near=all.filter(i=>i.w<=Math.max(2,top+1)),pool=near.length?near:all;const it=pool[Math.random()*pool.length|0];S.inv.push(s?{u:S.uid++,id:it.id,s}:{u:S.uid++,id:it.id});save();return it}
 async function openChest(kind){const d=dshop();let g;
+ if(kind==='myth'){const mg=mythGold();if((d.myth||0)>=MYTH_LIM){toast('Un forziere mitico al giorno: torna domani');return}if(S.gold<mg){toast('Servono '+mg.toLocaleString('it-IT')+' oro');return}if(dia()<MYTH_DIA){toast('Servono '+MYTH_DIA+' 💎');return}
+  S.gold-=mg;spendDia(MYTH_DIA);d.myth=(d.myth||0)+1;const gg=rollGrade([[4,60],[5,40]]),rk=rollGrade([[2,50],[3,35],[4,15]]),it=giveItem(gg,rk);
+  const own=HEROES.filter(owned),tm=own.filter(x=>S.team.includes(x.id)),h=(tm.length?tm:own)[Math.random()*(tm.length||own.length)|0],rr=Math.random()<.2?4:3,a=rkCounts(h,'h');rkSet(h,'h',rr,a[rr]+1);
+  setGold();save();await evoAnim(itemTile(it.id,{big:1,s:rk}),it.n,RK[rk].n+' · '+GQ[gg].n.toLowerCase()+' · nel tuo zaino',{col:RK[rk].c});
+  await evoAnim(cardHTML(h,'h',rr),h.name,'Carta '+RK[rr].n+' · da fondere nella collezione',{col:RK[rr].c});renderShop();return}
  if(kind==='silver'){if(d.silver){if(S.gold<SILVER_GOLD){toast('Servono '+SILVER_GOLD.toLocaleString('it-IT')+' oro: ne hai '+S.gold.toLocaleString('it-IT'));return}S.gold-=SILVER_GOLD}d.silver++;const top=Math.min(3,1+Math.floor(maxCh()/3));g=rollGrade([[Math.max(1,top-1),70],[top,30]])}
  else{if(!spendDia(DIA_COST.obsidian)){toast('Servono '+DIA_COST.obsidian+' 💎');return}d.pity++;g=d.pity>=OBS_PITY?rollGrade([[4,85],[5,15]]):rollGrade([[3,70],[4,25],[5,5]]);if(g>=4)d.pity=0}
  const it=giveItem(g);setGold();save();await evoAnim(itemTile(it.id,{big:1}),it.n,GQ[g].n+' · nel tuo inventario');renderShop()}
@@ -55,7 +63,8 @@ function dCard(o){return`<div class="shi${o.sq?' sq':''}${o.sold?' sold':''}${o.
  <div class="shbot"><b>${o.n}</b><small>${o.d}</small>${o.btn?`<button type="button" class="btn2" ${o.btn}${o.dis?' disabled':''}>${o.p}</button>`:`<span class="shq">${o.p}</span>`}</div></div>`}
 function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),offs=dayOffers();
  const chests=[dCard({sq:1,n:'Forziere d\'argento',d:'Un oggetto semplice o buono',bg:'img/rw_item.jpg',col:'#d6dde8',tag:'Forziere',btn:'data-dact="silver"',p:d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}),
-  dCard({sq:1,n:'Forziere d\'ossidiana',d:`Oggetto pregiato o migliore · prezioso garantito entro ${OBS_PITY-d.pity}`,bg:'img/rw_item.jpg',col:'#c04bff',cls:'obsf',tag:'Forziere',btn:'data-dact="obs"',dis:dia()<DIA_COST.obsidian,p:DIA_COST.obsidian+' 💎'})];
+  dCard({sq:1,n:'Forziere d\'ossidiana',d:`Oggetto pregiato o migliore · prezioso garantito entro ${OBS_PITY-d.pity}`,bg:'img/rw_item.jpg',col:'#c04bff',cls:'obsf',tag:'Forziere',btn:'data-dact="obs"',dis:dia()<DIA_COST.obsidian,p:DIA_COST.obsidian+' 💎'}),
+  dCard({sq:1,n:'Forziere mitico',d:`Oggetto R, SR o UR + carta eroe SR o UR · ${(d.myth||0)>=MYTH_LIM?'già aperto oggi':'1 al giorno'}`,bg:'img/rw_item.jpg',col:'#ff2a4a',cls:'mytf',tag:'Mitico',btn:'data-dact="myth"',dis:(d.myth||0)>=MYTH_LIM||dia()<MYTH_DIA||S.gold<mythGold(),p:(d.myth||0)>=MYTH_LIM?'Domani':`${mythGold().toLocaleString('it-IT')} oro + ${MYTH_DIA} 💎`})];
  const day=offs.map(o=>{const done=d.bought[o.id];if(o.t==='item'){const it=ITEM[o.item],col='#ffd98a';
    return dCard({n:esc(it.n),d:CLS[it.cls]+' · '+(it.atk?'ATK +'+it.atk:'HP +'+it.hp),bg:ITEM_ART.has(o.item)?`img/item_${o.item}.jpg`:'img/rw_item.jpg',col,tag:'Oggetto',top:clsHex(it.cls||0,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})}
   const h=HERO[o.hero];if(o.t==='card')return dCard({n:esc(h.name),d:`Carta ${RK[o.r].n} · vale ${Math.pow(2,o.r)} copie Comuni`,bg:A[h.card]||A[h.chibi],col:RK[o.r].c,tag:RK[o.r].k,top:clsHex(h.cls,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'});
@@ -73,7 +82,7 @@ function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),of
  <h3 class="dsec">Forzieri</h3><div class="sqrow">${chests.join('')}</div><h3 class="dsec">Offerte del giorno <small>cambiano a mezzanotte</small></h3>${day.join('')}<h3 class="dsec">Risorse <small>sempre disponibili · limiti giornalieri</small></h3><div class="sqrow">${cuts.join('')}</div>`}
 function bindDiaShop(){const root=$('shop');
  root.querySelectorAll('[data-dact]').forEach(b=>b.onclick=()=>{const a=b.dataset.dact,d=dshop(),c=ensureC();
-  if(a==='silver'||a==='obs'){if(b.dataset.busy)return;b.dataset.busy=1;openChest(a).catch(x=>{toast('Errore nel forziere: '+x.message);console.error(x)}).finally(()=>{delete b.dataset.busy;renderShop()})}
+  if(a==='silver'||a==='obs'||a==='myth'){if(b.dataset.busy)return;b.dataset.busy=1;openChest(a).catch(x=>{toast('Errore nel forziere: '+x.message);console.error(x)}).finally(()=>{delete b.dataset.busy;renderShop()})}
   else if(a==='bag'){if(d.bags>=SHOP_LIM.bag||!spendDia(DIA_COST.goldbag))return;d.bags++;S.gold+=goldBag();save();setGold();toast('+'+goldBag().toLocaleString('it-IT')+' oro');renderShop()}
   else if(a==='pack'){if(Math.floor(c.pst/H12)>=2||!spendDia(DIA_COST.pack))return;c.pst=Math.min(2*H12,c.pst+H12);save();toast('Una busta è pronta');renderShop()}
   else if(a==='hg'){if((d.hg||0)>=SHOP_LIM.hg||!spendDia(DIA_COST.hourglass))return;d.hg=(d.hg||0)+1;c.hg+=5;save();toast('+5 clessidre d\'oro');renderShop()}
