@@ -430,8 +430,8 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .itl{--gc:#8d96a8;position:relative;display:block;aspect-ratio:5/7;border-radius:9px;overflow:hidden;
  background:linear-gradient(160deg,color-mix(in srgb,var(--gc) 80%,#fff),var(--gc) 60%,color-mix(in srgb,var(--gc) 85%,#000));
  border:1.5px solid color-mix(in srgb,var(--gc) 60%,#fff);box-shadow:0 1px 3px #0006}
-.itl.g1{--gc:#8d96a8}.itl.g2{--gc:#3fbf5c}.itl.g3{--gc:#2f8fff}.itl.g4{--gc:#9b55ff}.itl.g5{--gc:#ffb423}
-.itl.g5::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,#fff0 35%,#fff8 50%,#fff0 65%);background-size:250% 100%;animation:shine 2.6s linear infinite;pointer-events:none}
+.itl.nk{--gc:color-mix(in srgb,var(--nc) 70%,#3a2a5c)}/* sfondo del colore della rarità C → LMAX, come le carte eroe */
+.itl.nr7::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,#fff0 35%,#fff8 50%,#fff0 65%);background-size:250% 100%;animation:shine 2.6s linear infinite;pointer-events:none}
 @keyframes shine{from{background-position:150% 0}to{background-position:-100% 0}}
 .itl-in{position:absolute;inset:4px;display:flex;align-items:center;justify-content:center}
 .itl-in svg{width:88%;height:88%;filter:drop-shadow(0 1px 1px #0006)}

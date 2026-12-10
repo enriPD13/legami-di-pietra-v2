@@ -21,7 +21,7 @@ function dayRw(i,w){const m=DMUL[Math.min(w,3)],x=Math.min(w,3);
 /* scrigno della settimana w completata */
 function weekRw(w){return[[{k:'card',v:[5,6],t:'Carta misteriosa illustrata',ic:'card2'}],
  [{k:'dia',v:100,t:'100 Diamanti',ic:'dia'},{k:'whg',v:5,t:'5 Clessidre Scelta',ic:'whg'}],
- [{k:'item',v:5,t:'Equipaggiamento leggendario',ic:'item'}],
+ [{k:'item',v:5,t:'Equipaggiamento eccezionale',ic:'item'}],
  [{k:'card',v:[6,7],t:'Carta misteriosa speciale',ic:'card2'},{k:'dia',v:150,t:'150 Diamanti',ic:'dia'}]][Math.min(w,3)]}
 const WNAME=['Scrigno di bronzo','Scrigno d\'argento','Scrigno d\'oro','Scrigno leggendario'];
 async function giveRw(rw){const cs=ensureC();

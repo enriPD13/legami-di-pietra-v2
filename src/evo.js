@@ -73,9 +73,9 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];v=v==='v'?'v':(v||(
  $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${v==='v'?v1Card(h):heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
  bindFuse($('modalBox'),h,()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()})}
 /* ---- oggetti in stile «inventario» dei giochi d'azione mobile: riquadri quadrati colorati per rarità ----
-   sfondo = grado dell'oggetto (Comune grigio, Non comune verde, Raro blu, Epico viola, Leggendario oro),
-   bordo e stelline = evoluzione per fusione; il numero nell'angolo resta quello della collezione */
-const GQ=[null,{n:'Comune',c:'#8d96a8'},{n:'Non comune',c:'#3fbf5c'},{n:'Raro',c:'#2f8fff'},{n:'Epico',c:'#9b55ff'},{n:'Leggendario',c:'#ffb423'}];
+   una sola rarità, la stessa delle carte eroe (C → LMAX): colore di sfondo, bordo e stelline vengono dalla fusione.
+   Il grado interno dell'oggetto (1-5) decide solo i valori di base e il prezzo: si mostra come «qualità» a parole, senza colori */
+const GQ=[null,{n:'Semplice'},{n:'Buono'},{n:'Pregiato'},{n:'Prezioso'},{n:'Eccezionale'}];
 function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=o.s!=null?o.s:b?b.s||0:0,art=ITEM_ART.has(id)&&!o.miss;
  return`<span class="itl nk nr${o.miss?0:s} g${it.g}${o.miss?' miss':''}${o.big?' big':''}" style="--nc:${RK[o.miss?0:s].c}"><span class="itl-in">${art?`<img src="img/item_${id}.jpg" alt="">`:icon(it.k)}</span>${!o.miss?rkLabel(s)+clsHex(it.cls||0)+`<span class="rst">${rkStars(s)}</span>`:''}${o.count&&!o.miss&&itemCopies(id)>0?`<span class="ccount">×${itemCopies(id)}</span>`:''}${o.miss?'<span class="itl-q">?</span>':''}${o.who?`<span class="itl-who">${esc(o.who)}</span>`:''}</span>`}
 function itemAlbum(l){return`<div class="igrid">${l.map(x=>{const id=x.item,it=ITEM[id],own=hasCard(x);return own?`<button type="button" class="icell" data-c="${x.id}">${itemTile(id,{count:1})}<small>${esc(it.n)}</small></button>`:`<div class="icell">${itemTile(id,{miss:1})}<small>???</small></div>`}).join('')}</div>`}
@@ -84,7 +84,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  const best=k.b?invItem(k.b.u):null,by=k.b&&equippedBy(k.b.u),cur=best||it;
  const bs=k.b?k.b.s||0:0,chips=RK.map((x,i)=>`<span class="${k.b&&bs>=i?'on':''}" style="--nc:${x.c}">${x.k}<small>×${ISTAR[i]}</small></span>`).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[k.b?k.b.s||0:0].n} · ${q.n} · ${CLS[it.cls]}</span></div>
+ <div class="idet" style="--q:${RK[k.b?k.b.s||0:0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[k.b?k.b.s||0:0].n} · ${CLS[it.cls]}</span></div>
  <div class="idb"><div id="czoom">${itemTile(id,{big:1})}</div><div class="ids">
   <div class="ist"><span>${it.atk?'Attacco':'Salute'}</span><b>+${it.atk?cur.atk:cur.hp}</b></div>
   <div class="ist"><span>Possedute</span><b>${n}</b></div>
