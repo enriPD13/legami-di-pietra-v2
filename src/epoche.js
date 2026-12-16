@@ -139,6 +139,8 @@ const EP_ART={4:['Lupo della brina','Orso delle caverne','Mammut giovane','Sciam
  13:['Ippocampo','Pirata del Mare di Mezzo','Medusa delle maree','Marinaio di Cartagine']};
 /* capitoli che non hanno ancora le carte dei nemici comuni nel Bestiario (lotto 2) */
 const EP_NOCARD=new Set([]);
+/* capitoli con la grafica caricata a mano (cartella art-raw/da-importare su GitHub): si attivano da soli quando ci sono tutti i file */
+for(let c=4;c<=104;c++){const p='c'+String(c).padStart(2,'0');if(!EP_ART[c]&&EP_NAMES[c]&&EP_NAMES[c].length===4&&['bg_'+p+'.jpg','map_'+p+'.jpg',...[0,1,2,3,'b'].flatMap(k=>['spr_'+p+'_'+k+'.webp','ill_'+p+'_'+k+'.jpg'])].every(f=>ARTF.has(f)))EP_ART[c]=EP_NAMES[c]}
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
  [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});

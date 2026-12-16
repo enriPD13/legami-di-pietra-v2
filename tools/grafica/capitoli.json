@@ -1,0 +1,406 @@
+{
+"4": {
+"rec": "cromagn",
+"boss": "lucy"
+},
+"5": {
+"rec": "iska",
+"boss": "brunto"
+},
+"6": {
+"rec": "catalhoyuk",
+"boss": "otzi"
+},
+"7": {
+"rec": "selvaggia",
+"boss": "ruk"
+},
+"8": {
+"rec": "enheduanna",
+"boss": "hammurabi"
+},
+"9": {
+"rec": "gilgamesh",
+"boss": "ishtar"
+},
+"10": {
+"rec": "axotas",
+"boss": "eritha"
+},
+"11": {
+"rec": "nausicaa",
+"boss": "ulisse"
+},
+"12": {
+"rec": "hiram",
+"boss": "didone"
+},
+"13": {
+"rec": "tanit",
+"boss": "melqart"
+},
+"14": {
+"rec": "maitreyi",
+"boss": "ashoka"
+},
+"15": {
+"rec": "wukong",
+"boss": "xiwangmu"
+},
+"16": {
+"rec": "pericle",
+"boss": "aspasia"
+},
+"17": {
+"rec": "eracle",
+"boss": "atena"
+},
+"18": {
+"rec": "alessandro",
+"boss": "olimpiade"
+},
+"19": {
+"rec": "talestri",
+"boss": "efestione"
+},
+"20": {
+"rec": "clelia",
+"boss": "cornelia"
+},
+"21": {
+"rec": "sofonisba",
+"boss": "duro"
+},
+"22": {
+"rec": "vedovaqing",
+"boss": "qin"
+},
+"23": {
+"rec": "fioccogiada",
+"boss": "spadavento"
+},
+"24": {
+"rec": "augusto",
+"boss": "livia"
+},
+"25": {
+"rec": "titocallido",
+"boss": "lucilla"
+},
+"26": {
+"rec": "guanyu",
+"boss": "diaochan"
+},
+"27": {
+"rec": "zhangqian",
+"boss": "banzhao"
+},
+"28": {
+"rec": "elenaflavia",
+"boss": "costantino"
+},
+"29": {
+"rec": "ipazia",
+"boss": "cassiovaro"
+},
+"30": {
+"rec": "odoacre",
+"boss": "gallaplacidia"
+},
+"31": {
+"rec": "artu",
+"boss": "morgana"
+},
+"32": {
+"rec": "teodora",
+"boss": "giustiniano"
+},
+"33": {
+"rec": "crisanto",
+"boss": "teodata"
+},
+"34": {
+"rec": "dihya",
+"boss": "hassan"
+},
+"35": {
+"rec": "antarah",
+"boss": "layla"
+},
+"36": {
+"rec": "dhuoda",
+"boss": "carlomagno"
+},
+"37": {
+"rec": "bradamante",
+"boss": "orlando"
+},
+"38": {
+"rec": "leif",
+"boss": "freydis"
+},
+"39": {
+"rec": "lagertha",
+"boss": "ragnar"
+},
+"40": {
+"rec": "khwarizmi",
+"boss": "fatima"
+},
+"41": {
+"rec": "liqingzhao",
+"boss": "bisheng"
+},
+"42": {
+"rec": "sherazade",
+"boss": "sindbad"
+},
+"43": {
+"rec": "linchong",
+"boss": "husanniang"
+},
+"44": {
+"rec": "cerulario",
+"boss": "zoe"
+},
+"45": {
+"rec": "teofano",
+"boss": "guglielmo"
+},
+"46": {
+"rec": "saladino",
+"boss": "eleonora"
+},
+"47": {
+"rec": "rashid",
+"boss": "sibilla"
+},
+"48": {
+"rec": "matilde",
+"boss": "federico"
+},
+"49": {
+"rec": "teodolinda",
+"boss": "smargiasso"
+},
+"50": {
+"rec": "sorghaghtani",
+"boss": "gengiskhan"
+},
+"51": {
+"rec": "sohayato",
+"boss": "khutulun"
+},
+"52": {
+"rec": "caterina",
+"boss": "boccaccio"
+},
+"53": {
+"rec": "albane",
+"boss": "anselmo"
+},
+"54": {
+"rec": "leonardo",
+"boss": "isabellaeste"
+},
+"55": {
+"rec": "tancredi",
+"boss": "caterinasforza"
+},
+"56": {
+"rec": "mara",
+"boss": "maometto"
+},
+"57": {
+"rec": "giustiniani",
+"boss": "anna"
+},
+"58": {
+"rec": "colombo",
+"boss": "isabellacastiglia"
+},
+"59": {
+"rec": "ramiro",
+"boss": "itzel"
+},
+"60": {
+"rec": "malinche",
+"boss": "cortes"
+},
+"61": {
+"rec": "nayeli",
+"boss": "kan"
+},
+"62": {
+"rec": "katharina",
+"boss": "lutero"
+},
+"63": {
+"rec": "agnese",
+"boss": "faust"
+},
+"64": {
+"rec": "galileo",
+"boss": "merian"
+},
+"65": {
+"rec": "munchhausen",
+"boss": "margaret"
+},
+"66": {
+"rec": "okuni",
+"boss": "ieyasu"
+},
+"67": {
+"rec": null,
+"boss": "musashi"
+},
+"68": {
+"rec": "richelieu",
+"boss": "cristina"
+},
+"69": {
+"rec": "simplicius",
+"boss": "mammapagnotta"
+},
+"70": {
+"rec": "luigixiv",
+"boss": "maintenon"
+},
+"71": {
+"rec": "dartagnan",
+"boss": "milady"
+},
+"72": {
+"rec": "voltaire",
+"boss": "emilie"
+},
+"73": {
+"rec": "gulliver",
+"boss": "reginabrobdingnag"
+},
+"74": {
+"rec": "elizabethfry",
+"boss": "watt"
+},
+"75": {
+"rec": "elizabethlavenza",
+"boss": "victor"
+},
+"76": {
+"rec": "washington",
+"boss": "abigail"
+},
+"77": {
+"rec": "ichabod",
+"boss": "katrina"
+},
+"78": {
+"rec": "olympe",
+"boss": "napoleone"
+},
+"79": {
+"rec": "aurore",
+"boss": "dantes"
+},
+"80": {
+"rec": "cristinabelgiojoso",
+"boss": "metternich"
+},
+"81": {
+"rec": "jeanvaljean",
+"boss": "javert"
+},
+"82": {
+"rec": "cavour",
+"boss": "anita"
+},
+"83": {
+"rec": "rosalia",
+"boss": "principe"
+},
+"84": {
+"rec": "harriet",
+"boss": "ferrocatene"
+},
+"85": {
+"rec": "cole",
+"boss": "rosamunda"
+},
+"86": {
+"rec": "curie",
+"boss": "edison"
+},
+"87": {
+"rec": "nemo",
+"boss": "mina"
+},
+"88": {
+"rec": "wilson",
+"boss": "kaiserbaffobronzo"
+},
+"89": {
+"rec": "ida",
+"boss": "hans"
+},
+"90": {
+"rec": "kollontaj",
+"boss": "lenin"
+},
+"91": {
+"rec": "vera",
+"boss": "rasputin"
+},
+"92": {
+"rec": "arendt",
+"boss": "grandeoratore"
+},
+"93": {
+"rec": "jackcalloway",
+"boss": "rita"
+},
+"94": {
+"rec": "nancywake",
+"boss": "churchill"
+},
+"95": {
+"rec": "margot",
+"boss": "tomvaliant"
+},
+"96": {
+"rec": "kennedy",
+"boss": "cajka"
+},
+"97": {
+"rec": "rexvalentine",
+"boss": "amarasol"
+},
+"98": {
+"rec": "gandhi",
+"boss": "indiragandhi"
+},
+"99": {
+"rec": "nia",
+"boss": "ravianand"
+},
+"100": {
+"rec": "gorbaciov",
+"boss": "rautenmutti"
+},
+"101": {
+"rec": "ilse",
+"boss": "lukasbrandt"
+},
+"102": {
+"rec": "malika",
+"boss": "timragnatela"
+},
+"103": {
+"rec": "zero",
+"boss": "hex"
+},
+"104": {
+"rec": null,
+"boss": "teodoro"
+}
+}

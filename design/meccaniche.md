@@ -141,3 +141,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 2026-12-10: **Forziere mitico** (Bottega › Diamanti): 20× l'oro di un livello (min 30.000) + 250 💎, 1 al giorno; dà un oggetto prezioso (60%) o eccezionale (40%) che arriva già R 50% / SR 35% / UR 15%, più una carta eroe SR (80%) o UR (20%) di un titolare.
 - 2026-12-10 (da sessione Grafica): Suprema di Nausicaa «Onda dei Feaci» (k skill, 3 abilità: colpisce tutti ATK ×3,5 e ripulisce la board); RC_ART nausicaa completo.
 - 2026-12-10 (da sessione Grafica): Suprema di Hiram I «Tesoro di Tiro» (14 gemme gialle: colpisce tutti ATK ×4, critici garantiti 2 turni).
+- 16/12: (da grafica) `build.py` genera `ARTF`/`EP_NAMES`; `EP_ART` e `RC_ART` si completano in automatico dai file presenti in `docs/img`.

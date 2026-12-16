@@ -1,0 +1,34 @@
+# Converte le immagini caricate a mano in art-raw/da-importare/ e ricostruisce il gioco (docs/index.html)
+name: Importa immagini
+on:
+  push:
+    branches: [main]
+    paths: ['art-raw/da-importare/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: importa-immagini, cancel-in-progress: false }
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow numpy scipy
+      - name: Converte le immagini
+        run: python tools/grafica/auto_importa.py
+      - name: Ricostruisce il gioco e salva
+        run: |
+          git config user.name "importa-immagini"
+          git config user.email "actions@github.com"
+          python tools/build.py
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Immagini caricate a mano: importate"
+          python tools/build.py
+          git add -A
+          git commit -m "build" || true
+          git pull --rebase
+          git push

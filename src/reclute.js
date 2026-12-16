@@ -169,4 +169,5 @@ RECLUTE_TXT.trim().split('\n').forEach(l=>{const[rid,cs,sk,skn,ps]=l.split(';'),
  const q=lines.length>=3?[lines[0],lines[Math.floor(lines.length/2)],lines[lines.length-1]]:lines.length?lines:['Eccomi.'];
  const h={id,rid,name,el:RC_EL[cls],cls,key:KEYS[r],r,chibi:'rc_'+id+'Chibi',card:'rc_'+id+'Card',ch:c,need:0,rc:1,
   sk:{id:sk,n:skn,d:RC_SK[sk][0],cd:RC_SK[sk][1]},ps:{id:ps,d:RC_PS[ps],...(ps==='bias'?{el:RC_EL[cls]}:{})},bio:E.rec.join||'',q};
+ if(!RC_ART[id]&&ARTF.has('spr_rc_'+id+'.webp'))RC_ART[id]={chibi:1,card:+ARTF.has('hero_'+id+'Card.jpg'),sup:+ARTF.has('sup_'+id+'.jpg'),v1:+(ARTF.has('v1_'+id+'Card.jpg')&&ARTF.has('spr_rc_'+id+'_v1.webp'))};/* recluta caricata a mano */
  A[h.chibi]=RC_ART[id]&&RC_ART[id].chibi?'img/spr_rc_'+id+'.webp':rcPh(name,cls,240,300);A[h.card]=RC_ART[id]&&RC_ART[id].card?'img/hero_'+id+'Card.jpg':rcPh(name,cls,480,720,1);HEROES.push(h);HERO[id]=h;RECLUTE.push(id)});
