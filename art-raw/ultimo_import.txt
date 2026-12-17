@@ -1,102 +1,61 @@
 Ultimo import automatico
 
-item_20567__a_single_axial_age_india_war_1.jpg -> item_20567.jpg
-item_20567__a_single_axial_age_india_war_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20570__a_single_axial_age_india_mag_1.jpg -> item_20570.jpg
-item_20570__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20571__a_single_axial_age_india_mag_1.jpg -> item_20571.jpg
-item_20571__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20572__a_single_axial_age_india_mag_1.jpg -> item_20572.jpg
-item_20572__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20573__a_single_axial_age_india_mag_1.jpg -> item_20573.jpg
-item_20573__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20574__a_single_axial_age_india_mag_1.jpg -> item_20574.jpg
-item_20574__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20575__a_single_axial_age_india_mag_1.jpg -> item_20575.jpg
-item_20575__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20576__a_single_axial_age_india_mag_1.jpg -> item_20576.jpg
-item_20576__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20577__a_single_axial_age_india_mag_1 (1).jpg -> item_20577.jpg
-item_20577__a_single_axial_age_india_mag_1.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20577__a_single_axial_age_india_mag_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20580__a_single_axial_age_india_arc_1.jpg -> item_20580.jpg
-item_20580__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20581__a_single_axial_age_india_arc_1.jpg -> item_20581.jpg
-item_20581__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20582__a_single_axial_age_india_arc_1.jpg -> item_20582.jpg
-item_20582__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20583__a_single_axial_age_india_arc_1.jpg -> item_20583.jpg
-item_20583__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20584__a_single_axial_age_india_arc_1.jpg -> item_20584.jpg
-item_20584__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20585__a_single_axial_age_india_arc_1.jpg -> item_20585.jpg
-item_20585__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20586__a_single_axial_age_india_arc_1.jpg -> item_20586.jpg
-item_20586__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20587__a_single_axial_age_india_arc_1.jpg -> item_20587.jpg
-item_20587__a_single_axial_age_india_arc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20590__a_single_axial_age_india_rog_1.jpg -> item_20590.jpg
-item_20590__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20591__a_single_axial_age_india_rog_1.jpg -> item_20591.jpg
-item_20591__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20592__a_single_axial_age_india_rog_1.jpg -> item_20592.jpg
-item_20592__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90010__a_single_nutcracker_soldier__1.jpg -> item_90010.jpg
-item_90010__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90011__a_single_nutcracker_soldier__1.jpg -> item_90011.jpg
-item_90011__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90012__a_single_nutcracker_soldier__1.jpg -> item_90012.jpg
-xm_babbo_vero__the_real_santa_claus__jol_1.jpg -> evento di Natale (babbo_vero)
-xm_babbo_vero__the_real_santa_claus__jol_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_bg__north_pole_christmas_village_at_n_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_boss_carta__a_sinister_fake_santa_cla_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_boss_sprite__a_sinister_fake_santa_cl_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_aurea_carta__aurea__rogue_her_1.jpg -> evento di Natale (costume_aurea_carta)
-xm_costume_aurea_carta__aurea__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_aurea_chibi__aurea__rogue_her_1.jpg -> evento di Natale (costume_aurea_chibi)
-xm_costume_aurea_chibi__aurea__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_brace_carta__brace__warrior_h_1.jpg -> evento di Natale (costume_brace_carta)
-xm_costume_brace_carta__brace__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_brace_chibi__brace__warrior_h_1.jpg -> evento di Natale (costume_brace_chibi)
-xm_costume_brace_chibi__brace__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_nerea_carta__nerea__mage_hero_1.jpg -> evento di Natale (costume_nerea_carta)
-xm_costume_nerea_carta__nerea__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_nerea_chibi__nerea__mage_hero_1.jpg -> evento di Natale (costume_nerea_chibi)
-xm_costume_nerea_chibi__nerea__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_silvana_carta__silvana__arche_1.jpg -> evento di Natale (costume_silvana_carta)
-xm_costume_silvana_carta__silvana__arche_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_costume_silvana_chibi__silvana__arche_1.jpg -> evento di Natale (costume_silvana_chibi)
-xm_costume_silvana_chibi__silvana__arche_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_krampus__krampus_from_alpine_folklore_1.jpg -> evento di Natale (krampus)
-xm_krampus__krampus_from_alpine_folklore_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_map__illustrated_fantasy_parchment_ma_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob0__angry_snowman_monster_with_ice__2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob0_carta__angry_snowman_monster_wit_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob1__wooden_nutcracker_toy_soldier___2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob1_carta__wooden_nutcracker_toy_sol_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob2__gingerbread_man_monster_with_ic_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob2_carta__gingerbread_man_monster_w_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob3__bewitched_reindeer_with_glowing_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_mob3_carta__bewitched_reindeer_with_g_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_pinolo__cheerful_christmas_elf__adult_1.jpg -> evento di Natale (pinolo)
-xm_pinolo__cheerful_christmas_elf__adult_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_reboss_carta__the_mouse_king__a_giant_1.jpg -> evento di Natale (reboss_carta)
-xm_reboss_carta__the_mouse_king__a_giant_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_reboss_sprite__the_mouse_king__a_gian_1.jpg -> evento di Natale (reboss_sprite)
-xm_reboss_sprite__the_mouse_king__a_gian_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_recluta_carta__befana__mage_hero__out_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_recluta_chibi__befana__mage_hero__out_2.jpg -> alternativa non usata, archiviata in art-raw/xm
-xm_bg__north_pole_christmas_village_at_n_1.jpg -> evento di Natale (bg)
-xm_boss_carta__a_sinister_fake_santa_cla_1.jpg -> evento di Natale (boss_carta)
-xm_boss_sprite__a_sinister_fake_santa_cl_1.jpg -> evento di Natale (boss_sprite)
-xm_map__illustrated_fantasy_parchment_ma_1.jpg -> evento di Natale (map)
-xm_mob0__angry_snowman_monster_with_ice__1.jpg -> evento di Natale (mob0)
-xm_mob0_carta__angry_snowman_monster_wit_1.jpg -> evento di Natale (mob0_carta)
-xm_mob1__wooden_nutcracker_toy_soldier___1.jpg -> evento di Natale (mob1)
-xm_mob1_carta__wooden_nutcracker_toy_sol_1.jpg -> evento di Natale (mob1_carta)
-xm_mob2__gingerbread_man_monster_with_ic_1.jpg -> evento di Natale (mob2)
-xm_mob2_carta__gingerbread_man_monster_w_1.jpg -> evento di Natale (mob2_carta)
-xm_mob3__bewitched_reindeer_with_glowing_1.jpg -> evento di Natale (mob3)
-xm_mob3_carta__bewitched_reindeer_with_g_1.jpg -> evento di Natale (mob3_carta)
-xm_recluta_carta__befana__mage_hero__out_1.jpg -> evento di Natale (recluta_carta)
-xm_recluta_chibi__befana__mage_hero__out_1.jpg -> evento di Natale (recluta_chibi)
+item_90012__a_single_nutcracker_soldier__2.jpg -> item_90012.jpg
+item_90013__a_single_nutcracker_soldier__1.jpg -> item_90013.jpg
+item_90013__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90014__a_single_nutcracker_soldier__1.jpg -> item_90014.jpg
+item_90014__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90015__a_single_nutcracker_soldier__1.jpg -> item_90015.jpg
+item_90015__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90016__a_single_nutcracker_soldier__1.jpg -> item_90016.jpg
+item_90016__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90017__a_single_nutcracker_soldier__1.jpg -> item_90017.jpg
+item_90017__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90020__a_single_comet_star_mage_enc_1.jpg -> item_90020.jpg
+item_90020__a_single_comet_star_mage_enc_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90021__a_single_comet_star_mage_dia_1.jpg -> item_90021.jpg
+item_90021__a_single_comet_star_mage_dia_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90022__a_single_comet_star_mage_rob_1.jpg -> item_90022.jpg
+item_90022__a_single_comet_star_mage_rob_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90023__a_single_comet_star_mage_glo_1.jpg -> item_90023.jpg
+item_90023__a_single_comet_star_mage_glo_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90024__a_single_comet_star_mage_aeg_1.jpg -> item_90024.jpg
+item_90024__a_single_comet_star_mage_aeg_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90025__a_single_comet_star_mage_amu_1.jpg -> item_90025.jpg
+item_90025__a_single_comet_star_mage_amu_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90026__a_single_comet_star_mage_rin_1.jpg -> item_90026.jpg
+item_90026__a_single_comet_star_mage_rin_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90027__a_single_comet_star_mage_sli_1.jpg -> item_90027.jpg
+item_90027__a_single_comet_star_mage_sli_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90030__a_single_polar_reindeer_arch_1.jpg -> item_90030.jpg
+item_90030__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90031__a_single_polar_reindeer_arch_1.jpg -> item_90031.jpg
+item_90031__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90032__a_single_polar_reindeer_arch_1.jpg -> item_90032.jpg
+item_90032__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90033__a_single_polar_reindeer_arch_1.jpg -> item_90033.jpg
+item_90033__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90034__a_single_polar_reindeer_arch_1.jpg -> item_90034.jpg
+item_90034__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90035__a_single_polar_reindeer_arch_1.jpg -> item_90035.jpg
+item_90035__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90036__a_single_polar_reindeer_arch_1.jpg -> item_90036.jpg
+item_90036__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90037__a_single_polar_reindeer_arch_1.jpg -> item_90037.jpg
+item_90037__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90040__a_single_sneaky_christmas_el_1.jpg -> item_90040.jpg
+item_90040__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90041__a_single_sneaky_christmas_el_1.jpg -> item_90041.jpg
+item_90041__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90042__a_single_sneaky_christmas_el_1.jpg -> item_90042.jpg
+item_90042__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90043__a_single_sneaky_christmas_el_1.jpg -> item_90043.jpg
+item_90043__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90044__a_single_sneaky_christmas_el_1.jpg -> item_90044.jpg
+item_90044__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90045__a_single_sneaky_christmas_el_1.jpg -> item_90045.jpg
+item_90045__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90046__a_single_sneaky_christmas_el_1.jpg -> item_90046.jpg
+item_90046__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_90047__a_single_sneaky_christmas_el_1.jpg -> item_90047.jpg
+item_90047__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
