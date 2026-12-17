@@ -1,0 +1,26 @@
+Controllo del capitolo bonus «La Neve di Madripoor»
+
+Livelli: 7 (l'ultimo è il boss «Sabretooth») · difficoltà 35 · si apre dopo il capitolo 8
+Nemici: Segugio d'acciaio, Sentinella di ghiaccio, Mercenario del Branco, Cacciatore di Weapon X
+Recluta: Logan (arriva al livello 5)
+Premio finale: 200 diamanti, 25000 oro, 35 energia
+Chi parla nei dialoghi: Aurea, Brace, Logan, Lumen, Nerea, Sabretooth, Silvana (chi non è un'eroina, la recluta o il boss compare con l'iniziale; per un ritratto carica «ritratto_<nome>»)
+
+Nessun errore nel testo.
+
+IMMAGINI CHE MANCANO (finché mancano si usa la grafica provvisoria)
+ - sfondo (bg)
+ - mappa (map)
+ - sprite del boss (boss_sprite)
+ - carta del boss (boss_carta)
+ - sprite di «Segugio d'acciaio» (mob0)
+ - carta di «Segugio d'acciaio» (mob0_carta)
+ - sprite di «Sentinella di ghiaccio» (mob1)
+ - carta di «Sentinella di ghiaccio» (mob1_carta)
+ - sprite di «Mercenario del Branco» (mob2)
+ - carta di «Mercenario del Branco» (mob2_carta)
+ - sprite di «Cacciatore di Weapon X» (mob3)
+ - carta di «Cacciatore di Weapon X» (mob3_carta)
+ - carta della recluta (recluta_carta)
+ - chibi della recluta (recluta_chibi)
+
