@@ -1,3 +1,80 @@
 Ultimo import automatico
 
-Nessun file da importare.
+c19_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c19
+item_20730__a_single_alexander_the_great_1 (1).jpg -> item_20730.jpg
+item_20731__a_single_alexander_the_great_1 (1).jpg -> item_20731.jpg
+item_20732__a_single_alexander_the_great_1 (1).jpg -> item_20732.jpg
+item_20733__a_single_alexander_the_great_1 (1).jpg -> item_20733.jpg
+item_20734__a_single_alexander_the_great_1 (1).jpg -> item_20734.jpg
+item_20735__a_single_alexander_the_great_1 (1).jpg -> item_20735.jpg
+item_20736__a_single_alexander_the_great_1 (1).jpg -> item_20736.jpg
+item_20737__a_single_alexander_the_great_1 (1).jpg -> item_20737.jpg
+item_20740__a_single_alexander_the_great_1 (1).jpg -> item_20740.jpg
+item_20741__a_single_alexander_the_great_1.jpg -> item_20741.jpg
+item_20742__a_single_alexander_the_great_1.jpg -> item_20742.jpg
+item_20743__a_single_alexander_the_great_1.jpg -> item_20743.jpg
+item_20744__a_single_alexander_the_great_1.jpg -> item_20744.jpg
+item_20745__a_single_alexander_the_great_1.jpg -> item_20745.jpg
+item_20746__a_single_alexander_the_great_1.jpg -> item_20746.jpg
+item_20747__a_single_alexander_the_great_1.jpg -> item_20747.jpg
+item_20750__a_single_alexander_the_great_1.jpg -> item_20750.jpg
+item_20751__a_single_alexander_the_great_1.jpg -> item_20751.jpg
+item_20752__a_single_alexander_the_great_1.jpg -> item_20752.jpg
+item_20753__a_single_alexander_the_great_1.jpg -> item_20753.jpg
+item_20754__a_single_alexander_the_great_1.jpg -> item_20754.jpg
+item_20755__a_single_alexander_the_great_1.jpg -> item_20755.jpg
+item_20756__a_single_alexander_the_great_1.jpg -> item_20756.jpg
+item_20757__a_single_alexander_the_great_1.jpg -> item_20757.jpg
+c19_bg__alexander_romance__griffins__wat_1.jpg -> capitolo 19 (bg)
+c19_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 19 (map)
+c19_mob0__griffin__super_deformed_chibi__1.jpg -> capitolo 19 (mob0)
+c19_mob0_carta__griffin__fantasy_creatur_1.jpg -> capitolo 19 (mob0_carta)
+c19_mob1__amazon_rider__super_deformed_c_1.jpg -> capitolo 19 (mob1)
+c19_mob1_carta__amazon_rider__fantasy_cr_1.jpg -> capitolo 19 (mob1_carta)
+c19_bg__alexander_romance__griffins__wat_2.jpg -> variante bg_c19_v.jpg
+c19_mob0__griffin__super_deformed_chibi__2.jpg -> variante spr_c19_0_v.webp
+c19_mob0_carta__griffin__fantasy_creatur_2.jpg -> variante ill_c19_0_v.jpg
+c19_mob1__amazon_rider__super_deformed_c_2.jpg -> variante spr_c19_1_v.webp
+c19_mob1_carta__amazon_rider__fantasy_cr_2.jpg -> variante ill_c19_1_v.jpg
+item_20730__a_single_alexander_the_great_1 (2).jpg -> variante item_20730_v.jpg
+item_20730__a_single_alexander_the_great_1.jpg -> variante item_20730_v.jpg
+item_20730__a_single_alexander_the_great_2.jpg -> variante item_20730_v.jpg
+item_20731__a_single_alexander_the_great_1.jpg -> variante item_20731_v.jpg
+item_20731__a_single_alexander_the_great_2 (1).jpg -> variante item_20731_v.jpg
+item_20731__a_single_alexander_the_great_2.jpg -> variante item_20731_v.jpg
+item_20732__a_single_alexander_the_great_1.jpg -> variante item_20732_v.jpg
+item_20732__a_single_alexander_the_great_2 (1).jpg -> variante item_20732_v.jpg
+item_20732__a_single_alexander_the_great_2.jpg -> variante item_20732_v.jpg
+item_20733__a_single_alexander_the_great_1.jpg -> variante item_20733_v.jpg
+item_20733__a_single_alexander_the_great_2 (1).jpg -> variante item_20733_v.jpg
+item_20733__a_single_alexander_the_great_2.jpg -> variante item_20733_v.jpg
+item_20734__a_single_alexander_the_great_1.jpg -> variante item_20734_v.jpg
+item_20734__a_single_alexander_the_great_2 (1).jpg -> variante item_20734_v.jpg
+item_20734__a_single_alexander_the_great_2.jpg -> variante item_20734_v.jpg
+item_20735__a_single_alexander_the_great_1.jpg -> variante item_20735_v.jpg
+item_20735__a_single_alexander_the_great_2 (1).jpg -> variante item_20735_v.jpg
+item_20735__a_single_alexander_the_great_2.jpg -> variante item_20735_v.jpg
+item_20736__a_single_alexander_the_great_1.jpg -> variante item_20736_v.jpg
+item_20736__a_single_alexander_the_great_2 (1).jpg -> variante item_20736_v.jpg
+item_20736__a_single_alexander_the_great_2.jpg -> variante item_20736_v.jpg
+item_20737__a_single_alexander_the_great_1.jpg -> variante item_20737_v.jpg
+item_20737__a_single_alexander_the_great_2 (1).jpg -> variante item_20737_v.jpg
+item_20737__a_single_alexander_the_great_2.jpg -> variante item_20737_v.jpg
+item_20740__a_single_alexander_the_great_1.jpg -> variante item_20740_v.jpg
+item_20740__a_single_alexander_the_great_2 (1).jpg -> variante item_20740_v.jpg
+item_20740__a_single_alexander_the_great_2.jpg -> variante item_20740_v.jpg
+item_20741__a_single_alexander_the_great_2.jpg -> variante item_20741_v.jpg
+item_20742__a_single_alexander_the_great_2.jpg -> variante item_20742_v.jpg
+item_20743__a_single_alexander_the_great_2.jpg -> variante item_20743_v.jpg
+item_20744__a_single_alexander_the_great_2.jpg -> variante item_20744_v.jpg
+item_20745__a_single_alexander_the_great_2.jpg -> variante item_20745_v.jpg
+item_20746__a_single_alexander_the_great_2.jpg -> variante item_20746_v.jpg
+item_20747__a_single_alexander_the_great_2.jpg -> variante item_20747_v.jpg
+item_20750__a_single_alexander_the_great_2.jpg -> variante item_20750_v.jpg
+item_20751__a_single_alexander_the_great_2.jpg -> variante item_20751_v.jpg
+item_20752__a_single_alexander_the_great_2.jpg -> variante item_20752_v.jpg
+item_20753__a_single_alexander_the_great_2.jpg -> variante item_20753_v.jpg
+item_20754__a_single_alexander_the_great_2.jpg -> variante item_20754_v.jpg
+item_20755__a_single_alexander_the_great_2.jpg -> variante item_20755_v.jpg
+item_20756__a_single_alexander_the_great_2.jpg -> variante item_20756_v.jpg
+item_20757__a_single_alexander_the_great_2.jpg -> variante item_20757_v.jpg
