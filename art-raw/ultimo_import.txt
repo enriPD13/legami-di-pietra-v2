@@ -1,61 +1,97 @@
 Ultimo import automatico
 
-item_90012__a_single_nutcracker_soldier__2.jpg -> item_90012.jpg
-item_90013__a_single_nutcracker_soldier__1.jpg -> item_90013.jpg
-item_90013__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90014__a_single_nutcracker_soldier__1.jpg -> item_90014.jpg
-item_90014__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90015__a_single_nutcracker_soldier__1.jpg -> item_90015.jpg
-item_90015__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90016__a_single_nutcracker_soldier__1.jpg -> item_90016.jpg
-item_90016__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90017__a_single_nutcracker_soldier__1.jpg -> item_90017.jpg
-item_90017__a_single_nutcracker_soldier__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90020__a_single_comet_star_mage_enc_1.jpg -> item_90020.jpg
-item_90020__a_single_comet_star_mage_enc_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90021__a_single_comet_star_mage_dia_1.jpg -> item_90021.jpg
-item_90021__a_single_comet_star_mage_dia_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90022__a_single_comet_star_mage_rob_1.jpg -> item_90022.jpg
-item_90022__a_single_comet_star_mage_rob_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90023__a_single_comet_star_mage_glo_1.jpg -> item_90023.jpg
-item_90023__a_single_comet_star_mage_glo_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90024__a_single_comet_star_mage_aeg_1.jpg -> item_90024.jpg
-item_90024__a_single_comet_star_mage_aeg_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90025__a_single_comet_star_mage_amu_1.jpg -> item_90025.jpg
-item_90025__a_single_comet_star_mage_amu_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90026__a_single_comet_star_mage_rin_1.jpg -> item_90026.jpg
-item_90026__a_single_comet_star_mage_rin_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90027__a_single_comet_star_mage_sli_1.jpg -> item_90027.jpg
-item_90027__a_single_comet_star_mage_sli_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90030__a_single_polar_reindeer_arch_1.jpg -> item_90030.jpg
-item_90030__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90031__a_single_polar_reindeer_arch_1.jpg -> item_90031.jpg
-item_90031__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90032__a_single_polar_reindeer_arch_1.jpg -> item_90032.jpg
-item_90032__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90033__a_single_polar_reindeer_arch_1.jpg -> item_90033.jpg
-item_90033__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90034__a_single_polar_reindeer_arch_1.jpg -> item_90034.jpg
-item_90034__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90035__a_single_polar_reindeer_arch_1.jpg -> item_90035.jpg
-item_90035__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90036__a_single_polar_reindeer_arch_1.jpg -> item_90036.jpg
-item_90036__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90037__a_single_polar_reindeer_arch_1.jpg -> item_90037.jpg
-item_90037__a_single_polar_reindeer_arch_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90040__a_single_sneaky_christmas_el_1.jpg -> item_90040.jpg
-item_90040__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90041__a_single_sneaky_christmas_el_1.jpg -> item_90041.jpg
-item_90041__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90042__a_single_sneaky_christmas_el_1.jpg -> item_90042.jpg
-item_90042__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90043__a_single_sneaky_christmas_el_1.jpg -> item_90043.jpg
-item_90043__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90044__a_single_sneaky_christmas_el_1.jpg -> item_90044.jpg
-item_90044__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90045__a_single_sneaky_christmas_el_1.jpg -> item_90045.jpg
-item_90045__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90046__a_single_sneaky_christmas_el_1.jpg -> item_90046.jpg
-item_90046__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_90047__a_single_sneaky_christmas_el_1.jpg -> item_90047.jpg
-item_90047__a_single_sneaky_christmas_el_2.jpg -> alternativa non usata, archiviata in art-raw/items
+c15_bg__mythological_wuxia_china__heaven_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_boss_carta__xiwangmu__villain_of_thi_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_boss_sprite__xiwangmu__boss__stunnin_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob0__heavenly_soldier_with_halberd__2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob0_carta__heavenly_soldier_with_ha_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob1__bull_demon__super_deformed_chi_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob1_carta__bull_demon__fantasy_crea_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob2__nine_tailed_fox_spirit__super__2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob2_carta__nine_tailed_fox_spirit___2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob3__peach_orchard_guardian__super__2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_mob3_carta__peach_orchard_guardian___2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_recluta_carta__sun_wukong__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_recluta_chibi__sun_wukong__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_recluta_suprema__sun_wukong__rogue_h_2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_recluta_v1_carta__sun_wukong__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c15
+c15_recluta_v1_chibi__sun_wukong__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c15
+item_20593__a_single_axial_age_india_rog_1.jpg -> item_20593.jpg
+item_20593__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20594__a_single_axial_age_india_rog_1.jpg -> item_20594.jpg
+item_20594__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20595__a_single_axial_age_india_rog_1.jpg -> item_20595.jpg
+item_20595__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20596__a_single_axial_age_india_rog_1.jpg -> item_20596.jpg
+item_20596__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20597__a_single_axial_age_india_rog_1.jpg -> item_20597.jpg
+item_20597__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20600__a_single_mythological_wuxia__1.jpg -> item_20600.jpg
+item_20600__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20601__a_single_mythological_wuxia__1.jpg -> item_20601.jpg
+item_20601__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20602__a_single_mythological_wuxia__1.jpg -> item_20602.jpg
+item_20602__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20603__a_single_mythological_wuxia__1.jpg -> item_20603.jpg
+item_20603__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20604__a_single_mythological_wuxia__1.jpg -> item_20604.jpg
+item_20604__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20605__a_single_mythological_wuxia__1.jpg -> item_20605.jpg
+item_20605__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20606__a_single_mythological_wuxia__1.jpg -> item_20606.jpg
+item_20606__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20607__a_single_mythological_wuxia__1.jpg -> item_20607.jpg
+item_20607__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20610__a_single_mythological_wuxia__1.jpg -> item_20610.jpg
+item_20610__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20611__a_single_mythological_wuxia__1.jpg -> item_20611.jpg
+item_20611__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20612__a_single_mythological_wuxia__1.jpg -> item_20612.jpg
+item_20612__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20613__a_single_mythological_wuxia__1.jpg -> item_20613.jpg
+item_20613__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20614__a_single_mythological_wuxia__1.jpg -> item_20614.jpg
+item_20614__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20615__a_single_mythological_wuxia__1.jpg -> item_20615.jpg
+item_20615__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20616__a_single_mythological_wuxia__1.jpg -> item_20616.jpg
+item_20616__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20617__a_single_mythological_wuxia__1.jpg -> item_20617.jpg
+item_20617__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20620__a_single_mythological_wuxia__1.jpg -> item_20620.jpg
+item_20620__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20621__a_single_mythological_wuxia__1.jpg -> item_20621.jpg
+item_20621__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20622__a_single_mythological_wuxia__1.jpg -> item_20622.jpg
+item_20622__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20623__a_single_mythological_wuxia__1.jpg -> item_20623.jpg
+item_20623__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20624__a_single_mythological_wuxia__1.jpg -> item_20624.jpg
+item_20624__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20625__a_single_mythological_wuxia__1.jpg -> item_20625.jpg
+item_20625__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20626__a_single_mythological_wuxia__1.jpg -> item_20626.jpg
+item_20626__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20627__a_single_mythological_wuxia__1.jpg -> item_20627.jpg
+item_20627__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20630__a_single_mythological_wuxia__1.jpg -> item_20630.jpg
+item_20630__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+c15_bg__mythological_wuxia_china__heaven_1.jpg -> capitolo 15 (bg)
+c15_boss_carta__xiwangmu__villain_of_thi_1.jpg -> capitolo 15 (boss_carta)
+c15_boss_sprite__xiwangmu__boss__stunnin_1.jpg -> capitolo 15 (boss_sprite)
+c15_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 15 (map)
+c15_mob0__heavenly_soldier_with_halberd__1.jpg -> capitolo 15 (mob0)
+c15_mob0_carta__heavenly_soldier_with_ha_1.jpg -> capitolo 15 (mob0_carta)
+c15_mob1__bull_demon__super_deformed_chi_1.jpg -> capitolo 15 (mob1)
+c15_mob1_carta__bull_demon__fantasy_crea_1.jpg -> capitolo 15 (mob1_carta)
+c15_mob2__nine_tailed_fox_spirit__super__1.jpg -> capitolo 15 (mob2)
+c15_mob2_carta__nine_tailed_fox_spirit___1.jpg -> capitolo 15 (mob2_carta)
+c15_mob3__peach_orchard_guardian__super__1.jpg -> capitolo 15 (mob3)
+c15_mob3_carta__peach_orchard_guardian___1.jpg -> capitolo 15 (mob3_carta)
+c15_recluta_carta__sun_wukong__rogue_her_1.jpg -> capitolo 15 (recluta_carta)
+c15_recluta_chibi__sun_wukong__rogue_her_1.jpg -> capitolo 15 (recluta_chibi)
+c15_recluta_suprema__sun_wukong__rogue_h_1.jpg -> capitolo 15 (recluta_suprema)
+c15_recluta_v1_carta__sun_wukong__rogue__1.jpg -> capitolo 15 (recluta_v1_carta)
+c15_recluta_v1_chibi__sun_wukong__rogue__1.jpg -> capitolo 15 (recluta_v1_chibi)
+ATTENZIONE c15_2: sfondo non bianco, scontornato in automatico (controlla il risultato)
