@@ -1,82 +1,83 @@
 Ultimo import automatico
 
-c16_bg__athens_of_pericles__acropolis_un_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_boss_carta__aspasia__villain_of_this_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_boss_sprite__aspasia__boss__beautifu_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob0__athenian_hoplite__super_deform_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob0_carta__athenian_hoplite__fantas_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob1__angry_sophist_with_scroll__sup_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob1_carta__angry_sophist_with_scrol_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob2__bronze_owl_automaton__super_de_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob2_carta__bronze_owl_automaton__fa_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob3__trireme_rower__super_deformed__2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_mob3_carta__trireme_rower__fantasy_c_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_recluta_carta__pericle__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_recluta_chibi__pericle__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_recluta_suprema__pericle__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_recluta_v1_carta__pericle__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-c16_recluta_v1_chibi__pericle__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c16
-item_20631__a_single_mythological_wuxia__1.jpg -> item_20631.jpg
-item_20631__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20632__a_single_mythological_wuxia__1.jpg -> item_20632.jpg
-item_20632__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20633__a_single_mythological_wuxia__1.jpg -> item_20633.jpg
-item_20633__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20634__a_single_mythological_wuxia__1.jpg -> item_20634.jpg
-item_20634__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20635__a_single_mythological_wuxia__1.jpg -> item_20635.jpg
-item_20635__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20636__a_single_mythological_wuxia__1.jpg -> item_20636.jpg
-item_20636__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20637__a_single_mythological_wuxia__1.jpg -> item_20637.jpg
-item_20637__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20640__a_single_athens_of_pericles__1.jpg -> item_20640.jpg
-item_20640__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20641__a_single_athens_of_pericles__1.jpg -> item_20641.jpg
-item_20641__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20642__a_single_athens_of_pericles__1.jpg -> item_20642.jpg
-item_20642__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20643__a_single_athens_of_pericles__1.jpg -> item_20643.jpg
-item_20643__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20644__a_single_athens_of_pericles__1.jpg -> item_20644.jpg
-item_20644__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20645__a_single_athens_of_pericles__1.jpg -> item_20645.jpg
-item_20645__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20646__a_single_athens_of_pericles__1.jpg -> item_20646.jpg
-item_20646__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20647__a_single_athens_of_pericles__1.jpg -> item_20647.jpg
-item_20647__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20650__a_single_athens_of_pericles__1.jpg -> item_20650.jpg
-item_20650__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20651__a_single_athens_of_pericles__1.jpg -> item_20651.jpg
-item_20651__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20652__a_single_athens_of_pericles__1.jpg -> item_20652.jpg
-item_20652__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20653__a_single_athens_of_pericles__1.jpg -> item_20653.jpg
-item_20653__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20654__a_single_athens_of_pericles__1.jpg -> item_20654.jpg
-item_20654__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20655__a_single_athens_of_pericles__1.jpg -> item_20655.jpg
-item_20655__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20656__a_single_athens_of_pericles__1.jpg -> item_20656.jpg
-item_20656__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20657__a_single_athens_of_pericles__1.jpg -> item_20657.jpg
-item_20657__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
-c16_bg__athens_of_pericles__acropolis_un_1.jpg -> capitolo 16 (bg)
-c16_boss_carta__aspasia__villain_of_this_1.jpg -> capitolo 16 (boss_carta)
-c16_boss_sprite__aspasia__boss__beautifu_1.jpg -> capitolo 16 (boss_sprite)
-c16_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 16 (map)
-c16_mob0__athenian_hoplite__super_deform_1.jpg -> capitolo 16 (mob0)
-c16_mob0_carta__athenian_hoplite__fantas_1.jpg -> capitolo 16 (mob0_carta)
-c16_mob1__angry_sophist_with_scroll__sup_1.jpg -> capitolo 16 (mob1)
-c16_mob1_carta__angry_sophist_with_scrol_1.jpg -> capitolo 16 (mob1_carta)
-c16_mob2__bronze_owl_automaton__super_de_1.jpg -> capitolo 16 (mob2)
-c16_mob2_carta__bronze_owl_automaton__fa_1.jpg -> capitolo 16 (mob2_carta)
-c16_mob3__trireme_rower__super_deformed__1.jpg -> capitolo 16 (mob3)
-c16_mob3_carta__trireme_rower__fantasy_c_1.jpg -> capitolo 16 (mob3_carta)
-c16_recluta_carta__pericle__warrior_hero_1.jpg -> capitolo 16 (recluta_carta)
-c16_recluta_chibi__pericle__warrior_hero_1.jpg -> capitolo 16 (recluta_chibi)
-c16_recluta_suprema__pericle__warrior_he_1.jpg -> capitolo 16 (recluta_suprema)
-c16_recluta_v1_carta__pericle__warrior_h_1.jpg -> capitolo 16 (recluta_v1_carta)
-c16_recluta_v1_chibi__pericle__warrior_h_1.jpg -> capitolo 16 (recluta_v1_chibi)
+c17_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c17
+c17_recluta_carta__eracle__warrior_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c17
+c17_recluta_chibi__eracle__warrior_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c17
+c17_recluta_v1_carta__eracle__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c17
+c17_recluta_v1_chibi__eracle__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c17
+item_20660__a_single_athens_of_pericles__1.jpg -> item_20660.jpg
+item_20661__a_single_athens_of_pericles__1.jpg -> item_20661.jpg
+item_20662__a_single_athens_of_pericles__1.jpg -> item_20662.jpg
+item_20663__a_single_athens_of_pericles__1.jpg -> item_20663.jpg
+item_20664__a_single_athens_of_pericles__1.jpg -> item_20664.jpg
+item_20665__a_single_athens_of_pericles__1.jpg -> item_20665.jpg
+item_20666__a_single_athens_of_pericles__1.jpg -> item_20666.jpg
+item_20667__a_single_athens_of_pericles__1.jpg -> item_20667.jpg
+item_20670__a_single_athens_of_pericles__1.jpg -> item_20670.jpg
+item_20671__a_single_athens_of_pericles__1.jpg -> item_20671.jpg
+item_20672__a_single_athens_of_pericles__1.jpg -> item_20672.jpg
+item_20673__a_single_athens_of_pericles__1.jpg -> item_20673.jpg
+item_20674__a_single_athens_of_pericles__1.jpg -> item_20674.jpg
+item_20675__a_single_athens_of_pericles__1.jpg -> item_20675.jpg
+item_20676__a_single_athens_of_pericles__1.jpg -> item_20676.jpg
+item_20677__a_single_athens_of_pericles__1.jpg -> item_20677.jpg
+item_20680__a_single_olympus_and_greek_t_1.jpg -> item_20680.jpg
+item_20681__a_single_olympus_and_greek_t_1.jpg -> item_20681.jpg
+item_20682__a_single_olympus_and_greek_t_1.jpg -> item_20682.jpg
+item_20683__a_single_olympus_and_greek_t_1.jpg -> item_20683.jpg
+item_20684__a_single_olympus_and_greek_t_1.jpg -> item_20684.jpg
+item_20685__a_single_olympus_and_greek_t_1.jpg -> item_20685.jpg
+item_20686__a_single_olympus_and_greek_t_1.jpg -> item_20686.jpg
+item_20687__a_single_olympus_and_greek_t_1.jpg -> item_20687.jpg
+c17_bg__olympus_and_greek_tragedy__theat_1.jpg -> capitolo 17 (bg)
+c17_boss_carta__atena__villain_of_this_w_1.jpg -> capitolo 17 (boss_carta)
+c17_boss_sprite__atena__boss__stunning_a_1.jpg -> capitolo 17 (boss_sprite)
+c17_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 17 (map)
+c17_mob0__nemean_lion__super_deformed_ch_1.jpg -> capitolo 17 (mob0)
+c17_mob0_carta__nemean_lion__fantasy_cre_1.jpg -> capitolo 17 (mob0_carta)
+c17_mob1__small_multi_headed_hydra__supe_1.jpg -> capitolo 17 (mob1)
+c17_mob1_carta__small_multi_headed_hydra_1.jpg -> capitolo 17 (mob1_carta)
+c17_mob2__floating_tragic_mask_spirit__s_1.jpg -> capitolo 17 (mob2)
+c17_mob2_carta__floating_tragic_mask_spi_1.jpg -> capitolo 17 (mob2_carta)
+c17_mob3__bronze_stymphalian_bird__super_1.jpg -> capitolo 17 (mob3)
+c17_mob3_carta__bronze_stymphalian_bird__1.jpg -> capitolo 17 (mob3_carta)
+c17_recluta_carta__eracle__warrior_hero__1.jpg -> capitolo 17 (recluta_carta)
+c17_recluta_chibi__eracle__warrior_hero__1.jpg -> capitolo 17 (recluta_chibi)
+c17_recluta_suprema__eracle__warrior_her_1.jpg -> capitolo 17 (recluta_suprema)
+c17_recluta_v1_carta__eracle__warrior_he_1.jpg -> capitolo 17 (recluta_v1_carta)
+c17_recluta_v1_chibi__eracle__warrior_he_1.jpg -> capitolo 17 (recluta_v1_chibi)
+c17_bg__olympus_and_greek_tragedy__theat_2.jpg -> variante bg_c17_v.jpg
+c17_boss_carta__atena__villain_of_this_w_2.jpg -> variante ill_c17_b_v.jpg
+c17_boss_sprite__atena__boss__stunning_a_2.jpg -> variante spr_c17_b_v.webp
+c17_mob0__nemean_lion__super_deformed_ch_2.jpg -> variante spr_c17_0_v.webp
+c17_mob0_carta__nemean_lion__fantasy_cre_2.jpg -> variante ill_c17_0_v.jpg
+c17_mob1__small_multi_headed_hydra__supe_2.jpg -> variante spr_c17_1_v.webp
+c17_mob1_carta__small_multi_headed_hydra_2.jpg -> variante ill_c17_1_v.jpg
+c17_mob2__floating_tragic_mask_spirit__s_2.jpg -> variante spr_c17_2_v.webp
+c17_mob2_carta__floating_tragic_mask_spi_2.jpg -> variante ill_c17_2_v.jpg
+c17_mob3__bronze_stymphalian_bird__super_2.jpg -> variante spr_c17_3_v.webp
+c17_mob3_carta__bronze_stymphalian_bird__2.jpg -> variante ill_c17_3_v.jpg
+c17_recluta_suprema__eracle__warrior_her_2.jpg -> variante sup_eracle_v.jpg
+item_20660__a_single_athens_of_pericles__2.jpg -> variante item_20660_v.jpg
+item_20661__a_single_athens_of_pericles__2.jpg -> variante item_20661_v.jpg
+item_20662__a_single_athens_of_pericles__2.jpg -> variante item_20662_v.jpg
+item_20663__a_single_athens_of_pericles__2.jpg -> variante item_20663_v.jpg
+item_20664__a_single_athens_of_pericles__2.jpg -> variante item_20664_v.jpg
+item_20665__a_single_athens_of_pericles__2.jpg -> variante item_20665_v.jpg
+item_20666__a_single_athens_of_pericles__2.jpg -> variante item_20666_v.jpg
+item_20667__a_single_athens_of_pericles__2.jpg -> variante item_20667_v.jpg
+item_20670__a_single_athens_of_pericles__2.jpg -> variante item_20670_v.jpg
+item_20671__a_single_athens_of_pericles__2.jpg -> variante item_20671_v.jpg
+item_20672__a_single_athens_of_pericles__2.jpg -> variante item_20672_v.jpg
+item_20673__a_single_athens_of_pericles__2.jpg -> variante item_20673_v.jpg
+item_20674__a_single_athens_of_pericles__2.jpg -> variante item_20674_v.jpg
+item_20675__a_single_athens_of_pericles__2.jpg -> variante item_20675_v.jpg
+item_20676__a_single_athens_of_pericles__2.jpg -> variante item_20676_v.jpg
+item_20677__a_single_athens_of_pericles__2.jpg -> variante item_20677_v.jpg
+item_20680__a_single_olympus_and_greek_t_2.jpg -> variante item_20680_v.jpg
+item_20681__a_single_olympus_and_greek_t_2.jpg -> variante item_20681_v.jpg
+item_20682__a_single_olympus_and_greek_t_2.jpg -> variante item_20682_v.jpg
+item_20683__a_single_olympus_and_greek_t_2.jpg -> variante item_20683_v.jpg
+item_20684__a_single_olympus_and_greek_t_2.jpg -> variante item_20684_v.jpg
+item_20685__a_single_olympus_and_greek_t_2.jpg -> variante item_20685_v.jpg
+item_20686__a_single_olympus_and_greek_t_2.jpg -> variante item_20686_v.jpg
