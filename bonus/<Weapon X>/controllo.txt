@@ -75,5 +75,4 @@ ULTIMO CARICAMENTO
  - item_20756__a_single_wolverine_world_rog_2.jpg: nome non riconosciuto, lasciato lì
  - item_20757__a_single_wolverine_world_rog_1.jpg: nome non riconosciuto, lasciato lì
  - item_20757__a_single_wolverine_world_rog_2.jpg: nome non riconosciuto, lasciato lì
- - recluta_suprema__logan_wolverine__warrio_1.jpg: nome non riconosciuto, lasciato lì
  - recluta_v1_carta__logan_wolverine__warri_1.jpg: nome non riconosciuto, lasciato lì
