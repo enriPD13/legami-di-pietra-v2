@@ -6,7 +6,7 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 1. Come generare
 
 1. Copia il prompt (blocco grigio) in un generatore di immagini. Ogni prompt **comincia già con il nome del file** (es. `c14_mob0, ...` o `item_20560, ...`): con l'estensione «Perchance Automation» il file scaricato prende quel nome da solo.
-2. Formato: **verticale 2:3** per carte, chibi/sprite e oggetti; **orizzontale 16:9** per lo sfondo (`_bg`, altrimenti viene tagliato e sgranato); la mappa può restare verticale. Se il generatore lo permette, usa la risoluzione più alta.
+2. Formato: **verticale 2:3** va bene per tutto. Lo sfondo (`_bg`) viene tagliato a quadrato partendo dal basso, quindi la parte interessante deve stare nei due terzi inferiori. Se il generatore lo permette, usa la risoluzione più alta.
 3. Ordine consigliato per ogni personaggio: **prima la carta, poi il chibi**, così il chibi copia lo stesso costume.
 4. Se un nemico nello sprite guarda a destra, aggiungi `_f` al nome (es. `c14_mob2_f.png`): l'importatore lo specchia. In battaglia i **nemici guardano a sinistra**, gli **eroi a destra**.
 5. Regole fisse: eroine adulte e glamour ma **petto e inguine sempre coperti**, chibi mai sessualizzati, Kaori sempre vestita, nessun personaggio protetto da copyright, colori delle classi **Guerriero rosso, Ladro giallo, Mago blu, Arciere verde**.
@@ -15,8 +15,8 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 
 | Nome del file | Cosa è | Dove finisce nel gioco |
 |---|---|---|
-| `cNN_bg` | sfondo della battaglia (16:9) | `docs/img/bg_cNN.jpg` |
-| `cNN_map` | mappa del capitolo (16:9) | `docs/img/map_cNN.jpg` |
+| `cNN_bg` | sfondo della battaglia (tagliato a quadrato dal basso) | `docs/img/bg_cNN.jpg` |
+| `cNN_map` | mappa del capitolo | `docs/img/map_cNN.jpg` |
 | `cNN_mob0` … `cNN_mob3` | sprite dei 4 nemici, fondo bianco | `spr_cNN_0..3.webp` |
 | `cNN_mob0_carta` … `cNN_mob3_carta` | carte dei nemici (2:3) | `ill_cNN_0..3.jpg` |
 | `cNN_boss_sprite`, `cNN_boss_carta` | sprite e carta del boss | `spr_cNN_b.webp`, `ill_cNN_b.jpg` |

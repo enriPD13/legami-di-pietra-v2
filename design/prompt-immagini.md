@@ -6,7 +6,7 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 1. Come generare
 
 1. Copia il prompt (blocco grigio) in un generatore di immagini. Ogni prompt **comincia già con il nome del file** (es. `c14_mob0, ...` o `item_20560, ...`): con l'estensione «Perchance Automation» il file scaricato prende quel nome da solo.
-2. Formato: **verticale 2:3** per carte, chibi/sprite e oggetti; **orizzontale 16:9** per lo sfondo (`_bg`, altrimenti viene tagliato e sgranato); la mappa può restare verticale. Se il generatore lo permette, usa la risoluzione più alta.
+2. Formato: **verticale 2:3** va bene per tutto. Lo sfondo (`_bg`) viene tagliato a quadrato partendo dal basso, quindi la parte interessante deve stare nei due terzi inferiori. Se il generatore lo permette, usa la risoluzione più alta.
 3. Ordine consigliato per ogni personaggio: **prima la carta, poi il chibi**, così il chibi copia lo stesso costume.
 4. Se un nemico nello sprite guarda a destra, aggiungi `_f` al nome (es. `c14_mob2_f.png`): l'importatore lo specchia. In battaglia i **nemici guardano a sinistra**, gli **eroi a destra**.
 5. Regole fisse: eroine adulte e glamour ma **petto e inguine sempre coperti**, chibi mai sessualizzati, Kaori sempre vestita, nessun personaggio protetto da copyright, colori delle classi **Guerriero rosso, Ladro giallo, Mago blu, Arciere verde**.
@@ -15,8 +15,8 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 
 | Nome del file | Cosa è | Dove finisce nel gioco |
 |---|---|---|
-| `cNN_bg` | sfondo della battaglia (16:9) | `docs/img/bg_cNN.jpg` |
-| `cNN_map` | mappa del capitolo (16:9) | `docs/img/map_cNN.jpg` |
+| `cNN_bg` | sfondo della battaglia (tagliato a quadrato dal basso) | `docs/img/bg_cNN.jpg` |
+| `cNN_map` | mappa del capitolo | `docs/img/map_cNN.jpg` |
 | `cNN_mob0` … `cNN_mob3` | sprite dei 4 nemici, fondo bianco | `spr_cNN_0..3.webp` |
 | `cNN_mob0_carta` … `cNN_mob3_carta` | carte dei nemici (2:3) | `ill_cNN_0..3.jpg` |
 | `cNN_boss_sprite`, `cNN_boss_carta` | sprite e carta del boss | `spr_cNN_b.webp`, `ill_cNN_b.jpg` |
@@ -153,36 +153,8 @@ Già completo nel gioco.
   c14_recluta_v1_chibi, Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, square jaw, large round eyes, strong roman nose, messy bob, painted dots under the eyes, cute and confident, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
   ```
 
-### Oggetti (32 da fare, uno per immagine)
+### Oggetti (25 da fare, uno per immagine)
 
-- **item_20560** · Spada khanda del Kshatriya
-  ```
-  item_20560, a single Axial Age India warrior warrior's sword or spear, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20561** · Elmo del Kshatriya
-  ```
-  item_20561, a single Axial Age India warrior warrior's helmet, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20562** · Corazza del Kshatriya
-  ```
-  item_20562, a single Axial Age India warrior warrior's breastplate, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20563** · Manopole del Kshatriya
-  ```
-  item_20563, a single Axial Age India warrior warrior's gauntlets, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20564** · Scudo del Kshatriya
-  ```
-  item_20564, a single Axial Age India warrior warrior's shield, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20565** · Medaglione del Kshatriya
-  ```
-  item_20565, a single Axial Age India warrior warrior's medallion, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20566** · Sigillo del Kshatriya
-  ```
-  item_20566, a single Axial Age India warrior warrior's signet ring, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
 - **item_20567** · Schinieri del Kshatriya
   ```
   item_20567, a single Axial Age India warrior warrior's greaves, dyed red, epic, ornate with glowing details, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, displayed alone on a stone pedestal, background evoking Axial Age India, forest hermitages, Mauryan war elephants, Ganges, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
