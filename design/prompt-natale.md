@@ -11,6 +11,8 @@ Stesse regole dei capitoli (vedi `prompt-immagini.md`): ogni prompt comincia con
 - `xm_babbo_vero`, `xm_krampus`, `xm_pinolo`: ritratti per i dialoghi.
 - `item_90010` … `item_90047`: gli oggetti del set natalizio.
 
+**Sprite e chibi:** devono avere il fondo bianco pulito, senza paesaggio, perché il gioco li scontorna togliendo il bianco. Se il generatore aggiunge comunque uno sfondo, rigenera.
+
 Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fisse: eroine adulte, petto e inguine sempre coperti, chibi mai sessualizzati, colori delle classi (Guerriero rosso, Mago blu, Arciere verde, Ladro giallo).
 
 
@@ -29,7 +31,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
 
 - **xm_mob0** · sprite di battaglia · **Pupazzo di neve furioso**
   ```
-  xm_mob0, angry snowman monster with ice-shard fists, coal eyes glowing red, carrot nose, wool scarf, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights
+  xm_mob0, angry snowman monster with ice-shard fists, coal eyes glowing red, carrot nose, wool scarf, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_mob0_carta** · carta del Bestiario · Pupazzo di neve furioso
   ```
@@ -37,7 +39,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_mob1** · sprite di battaglia · **Soldatino schiaccianoci**
   ```
-  xm_mob1, wooden nutcracker toy soldier, red and gold uniform, tall black hat, big square jaw, wooden sabre, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights
+  xm_mob1, wooden nutcracker toy soldier, red and gold uniform, tall black hat, big square jaw, wooden sabre, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_mob1_carta** · carta del Bestiario · Soldatino schiaccianoci
   ```
@@ -45,7 +47,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_mob2** · sprite di battaglia · **Omino di pan di zenzero**
   ```
-  xm_mob2, gingerbread man monster with icing details, sharp frosting teeth, candy buttons, mischievous grin, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights
+  xm_mob2, gingerbread man monster with icing details, sharp frosting teeth, candy buttons, mischievous grin, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_mob2_carta** · carta del Bestiario · Omino di pan di zenzero
   ```
@@ -53,7 +55,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_mob3** · sprite di battaglia · **Renna stregata**
   ```
-  xm_mob3, bewitched reindeer with glowing red eyes, a black cursed bell on its collar, frosty antlers, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, theme: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights
+  xm_mob3, bewitched reindeer with glowing red eyes, a black cursed bell on its collar, frosty antlers, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_mob3_carta** · carta del Bestiario · Renna stregata
   ```
@@ -64,7 +66,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
 
 - **xm_reboss_sprite** · sprite del boss intermedio · **Re dei Topi** (livello 6)
   ```
-  xm_reboss_sprite, the Mouse King, a giant rat king with seven small crowned heads, royal red cape, tiny sword, sitting on a sack of coal, comic but menacing, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text
+  xm_reboss_sprite, the Mouse King, a giant rat king with seven small crowned heads, royal red cape, tiny sword, sitting on a sack of coal, comic but menacing, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_reboss_carta** · carta del Re dei Topi
   ```
@@ -72,7 +74,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_boss_sprite** · sprite del boss finale · **Babbo Natale** (l'impostore)
   ```
-  xm_boss_sprite, a sinister fake Santa Claus, adult man, heavyset fat build with a round belly, red coat with black fur trim, obviously glued-on white beard slightly crooked, small curved horns hidden under the hat, glowing red eyes, holding a sack of black coal, charismatic and captivating, full of personality, dynamic action pose, fierce menacing presence, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text
+  xm_boss_sprite, a sinister fake Santa Claus, adult man, heavyset fat build with a round belly, red coat with black fur trim, obviously glued-on white beard slightly crooked, small curved horns hidden under the hat, glowing red eyes, holding a sack of black coal, charismatic and captivating, full of personality, dynamic action pose, fierce menacing presence, super deformed chibi game enemy sprite, very big head, small body, full body, menacing pose, facing left, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_boss_carta** · carta del boss (da qui anche il ritratto nei dialoghi)
   ```
@@ -87,7 +89,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  xm_recluta_chibi, Befana, mage hero, outfit dominated by blue, beautiful adult woman in her thirties, Italian, olive skin, long dark wavy hair with soot smudges, dark brown eyes, mischievous smile, patched blue headscarf, flying broom, stockings full of sweets and coal candy, cute and confident, setting: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  xm_recluta_chibi, Befana, mage hero, outfit dominated by blue, beautiful adult woman in her thirties, Italian, olive skin, long dark wavy hair with soot smudges, dark brown eyes, mischievous smile, patched blue headscarf, flying broom, stockings full of sweets and coal candy, cute and confident, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 
 ## Costumi natalizi delle eroine
@@ -98,7 +100,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_costume_brace_chibi** · chibi · Brace (Guerriero rosso) (stesso costume della carta)
   ```
-  xm_costume_brace_chibi, Brace, warrior heroine, beautiful adult woman, fair skin, long flowing fiery red-orange hair like flames, golden eyes, greatsword, Christmas costume: red velvet with white fur trim, gold bells, outfit dominated by red, cute and confident, setting: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  xm_costume_brace_chibi, Brace, warrior heroine, beautiful adult woman, fair skin, long flowing fiery red-orange hair like flames, golden eyes, greatsword, Christmas costume: red velvet with white fur trim, gold bells, outfit dominated by red, cute and confident, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_costume_nerea_carta** · carta · Nerea (Mago blu)
   ```
@@ -106,7 +108,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_costume_nerea_chibi** · chibi · Nerea (Mago blu) (stesso costume della carta)
   ```
-  xm_costume_nerea_chibi, Nerea, mage heroine, beautiful adult woman, fair skin, very long flowing bright blue hair, blue eyes, staff with a water orb, Christmas costume: icy blue and silver with snowflake patterns and white fur trim, outfit dominated by blue, cute and confident, setting: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  xm_costume_nerea_chibi, Nerea, mage heroine, beautiful adult woman, fair skin, very long flowing bright blue hair, blue eyes, staff with a water orb, Christmas costume: icy blue and silver with snowflake patterns and white fur trim, outfit dominated by blue, cute and confident, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_costume_silvana_carta** · carta · Silvana (Arciere verde)
   ```
@@ -114,7 +116,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_costume_silvana_chibi** · chibi · Silvana (Arciere verde) (stesso costume della carta)
   ```
-  xm_costume_silvana_chibi, Silvana, archer heroine, beautiful adult elf woman with pointed ears, long wavy chestnut brown hair with a holly crown, green eyes, wooden bow, Christmas costume: evergreen velvet with mistletoe, red berries and white fur trim, outfit dominated by green, cute and confident, setting: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  xm_costume_silvana_chibi, Silvana, archer heroine, beautiful adult elf woman with pointed ears, long wavy chestnut brown hair with a holly crown, green eyes, wooden bow, Christmas costume: evergreen velvet with mistletoe, red berries and white fur trim, outfit dominated by green, cute and confident, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 - **xm_costume_aurea_carta** · carta · Aurea (Ladro giallo)
   ```
@@ -122,7 +124,7 @@ Ordine consigliato: prima le carte, poi i chibi con lo stesso costume. Regole fi
   ```
 - **xm_costume_aurea_chibi** · chibi · Aurea (Ladro giallo) (stesso costume della carta)
   ```
-  xm_costume_aurea_chibi, Aurea, rogue heroine, beautiful adult woman, fair skin, wavy platinum blonde hair, amber eyes, twin daggers, Christmas costume: golden yellow hooded cape with star ornaments, white fur trim and black leather, outfit dominated by yellow, cute and confident, setting: North Pole Christmas village at night, snowy pine forest, gingerbread houses, candy canes, toy workshop, aurora borealis, warm golden lights, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  xm_costume_aurea_chibi, Aurea, rogue heroine, beautiful adult woman, fair skin, wavy platinum blonde hair, amber eyes, twin daggers, Christmas costume: golden yellow hooded cape with star ornaments, white fur trim and black leather, outfit dominated by yellow, cute and confident, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text, isolated single character on a pure plain white background, no scenery, no ground, no props around
   ```
 
 ## Ritratti per i dialoghi

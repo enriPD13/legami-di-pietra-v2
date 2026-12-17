@@ -48,6 +48,8 @@ def main():
     files = sorted([os.path.join(INBOX, f) for f in os.listdir(INBOX) if f.lower().endswith(EXT)] +
                    [os.path.join(ROOT, 'art-raw', f) for f in os.listdir(os.path.join(ROOT, 'art-raw')) if f.lower().endswith(EXT) and re.match(r'(c\d{2,3}_|item_|xm_)', f.lower())],
                    key=lambda p: os.path.basename(p).lower())
+    AVV = os.path.join(ROOT, 'art-raw', 'sprites', '_avvisi.txt')
+    if os.path.exists(AVV): os.remove(AVV)
     report, gruppi = [], {}
     for path in files:
         f = os.path.basename(path); low = f.lower()
@@ -86,6 +88,7 @@ def main():
         IMP.importa(tmp, pre, ','.join(scelte), rec)
         for key, (path, flip) in F.items():
             report.append(f'{os.path.basename(path)} -> {"evento di Natale" if pre == "xm" else "capitolo " + c} ({key})'); archivia(path, pre)
+    if os.path.exists(AVV): report += ['ATTENZIONE ' + l.strip() for l in open(AVV)]; os.remove(AVV)
     with open(os.path.join(ROOT, 'art-raw', 'ultimo_import.txt'), 'w', encoding='utf-8') as o:
         o.write('Ultimo import automatico\n\n' + ('\n'.join(report) if report else 'Nessun file da importare.') + '\n')
     print('\n'.join(report) or 'niente da importare')

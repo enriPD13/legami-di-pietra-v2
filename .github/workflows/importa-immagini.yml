@@ -16,7 +16,7 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install pillow numpy scipy
+      - run: pip install pillow numpy scipy "rembg[cpu]"
       - name: Converte le immagini
         run: python tools/grafica/auto_importa.py
       - name: Ricostruisce il gioco e salva
