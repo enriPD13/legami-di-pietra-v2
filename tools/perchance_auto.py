@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Perchance AutoGen in automatico: incolla nel pannello dell'estensione i prompt a blocchi di 10, avvia il batch,
+aspetta che finisca e passa al blocco successivo. Ricorda da dove ripartire.
+
+PRIMA VOLTA (una sola volta, o se sposti/ridimensioni la finestra di Chrome):
+    pip install pyautogui pyperclip pillow
+    python tools/perchance_auto.py --calibra
+  Ti chiede di portare il mouse, a turno, su tre punti del pannello AutoGen (hai 6 secondi per ognuno):
+    1) il riquadro dove si incollano i prompt
+    2) il pulsante «Initialize Batch»
+    3) la scritta «System Standing By.» (serve a capire quando il batch è finito)
+
+USO:
+    python tools/perchance_auto.py                       riparte da dove era arrivato
+    python tools/perchance_auto.py --dopo item_20686     riparte dal prompt dopo item_20686
+    python tools/perchance_auto.py --blocchi 5           fa 5 blocchi e si ferma
+
+  Mentre lavora il mouse è suo: lascia Chrome aperto e visibile (con il pannello AutoGen e la scheda di Perchance)
+  e non bloccare il PC. PER FERMARLO: sposta il mouse nell'angolo in alto a sinistra dello schermo, oppure Ctrl+C qui.
+
+I prompt vengono da design/prompt-perchance.txt (se hai il progetto sul PC) o, altrimenti, da GitHub."""
+import os, sys, json, time, argparse, urllib.request
+
+try:
+    import pyautogui, pyperclip
+    from PIL import ImageChops, ImageStat
+except ImportError:
+    sys.exit('Mancano dei pezzi. Installa con:  pip install pyautogui pyperclip pillow')
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+CONF = os.path.join(QUI, 'perchance_auto.json')
+LISTA = os.path.join(os.path.dirname(QUI), 'design', 'prompt-perchance.txt')
+URL = 'https://raw.githubusercontent.com/enriPD13/legami-di-pietra-v2/main/design/prompt-perchance.txt'
+N = 10                 # prompt per blocco (massimo di AutoGen)
+INIZIO_MAX = 90        # secondi entro cui il batch deve partire
+BATCH_MAX = 30 * 60    # secondi massimi per un blocco
+STABILE = 12           # secondi di «Standing By» fermo per considerare finito il blocco
+pyautogui.FAILSAFE = True
+pyautogui.PAUSE = 0.15
+
+def leggi_conf():
+    try: return json.load(open(CONF, encoding='utf-8'))
+    except Exception: return {}
+
+def salva_conf(c): json.dump(c, open(CONF, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+def prompt():
+    if os.path.exists(LISTA): t = open(LISTA, encoding='utf-8').read(); print('Prompt da', LISTA)
+    else: t = urllib.request.urlopen(URL, timeout=60).read().decode('utf-8'); print('Prompt scaricati da GitHub')
+    return [p.strip() for p in t.split('\n\n') if p.strip()]
+
+nome = lambda p: p.split(',')[0].strip().lower()
+
+def zona(c):
+    x, y = c['stato']; return (max(0, x - 120), max(0, y - 18), 240, 36)
+
+def foto(c): return pyautogui.screenshot(region=zona(c)).convert('L')
+
+def diversa(a, b): return ImageStat.Stat(ImageChops.difference(a, b)).mean[0] > 6
+
+def punto(testo, sec=6):
+    print(f'\n→ Porta il mouse su: {testo}')
+    for s in range(sec, 0, -1): print(f'   {s}…', end='\r'); time.sleep(1)
+    p = pyautogui.position(); print(f'   preso: {p.x}, {p.y}        '); return [p.x, p.y]
+
+def calibra():
+    print('CALIBRAZIONE. Apri Chrome con la scheda di Perchance e il pannello AutoGen (Dashboard) visibile, a schermo intero.')
+    print('Il batch NON deve essere in corso (deve esserci «System Standing By.»).')
+    input('Premi Invio quando sei pronto…')
+    c = leggi_conf()
+    altra = input('Il riquadro dove si incollano i prompt è in un\'altra scheda del pannello (es. Settings) rispetto a «Initialize Batch»? (s/n) ').strip().lower().startswith('s')
+    if altra: c['tab_in'] = punto('la scheda del pannello dove si incollano i prompt (es. «Settings»)')
+    else: c.pop('tab_in', None); c.pop('tab_dash', None)
+    c['box'] = punto('il riquadro dove si incollano i prompt' + (' (apri prima quella scheda)' if altra else ''))
+    if altra: c['tab_dash'] = punto('la scheda «Dashboard» del pannello')
+    c['start'] = punto('il pulsante «Initialize Batch»')
+    c['stato'] = punto('la scritta «System Standing By.»')
+    time.sleep(.5); foto(c).save(os.path.join(QUI, 'perchance_auto_fermo.png'))
+    salva_conf(c); print('\nFatto. Ora lancia:  python tools/perchance_auto.py --dopo <ultimo prompt usato>')
+
+def incolla(c):
+    if c.get('tab_in'): pyautogui.click(*c['tab_in']); time.sleep(1)
+    pyautogui.click(*c['box']); pyautogui.hotkey('ctrl', 'a'); pyautogui.press('delete'); pyautogui.hotkey('ctrl', 'v'); time.sleep(1)
+    if c.get('tab_dash'): pyautogui.click(*c['tab_dash']); time.sleep(1)
+    pyautogui.click(*c['start'])
+
+def aspetta_fine(c, fermo):
+    t0 = time.time()
+    while time.time() - t0 < INIZIO_MAX:            # 1) il batch parte: la scritta di stato cambia
+        if diversa(foto(c), fermo): break
+        time.sleep(2)
+    else: return 'non partito'
+    t1, uguale_da = time.time(), None
+    while time.time() - t1 < BATCH_MAX:             # 2) il batch finisce: torna «Standing By» e ci resta
+        if diversa(foto(c), fermo): uguale_da = None
+        else:
+            uguale_da = uguale_da or time.time()
+            if time.time() - uguale_da >= STABILE: return 'finito'
+        time.sleep(3)
+    return 'troppo lungo'
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument('--calibra', action='store_true'); ap.add_argument('--dopo'); ap.add_argument('--blocchi', type=int, default=0)
+    a = ap.parse_args()
+    if a.calibra: return calibra()
+    c = leggi_conf()
+    if not all(k in c for k in ('box', 'start', 'stato')): sys.exit('Prima fai la calibrazione:  python tools/perchance_auto.py --calibra')
+    from PIL import Image
+    fermo = Image.open(os.path.join(QUI, 'perchance_auto_fermo.png')).convert('L')
+    P = prompt()
+    dopo = (a.dopo or c.get('ultimo') or '').lower().replace('item', 'item_').replace('item__', 'item_')
+    i = 0
+    if dopo:
+        k = next((j for j, p in enumerate(P) if nome(p) == dopo), None)
+        if k is None: print(f'{dopo} non è nella lista (è già prima del suo inizio): parto dal primo prompt della lista')
+        else: i = k + 1
+    fatti = 0
+    print(f'Parto da {nome(P[i]) if i < len(P) else "-"} · {len(P) - i} prompt da fare · per fermarmi: mouse nell\'angolo in alto a sinistra o Ctrl+C')
+    try:
+        while i < len(P) and (not a.blocchi or fatti < a.blocchi):
+            b = P[i:i + N]
+            print(f'\n[{time.strftime("%H:%M")}] Blocco {i // N + 1}: {nome(b[0])} → {nome(b[-1])}')
+            pyperclip.copy('\n\n'.join(b))
+            for tentativo in (1, 2):
+                incolla(c); esito = aspetta_fine(c, fermo)
+                if esito != 'non partito': break
+                print('   il batch non è partito, riprovo')
+            if esito == 'non partito': sys.exit('   non parte: controlla Chrome (in Perchance c\'è il pulsante generate?) e rifai la calibrazione se hai spostato la finestra')
+            print('   ' + ('fatto' if esito == 'finito' else 'più lungo del previsto, passo al blocco dopo'))
+            i += len(b); fatti += 1; c['ultimo'] = nome(b[-1]); salva_conf(c)
+            time.sleep(3)
+    except (KeyboardInterrupt, pyautogui.FailSafeException):
+        print('\nFermato.')
+    print(f'Ultimo prompt completato: {c.get("ultimo", "-")} (si riparte da lì)')
+
+if __name__ == '__main__':
+    main()

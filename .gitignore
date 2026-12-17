@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+tools/perchance_auto.json
+tools/perchance_auto_fermo.png
