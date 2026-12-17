@@ -59,13 +59,13 @@ TPL_FERMO = os.path.join(QUI, 'perchance_auto_fermo.png')
 TPL_CODA = os.path.join(QUI, 'perchance_auto_coda.png')
 
 def foto_attorno(p, w, h):
-    return pyautogui.screenshot(region=(max(0, p[0] - w // 2), max(0, p[1] - h // 2), w, h))
+    return pyautogui.screenshot(region=(int(max(0, p[0] - w // 2)), int(max(0, p[1] - h // 2)), int(w), int(h)))
 
 def trova(tpl):
     """centro dell'immagine tpl sullo schermo, o None"""
     try: r = pyautogui.locateCenterOnScreen(tpl, confidence=.8, grayscale=True)
     except Exception: r = None
-    return (r.x, r.y) if r else None
+    return (int(r.x), int(r.y)) if r else None
 
 def scorri(c, quanto):
     pyautogui.moveTo(*c['box']); pyautogui.scroll(quanto); time.sleep(.6)
@@ -84,11 +84,11 @@ def trova_coda(c):
     """riporta il pannello in cima finché non vede la scritta «Prompt Queue»; restituisce il punto del riquadro dei prompt"""
     for _ in range(8):
         p = trova(TPL_CODA)
-        if p: return (p[0] + c['dbox'][0], p[1] + c['dbox'][1])
+        if p: return (int(p[0] + c['dbox'][0]), int(p[1] + c['dbox'][1]))
         pyautogui.moveTo(*c.get('pannello', c['box'])); pyautogui.scroll(1500); time.sleep(.6)
     return None
 
-def lista(box): return pyautogui.screenshot(region=(max(0, box[0] - 150), box[1] + 90, 300, 160)).convert('L')
+def lista(box): return pyautogui.screenshot(region=(int(max(0, box[0] - 150)), int(box[1] + 90), 300, 160)).convert('L')
 
 def cambiata(a, b):
     import numpy as np
