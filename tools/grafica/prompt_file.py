@@ -7,7 +7,8 @@ import os, re, sys, glob, json
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 G = open(os.path.join(ROOT, 'design', 'guida-immagini.md'), encoding='utf-8').read()
 DA = int(sys.argv[1]) if len(sys.argv) > 1 else 13
-DONE_ITEMS = {int(re.search(r'item_(\d+)', f).group(1)) for f in glob.glob(os.path.join(ROOT, 'docs', 'img', 'item_*.jpg'))}
+FULL = os.environ.get('PROMPT_FULL') == '1'   # tutto, anche ciò che è già nel gioco (serve a prompt_perchance.py)
+DONE_ITEMS = set() if FULL else {int(re.search(r'item_(\d+)', f).group(1)) for f in glob.glob(os.path.join(ROOT, 'docs', 'img', 'item_*.jpg'))}
 ITEMS = json.load(open(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'tools', 'grafica', 'oggetti.json')))   # [id, capitolo, nome, tipo, classe, grado]
 CLS = {1: ('guerriero', 'warrior', 'red'), 2: ('mago', 'mage', 'blue'), 3: ('arciere', 'archer', 'green'), 4: ('ladro', 'rogue', 'yellow')}
 INTRO = open(os.path.join(ROOT, 'design', 'prompt-immagini-guida.md'), encoding='utf-8').read()
@@ -21,7 +22,7 @@ for c in range(DA, 105):
     titolo = re.search(r'## (Cap\. .+)', s).group(1)
     amb = re.search(r'\*\*Ambientazione:\*\* (.+?)\.?\n', s).group(1)
     out.append(f'\n---\n\n## {titolo}\n\n*Ambientazione:* {amb}\n')
-    gia = c <= 13   # i capitoli fino al 13 hanno già sfondo, nemici, boss e recluta
+    gia = c <= 13 and not FULL   # i capitoli fino al 13 hanno già sfondo, nemici, boss e recluta
     if not gia:
         sez = None
         for m in re.finditer(r'(### [^\n]+)|- \[ \] \*\*(c\d+_\w+)\*\* · ([^\n]+)\n  ```\n  (.+?)\n  ```', s):
@@ -32,6 +33,8 @@ for c in range(DA, 105):
                 continue
             if not sez or '_set_' in m.group(2): continue
             key, desc, p = m.group(2), m.group(3), m.group(4)
+            if 'plain white background' in p:   # sprite e chibi: solo il personaggio, niente nuvole, fiori o terreno intorno
+                p = p.replace('plain white background', 'isolated single character on a pure plain white background, no scenery, no clouds, no flowers, no ground, no props around')
             out.append(f'- **{key}** · {desc}\n  ```\n  {key}, {p}\n  ```')
     # oggetti, uno per uno
     sets = {}
@@ -44,7 +47,8 @@ for c in range(DA, 105):
         for n, i in enumerate(ids):
             if i in DONE_ITEMS: continue
             slot = S['slots'][n] if S and n < len(S['slots']) else 'equipment piece'
-            base = f"{S['arche']} {CLS[cl][1]}'s {slot}" if S else f"{CLS[cl][1]}'s {slot}"
+            arche = S['arche'] if S else ''
+            base = (f"{arche}'s {slot}" if arche.endswith(CLS[cl][1]) else f"{arche} {CLS[cl][1]}'s {slot}").strip()
             p = (f"item_{i}, a single {base}, dyed {CLS[cl][2]}, {S['grade'] if S else ''}, made with the materials and craft typical of {S['mat'] if S else amb}, "
                  f"displayed alone on a stone pedestal, background evoking {S['mat'] if S else amb}, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text")
             nome = next(x[2] for x in ITEMS if x[0] == i)
@@ -54,5 +58,6 @@ for c in range(DA, 105):
         out += righe
     if gia and not righe:
         out.append('Già completo nel gioco.')
-open(os.path.join(ROOT, 'design', 'prompt-immagini.md'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-print('scritto design/prompt-immagini.md')
+OUT = os.environ.get('PROMPT_OUT') or os.path.join(ROOT, 'design', 'prompt-immagini.md')
+open(OUT, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+print('scritto', os.path.relpath(OUT, ROOT))
