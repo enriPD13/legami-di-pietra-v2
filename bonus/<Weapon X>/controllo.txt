@@ -11,6 +11,7 @@ Nessun errore nel testo.
 Tutte le immagini principali ci sono.
 
 ULTIMO CARICAMENTO
+ - cNN_boss_sprite_Sabertooth.jpg: nome non riconosciuto, lasciato lì
  - item_20720__a_single_wolverine_world_war_1.jpg: nome non riconosciuto, lasciato lì
  - item_20720__a_single_wolverine_world_war_2.jpg: nome non riconosciuto, lasciato lì
  - item_20721__a_single_wolverine_world_war_1.jpg: nome non riconosciuto, lasciato lì
