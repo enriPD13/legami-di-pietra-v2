@@ -70,6 +70,17 @@ def trova(tpl):
 def scorri(c, quanto):
     pyautogui.moveTo(*c['box']); pyautogui.scroll(quanto); time.sleep(.6)
 
+def trova_pulsante(c):
+    """il pulsante «Initialize Batch» riconosciuto dal colore, nella colonna del pannello"""
+    import numpy as np
+    W, H = pyautogui.size(); x0 = int(max(0, c['start'][0] - 260)); w = int(min(W - x0, 520))
+    im = np.asarray(pyautogui.screenshot(region=(x0, 0, w, int(H))).convert('RGB'), dtype=int)
+    m = (np.abs(im - np.array(c['colore'])).max(2) < 40).astype(np.uint8)
+    n, lab, st, cen = cv2.connectedComponentsWithStats(m)
+    best = max(range(1, n), key=lambda i: st[i, cv2.CC_STAT_AREA], default=None)
+    if best is None or st[best, cv2.CC_STAT_AREA] < 1500: return None
+    return (int(x0 + cen[best][0]), int(cen[best][1]))
+
 def trova_scorrendo(c, tpl):
     """cerca tpl; se non c'è, fa scorrere il pannello verso il basso e riprova"""
     for _ in range(6):
@@ -111,7 +122,10 @@ def calibra():
     c['box'] = punto('il riquadro dove si incollano i prompt'); c['dbox'] = [c['box'][0] - q[0], c['box'][1] - q[1]]; c['pannello'] = c['box']
     if altra: c['tab_dash'] = punto('la scheda «Dashboard» del pannello')
     c['start'] = punto('il pulsante «Initialize Batch»')
+    pyautogui.moveTo(c['start'][0] - 300, c['start'][1]); time.sleep(.8)   # via il mouse: il pulsante torna al colore normale
     foto_attorno(c['start'], 150, 34).save(TPL_START)
+    px = pyautogui.screenshot(region=(int(c['start'][0] - 3), int(c['start'][1] - 20), 7, 5)).convert('RGB').resize((1, 1)).getpixel((0, 0))
+    c['colore'] = list(px); print(f'   colore del pulsante: {px}')
     c['stato'] = punto('la scritta «System Standing By.»')
     time.sleep(.5); foto_attorno(c['stato'], 200, 30).save(TPL_FERMO)
     salva_conf(c); print('\nFatto. Ora lancia:  python tools/perchance_auto.py --dopo <ultimo prompt usato>')
@@ -127,9 +141,13 @@ def incolla(c):
         print('   la coda non è cambiata, riprovo a incollare'); pyautogui.click(*box2); pyautogui.hotkey('ctrl', 'a'); pyautogui.press('delete'); pyautogui.hotkey('ctrl', 'v'); time.sleep(2)
         if not cambiata(prima, lista(trova_coda(c) or box2)): print('   non riesco a incollare: mi fermo per non duplicare le immagini'); return False
     if c.get('tab_dash'): pyautogui.click(*c['tab_dash']); time.sleep(1)
-    p = trova_scorrendo(c, TPL_START)                 # il pulsante è sceso: lo cerco scorrendo in giù
+    p = None
+    for _ in range(6):                                # il pulsante è sceso: lo cerco (dal colore) scorrendo in giù
+        p = trova_pulsante(c) if c.get('colore') else trova(TPL_START)
+        if p: break
+        scorri(c, -400)
     if not p: print('   non trovo il pulsante «Initialize Batch»'); return False
-    pyautogui.click(*p); return True
+    pyautogui.moveTo(*p); time.sleep(.3); pyautogui.click(*p); return True
 
 def aspetta_fine(c):
     t0 = time.time()
