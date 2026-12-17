@@ -1,97 +1,82 @@
 Ultimo import automatico
 
-c15_bg__mythological_wuxia_china__heaven_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_boss_carta__xiwangmu__villain_of_thi_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_boss_sprite__xiwangmu__boss__stunnin_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob0__heavenly_soldier_with_halberd__2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob0_carta__heavenly_soldier_with_ha_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob1__bull_demon__super_deformed_chi_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob1_carta__bull_demon__fantasy_crea_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob2__nine_tailed_fox_spirit__super__2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob2_carta__nine_tailed_fox_spirit___2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob3__peach_orchard_guardian__super__2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_mob3_carta__peach_orchard_guardian___2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_recluta_carta__sun_wukong__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_recluta_chibi__sun_wukong__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_recluta_suprema__sun_wukong__rogue_h_2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_recluta_v1_carta__sun_wukong__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c15
-c15_recluta_v1_chibi__sun_wukong__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c15
-item_20593__a_single_axial_age_india_rog_1.jpg -> item_20593.jpg
-item_20593__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20594__a_single_axial_age_india_rog_1.jpg -> item_20594.jpg
-item_20594__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20595__a_single_axial_age_india_rog_1.jpg -> item_20595.jpg
-item_20595__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20596__a_single_axial_age_india_rog_1.jpg -> item_20596.jpg
-item_20596__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20597__a_single_axial_age_india_rog_1.jpg -> item_20597.jpg
-item_20597__a_single_axial_age_india_rog_2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20600__a_single_mythological_wuxia__1.jpg -> item_20600.jpg
-item_20600__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20601__a_single_mythological_wuxia__1.jpg -> item_20601.jpg
-item_20601__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20602__a_single_mythological_wuxia__1.jpg -> item_20602.jpg
-item_20602__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20603__a_single_mythological_wuxia__1.jpg -> item_20603.jpg
-item_20603__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20604__a_single_mythological_wuxia__1.jpg -> item_20604.jpg
-item_20604__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20605__a_single_mythological_wuxia__1.jpg -> item_20605.jpg
-item_20605__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20606__a_single_mythological_wuxia__1.jpg -> item_20606.jpg
-item_20606__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20607__a_single_mythological_wuxia__1.jpg -> item_20607.jpg
-item_20607__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20610__a_single_mythological_wuxia__1.jpg -> item_20610.jpg
-item_20610__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20611__a_single_mythological_wuxia__1.jpg -> item_20611.jpg
-item_20611__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20612__a_single_mythological_wuxia__1.jpg -> item_20612.jpg
-item_20612__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20613__a_single_mythological_wuxia__1.jpg -> item_20613.jpg
-item_20613__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20614__a_single_mythological_wuxia__1.jpg -> item_20614.jpg
-item_20614__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20615__a_single_mythological_wuxia__1.jpg -> item_20615.jpg
-item_20615__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20616__a_single_mythological_wuxia__1.jpg -> item_20616.jpg
-item_20616__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20617__a_single_mythological_wuxia__1.jpg -> item_20617.jpg
-item_20617__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20620__a_single_mythological_wuxia__1.jpg -> item_20620.jpg
-item_20620__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20621__a_single_mythological_wuxia__1.jpg -> item_20621.jpg
-item_20621__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20622__a_single_mythological_wuxia__1.jpg -> item_20622.jpg
-item_20622__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20623__a_single_mythological_wuxia__1.jpg -> item_20623.jpg
-item_20623__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20624__a_single_mythological_wuxia__1.jpg -> item_20624.jpg
-item_20624__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20625__a_single_mythological_wuxia__1.jpg -> item_20625.jpg
-item_20625__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20626__a_single_mythological_wuxia__1.jpg -> item_20626.jpg
-item_20626__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20627__a_single_mythological_wuxia__1.jpg -> item_20627.jpg
-item_20627__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-item_20630__a_single_mythological_wuxia__1.jpg -> item_20630.jpg
-item_20630__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
-c15_bg__mythological_wuxia_china__heaven_1.jpg -> capitolo 15 (bg)
-c15_boss_carta__xiwangmu__villain_of_thi_1.jpg -> capitolo 15 (boss_carta)
-c15_boss_sprite__xiwangmu__boss__stunnin_1.jpg -> capitolo 15 (boss_sprite)
-c15_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 15 (map)
-c15_mob0__heavenly_soldier_with_halberd__1.jpg -> capitolo 15 (mob0)
-c15_mob0_carta__heavenly_soldier_with_ha_1.jpg -> capitolo 15 (mob0_carta)
-c15_mob1__bull_demon__super_deformed_chi_1.jpg -> capitolo 15 (mob1)
-c15_mob1_carta__bull_demon__fantasy_crea_1.jpg -> capitolo 15 (mob1_carta)
-c15_mob2__nine_tailed_fox_spirit__super__1.jpg -> capitolo 15 (mob2)
-c15_mob2_carta__nine_tailed_fox_spirit___1.jpg -> capitolo 15 (mob2_carta)
-c15_mob3__peach_orchard_guardian__super__1.jpg -> capitolo 15 (mob3)
-c15_mob3_carta__peach_orchard_guardian___1.jpg -> capitolo 15 (mob3_carta)
-c15_recluta_carta__sun_wukong__rogue_her_1.jpg -> capitolo 15 (recluta_carta)
-c15_recluta_chibi__sun_wukong__rogue_her_1.jpg -> capitolo 15 (recluta_chibi)
-c15_recluta_suprema__sun_wukong__rogue_h_1.jpg -> capitolo 15 (recluta_suprema)
-c15_recluta_v1_carta__sun_wukong__rogue__1.jpg -> capitolo 15 (recluta_v1_carta)
-c15_recluta_v1_chibi__sun_wukong__rogue__1.jpg -> capitolo 15 (recluta_v1_chibi)
-ATTENZIONE c15_2: sfondo non bianco, scontornato in automatico (controlla il risultato)
+c16_bg__athens_of_pericles__acropolis_un_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_boss_carta__aspasia__villain_of_this_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_boss_sprite__aspasia__boss__beautifu_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob0__athenian_hoplite__super_deform_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob0_carta__athenian_hoplite__fantas_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob1__angry_sophist_with_scroll__sup_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob1_carta__angry_sophist_with_scrol_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob2__bronze_owl_automaton__super_de_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob2_carta__bronze_owl_automaton__fa_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob3__trireme_rower__super_deformed__2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_mob3_carta__trireme_rower__fantasy_c_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_recluta_carta__pericle__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_recluta_chibi__pericle__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_recluta_suprema__pericle__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_recluta_v1_carta__pericle__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+c16_recluta_v1_chibi__pericle__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c16
+item_20631__a_single_mythological_wuxia__1.jpg -> item_20631.jpg
+item_20631__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20632__a_single_mythological_wuxia__1.jpg -> item_20632.jpg
+item_20632__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20633__a_single_mythological_wuxia__1.jpg -> item_20633.jpg
+item_20633__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20634__a_single_mythological_wuxia__1.jpg -> item_20634.jpg
+item_20634__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20635__a_single_mythological_wuxia__1.jpg -> item_20635.jpg
+item_20635__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20636__a_single_mythological_wuxia__1.jpg -> item_20636.jpg
+item_20636__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20637__a_single_mythological_wuxia__1.jpg -> item_20637.jpg
+item_20637__a_single_mythological_wuxia__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20640__a_single_athens_of_pericles__1.jpg -> item_20640.jpg
+item_20640__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20641__a_single_athens_of_pericles__1.jpg -> item_20641.jpg
+item_20641__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20642__a_single_athens_of_pericles__1.jpg -> item_20642.jpg
+item_20642__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20643__a_single_athens_of_pericles__1.jpg -> item_20643.jpg
+item_20643__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20644__a_single_athens_of_pericles__1.jpg -> item_20644.jpg
+item_20644__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20645__a_single_athens_of_pericles__1.jpg -> item_20645.jpg
+item_20645__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20646__a_single_athens_of_pericles__1.jpg -> item_20646.jpg
+item_20646__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20647__a_single_athens_of_pericles__1.jpg -> item_20647.jpg
+item_20647__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20650__a_single_athens_of_pericles__1.jpg -> item_20650.jpg
+item_20650__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20651__a_single_athens_of_pericles__1.jpg -> item_20651.jpg
+item_20651__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20652__a_single_athens_of_pericles__1.jpg -> item_20652.jpg
+item_20652__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20653__a_single_athens_of_pericles__1.jpg -> item_20653.jpg
+item_20653__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20654__a_single_athens_of_pericles__1.jpg -> item_20654.jpg
+item_20654__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20655__a_single_athens_of_pericles__1.jpg -> item_20655.jpg
+item_20655__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20656__a_single_athens_of_pericles__1.jpg -> item_20656.jpg
+item_20656__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+item_20657__a_single_athens_of_pericles__1.jpg -> item_20657.jpg
+item_20657__a_single_athens_of_pericles__2.jpg -> alternativa non usata, archiviata in art-raw/items
+c16_bg__athens_of_pericles__acropolis_un_1.jpg -> capitolo 16 (bg)
+c16_boss_carta__aspasia__villain_of_this_1.jpg -> capitolo 16 (boss_carta)
+c16_boss_sprite__aspasia__boss__beautifu_1.jpg -> capitolo 16 (boss_sprite)
+c16_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 16 (map)
+c16_mob0__athenian_hoplite__super_deform_1.jpg -> capitolo 16 (mob0)
+c16_mob0_carta__athenian_hoplite__fantas_1.jpg -> capitolo 16 (mob0_carta)
+c16_mob1__angry_sophist_with_scroll__sup_1.jpg -> capitolo 16 (mob1)
+c16_mob1_carta__angry_sophist_with_scrol_1.jpg -> capitolo 16 (mob1_carta)
+c16_mob2__bronze_owl_automaton__super_de_1.jpg -> capitolo 16 (mob2)
+c16_mob2_carta__bronze_owl_automaton__fa_1.jpg -> capitolo 16 (mob2_carta)
+c16_mob3__trireme_rower__super_deformed__1.jpg -> capitolo 16 (mob3)
+c16_mob3_carta__trireme_rower__fantasy_c_1.jpg -> capitolo 16 (mob3_carta)
+c16_recluta_carta__pericle__warrior_hero_1.jpg -> capitolo 16 (recluta_carta)
+c16_recluta_chibi__pericle__warrior_hero_1.jpg -> capitolo 16 (recluta_chibi)
+c16_recluta_suprema__pericle__warrior_he_1.jpg -> capitolo 16 (recluta_suprema)
+c16_recluta_v1_carta__pericle__warrior_h_1.jpg -> capitolo 16 (recluta_v1_carta)
+c16_recluta_v1_chibi__pericle__warrior_h_1.jpg -> capitolo 16 (recluta_v1_chibi)
