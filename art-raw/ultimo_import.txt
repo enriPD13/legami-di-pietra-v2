@@ -1,3 +1,22 @@
 Ultimo import automatico
 
-Nessun file da importare.
+c18_recluta_v1_carta__alessandro_magno___2.jpg -> alternativa non usata, archiviata in art-raw/c18
+c18_recluta_v1_chibi__alessandro_magno___2.jpg -> alternativa non usata, archiviata in art-raw/c18
+item_20720__a_single_alexander_the_great_1.jpg -> item_20720.jpg
+item_20721__a_single_alexander_the_great_1.jpg -> item_20721.jpg
+item_20722__a_single_alexander_the_great_1.jpg -> item_20722.jpg
+item_20723__a_single_alexander_the_great_1.jpg -> item_20723.jpg
+item_20724__a_single_alexander_the_great_1.jpg -> item_20724.jpg
+item_20725__a_single_alexander_the_great_1.jpg -> item_20725.jpg
+item_20726__a_single_alexander_the_great_1.jpg -> item_20726.jpg
+item_20727__a_single_alexander_the_great_1.jpg -> item_20727.jpg
+c18_recluta_v1_carta__alessandro_magno___1.jpg -> capitolo 18 (recluta_v1_carta)
+c18_recluta_v1_chibi__alessandro_magno___1.jpg -> capitolo 18 (recluta_v1_chibi)
+item_20720__a_single_alexander_the_great_2.jpg -> variante item_20720_v.jpg
+item_20721__a_single_alexander_the_great_2.jpg -> variante item_20721_v.jpg
+item_20722__a_single_alexander_the_great_2.jpg -> variante item_20722_v.jpg
+item_20723__a_single_alexander_the_great_2.jpg -> variante item_20723_v.jpg
+item_20724__a_single_alexander_the_great_2.jpg -> variante item_20724_v.jpg
+item_20725__a_single_alexander_the_great_2.jpg -> variante item_20725_v.jpg
+item_20726__a_single_alexander_the_great_2.jpg -> variante item_20726_v.jpg
+item_20727__a_single_alexander_the_great_2.jpg -> variante item_20727_v.jpg
