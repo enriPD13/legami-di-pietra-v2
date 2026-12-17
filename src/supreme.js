@@ -89,7 +89,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
 async function supAfterMove(){if(!TEAM.length)return;for(const u of TEAM){if(!u.supOn||u.sp<1||!alive().length||SUPS.wave===wave)continue;SUPS.wave=wave;u.sp=0;u.spc=0;u.spCol=new Set();u.spM*=2;await supCut(u);await supDo(u)}}
 /* ---- la scena a tutto schermo ---- */
 const SUP_ART=new Set(['aurea','brace','bramante','cesare','cleopatra','elena','ix9','kaori','nerea','rancore','silvana','tomoe','vipra']);
-const supArt=h=>SUP_ART.has(h.id)||(h.rc&&RC_ART[h.id]&&RC_ART[h.id].sup)?'img/sup_'+h.id+'.jpg':heroArt(h);
+const supArt=h=>SUP_ART.has(h.id)||(h.rc&&RC_ART[h.id]&&RC_ART[h.id].sup)?'img/sup_'+h.id+(ARTF.has('sup_'+h.id+'_v.jpg')&&Math.random()<.5?'_v':'')+'.jpg':heroArt(h);/* seconda illustrazione (sup_<id>_v): a caso */
 function supCut(u){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=SUP[u.id],h=u.h;S.supSeen=S.supSeen||{};const full=!S.supSeen[h.id];S.supSeen[h.id]=1;save();
  const el=document.createElement('div');el.className='supov p-'+s.p+(full?' full':' quick');el.style.setProperty('--c1',s.c[0]);el.style.setProperty('--c2',s.c[1]);
  const parts=Array.from({length:full?34:18},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--d:${(.6+Math.random()*1.4).toFixed(2)}s;--dl:${(Math.random()*.8).toFixed(2)}s;--s:${(.5+Math.random()*1.3).toFixed(2)}"></i>`).join('');

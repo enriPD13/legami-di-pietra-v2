@@ -143,7 +143,9 @@ const EP_NOCARD=new Set([]);
 for(let c=4;c<=104;c++){const p='c'+String(c).padStart(2,'0');if(!EP_ART[c]&&EP_NAMES[c]&&EP_NAMES[c].length===4&&['bg_'+p+'.jpg','map_'+p+'.jpg',...[0,1,2,3,'b'].flatMap(k=>['spr_'+p+'_'+k+'.webp','ill_'+p+'_'+k+'.jpg'])].every(f=>ARTF.has(f)))EP_ART[c]=EP_NAMES[c]}
 Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],p='c'+String(c).padStart(2,'0');
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
- [...L.mob,L.bs].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
+ /* forma «alfa» del nemico dall'immagine di riserva (spr_cNN_N_v): compare nei livelli 4-7, un po' più forte */
+ L.mob.forEach(k=>{if(ARTF.has('spr_'+k+'_v.webp'))EN[k+'v']={...EN[k],n:EN[k].n+' alfa',img:k+'_v',...(ARTF.has('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1}});
+ [...L.mob,L.bs,...L.mob.filter(k=>EN[k+'v']).map(k=>k+'_v'),...(ARTF.has('spr_'+L.bs+'_v.webp')?[L.bs+'_v']:[])].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 /* ogni capitolo, anche i filler, ha 7 livelli: ai filler (5 livelli) se ne aggiungono 2 prima del boss.
@@ -156,14 +158,14 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
  EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1,...(EP_ART[c]?{ill:L.bs}:{})};
  if(EP_ART[c]){const pp='c'+String(c).padStart(2,'0');[[E.boss,'pt_'+pp+'_b'],[E.rec&&E.rec.id,'pt_'+(E.rec&&E.rec.id)]].forEach(([k,im])=>{if(k&&SPK[k]&&(k!==(E.rec&&E.rec.id)||(RC_ART[k]||{}).card)){delete SPK[k].ph;SPK[k].img=im}})}
- const mob=(i,s,sc,el)=>{const elite=i>=2;return e(L.mob[i],Math.round((elite?6400:3800)*m*sc/50)*50,Math.round((elite?1100:950)*ma*sc/10)*10,elite?3:2,elite?Math.round(90*m):0,el)};
+ const mob=(i,s,sc,el)=>{const elite=i>=2,alfa=s>=3&&EN[L.mob[i]+'v']&&(i+s)%2===0;if(alfa)sc*=1.08;return e(alfa?L.mob[i]+'v':L.mob[i],Math.round((elite?6400:3800)*m*sc/50)*50,Math.round((elite?1100:950)*ma*sc/10)*10,elite?3:2,elite?Math.round(90*m):0,el)};
  E.lv.forEach((V,s)=>{const boss=s===N-1,id=c+'-'+(s+1),sc=1+s*.09;let waves;
   if(!boss)waves=[[mob(0,s,sc,wk),mob(2,s,sc,wk2)],[mob(1,s,sc,wk),mob(3,s,sc,wk2),mob(0,s,sc,wk)],[mob(3,s,sc*1.08,wk),mob(1,s,sc,wk2)]].slice(0,s<2?2:3);
   else waves=[[mob(3,s,1.3,wk),mob(2,s,1.2,wk2)],[e(E.boss,Math.round(44000*m/100)*100,Math.round(2150*ma/10)*10,3,Math.round(200*m),wk),mob(0,s,1.3,wk2)]];
   const ins=(()=>{let k=-1;STAGES.forEach((x,q)=>{if(!x.world)k=q});return k+1})();
   STAGES.splice(ins,0,{ch:c,id,at:EP_PATH[N]?EP_PATH[N][s]:[50,90-s*12],n:V.t.charAt(0).toUpperCase()+V.t.slice(1),d:V.sit,par:[12,12,13,13,14,15,16][s]||14,
    gold:Math.round(1.5*pwGold(c)*(1+s*.08)*(s===N-1?2:1)/50)*50,/* ×1,5: oro abbondante dai livelli */exp:Math.round(640*Math.pow(1.07,c-3)*(1+s*.08)),foe:boss?E.boss:L.mob[s%4],boss:boss?1:0,dw:Math.min(11,c),
-   gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves});
+   gim:s>=2?{start:[['lock','block','burn'][j%3],s<4?1:2]}:undefined,waves,...(s>=3&&L.bg&&ARTF.has('bg_'+L.bg+'_v.jpg')?{bgv:L.bg+'_v'}:{})});
   STAGES[ins].obj=stObj(c,s,boss);epBal(STAGES[ins],N);/* nemici, mosse ed esperienza dal modello di potenza *//* 3 obiettivi per livello: vittoria, mosse, obiettivo del livello */
   if(STAGES[ins].gim===undefined)delete STAGES[ins].gim;
   const pre=[...V.pre],post=[...V.post];
@@ -298,6 +300,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
  const hu=Math.round(c*137.508)%360,c1=`hsl(${hu},62%,34%)`,c2=`hsl(${(hu+38)%360},92%,62%)`,art=!!EP_ART[c];
  const addTo=(cid,make)=>{if(CARD[cid]){if(!CARD[cid].pack.includes(id))CARD[cid].pack.push(id)}else if(make)addCard(make)};
  L.mob.forEach((k,i)=>{const e=EN[k];if(e)addTo('m:'+k,{id:'m:'+k,t:'mob',r:1,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[id],ch:c,cat:'best'})});
+ L.mob.forEach(k=>{const e=EN[k+'v'];if(e)addTo('m:'+k+'v',{id:'m:'+k+'v',t:'mob',r:2,n:e.n,img:'img/spr_'+e.img+'.webp',pack:[id],ch:c,cat:'best'})});
  const eb=EN[E.boss];if(eb)addTo('m:'+E.boss,{id:'m:'+E.boss,t:'boss',r:3,n:eb.n,img:'img/spr_'+L.bs+'.webp',pack:[id],ch:c,cat:'best'});
  const rid=E.rec&&E.rec.id,rh=rid&&HERO[rid];if(rh)addTo('h:'+rid);
  ITEMS.forEach(it=>{if(it.c===c)addTo('i:'+it.id)});

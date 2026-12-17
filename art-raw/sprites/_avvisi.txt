@@ -1,0 +1,4 @@
+c14_b_v: sfondo non bianco, scontornato in automatico (controlla il risultato)
+xm_0_v: sfondo non bianco, scontornato in automatico (controlla il risultato)
+xm_1_v: sfondo non bianco, scontornato in automatico (controlla il risultato)
+xm_2_v: sfondo non bianco, scontornato in automatico (controlla il risultato)

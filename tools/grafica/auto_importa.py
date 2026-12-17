@@ -8,7 +8,9 @@ Nomi dei file (png, jpg o webp; maiuscole indifferenti, il resto del nome viene 
   evento di Natale: xm_ + le chiavi dei capitoli (recluta = Befana) e xm_reboss_sprite, xm_reboss_carta, xm_babbo_vero, xm_krampus,
   xm_pinolo, xm_costume_<brace|nerea|silvana|aurea>_<carta|chibi>
 Se per la stessa immagine carichi più versioni (es. _1 e _2), viene usata quella con _ok nel nome, altrimenti la prima in ordine
-alfabetico; le altre restano come alternative in art-raw/cNN o art-raw/items.
+alfabetico; la seconda diventa una variante (tools/grafica/varianti.py: nemico alfa, seconda fase del boss, sfondo dei
+livelli 4-7, seconda suprema, aspetto dell'oggetto da Ultra rara) e tutto finisce in art-raw/cNN o art-raw/items.
+Costume alternativo della recluta: cNN_recluta_alt_carta e cNN_recluta_alt_chibi (stesso costume).
 Aggiungendo _f prima dell'estensione l'immagine viene specchiata (es. c14_mob2_f.png, se il nemico guarda dalla parte sbagliata).
 
 Lo script le converte nei formati del gioco (ritaglio, scontorno degli sprite, misure), le mette in docs/img,
@@ -20,10 +22,12 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'grafica'))
 import importa as IMP
+import varianti as VAR
 
 INBOX = os.path.join(ROOT, 'art-raw', 'da-importare')
 KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta', 'mob2_carta', 'mob3_carta', 'boss_carta', 'boss_sprite',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
+CKEYS = ['recluta_alt_carta', 'recluta_alt_chibi']   # costume alternativo della recluta del capitolo
 XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
@@ -39,6 +43,18 @@ def natale_extra(key, path, flip):
     elif key in ('babbo_vero', 'krampus', 'pinolo'): IMP.pt(im, D + 'pt_xm_' + {'babbo_vero': 'babbo'}.get(key, key) + '.jpg')
     elif key.endswith('_carta'): IMP.fit(im, 400, 600, D + 'xm_' + key.split('_')[1] + 'Card.jpg', top=True)
     elif key.endswith('_chibi'): spr('xm_' + key.split('_')[1])
+
+def alt_extra(pre, key, path, flip):
+    """costume alternativo della recluta: carta alt_<id>Card.jpg e chibi spr_alt_<id>.webp"""
+    rec = (CAP.get(str(int(pre[1:]))) or {}).get('rec')
+    if not rec: return False
+    im = Image.open(path).convert('RGB')
+    if flip: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    if key.endswith('_carta'): IMP.fit(im, 400, 600, os.path.join(ROOT, 'docs', 'img', f'alt_{rec}Card.jpg'), top=True)
+    else:
+        im.save(os.path.join(ROOT, 'art-raw', 'sprites', f'spr_alt_{rec}.png'))
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'cut_sprite.py'), f'alt_{rec}'], check=True)
+    return True
 
 def archivia(path, sub):
     d = os.path.join(ROOT, 'art-raw', sub); os.makedirs(d, exist_ok=True); shutil.move(path, os.path.join(d, os.path.basename(path)))
@@ -57,11 +73,11 @@ def main():
         if m: gruppi.setdefault(('item', m.group(1)), []).append(path); continue
         m = re.search(r'(?<![a-z0-9])xm_(' + '|'.join(sorted(KEYS + XKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if m: gruppi.setdefault(('xm', m.group(1)), []).append(path); continue
-        m = re.search(r'(c\d{2,3})_(' + '|'.join(sorted(KEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
+        m = re.search(r'(c\d{2,3})_(' + '|'.join(sorted(KEYS + CKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if not m:
             report.append(f'{f} -> NON RICONOSCIUTO (nome non valido), lasciato dov\'era'); continue
         gruppi.setdefault(('c%02d' % int(m.group(1)[1:]), m.group(2)), []).append(path)
-    chapters = {}
+    chapters, var = {}, []
     for (pre, key), paths in gruppi.items():
         ok = [p for p in paths if '_ok' in os.path.basename(p).lower()]
         path = (ok or paths)[0]; altri = [p for p in paths if p != path]
@@ -73,12 +89,17 @@ def main():
             IMP.fit(im, 240, 360, os.path.join(ROOT, 'docs', 'img', f'item_{key}.jpg'))
             report.append(f'{os.path.basename(path)} -> item_{key}.jpg')
             archivia(path, sub)
+        elif key in CKEYS:
+            ok2 = alt_extra(pre, key, path, flip); report.append(f'{os.path.basename(path)} -> ' + ('costume alternativo della recluta' if ok2 else 'NESSUNA RECLUTA in questo capitolo')); archivia(path, sub)
         elif pre == 'xm' and key in XKEYS:
             natale_extra(key, path, flip); report.append(f'{os.path.basename(path)} -> evento di Natale ({key})'); archivia(path, 'xm')
         else:
             chapters.setdefault(pre, {})[key] = (path, flip)
         for p in altri:
-            report.append(f'{os.path.basename(p)} -> alternativa non usata, archiviata in art-raw/{sub}'); archivia(p, sub)
+            archivia(p, sub); np_ = os.path.join(ROOT, 'art-raw', sub, os.path.basename(p))
+            if pre == 'item': var.append((pre, key, np_))
+            elif key in VAR.KEYS: var.append((pre, key, np_))
+            else: report.append(f'{os.path.basename(p)} -> alternativa non usata, archiviata in art-raw/{sub}')
     for pre, F in chapters.items():
         c = 'Natale' if pre == 'xm' else str(int(pre[1:])); rec = 'befana' if pre == 'xm' else (CAP.get(c) or {}).get('rec')
         tmp = tempfile.mkdtemp(); scelte = []
@@ -88,6 +109,11 @@ def main():
         IMP.importa(tmp, pre, ','.join(scelte), rec)
         for key, (path, flip) in F.items():
             report.append(f'{os.path.basename(path)} -> {"evento di Natale" if pre == "xm" else "capitolo " + c} ({key})'); archivia(path, pre)
+    for pre, key, p in var:   # la seconda immagine diventa una variante
+        try: out = VAR.make_item(key, p) if pre == 'item' else VAR.make(pre, key, p)
+        except Exception as ex: out = None; report.append(f'{os.path.basename(p)} -> variante NON creata ({ex})')
+        if out: report.append(f'{os.path.basename(p)} -> variante {out}')
+        elif out is None and pre != 'item': report.append(f'{os.path.basename(p)} -> alternativa archiviata')
     if os.path.exists(AVV): report += ['ATTENZIONE ' + l.strip() for l in open(AVV)]; os.remove(AVV)
     with open(os.path.join(ROOT, 'art-raw', 'ultimo_import.txt'), 'w', encoding='utf-8') as o:
         o.write('Ultimo import automatico\n\n' + ('\n'.join(report) if report else 'Nessun file da importare.') + '\n')

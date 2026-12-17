@@ -149,3 +149,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 2026-12-10 (da sessione Grafica): Suprema di Hiram I «Tesoro di Tiro» (14 gemme gialle: colpisce tutti ATK ×4, critici garantiti 2 turni).
 - 16/12: (da grafica) `build.py` genera `ARTF`/`EP_NAMES`; `EP_ART` e `RC_ART` si completano in automatico dai file presenti in `docs/img`.
 - 17/12: evento «Natale al Polo Nord» (eventi.js) con pulsante Eventi, 12 livelli × 3 difficoltà, Befana, set natalizio, costumi, negozio, barra, buste; test `tools/test/natale.py`.
+- 17/12: varianti (`src/varianti.js`, epoche.js, eventi.js, battle.js, evo.js, supreme.js): nemici «alfa» nei livelli 4-7 (+8%, metà dei mostri), `stage.bgv`, seconda fase dei boss sotto metà vita (+15% ATK, splash), `itemImg(id,rarità)` da Ultra rara, suprema a caso tra due illustrazioni; costume alternativo delle reclute (sbloccato a Super rara, solo estetico, `S.alt`). Test `tools/test/varianti.py`.

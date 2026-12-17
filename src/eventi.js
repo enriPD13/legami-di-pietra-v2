@@ -29,7 +29,8 @@ const xmArt=f=>ARTF.has(f);
 const XM_EN=[['xm_0','Pupazzo di neve furioso','mudN',0,0],['xm_1','Soldatino schiaccianoci','roma_3',0,0],['xm_2','Omino di pan di zenzero','goblinS',1,0],
  ['xm_3','Renna stregata','egitto_1',1,0],['xm_m','Re dei Topi','orc2',0,1],['xm_b','Babbo Natale','heroes_b',0,1]];
 XM_EN.forEach(([k,n,ph,el,bo])=>{const art=xmArt('spr_'+k+'.webp');EN[k]={n,img:art?k:ph,col:bo?'#ff8a5a':'#ffd27a',...(el?{elite:1}:{}),...(bo?{boss:1}:{}),...(xmArt('ill_'+k+'.jpg')?{ill:k}:{})};
- const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp'}});
+ const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp'}
+ if(art&&xmArt('spr_'+k+'_v.webp')){EN[k+'v']={...EN[k],n:n+(bo?'':' alfa'),img:k+'_v',...(xmArt('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1};IMG[k+'_v']=new Image();IMG[k+'_v'].src='img/spr_'+k+'_v.webp'}});
 
 /* ---- personaggi dei dialoghi ---- */
 const xmPt=(k,n,ph,col,img)=>{SPK[k]=xmArt(img+'.jpg')?{n,img,side:'r'}:{n,ph,col,side:'r'}};
@@ -137,12 +138,12 @@ XM_D.forEach((D,d)=>{const k='XN'+d,art=xmArt('bg_xm.jpg');
  BCH[k]={n:'Natale al Polo Nord · '+D.n,lab:'Evento',t:'Evento a tema',bg:art?'xm':null,map:xmArt('map_xm.jpg')?'map_xm':'bg_map',tint:art?null:['#bfe6ff',.38],
   d:'Una lettera firmata «B. N.» annuncia che quest\'anno ci sarà solo carbone. Al Polo Nord qualcosa non va.'};
  XM_LV.forEach((V,s)=>{const boss=XM_BOSS.includes(s),cP=Math.round(D.x0+(D.x1-D.x0)*s/11),wk='fire',wk2=NX_EL[wk];
-  const mob=(i,sc,el)=>{const el2=i>=2;return e('xm_'+i,Math.round((el2?6400:3800)*sc/50)*50,el2?1100:950,el2?3:2,0,el)};
+  const mob=(i,sc,el)=>{const el2=i>=2,alfa=s>=3&&EN['xm_'+i+'v']&&(i+s)%2===0;if(alfa)sc*=1.08;return e('xm_'+i+(alfa?'v':''),Math.round((el2?6400:3800)*sc/50)*50,el2?1100:950,el2?3:2,0,el)};
   let waves;
   if(!boss)waves=[[mob(0,1,wk),mob(2,1,wk2)],[mob(1,1,wk),mob(3,1,wk2),mob(0,1,wk)],[mob(3,1.08,wk),mob(1,1,wk2)]].slice(0,s<2?2:3);
   else waves=[[mob(3,1.3,wk),mob(2,1.2,wk2)],[e(s===5?'xm_m':'xm_b',44000,2150,3,200,wk),mob(s===5?1:0,1.3,wk2)]];
   const st={ch:k,id:'xm-'+d+'-'+(s+1),xm:1,xd:d,xs:s+1,world:'event',wi:s,at:XM_AT[s],n:V.n,d:V.d,par:14,gold:0,exp:0,foe:boss?(s===5?'xm_m':'xm_b'):'xm_'+(s%4),boss:boss?1:0,
-   dw:Math.min(11,Math.max(1,Math.round(cP/9))),gim:s>=2?{start:['lock',s<6?1:2]}:undefined,waves};
+   dw:Math.min(11,Math.max(1,Math.round(cP/9))),...(s>=3&&xmArt('bg_xm_v.jpg')?{bgv:'xm_v'}:{}),gim:s>=2?{start:['lock',s<6?1:2]}:undefined,waves};
   if(!st.gim)delete st.gim;st.obj=stObj(5+s,s%7,boss);epBal(st,7,cP,Math.min(6,Math.floor(s*6/11)));
   st.gold=Math.round(pwGold(cP)*(1+s*.05)*(boss?2:1)/50)*50;STAGES.push(st);STORY[st.id]={pre:V.pre,post:V.post}})});
 

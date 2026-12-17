@@ -14,3 +14,6 @@ roma_3
 roma_b
 sengoku_0
 sengoku_2
+c05_3_v
+c06_3_v
+c14_3_v

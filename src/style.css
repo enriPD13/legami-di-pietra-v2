@@ -1195,3 +1195,9 @@ body:not(.nottl) header .engy .enclk{display:none}
 .xlights i{width:9px;height:13px;margin-top:4px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:xtw 1.6s ease-in-out var(--d) infinite alternate}
 @keyframes xtw{from{opacity:.35}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.xsnow .fl{animation:none;transform:translateY(35vh)}.xlights i{animation:none}}
+/* costume alternativo delle reclute (varianti.js) */
+.altbox{display:flex;align-items:center;gap:10px;margin:8px 0;padding:8px;border-radius:12px;border:1px solid #ffffff33;background:#1a1130}
+.altbox>span:nth-child(2){flex:1;display:flex;flex-direction:column;text-align:left}
+.altbox small{opacity:.8;font-size:12px}
+.altpv{width:48px;height:72px;border-radius:8px;background:#0e0a22 center top/cover;flex:none}
+.altpv.lk{filter:grayscale(1) brightness(.5)}

@@ -228,6 +228,8 @@ const OLD_ITEMS=[
 /* illustrazioni disponibili (le altre usano l'icona del tipo finché non arrivano) */
 /*ITEM_ART_IDS*/
 const ITEM_ART=new Set(typeof ITEM_ART_IDS!=='undefined'?ITEM_ART_IDS:[]);
+/* aspetto alternativo degli oggetti (item_<id>_v.jpg): da Ultra rara in su, ricompensa visiva delle fusioni */
+const ITEM_ART_V=new Set(typeof ITEM_ART_V_IDS!=='undefined'?ITEM_ART_V_IDS:[]),ITEM_V_RK=4,itemImg=(id,s)=>'img/item_'+id+((s||0)>=ITEM_V_RK&&ITEM_ART_V.has(id)?'_v':'')+'.jpg';
 let worldOpen=w=>w===1||(S.stars[(w-1)+'-7']||0)>0;
 /* il set raro di ogni mondo non si compra con l'oro: arriva dai boss, dai forzieri e dalle offerte in diamanti */
 let chDone=n=>(S.stars[n+'-7']||0)>0;

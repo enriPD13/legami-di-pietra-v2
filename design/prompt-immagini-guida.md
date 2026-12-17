@@ -34,8 +34,10 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 2. **Add file → Upload files**, trascina (va bene anche direttamente in `art-raw/`) le immagini (meglio da computer; anche decine alla volta), poi **Commit changes**.
 3. Parte da solo il robot «Importa immagini» (scheda **Actions**): ritaglia il fondo bianco, ridimensiona, converte, sposta gli originali in `art-raw/cNN/` o `art-raw/items/`, ricostruisce il gioco e lo pubblica. In 2–4 minuti il gioco aggiornato è su **https://enripd13.github.io/legami-di-pietra-v2/**.
 4. Se carichi più versioni della stessa immagine (es. `_1` e `_2`) viene usata la prima; per sceglierne un'altra aggiungi `_ok` al nome di quella buona prima di caricarla. Le altre restano archiviate in `art-raw/cNN/` come alternative.
-5. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
-6. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
+5. **Le seconde versioni non si buttano:** se carichi entrambe le immagini di un prompt (`_1` e `_2`), la seconda diventa una variante nel gioco: forma «alfa» del nemico (livelli 4-7), seconda fase del boss (sotto metà vita), sfondo dei livelli 4-7, seconda illustrazione della suprema, aspetto dell'oggetto da Ultra rara in su. Conviene quindi caricarle tutte e due.
+6. **Costumi alternativi delle reclute:** prompt in `prompt-costumi.txt` (`cNN_recluta_alt_carta` poi `cNN_recluta_alt_chibi`, stesso costume). Si sbloccano quando la carta base della recluta arriva a Super rara.
+7. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
+8. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
 
 **Quando un capitolo si accende:** solo quando ci sono tutti e 12 i pezzi (sfondo, mappa, 4 sprite, 4 carte, sprite e carta del boss). Fino ad allora il capitolo usa la grafica provvisoria, quindi puoi caricare a pezzi senza rompere nulla.
 **Quando una recluta si accende:** basta il chibi; carta, suprema e seconda versione si aggiungono appena ci sono.
