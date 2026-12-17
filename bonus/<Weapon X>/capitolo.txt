@@ -1,0 +1,83 @@
+# ESEMPIO DI CAPITOLO BONUS — copia questa cartella con un altro nome (senza _ davanti) e cambia i testi.
+# Le righe che cominciano con # sono note e vengono ignorate.
+
+Titolo: La Neve di Madripoor
+Descrizione: Un angolo gelido e dimenticato dove i ricordi cancellati prendono forma e i cacciatori braccano ciò che resta del passato.
+# Difficoltà = punto della storia a cui somigliano i nemici (da 1 a 104). 10 = facile, 40 = medio, 80 = difficile.
+Difficoltà: 35
+# Il capitolo compare in Battaglia → Mondi bonus quando hai finito questo capitolo della storia (0 = subito).
+Si apre dopo il capitolo: 8
+# A cosa sono deboli i nemici: fuoco, acqua, terra o luce.
+Debolezza: fuoco
+# Quattro nemici comuni (i primi due normali, gli ultimi due più forti), separati da virgole.
+Nemici: Segugio d'acciaio, Sentinella di ghiaccio, Mercenario del Branco, Cacciatore di Weapon X
+Boss: Sabretooth
+# Premio della prima vittoria sul boss: diamanti, oro, energia, clessidre (separati da virgole).
+Premio finale: 200 diamanti, 25000 oro, 35 energia
+
+# ---- RECLUTA (facoltativa: cancella queste righe se non la vuoi) ----
+Recluta: Logan
+# guerriero (rosso), mago (blu), arciere (verde), ladro (giallo)
+Classe: guerriero
+# abilità: esecuzione, legione, aura, scudo, cura, marea, pulizia, frecce, raffica, sbarramento, colore, fascino, fumo
+Abilità: esecuzione
+Nome abilità: Furia d'adamantio
+# passiva: attacco, furia, difesa, rigenerazione, pulizia, primo colpo, doppio colpo, stordimento, gemme
+Passiva: rigenerazione
+# rarità: bronzo, argento, oro
+Rarità: oro
+Arriva al livello: 5
+Descrizione recluta: Un solitario dagli artigli indistruttibili che guarisce da ogni ferita, ma non riesce a dimenticare chi era.
+Frasi: Non farmi estrarre gli artigli. | Ho già visto troppi inverni così. | Se cadi, rialzati. Io lo faccio sempre.
+
+# ---- LIVELLI (da 3 a 12; l'ultimo è il boss) ----
+# Chi parla: scrivi il nome e i due punti. Brace, Nerea, Silvana, Aurea, Lumen e le altre reclute hanno già il ritratto;
+# per gli altri personaggi carica un'immagine «ritratto_<nome>» (es. ritratto_Pisolo.png), altrimenti compare l'iniziale.
+
+== Livello 1: La pista nella bufera
+Situazione: Tracce fresche nella neve portano a un avamposto abbandonato tra i ghiacci.
+Prima:
+Brace: Fa un freddo cane qui. Almeno qualcosa può scaldarci... tipo fare a pezzi qualcuno.
+Nerea: Il vento copre ogni suono. Occhi aperti, non siamo soli.
+Dopo:
+Silvana: Quei segugi hanno piastre metalliche sotto il pelo. Non sono animali comuni.
+
+== Livello 2: La foresta dei pini spezzati
+Situazione: Alberi squarciati da vecchi scontri nascondono trappole e sentinelle immobili.
+Prima:
+Lumen: Qui nessuno ha usato una semplice spada. Guardate quei tagli netti nel legno.
+Dopo:
+Nerea: Qualcuno ha tenuto prigioniero qui chi conosceva questo posto.
+
+== Livello 3: I tunnel di Weapon X
+Situazione: Vecchi corridoi sotterranei pieni di vasche rotte e guardie armate.
+Prima:
+Brace: Che posto deprimente. Filo spinato, tubi e cattivi umori.
+
+== Livello 4: La baita tra i ghiacci
+Situazione: Una piccola baita di legno. Dentro, un uomo burbero affila qualcosa al bagliore del fuoco.
+Prima:
+Logan: Girate i tacchi, ragazze. Non ho voglia di fare da balia a nessuno.
+Aurea: Non sembri proprio una guida turistica. Cosa nascondi qui?
+Logan: Solo un passato che non vuole restare sepolto. Mi chiamo Logan.
+Dopo:
+Logan: Se andate verso la fortezza, vi serve qualcuno che sappia incassare i colpi. Vengo con voi.
+
+== Livello 5: Il passo del Branco
+Situazione: Mercenari appostati sulle creste lanciano dardi e bloccano il sentiero.
+Prima:
+Silvana: Ci hanno circondati dall'alto. Muoviamoci in fretta.
+
+== Livello 6: Le porte della fortezza
+Situazione: Un portone blindato sorvegliato dalle unità più pesanti del programma.
+Prima:
+Logan: Dietro questa porta c'è il bastardo che ha reso la mia vita un inferno.
+
+== Livello 7: Sabretooth
+Situazione: Nell'arena innevata, un colosso feroce aspetta con gli artigli già sguainati.
+Prima:
+Sabretooth: Ancora a giocare all'eroe, cucciolo? Qui finisce tutto nel sangue.
+Logan: Stavolta non scappo, Creed. E non lo farai neanche tu.
+Dopo:
+Logan: È finita. Almeno per oggi. Grazie per non avermi lasciato solo.
+Nerea: Non avevamo intenzione di farlo. Andiamo via da questo posto.
