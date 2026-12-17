@@ -22,6 +22,8 @@ D = os.path.join(ROOT, 'docs', 'img') + os.sep
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 KEYS = ['bg', 'boss_sprite', 'boss_carta', 'recluta_suprema', 'reboss_sprite', 'reboss_carta'] + [f'mob{i}' for i in range(4)] + [f'mob{i}_carta' for i in range(4)]
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
+_NO = os.path.join(ROOT, 'tools', 'grafica', 'varianti_no.txt')
+NO = set(l.strip() for l in open(_NO) if l.strip() and not l.startswith('#')) if os.path.exists(_NO) else set()   # scartate a mano
 
 def rec_of(pre):
     return 'befana' if pre == 'xm' else (CAP.get(str(int(pre[1:]))) or {}).get('rec')
@@ -41,7 +43,7 @@ def target(pre, key):
 def make(pre, key, path, rec=None):
     """crea la variante da un file grezzo; restituisce il nome del file creato (o None)"""
     kind, cur, out = target(pre, key)
-    if not kind: return None
+    if not kind or (out if kind != 'spr' else f'spr_{out}.webp') in NO: return None
     im = Image.open(path).convert('RGB')
     if kind == 'bg':
         w, h = im.size; s = min(w, h); im.crop((0, h - s, s, h)).resize((720, 720), Image.LANCZOS).save(D + out, quality=84)
@@ -96,7 +98,8 @@ def backfill():
         files = [os.path.join(d, f) for f in os.listdir(d) if f.lower().endswith(EXT)]
         for key in KEYS:
             kind, cur, out = target(pre, key)
-            if not kind or os.path.exists(D + (out if kind != 'spr' else f'spr_{out}.webp')): continue
+            fo = out if kind != 'spr' else f'spr_{out}.webp'
+            if not kind or fo in NO or os.path.exists(D + fo): continue
             rx = re.compile(r'(?<![a-z0-9])' + pre + '_' + key + r'(?!_carta|_sprite)(?=[^a-z0-9]|$)')
             altri = scegli([p for p in files if rx.search(os.path.basename(p).lower())], cur, kind)
             if altri: fatti.append(make(pre, key, altri[0]))
