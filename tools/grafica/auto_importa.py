@@ -5,6 +5,8 @@ Nomi dei file (png, jpg o webp; maiuscole indifferenti, il resto del nome viene 
   cNN_bg  cNN_map  cNN_mob0..cNN_mob3  cNN_mob0_carta..cNN_mob3_carta  cNN_boss_carta  cNN_boss_sprite
   cNN_recluta_carta  cNN_recluta_chibi  cNN_recluta_suprema  cNN_recluta_v1_carta  cNN_recluta_v1_chibi
   item_<numero>                      (un oggetto: es. item_20530)
+  evento di Natale: xm_ + le chiavi dei capitoli (recluta = Befana) e xm_reboss_sprite, xm_reboss_carta, xm_babbo_vero, xm_krampus,
+  xm_pinolo, xm_costume_<brace|nerea|silvana|aurea>_<carta|chibi>
 Se per la stessa immagine carichi più versioni (es. _1 e _2), viene usata quella con _ok nel nome, altrimenti la prima in ordine
 alfabetico; le altre restano come alternative in art-raw/cNN o art-raw/items.
 Aggiungendo _f prima dell'estensione l'immagine viene specchiata (es. c14_mob2_f.png, se il nemico guarda dalla parte sbagliata).
@@ -13,7 +15,7 @@ Lo script le converte nei formati del gioco (ritaglio, scontorno degli sprite, m
 sposta i grezzi in art-raw/cNN o art-raw/items e scrive un resoconto in art-raw/ultimo_import.txt.
 Lo esegue da solo GitHub (.github/workflows/importa-immagini.yml) a ogni caricamento; poi tools/build.py
 ricostruisce il gioco, che attiva da solo i capitoli e le reclute con tutte le immagini."""
-import os, re, sys, json, glob, shutil, tempfile
+import os, re, sys, json, glob, shutil, tempfile, subprocess
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'grafica'))
@@ -22,8 +24,21 @@ import importa as IMP
 INBOX = os.path.join(ROOT, 'art-raw', 'da-importare')
 KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta', 'mob2_carta', 'mob3_carta', 'boss_carta', 'boss_sprite',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
+XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
+
+def natale_extra(key, path, flip):
+    """pezzi dell'evento di Natale che non esistono nei capitoli: Re dei Topi (boss intermedio), ritratti, costumi delle eroine"""
+    im = Image.open(path).convert('RGB')
+    if flip: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    D = os.path.join(ROOT, 'docs', 'img') + os.sep
+    spr = lambda name: (im.save(os.path.join(ROOT, 'art-raw', 'sprites', f'spr_{name}.png')), subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'cut_sprite.py'), name], check=True))
+    if key == 'reboss_sprite': spr('xm_m')
+    elif key == 'reboss_carta': IMP.fit(im, 420, 630, D + 'ill_xm_m.jpg', top=True)
+    elif key in ('babbo_vero', 'krampus', 'pinolo'): IMP.pt(im, D + 'pt_xm_' + {'babbo_vero': 'babbo'}.get(key, key) + '.jpg')
+    elif key.endswith('_carta'): IMP.fit(im, 400, 600, D + 'xm_' + key.split('_')[1] + 'Card.jpg', top=True)
+    elif key.endswith('_chibi'): spr('xm_' + key.split('_')[1])
 
 def archivia(path, sub):
     d = os.path.join(ROOT, 'art-raw', sub); os.makedirs(d, exist_ok=True); shutil.move(path, os.path.join(d, os.path.basename(path)))
@@ -31,13 +46,15 @@ def archivia(path, sub):
 def main():
     os.makedirs(INBOX, exist_ok=True); os.makedirs(os.path.join(ROOT, 'art-raw', 'sprites'), exist_ok=True)
     files = sorted([os.path.join(INBOX, f) for f in os.listdir(INBOX) if f.lower().endswith(EXT)] +
-                   [os.path.join(ROOT, 'art-raw', f) for f in os.listdir(os.path.join(ROOT, 'art-raw')) if f.lower().endswith(EXT) and re.match(r'(c\d{2,3}_|item_)', f.lower())],
+                   [os.path.join(ROOT, 'art-raw', f) for f in os.listdir(os.path.join(ROOT, 'art-raw')) if f.lower().endswith(EXT) and re.match(r'(c\d{2,3}_|item_|xm_)', f.lower())],
                    key=lambda p: os.path.basename(p).lower())
     report, gruppi = [], {}
     for path in files:
         f = os.path.basename(path); low = f.lower()
         m = re.search(r'item_(\d{4,6})', low)
         if m: gruppi.setdefault(('item', m.group(1)), []).append(path); continue
+        m = re.search(r'(?<![a-z0-9])xm_(' + '|'.join(sorted(KEYS + XKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
+        if m: gruppi.setdefault(('xm', m.group(1)), []).append(path); continue
         m = re.search(r'(c\d{2,3})_(' + '|'.join(sorted(KEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if not m:
             report.append(f'{f} -> NON RICONOSCIUTO (nome non valido), lasciato dov\'era'); continue
@@ -54,19 +71,21 @@ def main():
             IMP.fit(im, 240, 360, os.path.join(ROOT, 'docs', 'img', f'item_{key}.jpg'))
             report.append(f'{os.path.basename(path)} -> item_{key}.jpg')
             archivia(path, sub)
+        elif pre == 'xm' and key in XKEYS:
+            natale_extra(key, path, flip); report.append(f'{os.path.basename(path)} -> evento di Natale ({key})'); archivia(path, 'xm')
         else:
             chapters.setdefault(pre, {})[key] = (path, flip)
         for p in altri:
             report.append(f'{os.path.basename(p)} -> alternativa non usata, archiviata in art-raw/{sub}'); archivia(p, sub)
     for pre, F in chapters.items():
-        c = str(int(pre[1:])); rec = (CAP.get(c) or {}).get('rec')
+        c = 'Natale' if pre == 'xm' else str(int(pre[1:])); rec = 'befana' if pre == 'xm' else (CAP.get(c) or {}).get('rec')
         tmp = tempfile.mkdtemp(); scelte = []
         for key, (path, flip) in F.items():
             shutil.copy(path, os.path.join(tmp, f'1__{pre}_{key}__x_1.png' if path.lower().endswith('.png') else f'1__{pre}_{key}__x_1.jpg'))
             scelte.append(f'{key}=1' + ('f' if flip else ''))
         IMP.importa(tmp, pre, ','.join(scelte), rec)
         for key, (path, flip) in F.items():
-            report.append(f'{os.path.basename(path)} -> capitolo {c} ({key})'); archivia(path, pre)
+            report.append(f'{os.path.basename(path)} -> {"evento di Natale" if pre == "xm" else "capitolo " + c} ({key})'); archivia(path, pre)
     with open(os.path.join(ROOT, 'art-raw', 'ultimo_import.txt'), 'w', encoding='utf-8') as o:
         o.write('Ultimo import automatico\n\n' + ('\n'.join(report) if report else 'Nessun file da importare.') + '\n')
     print('\n'.join(report) or 'niente da importare')

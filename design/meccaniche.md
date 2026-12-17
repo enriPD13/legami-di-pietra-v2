@@ -49,6 +49,12 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   - la vita si conserva con +20% tra un piano e l'altro;
   - se perdi o ti fermi, si ricomincia dal piano 1; 6 di energia per corsa;
   - oro a ogni piano, premi del record ai piani 3/5/7/9, Variante 1 al piano 10.
+- **Eventi a tema (dic 2026, `eventi.js`):** pulsante «Eventi» della lobby al posto di Gilda.
+  - **Natale al Polo Nord**: ogni anno dal 1/12 al 31/01; 12 livelli (`xm-D-N`, capitoli `XN0-2` in `BCH`) con 3 difficoltà = tratti della storia 3→12, 18→42, 45→90; energia normale.
+  - Boss: Re dei Topi (liv. 6, arriva la Befana, recluta esclusiva Mago) e falso Babbo Natale (liv. 12).
+  - Premi: Fiocchi di neve (8/16/28 a vittoria, ×3 boss, ×2 prima volta) → Negozio natalizio; barra a soglia (10 premi fino a 2000 ❄); Buste natalizie (3 premi, probabilità dichiarate); premio garantito sui boss.
+  - Set natalizio (32 oggetti, id 90010-90047, Leggendario, statistiche sul punto della storia raggiunto + 6, abilità proprie `sab`); costumi delle 4 eroine (+5% ATK e Vita); gemme innevate nei livelli dell'evento.
+  - Stato in `S.ev.natale` (fio, tk, skin, on, got; bar/barGot/shop si azzerano a ogni Natale).
 - **Salvataggio:** `localStorage`, chiave `valle-lucciole-v1`, versione `v:1`, migrazioni a flag (`it2`, `it3`, `st7`).
 
 ## Regole dell'area
@@ -142,3 +148,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 2026-12-10 (da sessione Grafica): Suprema di Nausicaa «Onda dei Feaci» (k skill, 3 abilità: colpisce tutti ATK ×3,5 e ripulisce la board); RC_ART nausicaa completo.
 - 2026-12-10 (da sessione Grafica): Suprema di Hiram I «Tesoro di Tiro» (14 gemme gialle: colpisce tutti ATK ×4, critici garantiti 2 turni).
 - 16/12: (da grafica) `build.py` genera `ARTF`/`EP_NAMES`; `EP_ART` e `RC_ART` si completano in automatico dai file presenti in `docs/img`.
+- 17/12: evento «Natale al Polo Nord» (eventi.js) con pulsante Eventi, 12 livelli × 3 difficoltà, Befana, set natalizio, costumi, negozio, barra, buste; test `tools/test/natale.py`.

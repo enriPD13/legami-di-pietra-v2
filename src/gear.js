@@ -45,7 +45,7 @@ const SETAB={
 /* armi con abilità: l'arma del set raro di ogni mondo 1-11 e l'arma di ogni set Leggendario dei capitoli */
 const ABIL={};ITEMS.forEach(it=>{if(!GSLOT[0].k.includes(it.k))return;if(it.w&&it.rare)ABIL[it.id]=WABIL[it.w];else if(it.c&&SETS[it.set].t===3)ABIL[it.id]=WABIL[1+it.c%11]});
 /* abilità del set completo (8 pezzi): set dei mondi 1-11, set Epici e Leggendari dei capitoli */
-const setAb=key=>{if(key[0]==='w')return SETAB[+key.slice(1).split('-')[0]];const q=SETS[key];return q&&q.t>=2?SETAB[1+(q.c+q.t)%11]:null};
+const setAb=key=>{if(key[0]==='w')return SETAB[+key.slice(1).split('-')[0]];const q=SETS[key];return q&&q.sab?q.sab:q&&q.t>=2?SETAB[1+(q.c+q.t)%11]:null};
 /* bonus di set: 3 pezzi Difesa, 5 pezzi Critico, 8 pezzi l'abilità del mondo */
 const SETB=[[3,'def',3,'Difesa +3%'],[5,'crit',6,'Critico +6%'],[8,'ab',0,'abilità del set']];
 const setStrip=t=>t.replace(/^(della |delle |del |dello |degli |dei |dell'|di )/,'');
@@ -114,12 +114,12 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${Math.min(100,st.lv/plv()*100)}%"></em><small>Liv. ${st.lv}/${plv()}</small></span></button>`
-  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
+  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':x.ev?'Evento di Natale, livello 6':(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
- <div class="idet" style="--q:${RK[it.s||0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[it.s||0].n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
+ <div class="idet" style="--q:${RK[it.s||0].c}"><div class="idh"><b>${esc(it.n)}</b><span>${RK[it.s||0].n} · ${GSLOT[k].n} · ${CLS[it.cls]}</span>${it.set?`<span class="iset"><i style="background:${CLSC[it.cls]}"></i>${esc(setName(it.set))} · ${it.ev?'Evento di Natale':it.c?esc(CHAPTERS[it.c].lab||'capitolo '+it.c):'mondo '+it.w} · set da ${CLS[it.cls]}</span>`:''}</div>
  <div class="idb"><div>${itemTile(it.id,{u,big:1})}</div><div class="ids">
   ${row('Attacco',it.atk*m,cu?cu.atk*cm:0)}${row('Vita',it.hp*m,cu?cu.hp*cm:0)}
   ${Object.keys(SECN).map(s=>row(SECN[s][0],s==='rapid'?(m<1?0:sec[s]):Math.round(sec[s]*m),cs?(s==='rapid'?(cm<1?0:cs[s]):Math.round(cs[s]*cm)):0,s==='rapid'?' turni':'%')).join('')}
