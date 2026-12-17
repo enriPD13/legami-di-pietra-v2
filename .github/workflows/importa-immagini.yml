@@ -1,9 +1,9 @@
-# Converte le immagini caricate a mano in art-raw/da-importare/ e ricostruisce il gioco (docs/index.html)
+# Converte le immagini caricate a mano (art-raw/da-importare/ o art-raw/) e i capitoli bonus (bonus/<nome>/), poi ricostruisce il gioco
 name: Importa immagini
 on:
   push:
     branches: [main]
-    paths: ['art-raw/da-importare/**', 'art-raw/*.png', 'art-raw/*.jpg', 'art-raw/*.jpeg', 'art-raw/*.webp', 'art-raw/*.PNG', 'art-raw/*.JPG', '!art-raw/da-importare/LEGGIMI.md']
+    paths: ['art-raw/da-importare/**', 'art-raw/*.png', 'art-raw/*.jpg', 'art-raw/*.jpeg', 'art-raw/*.webp', 'art-raw/*.PNG', 'art-raw/*.JPG', '!art-raw/da-importare/LEGGIMI.md', 'bonus/**', '!bonus/**/controllo.txt', '!bonus/LEGGIMI.md']
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,6 +19,8 @@ jobs:
       - run: pip install pillow numpy scipy "rembg[cpu]"
       - name: Converte le immagini
         run: python tools/grafica/auto_importa.py
+      - name: Capitoli bonus fai da te
+        run: python tools/grafica/bonus_fai.py
       - name: Ricostruisce il gioco e salva
         run: |
           git config user.name "importa-immagini"

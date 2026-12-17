@@ -26,7 +26,9 @@ _NO = os.path.join(ROOT, 'tools', 'grafica', 'varianti_no.txt')
 NO = set(l.strip() for l in open(_NO) if l.strip() and not l.startswith('#')) if os.path.exists(_NO) else set()   # scartate a mano
 
 def rec_of(pre):
-    return 'befana' if pre == 'xm' else (CAP.get(str(int(pre[1:]))) or {}).get('rec')
+    if pre == 'xm': return 'befana'
+    if not pre[1:].isdigit(): return None   # capitoli bonus fai da te
+    return (CAP.get(str(int(pre[1:]))) or {}).get('rec')
 
 def target(pre, key):
     """(tipo, file nel gioco già presente, file della variante)"""

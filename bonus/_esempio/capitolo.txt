@@ -1,0 +1,84 @@
+# ESEMPIO DI CAPITOLO BONUS — copia questa cartella con un altro nome (senza _ davanti) e cambia i testi.
+# Le righe che cominciano con # sono note e vengono ignorate.
+
+Titolo: La Valle dei Sogni
+Descrizione: Una valle fuori dal tempo, dove i sogni prendono forma e gli incubi danno la caccia ai sognatori.
+# Difficoltà = punto della storia a cui somigliano i nemici (da 1 a 104). 10 = facile, 40 = medio, 80 = difficile.
+Difficoltà: 20
+# Il capitolo compare in Battaglia → Mondi bonus quando hai finito questo capitolo della storia (0 = subito).
+Si apre dopo il capitolo: 5
+# A cosa sono deboli i nemici: fuoco, acqua, terra o luce.
+Debolezza: luce
+# Quattro nemici comuni (i primi due normali, gli ultimi due più forti), separati da virgole.
+Nemici: Lupo d'ombra, Gufo spettrale, Golem di muschio, Strega dei rovi
+Boss: Regina degli Incubi
+# Premio della prima vittoria sul boss: diamanti, oro, energia, clessidre (separati da virgole).
+Premio finale: 150 diamanti, 20000 oro, 30 energia
+
+# ---- RECLUTA (facoltativa: cancella queste righe se non la vuoi) ----
+Recluta: Morfea
+# guerriero (rosso), mago (blu), arciere (verde), ladro (giallo)
+Classe: mago
+# abilità: esecuzione, legione, aura, scudo, cura, marea, pulizia, frecce, raffica, sbarramento, colore, fascino, fumo
+Abilità: fascino
+Nome abilità: Ninna nanna
+# passiva: attacco, furia, difesa, rigenerazione, pulizia, primo colpo, doppio colpo, stordimento, gemme
+Passiva: rigenerazione
+# rarità: bronzo, argento, oro
+Rarità: argento
+Arriva al livello: 4
+Descrizione recluta: Custode dei sogni felici, è l'unica che sa la strada per uscire dalla valle.
+Frasi: Sogni d'oro! | Chiudete gli occhi, ci penso io. | Anche gli incubi hanno paura del buio.
+
+# ---- LIVELLI (da 3 a 12; l'ultimo è il boss) ----
+# Chi parla: scrivi il nome e i due punti. Brace, Nerea, Silvana, Aurea, Lumen e le altre reclute hanno già il ritratto;
+# per gli altri personaggi carica un'immagine «ritratto_<nome>» (es. ritratto_Pisolo.png), altrimenti compare l'iniziale.
+
+== Livello 1: Il sentiero di nebbia
+Situazione: La squadra si addormenta durante un viaggio e si risveglia in una valle piena di nebbia.
+Prima:
+Brace: Qualcuno mi spiega perché il cielo è viola?
+Aurea: Sto sognando. O sei tu nel mio sogno?
+Nerea: Peggio. Siamo tutte nello stesso sogno.
+Dopo:
+Silvana: I lupi sono fatti d'ombra. Svaniscono quando li colpisci.
+
+== Livello 2: Il bosco dei gufi
+Situazione: Nel bosco i gufi spettrali ripetono le paure di chi passa.
+Prima:
+Lumen: Quei gufi non sono miei parenti. Ci tengo a dirlo.
+Dopo:
+Nerea: Le loro voci ripetevano i nostri brutti pensieri. Qualcuno li manda.
+
+== Livello 3: Le rovine coperte di muschio
+Situazione: Antiche rovine sorvegliate da golem di muschio.
+Prima:
+Brace: Finalmente qualcosa di solido da colpire.
+
+== Livello 4: La casa della sognatrice
+Situazione: Una casetta illuminata. Dentro, qualcuno canta una ninna nanna.
+Prima:
+Morfea: Ferme! Se fate rumore, la Regina vi sente.
+Aurea: E tu chi saresti?
+Morfea: Morfea, custode dei sogni felici. Sono rimasta l'unica.
+Dopo:
+Morfea: Vengo con voi. Conosco la strada per il suo castello.
+
+== Livello 5: Il ponte dei rovi
+Situazione: Le streghe dei rovi hanno chiuso il ponte con spine nere.
+Prima:
+Silvana: Queste spine sono vive.
+
+== Livello 6: Le porte del castello
+Situazione: Il castello della Regina degli Incubi galleggia sopra la valle.
+Prima:
+Morfea: Dietro quelle porte c'è chi ha trasformato ogni sogno in incubo.
+
+== Livello 7: La Regina degli Incubi
+Situazione: Nella sala del trono, la Regina aspetta seduta su un mucchio di sogni rubati.
+Prima:
+Regina degli Incubi: Svegliarvi? Perché mai? Qui potete restare per sempre.
+Brace: Abbiamo un regno da salvare, fuori. E una colazione da fare.
+Dopo:
+Morfea: I sogni tornano ai loro padroni. Grazie, eroine.
+Nerea: Al risveglio non ci crederà nessuno.

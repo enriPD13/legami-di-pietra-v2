@@ -122,3 +122,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 2026-12-10: regola barra «Novità»: scorre solo nella schermata principale; uscendo si ferma (`newsStop` in show), tornando riparte sempre dall'inizio.
 - 17/12: (da meccaniche) storia dell'evento di Natale in `src/eventi.js` (XM_LV): lettera «B. N.», Elfo Pinolo, Re dei Topi, Befana, falso Babbo Natale = Krampus, citazione di Dickens «Bah! Sciocchezze!».
 - 17/12: nei dialoghi Brace, Nerea, Silvana, Aurea, Grifo e gli eroi delle buste (Kaori ecc.) parlano con il ritratto dell'illustrazione (`pt_<id>.jpg`) invece dello sprite ritagliato `dlg_`, come le reclute; lo sprite resta solo se manca il ritratto.
+- 17/12: (da meccaniche) i capitoli bonus fai da te hanno storia e dialoghi scritti da Enrico in `bonus/<nome>/capitolo.txt` (formato in `bonus/_esempio`).
