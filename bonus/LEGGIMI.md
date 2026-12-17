@@ -5,6 +5,7 @@ Un capitolo bonus è una cartella qui dentro: `bonus/<nome>/`. Compare nel gioco
 ## Come si crea
 1. Su GitHub apri `bonus/_esempio/capitolo.txt`, copiane il contenuto.
 2. **Add file → Create new file**, nome `bonus/valle-dei-sogni/capitolo.txt` (la cartella si crea da sola), incolla e cambia i testi. **Commit changes**.
+   Nel nome della cartella usa solo lettere, numeri e trattini: niente spazi, `< > : " / \ | ? *` (su Windows impediscono di scaricare il progetto).
 3. Carica le immagini nella stessa cartella (**Add file → Upload files**). Il nome del file deve **cominciare** con la chiave:
 
 | Chiave | Cosa | Formato |
