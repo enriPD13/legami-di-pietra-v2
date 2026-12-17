@@ -3,7 +3,7 @@ name: Importa immagini
 on:
   push:
     branches: [main]
-    paths: ['art-raw/da-importare/**']
+    paths: ['art-raw/da-importare/**', 'art-raw/*.png', 'art-raw/*.jpg', 'art-raw/*.jpeg', 'art-raw/*.webp', 'art-raw/*.PNG', 'art-raw/*.JPG', '!art-raw/da-importare/LEGGIMI.md']
   workflow_dispatch:
 permissions:
   contents: write
@@ -30,5 +30,9 @@ jobs:
           python tools/build.py
           git add -A
           git commit -m "build" || true
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            git pull --rebase -X theirs || { git checkout --theirs docs/index.html 2>/dev/null; python tools/build.py; git add -A; GIT_EDITOR=true git rebase --continue || true; }
+            python tools/build.py; git add -A; git commit -m "build" || true
+            git push && exit 0; sleep 5
+          done
+          exit 1

@@ -6,7 +6,7 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 1. Come generare
 
 1. Copia il prompt (blocco grigio) in un generatore di immagini. Ogni prompt **comincia già con il nome del file** (es. `c14_mob0, ...` o `item_20560, ...`): con l'estensione «Perchance Automation» il file scaricato prende quel nome da solo.
-2. Formato: **verticale 2:3** per carte e illustrazioni, **quadrato** per chibi/sprite e oggetti, **orizzontale 16:9** per sfondo (`_bg`) e mappa (`_map`).
+2. Formato: **verticale 2:3** per carte, chibi/sprite e oggetti; **orizzontale 16:9** per lo sfondo (`_bg`, altrimenti viene tagliato e sgranato); la mappa può restare verticale. Se il generatore lo permette, usa la risoluzione più alta.
 3. Ordine consigliato per ogni personaggio: **prima la carta, poi il chibi**, così il chibi copia lo stesso costume.
 4. Se un nemico nello sprite guarda a destra, aggiungi `_f` al nome (es. `c14_mob2_f.png`): l'importatore lo specchia. In battaglia i **nemici guardano a sinistra**, gli **eroi a destra**.
 5. Regole fisse: eroine adulte e glamour ma **petto e inguine sempre coperti**, chibi mai sessualizzati, Kaori sempre vestita, nessun personaggio protetto da copyright, colori delle classi **Guerriero rosso, Ladro giallo, Mago blu, Arciere verde**.
@@ -31,10 +31,11 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 3. Dove caricarle perché entrino nel gioco
 
 1. Apri **github.com/enriPD13/legami-di-pietra-v2** → cartella `art-raw/da-importare/`.
-2. **Add file → Upload files**, trascina le immagini (meglio da computer; anche decine alla volta), poi **Commit changes**.
+2. **Add file → Upload files**, trascina (va bene anche direttamente in `art-raw/`) le immagini (meglio da computer; anche decine alla volta), poi **Commit changes**.
 3. Parte da solo il robot «Importa immagini» (scheda **Actions**): ritaglia il fondo bianco, ridimensiona, converte, sposta gli originali in `art-raw/cNN/` o `art-raw/items/`, ricostruisce il gioco e lo pubblica. In 2–4 minuti il gioco aggiornato è su **https://enripd13.github.io/legami-di-pietra-v2/**.
-4. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
-5. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
+4. Se carichi più versioni della stessa immagine (es. `_1` e `_2`) viene usata la prima; per sceglierne un'altra aggiungi `_ok` al nome di quella buona prima di caricarla. Le altre restano archiviate in `art-raw/cNN/` come alternative.
+5. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
+6. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
 
 **Quando un capitolo si accende:** solo quando ci sono tutti e 12 i pezzi (sfondo, mappa, 4 sprite, 4 carte, sprite e carta del boss). Fino ad allora il capitolo usa la grafica provvisoria, quindi puoi caricare a pezzi senza rompere nulla.
 **Quando una recluta si accende:** basta il chibi; carta, suprema e seconda versione si aggiungono appena ci sono.
@@ -63,73 +64,7 @@ Flusso consigliato: **Perchance Automation** per oggetti e chibi (tanti e sempli
 
 *Ambientazione:* Phoenician thalassocracy, Carthage war harbor, sea gods, storms
 
-
-### Oggetti (16 da fare, uno per immagine)
-
-- **item_20530** · Scettro delle maree di Tanit
-  ```
-  item_20530, a single Phoenician thalassocracy mage mage's magic staff, dyed blue, epic, ornate with glowing details, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20531** · Diadema di Tanit
-  ```
-  item_20531, a single Phoenician thalassocracy mage mage's diadem, dyed blue, epic, ornate with glowing details, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20532** · Veste di Tanit
-  ```
-  item_20532, a single Phoenician thalassocracy mage mage's robe, dyed blue, epic, ornate with glowing details, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20537** · Calzari di Tanit
-  ```
-  item_20537, a single Phoenician thalassocracy mage mage's slippers, dyed blue, epic, ornate with glowing details, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20544** · Rotella della Vedetta del faro
-  ```
-  item_20544, a single Phoenician thalassocracy archer archer's buckler, dyed green, legendary, magnificent with radiant aura, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20545** · Collana della Vedetta del faro
-  ```
-  item_20545, a single Phoenician thalassocracy archer archer's necklace, dyed green, legendary, magnificent with radiant aura, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20546** · Anello della Vedetta del faro
-  ```
-  item_20546, a single Phoenician thalassocracy archer archer's ring, dyed green, legendary, magnificent with radiant aura, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20547** · Stivali della Vedetta del faro
-  ```
-  item_20547, a single Phoenician thalassocracy archer archer's boots, dyed green, legendary, magnificent with radiant aura, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20550** · Stelle di conchiglia del Corsaro del Mare di Mezzo
-  ```
-  item_20550, a single Phoenician thalassocracy rogue rogue's throwing weapons, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20551** · Cappuccio del Corsaro del Mare di Mezzo
-  ```
-  item_20551, a single Phoenician thalassocracy rogue rogue's hood, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20552** · Giubba del Corsaro del Mare di Mezzo
-  ```
-  item_20552, a single Phoenician thalassocracy rogue rogue's jerkin, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20553** · Guanti del Corsaro del Mare di Mezzo
-  ```
-  item_20553, a single Phoenician thalassocracy rogue rogue's gloves, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20554** · Brocchiere del Corsaro del Mare di Mezzo
-  ```
-  item_20554, a single Phoenician thalassocracy rogue rogue's small buckler, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20555** · Ciondolo del Corsaro del Mare di Mezzo
-  ```
-  item_20555, a single Phoenician thalassocracy rogue rogue's pendant, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20556** · Anello del Corsaro del Mare di Mezzo
-  ```
-  item_20556, a single Phoenician thalassocracy rogue rogue's ring, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
-- **item_20557** · Stivali del Corsaro del Mare di Mezzo
-  ```
-  item_20557, a single Phoenician thalassocracy rogue rogue's boots, dyed yellow, common, simple materials, made with the materials and craft typical of Phoenician thalassocracy, Carthage war harbor, sea gods, storms, displayed alone on a stone pedestal, background evoking Phoenician thalassocracy, Carthage war harbor, sea gods, storms, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
-  ```
+Già completo nel gioco.
 
 ---
 

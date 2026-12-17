@@ -6,7 +6,7 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 1. Come generare
 
 1. Copia il prompt (blocco grigio) in un generatore di immagini. Ogni prompt **comincia già con il nome del file** (es. `c14_mob0, ...` o `item_20560, ...`): con l'estensione «Perchance Automation» il file scaricato prende quel nome da solo.
-2. Formato: **verticale 2:3** per carte e illustrazioni, **quadrato** per chibi/sprite e oggetti, **orizzontale 16:9** per sfondo (`_bg`) e mappa (`_map`).
+2. Formato: **verticale 2:3** per carte, chibi/sprite e oggetti; **orizzontale 16:9** per lo sfondo (`_bg`, altrimenti viene tagliato e sgranato); la mappa può restare verticale. Se il generatore lo permette, usa la risoluzione più alta.
 3. Ordine consigliato per ogni personaggio: **prima la carta, poi il chibi**, così il chibi copia lo stesso costume.
 4. Se un nemico nello sprite guarda a destra, aggiungi `_f` al nome (es. `c14_mob2_f.png`): l'importatore lo specchia. In battaglia i **nemici guardano a sinistra**, gli **eroi a destra**.
 5. Regole fisse: eroine adulte e glamour ma **petto e inguine sempre coperti**, chibi mai sessualizzati, Kaori sempre vestita, nessun personaggio protetto da copyright, colori delle classi **Guerriero rosso, Ladro giallo, Mago blu, Arciere verde**.
@@ -31,10 +31,11 @@ Si rigenera con `python3 tools/grafica/prompt_file.py` quando le regole grafiche
 ## 3. Dove caricarle perché entrino nel gioco
 
 1. Apri **github.com/enriPD13/legami-di-pietra-v2** → cartella `art-raw/da-importare/`.
-2. **Add file → Upload files**, trascina le immagini (meglio da computer; anche decine alla volta), poi **Commit changes**.
+2. **Add file → Upload files**, trascina (va bene anche direttamente in `art-raw/`) le immagini (meglio da computer; anche decine alla volta), poi **Commit changes**.
 3. Parte da solo il robot «Importa immagini» (scheda **Actions**): ritaglia il fondo bianco, ridimensiona, converte, sposta gli originali in `art-raw/cNN/` o `art-raw/items/`, ricostruisce il gioco e lo pubblica. In 2–4 minuti il gioco aggiornato è su **https://enripd13.github.io/legami-di-pietra-v2/**.
-4. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
-5. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
+4. Se carichi più versioni della stessa immagine (es. `_1` e `_2`) viene usata la prima; per sceglierne un'altra aggiungi `_ok` al nome di quella buona prima di caricarla. Le altre restano archiviate in `art-raw/cNN/` come alternative.
+5. Il resoconto è in `art-raw/ultimo_import.txt` (cosa è stato importato, cosa è stato scartato e perché).
+6. L'anteprima su Claude **non** si aggiorna da sola: chiedimelo quando vuoi rinfrescarla.
 
 **Quando un capitolo si accende:** solo quando ci sono tutti e 12 i pezzi (sfondo, mappa, 4 sprite, 4 carte, sprite e carta del boss). Fino ad allora il capitolo usa la grafica provvisoria, quindi puoi caricare a pezzi senza rompere nulla.
 **Quando una recluta si accende:** basta il chibi; carta, suprema e seconda versione si aggiungono appena ci sono.
