@@ -6,7 +6,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));S=lambda f:open
 import glob,re
 ART=sorted(int(re.search(r'item_(\d+)\.jpg',f).group(1)) for f in glob.glob(os.path.join(ROOT,'docs','img','item_*.jpg')) if int(re.search(r'item_(\d+)\.jpg',f).group(1))>=1000)
 # immagini presenti (per attivare da sole i capitoli e le reclute caricati a mano) e nomi dei nemici di ogni capitolo
-ARTF=sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT,'docs','img','*')) if re.match(r'(spr_c\d+_[0-3b]\.webp|spr_rc_\w+\.webp|hero_\w+Card\.jpg|sup_\w+\.jpg|v1_\w+Card\.jpg|bg_c\d+\.jpg|map_c\d+\.jpg|ill_c\d+_[0-3b]\.jpg|bg_xm\.jpg|map_xm\.jpg|spr_xm_\w+\.webp|ill_xm_\w+\.jpg|xm_\w+Card\.jpg|pt_xm_\w+\.jpg|pt_befana\.jpg)$',os.path.basename(f)))
+ARTF=sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT,'docs','img','*')) if re.match(r'(spr_c\d+_[0-3b]\.webp|spr_rc_\w+\.webp|hero_\w+Card\.jpg|sup_\w+\.jpg|v1_\w+Card\.jpg|bg_c\d+\.jpg|map_c\d+\.jpg|ill_c\d+_[0-3b]\.jpg|bg_xm\.jpg|map_xm\.jpg|spr_xm_\w+\.webp|ill_xm_\w+\.jpg|xm_\w+Card\.jpg|pt_\w+\.jpg)$',os.path.basename(f)))
 EPN={}
 for l in open(os.path.join(ROOT,'tools','grafica','guida_dati.txt'),encoding='utf-8'):
     if l[:1].isdigit():

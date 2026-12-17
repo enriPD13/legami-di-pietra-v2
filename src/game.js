@@ -361,7 +361,8 @@ Object.keys(ST7).map(Number).forEach(c=>{const bi=STAGES.findIndex(s=>s.ch===c&&
 
 Object.entries(GNOCCO).forEach(([id,q])=>{const st=STORY[id]=STORY[id]||{};if(q.pre)st.pre=[...(st.pre||[]),...q.pre];if(q.post)st.post=[...(st.post||[]),...q.post]});
 
-Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start&&!h.rc).map(h=>[h.id,{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
+/* nei dialoghi gli eroi parlano con il ritratto dell'illustrazione (pt_<id>.jpg); lo sprite ritagliato solo se il ritratto manca */
+Object.assign(SPK,Object.fromEntries(HEROES.filter(h=>!h.start&&!h.rc).map(h=>[h.id,ARTF.has('pt_'+h.id+'.jpg')?{n:h.name,img:'pt_'+h.id,side:'r'}:{n:h.name,img:'dlg_'+h.id,cut:1,side:'r'}])));
 Object.entries(RSTORY).forEach(([id,r])=>{const st=STORY[r.meet[0]]=STORY[r.meet[0]]||{};st.pre=[...(st.pre||[]),...r.meet[1]]});
 let joinStage=h=>h.join||h.ch+'-7',chStars=ch=>[1,2,3,4,5,6].reduce((a,i)=>a+(S.stars[ch+'-'+i]||0),0);
 
