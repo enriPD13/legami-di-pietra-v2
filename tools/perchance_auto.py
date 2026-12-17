@@ -5,10 +5,11 @@ aspetta che finisca e passa al blocco successivo. Ricorda da dove ripartire.
 PRIMA VOLTA (una sola volta, o se sposti/ridimensioni la finestra di Chrome):
     pip install pyautogui pyperclip pillow opencv-python
     python tools/perchance_auto.py --calibra
-  Ti chiede di portare il mouse, a turno, su tre punti del pannello AutoGen (hai 6 secondi per ognuno):
-    1) il riquadro dove si incollano i prompt
-    2) il pulsante «Initialize Batch»
-    3) la scritta «System Standing By.» (serve a capire quando il batch è finito)
+  Ti chiede di portare il mouse, a turno, su quattro punti del pannello AutoGen (hai 6 secondi per ognuno):
+    1) la scritta «Prompt Queue»
+    2) il riquadro dove si incollano i prompt
+    3) il pulsante «Initialize Batch»
+    4) la scritta «System Standing By.» (serve a capire quando il batch è finito)
   Del pulsante e della scritta salva una piccola foto: durante il lavoro li ritrova sullo schermo anche se il pannello
   scorre (dopo aver incollato i prompt la lista si allunga e il pulsante scende).
 
@@ -55,6 +56,7 @@ nome = lambda p: p.split(',')[0].strip().lower()
 
 TPL_START = os.path.join(QUI, 'perchance_auto_pulsante.png')
 TPL_FERMO = os.path.join(QUI, 'perchance_auto_fermo.png')
+TPL_CODA = os.path.join(QUI, 'perchance_auto_coda.png')
 
 def foto_attorno(p, w, h):
     return pyautogui.screenshot(region=(max(0, p[0] - w // 2), max(0, p[1] - h // 2), w, h))
@@ -78,6 +80,20 @@ def trova_scorrendo(c, tpl):
 
 def fermo(): return trova(TPL_FERMO) is not None
 
+def trova_coda(c):
+    """riporta il pannello in cima finché non vede la scritta «Prompt Queue»; restituisce il punto del riquadro dei prompt"""
+    for _ in range(8):
+        p = trova(TPL_CODA)
+        if p: return (p[0] + c['dbox'][0], p[1] + c['dbox'][1])
+        pyautogui.moveTo(*c.get('pannello', c['box'])); pyautogui.scroll(1500); time.sleep(.6)
+    return None
+
+def lista(box): return pyautogui.screenshot(region=(max(0, box[0] - 150), box[1] + 90, 300, 160)).convert('L')
+
+def cambiata(a, b):
+    import numpy as np
+    return float(np.abs(np.asarray(a, dtype=float) - np.asarray(b, dtype=float)).mean()) > 3
+
 def punto(testo, sec=6):
     print(f'\n→ Porta il mouse su: {testo}')
     for s in range(sec, 0, -1): print(f'   {s}…', end='\r'); time.sleep(1)
@@ -91,7 +107,8 @@ def calibra():
     altra = input('Il riquadro dove si incollano i prompt è in un\'altra scheda del pannello (es. Settings) rispetto a «Initialize Batch»? (s/n) ').strip().lower().startswith('s')
     if altra: c['tab_in'] = punto('la scheda del pannello dove si incollano i prompt (es. «Settings»)')
     else: c.pop('tab_in', None); c.pop('tab_dash', None)
-    c['box'] = punto('il riquadro dove si incollano i prompt' + (' (apri prima quella scheda)' if altra else ''))
+    q = punto('la scritta «Prompt Queue»' + (' (apri prima quella scheda)' if altra else '')); foto_attorno(q, 130, 26).save(TPL_CODA)
+    c['box'] = punto('il riquadro dove si incollano i prompt'); c['dbox'] = [c['box'][0] - q[0], c['box'][1] - q[1]]; c['pannello'] = c['box']
     if altra: c['tab_dash'] = punto('la scheda «Dashboard» del pannello')
     c['start'] = punto('il pulsante «Initialize Batch»')
     foto_attorno(c['start'], 150, 34).save(TPL_START)
@@ -100,11 +117,17 @@ def calibra():
     salva_conf(c); print('\nFatto. Ora lancia:  python tools/perchance_auto.py --dopo <ultimo prompt usato>')
 
 def incolla(c):
-    scorri(c, 3000)                                   # il pannello torna in cima: il riquadro dei prompt è al suo posto
     if c.get('tab_in'): pyautogui.click(*c['tab_in']); time.sleep(1)
-    pyautogui.click(*c['box']); pyautogui.hotkey('ctrl', 'a'); pyautogui.press('delete'); pyautogui.hotkey('ctrl', 'v'); time.sleep(1.5)
+    box = trova_coda(c)                                # torna in cima e ritrova il riquadro dei prompt
+    if not box: print('   non trovo la scritta «Prompt Queue»'); return False
+    prima = lista(box)
+    pyautogui.click(*box); pyautogui.hotkey('ctrl', 'a'); pyautogui.press('delete'); pyautogui.hotkey('ctrl', 'v'); time.sleep(2)
+    box2 = trova_coda(c) or box
+    if not cambiata(prima, lista(box2)):              # la lista dei prompt deve essere cambiata, altrimenti rifarebbe il blocco vecchio
+        print('   la coda non è cambiata, riprovo a incollare'); pyautogui.click(*box2); pyautogui.hotkey('ctrl', 'a'); pyautogui.press('delete'); pyautogui.hotkey('ctrl', 'v'); time.sleep(2)
+        if not cambiata(prima, lista(trova_coda(c) or box2)): print('   non riesco a incollare: mi fermo per non duplicare le immagini'); return False
     if c.get('tab_dash'): pyautogui.click(*c['tab_dash']); time.sleep(1)
-    p = trova_scorrendo(c, TPL_START)                 # il pulsante è sceso: lo cerco sullo schermo
+    p = trova_scorrendo(c, TPL_START)                 # il pulsante è sceso: lo cerco scorrendo in giù
     if not p: print('   non trovo il pulsante «Initialize Batch»'); return False
     pyautogui.click(*p); return True
 
@@ -131,7 +154,7 @@ def main():
     if a.calibra: return calibra()
     c = leggi_conf()
     if not all(k in c for k in ('box', 'start', 'stato')): sys.exit('Prima fai la calibrazione:  python tools/perchance_auto.py --calibra')
-    if not (os.path.exists(TPL_START) and os.path.exists(TPL_FERMO)): sys.exit('Rifai la calibrazione:  python tools/perchance_auto.py --calibra')
+    if not (os.path.exists(TPL_START) and os.path.exists(TPL_FERMO) and os.path.exists(TPL_CODA) and 'dbox' in c): sys.exit('Rifai la calibrazione:  python tools/perchance_auto.py --calibra')
     P = prompt()
     dopo = (a.dopo or c.get('ultimo') or '').lower().replace('item', 'item_').replace('item__', 'item_')
     i = 0
