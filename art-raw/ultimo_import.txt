@@ -1,3 +1,81 @@
 Ultimo import automatico
 
-Nessun file da importare.
+c18_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c18
+c18_recluta_carta__alessandro_magno__war_2.jpg -> alternativa non usata, archiviata in art-raw/c18
+c18_recluta_chibi__alessandro_magno__war_2.jpg -> alternativa non usata, archiviata in art-raw/c18
+item_20687__a_single_olympus_and_greek_t_2.jpg -> item_20687.jpg
+item_20690__a_single_olympus_and_greek_t_1.jpg -> item_20690.jpg
+item_20691__a_single_olympus_and_greek_t_1.jpg -> item_20691.jpg
+item_20692__a_single_olympus_and_greek_t_1.jpg -> item_20692.jpg
+item_20693__a_single_olympus_and_greek_t_1.jpg -> item_20693.jpg
+item_20694__a_single_olympus_and_greek_t_1.jpg -> item_20694.jpg
+item_20695__a_single_olympus_and_greek_t_1.jpg -> item_20695.jpg
+item_20696__a_single_olympus_and_greek_t_1.jpg -> item_20696.jpg
+item_20697__a_single_olympus_and_greek_t_1.jpg -> item_20697.jpg
+item_20700__a_single_olympus_and_greek_t_1.jpg -> item_20700.jpg
+item_20701__a_single_olympus_and_greek_t_1.jpg -> item_20701.jpg
+item_20702__a_single_olympus_and_greek_t_1.jpg -> item_20702.jpg
+item_20703__a_single_olympus_and_greek_t_1.jpg -> item_20703.jpg
+item_20704__a_single_olympus_and_greek_t_1.jpg -> item_20704.jpg
+item_20705__a_single_olympus_and_greek_t_1.jpg -> item_20705.jpg
+item_20706__a_single_olympus_and_greek_t_1.jpg -> item_20706.jpg
+item_20707__a_single_olympus_and_greek_t_1.jpg -> item_20707.jpg
+item_20710__a_single_olympus_and_greek_t_1.jpg -> item_20710.jpg
+item_20711__a_single_olympus_and_greek_t_1.jpg -> item_20711.jpg
+item_20712__a_single_olympus_and_greek_t_1.jpg -> item_20712.jpg
+item_20713__a_single_olympus_and_greek_t_1.jpg -> item_20713.jpg
+item_20714__a_single_olympus_and_greek_t_1.jpg -> item_20714.jpg
+item_20715__a_single_olympus_and_greek_t_1.jpg -> item_20715.jpg
+item_20716__a_single_olympus_and_greek_t_1.jpg -> item_20716.jpg
+item_20717__a_single_olympus_and_greek_t_1.jpg -> item_20717.jpg
+c18_bg__alexander_the_great_and_hellenis_1.jpg -> capitolo 18 (bg)
+c18_boss_carta__olimpiade_d_epiro__villa_1.jpg -> capitolo 18 (boss_carta)
+c18_boss_sprite__olimpiade_d_epiro__boss_1.jpg -> capitolo 18 (boss_sprite)
+c18_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 18 (map)
+c18_mob0__macedonian_phalangite_with_sar_1.jpg -> capitolo 18 (mob0)
+c18_mob0_carta__macedonian_phalangite_wi_1.jpg -> capitolo 18 (mob0_carta)
+c18_mob1__persian_immortal_guard__super__1.jpg -> capitolo 18 (mob1)
+c18_mob1_carta__persian_immortal_guard___1.jpg -> capitolo 18 (mob1_carta)
+c18_mob2__indian_war_elephant__super_def_1.jpg -> capitolo 18 (mob2)
+c18_mob2_carta__indian_war_elephant__fan_1.jpg -> capitolo 18 (mob2_carta)
+c18_mob3__scroll_wielding_alexandrian_sc_1.jpg -> capitolo 18 (mob3)
+c18_mob3_carta__scroll_wielding_alexandr_1.jpg -> capitolo 18 (mob3_carta)
+c18_recluta_carta__alessandro_magno__war_1.jpg -> capitolo 18 (recluta_carta)
+c18_recluta_chibi__alessandro_magno__war_1.jpg -> capitolo 18 (recluta_chibi)
+c18_recluta_suprema__alessandro_magno__w_1.jpg -> capitolo 18 (recluta_suprema)
+c18_bg__alexander_the_great_and_hellenis_2.jpg -> variante bg_c18_v.jpg
+c18_boss_carta__olimpiade_d_epiro__villa_2.jpg -> variante ill_c18_b_v.jpg
+c18_boss_sprite__olimpiade_d_epiro__boss_2.jpg -> variante spr_c18_b_v.webp
+c18_mob0__macedonian_phalangite_with_sar_2.jpg -> variante spr_c18_0_v.webp
+c18_mob0_carta__macedonian_phalangite_wi_2.jpg -> variante ill_c18_0_v.jpg
+c18_mob1__persian_immortal_guard__super__2.jpg -> variante spr_c18_1_v.webp
+c18_mob1_carta__persian_immortal_guard___2.jpg -> variante ill_c18_1_v.jpg
+c18_mob2__indian_war_elephant__super_def_2.jpg -> variante spr_c18_2_v.webp
+c18_mob2_carta__indian_war_elephant__fan_2.jpg -> variante ill_c18_2_v.jpg
+c18_mob3__scroll_wielding_alexandrian_sc_2.jpg -> variante spr_c18_3_v.webp
+c18_mob3_carta__scroll_wielding_alexandr_2.jpg -> variante ill_c18_3_v.jpg
+c18_recluta_suprema__alessandro_magno__w_2.jpg -> variante sup_alessandro_v.jpg
+item_20690__a_single_olympus_and_greek_t_2.jpg -> variante item_20690_v.jpg
+item_20691__a_single_olympus_and_greek_t_2.jpg -> variante item_20691_v.jpg
+item_20692__a_single_olympus_and_greek_t_2.jpg -> variante item_20692_v.jpg
+item_20693__a_single_olympus_and_greek_t_2.jpg -> variante item_20693_v.jpg
+item_20694__a_single_olympus_and_greek_t_2.jpg -> variante item_20694_v.jpg
+item_20695__a_single_olympus_and_greek_t_2.jpg -> variante item_20695_v.jpg
+item_20696__a_single_olympus_and_greek_t_2.jpg -> variante item_20696_v.jpg
+item_20697__a_single_olympus_and_greek_t_2.jpg -> variante item_20697_v.jpg
+item_20700__a_single_olympus_and_greek_t_2.jpg -> variante item_20700_v.jpg
+item_20701__a_single_olympus_and_greek_t_2.jpg -> variante item_20701_v.jpg
+item_20702__a_single_olympus_and_greek_t_2.jpg -> variante item_20702_v.jpg
+item_20703__a_single_olympus_and_greek_t_2.jpg -> variante item_20703_v.jpg
+item_20704__a_single_olympus_and_greek_t_2.jpg -> variante item_20704_v.jpg
+item_20705__a_single_olympus_and_greek_t_2.jpg -> variante item_20705_v.jpg
+item_20706__a_single_olympus_and_greek_t_2.jpg -> variante item_20706_v.jpg
+item_20707__a_single_olympus_and_greek_t_2.jpg -> variante item_20707_v.jpg
+item_20710__a_single_olympus_and_greek_t_2.jpg -> variante item_20710_v.jpg
+item_20711__a_single_olympus_and_greek_t_2.jpg -> variante item_20711_v.jpg
+item_20712__a_single_olympus_and_greek_t_2.jpg -> variante item_20712_v.jpg
+item_20713__a_single_olympus_and_greek_t_2.jpg -> variante item_20713_v.jpg
+item_20714__a_single_olympus_and_greek_t_2.jpg -> variante item_20714_v.jpg
+item_20715__a_single_olympus_and_greek_t_2.jpg -> variante item_20715_v.jpg
+item_20716__a_single_olympus_and_greek_t_2.jpg -> variante item_20716_v.jpg
+item_20717__a_single_olympus_and_greek_t_2.jpg -> variante item_20717_v.jpg
