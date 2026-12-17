@@ -78,19 +78,8 @@ ULTIMO CARICAMENTO
  - item_20757__a_single_wolverine_world_rog_1.jpg: nome non riconosciuto, lasciato lì
  - item_20757__a_single_wolverine_world_rog_2.jpg: nome non riconosciuto, lasciato lì
  - recluta_v1_carta__logan_wolverine__warri_1.jpg: nome non riconosciuto, lasciato lì
- - mob0__quadrupedal_cybernetic_robotic_hou_1.jpg -> mob0
- - mob0__quadrupedal_cybernetic_robotic_hou_2.jpg -> variante spr_kweaponx_0_v.webp
- - mob0_carta__quadrupedal_cybernetic_robot_1.jpg -> mob0_carta
- - mob0_carta__quadrupedal_cybernetic_robot_2.jpg -> variante ill_kweaponx_0_v.jpg
- - mob1__futuristic_military_riot_trooper_w_1.jpg -> mob1
- - mob1__futuristic_military_riot_trooper_w_2.jpg -> variante spr_kweaponx_1_v.webp
- - mob1_carta__futuristic_military_riot_tro_1.jpg -> mob1_carta
- - mob1_carta__futuristic_military_riot_tro_2.jpg -> variante ill_kweaponx_1_v.jpg
- - mob2__bulky_bald_cybernetic_mercenary_br_1.jpg -> mob2
- - mob2__bulky_bald_cybernetic_mercenary_br_2.jpg -> variante spr_kweaponx_2_v.webp
- - mob2_carta__bulky_bald_cybernetic_mercen_1.jpg -> mob2_carta
- - mob2_carta__bulky_bald_cybernetic_mercen_2.jpg -> variante ill_kweaponx_2_v.jpg
- - mob3__sleek_female_syndicate_hacker_and__1.jpg -> mob3
- - mob3__sleek_female_syndicate_hacker_and__2.jpg -> variante spr_kweaponx_3_v.webp
- - mob3_carta__sleek_female_syndicate_hacke_1.jpg -> mob3_carta
- - mob3_carta__sleek_female_syndicate_hacke_2.jpg -> variante ill_kweaponx_3_v.jpg
+ - mob0__quadrupedal_cybernetic_robotic_hou_2.jpg -> mob0
+ - mob1__futuristic_military_riot_trooper_w_2_f.jpg -> mob1
+ - mob2__bulky_bald_cybernetic_mercenary_br_1_f.jpg -> mob2
+ - mob2__bulky_bald_cybernetic_mercenary_br_2_f.jpg -> variante spr_kweaponx_2_v.webp
+ - mob3__sleek_female_syndicate_hacker_and__2_f.jpg -> mob3
