@@ -1,3 +1,5 @@
 # varianti scartate a mano (non vengono ricreate)
 spr_xm_0_v.webp
 spr_xm_3_v.webp
+spr_kweaponx_1_v.webp
+spr_kweaponx_3_v.webp

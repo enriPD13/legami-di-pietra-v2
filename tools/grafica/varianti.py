@@ -47,6 +47,7 @@ def make(pre, key, path, rec=None):
     kind, cur, out = target(pre, key)
     if not kind or (out if kind != 'spr' else f'spr_{out}.webp') in NO: return None
     im = Image.open(path).convert('RGB')
+    if kind in ('spr', 'ill') and re.search(r'_f(?=[^a-z0-9]|$)', os.path.basename(path).lower().rsplit('.', 1)[0] + '.'): im = im.transpose(Image.FLIP_LEFT_RIGHT)   # _f anche sulle varianti
     if kind == 'bg':
         w, h = im.size; s = min(w, h); im.crop((0, h - s, s, h)).resize((720, 720), Image.LANCZOS).save(D + out, quality=84)
     elif kind == 'ill': IMP.fit(im, 420, 630, D + out, top=True)
