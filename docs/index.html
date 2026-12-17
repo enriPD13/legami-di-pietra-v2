@@ -1223,10 +1223,10 @@ body:not(.nottl) header .engy .enclk{display:none}
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.342 · aggiornato il 17/12/2026 18:49</div>
+<div id="verTag">v2.340 · aggiornato il 17/12/2026 18:49</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261217184931';if(location.protocol==='file:')return;
+(function(){var B='20261217184937';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5135,7 +5135,7 @@ BONUS_FAI.forEach(B=>{const k=B.key,p=B.pre,N=B.lv.length,art=f=>ARTF.has(f);
  BONUS_AT[k]=B.need+1;if(!BONUS_ORDER.includes(k))BONUS_ORDER.push(k);
  /* chi parla: eroine e personaggi conosciuti per nome, poi boss, recluta e ritratti caricati; gli altri con l'iniziale */
  const byName={};Object.entries(SPK).forEach(([id,s])=>{if(s&&s.n)byName[s.n.toLowerCase()]=id});
- const spk=name=>{const l=name.toLowerCase();if(byName[l])return byName[l];const id=p+'_'+bfSlug(name);
+ const spk=name=>{const l=name.toLowerCase();if(['narratore','narratrice','narrazione','voce narrante'].includes(l)){if(!SPK.bfnar)SPK.bfnar={n:'Narrazione',ph:'✦',col:'#4a3d6a',side:'r'};return'bfnar'}if(byName[l])return byName[l];const id=p+'_'+bfSlug(name);
   if(!SPK[id]){const isB=l===B.boss.toLowerCase(),isR=B.rec&&l===B.rec.name.toLowerCase(),img=isB&&art('pt_'+bid+'.jpg')?'pt_'+bid:isR&&art('pt_'+B.rec.id+'.jpg')?'pt_'+B.rec.id:art('pt_'+id+'.jpg')?'pt_'+id:null;
    SPK[id]=img?{n:name,img,side:'r'}:{n:name,ph:name[0].toUpperCase(),col:isB?'#c0392b':'#7a5ab8',side:'r'}}return id};
  /* la recluta */

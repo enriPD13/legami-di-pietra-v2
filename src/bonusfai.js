@@ -19,7 +19,7 @@ BONUS_FAI.forEach(B=>{const k=B.key,p=B.pre,N=B.lv.length,art=f=>ARTF.has(f);
  BONUS_AT[k]=B.need+1;if(!BONUS_ORDER.includes(k))BONUS_ORDER.push(k);
  /* chi parla: eroine e personaggi conosciuti per nome, poi boss, recluta e ritratti caricati; gli altri con l'iniziale */
  const byName={};Object.entries(SPK).forEach(([id,s])=>{if(s&&s.n)byName[s.n.toLowerCase()]=id});
- const spk=name=>{const l=name.toLowerCase();if(byName[l])return byName[l];const id=p+'_'+bfSlug(name);
+ const spk=name=>{const l=name.toLowerCase();if(['narratore','narratrice','narrazione','voce narrante'].includes(l)){if(!SPK.bfnar)SPK.bfnar={n:'Narrazione',ph:'✦',col:'#4a3d6a',side:'r'};return'bfnar'}if(byName[l])return byName[l];const id=p+'_'+bfSlug(name);
   if(!SPK[id]){const isB=l===B.boss.toLowerCase(),isR=B.rec&&l===B.rec.name.toLowerCase(),img=isB&&art('pt_'+bid+'.jpg')?'pt_'+bid:isR&&art('pt_'+B.rec.id+'.jpg')?'pt_'+B.rec.id:art('pt_'+id+'.jpg')?'pt_'+id:null;
    SPK[id]=img?{n:name,img,side:'r'}:{n:name,ph:name[0].toUpperCase(),col:isB?'#c0392b':'#7a5ab8',side:'r'}}return id};
  /* la recluta */

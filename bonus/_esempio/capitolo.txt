@@ -33,10 +33,13 @@ Frasi: Sogni d'oro! | Chiudete gli occhi, ci penso io. | Anche gli incubi hanno 
 # ---- LIVELLI (da 3 a 12; l'ultimo è il boss) ----
 # Chi parla: scrivi il nome e i due punti. Brace, Nerea, Silvana, Aurea, Lumen e le altre reclute hanno già il ritratto;
 # per gli altri personaggi carica un'immagine «ritratto_<nome>» (es. ritratto_Pisolo.png), altrimenti compare l'iniziale.
+# Per la voce narrante scrivi «Narratore:» (compare con il simbolo ✦ al posto del ritratto).
+# «Situazione:» è il testo che si legge sulla scheda del livello prima di giocarlo.
 
 == Livello 1: Il sentiero di nebbia
 Situazione: La squadra si addormenta durante un viaggio e si risveglia in una valle piena di nebbia.
 Prima:
+Narratore: Quella notte, nessuna delle eroine ricordò di essersi addormentata.
 Brace: Qualcuno mi spiega perché il cielo è viola?
 Aurea: Sto sognando. O sei tu nel mio sogno?
 Nerea: Peggio. Siamo tutte nello stesso sogno.
