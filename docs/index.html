@@ -1338,14 +1338,17 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntsay{border:2px solid #f2c46a;background:linear-gradient(90deg,#7a1426f5,#3a0814f5);border-radius:18px}
 .ntch{flex-direction:column;gap:2px;padding:4px 2px}.ntch span{align-items:center}.ntch b{font-size:10px;max-width:100%}
 .ntb{width:min(100%,calc(100dvh - 320px - env(safe-area-inset-top) - env(safe-area-inset-bottom)))}
+.nti{width:1.25em;height:1.25em;object-fit:contain;vertical-align:middle;filter:drop-shadow(0 1px 1px #0008)}
+.ntc b .nti{width:2.4em;height:2.4em}.ntbig i .nti,.ntlanci i .nti{width:34px;height:34px}.nttime .nti{width:22px;height:22px}.ntrl .nti{width:22px;height:22px}
+.ntttl.logo{padding:0;line-height:0}.ntttl.logo img{max-width:100%;max-height:58px;object-fit:contain;filter:drop-shadow(0 3px 2px #000a)}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.602 · aggiornato il 18/12/2026 18:33</div>
+<div id="verTag">v2.604 · aggiornato il 18/12/2026 18:41</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261218183322';if(location.protocol==='file:')return;
+(function(){var B='20261218184112';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5865,6 +5868,10 @@ const NT_PRZ=[['gold',3],['dia',2],['en',1],['hg',1],['item',1],['card',1],['rol
 const NT_SPC=[['av',2],['in',2],['sc',1]];
 const NT_SPT={av:'Avanti di 4',in:'Indietro di 3',sc:'Scambio di posto con l\'avversario più vicino davanti'};
 const NT_ICO={gold:'🪙',dia:'💎',en:'⚡',hg:'⌛',item:'🗡',card:'🃏',roll:'🎲',av:'⏩',in:'⏪',sc:'🔀'};
+/* icone disegnate (docs/img/nt_ico_<nome>.webp, da art-raw/nt_ico_<nome>): se ci sono sostituiscono le emoji */
+const NT_IF={gold:'oro',dia:'diamanti',en:'energia',hg:'clessidra',item:'oggetto',card:'carta',roll:'lanci',av:'avanti',in:'indietro',sc:'scambio',time:'tempo',rules:'regole',shield:'scudo',home:'casa'};
+const NT_IE={time:'⏳',rules:'📜',shield:'🛡',home:'🏠'};
+const ntI=k=>{const f='nt_ico_'+(NT_IF[k]||k)+'.webp';return ARTF.has(f)?`<img class="nti" src="img/${f}" alt="">`:(NT_ICO[k]||NT_IE[k]||'')};
 function ntLayout(){const free=[...Array(40).keys()].filter(i=>i%10!==0&&i%10!==9),pick=()=>free.splice(Math.random()*free.length|0,1)[0],prize={},spec={};
  NT_PRZ.forEach(([k,n])=>{for(let j=0;j<n;j++)prize[pick()]=k});NT_SPC.forEach(([k,n])=>{for(let j=0;j<n;j++)spec[pick()]=k});return{prize,spec}}
 function ntPrizeRw(k){const m=1;if(k==='gold')return{k:'gold',v:Math.max(100,Math.round(goldRw(.5)/50)*50)};if(k==='dia')return{k:'dia',v:15};if(k==='en')return{k:'en',v:15};
@@ -5971,7 +5978,7 @@ let ntBusy=false;
 const ntCellPos=([x,y])=>`left:${1+(x+.5)/11*98}%;top:${1+(y+.5)/11*98}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
 function ntBoardHTML(g){let h='';
  NT_PATH.forEach(([x,y],a)=>{const st=a%10===0?a/10:-1,pz=g.prize[a],sp=g.spec[a];
-  h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${NT_ICO[pz]}</b>`:sp?`<b class="sp">${NT_ICO[sp]}</b>`:''}</i>`});
+  h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${ntI(pz)}</b>`:sp?`<b class="sp">${ntI(sp)}</b>`:''}</i>`});
  NT_LANE.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc ln" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
  NT_YARD.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc yd" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
  h+='<i class="ntmid"></i>';
@@ -5983,19 +5990,19 @@ const ntAvatar=pl=>pl===0?heroChibi(HERO[NT_TEAM[0]]):ntFoeImg(pl,0);
 function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
  const chip=(P,pl)=>{const h=ntHome(g,pl),im=ntAvatar(pl);return`<div class="ntch${pl===0?' me':''}" style="--pc:${P.c}"><i class="ntav"${im?` style="background-image:url(${im})"`:''}></i><span><b>${esc(NT_SHORT[pl])}</b><em>${[0,1,2,3].map(k=>`<u class="${k<h?'on':''}"></u>`).join('')}</em></span></div>`};
  return`<div class="ntw"><div class="nth">
-  <div class="ntlanci" title="${esc(ntNext())}"><i>🎲</i><b>${N.l}</b><small>${esc(ntNext())}</small></div>
-  <h2 class="ntttl"><span>Non t'arrabbiare</span></h2>
+  <div class="ntlanci" title="${esc(ntNext())}"><i>${ntI('roll')}</i><b>${N.l}</b><small>${esc(ntNext())}</small></div>
+  ${ARTF.has('nt_titolo.webp')?'<h2 class="ntttl logo"><img src="img/nt_titolo.webp" alt="Non t\'arrabbiare"></h2>':'<h2 class="ntttl"><span>Non t\'arrabbiare</span></h2>'}
   <button type="button" class="ntclose" id="ntX" aria-label="Chiudi">✕</button></div>
  <div class="ntchips">${NT_PL.map(chip).join('')}</div>
  <div class="ntb${ntArt('nt_board.jpg')?' art':''}" id="ntB">${ntBoardHTML(g)}</div>
  <div class="ntbar" id="ntBar">${d?`<div class="nttray"><div class="ntds">${ntDie(d.a,d.ua,ntSel==='a','a')}${ntDie(d.b,d.ub,ntSel==='b','b')}</div>
    <div class="ntopt"><button type="button" class="ntg ntsum${ntSel==='s'?' sel':''}" data-die="s"${d.ua||d.ub?' disabled':''}><small>Somma</small><b>${d.a+d.b}</b></button><button type="button" class="ntg ghost ntskip" id="ntSkip"><small>Salta</small><b>Passa</b></button></div></div>
   <p class="ntmsg" id="ntMsg">${esc(ntMsg||'Scegli un dado o la somma, poi tocca una pedina che brilla')}</p>`
-  :`<button type="button" class="ntbig gold ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}><i>🎲</i><span><b>${g.free?'Lancio gratis!':'Lancia i dadi'}</b><small>${g.free?'doppio 6: ritira':N.l<1?'nessun lancio: '+esc(ntNext()):'usa 1 lancio'}</small></span></button><p class="ntmsg" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
+  :`<button type="button" class="ntbig gold ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}><i>${ntI('roll')}</i><span><b>${g.free?'Lancio gratis!':'Lancia i dadi'}</b><small>${g.free?'doppio 6: ritira':N.l<1?'nessun lancio: '+esc(ntNext()):'usa 1 lancio'}</small></span></button><p class="ntmsg" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
  <div class="ntfoot">
-  <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>💎</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎 · ${bn}/${NT_BUYN} oggi`:'si riparte domani'}</small></span></button>
-  <div class="nttime"><i>⏳</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
-  <button type="button" class="ntbig info" id="ntRules"><i>📜</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
+  <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎 · ${bn}/${NT_BUYN} oggi`:'si riparte domani'}</small></span></button>
+  <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
+  <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
 let ntSel=null,ntMsg='';
 function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=ntHTML();if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
@@ -6046,7 +6053,7 @@ async function ntEndTurn(){const N=ntS(),g=N.g;if(!g)return;ntBusy=true;g.dice=n
    save();if(ntHome(g,pl)===4){ntBusy=false;await ntEnd(false,pl);return}r++}while(v===6&&r<3)}
  ntBusy=false;ntMsg=g.free?'Hai un lancio gratis!':'Tocca a te.';save();if(ntLeft(g)<=0){await ntEnd(false,-1);return}ntDraw()}
 function ntShield(pl,i){return new Promise(res=>{const bar=$('ntBar');bar.innerHTML=`<div class="ntalert"><i class="ntav" style="background-image:url(${heroChibi(HERO[NT_TEAM[i]])})"></i><p><b>${esc(NT_PL[pl].n)}</b> sta per mangiare ${esc(HERO[NT_TEAM[i]].name)}!</p></div>
- <div class="ntopt2"><button type="button" class="ntbig ghost" id="ntNo"><i>🏠</i><span><b>Lascia</b><small>torna alla base</small></span></button><button type="button" class="ntbig gold" id="ntYes"><i>🛡</i><span><b>Scudo</b><small>usa 1 lancio</small></span></button></div>`;
+ <div class="ntopt2"><button type="button" class="ntbig ghost" id="ntNo"><i>${ntI('home')}</i><span><b>Lascia</b><small>torna alla base</small></span></button><button type="button" class="ntbig gold" id="ntYes"><i>${ntI('shield')}</i><span><b>Scudo</b><small>usa 1 lancio</small></span></button></div>`;
  $('ntYes').onclick=()=>res(true);$('ntNo').onclick=()=>res(false)})}
 async function ntEnd(win,pl){const N=ntS(),g=N.g,first=!N.got.hero&&!N.got.item;
  if(win)await playDialog([['rubina','Tutte e quattro a casa… Mi hai battuta al mio tavolo. Non succedeva da un secolo.'],['rubina',N.wins===0?'Un patto è un patto: prenditi il premio. E la prossima volta non guardarmi negli occhi mentre tiro.':'Ancora tu? Va bene, va bene. Il banco paga.']]);
@@ -6064,11 +6071,11 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
  <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
- <li>Caselle premio: ${NT_PRZ.map(([k])=>NT_ICO[k]).join(' ')} (una volta per partita). Caselle speciali: ⏩ avanti di 4, ⏪ indietro di 3, 🔀 scambio di posto con l'avversario più vicino davanti.</li>
+ <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore, 2 da ogni forziere delle Missioni; acquisto di ${NT_BUY[0]} lanci al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Al massimo ${NT_CAP} lanci guadagnati al giorno (i lanci bonus non contano); scorta massima ${NT_MAX}.</li>
  <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più oro e diamanti; 2ª vittoria l'altro premio, più oro e diamanti; dalla 3ª più oro e diamanti. Se perdi o scade il tempo ricevi un premio per ogni pedina arrivata.</li></ul>
- <button type="button" class="ntbig gold wide" id="ntBack"><i>🎲</i><span><b>Torna al tavolo</b></span></button></div>`;
+ <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
 async function openDadi(){const N=ntS(),ov=$('pkov');
  if(!N.seen){N.seen=1;save();ov.classList.remove('on');await playDialog([['rubina','Benvenute al mio tavolo, eroine. Io sono Rubina: qui mi chiamano la Dama dei Dadi.'],['aurea','Una giullare che gioca a dadi. Cosa potrebbe mai andare storto?'],
