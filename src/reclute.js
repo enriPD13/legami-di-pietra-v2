@@ -4,7 +4,7 @@
    Arciere verde, Ladro giallo). Rarità per fascia di capitolo: 4-33 Argento, 34-69 Oro, 70-103 Platino.
    Abilità e passive sono quelle già programmate in battle.js, con un nome proprio per ogni personaggio.
    Classi delle epoche: quelle della tabella in design/epoche.md; i filler bilanciano il totale (25/25/25/24).
-   Elena di Troia e Giulio Cesare restano solo nei mondi bonus: nella storia al loro posto ci sono Nausicaa (Filler 4) e Clelia (Epoca 9).
+   Elena di Troia e Giulio Cesare restano solo nei mondi bonus: nella storia al loro posto ci sono Nausicaa (Filler 4) e Orazio Coclite (Epoca 9; id interno clelia).
    Finché non c'è la grafica, carta, chibi e ritratto sono segnaposto disegnati con l'iniziale.
    Riga: id;classe;abilità;nome dell'abilità;passiva */
 /* nomi dei personaggi delle epoche (usati anche da epoche.js) */
@@ -12,7 +12,7 @@ const EP_SPK={cromagn:'Uomo di Cro-Magnon',lucy:'Lucy',iska:'Iska',brunto:'Brunt
  enheduanna:'Enheduanna',hammurabi:'Hammurabi',gilgamesh:'Gilgamesh',ishtar:'Ishtar',axotas:'Axotas',eritha:'Eritha',elena:'Elena di Troia',nausicaa:'Nausicaa',ulisse:'Ulisse',
  hiram:'Hiram I',didone:'Didone',tanit:'Tanit',melqart:'Melqart',
  maitreyi:'Maitreyi',ashoka:'Ashoka',wukong:'Sun Wukong',xiwangmu:'Xiwangmu',pericle:'Pericle',aspasia:'Aspasia',eracle:'Eracle',atena:'Atena',
- alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',clelia:'Clelia',cornelia:'Cornelia',
+ alessandro:'Alessandro Magno',olimpiade:"Olimpiade d'Epiro",talestri:'Talestri',efestione:'Efestione',cesare:'Giulio Cesare',clelia:'Orazio Coclite',cornelia:'Cornelia',
  sofonisba:'Sofonisba',duro:'Duro di Gergovia',vedovaqing:'Vedova Qing',qin:'Qin Shi Huang',fioccogiada:'Fiocco di Giada',spadavento:'Spada del Vento',
  budai:'Budai, il Monaco Ridente',
  augusto:'Ottaviano Augusto',livia:'Livia Drusilla',titocallido:'Tito Callido',lucilla:'Lucilla',guanyu:'Guan Yu',diaochan:'Diaochan',
@@ -59,7 +59,7 @@ pericle;1;guard;Lunghe mura;def
 eracle;1;aura;Dodicesima fatica;lowhp
 alessandro;1;exec;Carica di Gaugamela;atkbuf
 talestri;3;volley;Frecce delle Amazzoni;firstcrit
-clelia;1;exec;Il guado del Tevere;atkbuf
+clelia;1;exec;Il ponte Sublicio;atkbuf
 sofonisba;4;smoke;Coppa di Cirta;stun
 vedovaqing;4;paint;Vele di cinabro;bias
 fioccogiada;3;barrage;Tempesta di neve;firstcrit
