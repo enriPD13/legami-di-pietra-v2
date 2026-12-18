@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c53_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c53
-c53_recluta_carta__albane_de_roche__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c53
-c53_recluta_chibi__albane_de_roche__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c53
-c53_recluta_v1_carta__albane_de_roche__a_2.jpg -> alternativa non usata, archiviata in art-raw/c53
-c53_recluta_v1_chibi__albane_de_roche__a_2.jpg -> alternativa non usata, archiviata in art-raw/c53
-c54_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c54
-item_22120__a_single_plague_gothic_warri_1.jpg -> item_22120.jpg
-item_22121__a_single_plague_gothic_warri_1.jpg -> item_22121.jpg
-item_22122__a_single_plague_gothic_warri_1.jpg -> item_22122.jpg
-item_22123__a_single_plague_gothic_warri_1.jpg -> item_22123.jpg
-item_22124__a_single_plague_gothic_warri_1.jpg -> item_22124.jpg
-item_22125__a_single_plague_gothic_warri_1.jpg -> item_22125.jpg
-item_22126__a_single_plague_gothic_warri_1.jpg -> item_22126.jpg
-item_22127__a_single_plague_gothic_warri_1.jpg -> item_22127.jpg
-item_22130__a_single_plague_gothic_mage__1.jpg -> item_22130.jpg
-item_22131__a_single_plague_gothic_mage__1.jpg -> item_22131.jpg
-item_22132__a_single_plague_gothic_mage__1.jpg -> item_22132.jpg
-item_22133__a_single_plague_gothic_mage__1.jpg -> item_22133.jpg
-item_22134__a_single_plague_gothic_mage__1.jpg -> item_22134.jpg
-item_22135__a_single_plague_gothic_mage__1.jpg -> item_22135.jpg
-item_22136__a_single_plague_gothic_mage__1.jpg -> item_22136.jpg
-item_22137__a_single_plague_gothic_mage__1.jpg -> item_22137.jpg
-item_22140__a_single_plague_gothic_arche_1.jpg -> item_22140.jpg
-item_22141__a_single_plague_gothic_arche_1.jpg -> item_22141.jpg
-item_22142__a_single_plague_gothic_arche_1.jpg -> item_22142.jpg
-item_22143__a_single_plague_gothic_arche_1.jpg -> item_22143.jpg
-item_22144__a_single_plague_gothic_arche_1.jpg -> item_22144.jpg
-item_22145__a_single_plague_gothic_arche_1.jpg -> item_22145.jpg
-item_22146__a_single_plague_gothic_arche_1.jpg -> item_22146.jpg
-item_22147__a_single_plague_gothic_arche_1.jpg -> item_22147.jpg
-item_22150__a_single_plague_gothic_rogue_1.jpg -> item_22150.jpg
-item_22151__a_single_plague_gothic_rogue_1.jpg -> item_22151.jpg
-item_22152__a_single_plague_gothic_rogue_1.jpg -> item_22152.jpg
-item_22153__a_single_plague_gothic_rogue_1.jpg -> item_22153.jpg
-item_22154__a_single_plague_gothic_rogue_1.jpg -> item_22154.jpg
-item_22155__a_single_plague_gothic_rogue_1.jpg -> item_22155.jpg
-item_22156__a_single_plague_gothic_rogue_1.jpg -> item_22156.jpg
-item_22157__a_single_plague_gothic_rogue_1.jpg -> item_22157.jpg
-c53_boss_carta__sire_anselmo__villain_of_1.jpg -> capitolo 53 (boss_carta)
-c53_boss_sprite__sire_anselmo__boss__adu_1.jpg -> capitolo 53 (boss_sprite)
-c53_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 53 (map)
-c53_mob0__dancing_skeleton__super_deform_1.jpg -> capitolo 53 (mob0)
-c53_mob0_carta__dancing_skeleton__fantas_1.jpg -> capitolo 53 (mob0_carta)
-c53_mob1__giant_raven__super_deformed_ch_1.jpg -> capitolo 53 (mob1)
-c53_mob1_carta__giant_raven__fantasy_cre_1.jpg -> capitolo 53 (mob1_carta)
-c53_mob2__death_knight__super_deformed_c_1.jpg -> capitolo 53 (mob2)
-c53_mob2_carta__death_knight__fantasy_cr_1.jpg -> capitolo 53 (mob2_carta)
-c53_mob3__living_chess_pawn__super_defor_1.jpg -> capitolo 53 (mob3)
-c53_mob3_carta__living_chess_pawn__fanta_1.jpg -> capitolo 53 (mob3_carta)
-c53_recluta_carta__albane_de_roche__arch_1.jpg -> capitolo 53 (recluta_carta)
-c53_recluta_chibi__albane_de_roche__arch_1.jpg -> capitolo 53 (recluta_chibi)
-c53_recluta_suprema__albane_de_roche__ar_1.jpg -> capitolo 53 (recluta_suprema)
-c53_recluta_v1_carta__albane_de_roche__a_1.jpg -> capitolo 53 (recluta_v1_carta)
-c53_recluta_v1_chibi__albane_de_roche__a_1.jpg -> capitolo 53 (recluta_v1_chibi)
-c54_bg__italian_renaissance__florence__l_1.jpg -> capitolo 54 (bg)
-c54_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 54 (map)
-c53_boss_carta__sire_anselmo__villain_of_2.jpg -> variante ill_c53_b_v.jpg
-c53_boss_sprite__sire_anselmo__boss__adu_2.jpg -> variante spr_c53_b_v.webp
-c53_mob0__dancing_skeleton__super_deform_2.jpg -> variante spr_c53_0_v.webp
-c53_mob0_carta__dancing_skeleton__fantas_2.jpg -> variante ill_c53_0_v.jpg
-c53_mob1__giant_raven__super_deformed_ch_2.jpg -> variante spr_c53_1_v.webp
-c53_mob1_carta__giant_raven__fantasy_cre_2.jpg -> variante ill_c53_1_v.jpg
-c53_mob2__death_knight__super_deformed_c_2.jpg -> variante spr_c53_2_v.webp
-c53_mob2_carta__death_knight__fantasy_cr_2.jpg -> variante ill_c53_2_v.jpg
-c53_mob3__living_chess_pawn__super_defor_2.jpg -> variante spr_c53_3_v.webp
-c53_mob3_carta__living_chess_pawn__fanta_2.jpg -> variante ill_c53_3_v.jpg
-c53_recluta_suprema__albane_de_roche__ar_2.jpg -> variante sup_albane_v.jpg
-c54_bg__italian_renaissance__florence__l_2.jpg -> variante bg_c54_v.jpg
-item_22120__a_single_plague_gothic_warri_2.jpg -> variante item_22120_v.jpg
-item_22121__a_single_plague_gothic_warri_2.jpg -> variante item_22121_v.jpg
-item_22122__a_single_plague_gothic_warri_2.jpg -> variante item_22122_v.jpg
-item_22123__a_single_plague_gothic_warri_2.jpg -> variante item_22123_v.jpg
-item_22124__a_single_plague_gothic_warri_2.jpg -> variante item_22124_v.jpg
-item_22125__a_single_plague_gothic_warri_2.jpg -> variante item_22125_v.jpg
-item_22126__a_single_plague_gothic_warri_2.jpg -> variante item_22126_v.jpg
-item_22127__a_single_plague_gothic_warri_2.jpg -> variante item_22127_v.jpg
-item_22130__a_single_plague_gothic_mage__2.jpg -> variante item_22130_v.jpg
-item_22131__a_single_plague_gothic_mage__2.jpg -> variante item_22131_v.jpg
-item_22132__a_single_plague_gothic_mage__2.jpg -> variante item_22132_v.jpg
-item_22133__a_single_plague_gothic_mage__2.jpg -> variante item_22133_v.jpg
-item_22134__a_single_plague_gothic_mage__2.jpg -> variante item_22134_v.jpg
-item_22135__a_single_plague_gothic_mage__2.jpg -> variante item_22135_v.jpg
-item_22136__a_single_plague_gothic_mage__2.jpg -> variante item_22136_v.jpg
-item_22137__a_single_plague_gothic_mage__2.jpg -> variante item_22137_v.jpg
-item_22140__a_single_plague_gothic_arche_2.jpg -> variante item_22140_v.jpg
-item_22141__a_single_plague_gothic_arche_2.jpg -> variante item_22141_v.jpg
-item_22142__a_single_plague_gothic_arche_2.jpg -> variante item_22142_v.jpg
-item_22143__a_single_plague_gothic_arche_2.jpg -> variante item_22143_v.jpg
-item_22144__a_single_plague_gothic_arche_2.jpg -> variante item_22144_v.jpg
-item_22145__a_single_plague_gothic_arche_2.jpg -> variante item_22145_v.jpg
-item_22146__a_single_plague_gothic_arche_2.jpg -> variante item_22146_v.jpg
-item_22147__a_single_plague_gothic_arche_2.jpg -> variante item_22147_v.jpg
-item_22150__a_single_plague_gothic_rogue_2.jpg -> variante item_22150_v.jpg
-item_22151__a_single_plague_gothic_rogue_2.jpg -> variante item_22151_v.jpg
-item_22152__a_single_plague_gothic_rogue_2.jpg -> variante item_22152_v.jpg
-item_22153__a_single_plague_gothic_rogue_2.jpg -> variante item_22153_v.jpg
-item_22154__a_single_plague_gothic_rogue_2.jpg -> variante item_22154_v.jpg
-item_22155__a_single_plague_gothic_rogue_2.jpg -> variante item_22155_v.jpg
-item_22156__a_single_plague_gothic_rogue_2.jpg -> variante item_22156_v.jpg
-item_22157__a_single_plague_gothic_rogue_2.jpg -> variante item_22157_v.jpg
+c54_recluta_carta__leonardo_da_vinci__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c54
+c54_recluta_chibi__leonardo_da_vinci__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c54
+c54_recluta_v1_carta__leonardo_da_vinci__2.jpg -> alternativa non usata, archiviata in art-raw/c54
+c54_recluta_v1_chibi__leonardo_da_vinci__2.jpg -> alternativa non usata, archiviata in art-raw/c54
+c55_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c55
+item_22160__a_single_italian_renaissance_1.jpg -> item_22160.jpg
+item_22161__a_single_italian_renaissance_1.jpg -> item_22161.jpg
+item_22162__a_single_italian_renaissance_1.jpg -> item_22162.jpg
+item_22163__a_single_italian_renaissance_1.jpg -> item_22163.jpg
+item_22164__a_single_italian_renaissance_1.jpg -> item_22164.jpg
+item_22165__a_single_italian_renaissance_1.jpg -> item_22165.jpg
+item_22166__a_single_italian_renaissance_1.jpg -> item_22166.jpg
+item_22167__a_single_italian_renaissance_1.jpg -> item_22167.jpg
+item_22170__a_single_italian_renaissance_1.jpg -> item_22170.jpg
+item_22171__a_single_italian_renaissance_1.jpg -> item_22171.jpg
+item_22172__a_single_italian_renaissance_1.jpg -> item_22172.jpg
+item_22173__a_single_italian_renaissance_1.jpg -> item_22173.jpg
+item_22174__a_single_italian_renaissance_1.jpg -> item_22174.jpg
+item_22175__a_single_italian_renaissance_1.jpg -> item_22175.jpg
+item_22176__a_single_italian_renaissance_1.jpg -> item_22176.jpg
+item_22177__a_single_italian_renaissance_1.jpg -> item_22177.jpg
+item_22180__a_single_italian_renaissance_1.jpg -> item_22180.jpg
+item_22181__a_single_italian_renaissance_1.jpg -> item_22181.jpg
+item_22182__a_single_italian_renaissance_1.jpg -> item_22182.jpg
+item_22183__a_single_italian_renaissance_1.jpg -> item_22183.jpg
+item_22184__a_single_italian_renaissance_1.jpg -> item_22184.jpg
+item_22185__a_single_italian_renaissance_1.jpg -> item_22185.jpg
+item_22186__a_single_italian_renaissance_1.jpg -> item_22186.jpg
+item_22187__a_single_italian_renaissance_1.jpg -> item_22187.jpg
+item_22190__a_single_italian_renaissance_1.jpg -> item_22190.jpg
+item_22191__a_single_italian_renaissance_1.jpg -> item_22191.jpg
+item_22192__a_single_italian_renaissance_1.jpg -> item_22192.jpg
+item_22193__a_single_italian_renaissance_1.jpg -> item_22193.jpg
+item_22194__a_single_italian_renaissance_1.jpg -> item_22194.jpg
+item_22195__a_single_italian_renaissance_1.jpg -> item_22195.jpg
+item_22196__a_single_italian_renaissance_1.jpg -> item_22196.jpg
+item_22197__a_single_italian_renaissance_1.jpg -> item_22197.jpg
+c54_boss_carta__isabella_d_este__villain_1.jpg -> capitolo 54 (boss_carta)
+c54_boss_sprite__isabella_d_este__boss___1.jpg -> capitolo 54 (boss_sprite)
+c54_mob0__leonardo_war_machine__super_de_1.jpg -> capitolo 54 (mob0)
+c54_mob0_carta__leonardo_war_machine__fa_1.jpg -> capitolo 54 (mob0_carta)
+c54_mob1__pazzi_conspirator__super_defor_1.jpg -> capitolo 54 (mob1)
+c54_mob1_carta__pazzi_conspirator__fanta_1.jpg -> capitolo 54 (mob1_carta)
+c54_mob2__swiss_pikeman__super_deformed__1.jpg -> capitolo 54 (mob2)
+c54_mob2_carta__swiss_pikeman__fantasy_c_1.jpg -> capitolo 54 (mob2_carta)
+c54_mob3__workshop_automaton__super_defo_1.jpg -> capitolo 54 (mob3)
+c54_mob3_carta__workshop_automaton__fant_1.jpg -> capitolo 54 (mob3_carta)
+c54_recluta_carta__leonardo_da_vinci__ar_1.jpg -> capitolo 54 (recluta_carta)
+c54_recluta_chibi__leonardo_da_vinci__ar_1.jpg -> capitolo 54 (recluta_chibi)
+c54_recluta_suprema__leonardo_da_vinci___1.jpg -> capitolo 54 (recluta_suprema)
+c54_recluta_v1_carta__leonardo_da_vinci__1.jpg -> capitolo 54 (recluta_v1_carta)
+c54_recluta_v1_chibi__leonardo_da_vinci__1.jpg -> capitolo 54 (recluta_v1_chibi)
+c55_bg__clockpunk_renaissance__brass_aut_1.jpg -> capitolo 55 (bg)
+c55_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 55 (map)
+c55_mob0__brass_clockwork_soldier__super_1.jpg -> capitolo 55 (mob0)
+c54_boss_carta__isabella_d_este__villain_2.jpg -> variante ill_c54_b_v.jpg
+c54_boss_sprite__isabella_d_este__boss___2.jpg -> variante spr_c54_b_v.webp
+c54_mob0__leonardo_war_machine__super_de_2.jpg -> variante spr_c54_0_v.webp
+c54_mob0_carta__leonardo_war_machine__fa_2.jpg -> variante ill_c54_0_v.jpg
+c54_mob1__pazzi_conspirator__super_defor_2.jpg -> variante spr_c54_1_v.webp
+c54_mob1_carta__pazzi_conspirator__fanta_2.jpg -> variante ill_c54_1_v.jpg
+c54_mob2__swiss_pikeman__super_deformed__2.jpg -> variante spr_c54_2_v.webp
+c54_mob2_carta__swiss_pikeman__fantasy_c_2.jpg -> variante ill_c54_2_v.jpg
+c54_mob3__workshop_automaton__super_defo_2.jpg -> variante spr_c54_3_v.webp
+c54_mob3_carta__workshop_automaton__fant_2.jpg -> variante ill_c54_3_v.jpg
+c54_recluta_suprema__leonardo_da_vinci___2.jpg -> variante sup_leonardo_v.jpg
+c55_bg__clockpunk_renaissance__brass_aut_2.jpg -> variante bg_c55_v.jpg
+c55_mob0__brass_clockwork_soldier__super_2.jpg -> variante spr_c55_0_v.webp
+item_22160__a_single_italian_renaissance_2.jpg -> variante item_22160_v.jpg
+item_22161__a_single_italian_renaissance_2.jpg -> variante item_22161_v.jpg
+item_22162__a_single_italian_renaissance_2.jpg -> variante item_22162_v.jpg
+item_22163__a_single_italian_renaissance_2.jpg -> variante item_22163_v.jpg
+item_22164__a_single_italian_renaissance_2.jpg -> variante item_22164_v.jpg
+item_22165__a_single_italian_renaissance_2.jpg -> variante item_22165_v.jpg
+item_22166__a_single_italian_renaissance_2.jpg -> variante item_22166_v.jpg
+item_22167__a_single_italian_renaissance_2.jpg -> variante item_22167_v.jpg
+item_22170__a_single_italian_renaissance_2.jpg -> variante item_22170_v.jpg
+item_22171__a_single_italian_renaissance_2.jpg -> variante item_22171_v.jpg
+item_22172__a_single_italian_renaissance_2.jpg -> variante item_22172_v.jpg
+item_22173__a_single_italian_renaissance_2.jpg -> variante item_22173_v.jpg
+item_22174__a_single_italian_renaissance_2.jpg -> variante item_22174_v.jpg
+item_22175__a_single_italian_renaissance_2.jpg -> variante item_22175_v.jpg
+item_22176__a_single_italian_renaissance_2.jpg -> variante item_22176_v.jpg
+item_22177__a_single_italian_renaissance_2.jpg -> variante item_22177_v.jpg
+item_22180__a_single_italian_renaissance_2.jpg -> variante item_22180_v.jpg
+item_22181__a_single_italian_renaissance_2.jpg -> variante item_22181_v.jpg
+item_22182__a_single_italian_renaissance_2.jpg -> variante item_22182_v.jpg
+item_22183__a_single_italian_renaissance_2.jpg -> variante item_22183_v.jpg
+item_22184__a_single_italian_renaissance_2.jpg -> variante item_22184_v.jpg
+item_22185__a_single_italian_renaissance_2.jpg -> variante item_22185_v.jpg
+item_22186__a_single_italian_renaissance_2.jpg -> variante item_22186_v.jpg
+item_22187__a_single_italian_renaissance_2.jpg -> variante item_22187_v.jpg
+item_22190__a_single_italian_renaissance_2.jpg -> variante item_22190_v.jpg
+item_22191__a_single_italian_renaissance_2.jpg -> variante item_22191_v.jpg
+item_22192__a_single_italian_renaissance_2.jpg -> variante item_22192_v.jpg
+item_22193__a_single_italian_renaissance_2.jpg -> variante item_22193_v.jpg
+item_22194__a_single_italian_renaissance_2.jpg -> variante item_22194_v.jpg
+item_22195__a_single_italian_renaissance_2.jpg -> variante item_22195_v.jpg
+item_22196__a_single_italian_renaissance_2.jpg -> variante item_22196_v.jpg
+item_22197__a_single_italian_renaissance_2.jpg -> variante item_22197_v.jpg
