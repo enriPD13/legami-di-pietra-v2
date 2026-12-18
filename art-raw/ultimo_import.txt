@@ -1,102 +1,103 @@
 Ultimo import automatico
 
-c39_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c39
-c39_recluta_carta__lagertha__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c39
-c39_recluta_chibi__lagertha__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c39
-c39_recluta_v1_carta__lagertha__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c39
-c39_recluta_v1_chibi__lagertha__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c39
-item_21543__a_single_viking_age_archer_s_1.jpg -> item_21543.jpg
-item_21544__a_single_viking_age_archer_s_1.jpg -> item_21544.jpg
-item_21545__a_single_viking_age_archer_s_1.jpg -> item_21545.jpg
-item_21546__a_single_viking_age_archer_s_1.jpg -> item_21546.jpg
-item_21547__a_single_viking_age_archer_s_1.jpg -> item_21547.jpg
-item_21550__a_single_viking_age_rogue_s__1.jpg -> item_21550.jpg
-item_21551__a_single_viking_age_rogue_s__1.jpg -> item_21551.jpg
-item_21552__a_single_viking_age_rogue_s__1.jpg -> item_21552.jpg
-item_21553__a_single_viking_age_rogue_s__1.jpg -> item_21553.jpg
-item_21554__a_single_viking_age_rogue_s__1.jpg -> item_21554.jpg
-item_21555__a_single_viking_age_rogue_s__1.jpg -> item_21555.jpg
-item_21556__a_single_viking_age_rogue_s__1.jpg -> item_21556.jpg
-item_21557__a_single_viking_age_rogue_s__1.jpg -> item_21557.jpg
-item_21560__a_single_norse_mythology_war_1.jpg -> item_21560.jpg
-item_21561__a_single_norse_mythology_war_1.jpg -> item_21561.jpg
-item_21562__a_single_norse_mythology_war_1.jpg -> item_21562.jpg
-item_21563__a_single_norse_mythology_war_1.jpg -> item_21563.jpg
-item_21564__a_single_norse_mythology_war_1.jpg -> item_21564.jpg
-item_21565__a_single_norse_mythology_war_1.jpg -> item_21565.jpg
-item_21566__a_single_norse_mythology_war_1.jpg -> item_21566.jpg
-item_21567__a_single_norse_mythology_war_1.jpg -> item_21567.jpg
-item_21570__a_single_norse_mythology_mag_1.jpg -> item_21570.jpg
-item_21571__a_single_norse_mythology_mag_1.jpg -> item_21571.jpg
-item_21572__a_single_norse_mythology_mag_1.jpg -> item_21572.jpg
-item_21573__a_single_norse_mythology_mag_1.jpg -> item_21573.jpg
-item_21574__a_single_norse_mythology_mag_1.jpg -> item_21574.jpg
-item_21575__a_single_norse_mythology_mag_1.jpg -> item_21575.jpg
-item_21576__a_single_norse_mythology_mag_1.jpg -> item_21576.jpg
-item_21577__a_single_norse_mythology_mag_1.jpg -> item_21577.jpg
-item_21580__a_single_norse_mythology_arc_1.jpg -> item_21580.jpg
-item_21581__a_single_norse_mythology_arc_1.jpg -> item_21581.jpg
-item_21582__a_single_norse_mythology_arc_1.jpg -> item_21582.jpg
-item_21583__a_single_norse_mythology_arc_1.jpg -> item_21583.jpg
-c39_bg__norse_mythology__yggdrasil__fros_1.jpg -> capitolo 39 (bg)
-c39_boss_carta__ragnar_lodbrok__villain__1.jpg -> capitolo 39 (boss_carta)
-c39_boss_sprite__ragnar_lodbrok__boss__a_1.jpg -> capitolo 39 (boss_sprite)
-c39_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 39 (map)
-c39_mob0__frost_giant__super_deformed_ch_1.jpg -> capitolo 39 (mob0)
-c39_mob0_carta__frost_giant__fantasy_cre_1.jpg -> capitolo 39 (mob0_carta)
-c39_mob1__draugr_undead_warrior__super_d_1.jpg -> capitolo 39 (mob1)
-c39_mob1_carta__draugr_undead_warrior__f_1.jpg -> capitolo 39 (mob1_carta)
-c39_mob2__young_fenrir_wolf__super_defor_1.jpg -> capitolo 39 (mob2)
-c39_mob2_carta__young_fenrir_wolf__fanta_1.jpg -> capitolo 39 (mob2_carta)
-c39_mob3__corrupted_valkyrie__super_defo_1.jpg -> capitolo 39 (mob3)
-c39_mob3_carta__corrupted_valkyrie__fant_1.jpg -> capitolo 39 (mob3_carta)
-c39_recluta_carta__lagertha__warrior_her_1.jpg -> capitolo 39 (recluta_carta)
-c39_recluta_chibi__lagertha__warrior_her_1.jpg -> capitolo 39 (recluta_chibi)
-c39_recluta_suprema__lagertha__warrior_h_1.jpg -> capitolo 39 (recluta_suprema)
-c39_recluta_v1_carta__lagertha__warrior__1.jpg -> capitolo 39 (recluta_v1_carta)
-c39_recluta_v1_chibi__lagertha__warrior__1.jpg -> capitolo 39 (recluta_v1_chibi)
-c39_bg__norse_mythology__yggdrasil__fros_2.jpg -> variante bg_c39_v.jpg
-c39_boss_carta__ragnar_lodbrok__villain__2.jpg -> variante ill_c39_b_v.jpg
-c39_boss_sprite__ragnar_lodbrok__boss__a_2.jpg -> variante spr_c39_b_v.webp
-c39_mob0__frost_giant__super_deformed_ch_2.jpg -> variante spr_c39_0_v.webp
-c39_mob0_carta__frost_giant__fantasy_cre_2.jpg -> variante ill_c39_0_v.jpg
-c39_mob1__draugr_undead_warrior__super_d_2.jpg -> variante spr_c39_1_v.webp
-c39_mob1_carta__draugr_undead_warrior__f_2.jpg -> variante ill_c39_1_v.jpg
-c39_mob2__young_fenrir_wolf__super_defor_2.jpg -> variante spr_c39_2_v.webp
-c39_mob2_carta__young_fenrir_wolf__fanta_2.jpg -> variante ill_c39_2_v.jpg
-c39_mob3__corrupted_valkyrie__super_defo_2.jpg -> variante spr_c39_3_v.webp
-c39_mob3_carta__corrupted_valkyrie__fant_2.jpg -> variante ill_c39_3_v.jpg
-c39_recluta_suprema__lagertha__warrior_h_2.jpg -> variante sup_lagertha_v.jpg
-item_21543__a_single_viking_age_archer_s_2.jpg -> variante item_21543_v.jpg
-item_21544__a_single_viking_age_archer_s_2.jpg -> variante item_21544_v.jpg
-item_21545__a_single_viking_age_archer_s_2.jpg -> variante item_21545_v.jpg
-item_21546__a_single_viking_age_archer_s_2.jpg -> variante item_21546_v.jpg
-item_21547__a_single_viking_age_archer_s_2.jpg -> variante item_21547_v.jpg
-item_21550__a_single_viking_age_rogue_s__2.jpg -> variante item_21550_v.jpg
-item_21551__a_single_viking_age_rogue_s__2.jpg -> variante item_21551_v.jpg
-item_21552__a_single_viking_age_rogue_s__2.jpg -> variante item_21552_v.jpg
-item_21553__a_single_viking_age_rogue_s__2.jpg -> variante item_21553_v.jpg
-item_21554__a_single_viking_age_rogue_s__2.jpg -> variante item_21554_v.jpg
-item_21555__a_single_viking_age_rogue_s__2.jpg -> variante item_21555_v.jpg
-item_21556__a_single_viking_age_rogue_s__2.jpg -> variante item_21556_v.jpg
-item_21557__a_single_viking_age_rogue_s__2.jpg -> variante item_21557_v.jpg
-item_21560__a_single_norse_mythology_war_2.jpg -> variante item_21560_v.jpg
-item_21561__a_single_norse_mythology_war_2.jpg -> variante item_21561_v.jpg
-item_21562__a_single_norse_mythology_war_2.jpg -> variante item_21562_v.jpg
-item_21563__a_single_norse_mythology_war_2.jpg -> variante item_21563_v.jpg
-item_21564__a_single_norse_mythology_war_2.jpg -> variante item_21564_v.jpg
-item_21565__a_single_norse_mythology_war_2.jpg -> variante item_21565_v.jpg
-item_21566__a_single_norse_mythology_war_2.jpg -> variante item_21566_v.jpg
-item_21567__a_single_norse_mythology_war_2.jpg -> variante item_21567_v.jpg
-item_21570__a_single_norse_mythology_mag_2.jpg -> variante item_21570_v.jpg
-item_21571__a_single_norse_mythology_mag_2.jpg -> variante item_21571_v.jpg
-item_21572__a_single_norse_mythology_mag_2.jpg -> variante item_21572_v.jpg
-item_21573__a_single_norse_mythology_mag_2.jpg -> variante item_21573_v.jpg
-item_21574__a_single_norse_mythology_mag_2.jpg -> variante item_21574_v.jpg
-item_21575__a_single_norse_mythology_mag_2.jpg -> variante item_21575_v.jpg
-item_21576__a_single_norse_mythology_mag_2.jpg -> variante item_21576_v.jpg
-item_21577__a_single_norse_mythology_mag_2.jpg -> variante item_21577_v.jpg
-item_21580__a_single_norse_mythology_arc_2.jpg -> variante item_21580_v.jpg
-item_21581__a_single_norse_mythology_arc_2.jpg -> variante item_21581_v.jpg
-item_21582__a_single_norse_mythology_arc_2.jpg -> variante item_21582_v.jpg
-item_21583__a_single_norse_mythology_arc_2.jpg -> variante item_21583_v.jpg
+c40_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c40
+c40_recluta_carta__al_khwarizmi__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c40
+c40_recluta_chibi__al_khwarizmi__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c40
+c40_recluta_v1_carta__al_khwarizmi__mage_2.jpg -> alternativa non usata, archiviata in art-raw/c40
+c40_recluta_v1_chibi__al_khwarizmi__mage_2.jpg -> alternativa non usata, archiviata in art-raw/c40
+item_21584__a_single_norse_mythology_arc_1.jpg -> item_21584.jpg
+item_21585__a_single_norse_mythology_arc_1.jpg -> item_21585.jpg
+item_21586__a_single_norse_mythology_arc_1.jpg -> item_21586.jpg
+item_21587__a_single_norse_mythology_arc_1.jpg -> item_21587.jpg
+item_21590__a_single_norse_mythology_rog_1.jpg -> item_21590.jpg
+item_21591__a_single_norse_mythology_rog_1.jpg -> item_21591.jpg
+item_21592__a_single_norse_mythology_rog_1.jpg -> item_21592.jpg
+item_21593__a_single_norse_mythology_rog_1.jpg -> item_21593.jpg
+item_21594__a_single_norse_mythology_rog_1.jpg -> item_21594.jpg
+item_21595__a_single_norse_mythology_rog_1.jpg -> item_21595.jpg
+item_21596__a_single_norse_mythology_rog_1.jpg -> item_21596.jpg
+item_21597__a_single_norse_mythology_rog_1.jpg -> item_21597.jpg
+item_21600__a_single_islamic_golden_age__1.jpg -> item_21600.jpg
+item_21601__a_single_islamic_golden_age__1.jpg -> item_21601.jpg
+item_21602__a_single_islamic_golden_age__1.jpg -> item_21602.jpg
+item_21603__a_single_islamic_golden_age__1.jpg -> item_21603.jpg
+item_21604__a_single_islamic_golden_age__1.jpg -> item_21604.jpg
+item_21605__a_single_islamic_golden_age__1.jpg -> item_21605.jpg
+item_21606__a_single_islamic_golden_age__1.jpg -> item_21606.jpg
+item_21607__a_single_islamic_golden_age__1.jpg -> item_21607.jpg
+item_21610__a_single_islamic_golden_age__1.jpg -> item_21610.jpg
+item_21611__a_single_islamic_golden_age__1.jpg -> item_21611.jpg
+item_21612__a_single_islamic_golden_age__1.jpg -> item_21612.jpg
+item_21613__a_single_islamic_golden_age__1.jpg -> item_21613.jpg
+item_21614__a_single_islamic_golden_age__1.jpg -> item_21614.jpg
+item_21615__a_single_islamic_golden_age__1.jpg -> item_21615.jpg
+item_21616__a_single_islamic_golden_age__1.jpg -> item_21616.jpg
+item_21617__a_single_islamic_golden_age__1.jpg -> item_21617.jpg
+item_21620__a_single_islamic_golden_age__1.jpg -> item_21620.jpg
+item_21621__a_single_islamic_golden_age__1.jpg -> item_21621.jpg
+item_21622__a_single_islamic_golden_age__1.jpg -> item_21622.jpg
+item_21623__a_single_islamic_golden_age__1.jpg -> item_21623.jpg
+item_21624__a_single_islamic_golden_age__1.jpg -> item_21624.jpg
+c40_bg__islamic_golden_age_baghdad__hous_1.jpg -> capitolo 40 (bg)
+c40_boss_carta__fatima_al_fihri__villain_1.jpg -> capitolo 40 (boss_carta)
+c40_boss_sprite__fatima_al_fihri__boss___1.jpg -> capitolo 40 (boss_sprite)
+c40_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 40 (map)
+c40_mob0__caliph_s_guard__super_deformed_1.jpg -> capitolo 40 (mob0)
+c40_mob0_carta__caliph_s_guard__fantasy__1.jpg -> capitolo 40 (mob0_carta)
+c40_mob1__al_jazari_water_automaton__sup_1.jpg -> capitolo 40 (mob1)
+c40_mob1_carta__al_jazari_water_automato_1.jpg -> capitolo 40 (mob1_carta)
+c40_mob2__bazaar_thief__super_deformed_c_1.jpg -> capitolo 40 (mob2)
+c40_mob2_carta__bazaar_thief__fantasy_cr_1.jpg -> capitolo 40 (mob2_carta)
+c40_mob3__living_astrolabe_golem__super__1.jpg -> capitolo 40 (mob3)
+c40_mob3_carta__living_astrolabe_golem___1.jpg -> capitolo 40 (mob3_carta)
+c40_recluta_carta__al_khwarizmi__mage_he_1.jpg -> capitolo 40 (recluta_carta)
+c40_recluta_chibi__al_khwarizmi__mage_he_1.jpg -> capitolo 40 (recluta_chibi)
+c40_recluta_suprema__al_khwarizmi__mage__1.jpg -> capitolo 40 (recluta_suprema)
+c40_recluta_v1_carta__al_khwarizmi__mage_1.jpg -> capitolo 40 (recluta_v1_carta)
+c40_recluta_v1_chibi__al_khwarizmi__mage_1.jpg -> capitolo 40 (recluta_v1_chibi)
+c40_bg__islamic_golden_age_baghdad__hous_2.jpg -> variante bg_c40_v.jpg
+c40_boss_carta__fatima_al_fihri__villain_2.jpg -> variante ill_c40_b_v.jpg
+c40_boss_sprite__fatima_al_fihri__boss___2.jpg -> variante spr_c40_b_v.webp
+c40_mob0__caliph_s_guard__super_deformed_2.jpg -> variante spr_c40_0_v.webp
+c40_mob0_carta__caliph_s_guard__fantasy__2.jpg -> variante ill_c40_0_v.jpg
+c40_mob1__al_jazari_water_automaton__sup_2.jpg -> variante spr_c40_1_v.webp
+c40_mob1_carta__al_jazari_water_automato_2.jpg -> variante ill_c40_1_v.jpg
+c40_mob2__bazaar_thief__super_deformed_c_2.jpg -> variante spr_c40_2_v.webp
+c40_mob2_carta__bazaar_thief__fantasy_cr_2.jpg -> variante ill_c40_2_v.jpg
+c40_mob3__living_astrolabe_golem__super__2.jpg -> variante spr_c40_3_v.webp
+c40_mob3_carta__living_astrolabe_golem___2.jpg -> variante ill_c40_3_v.jpg
+c40_recluta_suprema__al_khwarizmi__mage__2.jpg -> variante sup_khwarizmi_v.jpg
+item_21584__a_single_norse_mythology_arc_2.jpg -> variante item_21584_v.jpg
+item_21585__a_single_norse_mythology_arc_2.jpg -> variante item_21585_v.jpg
+item_21586__a_single_norse_mythology_arc_2.jpg -> variante item_21586_v.jpg
+item_21587__a_single_norse_mythology_arc_2.jpg -> variante item_21587_v.jpg
+item_21590__a_single_norse_mythology_rog_2.jpg -> variante item_21590_v.jpg
+item_21591__a_single_norse_mythology_rog_2.jpg -> variante item_21591_v.jpg
+item_21592__a_single_norse_mythology_rog_2.jpg -> variante item_21592_v.jpg
+item_21593__a_single_norse_mythology_rog_2.jpg -> variante item_21593_v.jpg
+item_21594__a_single_norse_mythology_rog_2.jpg -> variante item_21594_v.jpg
+item_21595__a_single_norse_mythology_rog_2.jpg -> variante item_21595_v.jpg
+item_21596__a_single_norse_mythology_rog_2.jpg -> variante item_21596_v.jpg
+item_21597__a_single_norse_mythology_rog_2.jpg -> variante item_21597_v.jpg
+item_21600__a_single_islamic_golden_age__2.jpg -> variante item_21600_v.jpg
+item_21601__a_single_islamic_golden_age__2.jpg -> variante item_21601_v.jpg
+item_21602__a_single_islamic_golden_age__2.jpg -> variante item_21602_v.jpg
+item_21603__a_single_islamic_golden_age__2.jpg -> variante item_21603_v.jpg
+item_21604__a_single_islamic_golden_age__2.jpg -> variante item_21604_v.jpg
+item_21605__a_single_islamic_golden_age__2.jpg -> variante item_21605_v.jpg
+item_21606__a_single_islamic_golden_age__2.jpg -> variante item_21606_v.jpg
+item_21607__a_single_islamic_golden_age__2.jpg -> variante item_21607_v.jpg
+item_21610__a_single_islamic_golden_age__2.jpg -> variante item_21610_v.jpg
+item_21611__a_single_islamic_golden_age__2.jpg -> variante item_21611_v.jpg
+item_21612__a_single_islamic_golden_age__2.jpg -> variante item_21612_v.jpg
+item_21613__a_single_islamic_golden_age__2.jpg -> variante item_21613_v.jpg
+item_21614__a_single_islamic_golden_age__2.jpg -> variante item_21614_v.jpg
+item_21615__a_single_islamic_golden_age__2.jpg -> variante item_21615_v.jpg
+item_21616__a_single_islamic_golden_age__2.jpg -> variante item_21616_v.jpg
+item_21617__a_single_islamic_golden_age__2.jpg -> variante item_21617_v.jpg
+item_21620__a_single_islamic_golden_age__2.jpg -> variante item_21620_v.jpg
+item_21621__a_single_islamic_golden_age__2.jpg -> variante item_21621_v.jpg
+item_21622__a_single_islamic_golden_age__2.jpg -> variante item_21622_v.jpg
+item_21623__a_single_islamic_golden_age__2.jpg -> variante item_21623_v.jpg
+item_21624__a_single_islamic_golden_age__2.jpg -> variante item_21624_v.jpg
+ATTENZIONE c40_1: sfondo non bianco, scontornato in automatico (controlla il risultato)
