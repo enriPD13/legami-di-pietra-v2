@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c43_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c43
-c43_recluta_carta__lin_chong__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c43
-c43_recluta_chibi__lin_chong__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c43
-c43_recluta_v1_carta__lin_chong__archer__2.jpg -> alternativa non usata, archiviata in art-raw/c43
-c43_recluta_v1_chibi__lin_chong__archer__2.jpg -> alternativa non usata, archiviata in art-raw/c43
-item_21707__a_single_one_thousand_and_on_1.jpg -> item_21707.jpg
-item_21710__a_single_one_thousand_and_on_1.jpg -> item_21710.jpg
-item_21711__a_single_one_thousand_and_on_1.jpg -> item_21711.jpg
-item_21712__a_single_one_thousand_and_on_1.jpg -> item_21712.jpg
-item_21713__a_single_one_thousand_and_on_1.jpg -> item_21713.jpg
-item_21714__a_single_one_thousand_and_on_1.jpg -> item_21714.jpg
-item_21715__a_single_one_thousand_and_on_1.jpg -> item_21715.jpg
-item_21716__a_single_one_thousand_and_on_1.jpg -> item_21716.jpg
-item_21717__a_single_one_thousand_and_on_1.jpg -> item_21717.jpg
-item_21720__a_single_water_margin_outlaw_1.jpg -> item_21720.jpg
-item_21721__a_single_water_margin_outlaw_1.jpg -> item_21721.jpg
-item_21722__a_single_water_margin_outlaw_1.jpg -> item_21722.jpg
-item_21723__a_single_water_margin_outlaw_1.jpg -> item_21723.jpg
-item_21724__a_single_water_margin_outlaw_1.jpg -> item_21724.jpg
-item_21725__a_single_water_margin_outlaw_1.jpg -> item_21725.jpg
-item_21726__a_single_water_margin_outlaw_1.jpg -> item_21726.jpg
-item_21727__a_single_water_margin_outlaw_1.jpg -> item_21727.jpg
-item_21730__a_single_water_margin_outlaw_1.jpg -> item_21730.jpg
-item_21731__a_single_water_margin_outlaw_1.jpg -> item_21731.jpg
-item_21732__a_single_water_margin_outlaw_1.jpg -> item_21732.jpg
-item_21733__a_single_water_margin_outlaw_1.jpg -> item_21733.jpg
-item_21734__a_single_water_margin_outlaw_1.jpg -> item_21734.jpg
-item_21735__a_single_water_margin_outlaw_1.jpg -> item_21735.jpg
-item_21736__a_single_water_margin_outlaw_1.jpg -> item_21736.jpg
-item_21737__a_single_water_margin_outlaw_1.jpg -> item_21737.jpg
-item_21740__a_single_water_margin_outlaw_1.jpg -> item_21740.jpg
-item_21741__a_single_water_margin_outlaw_1.jpg -> item_21741.jpg
-item_21742__a_single_water_margin_outlaw_1.jpg -> item_21742.jpg
-item_21743__a_single_water_margin_outlaw_1.jpg -> item_21743.jpg
-item_21744__a_single_water_margin_outlaw_1.jpg -> item_21744.jpg
-item_21745__a_single_water_margin_outlaw_1.jpg -> item_21745.jpg
-item_21746__a_single_water_margin_outlaw_1.jpg -> item_21746.jpg
-item_21747__a_single_water_margin_outlaw_1.jpg -> item_21747.jpg
-c43_bg__water_margin_outlaws__liangshan__1.jpg -> capitolo 43 (bg)
-c43_boss_carta__hu_sanniang__villain_of__1.jpg -> capitolo 43 (boss_carta)
-c43_boss_sprite__hu_sanniang__boss__stun_1.jpg -> capitolo 43 (boss_sprite)
-c43_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 43 (map)
-c43_mob0__marsh_outlaw__super_deformed_c_1.jpg -> capitolo 43 (mob0)
-c43_mob0_carta__marsh_outlaw__fantasy_cr_1.jpg -> capitolo 43 (mob0_carta)
-c43_mob1__corrupt_imperial_soldier__supe_1.jpg -> capitolo 43 (mob1)
-c43_mob1_carta__corrupt_imperial_soldier_1.jpg -> capitolo 43 (mob1_carta)
-c43_mob2__mountain_tiger__super_deformed_1.jpg -> capitolo 43 (mob2)
-c43_mob2_carta__mountain_tiger__fantasy__1.jpg -> capitolo 43 (mob2_carta)
-c43_mob3__warrior_monk__super_deformed_c_1.jpg -> capitolo 43 (mob3)
-c43_mob3_carta__warrior_monk__fantasy_cr_1.jpg -> capitolo 43 (mob3_carta)
-c43_recluta_carta__lin_chong__archer_her_1.jpg -> capitolo 43 (recluta_carta)
-c43_recluta_chibi__lin_chong__archer_her_1.jpg -> capitolo 43 (recluta_chibi)
-c43_recluta_suprema__lin_chong__archer_h_1.jpg -> capitolo 43 (recluta_suprema)
-c43_recluta_v1_carta__lin_chong__archer__1.jpg -> capitolo 43 (recluta_v1_carta)
-c43_recluta_v1_chibi__lin_chong__archer__1.jpg -> capitolo 43 (recluta_v1_chibi)
-c43_bg__water_margin_outlaws__liangshan__2.jpg -> variante bg_c43_v.jpg
-c43_boss_carta__hu_sanniang__villain_of__2.jpg -> variante ill_c43_b_v.jpg
-c43_boss_sprite__hu_sanniang__boss__stun_2.jpg -> variante spr_c43_b_v.webp
-c43_mob0__marsh_outlaw__super_deformed_c_2.jpg -> variante spr_c43_0_v.webp
-c43_mob0_carta__marsh_outlaw__fantasy_cr_2.jpg -> variante ill_c43_0_v.jpg
-c43_mob1__corrupt_imperial_soldier__supe_2.jpg -> variante spr_c43_1_v.webp
-c43_mob1_carta__corrupt_imperial_soldier_2.jpg -> variante ill_c43_1_v.jpg
-c43_mob2__mountain_tiger__super_deformed_2.jpg -> variante spr_c43_2_v.webp
-c43_mob2_carta__mountain_tiger__fantasy__2.jpg -> variante ill_c43_2_v.jpg
-c43_mob3__warrior_monk__super_deformed_c_2.jpg -> variante spr_c43_3_v.webp
-c43_mob3_carta__warrior_monk__fantasy_cr_2.jpg -> variante ill_c43_3_v.jpg
-c43_recluta_suprema__lin_chong__archer_h_2.jpg -> variante sup_linchong_v.jpg
-item_21707__a_single_one_thousand_and_on_2.jpg -> variante item_21707_v.jpg
-item_21710__a_single_one_thousand_and_on_2.jpg -> variante item_21710_v.jpg
-item_21711__a_single_one_thousand_and_on_2.jpg -> variante item_21711_v.jpg
-item_21712__a_single_one_thousand_and_on_2.jpg -> variante item_21712_v.jpg
-item_21713__a_single_one_thousand_and_on_2.jpg -> variante item_21713_v.jpg
-item_21714__a_single_one_thousand_and_on_2.jpg -> variante item_21714_v.jpg
-item_21715__a_single_one_thousand_and_on_2.jpg -> variante item_21715_v.jpg
-item_21716__a_single_one_thousand_and_on_2.jpg -> variante item_21716_v.jpg
-item_21717__a_single_one_thousand_and_on_2.jpg -> variante item_21717_v.jpg
-item_21720__a_single_water_margin_outlaw_2.jpg -> variante item_21720_v.jpg
-item_21721__a_single_water_margin_outlaw_2.jpg -> variante item_21721_v.jpg
-item_21722__a_single_water_margin_outlaw_2.jpg -> variante item_21722_v.jpg
-item_21723__a_single_water_margin_outlaw_2.jpg -> variante item_21723_v.jpg
-item_21724__a_single_water_margin_outlaw_2.jpg -> variante item_21724_v.jpg
-item_21725__a_single_water_margin_outlaw_2.jpg -> variante item_21725_v.jpg
-item_21726__a_single_water_margin_outlaw_2.jpg -> variante item_21726_v.jpg
-item_21727__a_single_water_margin_outlaw_2.jpg -> variante item_21727_v.jpg
-item_21730__a_single_water_margin_outlaw_2.jpg -> variante item_21730_v.jpg
-item_21731__a_single_water_margin_outlaw_2.jpg -> variante item_21731_v.jpg
-item_21732__a_single_water_margin_outlaw_2.jpg -> variante item_21732_v.jpg
-item_21733__a_single_water_margin_outlaw_2.jpg -> variante item_21733_v.jpg
-item_21734__a_single_water_margin_outlaw_2.jpg -> variante item_21734_v.jpg
-item_21735__a_single_water_margin_outlaw_2.jpg -> variante item_21735_v.jpg
-item_21736__a_single_water_margin_outlaw_2.jpg -> variante item_21736_v.jpg
-item_21737__a_single_water_margin_outlaw_2.jpg -> variante item_21737_v.jpg
-item_21740__a_single_water_margin_outlaw_2.jpg -> variante item_21740_v.jpg
-item_21741__a_single_water_margin_outlaw_2.jpg -> variante item_21741_v.jpg
-item_21742__a_single_water_margin_outlaw_2.jpg -> variante item_21742_v.jpg
-item_21743__a_single_water_margin_outlaw_2.jpg -> variante item_21743_v.jpg
-item_21744__a_single_water_margin_outlaw_2.jpg -> variante item_21744_v.jpg
-item_21745__a_single_water_margin_outlaw_2.jpg -> variante item_21745_v.jpg
-item_21746__a_single_water_margin_outlaw_2.jpg -> variante item_21746_v.jpg
-item_21747__a_single_water_margin_outlaw_2.jpg -> variante item_21747_v.jpg
+c44_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c44
+c44_recluta_carta__michele_cerulario__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c44
+c44_recluta_chibi__michele_cerulario__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c44
+c44_recluta_v1_carta__michele_cerulario__2.jpg -> alternativa non usata, archiviata in art-raw/c44
+c44_recluta_v1_chibi__michele_cerulario__2.jpg -> alternativa non usata, archiviata in art-raw/c44
+item_21750__a_single_water_margin_outlaw_1.jpg -> item_21750.jpg
+item_21751__a_single_water_margin_outlaw_1.jpg -> item_21751.jpg
+item_21752__a_single_water_margin_outlaw_1.jpg -> item_21752.jpg
+item_21753__a_single_water_margin_outlaw_1.jpg -> item_21753.jpg
+item_21754__a_single_water_margin_outlaw_1.jpg -> item_21754.jpg
+item_21755__a_single_water_margin_outlaw_1.jpg -> item_21755.jpg
+item_21756__a_single_water_margin_outlaw_1.jpg -> item_21756.jpg
+item_21757__a_single_water_margin_outlaw_1.jpg -> item_21757.jpg
+item_21760__a_single_east_west_schism_wa_1.jpg -> item_21760.jpg
+item_21761__a_single_east_west_schism_wa_1.jpg -> item_21761.jpg
+item_21762__a_single_east_west_schism_wa_1.jpg -> item_21762.jpg
+item_21763__a_single_east_west_schism_wa_1.jpg -> item_21763.jpg
+item_21764__a_single_east_west_schism_wa_1.jpg -> item_21764.jpg
+item_21765__a_single_east_west_schism_wa_1.jpg -> item_21765.jpg
+item_21766__a_single_east_west_schism_wa_1.jpg -> item_21766.jpg
+item_21767__a_single_east_west_schism_wa_1.jpg -> item_21767.jpg
+item_21770__a_single_east_west_schism_ma_1.jpg -> item_21770.jpg
+item_21771__a_single_east_west_schism_ma_1.jpg -> item_21771.jpg
+item_21772__a_single_east_west_schism_ma_1.jpg -> item_21772.jpg
+item_21773__a_single_east_west_schism_ma_1.jpg -> item_21773.jpg
+item_21774__a_single_east_west_schism_ma_1.jpg -> item_21774.jpg
+item_21775__a_single_east_west_schism_ma_1.jpg -> item_21775.jpg
+item_21776__a_single_east_west_schism_ma_1.jpg -> item_21776.jpg
+item_21777__a_single_east_west_schism_ma_1.jpg -> item_21777.jpg
+item_21780__a_single_east_west_schism_ar_1.jpg -> item_21780.jpg
+item_21781__a_single_east_west_schism_ar_1.jpg -> item_21781.jpg
+item_21782__a_single_east_west_schism_ar_1.jpg -> item_21782.jpg
+item_21783__a_single_east_west_schism_ar_1.jpg -> item_21783.jpg
+item_21784__a_single_east_west_schism_ar_1.jpg -> item_21784.jpg
+item_21785__a_single_east_west_schism_ar_1.jpg -> item_21785.jpg
+item_21786__a_single_east_west_schism_ar_1.jpg -> item_21786.jpg
+item_21787__a_single_east_west_schism_ar_1.jpg -> item_21787.jpg
+item_21790__a_single_east_west_schism_ro_1.jpg -> item_21790.jpg
+c44_bg__east_west_schism__constantinople_1.jpg -> capitolo 44 (bg)
+c44_boss_carta__zoe_porfirogenita__villa_1.jpg -> capitolo 44 (boss_carta)
+c44_boss_sprite__zoe_porfirogenita__boss_1.jpg -> capitolo 44 (boss_sprite)
+c44_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 44 (map)
+c44_mob0__varangian_guard_with_axe__supe_1.jpg -> capitolo 44 (mob0)
+c44_mob0_carta__varangian_guard_with_axe_1.jpg -> capitolo 44 (mob0_carta)
+c44_mob1__papal_legate_with_bull__super__1.jpg -> capitolo 44 (mob1)
+c44_mob1_carta__papal_legate_with_bull___1.jpg -> capitolo 44 (mob1_carta)
+c44_mob2__animated_icon__super_deformed__1.jpg -> capitolo 44 (mob2)
+c44_mob2_carta__animated_icon__fantasy_c_1.jpg -> capitolo 44 (mob2_carta)
+c44_mob3__norman_mercenary__super_deform_1.jpg -> capitolo 44 (mob3)
+c44_mob3_carta__norman_mercenary__fantas_1.jpg -> capitolo 44 (mob3_carta)
+c44_recluta_carta__michele_cerulario__ma_1.jpg -> capitolo 44 (recluta_carta)
+c44_recluta_chibi__michele_cerulario__ma_1.jpg -> capitolo 44 (recluta_chibi)
+c44_recluta_suprema__michele_cerulario___1.jpg -> capitolo 44 (recluta_suprema)
+c44_recluta_v1_carta__michele_cerulario__1.jpg -> capitolo 44 (recluta_v1_carta)
+c44_recluta_v1_chibi__michele_cerulario__1.jpg -> capitolo 44 (recluta_v1_chibi)
+c44_bg__east_west_schism__constantinople_2.jpg -> variante bg_c44_v.jpg
+c44_boss_carta__zoe_porfirogenita__villa_2.jpg -> variante ill_c44_b_v.jpg
+c44_boss_sprite__zoe_porfirogenita__boss_2.jpg -> variante spr_c44_b_v.webp
+c44_mob0__varangian_guard_with_axe__supe_2.jpg -> variante spr_c44_0_v.webp
+c44_mob0_carta__varangian_guard_with_axe_2.jpg -> variante ill_c44_0_v.jpg
+c44_mob1__papal_legate_with_bull__super__2.jpg -> variante spr_c44_1_v.webp
+c44_mob1_carta__papal_legate_with_bull___2.jpg -> variante ill_c44_1_v.jpg
+c44_mob2__animated_icon__super_deformed__2.jpg -> variante spr_c44_2_v.webp
+c44_mob2_carta__animated_icon__fantasy_c_2.jpg -> variante ill_c44_2_v.jpg
+c44_mob3__norman_mercenary__super_deform_2.jpg -> variante spr_c44_3_v.webp
+c44_mob3_carta__norman_mercenary__fantas_2.jpg -> variante ill_c44_3_v.jpg
+c44_recluta_suprema__michele_cerulario___2.jpg -> variante sup_cerulario_v.jpg
+item_21750__a_single_water_margin_outlaw_2.jpg -> variante item_21750_v.jpg
+item_21751__a_single_water_margin_outlaw_2.jpg -> variante item_21751_v.jpg
+item_21752__a_single_water_margin_outlaw_2.jpg -> variante item_21752_v.jpg
+item_21753__a_single_water_margin_outlaw_2.jpg -> variante item_21753_v.jpg
+item_21754__a_single_water_margin_outlaw_2.jpg -> variante item_21754_v.jpg
+item_21755__a_single_water_margin_outlaw_2.jpg -> variante item_21755_v.jpg
+item_21756__a_single_water_margin_outlaw_2.jpg -> variante item_21756_v.jpg
+item_21757__a_single_water_margin_outlaw_2.jpg -> variante item_21757_v.jpg
+item_21760__a_single_east_west_schism_wa_2.jpg -> variante item_21760_v.jpg
+item_21761__a_single_east_west_schism_wa_2.jpg -> variante item_21761_v.jpg
+item_21762__a_single_east_west_schism_wa_2.jpg -> variante item_21762_v.jpg
+item_21763__a_single_east_west_schism_wa_2.jpg -> variante item_21763_v.jpg
+item_21764__a_single_east_west_schism_wa_2.jpg -> variante item_21764_v.jpg
+item_21765__a_single_east_west_schism_wa_2.jpg -> variante item_21765_v.jpg
+item_21766__a_single_east_west_schism_wa_2.jpg -> variante item_21766_v.jpg
+item_21767__a_single_east_west_schism_wa_2.jpg -> variante item_21767_v.jpg
+item_21770__a_single_east_west_schism_ma_2.jpg -> variante item_21770_v.jpg
+item_21771__a_single_east_west_schism_ma_2.jpg -> variante item_21771_v.jpg
+item_21772__a_single_east_west_schism_ma_2.jpg -> variante item_21772_v.jpg
+item_21773__a_single_east_west_schism_ma_2.jpg -> variante item_21773_v.jpg
+item_21774__a_single_east_west_schism_ma_2.jpg -> variante item_21774_v.jpg
+item_21775__a_single_east_west_schism_ma_2.jpg -> variante item_21775_v.jpg
+item_21776__a_single_east_west_schism_ma_2.jpg -> variante item_21776_v.jpg
+item_21777__a_single_east_west_schism_ma_2.jpg -> variante item_21777_v.jpg
+item_21780__a_single_east_west_schism_ar_2.jpg -> variante item_21780_v.jpg
+item_21781__a_single_east_west_schism_ar_2.jpg -> variante item_21781_v.jpg
+item_21782__a_single_east_west_schism_ar_2.jpg -> variante item_21782_v.jpg
+item_21783__a_single_east_west_schism_ar_2.jpg -> variante item_21783_v.jpg
+item_21784__a_single_east_west_schism_ar_2.jpg -> variante item_21784_v.jpg
+item_21785__a_single_east_west_schism_ar_2.jpg -> variante item_21785_v.jpg
+item_21786__a_single_east_west_schism_ar_2.jpg -> variante item_21786_v.jpg
+item_21787__a_single_east_west_schism_ar_2.jpg -> variante item_21787_v.jpg
+item_21790__a_single_east_west_schism_ro_2.jpg -> variante item_21790_v.jpg
