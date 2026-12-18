@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c36_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c36
-c36_recluta_carta__dhuoda__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c36
-c36_recluta_chibi__dhuoda__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c36
-c36_recluta_v1_carta__dhuoda__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c36
-c36_recluta_v1_chibi__dhuoda__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c36
-item_21420__a_single_desert_epic_of_pre__1.jpg -> item_21420.jpg
-item_21421__a_single_desert_epic_of_pre__1.jpg -> item_21421.jpg
-item_21422__a_single_desert_epic_of_pre__1.jpg -> item_21422.jpg
-item_21423__a_single_desert_epic_of_pre__1.jpg -> item_21423.jpg
-item_21424__a_single_desert_epic_of_pre__1.jpg -> item_21424.jpg
-item_21425__a_single_desert_epic_of_pre__1.jpg -> item_21425.jpg
-item_21426__a_single_desert_epic_of_pre__1.jpg -> item_21426.jpg
-item_21427__a_single_desert_epic_of_pre__1.jpg -> item_21427.jpg
-item_21430__a_single_desert_epic_of_pre__1.jpg -> item_21430.jpg
-item_21431__a_single_desert_epic_of_pre__1.jpg -> item_21431.jpg
-item_21432__a_single_desert_epic_of_pre__1.jpg -> item_21432.jpg
-item_21433__a_single_desert_epic_of_pre__1.jpg -> item_21433.jpg
-item_21434__a_single_desert_epic_of_pre__1.jpg -> item_21434.jpg
-item_21435__a_single_desert_epic_of_pre__1.jpg -> item_21435.jpg
-item_21436__a_single_desert_epic_of_pre__1.jpg -> item_21436.jpg
-item_21437__a_single_desert_epic_of_pre__1.jpg -> item_21437.jpg
-item_21440__a_single_carolingian_empire__1.jpg -> item_21440.jpg
-item_21441__a_single_carolingian_empire__1.jpg -> item_21441.jpg
-item_21442__a_single_carolingian_empire__1.jpg -> item_21442.jpg
-item_21443__a_single_carolingian_empire__1.jpg -> item_21443.jpg
-item_21444__a_single_carolingian_empire__1.jpg -> item_21444.jpg
-item_21445__a_single_carolingian_empire__1.jpg -> item_21445.jpg
-item_21446__a_single_carolingian_empire__1.jpg -> item_21446.jpg
-item_21447__a_single_carolingian_empire__1.jpg -> item_21447.jpg
-item_21450__a_single_carolingian_empire__1.jpg -> item_21450.jpg
-item_21451__a_single_carolingian_empire__1.jpg -> item_21451.jpg
-item_21452__a_single_carolingian_empire__1.jpg -> item_21452.jpg
-item_21453__a_single_carolingian_empire__1.jpg -> item_21453.jpg
-item_21454__a_single_carolingian_empire__1.jpg -> item_21454.jpg
-item_21455__a_single_carolingian_empire__1.jpg -> item_21455.jpg
-item_21456__a_single_carolingian_empire__1.jpg -> item_21456.jpg
-item_21457__a_single_carolingian_empire__1.jpg -> item_21457.jpg
-item_21460__a_single_carolingian_empire__1.jpg -> item_21460.jpg
-c36_bg__carolingian_empire__aachen__mona_1.jpg -> capitolo 36 (bg)
-c36_boss_carta__carlo_magno__villain_of__1.jpg -> capitolo 36 (boss_carta)
-c36_boss_sprite__carlo_magno__boss__adul_1.jpg -> capitolo 36 (boss_sprite)
-c36_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 36 (map)
-c36_mob0__frankish_paladin__super_deform_1.jpg -> capitolo 36 (mob0)
-c36_mob0_carta__frankish_paladin__fantas_1.jpg -> capitolo 36 (mob0_carta)
-c36_mob1__pagan_saxon_warrior__super_def_1.jpg -> capitolo 36 (mob1)
-c36_mob1_carta__pagan_saxon_warrior__fan_1.jpg -> capitolo 36 (mob1_carta)
-c36_mob2__angry_copyist_monk__super_defo_1.jpg -> capitolo 36 (mob2)
-c36_mob2_carta__angry_copyist_monk__fant_1.jpg -> capitolo 36 (mob2_carta)
-c36_mob3__avar_horseman__super_deformed__1.jpg -> capitolo 36 (mob3)
-c36_mob3_carta__avar_horseman__fantasy_c_1.jpg -> capitolo 36 (mob3_carta)
-c36_recluta_carta__dhuoda__mage_hero__ou_1.jpg -> capitolo 36 (recluta_carta)
-c36_recluta_chibi__dhuoda__mage_hero__ou_1.jpg -> capitolo 36 (recluta_chibi)
-c36_recluta_suprema__dhuoda__mage_hero___1.jpg -> capitolo 36 (recluta_suprema)
-c36_recluta_v1_carta__dhuoda__mage_hero__1.jpg -> capitolo 36 (recluta_v1_carta)
-c36_recluta_v1_chibi__dhuoda__mage_hero__1.jpg -> capitolo 36 (recluta_v1_chibi)
-c36_bg__carolingian_empire__aachen__mona_2.jpg -> variante bg_c36_v.jpg
-c36_boss_carta__carlo_magno__villain_of__2.jpg -> variante ill_c36_b_v.jpg
-c36_boss_sprite__carlo_magno__boss__adul_2.jpg -> variante spr_c36_b_v.webp
-c36_mob0__frankish_paladin__super_deform_2.jpg -> variante spr_c36_0_v.webp
-c36_mob0_carta__frankish_paladin__fantas_2.jpg -> variante ill_c36_0_v.jpg
-c36_mob1__pagan_saxon_warrior__super_def_2.jpg -> variante spr_c36_1_v.webp
-c36_mob1_carta__pagan_saxon_warrior__fan_2.jpg -> variante ill_c36_1_v.jpg
-c36_mob2__angry_copyist_monk__super_defo_2.jpg -> variante spr_c36_2_v.webp
-c36_mob2_carta__angry_copyist_monk__fant_2.jpg -> variante ill_c36_2_v.jpg
-c36_mob3__avar_horseman__super_deformed__2.jpg -> variante spr_c36_3_v.webp
-c36_mob3_carta__avar_horseman__fantasy_c_2.jpg -> variante ill_c36_3_v.jpg
-c36_recluta_suprema__dhuoda__mage_hero___2.jpg -> variante sup_dhuoda_v.jpg
-item_21420__a_single_desert_epic_of_pre__2.jpg -> variante item_21420_v.jpg
-item_21421__a_single_desert_epic_of_pre__2.jpg -> variante item_21421_v.jpg
-item_21422__a_single_desert_epic_of_pre__2.jpg -> variante item_21422_v.jpg
-item_21423__a_single_desert_epic_of_pre__2.jpg -> variante item_21423_v.jpg
-item_21424__a_single_desert_epic_of_pre__2.jpg -> variante item_21424_v.jpg
-item_21425__a_single_desert_epic_of_pre__2.jpg -> variante item_21425_v.jpg
-item_21426__a_single_desert_epic_of_pre__2.jpg -> variante item_21426_v.jpg
-item_21427__a_single_desert_epic_of_pre__2.jpg -> variante item_21427_v.jpg
-item_21430__a_single_desert_epic_of_pre__2.jpg -> variante item_21430_v.jpg
-item_21431__a_single_desert_epic_of_pre__2.jpg -> variante item_21431_v.jpg
-item_21432__a_single_desert_epic_of_pre__2.jpg -> variante item_21432_v.jpg
-item_21433__a_single_desert_epic_of_pre__2.jpg -> variante item_21433_v.jpg
-item_21434__a_single_desert_epic_of_pre__2.jpg -> variante item_21434_v.jpg
-item_21435__a_single_desert_epic_of_pre__2.jpg -> variante item_21435_v.jpg
-item_21436__a_single_desert_epic_of_pre__2.jpg -> variante item_21436_v.jpg
-item_21437__a_single_desert_epic_of_pre__2.jpg -> variante item_21437_v.jpg
-item_21440__a_single_carolingian_empire__2.jpg -> variante item_21440_v.jpg
-item_21441__a_single_carolingian_empire__2.jpg -> variante item_21441_v.jpg
-item_21442__a_single_carolingian_empire__2.jpg -> variante item_21442_v.jpg
-item_21443__a_single_carolingian_empire__2.jpg -> variante item_21443_v.jpg
-item_21444__a_single_carolingian_empire__2.jpg -> variante item_21444_v.jpg
-item_21445__a_single_carolingian_empire__2.jpg -> variante item_21445_v.jpg
-item_21446__a_single_carolingian_empire__2.jpg -> variante item_21446_v.jpg
-item_21447__a_single_carolingian_empire__2.jpg -> variante item_21447_v.jpg
-item_21450__a_single_carolingian_empire__2.jpg -> variante item_21450_v.jpg
-item_21451__a_single_carolingian_empire__2.jpg -> variante item_21451_v.jpg
-item_21452__a_single_carolingian_empire__2.jpg -> variante item_21452_v.jpg
-item_21453__a_single_carolingian_empire__2.jpg -> variante item_21453_v.jpg
-item_21454__a_single_carolingian_empire__2.jpg -> variante item_21454_v.jpg
-item_21455__a_single_carolingian_empire__2.jpg -> variante item_21455_v.jpg
-item_21456__a_single_carolingian_empire__2.jpg -> variante item_21456_v.jpg
-item_21457__a_single_carolingian_empire__2.jpg -> variante item_21457_v.jpg
-item_21460__a_single_carolingian_empire__2.jpg -> variante item_21460_v.jpg
+c37_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c37
+c37_recluta_carta__bradamante__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c37
+c37_recluta_chibi__bradamante__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c37
+c37_recluta_v1_carta__bradamante__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c37
+c37_recluta_v1_chibi__bradamante__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c37
+item_21461__a_single_carolingian_empire__1.jpg -> item_21461.jpg
+item_21462__a_single_carolingian_empire__1.jpg -> item_21462.jpg
+item_21463__a_single_carolingian_empire__1.jpg -> item_21463.jpg
+item_21464__a_single_carolingian_empire__1.jpg -> item_21464.jpg
+item_21465__a_single_carolingian_empire__1.jpg -> item_21465.jpg
+item_21466__a_single_carolingian_empire__1.jpg -> item_21466.jpg
+item_21467__a_single_carolingian_empire__1.jpg -> item_21467.jpg
+item_21470__a_single_carolingian_empire__1.jpg -> item_21470.jpg
+item_21471__a_single_carolingian_empire__1.jpg -> item_21471.jpg
+item_21472__a_single_carolingian_empire__1.jpg -> item_21472.jpg
+item_21473__a_single_carolingian_empire__1.jpg -> item_21473.jpg
+item_21474__a_single_carolingian_empire__1.jpg -> item_21474.jpg
+item_21475__a_single_carolingian_empire__1.jpg -> item_21475.jpg
+item_21476__a_single_carolingian_empire__1.jpg -> item_21476.jpg
+item_21477__a_single_carolingian_empire__1.jpg -> item_21477.jpg
+item_21480__a_single_carolingian_chivalr_1.jpg -> item_21480.jpg
+item_21481__a_single_carolingian_chivalr_1.jpg -> item_21481.jpg
+item_21482__a_single_carolingian_chivalr_1.jpg -> item_21482.jpg
+item_21483__a_single_carolingian_chivalr_1.jpg -> item_21483.jpg
+item_21484__a_single_carolingian_chivalr_1.jpg -> item_21484.jpg
+item_21485__a_single_carolingian_chivalr_1.jpg -> item_21485.jpg
+item_21486__a_single_carolingian_chivalr_1.jpg -> item_21486.jpg
+item_21487__a_single_carolingian_chivalr_1.jpg -> item_21487.jpg
+item_21490__a_single_carolingian_chivalr_1.jpg -> item_21490.jpg
+item_21491__a_single_carolingian_chivalr_1.jpg -> item_21491.jpg
+item_21492__a_single_carolingian_chivalr_1.jpg -> item_21492.jpg
+item_21493__a_single_carolingian_chivalr_1.jpg -> item_21493.jpg
+item_21494__a_single_carolingian_chivalr_1.jpg -> item_21494.jpg
+item_21495__a_single_carolingian_chivalr_1.jpg -> item_21495.jpg
+item_21496__a_single_carolingian_chivalr_1.jpg -> item_21496.jpg
+item_21497__a_single_carolingian_chivalr_1.jpg -> item_21497.jpg
+item_21500__a_single_carolingian_chivalr_1.jpg -> item_21500.jpg
+item_21501__a_single_carolingian_chivalr_1.jpg -> item_21501.jpg
+c37_bg__carolingian_chivalric_cycle__ron_1.jpg -> capitolo 37 (bg)
+c37_boss_carta__orlando__villain_of_this_1.jpg -> capitolo 37 (boss_carta)
+c37_boss_sprite__orlando__boss__adult_ma_1.jpg -> capitolo 37 (boss_sprite)
+c37_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 37 (map)
+c37_mob0__hippogriff__super_deformed_chi_1.jpg -> capitolo 37 (mob0)
+c37_mob0_carta__hippogriff__fantasy_crea_1.jpg -> capitolo 37 (mob0_carta)
+c37_mob1__saracen_knight__super_deformed_1.jpg -> capitolo 37 (mob1)
+c37_mob1_carta__saracen_knight__fantasy__1.jpg -> capitolo 37 (mob1_carta)
+c37_mob2__animated_enchanted_armor__supe_1.jpg -> capitolo 37 (mob2)
+c37_mob2_carta__animated_enchanted_armor_1.jpg -> capitolo 37 (mob2_carta)
+c37_mob3__pyrenees_giant__super_deformed_1.jpg -> capitolo 37 (mob3)
+c37_mob3_carta__pyrenees_giant__fantasy__1.jpg -> capitolo 37 (mob3_carta)
+c37_recluta_carta__bradamante__warrior_h_1.jpg -> capitolo 37 (recluta_carta)
+c37_recluta_chibi__bradamante__warrior_h_1.jpg -> capitolo 37 (recluta_chibi)
+c37_recluta_suprema__bradamante__warrior_1.jpg -> capitolo 37 (recluta_suprema)
+c37_recluta_v1_carta__bradamante__warrio_1.jpg -> capitolo 37 (recluta_v1_carta)
+c37_recluta_v1_chibi__bradamante__warrio_1.jpg -> capitolo 37 (recluta_v1_chibi)
+c37_bg__carolingian_chivalric_cycle__ron_2.jpg -> variante bg_c37_v.jpg
+c37_boss_carta__orlando__villain_of_this_2.jpg -> variante ill_c37_b_v.jpg
+c37_boss_sprite__orlando__boss__adult_ma_2.jpg -> variante spr_c37_b_v.webp
+c37_mob0__hippogriff__super_deformed_chi_2.jpg -> variante spr_c37_0_v.webp
+c37_mob0_carta__hippogriff__fantasy_crea_2.jpg -> variante ill_c37_0_v.jpg
+c37_mob1__saracen_knight__super_deformed_2.jpg -> variante spr_c37_1_v.webp
+c37_mob1_carta__saracen_knight__fantasy__2.jpg -> variante ill_c37_1_v.jpg
+c37_mob2__animated_enchanted_armor__supe_2.jpg -> variante spr_c37_2_v.webp
+c37_mob2_carta__animated_enchanted_armor_2.jpg -> variante ill_c37_2_v.jpg
+c37_mob3__pyrenees_giant__super_deformed_2.jpg -> variante spr_c37_3_v.webp
+c37_mob3_carta__pyrenees_giant__fantasy__2.jpg -> variante ill_c37_3_v.jpg
+c37_recluta_suprema__bradamante__warrior_2.jpg -> variante sup_bradamante_v.jpg
+item_21461__a_single_carolingian_empire__2.jpg -> variante item_21461_v.jpg
+item_21462__a_single_carolingian_empire__2.jpg -> variante item_21462_v.jpg
+item_21463__a_single_carolingian_empire__2.jpg -> variante item_21463_v.jpg
+item_21464__a_single_carolingian_empire__2.jpg -> variante item_21464_v.jpg
+item_21465__a_single_carolingian_empire__2.jpg -> variante item_21465_v.jpg
+item_21466__a_single_carolingian_empire__2.jpg -> variante item_21466_v.jpg
+item_21467__a_single_carolingian_empire__2.jpg -> variante item_21467_v.jpg
+item_21470__a_single_carolingian_empire__2.jpg -> variante item_21470_v.jpg
+item_21471__a_single_carolingian_empire__2.jpg -> variante item_21471_v.jpg
+item_21472__a_single_carolingian_empire__2.jpg -> variante item_21472_v.jpg
+item_21473__a_single_carolingian_empire__2.jpg -> variante item_21473_v.jpg
+item_21474__a_single_carolingian_empire__2.jpg -> variante item_21474_v.jpg
+item_21475__a_single_carolingian_empire__2.jpg -> variante item_21475_v.jpg
+item_21476__a_single_carolingian_empire__2.jpg -> variante item_21476_v.jpg
+item_21477__a_single_carolingian_empire__2.jpg -> variante item_21477_v.jpg
+item_21480__a_single_carolingian_chivalr_2.jpg -> variante item_21480_v.jpg
+item_21481__a_single_carolingian_chivalr_2.jpg -> variante item_21481_v.jpg
+item_21482__a_single_carolingian_chivalr_2.jpg -> variante item_21482_v.jpg
+item_21483__a_single_carolingian_chivalr_2.jpg -> variante item_21483_v.jpg
+item_21484__a_single_carolingian_chivalr_2.jpg -> variante item_21484_v.jpg
+item_21485__a_single_carolingian_chivalr_2.jpg -> variante item_21485_v.jpg
+item_21486__a_single_carolingian_chivalr_2.jpg -> variante item_21486_v.jpg
+item_21487__a_single_carolingian_chivalr_2.jpg -> variante item_21487_v.jpg
+item_21490__a_single_carolingian_chivalr_2.jpg -> variante item_21490_v.jpg
+item_21491__a_single_carolingian_chivalr_2.jpg -> variante item_21491_v.jpg
+item_21492__a_single_carolingian_chivalr_2.jpg -> variante item_21492_v.jpg
+item_21493__a_single_carolingian_chivalr_2.jpg -> variante item_21493_v.jpg
+item_21494__a_single_carolingian_chivalr_2.jpg -> variante item_21494_v.jpg
+item_21495__a_single_carolingian_chivalr_2.jpg -> variante item_21495_v.jpg
+item_21496__a_single_carolingian_chivalr_2.jpg -> variante item_21496_v.jpg
+item_21497__a_single_carolingian_chivalr_2.jpg -> variante item_21497_v.jpg
+item_21500__a_single_carolingian_chivalr_2.jpg -> variante item_21500_v.jpg
+item_21501__a_single_carolingian_chivalr_2.jpg -> variante item_21501_v.jpg
