@@ -270,3 +270,17 @@ function xmLobby(){const lob=document.querySelector('#v-lobby .lob');if(!lob)ret
 /* ---- album: il set natalizio ha un gruppo suo ---- */
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra(cat);if(cat!=='item')return h;const l=XM_ITEMS.map(it=>CARD['i:'+it.id]);
  return h+`<div class="alb"><h3><i style="background:#e8202a"></i>Evento · Set natalizio<span>${l.filter(hasCard).length} / ${l.length}</span></h3>${itemAlbum(l)}</div>`}}
+
+/* ---- costumi natalizi come varianti nella scheda dell'eroina: il pulsante «🎄 Natale» accanto a carta base / Variante
+   mette in campo o toglie il costume (illustrazione, chibi e +5%) ---- */
+{const oh=openHeroCard;openHeroCard=function(id,v){const r=oh(id,v),h=HERO[id],X=S.ev&&S.ev.natale;if(!X||!X.skin||!X.skin[id])return r;
+ const box=$('modalBox');if(!box)return r;const on=skinOn(h);let vers=box.querySelector('.vers');
+ if(!vers){vers=document.createElement('div');vers.className='vers';const n=box.querySelector('h2+.note');if(n)n.after(vers);else $('tosq').before(vers);
+  vers.innerHTML=`<button type="button" class="vbtn${on?'':' on'}" data-v="h">Carta base<small>${RK[rkOf(h,'h')].k}</small></button>`;vers.querySelector('.vbtn').onclick=()=>openHeroCard(id,'h')}
+ if(on){vers.querySelectorAll('.vbtn i').forEach(i=>i.remove());const cz=$('czoom'),sc=skinCard(id);if(cz&&sc&&v!=='v')cz.innerHTML=cz.innerHTML.split(A[h.card]).join(sc)}
+ const b=document.createElement('button');b.type='button';b.className='vbtn xmv'+(on?' on':'');b.innerHTML=`🎄 Natale<small>+5%</small>${on?'<i>in campo</i>':''}`;
+ b.onclick=()=>{const st=S.heroes[id];X.on[id]=on?0:1;if(!on){if(hver(h)==='v')st.ver='h';if(S.alt)S.alt[id]=0}save();
+  toast(h.name+': '+(on?'costume natalizio tolto':'costume natalizio in campo'));openHeroCard(id,'h');if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()};
+ vers.appendChild(b);
+ const sv=$('setver');if(sv&&on){const f=sv.onclick;sv.onclick=()=>{X.on[id]=0;save();f()}}
+ return r}}

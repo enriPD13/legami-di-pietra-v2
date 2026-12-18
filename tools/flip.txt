@@ -28,3 +28,9 @@ c50_2_v
 c52_1
 rc_khwarizmi_v1
 rc_liqingzhao_v1
+xm_b
+xm_b_v
+xm_2
+xm_2_v
+xm_m_v
+xm_aurea
