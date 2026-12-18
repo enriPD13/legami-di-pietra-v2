@@ -1322,4 +1322,4 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntb{width:min(100%,calc(100dvh - 320px - env(safe-area-inset-top) - env(safe-area-inset-bottom)))}
 .nti{width:1.25em;height:1.25em;object-fit:contain;vertical-align:middle;filter:drop-shadow(0 1px 1px #0008)}
 .ntc b:has(.nti){display:block;width:84%;height:84%}.ntc b .nti{display:block;width:100%;height:100%}.ntbig i .nti,.ntlanci i .nti{width:34px;height:34px}.nttime .nti{width:22px;height:22px}.ntrl .nti{width:22px;height:22px}
-.ntttl.logo{padding:0;line-height:0}.ntttl.logo img{max-width:100%;max-height:58px;object-fit:contain;filter:drop-shadow(0 3px 2px #000a)}
+.ntttl.logo{padding:0;line-height:0}.ntttl.logo img{max-width:100%;max-height:64px;object-fit:contain;filter:drop-shadow(0 3px 2px #000a)}
