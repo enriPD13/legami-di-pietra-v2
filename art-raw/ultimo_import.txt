@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c32_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c32
-c32_recluta_carta__teodora__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c32
-c32_recluta_chibi__teodora__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c32
-c32_recluta_v1_carta__teodora__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c32
-c32_recluta_v1_chibi__teodora__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c32
-item_21254__a_single_arthurian_legend_ma_1.jpg -> item_21254.jpg
-item_21255__a_single_arthurian_legend_ma_1.jpg -> item_21255.jpg
-item_21256__a_single_arthurian_legend_ma_1.jpg -> item_21256.jpg
-item_21257__a_single_arthurian_legend_ma_1.jpg -> item_21257.jpg
-item_21260__a_single_arthurian_legend_ar_1.jpg -> item_21260.jpg
-item_21261__a_single_arthurian_legend_ar_1.jpg -> item_21261.jpg
-item_21262__a_single_arthurian_legend_ar_1.jpg -> item_21262.jpg
-item_21263__a_single_arthurian_legend_ar_1.jpg -> item_21263.jpg
-item_21264__a_single_arthurian_legend_ar_1.jpg -> item_21264.jpg
-item_21265__a_single_arthurian_legend_ar_1.jpg -> item_21265.jpg
-item_21266__a_single_arthurian_legend_ar_1.jpg -> item_21266.jpg
-item_21267__a_single_arthurian_legend_ar_1.jpg -> item_21267.jpg
-item_21270__a_single_arthurian_legend_ro_1.jpg -> item_21270.jpg
-item_21271__a_single_arthurian_legend_ro_1.jpg -> item_21271.jpg
-item_21272__a_single_arthurian_legend_ro_1.jpg -> item_21272.jpg
-item_21273__a_single_arthurian_legend_ro_1.jpg -> item_21273.jpg
-item_21274__a_single_arthurian_legend_ro_1.jpg -> item_21274.jpg
-item_21275__a_single_arthurian_legend_ro_1.jpg -> item_21275.jpg
-item_21276__a_single_arthurian_legend_ro_1.jpg -> item_21276.jpg
-item_21277__a_single_arthurian_legend_ro_1.jpg -> item_21277.jpg
-item_21280__a_single_byzantium_of_justin_1.jpg -> item_21280.jpg
-item_21281__a_single_byzantium_of_justin_1.jpg -> item_21281.jpg
-item_21282__a_single_byzantium_of_justin_1.jpg -> item_21282.jpg
-item_21283__a_single_byzantium_of_justin_1.jpg -> item_21283.jpg
-item_21284__a_single_byzantium_of_justin_1.jpg -> item_21284.jpg
-item_21285__a_single_byzantium_of_justin_1.jpg -> item_21285.jpg
-item_21286__a_single_byzantium_of_justin_1.jpg -> item_21286.jpg
-item_21287__a_single_byzantium_of_justin_1.jpg -> item_21287.jpg
-item_21290__a_single_byzantium_of_justin_1.jpg -> item_21290.jpg
-item_21291__a_single_byzantium_of_justin_1.jpg -> item_21291.jpg
-item_21292__a_single_byzantium_of_justin_1.jpg -> item_21292.jpg
-item_21293__a_single_byzantium_of_justin_1.jpg -> item_21293.jpg
-item_21294__a_single_byzantium_of_justin_1.jpg -> item_21294.jpg
-c32_bg__byzantium_of_justinian__hagia_so_1.jpg -> capitolo 32 (bg)
-c32_boss_carta__giustiniano_i__villain_o_1.jpg -> capitolo 32 (boss_carta)
-c32_boss_sprite__giustiniano_i__boss__ad_1.jpg -> capitolo 32 (boss_sprite)
-c32_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 32 (map)
-c32_mob0__green_faction_charioteer__supe_1.jpg -> capitolo 32 (mob0)
-c32_mob0_carta__green_faction_charioteer_1.jpg -> capitolo 32 (mob0_carta)
-c32_mob1__nika_riot_rebel__super_deforme_1.jpg -> capitolo 32 (mob1)
-c32_mob1_carta__nika_riot_rebel__fantasy_1.jpg -> capitolo 32 (mob1_carta)
-c32_mob2__byzantine_scholae_guard__super_1.jpg -> capitolo 32 (mob2)
-c32_mob2_carta__byzantine_scholae_guard__1.jpg -> capitolo 32 (mob2_carta)
-c32_mob3__golden_mechanical_lion__super__1.jpg -> capitolo 32 (mob3)
-c32_mob3_carta__golden_mechanical_lion___1.jpg -> capitolo 32 (mob3_carta)
-c32_recluta_carta__teodora__rogue_hero___1.jpg -> capitolo 32 (recluta_carta)
-c32_recluta_chibi__teodora__rogue_hero___1.jpg -> capitolo 32 (recluta_chibi)
-c32_recluta_suprema__teodora__rogue_hero_1.jpg -> capitolo 32 (recluta_suprema)
-c32_recluta_v1_carta__teodora__rogue_her_1.jpg -> capitolo 32 (recluta_v1_carta)
-c32_recluta_v1_chibi__teodora__rogue_her_1.jpg -> capitolo 32 (recluta_v1_chibi)
-c32_bg__byzantium_of_justinian__hagia_so_2.jpg -> variante bg_c32_v.jpg
-c32_boss_carta__giustiniano_i__villain_o_2.jpg -> variante ill_c32_b_v.jpg
-c32_boss_sprite__giustiniano_i__boss__ad_2.jpg -> variante spr_c32_b_v.webp
-c32_mob0__green_faction_charioteer__supe_2.jpg -> variante spr_c32_0_v.webp
-c32_mob0_carta__green_faction_charioteer_2.jpg -> variante ill_c32_0_v.jpg
-c32_mob1__nika_riot_rebel__super_deforme_2.jpg -> variante spr_c32_1_v.webp
-c32_mob1_carta__nika_riot_rebel__fantasy_2.jpg -> variante ill_c32_1_v.jpg
-c32_mob2__byzantine_scholae_guard__super_2.jpg -> variante spr_c32_2_v.webp
-c32_mob2_carta__byzantine_scholae_guard__2.jpg -> variante ill_c32_2_v.jpg
-c32_mob3__golden_mechanical_lion__super__2.jpg -> variante spr_c32_3_v.webp
-c32_mob3_carta__golden_mechanical_lion___2.jpg -> variante ill_c32_3_v.jpg
-c32_recluta_suprema__teodora__rogue_hero_2.jpg -> variante sup_teodora_v.jpg
-item_21254__a_single_arthurian_legend_ma_2.jpg -> variante item_21254_v.jpg
-item_21255__a_single_arthurian_legend_ma_2.jpg -> variante item_21255_v.jpg
-item_21256__a_single_arthurian_legend_ma_2.jpg -> variante item_21256_v.jpg
-item_21257__a_single_arthurian_legend_ma_2.jpg -> variante item_21257_v.jpg
-item_21260__a_single_arthurian_legend_ar_2.jpg -> variante item_21260_v.jpg
-item_21261__a_single_arthurian_legend_ar_2.jpg -> variante item_21261_v.jpg
-item_21262__a_single_arthurian_legend_ar_2.jpg -> variante item_21262_v.jpg
-item_21263__a_single_arthurian_legend_ar_2.jpg -> variante item_21263_v.jpg
-item_21264__a_single_arthurian_legend_ar_2.jpg -> variante item_21264_v.jpg
-item_21265__a_single_arthurian_legend_ar_2.jpg -> variante item_21265_v.jpg
-item_21266__a_single_arthurian_legend_ar_2.jpg -> variante item_21266_v.jpg
-item_21267__a_single_arthurian_legend_ar_2.jpg -> variante item_21267_v.jpg
-item_21270__a_single_arthurian_legend_ro_2.jpg -> variante item_21270_v.jpg
-item_21271__a_single_arthurian_legend_ro_2.jpg -> variante item_21271_v.jpg
-item_21272__a_single_arthurian_legend_ro_2.jpg -> variante item_21272_v.jpg
-item_21273__a_single_arthurian_legend_ro_2.jpg -> variante item_21273_v.jpg
-item_21274__a_single_arthurian_legend_ro_2.jpg -> variante item_21274_v.jpg
-item_21275__a_single_arthurian_legend_ro_2.jpg -> variante item_21275_v.jpg
-item_21276__a_single_arthurian_legend_ro_2.jpg -> variante item_21276_v.jpg
-item_21277__a_single_arthurian_legend_ro_2.jpg -> variante item_21277_v.jpg
-item_21280__a_single_byzantium_of_justin_2.jpg -> variante item_21280_v.jpg
-item_21281__a_single_byzantium_of_justin_2.jpg -> variante item_21281_v.jpg
-item_21282__a_single_byzantium_of_justin_2.jpg -> variante item_21282_v.jpg
-item_21283__a_single_byzantium_of_justin_2.jpg -> variante item_21283_v.jpg
-item_21284__a_single_byzantium_of_justin_2.jpg -> variante item_21284_v.jpg
-item_21285__a_single_byzantium_of_justin_2.jpg -> variante item_21285_v.jpg
-item_21286__a_single_byzantium_of_justin_2.jpg -> variante item_21286_v.jpg
-item_21287__a_single_byzantium_of_justin_2.jpg -> variante item_21287_v.jpg
-item_21290__a_single_byzantium_of_justin_2.jpg -> variante item_21290_v.jpg
-item_21291__a_single_byzantium_of_justin_2.jpg -> variante item_21291_v.jpg
-item_21292__a_single_byzantium_of_justin_2.jpg -> variante item_21292_v.jpg
-item_21293__a_single_byzantium_of_justin_2.jpg -> variante item_21293_v.jpg
-item_21294__a_single_byzantium_of_justin_2.jpg -> variante item_21294_v.jpg
+c33_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c33
+c33_recluta_carta__crisanto__mage_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c33
+c33_recluta_chibi__crisanto__mage_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c33
+c33_recluta_v1_carta__crisanto__mage_her_2.jpg -> alternativa non usata, archiviata in art-raw/c33
+c33_recluta_v1_chibi__crisanto__mage_her_2.jpg -> alternativa non usata, archiviata in art-raw/c33
+item_21295__a_single_byzantium_of_justin_1.jpg -> item_21295.jpg
+item_21296__a_single_byzantium_of_justin_1.jpg -> item_21296.jpg
+item_21297__a_single_byzantium_of_justin_1.jpg -> item_21297.jpg
+item_21300__a_single_byzantium_of_justin_1.jpg -> item_21300.jpg
+item_21301__a_single_byzantium_of_justin_1.jpg -> item_21301.jpg
+item_21302__a_single_byzantium_of_justin_1.jpg -> item_21302.jpg
+item_21303__a_single_byzantium_of_justin_1.jpg -> item_21303.jpg
+item_21304__a_single_byzantium_of_justin_1.jpg -> item_21304.jpg
+item_21305__a_single_byzantium_of_justin_1.jpg -> item_21305.jpg
+item_21306__a_single_byzantium_of_justin_1.jpg -> item_21306.jpg
+item_21307__a_single_byzantium_of_justin_1.jpg -> item_21307.jpg
+item_21310__a_single_byzantium_of_justin_1.jpg -> item_21310.jpg
+item_21311__a_single_byzantium_of_justin_1.jpg -> item_21311.jpg
+item_21312__a_single_byzantium_of_justin_1.jpg -> item_21312.jpg
+item_21313__a_single_byzantium_of_justin_1.jpg -> item_21313.jpg
+item_21314__a_single_byzantium_of_justin_1.jpg -> item_21314.jpg
+item_21315__a_single_byzantium_of_justin_1.jpg -> item_21315.jpg
+item_21316__a_single_byzantium_of_justin_1.jpg -> item_21316.jpg
+item_21317__a_single_byzantium_of_justin_1.jpg -> item_21317.jpg
+item_21320__a_single_fantastic_byzantium_1.jpg -> item_21320.jpg
+item_21321__a_single_fantastic_byzantium_1.jpg -> item_21321.jpg
+item_21322__a_single_fantastic_byzantium_1.jpg -> item_21322.jpg
+item_21323__a_single_fantastic_byzantium_1.jpg -> item_21323.jpg
+item_21324__a_single_fantastic_byzantium_1.jpg -> item_21324.jpg
+item_21325__a_single_fantastic_byzantium_1.jpg -> item_21325.jpg
+item_21326__a_single_fantastic_byzantium_1.jpg -> item_21326.jpg
+item_21327__a_single_fantastic_byzantium_1.jpg -> item_21327.jpg
+item_21330__a_single_fantastic_byzantium_1.jpg -> item_21330.jpg
+item_21331__a_single_fantastic_byzantium_1.jpg -> item_21331.jpg
+item_21332__a_single_fantastic_byzantium_1.jpg -> item_21332.jpg
+item_21333__a_single_fantastic_byzantium_1.jpg -> item_21333.jpg
+item_21334__a_single_fantastic_byzantium_1.jpg -> item_21334.jpg
+item_21335__a_single_fantastic_byzantium_1.jpg -> item_21335.jpg
+c33_bg__fantastic_byzantium__living_mosa_1.jpg -> capitolo 33 (bg)
+c33_boss_carta__teodata__villain_of_this_1.jpg -> capitolo 33 (boss_carta)
+c33_boss_sprite__teodata__boss__stunning_1.jpg -> capitolo 33 (boss_sprite)
+c33_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 33 (map)
+c33_mob0__living_mosaic_warrior__super_d_1.jpg -> capitolo 33 (mob0)
+c33_mob0_carta__living_mosaic_warrior__f_1.jpg -> capitolo 33 (mob0_carta)
+c33_mob1__golden_automaton_bird__super_d_1.jpg -> capitolo 33 (mob1)
+c33_mob1_carta__golden_automaton_bird__f_1.jpg -> capitolo 33 (mob1_carta)
+c33_mob2__greek_fire_siphon_soldier__sup_1.jpg -> capitolo 33 (mob2)
+c33_mob2_carta__greek_fire_siphon_soldie_1.jpg -> capitolo 33 (mob2_carta)
+c33_mob3__hippodrome_actress_guard__supe_1.jpg -> capitolo 33 (mob3)
+c33_mob3_carta__hippodrome_actress_guard_1.jpg -> capitolo 33 (mob3_carta)
+c33_recluta_carta__crisanto__mage_hero___1.jpg -> capitolo 33 (recluta_carta)
+c33_recluta_chibi__crisanto__mage_hero___1.jpg -> capitolo 33 (recluta_chibi)
+c33_recluta_suprema__crisanto__mage_hero_1.jpg -> capitolo 33 (recluta_suprema)
+c33_recluta_v1_carta__crisanto__mage_her_1.jpg -> capitolo 33 (recluta_v1_carta)
+c33_recluta_v1_chibi__crisanto__mage_her_1.jpg -> capitolo 33 (recluta_v1_chibi)
+c33_bg__fantastic_byzantium__living_mosa_2.jpg -> variante bg_c33_v.jpg
+c33_boss_carta__teodata__villain_of_this_2.jpg -> variante ill_c33_b_v.jpg
+c33_boss_sprite__teodata__boss__stunning_2.jpg -> variante spr_c33_b_v.webp
+c33_mob0__living_mosaic_warrior__super_d_2.jpg -> variante spr_c33_0_v.webp
+c33_mob0_carta__living_mosaic_warrior__f_2.jpg -> variante ill_c33_0_v.jpg
+c33_mob1__golden_automaton_bird__super_d_2.jpg -> variante spr_c33_1_v.webp
+c33_mob1_carta__golden_automaton_bird__f_2.jpg -> variante ill_c33_1_v.jpg
+c33_mob2__greek_fire_siphon_soldier__sup_2.jpg -> variante spr_c33_2_v.webp
+c33_mob2_carta__greek_fire_siphon_soldie_2.jpg -> variante ill_c33_2_v.jpg
+c33_mob3__hippodrome_actress_guard__supe_2.jpg -> variante spr_c33_3_v.webp
+c33_mob3_carta__hippodrome_actress_guard_2.jpg -> variante ill_c33_3_v.jpg
+c33_recluta_suprema__crisanto__mage_hero_2.jpg -> variante sup_crisanto_v.jpg
+item_21295__a_single_byzantium_of_justin_2.jpg -> variante item_21295_v.jpg
+item_21296__a_single_byzantium_of_justin_2.jpg -> variante item_21296_v.jpg
+item_21297__a_single_byzantium_of_justin_2.jpg -> variante item_21297_v.jpg
+item_21300__a_single_byzantium_of_justin_2.jpg -> variante item_21300_v.jpg
+item_21301__a_single_byzantium_of_justin_2.jpg -> variante item_21301_v.jpg
+item_21302__a_single_byzantium_of_justin_2.jpg -> variante item_21302_v.jpg
+item_21303__a_single_byzantium_of_justin_2.jpg -> variante item_21303_v.jpg
+item_21304__a_single_byzantium_of_justin_2.jpg -> variante item_21304_v.jpg
+item_21305__a_single_byzantium_of_justin_2.jpg -> variante item_21305_v.jpg
+item_21306__a_single_byzantium_of_justin_2.jpg -> variante item_21306_v.jpg
+item_21307__a_single_byzantium_of_justin_2.jpg -> variante item_21307_v.jpg
+item_21310__a_single_byzantium_of_justin_2.jpg -> variante item_21310_v.jpg
+item_21311__a_single_byzantium_of_justin_2.jpg -> variante item_21311_v.jpg
+item_21312__a_single_byzantium_of_justin_2.jpg -> variante item_21312_v.jpg
+item_21313__a_single_byzantium_of_justin_2.jpg -> variante item_21313_v.jpg
+item_21314__a_single_byzantium_of_justin_2.jpg -> variante item_21314_v.jpg
+item_21315__a_single_byzantium_of_justin_2.jpg -> variante item_21315_v.jpg
+item_21316__a_single_byzantium_of_justin_2.jpg -> variante item_21316_v.jpg
+item_21317__a_single_byzantium_of_justin_2.jpg -> variante item_21317_v.jpg
+item_21320__a_single_fantastic_byzantium_2.jpg -> variante item_21320_v.jpg
+item_21321__a_single_fantastic_byzantium_2.jpg -> variante item_21321_v.jpg
+item_21322__a_single_fantastic_byzantium_2.jpg -> variante item_21322_v.jpg
+item_21323__a_single_fantastic_byzantium_2.jpg -> variante item_21323_v.jpg
+item_21324__a_single_fantastic_byzantium_2.jpg -> variante item_21324_v.jpg
+item_21325__a_single_fantastic_byzantium_2.jpg -> variante item_21325_v.jpg
+item_21326__a_single_fantastic_byzantium_2.jpg -> variante item_21326_v.jpg
+item_21327__a_single_fantastic_byzantium_2.jpg -> variante item_21327_v.jpg
+item_21330__a_single_fantastic_byzantium_2.jpg -> variante item_21330_v.jpg
+item_21331__a_single_fantastic_byzantium_2.jpg -> variante item_21331_v.jpg
+item_21332__a_single_fantastic_byzantium_2.jpg -> variante item_21332_v.jpg
+item_21333__a_single_fantastic_byzantium_2.jpg -> variante item_21333_v.jpg
+item_21334__a_single_fantastic_byzantium_2.jpg -> variante item_21334_v.jpg
+item_21335__a_single_fantastic_byzantium_2.jpg -> variante item_21335_v.jpg
