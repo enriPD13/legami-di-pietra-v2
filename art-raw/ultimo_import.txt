@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c22_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c22
-c22_recluta_carta__vedova_qing__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c22
-c22_recluta_chibi__vedova_qing__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c22
-c22_recluta_v1_carta__vedova_qing__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c22
-c22_recluta_v1_chibi__vedova_qing__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c22
-item_20842__a_single_sword_and_sandal_re_1.jpg -> item_20842.jpg
-item_20843__a_single_sword_and_sandal_re_1.jpg -> item_20843.jpg
-item_20844__a_single_sword_and_sandal_re_1.jpg -> item_20844.jpg
-item_20845__a_single_sword_and_sandal_re_1.jpg -> item_20845.jpg
-item_20846__a_single_sword_and_sandal_re_1.jpg -> item_20846.jpg
-item_20847__a_single_sword_and_sandal_re_1.jpg -> item_20847.jpg
-item_20850__a_single_sword_and_sandal_re_1.jpg -> item_20850.jpg
-item_20851__a_single_sword_and_sandal_re_1.jpg -> item_20851.jpg
-item_20852__a_single_sword_and_sandal_re_1.jpg -> item_20852.jpg
-item_20853__a_single_sword_and_sandal_re_1.jpg -> item_20853.jpg
-item_20854__a_single_sword_and_sandal_re_1.jpg -> item_20854.jpg
-item_20855__a_single_sword_and_sandal_re_1.jpg -> item_20855.jpg
-item_20856__a_single_sword_and_sandal_re_1.jpg -> item_20856.jpg
-item_20857__a_single_sword_and_sandal_re_1.jpg -> item_20857.jpg
-item_20860__a_single_sword_and_sandal_re_1.jpg -> item_20860.jpg
-item_20861__a_single_sword_and_sandal_re_1.jpg -> item_20861.jpg
-item_20862__a_single_sword_and_sandal_re_1.jpg -> item_20862.jpg
-item_20863__a_single_sword_and_sandal_re_1.jpg -> item_20863.jpg
-item_20864__a_single_sword_and_sandal_re_1.jpg -> item_20864.jpg
-item_20865__a_single_sword_and_sandal_re_1.jpg -> item_20865.jpg
-item_20866__a_single_sword_and_sandal_re_1.jpg -> item_20866.jpg
-item_20867__a_single_sword_and_sandal_re_1.jpg -> item_20867.jpg
-item_20870__a_single_sword_and_sandal_re_1.jpg -> item_20870.jpg
-item_20871__a_single_sword_and_sandal_re_1.jpg -> item_20871.jpg
-item_20872__a_single_sword_and_sandal_re_1.jpg -> item_20872.jpg
-item_20873__a_single_sword_and_sandal_re_1.jpg -> item_20873.jpg
-item_20874__a_single_sword_and_sandal_re_1.jpg -> item_20874.jpg
-item_20875__a_single_sword_and_sandal_re_1.jpg -> item_20875.jpg
-item_20876__a_single_sword_and_sandal_re_1.jpg -> item_20876.jpg
-item_20877__a_single_sword_and_sandal_re_1.jpg -> item_20877.jpg
-item_20880__a_single_qin_dynasty_china_w_1.jpg -> item_20880.jpg
-item_20881__a_single_qin_dynasty_china_w_1.jpg -> item_20881.jpg
-item_20882__a_single_qin_dynasty_china_w_1.jpg -> item_20882.jpg
-c22_bg__qin_dynasty_china__terracotta_ar_1.jpg -> capitolo 22 (bg)
-c22_boss_carta__qin_shi_huang__villain_o_1.jpg -> capitolo 22 (boss_carta)
-c22_boss_sprite__qin_shi_huang__boss__ad_1.jpg -> capitolo 22 (boss_sprite)
-c22_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 22 (map)
-c22_mob0__terracotta_warrior_come_alive__1.jpg -> capitolo 22 (mob0)
-c22_mob0_carta__terracotta_warrior_come__1.jpg -> capitolo 22 (mob0_carta)
-c22_mob1__qin_crossbowman__super_deforme_1.jpg -> capitolo 22 (mob1)
-c22_mob1_carta__qin_crossbowman__fantasy_1.jpg -> capitolo 22 (mob1_carta)
-c22_mob2__cinnabar_alchemist__super_defo_1.jpg -> capitolo 22 (mob2)
-c22_mob2_carta__cinnabar_alchemist__fant_1.jpg -> capitolo 22 (mob2_carta)
-c22_mob3__terracotta_horse__super_deform_1.jpg -> capitolo 22 (mob3)
-c22_mob3_carta__terracotta_horse__fantas_1.jpg -> capitolo 22 (mob3_carta)
-c22_recluta_carta__vedova_qing__rogue_he_1.jpg -> capitolo 22 (recluta_carta)
-c22_recluta_chibi__vedova_qing__rogue_he_1.jpg -> capitolo 22 (recluta_chibi)
-c22_recluta_suprema__vedova_qing__rogue__1.jpg -> capitolo 22 (recluta_suprema)
-c22_recluta_v1_carta__vedova_qing__rogue_1.jpg -> capitolo 22 (recluta_v1_carta)
-c22_recluta_v1_chibi__vedova_qing__rogue_1.jpg -> capitolo 22 (recluta_v1_chibi)
-c22_bg__qin_dynasty_china__terracotta_ar_2.jpg -> variante bg_c22_v.jpg
-c22_boss_carta__qin_shi_huang__villain_o_2.jpg -> variante ill_c22_b_v.jpg
-c22_boss_sprite__qin_shi_huang__boss__ad_2.jpg -> variante spr_c22_b_v.webp
-c22_mob0__terracotta_warrior_come_alive__2.jpg -> variante spr_c22_0_v.webp
-c22_mob0_carta__terracotta_warrior_come__2.jpg -> variante ill_c22_0_v.jpg
-c22_mob1__qin_crossbowman__super_deforme_2.jpg -> variante spr_c22_1_v.webp
-c22_mob1_carta__qin_crossbowman__fantasy_2.jpg -> variante ill_c22_1_v.jpg
-c22_mob2__cinnabar_alchemist__super_defo_2.jpg -> variante spr_c22_2_v.webp
-c22_mob2_carta__cinnabar_alchemist__fant_2.jpg -> variante ill_c22_2_v.jpg
-c22_mob3__terracotta_horse__super_deform_2.jpg -> variante spr_c22_3_v.webp
-c22_mob3_carta__terracotta_horse__fantas_2.jpg -> variante ill_c22_3_v.jpg
-c22_recluta_suprema__vedova_qing__rogue__2.jpg -> variante sup_vedovaqing_v.jpg
-item_20842__a_single_sword_and_sandal_re_2.jpg -> variante item_20842_v.jpg
-item_20843__a_single_sword_and_sandal_re_2.jpg -> variante item_20843_v.jpg
-item_20844__a_single_sword_and_sandal_re_2.jpg -> variante item_20844_v.jpg
-item_20845__a_single_sword_and_sandal_re_2.jpg -> variante item_20845_v.jpg
-item_20846__a_single_sword_and_sandal_re_2.jpg -> variante item_20846_v.jpg
-item_20847__a_single_sword_and_sandal_re_2.jpg -> variante item_20847_v.jpg
-item_20850__a_single_sword_and_sandal_re_2.jpg -> variante item_20850_v.jpg
-item_20851__a_single_sword_and_sandal_re_2.jpg -> variante item_20851_v.jpg
-item_20852__a_single_sword_and_sandal_re_2.jpg -> variante item_20852_v.jpg
-item_20853__a_single_sword_and_sandal_re_2.jpg -> variante item_20853_v.jpg
-item_20854__a_single_sword_and_sandal_re_2.jpg -> variante item_20854_v.jpg
-item_20855__a_single_sword_and_sandal_re_2.jpg -> variante item_20855_v.jpg
-item_20856__a_single_sword_and_sandal_re_2.jpg -> variante item_20856_v.jpg
-item_20857__a_single_sword_and_sandal_re_2.jpg -> variante item_20857_v.jpg
-item_20860__a_single_sword_and_sandal_re_2.jpg -> variante item_20860_v.jpg
-item_20861__a_single_sword_and_sandal_re_2.jpg -> variante item_20861_v.jpg
-item_20862__a_single_sword_and_sandal_re_2.jpg -> variante item_20862_v.jpg
-item_20863__a_single_sword_and_sandal_re_2.jpg -> variante item_20863_v.jpg
-item_20864__a_single_sword_and_sandal_re_2.jpg -> variante item_20864_v.jpg
-item_20865__a_single_sword_and_sandal_re_2.jpg -> variante item_20865_v.jpg
-item_20866__a_single_sword_and_sandal_re_2.jpg -> variante item_20866_v.jpg
-item_20867__a_single_sword_and_sandal_re_2.jpg -> variante item_20867_v.jpg
-item_20870__a_single_sword_and_sandal_re_2.jpg -> variante item_20870_v.jpg
-item_20871__a_single_sword_and_sandal_re_2.jpg -> variante item_20871_v.jpg
-item_20872__a_single_sword_and_sandal_re_2.jpg -> variante item_20872_v.jpg
-item_20873__a_single_sword_and_sandal_re_2.jpg -> variante item_20873_v.jpg
-item_20874__a_single_sword_and_sandal_re_2.jpg -> variante item_20874_v.jpg
-item_20875__a_single_sword_and_sandal_re_2.jpg -> variante item_20875_v.jpg
-item_20876__a_single_sword_and_sandal_re_2.jpg -> variante item_20876_v.jpg
-item_20877__a_single_sword_and_sandal_re_2.jpg -> variante item_20877_v.jpg
-item_20880__a_single_qin_dynasty_china_w_2.jpg -> variante item_20880_v.jpg
-item_20881__a_single_qin_dynasty_china_w_2.jpg -> variante item_20881_v.jpg
-item_20882__a_single_qin_dynasty_china_w_2.jpg -> variante item_20882_v.jpg
+c23_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c23
+c23_recluta_carta__fiocco_di_giada__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c23
+c23_recluta_chibi__fiocco_di_giada__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c23
+c23_recluta_v1_carta__fiocco_di_giada__a_2.jpg -> alternativa non usata, archiviata in art-raw/c23
+c23_recluta_v1_chibi__fiocco_di_giada__a_2.jpg -> alternativa non usata, archiviata in art-raw/c23
+item_20883__a_single_qin_dynasty_china_w_1.jpg -> item_20883.jpg
+item_20884__a_single_qin_dynasty_china_w_1.jpg -> item_20884.jpg
+item_20885__a_single_qin_dynasty_china_w_1.jpg -> item_20885.jpg
+item_20886__a_single_qin_dynasty_china_w_1.jpg -> item_20886.jpg
+item_20887__a_single_qin_dynasty_china_w_1.jpg -> item_20887.jpg
+item_20890__a_single_qin_dynasty_china_m_1.jpg -> item_20890.jpg
+item_20891__a_single_qin_dynasty_china_m_1.jpg -> item_20891.jpg
+item_20892__a_single_qin_dynasty_china_m_1.jpg -> item_20892.jpg
+item_20893__a_single_qin_dynasty_china_m_1.jpg -> item_20893.jpg
+item_20894__a_single_qin_dynasty_china_m_1.jpg -> item_20894.jpg
+item_20895__a_single_qin_dynasty_china_m_1.jpg -> item_20895.jpg
+item_20896__a_single_qin_dynasty_china_m_1.jpg -> item_20896.jpg
+item_20897__a_single_qin_dynasty_china_m_1.jpg -> item_20897.jpg
+item_20900__a_single_qin_dynasty_china_a_1.jpg -> item_20900.jpg
+item_20901__a_single_qin_dynasty_china_a_1.jpg -> item_20901.jpg
+item_20902__a_single_qin_dynasty_china_a_1.jpg -> item_20902.jpg
+item_20903__a_single_qin_dynasty_china_a_1.jpg -> item_20903.jpg
+item_20904__a_single_qin_dynasty_china_a_1.jpg -> item_20904.jpg
+item_20905__a_single_qin_dynasty_china_a_1.jpg -> item_20905.jpg
+item_20906__a_single_qin_dynasty_china_a_1.jpg -> item_20906.jpg
+item_20907__a_single_qin_dynasty_china_a_1.jpg -> item_20907.jpg
+item_20910__a_single_qin_dynasty_china_r_1.jpg -> item_20910.jpg
+item_20911__a_single_qin_dynasty_china_r_1.jpg -> item_20911.jpg
+item_20912__a_single_qin_dynasty_china_r_1.jpg -> item_20912.jpg
+item_20913__a_single_qin_dynasty_china_r_1.jpg -> item_20913.jpg
+item_20914__a_single_qin_dynasty_china_r_1.jpg -> item_20914.jpg
+item_20915__a_single_qin_dynasty_china_r_1.jpg -> item_20915.jpg
+item_20916__a_single_qin_dynasty_china_r_1.jpg -> item_20916.jpg
+item_20917__a_single_qin_dynasty_china_r_1.jpg -> item_20917.jpg
+item_20920__a_single_imperial_xianxia_wa_1.jpg -> item_20920.jpg
+item_20921__a_single_imperial_xianxia_wa_1.jpg -> item_20921.jpg
+item_20922__a_single_imperial_xianxia_wa_1.jpg -> item_20922.jpg
+item_20923__a_single_imperial_xianxia_wa_1.jpg -> item_20923.jpg
+c23_bg__imperial_xianxia__jade_mountains_1.jpg -> capitolo 23 (bg)
+c23_boss_carta__spada_del_vento__villain_1.jpg -> capitolo 23 (boss_carta)
+c23_boss_sprite__spada_del_vento__boss___1.jpg -> capitolo 23 (boss_sprite)
+c23_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 23 (map)
+c23_mob0__flying_sword_cultivator__super_1.jpg -> capitolo 23 (mob0)
+c23_mob0_carta__flying_sword_cultivator__1.jpg -> capitolo 23 (mob0_carta)
+c23_mob1__small_jade_dragon__super_defor_1.jpg -> capitolo 23 (mob1)
+c23_mob1_carta__small_jade_dragon__fanta_1.jpg -> capitolo 23 (mob1_carta)
+c23_mob2__lotus_ghost__super_deformed_ch_1.jpg -> capitolo 23 (mob2)
+c23_mob2_carta__lotus_ghost__fantasy_cre_1.jpg -> capitolo 23 (mob2_carta)
+c23_mob3__immortal_crane_spirit__super_d_1.jpg -> capitolo 23 (mob3)
+c23_mob3_carta__immortal_crane_spirit__f_1.jpg -> capitolo 23 (mob3_carta)
+c23_recluta_carta__fiocco_di_giada__arch_1.jpg -> capitolo 23 (recluta_carta)
+c23_recluta_chibi__fiocco_di_giada__arch_1.jpg -> capitolo 23 (recluta_chibi)
+c23_recluta_suprema__fiocco_di_giada__ar_1.jpg -> capitolo 23 (recluta_suprema)
+c23_recluta_v1_carta__fiocco_di_giada__a_1.jpg -> capitolo 23 (recluta_v1_carta)
+c23_recluta_v1_chibi__fiocco_di_giada__a_1.jpg -> capitolo 23 (recluta_v1_chibi)
+c23_bg__imperial_xianxia__jade_mountains_2.jpg -> variante bg_c23_v.jpg
+c23_boss_carta__spada_del_vento__villain_2.jpg -> variante ill_c23_b_v.jpg
+c23_boss_sprite__spada_del_vento__boss___2.jpg -> variante spr_c23_b_v.webp
+c23_mob0__flying_sword_cultivator__super_2.jpg -> variante spr_c23_0_v.webp
+c23_mob0_carta__flying_sword_cultivator__2.jpg -> variante ill_c23_0_v.jpg
+c23_mob1__small_jade_dragon__super_defor_2.jpg -> variante spr_c23_1_v.webp
+c23_mob1_carta__small_jade_dragon__fanta_2.jpg -> variante ill_c23_1_v.jpg
+c23_mob2__lotus_ghost__super_deformed_ch_2.jpg -> variante spr_c23_2_v.webp
+c23_mob2_carta__lotus_ghost__fantasy_cre_2.jpg -> variante ill_c23_2_v.jpg
+c23_mob3__immortal_crane_spirit__super_d_2.jpg -> variante spr_c23_3_v.webp
+c23_mob3_carta__immortal_crane_spirit__f_2.jpg -> variante ill_c23_3_v.jpg
+c23_recluta_suprema__fiocco_di_giada__ar_2.jpg -> variante sup_fioccogiada_v.jpg
+item_20883__a_single_qin_dynasty_china_w_2.jpg -> variante item_20883_v.jpg
+item_20884__a_single_qin_dynasty_china_w_2.jpg -> variante item_20884_v.jpg
+item_20885__a_single_qin_dynasty_china_w_2.jpg -> variante item_20885_v.jpg
+item_20886__a_single_qin_dynasty_china_w_2.jpg -> variante item_20886_v.jpg
+item_20887__a_single_qin_dynasty_china_w_2.jpg -> variante item_20887_v.jpg
+item_20890__a_single_qin_dynasty_china_m_2.jpg -> variante item_20890_v.jpg
+item_20891__a_single_qin_dynasty_china_m_2.jpg -> variante item_20891_v.jpg
+item_20892__a_single_qin_dynasty_china_m_2.jpg -> variante item_20892_v.jpg
+item_20893__a_single_qin_dynasty_china_m_2.jpg -> variante item_20893_v.jpg
+item_20894__a_single_qin_dynasty_china_m_2.jpg -> variante item_20894_v.jpg
+item_20895__a_single_qin_dynasty_china_m_2.jpg -> variante item_20895_v.jpg
+item_20896__a_single_qin_dynasty_china_m_2.jpg -> variante item_20896_v.jpg
+item_20897__a_single_qin_dynasty_china_m_2.jpg -> variante item_20897_v.jpg
+item_20900__a_single_qin_dynasty_china_a_2.jpg -> variante item_20900_v.jpg
+item_20901__a_single_qin_dynasty_china_a_2.jpg -> variante item_20901_v.jpg
+item_20902__a_single_qin_dynasty_china_a_2.jpg -> variante item_20902_v.jpg
+item_20903__a_single_qin_dynasty_china_a_2.jpg -> variante item_20903_v.jpg
+item_20904__a_single_qin_dynasty_china_a_2.jpg -> variante item_20904_v.jpg
+item_20905__a_single_qin_dynasty_china_a_2.jpg -> variante item_20905_v.jpg
+item_20906__a_single_qin_dynasty_china_a_2.jpg -> variante item_20906_v.jpg
+item_20907__a_single_qin_dynasty_china_a_2.jpg -> variante item_20907_v.jpg
+item_20910__a_single_qin_dynasty_china_r_2.jpg -> variante item_20910_v.jpg
+item_20911__a_single_qin_dynasty_china_r_2.jpg -> variante item_20911_v.jpg
+item_20912__a_single_qin_dynasty_china_r_2.jpg -> variante item_20912_v.jpg
+item_20913__a_single_qin_dynasty_china_r_2.jpg -> variante item_20913_v.jpg
+item_20914__a_single_qin_dynasty_china_r_2.jpg -> variante item_20914_v.jpg
+item_20915__a_single_qin_dynasty_china_r_2.jpg -> variante item_20915_v.jpg
+item_20916__a_single_qin_dynasty_china_r_2.jpg -> variante item_20916_v.jpg
+item_20917__a_single_qin_dynasty_china_r_2.jpg -> variante item_20917_v.jpg
+item_20920__a_single_imperial_xianxia_wa_2.jpg -> variante item_20920_v.jpg
+item_20921__a_single_imperial_xianxia_wa_2.jpg -> variante item_20921_v.jpg
+item_20922__a_single_imperial_xianxia_wa_2.jpg -> variante item_20922_v.jpg
+item_20923__a_single_imperial_xianxia_wa_2.jpg -> variante item_20923_v.jpg
