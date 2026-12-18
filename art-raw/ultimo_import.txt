@@ -1,6 +1,10 @@
 Ultimo import automatico
 
 c19_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c19
+c19_recluta_carta__talestri__archer_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c19
+c19_recluta_chibi__talestri__archer_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c19
+c19_recluta_v1_carta__talestri__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c19
+c19_recluta_v1_chibi__talestri__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c19
 item_20730__a_single_alexander_the_great_1 (1).jpg -> item_20730.jpg
 item_20731__a_single_alexander_the_great_1 (1).jpg -> item_20731.jpg
 item_20732__a_single_alexander_the_great_1 (1).jpg -> item_20732.jpg
@@ -26,16 +30,34 @@ item_20755__a_single_alexander_the_great_1.jpg -> item_20755.jpg
 item_20756__a_single_alexander_the_great_1.jpg -> item_20756.jpg
 item_20757__a_single_alexander_the_great_1.jpg -> item_20757.jpg
 c19_bg__alexander_romance__griffins__wat_1.jpg -> capitolo 19 (bg)
+c19_boss_carta__efestione__villain_of_th_1.jpg -> capitolo 19 (boss_carta)
+c19_boss_sprite__efestione__boss__adult__1.jpg -> capitolo 19 (boss_sprite)
 c19_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 19 (map)
 c19_mob0__griffin__super_deformed_chibi__1.jpg -> capitolo 19 (mob0)
 c19_mob0_carta__griffin__fantasy_creatur_1.jpg -> capitolo 19 (mob0_carta)
 c19_mob1__amazon_rider__super_deformed_c_1.jpg -> capitolo 19 (mob1)
 c19_mob1_carta__amazon_rider__fantasy_cr_1.jpg -> capitolo 19 (mob1_carta)
+c19_mob2__blemmyae_headless_man__super_d_1.jpg -> capitolo 19 (mob2)
+c19_mob2_carta__blemmyae_headless_man__f_1.jpg -> capitolo 19 (mob2_carta)
+c19_mob3__giant_fish_of_legend__super_de_1.jpg -> capitolo 19 (mob3)
+c19_mob3_carta__giant_fish_of_legend__fa_1.jpg -> capitolo 19 (mob3_carta)
+c19_recluta_carta__talestri__archer_hero_1.jpg -> capitolo 19 (recluta_carta)
+c19_recluta_chibi__talestri__archer_hero_1.jpg -> capitolo 19 (recluta_chibi)
+c19_recluta_suprema__talestri__archer_he_1.jpg -> capitolo 19 (recluta_suprema)
+c19_recluta_v1_carta__talestri__archer_h_1.jpg -> capitolo 19 (recluta_v1_carta)
+c19_recluta_v1_chibi__talestri__archer_h_1.jpg -> capitolo 19 (recluta_v1_chibi)
 c19_bg__alexander_romance__griffins__wat_2.jpg -> variante bg_c19_v.jpg
+c19_boss_carta__efestione__villain_of_th_2.jpg -> variante ill_c19_b_v.jpg
+c19_boss_sprite__efestione__boss__adult__2.jpg -> variante spr_c19_b_v.webp
 c19_mob0__griffin__super_deformed_chibi__2.jpg -> variante spr_c19_0_v.webp
 c19_mob0_carta__griffin__fantasy_creatur_2.jpg -> variante ill_c19_0_v.jpg
 c19_mob1__amazon_rider__super_deformed_c_2.jpg -> variante spr_c19_1_v.webp
 c19_mob1_carta__amazon_rider__fantasy_cr_2.jpg -> variante ill_c19_1_v.jpg
+c19_mob2__blemmyae_headless_man__super_d_2.jpg -> variante spr_c19_2_v.webp
+c19_mob2_carta__blemmyae_headless_man__f_2.jpg -> variante ill_c19_2_v.jpg
+c19_mob3__giant_fish_of_legend__super_de_2.jpg -> variante spr_c19_3_v.webp
+c19_mob3_carta__giant_fish_of_legend__fa_2.jpg -> variante ill_c19_3_v.jpg
+c19_recluta_suprema__talestri__archer_he_2.jpg -> variante sup_talestri_v.jpg
 item_20730__a_single_alexander_the_great_1 (2).jpg -> variante item_20730_v.jpg
 item_20730__a_single_alexander_the_great_1.jpg -> variante item_20730_v.jpg
 item_20730__a_single_alexander_the_great_2.jpg -> variante item_20730_v.jpg
