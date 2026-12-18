@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c34_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c34
-c34_recluta_carta__dihya__la_kahina___wa_2.jpg -> alternativa non usata, archiviata in art-raw/c34
-c34_recluta_chibi__dihya__la_kahina___wa_2.jpg -> alternativa non usata, archiviata in art-raw/c34
-c34_recluta_v1_carta__dihya__la_kahina___2.jpg -> alternativa non usata, archiviata in art-raw/c34
-c34_recluta_v1_chibi__dihya__la_kahina___2.jpg -> alternativa non usata, archiviata in art-raw/c34
-item_21336__a_single_fantastic_byzantium_1.jpg -> item_21336.jpg
-item_21337__a_single_fantastic_byzantium_1.jpg -> item_21337.jpg
-item_21340__a_single_fantastic_byzantium_1.jpg -> item_21340.jpg
-item_21341__a_single_fantastic_byzantium_1.jpg -> item_21341.jpg
-item_21342__a_single_fantastic_byzantium_1.jpg -> item_21342.jpg
-item_21343__a_single_fantastic_byzantium_1.jpg -> item_21343.jpg
-item_21344__a_single_fantastic_byzantium_1.jpg -> item_21344.jpg
-item_21345__a_single_fantastic_byzantium_1.jpg -> item_21345.jpg
-item_21346__a_single_fantastic_byzantium_1.jpg -> item_21346.jpg
-item_21347__a_single_fantastic_byzantium_1.jpg -> item_21347.jpg
-item_21350__a_single_fantastic_byzantium_1.jpg -> item_21350.jpg
-item_21351__a_single_fantastic_byzantium_1.jpg -> item_21351.jpg
-item_21352__a_single_fantastic_byzantium_1.jpg -> item_21352.jpg
-item_21353__a_single_fantastic_byzantium_1.jpg -> item_21353.jpg
-item_21354__a_single_fantastic_byzantium_1.jpg -> item_21354.jpg
-item_21355__a_single_fantastic_byzantium_1.jpg -> item_21355.jpg
-item_21356__a_single_fantastic_byzantium_1.jpg -> item_21356.jpg
-item_21357__a_single_fantastic_byzantium_1.jpg -> item_21357.jpg
-item_21360__a_single_7th_century_north_a_1.jpg -> item_21360.jpg
-item_21361__a_single_7th_century_north_a_1.jpg -> item_21361.jpg
-item_21362__a_single_7th_century_north_a_1.jpg -> item_21362.jpg
-item_21363__a_single_7th_century_north_a_1.jpg -> item_21363.jpg
-item_21364__a_single_7th_century_north_a_1.jpg -> item_21364.jpg
-item_21365__a_single_7th_century_north_a_1.jpg -> item_21365.jpg
-item_21366__a_single_7th_century_north_a_1.jpg -> item_21366.jpg
-item_21367__a_single_7th_century_north_a_1.jpg -> item_21367.jpg
-item_21370__a_single_7th_century_north_a_1.jpg -> item_21370.jpg
-item_21371__a_single_7th_century_north_a_1.jpg -> item_21371.jpg
-item_21372__a_single_7th_century_north_a_1.jpg -> item_21372.jpg
-item_21373__a_single_7th_century_north_a_1.jpg -> item_21373.jpg
-item_21374__a_single_7th_century_north_a_1.jpg -> item_21374.jpg
-item_21375__a_single_7th_century_north_a_1.jpg -> item_21375.jpg
-item_21376__a_single_7th_century_north_a_1.jpg -> item_21376.jpg
-c34_bg__7th_century_north_africa__aur_s__1.jpg -> capitolo 34 (bg)
-c34_boss_carta__hassan_ibn_al_nu_man__vi_1.jpg -> capitolo 34 (boss_carta)
-c34_boss_sprite__hassan_ibn_al_nu_man__b_1.jpg -> capitolo 34 (boss_sprite)
-c34_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 34 (map)
-c34_mob0__berber_cavalryman__super_defor_1.jpg -> capitolo 34 (mob0)
-c34_mob0_carta__berber_cavalryman__fanta_1.jpg -> capitolo 34 (mob0_carta)
-c34_mob1__aur_s_mountain_warrior__super__1.jpg -> capitolo 34 (mob1)
-c34_mob1_carta__aur_s_mountain_warrior___1.jpg -> capitolo 34 (mob1_carta)
-c34_mob2__desert_scorpion__super_deforme_1.jpg -> capitolo 34 (mob2)
-c34_mob2_carta__desert_scorpion__fantasy_1.jpg -> capitolo 34 (mob2_carta)
-c34_mob3__camel_archer__super_deformed_c_1.jpg -> capitolo 34 (mob3)
-c34_mob3_carta__camel_archer__fantasy_cr_1.jpg -> capitolo 34 (mob3_carta)
-c34_recluta_carta__dihya__la_kahina___wa_1.jpg -> capitolo 34 (recluta_carta)
-c34_recluta_chibi__dihya__la_kahina___wa_1.jpg -> capitolo 34 (recluta_chibi)
-c34_recluta_suprema__dihya__la_kahina____1.jpg -> capitolo 34 (recluta_suprema)
-c34_recluta_v1_carta__dihya__la_kahina___1.jpg -> capitolo 34 (recluta_v1_carta)
-c34_recluta_v1_chibi__dihya__la_kahina___1.jpg -> capitolo 34 (recluta_v1_chibi)
-c34_bg__7th_century_north_africa__aur_s__2.jpg -> variante bg_c34_v.jpg
-c34_boss_carta__hassan_ibn_al_nu_man__vi_2.jpg -> variante ill_c34_b_v.jpg
-c34_boss_sprite__hassan_ibn_al_nu_man__b_2.jpg -> variante spr_c34_b_v.webp
-c34_mob0__berber_cavalryman__super_defor_2.jpg -> variante spr_c34_0_v.webp
-c34_mob0_carta__berber_cavalryman__fanta_2.jpg -> variante ill_c34_0_v.jpg
-c34_mob1__aur_s_mountain_warrior__super__2.jpg -> variante spr_c34_1_v.webp
-c34_mob1_carta__aur_s_mountain_warrior___2.jpg -> variante ill_c34_1_v.jpg
-c34_mob2__desert_scorpion__super_deforme_2.jpg -> variante spr_c34_2_v.webp
-c34_mob2_carta__desert_scorpion__fantasy_2.jpg -> variante ill_c34_2_v.jpg
-c34_mob3__camel_archer__super_deformed_c_2.jpg -> variante spr_c34_3_v.webp
-c34_mob3_carta__camel_archer__fantasy_cr_2.jpg -> variante ill_c34_3_v.jpg
-c34_recluta_suprema__dihya__la_kahina____2.jpg -> variante sup_dihya_v.jpg
-item_21336__a_single_fantastic_byzantium_2.jpg -> variante item_21336_v.jpg
-item_21337__a_single_fantastic_byzantium_2.jpg -> variante item_21337_v.jpg
-item_21340__a_single_fantastic_byzantium_2.jpg -> variante item_21340_v.jpg
-item_21341__a_single_fantastic_byzantium_2.jpg -> variante item_21341_v.jpg
-item_21342__a_single_fantastic_byzantium_2.jpg -> variante item_21342_v.jpg
-item_21343__a_single_fantastic_byzantium_2.jpg -> variante item_21343_v.jpg
-item_21344__a_single_fantastic_byzantium_2.jpg -> variante item_21344_v.jpg
-item_21345__a_single_fantastic_byzantium_2.jpg -> variante item_21345_v.jpg
-item_21346__a_single_fantastic_byzantium_2.jpg -> variante item_21346_v.jpg
-item_21347__a_single_fantastic_byzantium_2.jpg -> variante item_21347_v.jpg
-item_21350__a_single_fantastic_byzantium_2.jpg -> variante item_21350_v.jpg
-item_21351__a_single_fantastic_byzantium_2.jpg -> variante item_21351_v.jpg
-item_21352__a_single_fantastic_byzantium_2.jpg -> variante item_21352_v.jpg
-item_21353__a_single_fantastic_byzantium_2.jpg -> variante item_21353_v.jpg
-item_21354__a_single_fantastic_byzantium_2.jpg -> variante item_21354_v.jpg
-item_21355__a_single_fantastic_byzantium_2.jpg -> variante item_21355_v.jpg
-item_21356__a_single_fantastic_byzantium_2.jpg -> variante item_21356_v.jpg
-item_21357__a_single_fantastic_byzantium_2.jpg -> variante item_21357_v.jpg
-item_21360__a_single_7th_century_north_a_2.jpg -> variante item_21360_v.jpg
-item_21361__a_single_7th_century_north_a_2.jpg -> variante item_21361_v.jpg
-item_21362__a_single_7th_century_north_a_2.jpg -> variante item_21362_v.jpg
-item_21363__a_single_7th_century_north_a_2.jpg -> variante item_21363_v.jpg
-item_21364__a_single_7th_century_north_a_2.jpg -> variante item_21364_v.jpg
-item_21365__a_single_7th_century_north_a_2.jpg -> variante item_21365_v.jpg
-item_21366__a_single_7th_century_north_a_2.jpg -> variante item_21366_v.jpg
-item_21367__a_single_7th_century_north_a_2.jpg -> variante item_21367_v.jpg
-item_21370__a_single_7th_century_north_a_2.jpg -> variante item_21370_v.jpg
-item_21371__a_single_7th_century_north_a_2.jpg -> variante item_21371_v.jpg
-item_21372__a_single_7th_century_north_a_2.jpg -> variante item_21372_v.jpg
-item_21373__a_single_7th_century_north_a_2.jpg -> variante item_21373_v.jpg
-item_21374__a_single_7th_century_north_a_2.jpg -> variante item_21374_v.jpg
-item_21375__a_single_7th_century_north_a_2.jpg -> variante item_21375_v.jpg
-item_21376__a_single_7th_century_north_a_2.jpg -> variante item_21376_v.jpg
+c35_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c35
+c35_recluta_carta__antarah_ibn_shaddad___2.jpg -> alternativa non usata, archiviata in art-raw/c35
+c35_recluta_chibi__antarah_ibn_shaddad___2.jpg -> alternativa non usata, archiviata in art-raw/c35
+c35_recluta_v1_carta__antarah_ibn_shadda_2.jpg -> alternativa non usata, archiviata in art-raw/c35
+c35_recluta_v1_chibi__antarah_ibn_shadda_2.jpg -> alternativa non usata, archiviata in art-raw/c35
+item_21377__a_single_7th_century_north_a_1.jpg -> item_21377.jpg
+item_21380__a_single_7th_century_north_a_1.jpg -> item_21380.jpg
+item_21381__a_single_7th_century_north_a_1.jpg -> item_21381.jpg
+item_21382__a_single_7th_century_north_a_1.jpg -> item_21382.jpg
+item_21383__a_single_7th_century_north_a_1.jpg -> item_21383.jpg
+item_21384__a_single_7th_century_north_a_1.jpg -> item_21384.jpg
+item_21385__a_single_7th_century_north_a_1.jpg -> item_21385.jpg
+item_21386__a_single_7th_century_north_a_1.jpg -> item_21386.jpg
+item_21387__a_single_7th_century_north_a_1.jpg -> item_21387.jpg
+item_21390__a_single_7th_century_north_a_1.jpg -> item_21390.jpg
+item_21391__a_single_7th_century_north_a_1.jpg -> item_21391.jpg
+item_21392__a_single_7th_century_north_a_1.jpg -> item_21392.jpg
+item_21393__a_single_7th_century_north_a_1.jpg -> item_21393.jpg
+item_21394__a_single_7th_century_north_a_1.jpg -> item_21394.jpg
+item_21395__a_single_7th_century_north_a_1.jpg -> item_21395.jpg
+item_21396__a_single_7th_century_north_a_1.jpg -> item_21396.jpg
+item_21397__a_single_7th_century_north_a_1.jpg -> item_21397.jpg
+item_21400__a_single_desert_epic_of_pre__1.jpg -> item_21400.jpg
+item_21401__a_single_desert_epic_of_pre__1.jpg -> item_21401.jpg
+item_21402__a_single_desert_epic_of_pre__1.jpg -> item_21402.jpg
+item_21403__a_single_desert_epic_of_pre__1.jpg -> item_21403.jpg
+item_21404__a_single_desert_epic_of_pre__1.jpg -> item_21404.jpg
+item_21405__a_single_desert_epic_of_pre__1.jpg -> item_21405.jpg
+item_21406__a_single_desert_epic_of_pre__1.jpg -> item_21406.jpg
+item_21407__a_single_desert_epic_of_pre__1.jpg -> item_21407.jpg
+item_21410__a_single_desert_epic_of_pre__1.jpg -> item_21410.jpg
+item_21411__a_single_desert_epic_of_pre__1.jpg -> item_21411.jpg
+item_21412__a_single_desert_epic_of_pre__1.jpg -> item_21412.jpg
+item_21413__a_single_desert_epic_of_pre__1.jpg -> item_21413.jpg
+item_21414__a_single_desert_epic_of_pre__1.jpg -> item_21414.jpg
+item_21415__a_single_desert_epic_of_pre__1.jpg -> item_21415.jpg
+item_21416__a_single_desert_epic_of_pre__1.jpg -> item_21416.jpg
+item_21417__a_single_desert_epic_of_pre__1.jpg -> item_21417.jpg
+c35_bg__desert_epic_of_pre_islamic_arabi_1.jpg -> capitolo 35 (bg)
+c35_boss_carta__layla__villain_of_this_w_1.jpg -> capitolo 35 (boss_carta)
+c35_boss_sprite__layla__boss__stunning_a_1.jpg -> capitolo 35 (boss_sprite)
+c35_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 35 (map)
+c35_mob0__dune_raider__super_deformed_ch_1.jpg -> capitolo 35 (mob0)
+c35_mob0_carta__dune_raider__fantasy_cre_1.jpg -> capitolo 35 (mob0_carta)
+c35_mob1__sand_jinn__super_deformed_chib_1.jpg -> capitolo 35 (mob1)
+c35_mob1_carta__sand_jinn__fantasy_creat_1.jpg -> capitolo 35 (mob1_carta)
+c35_mob2__hunting_falcon__super_deformed_1.jpg -> capitolo 35 (mob2)
+c35_mob2_carta__hunting_falcon__fantasy__1.jpg -> capitolo 35 (mob2_carta)
+c35_mob3__desert_lion__super_deformed_ch_1.jpg -> capitolo 35 (mob3)
+c35_mob3_carta__desert_lion__fantasy_cre_1.jpg -> capitolo 35 (mob3_carta)
+c35_recluta_carta__antarah_ibn_shaddad___1.jpg -> capitolo 35 (recluta_carta)
+c35_recluta_chibi__antarah_ibn_shaddad___1.jpg -> capitolo 35 (recluta_chibi)
+c35_recluta_suprema__antarah_ibn_shaddad_1.jpg -> capitolo 35 (recluta_suprema)
+c35_recluta_v1_carta__antarah_ibn_shadda_1.jpg -> capitolo 35 (recluta_v1_carta)
+c35_recluta_v1_chibi__antarah_ibn_shadda_1.jpg -> capitolo 35 (recluta_v1_chibi)
+c35_bg__desert_epic_of_pre_islamic_arabi_2.jpg -> variante bg_c35_v.jpg
+c35_boss_carta__layla__villain_of_this_w_2.jpg -> variante ill_c35_b_v.jpg
+c35_boss_sprite__layla__boss__stunning_a_2.jpg -> variante spr_c35_b_v.webp
+c35_mob0__dune_raider__super_deformed_ch_2.jpg -> variante spr_c35_0_v.webp
+c35_mob0_carta__dune_raider__fantasy_cre_2.jpg -> variante ill_c35_0_v.jpg
+c35_mob1__sand_jinn__super_deformed_chib_2.jpg -> variante spr_c35_1_v.webp
+c35_mob1_carta__sand_jinn__fantasy_creat_2.jpg -> variante ill_c35_1_v.jpg
+c35_mob2__hunting_falcon__super_deformed_2.jpg -> variante spr_c35_2_v.webp
+c35_mob2_carta__hunting_falcon__fantasy__2.jpg -> variante ill_c35_2_v.jpg
+c35_mob3__desert_lion__super_deformed_ch_2.jpg -> variante spr_c35_3_v.webp
+c35_mob3_carta__desert_lion__fantasy_cre_2.jpg -> variante ill_c35_3_v.jpg
+c35_recluta_suprema__antarah_ibn_shaddad_2.jpg -> variante sup_antarah_v.jpg
+item_21377__a_single_7th_century_north_a_2.jpg -> variante item_21377_v.jpg
+item_21380__a_single_7th_century_north_a_2.jpg -> variante item_21380_v.jpg
+item_21381__a_single_7th_century_north_a_2.jpg -> variante item_21381_v.jpg
+item_21382__a_single_7th_century_north_a_2.jpg -> variante item_21382_v.jpg
+item_21383__a_single_7th_century_north_a_2.jpg -> variante item_21383_v.jpg
+item_21384__a_single_7th_century_north_a_2.jpg -> variante item_21384_v.jpg
+item_21385__a_single_7th_century_north_a_2.jpg -> variante item_21385_v.jpg
+item_21386__a_single_7th_century_north_a_2.jpg -> variante item_21386_v.jpg
+item_21387__a_single_7th_century_north_a_2.jpg -> variante item_21387_v.jpg
+item_21390__a_single_7th_century_north_a_2.jpg -> variante item_21390_v.jpg
+item_21391__a_single_7th_century_north_a_2.jpg -> variante item_21391_v.jpg
+item_21392__a_single_7th_century_north_a_2.jpg -> variante item_21392_v.jpg
+item_21393__a_single_7th_century_north_a_2.jpg -> variante item_21393_v.jpg
+item_21394__a_single_7th_century_north_a_2.jpg -> variante item_21394_v.jpg
+item_21395__a_single_7th_century_north_a_2.jpg -> variante item_21395_v.jpg
+item_21396__a_single_7th_century_north_a_2.jpg -> variante item_21396_v.jpg
+item_21397__a_single_7th_century_north_a_2.jpg -> variante item_21397_v.jpg
+item_21400__a_single_desert_epic_of_pre__2.jpg -> variante item_21400_v.jpg
+item_21401__a_single_desert_epic_of_pre__2.jpg -> variante item_21401_v.jpg
+item_21402__a_single_desert_epic_of_pre__2.jpg -> variante item_21402_v.jpg
+item_21403__a_single_desert_epic_of_pre__2.jpg -> variante item_21403_v.jpg
+item_21404__a_single_desert_epic_of_pre__2.jpg -> variante item_21404_v.jpg
+item_21405__a_single_desert_epic_of_pre__2.jpg -> variante item_21405_v.jpg
+item_21406__a_single_desert_epic_of_pre__2.jpg -> variante item_21406_v.jpg
+item_21407__a_single_desert_epic_of_pre__2.jpg -> variante item_21407_v.jpg
+item_21410__a_single_desert_epic_of_pre__2.jpg -> variante item_21410_v.jpg
+item_21411__a_single_desert_epic_of_pre__2.jpg -> variante item_21411_v.jpg
+item_21412__a_single_desert_epic_of_pre__2.jpg -> variante item_21412_v.jpg
+item_21413__a_single_desert_epic_of_pre__2.jpg -> variante item_21413_v.jpg
+item_21414__a_single_desert_epic_of_pre__2.jpg -> variante item_21414_v.jpg
+item_21415__a_single_desert_epic_of_pre__2.jpg -> variante item_21415_v.jpg
+item_21416__a_single_desert_epic_of_pre__2.jpg -> variante item_21416_v.jpg
+item_21417__a_single_desert_epic_of_pre__2.jpg -> variante item_21417_v.jpg
