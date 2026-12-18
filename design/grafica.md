@@ -175,3 +175,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 18/12: xm_aureaCard.jpg rifatta dalla seconda versione caricata (xm_costume_aurea_carta_2: fascia gialla bordata di pelliccia, petto coperto).
 - 18/12: Non t'arrabbiare a tutto schermo: titolo e lanci su una riga in alto, tabellone grande quanto lo schermo, pedine e dadi più grandi, legenda e pulsanti in fondo.
 - 18/12: caricate le immagini di Non t'arrabbiare (nt_rubina_carta, nt_rubina_chibi, nt_tabellone, item_90100): Rubina ha carta, ritratto e chibi veri, il tavolo usa nt_board.jpg.
+- 18/12: Rubina: caricati costume veneziano (alt_rubinaCard.jpg, spr_alt_rubina.webp) e Suprema (sup_rubina.jpg). Versione «cyber» con capelli blu e rosa (Variante 1 e seconda Suprema) non caricata: troppo vicina a Harley Quinn / Jinx; da rigenerare con capelli neri e rossi.
