@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c55_recluta_carta__tancredi_vallombrosa__2.jpg -> alternativa non usata, archiviata in art-raw/c55
-c55_recluta_chibi__tancredi_vallombrosa__2.jpg -> alternativa non usata, archiviata in art-raw/c55
-c55_recluta_v1_carta__tancredi_vallombro_2.jpg -> alternativa non usata, archiviata in art-raw/c55
-c55_recluta_v1_chibi__tancredi_vallombro_2.jpg -> alternativa non usata, archiviata in art-raw/c55
-c56_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c56
 c56_recluta_carta__mara_brankovi___rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c56
 c56_recluta_chibi__mara_brankovi___rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c56
 c56_recluta_v1_carta__mara_brankovi___ro_2.jpg -> alternativa non usata, archiviata in art-raw/c56
 c56_recluta_v1_chibi__mara_brankovi___ro_2.jpg -> alternativa non usata, archiviata in art-raw/c56
 c57_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c57
-item_22200__a_single_clockpunk_renaissan_1.jpg -> item_22200.jpg
-item_22201__a_single_clockpunk_renaissan_1.jpg -> item_22201.jpg
-item_22202__a_single_clockpunk_renaissan_1.jpg -> item_22202.jpg
-item_22203__a_single_clockpunk_renaissan_1.jpg -> item_22203.jpg
-item_22204__a_single_clockpunk_renaissan_1.jpg -> item_22204.jpg
-item_22205__a_single_clockpunk_renaissan_1.jpg -> item_22205.jpg
-item_22206__a_single_clockpunk_renaissan_1.jpg -> item_22206.jpg
-item_22207__a_single_clockpunk_renaissan_1.jpg -> item_22207.jpg
-item_22210__a_single_clockpunk_renaissan_1.jpg -> item_22210.jpg
-item_22211__a_single_clockpunk_renaissan_1.jpg -> item_22211.jpg
-item_22212__a_single_clockpunk_renaissan_1.jpg -> item_22212.jpg
-item_22213__a_single_clockpunk_renaissan_1.jpg -> item_22213.jpg
-item_22214__a_single_clockpunk_renaissan_1.jpg -> item_22214.jpg
-item_22215__a_single_clockpunk_renaissan_1.jpg -> item_22215.jpg
-item_22216__a_single_clockpunk_renaissan_1.jpg -> item_22216.jpg
-item_22217__a_single_clockpunk_renaissan_1.jpg -> item_22217.jpg
-item_22220__a_single_clockpunk_renaissan_1.jpg -> item_22220.jpg
-item_22221__a_single_clockpunk_renaissan_1.jpg -> item_22221.jpg
-item_22222__a_single_clockpunk_renaissan_1.jpg -> item_22222.jpg
-item_22223__a_single_clockpunk_renaissan_1.jpg -> item_22223.jpg
-item_22224__a_single_clockpunk_renaissan_1.jpg -> item_22224.jpg
-item_22225__a_single_clockpunk_renaissan_1.jpg -> item_22225.jpg
-item_22226__a_single_clockpunk_renaissan_1.jpg -> item_22226.jpg
-item_22227__a_single_clockpunk_renaissan_1.jpg -> item_22227.jpg
-item_22230__a_single_clockpunk_renaissan_1.jpg -> item_22230.jpg
-item_22231__a_single_clockpunk_renaissan_1.jpg -> item_22231.jpg
-item_22232__a_single_clockpunk_renaissan_1.jpg -> item_22232.jpg
-item_22233__a_single_clockpunk_renaissan_1.jpg -> item_22233.jpg
-item_22234__a_single_clockpunk_renaissan_1.jpg -> item_22234.jpg
-item_22235__a_single_clockpunk_renaissan_1.jpg -> item_22235.jpg
-item_22236__a_single_clockpunk_renaissan_1.jpg -> item_22236.jpg
-item_22237__a_single_clockpunk_renaissan_1.jpg -> item_22237.jpg
+c57_recluta_carta__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
+c57_recluta_chibi__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
+c57_recluta_v1_carta__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
+c57_recluta_v1_chibi__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
+c58_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 item_22240__a_single_fall_of_constantino_1.jpg -> item_22240.jpg
 item_22241__a_single_fall_of_constantino_1.jpg -> item_22241.jpg
 item_22242__a_single_fall_of_constantino_1.jpg -> item_22242.jpg
@@ -74,26 +42,40 @@ item_22274__a_single_fall_of_constantino_1.jpg -> item_22274.jpg
 item_22275__a_single_fall_of_constantino_1.jpg -> item_22275.jpg
 item_22276__a_single_fall_of_constantino_1.jpg -> item_22276.jpg
 item_22277__a_single_fall_of_constantino_1.jpg -> item_22277.jpg
-c55_boss_carta__caterina_sforza__villain_1.jpg -> capitolo 55 (boss_carta)
-c55_boss_sprite__caterina_sforza__boss___1.jpg -> capitolo 55 (boss_sprite)
-c55_mob0_carta__brass_clockwork_soldier__1.jpg -> capitolo 55 (mob0_carta)
-c55_mob1__ornithopter__super_deformed_ch_1.jpg -> capitolo 55 (mob1)
-c55_mob1_carta__ornithopter__fantasy_cre_1.jpg -> capitolo 55 (mob1_carta)
-c55_mob2__clockwork_duelist__super_defor_1.jpg -> capitolo 55 (mob2)
-c55_mob2_carta__clockwork_duelist__fanta_1.jpg -> capitolo 55 (mob2_carta)
-c55_mob3__mechanical_lion__super_deforme_1.jpg -> capitolo 55 (mob3)
-c55_mob3_carta__mechanical_lion__fantasy_1.jpg -> capitolo 55 (mob3_carta)
-c55_recluta_carta__tancredi_vallombrosa__1.jpg -> capitolo 55 (recluta_carta)
-c55_recluta_chibi__tancredi_vallombrosa__1.jpg -> capitolo 55 (recluta_chibi)
-c55_recluta_suprema__tancredi_vallombros_1.jpg -> capitolo 55 (recluta_suprema)
-c55_recluta_v1_carta__tancredi_vallombro_1.jpg -> capitolo 55 (recluta_v1_carta)
-c55_recluta_v1_chibi__tancredi_vallombro_1.jpg -> capitolo 55 (recluta_v1_chibi)
-c56_bg__fall_of_constantinople_1453__the_1.jpg -> capitolo 56 (bg)
+item_22280__a_single_ottoman_siege_warri_1.jpg -> item_22280.jpg
+item_22281__a_single_ottoman_siege_warri_1.jpg -> item_22281.jpg
+item_22282__a_single_ottoman_siege_warri_1.jpg -> item_22282.jpg
+item_22283__a_single_ottoman_siege_warri_1.jpg -> item_22283.jpg
+item_22284__a_single_ottoman_siege_warri_1.jpg -> item_22284.jpg
+item_22285__a_single_ottoman_siege_warri_1.jpg -> item_22285.jpg
+item_22286__a_single_ottoman_siege_warri_1.jpg -> item_22286.jpg
+item_22287__a_single_ottoman_siege_warri_1.jpg -> item_22287.jpg
+item_22290__a_single_ottoman_siege_mage__1.jpg -> item_22290.jpg
+item_22291__a_single_ottoman_siege_mage__1.jpg -> item_22291.jpg
+item_22292__a_single_ottoman_siege_mage__1.jpg -> item_22292.jpg
+item_22293__a_single_ottoman_siege_mage__1.jpg -> item_22293.jpg
+item_22294__a_single_ottoman_siege_mage__1.jpg -> item_22294.jpg
+item_22295__a_single_ottoman_siege_mage__1.jpg -> item_22295.jpg
+item_22296__a_single_ottoman_siege_mage__1.jpg -> item_22296.jpg
+item_22297__a_single_ottoman_siege_mage__1.jpg -> item_22297.jpg
+item_22300__a_single_ottoman_siege_arche_1.jpg -> item_22300.jpg
+item_22301__a_single_ottoman_siege_arche_1.jpg -> item_22301.jpg
+item_22302__a_single_ottoman_siege_arche_1.jpg -> item_22302.jpg
+item_22303__a_single_ottoman_siege_arche_1.jpg -> item_22303.jpg
+item_22304__a_single_ottoman_siege_arche_1.jpg -> item_22304.jpg
+item_22305__a_single_ottoman_siege_arche_1.jpg -> item_22305.jpg
+item_22306__a_single_ottoman_siege_arche_1.jpg -> item_22306.jpg
+item_22307__a_single_ottoman_siege_arche_1.jpg -> item_22307.jpg
+item_22310__a_single_ottoman_siege_rogue_1.jpg -> item_22310.jpg
+item_22311__a_single_ottoman_siege_rogue_1.jpg -> item_22311.jpg
+item_22312__a_single_ottoman_siege_rogue_1.jpg -> item_22312.jpg
+item_22313__a_single_ottoman_siege_rogue_1.jpg -> item_22313.jpg
+item_22314__a_single_ottoman_siege_rogue_1.jpg -> item_22314.jpg
+item_22315__a_single_ottoman_siege_rogue_1.jpg -> item_22315.jpg
+item_22316__a_single_ottoman_siege_rogue_1.jpg -> item_22316.jpg
+item_22317__a_single_ottoman_siege_rogue_1.jpg -> item_22317.jpg
 c56_boss_carta__maometto_ii__villain_of__1.jpg -> capitolo 56 (boss_carta)
 c56_boss_sprite__maometto_ii__boss__adul_1.jpg -> capitolo 56 (boss_sprite)
-c56_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 56 (map)
-c56_mob0__janissary__super_deformed_chib_1.jpg -> capitolo 56 (mob0)
-c56_mob0_carta__janissary__fantasy_creat_1.jpg -> capitolo 56 (mob0_carta)
 c56_mob1__living_bombard__super_deformed_1.jpg -> capitolo 56 (mob1)
 c56_mob1_carta__living_bombard__fantasy__1.jpg -> capitolo 56 (mob1_carta)
 c56_mob2__byzantine_wall_defender__super_1.jpg -> capitolo 56 (mob2)
@@ -106,25 +88,30 @@ c56_recluta_suprema__mara_brankovi___rog_1.jpg -> capitolo 56 (recluta_suprema)
 c56_recluta_v1_carta__mara_brankovi___ro_1.jpg -> capitolo 56 (recluta_v1_carta)
 c56_recluta_v1_chibi__mara_brankovi___ro_1.jpg -> capitolo 56 (recluta_v1_chibi)
 c57_bg__ottoman_siege__golden_horn_chain_1.jpg -> capitolo 57 (bg)
+c57_boss_carta__anna_notaras__villain_of_1.jpg -> capitolo 57 (boss_carta)
+c57_boss_sprite__anna_notaras__boss__stu_1.jpg -> capitolo 57 (boss_sprite)
 c57_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 57 (map)
 c57_mob0__ottoman_bombardier__super_defo_1.jpg -> capitolo 57 (mob0)
 c57_mob0_carta__ottoman_bombardier__fant_1.jpg -> capitolo 57 (mob0_carta)
 c57_mob1__genoese_marine__super_deformed_1.jpg -> capitolo 57 (mob1)
-c55_boss_carta__caterina_sforza__villain_2.jpg -> variante ill_c55_b_v.jpg
-c55_boss_sprite__caterina_sforza__boss___2.jpg -> variante spr_c55_b_v.webp
-c55_mob0_carta__brass_clockwork_soldier__2.jpg -> variante ill_c55_0_v.jpg
-c55_mob1__ornithopter__super_deformed_ch_2.jpg -> variante spr_c55_1_v.webp
-c55_mob1_carta__ornithopter__fantasy_cre_2.jpg -> variante ill_c55_1_v.jpg
-c55_mob2__clockwork_duelist__super_defor_2.jpg -> variante spr_c55_2_v.webp
-c55_mob2_carta__clockwork_duelist__fanta_2.jpg -> variante ill_c55_2_v.jpg
-c55_mob3__mechanical_lion__super_deforme_2.jpg -> variante spr_c55_3_v.webp
-c55_mob3_carta__mechanical_lion__fantasy_2.jpg -> variante ill_c55_3_v.jpg
-c55_recluta_suprema__tancredi_vallombros_2.jpg -> variante sup_tancredi_v.jpg
-c56_bg__fall_of_constantinople_1453__the_2.jpg -> variante bg_c56_v.jpg
+c57_mob1_carta__genoese_marine__fantasy__1.jpg -> capitolo 57 (mob1_carta)
+c57_mob2__living_galley_prow__super_defo_1.jpg -> capitolo 57 (mob2)
+c57_mob2_carta__living_galley_prow__fant_1.jpg -> capitolo 57 (mob2_carta)
+c57_mob3__whirling_dervish__super_deform_1.jpg -> capitolo 57 (mob3)
+c57_mob3_carta__whirling_dervish__fantas_1.jpg -> capitolo 57 (mob3_carta)
+c57_recluta_carta__giovanni_giustiniani__1.jpg -> capitolo 57 (recluta_carta)
+c57_recluta_chibi__giovanni_giustiniani__1.jpg -> capitolo 57 (recluta_chibi)
+c57_recluta_suprema__giovanni_giustinian_1.jpg -> capitolo 57 (recluta_suprema)
+c57_recluta_v1_carta__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_carta)
+c57_recluta_v1_chibi__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_chibi)
+c58_bg__age_of_discovery__caravels__atla_1.jpg -> capitolo 58 (bg)
+c58_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 58 (map)
+c58_mob0__mutinous_sailor__super_deforme_1.jpg -> capitolo 58 (mob0)
+c58_mob0_carta__mutinous_sailor__fantasy_1.jpg -> capitolo 58 (mob0_carta)
+c58_mob1__sea_serpent__super_deformed_ch_1.jpg -> capitolo 58 (mob1)
+c58_mob1_carta__sea_serpent__fantasy_cre_1.jpg -> capitolo 58 (mob1_carta)
 c56_boss_carta__maometto_ii__villain_of__2.jpg -> variante ill_c56_b_v.jpg
 c56_boss_sprite__maometto_ii__boss__adul_2.jpg -> variante spr_c56_b_v.webp
-c56_mob0__janissary__super_deformed_chib_2.jpg -> variante spr_c56_0_v.webp
-c56_mob0_carta__janissary__fantasy_creat_2.jpg -> variante ill_c56_0_v.jpg
 c56_mob1__living_bombard__super_deformed_2.jpg -> variante spr_c56_1_v.webp
 c56_mob1_carta__living_bombard__fantasy__2.jpg -> variante ill_c56_1_v.jpg
 c56_mob2__byzantine_wall_defender__super_2.jpg -> variante spr_c56_2_v.webp
@@ -133,41 +120,22 @@ c56_mob3__ottoman_spahi_cavalry__super_d_2.jpg -> variante spr_c56_3_v.webp
 c56_mob3_carta__ottoman_spahi_cavalry__f_2.jpg -> variante ill_c56_3_v.jpg
 c56_recluta_suprema__mara_brankovi___rog_2.jpg -> variante sup_mara_v.jpg
 c57_bg__ottoman_siege__golden_horn_chain_2.jpg -> variante bg_c57_v.jpg
+c57_boss_carta__anna_notaras__villain_of_2.jpg -> variante ill_c57_b_v.jpg
+c57_boss_sprite__anna_notaras__boss__stu_2.jpg -> variante spr_c57_b_v.webp
 c57_mob0__ottoman_bombardier__super_defo_2.jpg -> variante spr_c57_0_v.webp
 c57_mob0_carta__ottoman_bombardier__fant_2.jpg -> variante ill_c57_0_v.jpg
 c57_mob1__genoese_marine__super_deformed_2.jpg -> variante spr_c57_1_v.webp
-item_22200__a_single_clockpunk_renaissan_2.jpg -> variante item_22200_v.jpg
-item_22201__a_single_clockpunk_renaissan_2.jpg -> variante item_22201_v.jpg
-item_22202__a_single_clockpunk_renaissan_2.jpg -> variante item_22202_v.jpg
-item_22203__a_single_clockpunk_renaissan_2.jpg -> variante item_22203_v.jpg
-item_22204__a_single_clockpunk_renaissan_2.jpg -> variante item_22204_v.jpg
-item_22205__a_single_clockpunk_renaissan_2.jpg -> variante item_22205_v.jpg
-item_22206__a_single_clockpunk_renaissan_2.jpg -> variante item_22206_v.jpg
-item_22207__a_single_clockpunk_renaissan_2.jpg -> variante item_22207_v.jpg
-item_22210__a_single_clockpunk_renaissan_2.jpg -> variante item_22210_v.jpg
-item_22211__a_single_clockpunk_renaissan_2.jpg -> variante item_22211_v.jpg
-item_22212__a_single_clockpunk_renaissan_2.jpg -> variante item_22212_v.jpg
-item_22213__a_single_clockpunk_renaissan_2.jpg -> variante item_22213_v.jpg
-item_22214__a_single_clockpunk_renaissan_2.jpg -> variante item_22214_v.jpg
-item_22215__a_single_clockpunk_renaissan_2.jpg -> variante item_22215_v.jpg
-item_22216__a_single_clockpunk_renaissan_2.jpg -> variante item_22216_v.jpg
-item_22217__a_single_clockpunk_renaissan_2.jpg -> variante item_22217_v.jpg
-item_22220__a_single_clockpunk_renaissan_2.jpg -> variante item_22220_v.jpg
-item_22221__a_single_clockpunk_renaissan_2.jpg -> variante item_22221_v.jpg
-item_22222__a_single_clockpunk_renaissan_2.jpg -> variante item_22222_v.jpg
-item_22223__a_single_clockpunk_renaissan_2.jpg -> variante item_22223_v.jpg
-item_22224__a_single_clockpunk_renaissan_2.jpg -> variante item_22224_v.jpg
-item_22225__a_single_clockpunk_renaissan_2.jpg -> variante item_22225_v.jpg
-item_22226__a_single_clockpunk_renaissan_2.jpg -> variante item_22226_v.jpg
-item_22227__a_single_clockpunk_renaissan_2.jpg -> variante item_22227_v.jpg
-item_22230__a_single_clockpunk_renaissan_2.jpg -> variante item_22230_v.jpg
-item_22231__a_single_clockpunk_renaissan_2.jpg -> variante item_22231_v.jpg
-item_22232__a_single_clockpunk_renaissan_2.jpg -> variante item_22232_v.jpg
-item_22233__a_single_clockpunk_renaissan_2.jpg -> variante item_22233_v.jpg
-item_22234__a_single_clockpunk_renaissan_2.jpg -> variante item_22234_v.jpg
-item_22235__a_single_clockpunk_renaissan_2.jpg -> variante item_22235_v.jpg
-item_22236__a_single_clockpunk_renaissan_2.jpg -> variante item_22236_v.jpg
-item_22237__a_single_clockpunk_renaissan_2.jpg -> variante item_22237_v.jpg
+c57_mob1_carta__genoese_marine__fantasy__2.jpg -> variante ill_c57_1_v.jpg
+c57_mob2__living_galley_prow__super_defo_2.jpg -> variante spr_c57_2_v.webp
+c57_mob2_carta__living_galley_prow__fant_2.jpg -> variante ill_c57_2_v.jpg
+c57_mob3__whirling_dervish__super_deform_2.jpg -> variante spr_c57_3_v.webp
+c57_mob3_carta__whirling_dervish__fantas_2.jpg -> variante ill_c57_3_v.jpg
+c57_recluta_suprema__giovanni_giustinian_2.jpg -> variante sup_giustiniani_v.jpg
+c58_bg__age_of_discovery__caravels__atla_2.jpg -> variante bg_c58_v.jpg
+c58_mob0__mutinous_sailor__super_deforme_2.jpg -> variante spr_c58_0_v.webp
+c58_mob0_carta__mutinous_sailor__fantasy_2.jpg -> variante ill_c58_0_v.jpg
+c58_mob1__sea_serpent__super_deformed_ch_2.jpg -> variante spr_c58_1_v.webp
+c58_mob1_carta__sea_serpent__fantasy_cre_2.jpg -> variante ill_c58_1_v.jpg
 item_22240__a_single_fall_of_constantino_2.jpg -> variante item_22240_v.jpg
 item_22241__a_single_fall_of_constantino_2.jpg -> variante item_22241_v.jpg
 item_22242__a_single_fall_of_constantino_2.jpg -> variante item_22242_v.jpg
@@ -200,3 +168,35 @@ item_22274__a_single_fall_of_constantino_2.jpg -> variante item_22274_v.jpg
 item_22275__a_single_fall_of_constantino_2.jpg -> variante item_22275_v.jpg
 item_22276__a_single_fall_of_constantino_2.jpg -> variante item_22276_v.jpg
 item_22277__a_single_fall_of_constantino_2.jpg -> variante item_22277_v.jpg
+item_22280__a_single_ottoman_siege_warri_2.jpg -> variante item_22280_v.jpg
+item_22281__a_single_ottoman_siege_warri_2.jpg -> variante item_22281_v.jpg
+item_22282__a_single_ottoman_siege_warri_2.jpg -> variante item_22282_v.jpg
+item_22283__a_single_ottoman_siege_warri_2.jpg -> variante item_22283_v.jpg
+item_22284__a_single_ottoman_siege_warri_2.jpg -> variante item_22284_v.jpg
+item_22285__a_single_ottoman_siege_warri_2.jpg -> variante item_22285_v.jpg
+item_22286__a_single_ottoman_siege_warri_2.jpg -> variante item_22286_v.jpg
+item_22287__a_single_ottoman_siege_warri_2.jpg -> variante item_22287_v.jpg
+item_22290__a_single_ottoman_siege_mage__2.jpg -> variante item_22290_v.jpg
+item_22291__a_single_ottoman_siege_mage__2.jpg -> variante item_22291_v.jpg
+item_22292__a_single_ottoman_siege_mage__2.jpg -> variante item_22292_v.jpg
+item_22293__a_single_ottoman_siege_mage__2.jpg -> variante item_22293_v.jpg
+item_22294__a_single_ottoman_siege_mage__2.jpg -> variante item_22294_v.jpg
+item_22295__a_single_ottoman_siege_mage__2.jpg -> variante item_22295_v.jpg
+item_22296__a_single_ottoman_siege_mage__2.jpg -> variante item_22296_v.jpg
+item_22297__a_single_ottoman_siege_mage__2.jpg -> variante item_22297_v.jpg
+item_22300__a_single_ottoman_siege_arche_2.jpg -> variante item_22300_v.jpg
+item_22301__a_single_ottoman_siege_arche_2.jpg -> variante item_22301_v.jpg
+item_22302__a_single_ottoman_siege_arche_2.jpg -> variante item_22302_v.jpg
+item_22303__a_single_ottoman_siege_arche_2.jpg -> variante item_22303_v.jpg
+item_22304__a_single_ottoman_siege_arche_2.jpg -> variante item_22304_v.jpg
+item_22305__a_single_ottoman_siege_arche_2.jpg -> variante item_22305_v.jpg
+item_22306__a_single_ottoman_siege_arche_2.jpg -> variante item_22306_v.jpg
+item_22307__a_single_ottoman_siege_arche_2.jpg -> variante item_22307_v.jpg
+item_22310__a_single_ottoman_siege_rogue_2.jpg -> variante item_22310_v.jpg
+item_22311__a_single_ottoman_siege_rogue_2.jpg -> variante item_22311_v.jpg
+item_22312__a_single_ottoman_siege_rogue_2.jpg -> variante item_22312_v.jpg
+item_22313__a_single_ottoman_siege_rogue_2.jpg -> variante item_22313_v.jpg
+item_22314__a_single_ottoman_siege_rogue_2.jpg -> variante item_22314_v.jpg
+item_22315__a_single_ottoman_siege_rogue_2.jpg -> variante item_22315_v.jpg
+item_22316__a_single_ottoman_siege_rogue_2.jpg -> variante item_22316_v.jpg
+item_22317__a_single_ottoman_siege_rogue_2.jpg -> variante item_22317_v.jpg
