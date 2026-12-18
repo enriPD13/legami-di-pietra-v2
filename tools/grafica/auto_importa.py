@@ -20,7 +20,7 @@ sposta i grezzi in art-raw/cNN o art-raw/items e scrive un resoconto in art-raw/
 Lo esegue da solo GitHub (.github/workflows/importa-immagini.yml) a ogni caricamento; poi tools/build.py
 ricostruisce il gioco, che attiva da solo i capitoli e le reclute con tutte le immagini."""
 import os, re, sys, json, glob, shutil, tempfile, subprocess
-from PIL import Image
+from PIL import Image, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'grafica'))
 import importa as IMP
@@ -31,7 +31,7 @@ KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
 CKEYS = ['recluta_alt_carta', 'recluta_alt_chibi']   # costume alternativo della recluta del capitolo
 XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
-NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone']   # minigioco Non t'arrabbiare (src/dadi.js)
+NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone', 'titolo'] + ['ico_' + k for k in ('oro','diamanti','energia','clessidra','oggetto','carta','lanci','avanti','indietro','scambio','tempo','regole','scudo','casa')]   # minigioco Non t'arrabbiare (src/dadi.js)
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
@@ -47,6 +47,31 @@ def natale_extra(key, path, flip):
     elif key.endswith('_carta'): IMP.fit(im, 400, 600, D + 'xm_' + key.split('_')[1] + 'Card.jpg', top=True)
     elif key.endswith('_chibi'): spr('xm_' + key.split('_')[1])
 
+def nt_trasparente(path, flip, dst, maxw):
+    """icone e titolo di Non t'arrabbiare: toglie lo sfondo bianco collegato ai bordi, ritaglia e salva in webp trasparente"""
+    import numpy as np
+    from scipy import ndimage
+    im = Image.open(path).convert('RGBA')
+    if flip: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    a = np.array(im)
+    if a[..., 3].min() < 250:  # ha già la trasparenza
+        out = im
+    else:
+        rgb = a[..., :3].astype(int)
+        white = (rgb.min(-1) > 228) & ((rgb.max(-1) - rgb.min(-1)) < 22)
+        lab, _ = ndimage.label(white)
+        edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+        bg = np.isin(lab, list(edge))
+        bg = ndimage.binary_dilation(bg, iterations=1)
+        alpha = np.where(bg, 0, 255).astype(np.uint8)
+        alpha = np.array(Image.fromarray(alpha).filter(ImageFilter.GaussianBlur(0.8)))
+        a[..., 3] = alpha
+        out = Image.fromarray(a)
+    bb = out.getbbox()
+    if bb: out = out.crop(bb)
+    out.thumbnail((maxw, maxw if maxw < 300 else 400), Image.LANCZOS)
+    out.save(dst, 'WEBP', quality=90, method=6)
+
 def dadi_extra(key, path, flip):
     """minigioco Non t'arrabbiare: Rubina (carta, ritratto, chibi) e tabellone"""
     im = Image.open(path).convert('RGB')
@@ -61,6 +86,8 @@ def dadi_extra(key, path, flip):
     elif key == 'rubina_v1_carta': IMP.fit(im, 400, 600, D + 'v1_rubinaCard.jpg', top=True)
     elif key == 'rubina_alt_carta': IMP.fit(im, 400, 600, D + 'alt_rubinaCard.jpg', top=True)
     elif key == 'tabellone': IMP.fit(im, 720, 720, D + 'nt_board.jpg')
+    elif key == 'titolo' or key.startswith('ico_'):
+        nt_trasparente(path, flip, D + 'nt_' + key + '.webp', 720 if key == 'titolo' else 160)
 
 def alt_extra(pre, key, path, flip):
     """costume alternativo della recluta: carta alt_<id>Card.jpg e chibi spr_alt_<id>.webp"""
