@@ -7,20 +7,24 @@
    - se un avversario sta per mangiarti una pedina puoi spendere un lancio come scudo, altrimenti torna alla base;
    - caselle premio (valute, oggetti, carte, lancio bonus) e caselle speciali (avanti, indietro, scambio di posto);
    - vince chi porta tutte e 4 le pedine nel proprio corridoio d'arrivo. Una partita dura al massimo 3 giorni.
-   Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎; se ne guadagnano al massimo 20 al giorno
+   Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎 (poi 100 💎, massimo 2 acquisti al giorno); se ne guadagnano al massimo 20 al giorno
    (i lanci bonus delle caselle e il doppio 6 non contano). Scorta massima 40.
    Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
    diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
 
-const NT_CAP=20,NT_MAX=40,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50];
+const NT_CAP=20,NT_MAX=40,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50],NT_BUYN=2;/* 5 lanci a 50 💎, poi 100 💎; al massimo 2 acquisti al giorno */
+const ntBuyCost=()=>NT_BUY[1]*(1+(ntS().bn||0));
 const ntArt=f=>ARTF.has(f);
 /* ---- percorso: 40 caselle su una croce 11×11; i giocatori partono dalle caselle 0, 10, 20, 30 ---- */
 const NT_PATH=[[0,4],[1,4],[2,4],[3,4],[4,4],[4,3],[4,2],[4,1],[4,0],[5,0],[6,0],[6,1],[6,2],[6,3],[6,4],[7,4],[8,4],[9,4],[10,4],[10,5],
  [10,6],[9,6],[8,6],[7,6],[6,6],[6,7],[6,8],[6,9],[6,10],[5,10],[4,10],[4,9],[4,8],[4,7],[4,6],[3,6],[2,6],[1,6],[0,6],[0,5]];
 const NT_LANE=[[[1,5],[2,5],[3,5],[4,5]],[[5,1],[5,2],[5,3],[5,4]],[[9,5],[8,5],[7,5],[6,5]],[[5,9],[5,8],[5,7],[5,6]]];
 const NT_YARD=[[[0,0],[1,0],[0,1],[1,1]],[[9,0],[10,0],[9,1],[10,1]],[[9,9],[10,9],[9,10],[10,10]],[[0,9],[1,9],[0,10],[1,10]]];
-const NT_PL=[{n:'Tu',c:'#f2c230'},{n:'Rubina',c:'#d8203a'},{n:'Fante di Picche',c:'#3a7bff'},{n:'Regina di Fiori',c:'#3fbf5c'}];
+const NT_PL=[{n:'Tu',c:'#f2c230'},{n:'Corte di Rubina',c:'#d8203a'},{n:'Moschettieri',c:'#3a7bff'},{n:'Danza Macabra',c:'#3fbf5c'}];
+/* squadre avversarie: ogni pedina è un nemico vero (chibi dei capitoli); la prima pedina della Corte è Rubina */
+const NT_FOE=[null,['rubina','c49_0','c49_1','c49_2'],['c68_0','c68_1','c68_2','c68_3'],['c53_0','c53_1','c53_2','c53_3']];
+const ntFoeImg=(pl,i)=>{const k=NT_FOE[pl][i];if(k==='rubina')return ntArt('spr_rc_rubina.webp')?A.rubinaChibi:(ntArt('spr_c49_3.webp')?'img/spr_c49_3.webp':A.rubinaChibi);return ntArt('spr_'+k+'.webp')?'img/spr_'+k+'.webp':null};
 const NT_TEAM=['brace','nerea','silvana','aurea'];
 const ntAbs=(pl,p)=>(pl*10+p)%40;
 const ntXY=(pl,p,i)=>p<0?NT_YARD[pl][i]:p>=40?NT_LANE[pl][p-40]:NT_PATH[ntAbs(pl,p)];
@@ -37,7 +41,7 @@ function ntPrizeRw(k){const m=1;if(k==='gold')return{k:'gold',v:Math.max(100,Mat
 
 /* ---- stato ---- */
 function ntS(){if(!S.nt)S.nt={l:5,t:Date.now(),dd:dToday(),dg:0,wins:0,got:{},g:null,seen:0};const N=S.nt,n=Date.now();
- if(N.dd!==dToday()){N.dd=dToday();N.dg=0}
+ if(N.dd!==dToday()){N.dd=dToday();N.dg=0;N.bn=0}
  const k=Math.floor((n-N.t)/NT_MS);if(k>0){const add=Math.max(0,Math.min(k,NT_CAP-N.dg,NT_MAX-N.l));N.l+=add;N.dg+=add;N.t+=k*NT_MS}
  if(N.l>=NT_MAX||N.dg>=NT_CAP)N.t=n;return N}
 /* lanci guadagnati (contano nel limite giornaliero); restituisce quanti ne sono entrati davvero */
@@ -112,25 +116,24 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
 
 /* ---- schermata ---- */
 let ntBusy=false;
-const ntCellPos=([x,y])=>`left:${(x+.5)/11*100}%;top:${(y+.5)/11*100}%`;
+const ntCellPos=([x,y])=>`left:${4+(x+.5)/11*92}%;top:${4+(y+.5)/11*92}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
 function ntBoardHTML(g){let h='';
  NT_PATH.forEach(([x,y],a)=>{const st=a%10===0?a/10:-1,pz=g.prize[a],sp=g.spec[a];
   h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${NT_ICO[pz]}</b>`:sp?`<b class="sp">${NT_ICO[sp]}</b>`:''}</i>`});
  NT_LANE.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc ln" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
  NT_YARD.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc yd" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
  h+='<i class="ntmid"></i>';
- g.p.forEach((P,pl)=>P.forEach((p,i)=>{const im=pl===0?heroChibi(HERO[NT_TEAM[i]]):pl===1?A.rubinaChibi:null;
+ g.p.forEach((P,pl)=>P.forEach((p,i)=>{const im=pl===0?heroChibi(HERO[NT_TEAM[i]]):ntFoeImg(pl,i);
   h+=`<button type="button" class="ntp${pl===0?' me':''}" data-pl="${pl}" data-i="${i}" style="${ntCellPos(ntXY(pl,p,i))};--pc:${NT_PL[pl].c}" aria-label="${esc(NT_PL[pl].n)} pedina ${i+1}">${im?`<span style="background-image:url(${im})"></span>`:`<span class="nb">${pl===2?'♠':'♣'}</span>`}</button>`}));return h}
 const ntDie=(v,used,sel,k)=>`<button type="button" class="ntd${used?' used':''}${sel?' sel':''}" data-die="${k}" aria-label="Dado: ${v}">${[...Array(v)].map(()=>'<i></i>').join('')}</button>`;
-function ntHTML(){const N=ntS(),g=N.g,d=g.dice;
- return`<div class="pkbox gsf ntw"><button type="button" class="x" id="ntX" aria-label="Chiudi">✕</button><h2>🎲 Non t'arrabbiare</h2>
- <p class="sub"><b>🎲 ${N.l}</b> lanci · ${esc(ntNext())} · fine partita tra ${ntLeftTxt(g)}</p>
+function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0;
+ return`<div class="ntw"><div class="nth"><h2>🎲 Non t'arrabbiare</h2><span class="ntl"><b>🎲 ${N.l}</b><small>${esc(ntNext())}</small></span><button type="button" class="x" id="ntX" aria-label="Chiudi">✕</button></div>
  <div class="ntb${ntArt('nt_board.jpg')?' art':''}" id="ntB">${ntBoardHTML(g)}</div>
- <div class="ntbar" id="ntBar">${d?`<div class="ntds">${ntDie(d.a,d.ua,ntSel==='a','a')}${ntDie(d.b,d.ub,ntSel==='b','b')}<button type="button" class="btn2 ntsum${ntSel==='s'?' sel':''}" data-die="s"${d.ua||d.ub?' disabled':''}>Somma ${d.a+d.b}</button></div>
-  <p class="note" id="ntMsg">${esc(ntMsg||'Scegli un dado o la somma, poi tocca una delle tue pedine illuminate.')}</p><button type="button" class="btn2" id="ntSkip">Passa</button>`
+ <div class="ntbar" id="ntBar">${d?`<div class="ntds">${ntDie(d.a,d.ua,ntSel==='a','a')}${ntDie(d.b,d.ub,ntSel==='b','b')}<button type="button" class="btn2 ntsum${ntSel==='s'?' sel':''}" data-die="s"${d.ua||d.ub?' disabled':''}>Somma ${d.a+d.b}</button><button type="button" class="btn2 ntskip" id="ntSkip">Passa</button></div>
+  <p class="note" id="ntMsg">${esc(ntMsg||'Scegli un dado o la somma, poi tocca una delle tue pedine illuminate.')}</p>`
   :`<button type="button" class="btn ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}>${g.free?'Lancio gratis! 🎲':'Lancia i dadi (1 🎲)'}</button><p class="note" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
- <div class="ntlg">${NT_PL.map((P,pl)=>`<span style="--pc:${P.c}"><i></i>${esc(P.n)} ${ntHome(g,pl)}/4</span>`).join('')}</div>
- <div class="xmbtn"><button type="button" class="btn2" id="ntBuy">${NT_BUY[0]} lanci · ${NT_BUY[1]} 💎</button><button type="button" class="btn2" id="ntRules">Regole e premi</button></div></div>`}
+ <div class="ntfoot"><div class="ntlg">${NT_PL.map((P,pl)=>`<span style="--pc:${P.c}"><i></i>${esc(P.n)} ${ntHome(g,pl)}/4</span>`).join('')}<span>⏳ ${ntLeftTxt(g)}</span></div>
+ <div class="ntbtn"><button type="button" class="btn2" id="ntBuy"${bn>=NT_BUYN?' disabled':''}>${bn>=NT_BUYN?'Acquisti finiti oggi':`+${NT_BUY[0]} 🎲 · ${ntBuyCost()} 💎 <small>(${bn}/${NT_BUYN})</small>`}</button><button type="button" class="btn2" id="ntRules">Regole e premi</button></div></div></div>`}
 let ntSel=null,ntMsg='';
 function ntDraw(){const ov=$('pkov');ov.innerHTML=ntHTML();ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
@@ -190,17 +193,18 @@ async function ntEnd(win,pl){const N=ntS(),g=N.g,first=!N.got.hero&&!N.got.item;
  await rwPop(R.rws.map(qRw),win?'Vittoria a Non t\'arrabbiare!':'Partita finita');
  if(R.cards.length&&typeof cardReveal==='function')await cardReveal(R.cards,{title:R.lines.join(' · ')||'Premio leggendario'});
  ntMsg='';openDadi()}
-function ntBuy(){const N=ntS();if(N.dg>=NT_CAP){toast('Hai già guadagnato '+NT_CAP+' lanci oggi');return}if(N.l>=NT_MAX){toast('Scorta di lanci piena');return}
- if((S.dia||0)<NT_BUY[1]){toast('Diamanti insufficienti');return}addDia(-NT_BUY[1]);const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
-function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntw"><h2>Regole e premi</h2><ul class="ntrl">
- <li>Tu muovi le 4 eroine iniziali; gli avversari sono Rubina, il Fante di Picche e la Regina di Fiori.</li>
+function ntBuy(){const N=ntS();if((N.bn||0)>=NT_BUYN){toast('Oggi hai già comprato '+NT_BUYN+' volte: si riparte a mezzanotte');return}
+ if(N.dg+NT_BUY[0]>NT_CAP){toast('Hai quasi raggiunto i '+NT_CAP+' lanci di oggi');return}if(N.l+NT_BUY[0]>NT_MAX){toast('Scorta di lanci piena');return}
+ const c=ntBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);N.bn=(N.bn||0)+1;const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
+function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2>Regole e premi</h2><ul class="ntrl">
+ <li>Tu muovi le 4 eroine iniziali. Avversari: la Corte di Rubina (Rubina, il giullare, il cavaliere squattrinato e l'orso ballerino), i Moschettieri e la Danza Macabra.</li>
  <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio 6: lancio gratis.</li>
  <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
  <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
  <li>Caselle premio: ${NT_PRZ.map(([k])=>NT_ICO[k]).join(' ')} (una volta per partita). Caselle speciali: ⏩ avanti di 4, ⏪ indietro di 3, 🔀 scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
- <li><b>Lanci:</b> 1 ogni 2 ore, 2 da ogni forziere delle Missioni, ${NT_BUY[0]} per ${NT_BUY[1]} 💎. Al massimo ${NT_CAP} lanci guadagnati al giorno (i lanci bonus non contano); scorta massima ${NT_MAX}.</li>
+ <li><b>Lanci:</b> 1 ogni 2 ore, 2 da ogni forziere delle Missioni; acquisto di ${NT_BUY[0]} lanci al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Al massimo ${NT_CAP} lanci guadagnati al giorno (i lanci bonus non contano); scorta massima ${NT_MAX}.</li>
  <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più oro e diamanti; 2ª vittoria l'altro premio, più oro e diamanti; dalla 3ª più oro e diamanti. Se perdi o scade il tempo ricevi un premio per ogni pedina arrivata.</li></ul>
  <div class="row2"><button type="button" class="btn" id="ntBack">Torna al tavolo</button></div></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
