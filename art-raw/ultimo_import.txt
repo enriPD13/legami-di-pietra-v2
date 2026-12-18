@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c56_recluta_carta__mara_brankovi___rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c56
-c56_recluta_chibi__mara_brankovi___rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c56
-c56_recluta_v1_carta__mara_brankovi___ro_2.jpg -> alternativa non usata, archiviata in art-raw/c56
-c56_recluta_v1_chibi__mara_brankovi___ro_2.jpg -> alternativa non usata, archiviata in art-raw/c56
-c57_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c57
 c57_recluta_carta__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
 c57_recluta_chibi__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
 c57_recluta_v1_carta__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
 c57_recluta_v1_chibi__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
 c58_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c58
-item_22240__a_single_fall_of_constantino_1.jpg -> item_22240.jpg
-item_22241__a_single_fall_of_constantino_1.jpg -> item_22241.jpg
-item_22242__a_single_fall_of_constantino_1.jpg -> item_22242.jpg
-item_22243__a_single_fall_of_constantino_1.jpg -> item_22243.jpg
-item_22244__a_single_fall_of_constantino_1.jpg -> item_22244.jpg
-item_22245__a_single_fall_of_constantino_1.jpg -> item_22245.jpg
-item_22246__a_single_fall_of_constantino_1.jpg -> item_22246.jpg
-item_22247__a_single_fall_of_constantino_1.jpg -> item_22247.jpg
-item_22250__a_single_fall_of_constantino_1.jpg -> item_22250.jpg
-item_22251__a_single_fall_of_constantino_1.jpg -> item_22251.jpg
-item_22252__a_single_fall_of_constantino_1.jpg -> item_22252.jpg
-item_22253__a_single_fall_of_constantino_1.jpg -> item_22253.jpg
-item_22254__a_single_fall_of_constantino_1.jpg -> item_22254.jpg
-item_22255__a_single_fall_of_constantino_1.jpg -> item_22255.jpg
-item_22256__a_single_fall_of_constantino_1.jpg -> item_22256.jpg
-item_22257__a_single_fall_of_constantino_1.jpg -> item_22257.jpg
-item_22260__a_single_fall_of_constantino_1.jpg -> item_22260.jpg
-item_22261__a_single_fall_of_constantino_1.jpg -> item_22261.jpg
-item_22262__a_single_fall_of_constantino_1.jpg -> item_22262.jpg
-item_22263__a_single_fall_of_constantino_1.jpg -> item_22263.jpg
-item_22264__a_single_fall_of_constantino_1.jpg -> item_22264.jpg
-item_22265__a_single_fall_of_constantino_1.jpg -> item_22265.jpg
-item_22266__a_single_fall_of_constantino_1.jpg -> item_22266.jpg
-item_22267__a_single_fall_of_constantino_1.jpg -> item_22267.jpg
-item_22270__a_single_fall_of_constantino_1.jpg -> item_22270.jpg
-item_22271__a_single_fall_of_constantino_1.jpg -> item_22271.jpg
-item_22272__a_single_fall_of_constantino_1.jpg -> item_22272.jpg
-item_22273__a_single_fall_of_constantino_1.jpg -> item_22273.jpg
-item_22274__a_single_fall_of_constantino_1.jpg -> item_22274.jpg
-item_22275__a_single_fall_of_constantino_1.jpg -> item_22275.jpg
-item_22276__a_single_fall_of_constantino_1.jpg -> item_22276.jpg
-item_22277__a_single_fall_of_constantino_1.jpg -> item_22277.jpg
+c58_recluta_carta__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
+c58_recluta_chibi__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
+c58_recluta_v1_carta__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
+c58_recluta_v1_chibi__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
+c59_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c59
 item_22280__a_single_ottoman_siege_warri_1.jpg -> item_22280.jpg
 item_22281__a_single_ottoman_siege_warri_1.jpg -> item_22281.jpg
 item_22282__a_single_ottoman_siege_warri_1.jpg -> item_22282.jpg
@@ -74,26 +42,40 @@ item_22314__a_single_ottoman_siege_rogue_1.jpg -> item_22314.jpg
 item_22315__a_single_ottoman_siege_rogue_1.jpg -> item_22315.jpg
 item_22316__a_single_ottoman_siege_rogue_1.jpg -> item_22316.jpg
 item_22317__a_single_ottoman_siege_rogue_1.jpg -> item_22317.jpg
-c56_boss_carta__maometto_ii__villain_of__1.jpg -> capitolo 56 (boss_carta)
-c56_boss_sprite__maometto_ii__boss__adul_1.jpg -> capitolo 56 (boss_sprite)
-c56_mob1__living_bombard__super_deformed_1.jpg -> capitolo 56 (mob1)
-c56_mob1_carta__living_bombard__fantasy__1.jpg -> capitolo 56 (mob1_carta)
-c56_mob2__byzantine_wall_defender__super_1.jpg -> capitolo 56 (mob2)
-c56_mob2_carta__byzantine_wall_defender__1.jpg -> capitolo 56 (mob2_carta)
-c56_mob3__ottoman_spahi_cavalry__super_d_1.jpg -> capitolo 56 (mob3)
-c56_mob3_carta__ottoman_spahi_cavalry__f_1.jpg -> capitolo 56 (mob3_carta)
-c56_recluta_carta__mara_brankovi___rogue_1.jpg -> capitolo 56 (recluta_carta)
-c56_recluta_chibi__mara_brankovi___rogue_1.jpg -> capitolo 56 (recluta_chibi)
-c56_recluta_suprema__mara_brankovi___rog_1.jpg -> capitolo 56 (recluta_suprema)
-c56_recluta_v1_carta__mara_brankovi___ro_1.jpg -> capitolo 56 (recluta_v1_carta)
-c56_recluta_v1_chibi__mara_brankovi___ro_1.jpg -> capitolo 56 (recluta_v1_chibi)
-c57_bg__ottoman_siege__golden_horn_chain_1.jpg -> capitolo 57 (bg)
+item_22320__a_single_age_of_discovery_wa_1.jpg -> item_22320.jpg
+item_22321__a_single_age_of_discovery_wa_1.jpg -> item_22321.jpg
+item_22322__a_single_age_of_discovery_wa_1.jpg -> item_22322.jpg
+item_22323__a_single_age_of_discovery_wa_1.jpg -> item_22323.jpg
+item_22324__a_single_age_of_discovery_wa_1.jpg -> item_22324.jpg
+item_22325__a_single_age_of_discovery_wa_1.jpg -> item_22325.jpg
+item_22326__a_single_age_of_discovery_wa_1.jpg -> item_22326.jpg
+item_22327__a_single_age_of_discovery_wa_1.jpg -> item_22327.jpg
+item_22330__a_single_age_of_discovery_ma_1.jpg -> item_22330.jpg
+item_22331__a_single_age_of_discovery_ma_1.jpg -> item_22331.jpg
+item_22332__a_single_age_of_discovery_ma_1.jpg -> item_22332.jpg
+item_22333__a_single_age_of_discovery_ma_1.jpg -> item_22333.jpg
+item_22334__a_single_age_of_discovery_ma_1.jpg -> item_22334.jpg
+item_22335__a_single_age_of_discovery_ma_1.jpg -> item_22335.jpg
+item_22336__a_single_age_of_discovery_ma_1.jpg -> item_22336.jpg
+item_22337__a_single_age_of_discovery_ma_1.jpg -> item_22337.jpg
+item_22340__a_single_age_of_discovery_ar_1.jpg -> item_22340.jpg
+item_22341__a_single_age_of_discovery_ar_1.jpg -> item_22341.jpg
+item_22342__a_single_age_of_discovery_ar_1.jpg -> item_22342.jpg
+item_22343__a_single_age_of_discovery_ar_1.jpg -> item_22343.jpg
+item_22344__a_single_age_of_discovery_ar_1.jpg -> item_22344.jpg
+item_22345__a_single_age_of_discovery_ar_1.jpg -> item_22345.jpg
+item_22346__a_single_age_of_discovery_ar_1.jpg -> item_22346.jpg
+item_22347__a_single_age_of_discovery_ar_1.jpg -> item_22347.jpg
+item_22350__a_single_age_of_discovery_ro_1.jpg -> item_22350.jpg
+item_22351__a_single_age_of_discovery_ro_1.jpg -> item_22351.jpg
+item_22352__a_single_age_of_discovery_ro_1.jpg -> item_22352.jpg
+item_22353__a_single_age_of_discovery_ro_1.jpg -> item_22353.jpg
+item_22354__a_single_age_of_discovery_ro_1.jpg -> item_22354.jpg
+item_22355__a_single_age_of_discovery_ro_1.jpg -> item_22355.jpg
+item_22356__a_single_age_of_discovery_ro_1.jpg -> item_22356.jpg
+item_22357__a_single_age_of_discovery_ro_1.jpg -> item_22357.jpg
 c57_boss_carta__anna_notaras__villain_of_1.jpg -> capitolo 57 (boss_carta)
 c57_boss_sprite__anna_notaras__boss__stu_1.jpg -> capitolo 57 (boss_sprite)
-c57_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 57 (map)
-c57_mob0__ottoman_bombardier__super_defo_1.jpg -> capitolo 57 (mob0)
-c57_mob0_carta__ottoman_bombardier__fant_1.jpg -> capitolo 57 (mob0_carta)
-c57_mob1__genoese_marine__super_deformed_1.jpg -> capitolo 57 (mob1)
 c57_mob1_carta__genoese_marine__fantasy__1.jpg -> capitolo 57 (mob1_carta)
 c57_mob2__living_galley_prow__super_defo_1.jpg -> capitolo 57 (mob2)
 c57_mob2_carta__living_galley_prow__fant_1.jpg -> capitolo 57 (mob2_carta)
@@ -105,26 +87,31 @@ c57_recluta_suprema__giovanni_giustinian_1.jpg -> capitolo 57 (recluta_suprema)
 c57_recluta_v1_carta__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_carta)
 c57_recluta_v1_chibi__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_chibi)
 c58_bg__age_of_discovery__caravels__atla_1.jpg -> capitolo 58 (bg)
+c58_boss_carta__isabella_di_castiglia__v_1.jpg -> capitolo 58 (boss_carta)
+c58_boss_sprite__isabella_di_castiglia___1.jpg -> capitolo 58 (boss_sprite)
 c58_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 58 (map)
 c58_mob0__mutinous_sailor__super_deforme_1.jpg -> capitolo 58 (mob0)
 c58_mob0_carta__mutinous_sailor__fantasy_1.jpg -> capitolo 58 (mob0_carta)
 c58_mob1__sea_serpent__super_deformed_ch_1.jpg -> capitolo 58 (mob1)
 c58_mob1_carta__sea_serpent__fantasy_cre_1.jpg -> capitolo 58 (mob1_carta)
-c56_boss_carta__maometto_ii__villain_of__2.jpg -> variante ill_c56_b_v.jpg
-c56_boss_sprite__maometto_ii__boss__adul_2.jpg -> variante spr_c56_b_v.webp
-c56_mob1__living_bombard__super_deformed_2.jpg -> variante spr_c56_1_v.webp
-c56_mob1_carta__living_bombard__fantasy__2.jpg -> variante ill_c56_1_v.jpg
-c56_mob2__byzantine_wall_defender__super_2.jpg -> variante spr_c56_2_v.webp
-c56_mob2_carta__byzantine_wall_defender__2.jpg -> variante ill_c56_2_v.jpg
-c56_mob3__ottoman_spahi_cavalry__super_d_2.jpg -> variante spr_c56_3_v.webp
-c56_mob3_carta__ottoman_spahi_cavalry__f_2.jpg -> variante ill_c56_3_v.jpg
-c56_recluta_suprema__mara_brankovi___rog_2.jpg -> variante sup_mara_v.jpg
-c57_bg__ottoman_siege__golden_horn_chain_2.jpg -> variante bg_c57_v.jpg
+c58_mob2__conquistador__super_deformed_c_1.jpg -> capitolo 58 (mob2)
+c58_mob2_carta__conquistador__fantasy_cr_1.jpg -> capitolo 58 (mob2_carta)
+c58_mob3__giant_parrot__super_deformed_c_1.jpg -> capitolo 58 (mob3)
+c58_mob3_carta__giant_parrot__fantasy_cr_1.jpg -> capitolo 58 (mob3_carta)
+c58_recluta_carta__cristoforo_colombo__a_1.jpg -> capitolo 58 (recluta_carta)
+c58_recluta_chibi__cristoforo_colombo__a_1.jpg -> capitolo 58 (recluta_chibi)
+c58_recluta_suprema__cristoforo_colombo__1.jpg -> capitolo 58 (recluta_suprema)
+c58_recluta_v1_carta__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_carta)
+c58_recluta_v1_chibi__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_chibi)
+c59_bg__el_dorado_myth__golden_city__jun_1.jpg -> capitolo 59 (bg)
+c59_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 59 (map)
+c59_mob0__golden_statue_guardian__super__1.jpg -> capitolo 59 (mob0)
+c59_mob0_carta__golden_statue_guardian___1.jpg -> capitolo 59 (mob0_carta)
+c59_mob1__jaguar__super_deformed_chibi_g_1.jpg -> capitolo 59 (mob1)
+c59_mob1_carta__jaguar__fantasy_creature_1.jpg -> capitolo 59 (mob1_carta)
+c59_mob2__gold_mad_prospector__super_def_1.jpg -> capitolo 59 (mob2)
 c57_boss_carta__anna_notaras__villain_of_2.jpg -> variante ill_c57_b_v.jpg
 c57_boss_sprite__anna_notaras__boss__stu_2.jpg -> variante spr_c57_b_v.webp
-c57_mob0__ottoman_bombardier__super_defo_2.jpg -> variante spr_c57_0_v.webp
-c57_mob0_carta__ottoman_bombardier__fant_2.jpg -> variante ill_c57_0_v.jpg
-c57_mob1__genoese_marine__super_deformed_2.jpg -> variante spr_c57_1_v.webp
 c57_mob1_carta__genoese_marine__fantasy__2.jpg -> variante ill_c57_1_v.jpg
 c57_mob2__living_galley_prow__super_defo_2.jpg -> variante spr_c57_2_v.webp
 c57_mob2_carta__living_galley_prow__fant_2.jpg -> variante ill_c57_2_v.jpg
@@ -132,42 +119,23 @@ c57_mob3__whirling_dervish__super_deform_2.jpg -> variante spr_c57_3_v.webp
 c57_mob3_carta__whirling_dervish__fantas_2.jpg -> variante ill_c57_3_v.jpg
 c57_recluta_suprema__giovanni_giustinian_2.jpg -> variante sup_giustiniani_v.jpg
 c58_bg__age_of_discovery__caravels__atla_2.jpg -> variante bg_c58_v.jpg
+c58_boss_carta__isabella_di_castiglia__v_2.jpg -> variante ill_c58_b_v.jpg
+c58_boss_sprite__isabella_di_castiglia___2.jpg -> variante spr_c58_b_v.webp
 c58_mob0__mutinous_sailor__super_deforme_2.jpg -> variante spr_c58_0_v.webp
 c58_mob0_carta__mutinous_sailor__fantasy_2.jpg -> variante ill_c58_0_v.jpg
 c58_mob1__sea_serpent__super_deformed_ch_2.jpg -> variante spr_c58_1_v.webp
 c58_mob1_carta__sea_serpent__fantasy_cre_2.jpg -> variante ill_c58_1_v.jpg
-item_22240__a_single_fall_of_constantino_2.jpg -> variante item_22240_v.jpg
-item_22241__a_single_fall_of_constantino_2.jpg -> variante item_22241_v.jpg
-item_22242__a_single_fall_of_constantino_2.jpg -> variante item_22242_v.jpg
-item_22243__a_single_fall_of_constantino_2.jpg -> variante item_22243_v.jpg
-item_22244__a_single_fall_of_constantino_2.jpg -> variante item_22244_v.jpg
-item_22245__a_single_fall_of_constantino_2.jpg -> variante item_22245_v.jpg
-item_22246__a_single_fall_of_constantino_2.jpg -> variante item_22246_v.jpg
-item_22247__a_single_fall_of_constantino_2.jpg -> variante item_22247_v.jpg
-item_22250__a_single_fall_of_constantino_2.jpg -> variante item_22250_v.jpg
-item_22251__a_single_fall_of_constantino_2.jpg -> variante item_22251_v.jpg
-item_22252__a_single_fall_of_constantino_2.jpg -> variante item_22252_v.jpg
-item_22253__a_single_fall_of_constantino_2.jpg -> variante item_22253_v.jpg
-item_22254__a_single_fall_of_constantino_2.jpg -> variante item_22254_v.jpg
-item_22255__a_single_fall_of_constantino_2.jpg -> variante item_22255_v.jpg
-item_22256__a_single_fall_of_constantino_2.jpg -> variante item_22256_v.jpg
-item_22257__a_single_fall_of_constantino_2.jpg -> variante item_22257_v.jpg
-item_22260__a_single_fall_of_constantino_2.jpg -> variante item_22260_v.jpg
-item_22261__a_single_fall_of_constantino_2.jpg -> variante item_22261_v.jpg
-item_22262__a_single_fall_of_constantino_2.jpg -> variante item_22262_v.jpg
-item_22263__a_single_fall_of_constantino_2.jpg -> variante item_22263_v.jpg
-item_22264__a_single_fall_of_constantino_2.jpg -> variante item_22264_v.jpg
-item_22265__a_single_fall_of_constantino_2.jpg -> variante item_22265_v.jpg
-item_22266__a_single_fall_of_constantino_2.jpg -> variante item_22266_v.jpg
-item_22267__a_single_fall_of_constantino_2.jpg -> variante item_22267_v.jpg
-item_22270__a_single_fall_of_constantino_2.jpg -> variante item_22270_v.jpg
-item_22271__a_single_fall_of_constantino_2.jpg -> variante item_22271_v.jpg
-item_22272__a_single_fall_of_constantino_2.jpg -> variante item_22272_v.jpg
-item_22273__a_single_fall_of_constantino_2.jpg -> variante item_22273_v.jpg
-item_22274__a_single_fall_of_constantino_2.jpg -> variante item_22274_v.jpg
-item_22275__a_single_fall_of_constantino_2.jpg -> variante item_22275_v.jpg
-item_22276__a_single_fall_of_constantino_2.jpg -> variante item_22276_v.jpg
-item_22277__a_single_fall_of_constantino_2.jpg -> variante item_22277_v.jpg
+c58_mob2__conquistador__super_deformed_c_2.jpg -> variante spr_c58_2_v.webp
+c58_mob2_carta__conquistador__fantasy_cr_2.jpg -> variante ill_c58_2_v.jpg
+c58_mob3__giant_parrot__super_deformed_c_2.jpg -> variante spr_c58_3_v.webp
+c58_mob3_carta__giant_parrot__fantasy_cr_2.jpg -> variante ill_c58_3_v.jpg
+c58_recluta_suprema__cristoforo_colombo__2.jpg -> variante sup_colombo_v.jpg
+c59_bg__el_dorado_myth__golden_city__jun_2.jpg -> variante bg_c59_v.jpg
+c59_mob0__golden_statue_guardian__super__2.jpg -> variante spr_c59_0_v.webp
+c59_mob0_carta__golden_statue_guardian___2.jpg -> variante ill_c59_0_v.jpg
+c59_mob1__jaguar__super_deformed_chibi_g_2.jpg -> variante spr_c59_1_v.webp
+c59_mob1_carta__jaguar__fantasy_creature_2.jpg -> variante ill_c59_1_v.jpg
+c59_mob2__gold_mad_prospector__super_def_2.jpg -> variante spr_c59_2_v.webp
 item_22280__a_single_ottoman_siege_warri_2.jpg -> variante item_22280_v.jpg
 item_22281__a_single_ottoman_siege_warri_2.jpg -> variante item_22281_v.jpg
 item_22282__a_single_ottoman_siege_warri_2.jpg -> variante item_22282_v.jpg
@@ -200,3 +168,35 @@ item_22314__a_single_ottoman_siege_rogue_2.jpg -> variante item_22314_v.jpg
 item_22315__a_single_ottoman_siege_rogue_2.jpg -> variante item_22315_v.jpg
 item_22316__a_single_ottoman_siege_rogue_2.jpg -> variante item_22316_v.jpg
 item_22317__a_single_ottoman_siege_rogue_2.jpg -> variante item_22317_v.jpg
+item_22320__a_single_age_of_discovery_wa_2.jpg -> variante item_22320_v.jpg
+item_22321__a_single_age_of_discovery_wa_2.jpg -> variante item_22321_v.jpg
+item_22322__a_single_age_of_discovery_wa_2.jpg -> variante item_22322_v.jpg
+item_22323__a_single_age_of_discovery_wa_2.jpg -> variante item_22323_v.jpg
+item_22324__a_single_age_of_discovery_wa_2.jpg -> variante item_22324_v.jpg
+item_22325__a_single_age_of_discovery_wa_2.jpg -> variante item_22325_v.jpg
+item_22326__a_single_age_of_discovery_wa_2.jpg -> variante item_22326_v.jpg
+item_22327__a_single_age_of_discovery_wa_2.jpg -> variante item_22327_v.jpg
+item_22330__a_single_age_of_discovery_ma_2.jpg -> variante item_22330_v.jpg
+item_22331__a_single_age_of_discovery_ma_2.jpg -> variante item_22331_v.jpg
+item_22332__a_single_age_of_discovery_ma_2.jpg -> variante item_22332_v.jpg
+item_22333__a_single_age_of_discovery_ma_2.jpg -> variante item_22333_v.jpg
+item_22334__a_single_age_of_discovery_ma_2.jpg -> variante item_22334_v.jpg
+item_22335__a_single_age_of_discovery_ma_2.jpg -> variante item_22335_v.jpg
+item_22336__a_single_age_of_discovery_ma_2.jpg -> variante item_22336_v.jpg
+item_22337__a_single_age_of_discovery_ma_2.jpg -> variante item_22337_v.jpg
+item_22340__a_single_age_of_discovery_ar_2.jpg -> variante item_22340_v.jpg
+item_22341__a_single_age_of_discovery_ar_2.jpg -> variante item_22341_v.jpg
+item_22342__a_single_age_of_discovery_ar_2.jpg -> variante item_22342_v.jpg
+item_22343__a_single_age_of_discovery_ar_2.jpg -> variante item_22343_v.jpg
+item_22344__a_single_age_of_discovery_ar_2.jpg -> variante item_22344_v.jpg
+item_22345__a_single_age_of_discovery_ar_2.jpg -> variante item_22345_v.jpg
+item_22346__a_single_age_of_discovery_ar_2.jpg -> variante item_22346_v.jpg
+item_22347__a_single_age_of_discovery_ar_2.jpg -> variante item_22347_v.jpg
+item_22350__a_single_age_of_discovery_ro_2.jpg -> variante item_22350_v.jpg
+item_22351__a_single_age_of_discovery_ro_2.jpg -> variante item_22351_v.jpg
+item_22352__a_single_age_of_discovery_ro_2.jpg -> variante item_22352_v.jpg
+item_22353__a_single_age_of_discovery_ro_2.jpg -> variante item_22353_v.jpg
+item_22354__a_single_age_of_discovery_ro_2.jpg -> variante item_22354_v.jpg
+item_22355__a_single_age_of_discovery_ro_2.jpg -> variante item_22355_v.jpg
+item_22356__a_single_age_of_discovery_ro_2.jpg -> variante item_22356_v.jpg
+item_22357__a_single_age_of_discovery_ro_2.jpg -> variante item_22357_v.jpg
