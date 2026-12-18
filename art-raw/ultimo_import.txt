@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c45_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c45
-c45_recluta_carta__teofano__mage_hero__o_2.jpg -> alternativa non usata, archiviata in art-raw/c45
-c45_recluta_chibi__teofano__mage_hero__o_2.jpg -> alternativa non usata, archiviata in art-raw/c45
-c45_recluta_v1_carta__teofano__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c45
-c45_recluta_v1_chibi__teofano__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c45
-item_21791__a_single_east_west_schism_ro_1.jpg -> item_21791.jpg
-item_21792__a_single_east_west_schism_ro_1.jpg -> item_21792.jpg
-item_21793__a_single_east_west_schism_ro_1.jpg -> item_21793.jpg
-item_21794__a_single_east_west_schism_ro_1.jpg -> item_21794.jpg
-item_21795__a_single_east_west_schism_ro_1.jpg -> item_21795.jpg
-item_21796__a_single_east_west_schism_ro_1.jpg -> item_21796.jpg
-item_21797__a_single_east_west_schism_ro_1.jpg -> item_21797.jpg
-item_21800__a_single_medieval_abbeys_and_1.jpg -> item_21800.jpg
-item_21801__a_single_medieval_abbeys_and_1.jpg -> item_21801.jpg
-item_21802__a_single_medieval_abbeys_and_1.jpg -> item_21802.jpg
-item_21803__a_single_medieval_abbeys_and_1.jpg -> item_21803.jpg
-item_21804__a_single_medieval_abbeys_and_1.jpg -> item_21804.jpg
-item_21805__a_single_medieval_abbeys_and_1.jpg -> item_21805.jpg
-item_21806__a_single_medieval_abbeys_and_1.jpg -> item_21806.jpg
-item_21807__a_single_medieval_abbeys_and_1.jpg -> item_21807.jpg
-item_21810__a_single_medieval_abbeys_and_1.jpg -> item_21810.jpg
-item_21811__a_single_medieval_abbeys_and_1.jpg -> item_21811.jpg
-item_21812__a_single_medieval_abbeys_and_1.jpg -> item_21812.jpg
-item_21813__a_single_medieval_abbeys_and_1.jpg -> item_21813.jpg
-item_21814__a_single_medieval_abbeys_and_1.jpg -> item_21814.jpg
-item_21815__a_single_medieval_abbeys_and_1.jpg -> item_21815.jpg
-item_21816__a_single_medieval_abbeys_and_1.jpg -> item_21816.jpg
-item_21817__a_single_medieval_abbeys_and_1.jpg -> item_21817.jpg
-item_21820__a_single_medieval_abbeys_and_1.jpg -> item_21820.jpg
-item_21821__a_single_medieval_abbeys_and_1.jpg -> item_21821.jpg
-item_21822__a_single_medieval_abbeys_and_1.jpg -> item_21822.jpg
-item_21823__a_single_medieval_abbeys_and_1.jpg -> item_21823.jpg
-item_21824__a_single_medieval_abbeys_and_1.jpg -> item_21824.jpg
-item_21825__a_single_medieval_abbeys_and_1.jpg -> item_21825.jpg
-item_21826__a_single_medieval_abbeys_and_1.jpg -> item_21826.jpg
-item_21827__a_single_medieval_abbeys_and_1.jpg -> item_21827.jpg
-item_21830__a_single_medieval_abbeys_and_1.jpg -> item_21830.jpg
-item_21831__a_single_medieval_abbeys_and_1.jpg -> item_21831.jpg
-c45_bg__medieval_abbeys_and_forbidden_ma_1.jpg -> capitolo 45 (bg)
-c45_boss_carta__guglielmo_da_volpiano__v_1.jpg -> capitolo 45 (boss_carta)
-c45_boss_sprite__guglielmo_da_volpiano___1.jpg -> capitolo 45 (boss_sprite)
-c45_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 45 (map)
-c45_mob0__hooded_monk__super_deformed_ch_1.jpg -> capitolo 45 (mob0)
-c45_mob0_carta__hooded_monk__fantasy_cre_1.jpg -> capitolo 45 (mob0_carta)
-c45_mob1__animated_forbidden_codex__supe_1.jpg -> capitolo 45 (mob1)
-c45_mob1_carta__animated_forbidden_codex_1.jpg -> capitolo 45 (mob1_carta)
-c45_mob2__stone_gargoyle__super_deformed_1.jpg -> capitolo 45 (mob2)
-c45_mob2_carta__stone_gargoyle__fantasy__1.jpg -> capitolo 45 (mob2_carta)
-c45_mob3__inquisitor_with_lantern__super_1.jpg -> capitolo 45 (mob3)
-c45_mob3_carta__inquisitor_with_lantern__1.jpg -> capitolo 45 (mob3_carta)
-c45_recluta_carta__teofano__mage_hero__o_1.jpg -> capitolo 45 (recluta_carta)
-c45_recluta_chibi__teofano__mage_hero__o_1.jpg -> capitolo 45 (recluta_chibi)
-c45_recluta_suprema__teofano__mage_hero__1.jpg -> capitolo 45 (recluta_suprema)
-c45_recluta_v1_carta__teofano__mage_hero_1.jpg -> capitolo 45 (recluta_v1_carta)
-c45_recluta_v1_chibi__teofano__mage_hero_1.jpg -> capitolo 45 (recluta_v1_chibi)
-c45_bg__medieval_abbeys_and_forbidden_ma_2.jpg -> variante bg_c45_v.jpg
-c45_boss_carta__guglielmo_da_volpiano__v_2.jpg -> variante ill_c45_b_v.jpg
-c45_boss_sprite__guglielmo_da_volpiano___2.jpg -> variante spr_c45_b_v.webp
-c45_mob0__hooded_monk__super_deformed_ch_2.jpg -> variante spr_c45_0_v.webp
-c45_mob0_carta__hooded_monk__fantasy_cre_2.jpg -> variante ill_c45_0_v.jpg
-c45_mob1__animated_forbidden_codex__supe_2.jpg -> variante spr_c45_1_v.webp
-c45_mob1_carta__animated_forbidden_codex_2.jpg -> variante ill_c45_1_v.jpg
-c45_mob2__stone_gargoyle__super_deformed_2.jpg -> variante spr_c45_2_v.webp
-c45_mob2_carta__stone_gargoyle__fantasy__2.jpg -> variante ill_c45_2_v.jpg
-c45_mob3__inquisitor_with_lantern__super_2.jpg -> variante spr_c45_3_v.webp
-c45_mob3_carta__inquisitor_with_lantern__2.jpg -> variante ill_c45_3_v.jpg
-c45_recluta_suprema__teofano__mage_hero__2.jpg -> variante sup_teofano_v.jpg
-item_21791__a_single_east_west_schism_ro_2.jpg -> variante item_21791_v.jpg
-item_21792__a_single_east_west_schism_ro_2.jpg -> variante item_21792_v.jpg
-item_21793__a_single_east_west_schism_ro_2.jpg -> variante item_21793_v.jpg
-item_21794__a_single_east_west_schism_ro_2.jpg -> variante item_21794_v.jpg
-item_21795__a_single_east_west_schism_ro_2.jpg -> variante item_21795_v.jpg
-item_21796__a_single_east_west_schism_ro_2.jpg -> variante item_21796_v.jpg
-item_21797__a_single_east_west_schism_ro_2.jpg -> variante item_21797_v.jpg
-item_21800__a_single_medieval_abbeys_and_2.jpg -> variante item_21800_v.jpg
-item_21801__a_single_medieval_abbeys_and_2.jpg -> variante item_21801_v.jpg
-item_21802__a_single_medieval_abbeys_and_2.jpg -> variante item_21802_v.jpg
-item_21803__a_single_medieval_abbeys_and_2.jpg -> variante item_21803_v.jpg
-item_21804__a_single_medieval_abbeys_and_2.jpg -> variante item_21804_v.jpg
-item_21805__a_single_medieval_abbeys_and_2.jpg -> variante item_21805_v.jpg
-item_21806__a_single_medieval_abbeys_and_2.jpg -> variante item_21806_v.jpg
-item_21807__a_single_medieval_abbeys_and_2.jpg -> variante item_21807_v.jpg
-item_21810__a_single_medieval_abbeys_and_2.jpg -> variante item_21810_v.jpg
-item_21811__a_single_medieval_abbeys_and_2.jpg -> variante item_21811_v.jpg
-item_21812__a_single_medieval_abbeys_and_2.jpg -> variante item_21812_v.jpg
-item_21813__a_single_medieval_abbeys_and_2.jpg -> variante item_21813_v.jpg
-item_21814__a_single_medieval_abbeys_and_2.jpg -> variante item_21814_v.jpg
-item_21815__a_single_medieval_abbeys_and_2.jpg -> variante item_21815_v.jpg
-item_21816__a_single_medieval_abbeys_and_2.jpg -> variante item_21816_v.jpg
-item_21817__a_single_medieval_abbeys_and_2.jpg -> variante item_21817_v.jpg
-item_21820__a_single_medieval_abbeys_and_2.jpg -> variante item_21820_v.jpg
-item_21821__a_single_medieval_abbeys_and_2.jpg -> variante item_21821_v.jpg
-item_21822__a_single_medieval_abbeys_and_2.jpg -> variante item_21822_v.jpg
-item_21823__a_single_medieval_abbeys_and_2.jpg -> variante item_21823_v.jpg
-item_21824__a_single_medieval_abbeys_and_2.jpg -> variante item_21824_v.jpg
-item_21825__a_single_medieval_abbeys_and_2.jpg -> variante item_21825_v.jpg
-item_21826__a_single_medieval_abbeys_and_2.jpg -> variante item_21826_v.jpg
-item_21827__a_single_medieval_abbeys_and_2.jpg -> variante item_21827_v.jpg
-item_21830__a_single_medieval_abbeys_and_2.jpg -> variante item_21830_v.jpg
-item_21831__a_single_medieval_abbeys_and_2.jpg -> variante item_21831_v.jpg
+c46_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c46
+c46_recluta_carta__saladino__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c46
+c46_recluta_chibi__saladino__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c46
+c46_recluta_v1_carta__saladino__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c46
+c46_recluta_v1_chibi__saladino__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c46
+item_21832__a_single_medieval_abbeys_and_1.jpg -> item_21832.jpg
+item_21833__a_single_medieval_abbeys_and_1.jpg -> item_21833.jpg
+item_21834__a_single_medieval_abbeys_and_1.jpg -> item_21834.jpg
+item_21835__a_single_medieval_abbeys_and_1.jpg -> item_21835.jpg
+item_21836__a_single_medieval_abbeys_and_1.jpg -> item_21836.jpg
+item_21837__a_single_medieval_abbeys_and_1.jpg -> item_21837.jpg
+item_21840__a_single_the_crusades_warrio_1.jpg -> item_21840.jpg
+item_21841__a_single_the_crusades_warrio_1.jpg -> item_21841.jpg
+item_21842__a_single_the_crusades_warrio_1.jpg -> item_21842.jpg
+item_21843__a_single_the_crusades_warrio_1.jpg -> item_21843.jpg
+item_21844__a_single_the_crusades_warrio_1.jpg -> item_21844.jpg
+item_21845__a_single_the_crusades_warrio_1.jpg -> item_21845.jpg
+item_21846__a_single_the_crusades_warrio_1.jpg -> item_21846.jpg
+item_21847__a_single_the_crusades_warrio_1.jpg -> item_21847.jpg
+item_21850__a_single_the_crusades_mage_s_1.jpg -> item_21850.jpg
+item_21851__a_single_the_crusades_mage_s_1.jpg -> item_21851.jpg
+item_21852__a_single_the_crusades_mage_s_1.jpg -> item_21852.jpg
+item_21853__a_single_the_crusades_mage_s_1.jpg -> item_21853.jpg
+item_21854__a_single_the_crusades_mage_s_1.jpg -> item_21854.jpg
+item_21855__a_single_the_crusades_mage_s_1.jpg -> item_21855.jpg
+item_21856__a_single_the_crusades_mage_s_1.jpg -> item_21856.jpg
+item_21857__a_single_the_crusades_mage_s_1.jpg -> item_21857.jpg
+item_21860__a_single_the_crusades_archer_1.jpg -> item_21860.jpg
+item_21861__a_single_the_crusades_archer_1.jpg -> item_21861.jpg
+item_21862__a_single_the_crusades_archer_1.jpg -> item_21862.jpg
+item_21863__a_single_the_crusades_archer_1.jpg -> item_21863.jpg
+item_21864__a_single_the_crusades_archer_1.jpg -> item_21864.jpg
+item_21865__a_single_the_crusades_archer_1.jpg -> item_21865.jpg
+item_21866__a_single_the_crusades_archer_1.jpg -> item_21866.jpg
+item_21867__a_single_the_crusades_archer_1.jpg -> item_21867.jpg
+item_21870__a_single_the_crusades_rogue__1.jpg -> item_21870.jpg
+item_21871__a_single_the_crusades_rogue__1.jpg -> item_21871.jpg
+item_21872__a_single_the_crusades_rogue__1.jpg -> item_21872.jpg
+c46_bg__the_crusades__jerusalem__desert__1.jpg -> capitolo 46 (bg)
+c46_boss_carta__eleonora_d_aquitania__vi_1.jpg -> capitolo 46 (boss_carta)
+c46_boss_sprite__eleonora_d_aquitania__b_1.jpg -> capitolo 46 (boss_sprite)
+c46_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 46 (map)
+c46_mob0__crusader_knight__super_deforme_1.jpg -> capitolo 46 (mob0)
+c46_mob0_carta__crusader_knight__fantasy_1.jpg -> capitolo 46 (mob0_carta)
+c46_mob1__mamluk_cavalry__super_deformed_1.jpg -> capitolo 46 (mob1)
+c46_mob1_carta__mamluk_cavalry__fantasy__1.jpg -> capitolo 46 (mob1_carta)
+c46_mob2__templar_knight__super_deformed_1.jpg -> capitolo 46 (mob2)
+c46_mob2_carta__templar_knight__fantasy__1.jpg -> capitolo 46 (mob2_carta)
+c46_mob3__wall_assassin__super_deformed__1.jpg -> capitolo 46 (mob3)
+c46_mob3_carta__wall_assassin__fantasy_c_1.jpg -> capitolo 46 (mob3_carta)
+c46_recluta_carta__saladino__warrior_her_1.jpg -> capitolo 46 (recluta_carta)
+c46_recluta_chibi__saladino__warrior_her_1.jpg -> capitolo 46 (recluta_chibi)
+c46_recluta_suprema__saladino__warrior_h_1.jpg -> capitolo 46 (recluta_suprema)
+c46_recluta_v1_carta__saladino__warrior__1.jpg -> capitolo 46 (recluta_v1_carta)
+c46_recluta_v1_chibi__saladino__warrior__1.jpg -> capitolo 46 (recluta_v1_chibi)
+c46_bg__the_crusades__jerusalem__desert__2.jpg -> variante bg_c46_v.jpg
+c46_boss_carta__eleonora_d_aquitania__vi_2.jpg -> variante ill_c46_b_v.jpg
+c46_boss_sprite__eleonora_d_aquitania__b_2.jpg -> variante spr_c46_b_v.webp
+c46_mob0__crusader_knight__super_deforme_2.jpg -> variante spr_c46_0_v.webp
+c46_mob0_carta__crusader_knight__fantasy_2.jpg -> variante ill_c46_0_v.jpg
+c46_mob1__mamluk_cavalry__super_deformed_2.jpg -> variante spr_c46_1_v.webp
+c46_mob1_carta__mamluk_cavalry__fantasy__2.jpg -> variante ill_c46_1_v.jpg
+c46_mob2__templar_knight__super_deformed_2.jpg -> variante spr_c46_2_v.webp
+c46_mob2_carta__templar_knight__fantasy__2.jpg -> variante ill_c46_2_v.jpg
+c46_mob3__wall_assassin__super_deformed__2.jpg -> variante spr_c46_3_v.webp
+c46_mob3_carta__wall_assassin__fantasy_c_2.jpg -> variante ill_c46_3_v.jpg
+c46_recluta_suprema__saladino__warrior_h_2.jpg -> variante sup_saladino_v.jpg
+item_21832__a_single_medieval_abbeys_and_2.jpg -> variante item_21832_v.jpg
+item_21833__a_single_medieval_abbeys_and_2.jpg -> variante item_21833_v.jpg
+item_21834__a_single_medieval_abbeys_and_2.jpg -> variante item_21834_v.jpg
+item_21835__a_single_medieval_abbeys_and_2.jpg -> variante item_21835_v.jpg
+item_21836__a_single_medieval_abbeys_and_2.jpg -> variante item_21836_v.jpg
+item_21837__a_single_medieval_abbeys_and_2.jpg -> variante item_21837_v.jpg
+item_21840__a_single_the_crusades_warrio_2.jpg -> variante item_21840_v.jpg
+item_21841__a_single_the_crusades_warrio_2.jpg -> variante item_21841_v.jpg
+item_21842__a_single_the_crusades_warrio_2.jpg -> variante item_21842_v.jpg
+item_21843__a_single_the_crusades_warrio_2.jpg -> variante item_21843_v.jpg
+item_21844__a_single_the_crusades_warrio_2.jpg -> variante item_21844_v.jpg
+item_21845__a_single_the_crusades_warrio_2.jpg -> variante item_21845_v.jpg
+item_21846__a_single_the_crusades_warrio_2.jpg -> variante item_21846_v.jpg
+item_21847__a_single_the_crusades_warrio_2.jpg -> variante item_21847_v.jpg
+item_21850__a_single_the_crusades_mage_s_2.jpg -> variante item_21850_v.jpg
+item_21851__a_single_the_crusades_mage_s_2.jpg -> variante item_21851_v.jpg
+item_21852__a_single_the_crusades_mage_s_2.jpg -> variante item_21852_v.jpg
+item_21853__a_single_the_crusades_mage_s_2.jpg -> variante item_21853_v.jpg
+item_21854__a_single_the_crusades_mage_s_2.jpg -> variante item_21854_v.jpg
+item_21855__a_single_the_crusades_mage_s_2.jpg -> variante item_21855_v.jpg
+item_21856__a_single_the_crusades_mage_s_2.jpg -> variante item_21856_v.jpg
+item_21857__a_single_the_crusades_mage_s_2.jpg -> variante item_21857_v.jpg
+item_21860__a_single_the_crusades_archer_2.jpg -> variante item_21860_v.jpg
+item_21861__a_single_the_crusades_archer_2.jpg -> variante item_21861_v.jpg
+item_21862__a_single_the_crusades_archer_2.jpg -> variante item_21862_v.jpg
+item_21863__a_single_the_crusades_archer_2.jpg -> variante item_21863_v.jpg
+item_21864__a_single_the_crusades_archer_2.jpg -> variante item_21864_v.jpg
+item_21865__a_single_the_crusades_archer_2.jpg -> variante item_21865_v.jpg
+item_21866__a_single_the_crusades_archer_2.jpg -> variante item_21866_v.jpg
+item_21867__a_single_the_crusades_archer_2.jpg -> variante item_21867_v.jpg
+item_21870__a_single_the_crusades_rogue__2.jpg -> variante item_21870_v.jpg
+item_21871__a_single_the_crusades_rogue__2.jpg -> variante item_21871_v.jpg
+item_21872__a_single_the_crusades_rogue__2.jpg -> variante item_21872_v.jpg
