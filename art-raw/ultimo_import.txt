@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c57_recluta_carta__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
-c57_recluta_chibi__giovanni_giustiniani__2.jpg -> alternativa non usata, archiviata in art-raw/c57
-c57_recluta_v1_carta__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
-c57_recluta_v1_chibi__giovanni_giustinia_2.jpg -> alternativa non usata, archiviata in art-raw/c57
-c58_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 c58_recluta_carta__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 c58_recluta_chibi__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 c58_recluta_v1_carta__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 c58_recluta_v1_chibi__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
 c59_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c59
-item_22280__a_single_ottoman_siege_warri_1.jpg -> item_22280.jpg
-item_22281__a_single_ottoman_siege_warri_1.jpg -> item_22281.jpg
-item_22282__a_single_ottoman_siege_warri_1.jpg -> item_22282.jpg
-item_22283__a_single_ottoman_siege_warri_1.jpg -> item_22283.jpg
-item_22284__a_single_ottoman_siege_warri_1.jpg -> item_22284.jpg
-item_22285__a_single_ottoman_siege_warri_1.jpg -> item_22285.jpg
-item_22286__a_single_ottoman_siege_warri_1.jpg -> item_22286.jpg
-item_22287__a_single_ottoman_siege_warri_1.jpg -> item_22287.jpg
-item_22290__a_single_ottoman_siege_mage__1.jpg -> item_22290.jpg
-item_22291__a_single_ottoman_siege_mage__1.jpg -> item_22291.jpg
-item_22292__a_single_ottoman_siege_mage__1.jpg -> item_22292.jpg
-item_22293__a_single_ottoman_siege_mage__1.jpg -> item_22293.jpg
-item_22294__a_single_ottoman_siege_mage__1.jpg -> item_22294.jpg
-item_22295__a_single_ottoman_siege_mage__1.jpg -> item_22295.jpg
-item_22296__a_single_ottoman_siege_mage__1.jpg -> item_22296.jpg
-item_22297__a_single_ottoman_siege_mage__1.jpg -> item_22297.jpg
-item_22300__a_single_ottoman_siege_arche_1.jpg -> item_22300.jpg
-item_22301__a_single_ottoman_siege_arche_1.jpg -> item_22301.jpg
-item_22302__a_single_ottoman_siege_arche_1.jpg -> item_22302.jpg
-item_22303__a_single_ottoman_siege_arche_1.jpg -> item_22303.jpg
-item_22304__a_single_ottoman_siege_arche_1.jpg -> item_22304.jpg
-item_22305__a_single_ottoman_siege_arche_1.jpg -> item_22305.jpg
-item_22306__a_single_ottoman_siege_arche_1.jpg -> item_22306.jpg
-item_22307__a_single_ottoman_siege_arche_1.jpg -> item_22307.jpg
-item_22310__a_single_ottoman_siege_rogue_1.jpg -> item_22310.jpg
-item_22311__a_single_ottoman_siege_rogue_1.jpg -> item_22311.jpg
-item_22312__a_single_ottoman_siege_rogue_1.jpg -> item_22312.jpg
-item_22313__a_single_ottoman_siege_rogue_1.jpg -> item_22313.jpg
-item_22314__a_single_ottoman_siege_rogue_1.jpg -> item_22314.jpg
-item_22315__a_single_ottoman_siege_rogue_1.jpg -> item_22315.jpg
-item_22316__a_single_ottoman_siege_rogue_1.jpg -> item_22316.jpg
-item_22317__a_single_ottoman_siege_rogue_1.jpg -> item_22317.jpg
+c59_recluta_carta__ramiro_lestofante__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c59
+c59_recluta_chibi__ramiro_lestofante__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c59
+c59_recluta_v1_carta__ramiro_lestofante__2.jpg -> alternativa non usata, archiviata in art-raw/c59
+c59_recluta_v1_chibi__ramiro_lestofante__2.jpg -> alternativa non usata, archiviata in art-raw/c59
+c60_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c60
 item_22320__a_single_age_of_discovery_wa_1.jpg -> item_22320.jpg
 item_22321__a_single_age_of_discovery_wa_1.jpg -> item_22321.jpg
 item_22322__a_single_age_of_discovery_wa_1.jpg -> item_22322.jpg
@@ -74,26 +42,40 @@ item_22354__a_single_age_of_discovery_ro_1.jpg -> item_22354.jpg
 item_22355__a_single_age_of_discovery_ro_1.jpg -> item_22355.jpg
 item_22356__a_single_age_of_discovery_ro_1.jpg -> item_22356.jpg
 item_22357__a_single_age_of_discovery_ro_1.jpg -> item_22357.jpg
-c57_boss_carta__anna_notaras__villain_of_1.jpg -> capitolo 57 (boss_carta)
-c57_boss_sprite__anna_notaras__boss__stu_1.jpg -> capitolo 57 (boss_sprite)
-c57_mob1_carta__genoese_marine__fantasy__1.jpg -> capitolo 57 (mob1_carta)
-c57_mob2__living_galley_prow__super_defo_1.jpg -> capitolo 57 (mob2)
-c57_mob2_carta__living_galley_prow__fant_1.jpg -> capitolo 57 (mob2_carta)
-c57_mob3__whirling_dervish__super_deform_1.jpg -> capitolo 57 (mob3)
-c57_mob3_carta__whirling_dervish__fantas_1.jpg -> capitolo 57 (mob3_carta)
-c57_recluta_carta__giovanni_giustiniani__1.jpg -> capitolo 57 (recluta_carta)
-c57_recluta_chibi__giovanni_giustiniani__1.jpg -> capitolo 57 (recluta_chibi)
-c57_recluta_suprema__giovanni_giustinian_1.jpg -> capitolo 57 (recluta_suprema)
-c57_recluta_v1_carta__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_carta)
-c57_recluta_v1_chibi__giovanni_giustinia_1.jpg -> capitolo 57 (recluta_v1_chibi)
-c58_bg__age_of_discovery__caravels__atla_1.jpg -> capitolo 58 (bg)
+item_22360__a_single_el_dorado_myth_warr_1.jpg -> item_22360.jpg
+item_22361__a_single_el_dorado_myth_warr_1.jpg -> item_22361.jpg
+item_22362__a_single_el_dorado_myth_warr_1.jpg -> item_22362.jpg
+item_22363__a_single_el_dorado_myth_warr_1.jpg -> item_22363.jpg
+item_22364__a_single_el_dorado_myth_warr_1.jpg -> item_22364.jpg
+item_22365__a_single_el_dorado_myth_warr_1.jpg -> item_22365.jpg
+item_22366__a_single_el_dorado_myth_warr_1.jpg -> item_22366.jpg
+item_22367__a_single_el_dorado_myth_warr_1.jpg -> item_22367.jpg
+item_22370__a_single_el_dorado_myth_mage_1.jpg -> item_22370.jpg
+item_22371__a_single_el_dorado_myth_mage_1.jpg -> item_22371.jpg
+item_22372__a_single_el_dorado_myth_mage_1.jpg -> item_22372.jpg
+item_22373__a_single_el_dorado_myth_mage_1.jpg -> item_22373.jpg
+item_22374__a_single_el_dorado_myth_mage_1.jpg -> item_22374.jpg
+item_22375__a_single_el_dorado_myth_mage_1.jpg -> item_22375.jpg
+item_22376__a_single_el_dorado_myth_mage_1.jpg -> item_22376.jpg
+item_22377__a_single_el_dorado_myth_mage_1.jpg -> item_22377.jpg
+item_22380__a_single_el_dorado_myth_arch_1.jpg -> item_22380.jpg
+item_22381__a_single_el_dorado_myth_arch_1.jpg -> item_22381.jpg
+item_22382__a_single_el_dorado_myth_arch_1.jpg -> item_22382.jpg
+item_22383__a_single_el_dorado_myth_arch_1.jpg -> item_22383.jpg
+item_22384__a_single_el_dorado_myth_arch_1.jpg -> item_22384.jpg
+item_22385__a_single_el_dorado_myth_arch_1.jpg -> item_22385.jpg
+item_22386__a_single_el_dorado_myth_arch_1.jpg -> item_22386.jpg
+item_22387__a_single_el_dorado_myth_arch_1.jpg -> item_22387.jpg
+item_22390__a_single_el_dorado_myth_rogu_1.jpg -> item_22390.jpg
+item_22391__a_single_el_dorado_myth_rogu_1.jpg -> item_22391.jpg
+item_22392__a_single_el_dorado_myth_rogu_1.jpg -> item_22392.jpg
+item_22393__a_single_el_dorado_myth_rogu_1.jpg -> item_22393.jpg
+item_22394__a_single_el_dorado_myth_rogu_1.jpg -> item_22394.jpg
+item_22395__a_single_el_dorado_myth_rogu_1.jpg -> item_22395.jpg
+item_22396__a_single_el_dorado_myth_rogu_1.jpg -> item_22396.jpg
+item_22397__a_single_el_dorado_myth_rogu_1.jpg -> item_22397.jpg
 c58_boss_carta__isabella_di_castiglia__v_1.jpg -> capitolo 58 (boss_carta)
 c58_boss_sprite__isabella_di_castiglia___1.jpg -> capitolo 58 (boss_sprite)
-c58_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 58 (map)
-c58_mob0__mutinous_sailor__super_deforme_1.jpg -> capitolo 58 (mob0)
-c58_mob0_carta__mutinous_sailor__fantasy_1.jpg -> capitolo 58 (mob0_carta)
-c58_mob1__sea_serpent__super_deformed_ch_1.jpg -> capitolo 58 (mob1)
-c58_mob1_carta__sea_serpent__fantasy_cre_1.jpg -> capitolo 58 (mob1_carta)
 c58_mob2__conquistador__super_deformed_c_1.jpg -> capitolo 58 (mob2)
 c58_mob2_carta__conquistador__fantasy_cr_1.jpg -> capitolo 58 (mob2_carta)
 c58_mob3__giant_parrot__super_deformed_c_1.jpg -> capitolo 58 (mob3)
@@ -104,70 +86,56 @@ c58_recluta_suprema__cristoforo_colombo__1.jpg -> capitolo 58 (recluta_suprema)
 c58_recluta_v1_carta__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_carta)
 c58_recluta_v1_chibi__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_chibi)
 c59_bg__el_dorado_myth__golden_city__jun_1.jpg -> capitolo 59 (bg)
+c59_boss_carta__itzel__villain_of_this_w_1.jpg -> capitolo 59 (boss_carta)
+c59_boss_sprite__itzel__boss__stunning_a_1.jpg -> capitolo 59 (boss_sprite)
 c59_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 59 (map)
 c59_mob0__golden_statue_guardian__super__1.jpg -> capitolo 59 (mob0)
 c59_mob0_carta__golden_statue_guardian___1.jpg -> capitolo 59 (mob0_carta)
 c59_mob1__jaguar__super_deformed_chibi_g_1.jpg -> capitolo 59 (mob1)
 c59_mob1_carta__jaguar__fantasy_creature_1.jpg -> capitolo 59 (mob1_carta)
 c59_mob2__gold_mad_prospector__super_def_1.jpg -> capitolo 59 (mob2)
-c57_boss_carta__anna_notaras__villain_of_2.jpg -> variante ill_c57_b_v.jpg
-c57_boss_sprite__anna_notaras__boss__stu_2.jpg -> variante spr_c57_b_v.webp
-c57_mob1_carta__genoese_marine__fantasy__2.jpg -> variante ill_c57_1_v.jpg
-c57_mob2__living_galley_prow__super_defo_2.jpg -> variante spr_c57_2_v.webp
-c57_mob2_carta__living_galley_prow__fant_2.jpg -> variante ill_c57_2_v.jpg
-c57_mob3__whirling_dervish__super_deform_2.jpg -> variante spr_c57_3_v.webp
-c57_mob3_carta__whirling_dervish__fantas_2.jpg -> variante ill_c57_3_v.jpg
-c57_recluta_suprema__giovanni_giustinian_2.jpg -> variante sup_giustiniani_v.jpg
-c58_bg__age_of_discovery__caravels__atla_2.jpg -> variante bg_c58_v.jpg
+c59_mob2_carta__gold_mad_prospector__fan_1.jpg -> capitolo 59 (mob2_carta)
+c59_mob3__feathered_serpent__super_defor_1.jpg -> capitolo 59 (mob3)
+c59_mob3_carta__feathered_serpent__fanta_1.jpg -> capitolo 59 (mob3_carta)
+c59_recluta_carta__ramiro_lestofante__ro_1.jpg -> capitolo 59 (recluta_carta)
+c59_recluta_chibi__ramiro_lestofante__ro_1.jpg -> capitolo 59 (recluta_chibi)
+c59_recluta_suprema__ramiro_lestofante___1.jpg -> capitolo 59 (recluta_suprema)
+c59_recluta_v1_carta__ramiro_lestofante__1.jpg -> capitolo 59 (recluta_v1_carta)
+c59_recluta_v1_chibi__ramiro_lestofante__1.jpg -> capitolo 59 (recluta_v1_chibi)
+c60_bg__conquest_of_the_americas__tenoch_1.jpg -> capitolo 60 (bg)
+c60_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 60 (map)
+c60_mob0__aztec_jaguar_warrior__super_de_1.jpg -> capitolo 60 (mob0)
+c60_mob0_carta__aztec_jaguar_warrior__fa_1.jpg -> capitolo 60 (mob0_carta)
+c60_mob1__aztec_eagle_warrior__super_def_1.jpg -> capitolo 60 (mob1)
+c60_mob1_carta__aztec_eagle_warrior__fan_1.jpg -> capitolo 60 (mob1_carta)
+c60_mob2__spanish_conquistador__super_de_1.jpg -> capitolo 60 (mob2)
+c60_mob2_carta__spanish_conquistador__fa_1.jpg -> capitolo 60 (mob2_carta)
 c58_boss_carta__isabella_di_castiglia__v_2.jpg -> variante ill_c58_b_v.jpg
 c58_boss_sprite__isabella_di_castiglia___2.jpg -> variante spr_c58_b_v.webp
-c58_mob0__mutinous_sailor__super_deforme_2.jpg -> variante spr_c58_0_v.webp
-c58_mob0_carta__mutinous_sailor__fantasy_2.jpg -> variante ill_c58_0_v.jpg
-c58_mob1__sea_serpent__super_deformed_ch_2.jpg -> variante spr_c58_1_v.webp
-c58_mob1_carta__sea_serpent__fantasy_cre_2.jpg -> variante ill_c58_1_v.jpg
 c58_mob2__conquistador__super_deformed_c_2.jpg -> variante spr_c58_2_v.webp
 c58_mob2_carta__conquistador__fantasy_cr_2.jpg -> variante ill_c58_2_v.jpg
 c58_mob3__giant_parrot__super_deformed_c_2.jpg -> variante spr_c58_3_v.webp
 c58_mob3_carta__giant_parrot__fantasy_cr_2.jpg -> variante ill_c58_3_v.jpg
 c58_recluta_suprema__cristoforo_colombo__2.jpg -> variante sup_colombo_v.jpg
 c59_bg__el_dorado_myth__golden_city__jun_2.jpg -> variante bg_c59_v.jpg
+c59_boss_carta__itzel__villain_of_this_w_2.jpg -> variante ill_c59_b_v.jpg
+c59_boss_sprite__itzel__boss__stunning_a_2.jpg -> variante spr_c59_b_v.webp
 c59_mob0__golden_statue_guardian__super__2.jpg -> variante spr_c59_0_v.webp
 c59_mob0_carta__golden_statue_guardian___2.jpg -> variante ill_c59_0_v.jpg
 c59_mob1__jaguar__super_deformed_chibi_g_2.jpg -> variante spr_c59_1_v.webp
 c59_mob1_carta__jaguar__fantasy_creature_2.jpg -> variante ill_c59_1_v.jpg
 c59_mob2__gold_mad_prospector__super_def_2.jpg -> variante spr_c59_2_v.webp
-item_22280__a_single_ottoman_siege_warri_2.jpg -> variante item_22280_v.jpg
-item_22281__a_single_ottoman_siege_warri_2.jpg -> variante item_22281_v.jpg
-item_22282__a_single_ottoman_siege_warri_2.jpg -> variante item_22282_v.jpg
-item_22283__a_single_ottoman_siege_warri_2.jpg -> variante item_22283_v.jpg
-item_22284__a_single_ottoman_siege_warri_2.jpg -> variante item_22284_v.jpg
-item_22285__a_single_ottoman_siege_warri_2.jpg -> variante item_22285_v.jpg
-item_22286__a_single_ottoman_siege_warri_2.jpg -> variante item_22286_v.jpg
-item_22287__a_single_ottoman_siege_warri_2.jpg -> variante item_22287_v.jpg
-item_22290__a_single_ottoman_siege_mage__2.jpg -> variante item_22290_v.jpg
-item_22291__a_single_ottoman_siege_mage__2.jpg -> variante item_22291_v.jpg
-item_22292__a_single_ottoman_siege_mage__2.jpg -> variante item_22292_v.jpg
-item_22293__a_single_ottoman_siege_mage__2.jpg -> variante item_22293_v.jpg
-item_22294__a_single_ottoman_siege_mage__2.jpg -> variante item_22294_v.jpg
-item_22295__a_single_ottoman_siege_mage__2.jpg -> variante item_22295_v.jpg
-item_22296__a_single_ottoman_siege_mage__2.jpg -> variante item_22296_v.jpg
-item_22297__a_single_ottoman_siege_mage__2.jpg -> variante item_22297_v.jpg
-item_22300__a_single_ottoman_siege_arche_2.jpg -> variante item_22300_v.jpg
-item_22301__a_single_ottoman_siege_arche_2.jpg -> variante item_22301_v.jpg
-item_22302__a_single_ottoman_siege_arche_2.jpg -> variante item_22302_v.jpg
-item_22303__a_single_ottoman_siege_arche_2.jpg -> variante item_22303_v.jpg
-item_22304__a_single_ottoman_siege_arche_2.jpg -> variante item_22304_v.jpg
-item_22305__a_single_ottoman_siege_arche_2.jpg -> variante item_22305_v.jpg
-item_22306__a_single_ottoman_siege_arche_2.jpg -> variante item_22306_v.jpg
-item_22307__a_single_ottoman_siege_arche_2.jpg -> variante item_22307_v.jpg
-item_22310__a_single_ottoman_siege_rogue_2.jpg -> variante item_22310_v.jpg
-item_22311__a_single_ottoman_siege_rogue_2.jpg -> variante item_22311_v.jpg
-item_22312__a_single_ottoman_siege_rogue_2.jpg -> variante item_22312_v.jpg
-item_22313__a_single_ottoman_siege_rogue_2.jpg -> variante item_22313_v.jpg
-item_22314__a_single_ottoman_siege_rogue_2.jpg -> variante item_22314_v.jpg
-item_22315__a_single_ottoman_siege_rogue_2.jpg -> variante item_22315_v.jpg
-item_22316__a_single_ottoman_siege_rogue_2.jpg -> variante item_22316_v.jpg
-item_22317__a_single_ottoman_siege_rogue_2.jpg -> variante item_22317_v.jpg
+c59_mob2_carta__gold_mad_prospector__fan_2.jpg -> variante ill_c59_2_v.jpg
+c59_mob3__feathered_serpent__super_defor_2.jpg -> variante spr_c59_3_v.webp
+c59_mob3_carta__feathered_serpent__fanta_2.jpg -> variante ill_c59_3_v.jpg
+c59_recluta_suprema__ramiro_lestofante___2.jpg -> variante sup_ramiro_v.jpg
+c60_bg__conquest_of_the_americas__tenoch_2.jpg -> variante bg_c60_v.jpg
+c60_mob0__aztec_jaguar_warrior__super_de_2.jpg -> variante spr_c60_0_v.webp
+c60_mob0_carta__aztec_jaguar_warrior__fa_2.jpg -> variante ill_c60_0_v.jpg
+c60_mob1__aztec_eagle_warrior__super_def_2.jpg -> variante spr_c60_1_v.webp
+c60_mob1_carta__aztec_eagle_warrior__fan_2.jpg -> variante ill_c60_1_v.jpg
+c60_mob2__spanish_conquistador__super_de_2.jpg -> variante spr_c60_2_v.webp
+c60_mob2_carta__spanish_conquistador__fa_2.jpg -> variante ill_c60_2_v.jpg
 item_22320__a_single_age_of_discovery_wa_2.jpg -> variante item_22320_v.jpg
 item_22321__a_single_age_of_discovery_wa_2.jpg -> variante item_22321_v.jpg
 item_22322__a_single_age_of_discovery_wa_2.jpg -> variante item_22322_v.jpg
@@ -200,3 +168,35 @@ item_22354__a_single_age_of_discovery_ro_2.jpg -> variante item_22354_v.jpg
 item_22355__a_single_age_of_discovery_ro_2.jpg -> variante item_22355_v.jpg
 item_22356__a_single_age_of_discovery_ro_2.jpg -> variante item_22356_v.jpg
 item_22357__a_single_age_of_discovery_ro_2.jpg -> variante item_22357_v.jpg
+item_22360__a_single_el_dorado_myth_warr_2.jpg -> variante item_22360_v.jpg
+item_22361__a_single_el_dorado_myth_warr_2.jpg -> variante item_22361_v.jpg
+item_22362__a_single_el_dorado_myth_warr_2.jpg -> variante item_22362_v.jpg
+item_22363__a_single_el_dorado_myth_warr_2.jpg -> variante item_22363_v.jpg
+item_22364__a_single_el_dorado_myth_warr_2.jpg -> variante item_22364_v.jpg
+item_22365__a_single_el_dorado_myth_warr_2.jpg -> variante item_22365_v.jpg
+item_22366__a_single_el_dorado_myth_warr_2.jpg -> variante item_22366_v.jpg
+item_22367__a_single_el_dorado_myth_warr_2.jpg -> variante item_22367_v.jpg
+item_22370__a_single_el_dorado_myth_mage_2.jpg -> variante item_22370_v.jpg
+item_22371__a_single_el_dorado_myth_mage_2.jpg -> variante item_22371_v.jpg
+item_22372__a_single_el_dorado_myth_mage_2.jpg -> variante item_22372_v.jpg
+item_22373__a_single_el_dorado_myth_mage_2.jpg -> variante item_22373_v.jpg
+item_22374__a_single_el_dorado_myth_mage_2.jpg -> variante item_22374_v.jpg
+item_22375__a_single_el_dorado_myth_mage_2.jpg -> variante item_22375_v.jpg
+item_22376__a_single_el_dorado_myth_mage_2.jpg -> variante item_22376_v.jpg
+item_22377__a_single_el_dorado_myth_mage_2.jpg -> variante item_22377_v.jpg
+item_22380__a_single_el_dorado_myth_arch_2.jpg -> variante item_22380_v.jpg
+item_22381__a_single_el_dorado_myth_arch_2.jpg -> variante item_22381_v.jpg
+item_22382__a_single_el_dorado_myth_arch_2.jpg -> variante item_22382_v.jpg
+item_22383__a_single_el_dorado_myth_arch_2.jpg -> variante item_22383_v.jpg
+item_22384__a_single_el_dorado_myth_arch_2.jpg -> variante item_22384_v.jpg
+item_22385__a_single_el_dorado_myth_arch_2.jpg -> variante item_22385_v.jpg
+item_22386__a_single_el_dorado_myth_arch_2.jpg -> variante item_22386_v.jpg
+item_22387__a_single_el_dorado_myth_arch_2.jpg -> variante item_22387_v.jpg
+item_22390__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22390_v.jpg
+item_22391__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22391_v.jpg
+item_22392__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22392_v.jpg
+item_22393__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22393_v.jpg
+item_22394__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22394_v.jpg
+item_22395__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22395_v.jpg
+item_22396__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22396_v.jpg
+item_22397__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22397_v.jpg
