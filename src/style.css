@@ -1206,14 +1206,14 @@ body:not(.nottl) header .engy .enclk{display:none}
 .side button em:empty{display:none}
 .ntb{position:relative;width:min(100%,calc(100dvh - 230px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));aspect-ratio:1;margin:0 auto;flex:none;border-radius:14px;border:3px solid #8a6a3a;background:radial-gradient(circle at 50% 45%,#5a4a3a,#2e241c 75%);box-shadow:inset 0 0 30px #000a,0 4px 12px #0008;overflow:hidden}
 .ntb.art{background:url(img/nt_board.jpg) center/cover}
-.ntc{position:absolute;width:8.8%;height:8.8%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
+.ntc{position:absolute;width:6.9%;height:6.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
 .ntc.st{background:radial-gradient(circle at 40% 35%,#fff,var(--pc));box-shadow:0 0 0 2px var(--pc),inset 0 -2px 3px #0006}
 .ntc.ln{background:radial-gradient(circle at 40% 35%,#fff8,var(--pc));opacity:.9}
 .ntc.yd{background:#0005;box-shadow:inset 0 0 0 2px var(--pc)}
-.ntc b{font-size:clamp(11px,3.6vw,16px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
+.ntc b{font-size:clamp(10px,3.2vw,15px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
 .ntc b.sp{opacity:.9}
 .ntmid{position:absolute;left:50%;top:50%;width:8.6%;height:8.6%;transform:translate(-50%,-50%) rotate(45deg);background:conic-gradient(#f2c230 0 25%,#3a7bff 0 50%,#3fbf5c 0 75%,#d8203a 0);border-radius:3px;box-shadow:0 0 8px #000a}
-.ntp{position:absolute;width:11.5%;height:11.5%;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2;cursor:default}
+.ntp{position:absolute;width:10%;height:10%;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2;cursor:default}
 .ntp span{display:block;width:100%;height:100%;border-radius:50%;background:center 18%/150% no-repeat,radial-gradient(circle at 40% 35%,#fff,var(--pc));border:2.5px solid var(--pc);box-shadow:0 3px 4px #000a}
 .ntp span.nb{display:flex;align-items:center;justify-content:center;color:#fff;font:900 clamp(12px,4vw,18px)/1 serif;text-shadow:0 1px 2px #000}
 .ntp:not(.me) span:not(.nb){background-color:#2a1a1a}
@@ -1253,3 +1253,8 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntskip{min-height:44px}
 .ntrw{max-width:440px;background:linear-gradient(#2c1a3c,#150c20);border:2px solid #c99a5a;border-radius:16px;padding:14px;box-shadow:0 10px 40px #000c}
 .ntp:not(.me) span{background-size:165%;background-position:center 22%}
+.ntw{position:relative}
+.ntsay{position:absolute;left:8px;right:8px;top:44px;z-index:6;display:flex;gap:10px;align-items:center;padding:8px 12px 8px 8px;border-radius:14px;background:linear-gradient(90deg,#3a0a14f2,#1a0a20f2);border:2px solid #d8203a;box-shadow:0 6px 20px #000c;opacity:0;transform:translateY(-10px) scale(.96);transition:opacity .25s,transform .25s;pointer-events:none}
+.ntsay.on{opacity:1;transform:none}
+.ntsay i{flex:none;width:52px;height:52px;border-radius:50%;background:center 15%/cover;border:2px solid #ffd21a}
+.ntsay p{margin:0;font:700 14px/1.3 Nunito;color:#fff2d8}.ntsay b{display:block;color:#ff7a8a;font-size:12px}
