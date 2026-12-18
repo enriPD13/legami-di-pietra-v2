@@ -1,103 +1,102 @@
 Ultimo import automatico
 
-c40_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c40
-c40_recluta_carta__al_khwarizmi__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c40
-c40_recluta_chibi__al_khwarizmi__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c40
-c40_recluta_v1_carta__al_khwarizmi__mage_2.jpg -> alternativa non usata, archiviata in art-raw/c40
-c40_recluta_v1_chibi__al_khwarizmi__mage_2.jpg -> alternativa non usata, archiviata in art-raw/c40
-item_21584__a_single_norse_mythology_arc_1.jpg -> item_21584.jpg
-item_21585__a_single_norse_mythology_arc_1.jpg -> item_21585.jpg
-item_21586__a_single_norse_mythology_arc_1.jpg -> item_21586.jpg
-item_21587__a_single_norse_mythology_arc_1.jpg -> item_21587.jpg
-item_21590__a_single_norse_mythology_rog_1.jpg -> item_21590.jpg
-item_21591__a_single_norse_mythology_rog_1.jpg -> item_21591.jpg
-item_21592__a_single_norse_mythology_rog_1.jpg -> item_21592.jpg
-item_21593__a_single_norse_mythology_rog_1.jpg -> item_21593.jpg
-item_21594__a_single_norse_mythology_rog_1.jpg -> item_21594.jpg
-item_21595__a_single_norse_mythology_rog_1.jpg -> item_21595.jpg
-item_21596__a_single_norse_mythology_rog_1.jpg -> item_21596.jpg
-item_21597__a_single_norse_mythology_rog_1.jpg -> item_21597.jpg
-item_21600__a_single_islamic_golden_age__1.jpg -> item_21600.jpg
-item_21601__a_single_islamic_golden_age__1.jpg -> item_21601.jpg
-item_21602__a_single_islamic_golden_age__1.jpg -> item_21602.jpg
-item_21603__a_single_islamic_golden_age__1.jpg -> item_21603.jpg
-item_21604__a_single_islamic_golden_age__1.jpg -> item_21604.jpg
-item_21605__a_single_islamic_golden_age__1.jpg -> item_21605.jpg
-item_21606__a_single_islamic_golden_age__1.jpg -> item_21606.jpg
-item_21607__a_single_islamic_golden_age__1.jpg -> item_21607.jpg
-item_21610__a_single_islamic_golden_age__1.jpg -> item_21610.jpg
-item_21611__a_single_islamic_golden_age__1.jpg -> item_21611.jpg
-item_21612__a_single_islamic_golden_age__1.jpg -> item_21612.jpg
-item_21613__a_single_islamic_golden_age__1.jpg -> item_21613.jpg
-item_21614__a_single_islamic_golden_age__1.jpg -> item_21614.jpg
-item_21615__a_single_islamic_golden_age__1.jpg -> item_21615.jpg
-item_21616__a_single_islamic_golden_age__1.jpg -> item_21616.jpg
-item_21617__a_single_islamic_golden_age__1.jpg -> item_21617.jpg
-item_21620__a_single_islamic_golden_age__1.jpg -> item_21620.jpg
-item_21621__a_single_islamic_golden_age__1.jpg -> item_21621.jpg
-item_21622__a_single_islamic_golden_age__1.jpg -> item_21622.jpg
-item_21623__a_single_islamic_golden_age__1.jpg -> item_21623.jpg
-item_21624__a_single_islamic_golden_age__1.jpg -> item_21624.jpg
-c40_bg__islamic_golden_age_baghdad__hous_1.jpg -> capitolo 40 (bg)
-c40_boss_carta__fatima_al_fihri__villain_1.jpg -> capitolo 40 (boss_carta)
-c40_boss_sprite__fatima_al_fihri__boss___1.jpg -> capitolo 40 (boss_sprite)
-c40_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 40 (map)
-c40_mob0__caliph_s_guard__super_deformed_1.jpg -> capitolo 40 (mob0)
-c40_mob0_carta__caliph_s_guard__fantasy__1.jpg -> capitolo 40 (mob0_carta)
-c40_mob1__al_jazari_water_automaton__sup_1.jpg -> capitolo 40 (mob1)
-c40_mob1_carta__al_jazari_water_automato_1.jpg -> capitolo 40 (mob1_carta)
-c40_mob2__bazaar_thief__super_deformed_c_1.jpg -> capitolo 40 (mob2)
-c40_mob2_carta__bazaar_thief__fantasy_cr_1.jpg -> capitolo 40 (mob2_carta)
-c40_mob3__living_astrolabe_golem__super__1.jpg -> capitolo 40 (mob3)
-c40_mob3_carta__living_astrolabe_golem___1.jpg -> capitolo 40 (mob3_carta)
-c40_recluta_carta__al_khwarizmi__mage_he_1.jpg -> capitolo 40 (recluta_carta)
-c40_recluta_chibi__al_khwarizmi__mage_he_1.jpg -> capitolo 40 (recluta_chibi)
-c40_recluta_suprema__al_khwarizmi__mage__1.jpg -> capitolo 40 (recluta_suprema)
-c40_recluta_v1_carta__al_khwarizmi__mage_1.jpg -> capitolo 40 (recluta_v1_carta)
-c40_recluta_v1_chibi__al_khwarizmi__mage_1.jpg -> capitolo 40 (recluta_v1_chibi)
-c40_bg__islamic_golden_age_baghdad__hous_2.jpg -> variante bg_c40_v.jpg
-c40_boss_carta__fatima_al_fihri__villain_2.jpg -> variante ill_c40_b_v.jpg
-c40_boss_sprite__fatima_al_fihri__boss___2.jpg -> variante spr_c40_b_v.webp
-c40_mob0__caliph_s_guard__super_deformed_2.jpg -> variante spr_c40_0_v.webp
-c40_mob0_carta__caliph_s_guard__fantasy__2.jpg -> variante ill_c40_0_v.jpg
-c40_mob1__al_jazari_water_automaton__sup_2.jpg -> variante spr_c40_1_v.webp
-c40_mob1_carta__al_jazari_water_automato_2.jpg -> variante ill_c40_1_v.jpg
-c40_mob2__bazaar_thief__super_deformed_c_2.jpg -> variante spr_c40_2_v.webp
-c40_mob2_carta__bazaar_thief__fantasy_cr_2.jpg -> variante ill_c40_2_v.jpg
-c40_mob3__living_astrolabe_golem__super__2.jpg -> variante spr_c40_3_v.webp
-c40_mob3_carta__living_astrolabe_golem___2.jpg -> variante ill_c40_3_v.jpg
-c40_recluta_suprema__al_khwarizmi__mage__2.jpg -> variante sup_khwarizmi_v.jpg
-item_21584__a_single_norse_mythology_arc_2.jpg -> variante item_21584_v.jpg
-item_21585__a_single_norse_mythology_arc_2.jpg -> variante item_21585_v.jpg
-item_21586__a_single_norse_mythology_arc_2.jpg -> variante item_21586_v.jpg
-item_21587__a_single_norse_mythology_arc_2.jpg -> variante item_21587_v.jpg
-item_21590__a_single_norse_mythology_rog_2.jpg -> variante item_21590_v.jpg
-item_21591__a_single_norse_mythology_rog_2.jpg -> variante item_21591_v.jpg
-item_21592__a_single_norse_mythology_rog_2.jpg -> variante item_21592_v.jpg
-item_21593__a_single_norse_mythology_rog_2.jpg -> variante item_21593_v.jpg
-item_21594__a_single_norse_mythology_rog_2.jpg -> variante item_21594_v.jpg
-item_21595__a_single_norse_mythology_rog_2.jpg -> variante item_21595_v.jpg
-item_21596__a_single_norse_mythology_rog_2.jpg -> variante item_21596_v.jpg
-item_21597__a_single_norse_mythology_rog_2.jpg -> variante item_21597_v.jpg
-item_21600__a_single_islamic_golden_age__2.jpg -> variante item_21600_v.jpg
-item_21601__a_single_islamic_golden_age__2.jpg -> variante item_21601_v.jpg
-item_21602__a_single_islamic_golden_age__2.jpg -> variante item_21602_v.jpg
-item_21603__a_single_islamic_golden_age__2.jpg -> variante item_21603_v.jpg
-item_21604__a_single_islamic_golden_age__2.jpg -> variante item_21604_v.jpg
-item_21605__a_single_islamic_golden_age__2.jpg -> variante item_21605_v.jpg
-item_21606__a_single_islamic_golden_age__2.jpg -> variante item_21606_v.jpg
-item_21607__a_single_islamic_golden_age__2.jpg -> variante item_21607_v.jpg
-item_21610__a_single_islamic_golden_age__2.jpg -> variante item_21610_v.jpg
-item_21611__a_single_islamic_golden_age__2.jpg -> variante item_21611_v.jpg
-item_21612__a_single_islamic_golden_age__2.jpg -> variante item_21612_v.jpg
-item_21613__a_single_islamic_golden_age__2.jpg -> variante item_21613_v.jpg
-item_21614__a_single_islamic_golden_age__2.jpg -> variante item_21614_v.jpg
-item_21615__a_single_islamic_golden_age__2.jpg -> variante item_21615_v.jpg
-item_21616__a_single_islamic_golden_age__2.jpg -> variante item_21616_v.jpg
-item_21617__a_single_islamic_golden_age__2.jpg -> variante item_21617_v.jpg
-item_21620__a_single_islamic_golden_age__2.jpg -> variante item_21620_v.jpg
-item_21621__a_single_islamic_golden_age__2.jpg -> variante item_21621_v.jpg
-item_21622__a_single_islamic_golden_age__2.jpg -> variante item_21622_v.jpg
-item_21623__a_single_islamic_golden_age__2.jpg -> variante item_21623_v.jpg
-item_21624__a_single_islamic_golden_age__2.jpg -> variante item_21624_v.jpg
-ATTENZIONE c40_1: sfondo non bianco, scontornato in automatico (controlla il risultato)
+c41_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c41
+c41_recluta_carta__li_qingzhao__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c41
+c41_recluta_chibi__li_qingzhao__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c41
+c41_recluta_v1_carta__li_qingzhao__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c41
+c41_recluta_v1_chibi__li_qingzhao__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c41
+item_21625__a_single_islamic_golden_age__1.jpg -> item_21625.jpg
+item_21626__a_single_islamic_golden_age__1.jpg -> item_21626.jpg
+item_21627__a_single_islamic_golden_age__1.jpg -> item_21627.jpg
+item_21630__a_single_islamic_golden_age__1.jpg -> item_21630.jpg
+item_21631__a_single_islamic_golden_age__1.jpg -> item_21631.jpg
+item_21632__a_single_islamic_golden_age__1.jpg -> item_21632.jpg
+item_21633__a_single_islamic_golden_age__1.jpg -> item_21633.jpg
+item_21634__a_single_islamic_golden_age__1.jpg -> item_21634.jpg
+item_21635__a_single_islamic_golden_age__1.jpg -> item_21635.jpg
+item_21636__a_single_islamic_golden_age__1.jpg -> item_21636.jpg
+item_21637__a_single_islamic_golden_age__1.jpg -> item_21637.jpg
+item_21640__a_single_song_dynasty_china__1.jpg -> item_21640.jpg
+item_21641__a_single_song_dynasty_china__1.jpg -> item_21641.jpg
+item_21642__a_single_song_dynasty_china__1.jpg -> item_21642.jpg
+item_21643__a_single_song_dynasty_china__1.jpg -> item_21643.jpg
+item_21644__a_single_song_dynasty_china__1.jpg -> item_21644.jpg
+item_21645__a_single_song_dynasty_china__1.jpg -> item_21645.jpg
+item_21646__a_single_song_dynasty_china__1.jpg -> item_21646.jpg
+item_21647__a_single_song_dynasty_china__1.jpg -> item_21647.jpg
+item_21650__a_single_song_dynasty_china__1.jpg -> item_21650.jpg
+item_21651__a_single_song_dynasty_china__1.jpg -> item_21651.jpg
+item_21652__a_single_song_dynasty_china__1.jpg -> item_21652.jpg
+item_21653__a_single_song_dynasty_china__1.jpg -> item_21653.jpg
+item_21654__a_single_song_dynasty_china__1.jpg -> item_21654.jpg
+item_21655__a_single_song_dynasty_china__1.jpg -> item_21655.jpg
+item_21656__a_single_song_dynasty_china__1.jpg -> item_21656.jpg
+item_21657__a_single_song_dynasty_china__1.jpg -> item_21657.jpg
+item_21660__a_single_song_dynasty_china__1.jpg -> item_21660.jpg
+item_21661__a_single_song_dynasty_china__1.jpg -> item_21661.jpg
+item_21662__a_single_song_dynasty_china__1.jpg -> item_21662.jpg
+item_21663__a_single_song_dynasty_china__1.jpg -> item_21663.jpg
+item_21664__a_single_song_dynasty_china__1.jpg -> item_21664.jpg
+item_21665__a_single_song_dynasty_china__1.jpg -> item_21665.jpg
+c41_bg__song_dynasty_china__kaifeng__mov_1.jpg -> capitolo 41 (bg)
+c41_boss_carta__bi_sheng__villain_of_thi_1.jpg -> capitolo 41 (boss_carta)
+c41_boss_sprite__bi_sheng__boss__adult_m_1.jpg -> capitolo 41 (boss_sprite)
+c41_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 41 (map)
+c41_mob0__song_rocket_soldier__super_def_1.jpg -> capitolo 41 (mob0)
+c41_mob0_carta__song_rocket_soldier__fan_1.jpg -> capitolo 41 (mob0_carta)
+c41_mob1__living_movable_type_golem__sup_1.jpg -> capitolo 41 (mob1)
+c41_mob1_carta__living_movable_type_gole_1.jpg -> capitolo 41 (mob1_carta)
+c41_mob2__grand_canal_bandit__super_defo_1.jpg -> capitolo 41 (mob2)
+c41_mob2_carta__grand_canal_bandit__fant_1.jpg -> capitolo 41 (mob2_carta)
+c41_mob3__paper_dragon_kite__super_defor_1.jpg -> capitolo 41 (mob3)
+c41_mob3_carta__paper_dragon_kite__fanta_1.jpg -> capitolo 41 (mob3_carta)
+c41_recluta_carta__li_qingzhao__archer_h_1.jpg -> capitolo 41 (recluta_carta)
+c41_recluta_chibi__li_qingzhao__archer_h_1.jpg -> capitolo 41 (recluta_chibi)
+c41_recluta_suprema__li_qingzhao__archer_1.jpg -> capitolo 41 (recluta_suprema)
+c41_recluta_v1_carta__li_qingzhao__arche_1.jpg -> capitolo 41 (recluta_v1_carta)
+c41_recluta_v1_chibi__li_qingzhao__arche_1.jpg -> capitolo 41 (recluta_v1_chibi)
+c41_bg__song_dynasty_china__kaifeng__mov_2.jpg -> variante bg_c41_v.jpg
+c41_boss_carta__bi_sheng__villain_of_thi_2.jpg -> variante ill_c41_b_v.jpg
+c41_boss_sprite__bi_sheng__boss__adult_m_2.jpg -> variante spr_c41_b_v.webp
+c41_mob0__song_rocket_soldier__super_def_2.jpg -> variante spr_c41_0_v.webp
+c41_mob0_carta__song_rocket_soldier__fan_2.jpg -> variante ill_c41_0_v.jpg
+c41_mob1__living_movable_type_golem__sup_2.jpg -> variante spr_c41_1_v.webp
+c41_mob1_carta__living_movable_type_gole_2.jpg -> variante ill_c41_1_v.jpg
+c41_mob2__grand_canal_bandit__super_defo_2.jpg -> variante spr_c41_2_v.webp
+c41_mob2_carta__grand_canal_bandit__fant_2.jpg -> variante ill_c41_2_v.jpg
+c41_mob3__paper_dragon_kite__super_defor_2.jpg -> variante spr_c41_3_v.webp
+c41_mob3_carta__paper_dragon_kite__fanta_2.jpg -> variante ill_c41_3_v.jpg
+c41_recluta_suprema__li_qingzhao__archer_2.jpg -> variante sup_liqingzhao_v.jpg
+item_21625__a_single_islamic_golden_age__2.jpg -> variante item_21625_v.jpg
+item_21626__a_single_islamic_golden_age__2.jpg -> variante item_21626_v.jpg
+item_21627__a_single_islamic_golden_age__2.jpg -> variante item_21627_v.jpg
+item_21630__a_single_islamic_golden_age__2.jpg -> variante item_21630_v.jpg
+item_21631__a_single_islamic_golden_age__2.jpg -> variante item_21631_v.jpg
+item_21632__a_single_islamic_golden_age__2.jpg -> variante item_21632_v.jpg
+item_21633__a_single_islamic_golden_age__2.jpg -> variante item_21633_v.jpg
+item_21634__a_single_islamic_golden_age__2.jpg -> variante item_21634_v.jpg
+item_21635__a_single_islamic_golden_age__2.jpg -> variante item_21635_v.jpg
+item_21636__a_single_islamic_golden_age__2.jpg -> variante item_21636_v.jpg
+item_21637__a_single_islamic_golden_age__2.jpg -> variante item_21637_v.jpg
+item_21640__a_single_song_dynasty_china__2.jpg -> variante item_21640_v.jpg
+item_21641__a_single_song_dynasty_china__2.jpg -> variante item_21641_v.jpg
+item_21642__a_single_song_dynasty_china__2.jpg -> variante item_21642_v.jpg
+item_21643__a_single_song_dynasty_china__2.jpg -> variante item_21643_v.jpg
+item_21644__a_single_song_dynasty_china__2.jpg -> variante item_21644_v.jpg
+item_21645__a_single_song_dynasty_china__2.jpg -> variante item_21645_v.jpg
+item_21646__a_single_song_dynasty_china__2.jpg -> variante item_21646_v.jpg
+item_21647__a_single_song_dynasty_china__2.jpg -> variante item_21647_v.jpg
+item_21650__a_single_song_dynasty_china__2.jpg -> variante item_21650_v.jpg
+item_21651__a_single_song_dynasty_china__2.jpg -> variante item_21651_v.jpg
+item_21652__a_single_song_dynasty_china__2.jpg -> variante item_21652_v.jpg
+item_21653__a_single_song_dynasty_china__2.jpg -> variante item_21653_v.jpg
+item_21654__a_single_song_dynasty_china__2.jpg -> variante item_21654_v.jpg
+item_21655__a_single_song_dynasty_china__2.jpg -> variante item_21655_v.jpg
+item_21656__a_single_song_dynasty_china__2.jpg -> variante item_21656_v.jpg
+item_21657__a_single_song_dynasty_china__2.jpg -> variante item_21657_v.jpg
+item_21660__a_single_song_dynasty_china__2.jpg -> variante item_21660_v.jpg
+item_21661__a_single_song_dynasty_china__2.jpg -> variante item_21661_v.jpg
+item_21662__a_single_song_dynasty_china__2.jpg -> variante item_21662_v.jpg
+item_21663__a_single_song_dynasty_china__2.jpg -> variante item_21663_v.jpg
+item_21664__a_single_song_dynasty_china__2.jpg -> variante item_21664_v.jpg
+item_21665__a_single_song_dynasty_china__2.jpg -> variante item_21665_v.jpg
