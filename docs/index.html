@@ -1275,10 +1275,10 @@ body:not(.nottl) header .engy .enclk{display:none}
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.579 · aggiornato il 18/12/2026 15:10</div>
+<div id="verTag">v2.581 · aggiornato il 18/12/2026 15:21</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261218151056';if(location.protocol==='file:')return;
+(function(){var B='20261218152121';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5851,7 +5851,19 @@ const NT_HERO={id:'rubina',name:'Rubina',el:'light',cls:4,key:KEYS[4],r:4,chibi:
  bio:'Giullare di corte, la chiamano la Dama dei Dadi. Gioca con la sua bellezza per distrarre l\'avversario e intanto bara ai dadi. Si è unita alla squadra il giorno in cui qualcuno l\'ha battuta al suo tavolo.',
  q:['Doppio sei. Che fortuna, vero?','Non guardare i dadi, guarda me.','Chi si arrabbia ha già perso.']};
 HEROES.push(NT_HERO);HERO.rubina=NT_HERO;
+/* Rubina come le altre reclute: rc + RC_ART per Variante 1 (v1_rubinaCard.jpg, spr_rc_rubina_v1.webp), Suprema (sup_rubina.jpg), costume (alt_*) */
+NT_HERO.rc=1;RC_ART.rubina={chibi:+ntArt('spr_rc_rubina.webp'),card:+ntArt('hero_rubinaCard.jpg'),sup:+ntArt('sup_rubina.jpg'),v1:+(ntArt('v1_rubinaCard.jpg')&&ntArt('spr_rc_rubina_v1.webp'))};
+if(RC_ART.rubina.v1)addCard({id:'v:rubina',t:'hero',r:9,n:'Rubina · Variante 1',hero:'rubina',img:v1Card(NT_HERO),pack:[],cat:'v1',fx:'v1'});
+/* Mossa Suprema «Doppio Sei»: tira due dadi, colpisce tutti con ATK × metà della somma; con un doppio, critici garantiti per 2 turni */
+SUP.rubina={n:'Doppio Sei',k:'skill',need:3,c:['#d8203a','#ffd21a'],p:'gold',d:'Riempi usando 3 abilità. Tira due dadi: colpisce tutti con ATK pari a metà della somma (da ×1 a ×6); con un doppio, critici garantiti per 2 turni.'};
+{const sd=supDo;supDo=async function(u){if(u.id!=='rubina')return sd(u);if(typeof qEv==='function')qEv('sup');
+ const a=u.atk*supAtkM(),all=alive(),d1=1+(Math.random()*6|0),d2=1+(Math.random()*6|0),m=(d1+d2)/2;u.lunge=1;shake=16;flash=1;
+ float(150,330,'🎲 '+d1+' + '+d2,'#ffe27a',1);await sleep(350);
+ all.forEach(q=>{fx.push({t:'slash',x:q.x,y:q.y-q.h*.5,l:1});hitFoe(q,dmgVs(q,a*m,u.el),u.el,1)});
+ if(d1===d2){SUPS.crit=2;float(150,370,'Doppio! Critici garantiti','#ffe27a',1)}
+ TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,SUP.rubina.c[1],10,4));await sleep(450)}}
 A.rubinaChibi=ntArt('spr_rc_rubina.webp')?'img/spr_rc_rubina.webp?v=9':rcPh('Rubina',4,240,300);A.rubinaCard=ntArt('hero_rubinaCard.jpg')?'img/hero_rubinaCard.jpg':rcPh('Rubina',4,480,720,1);
+if(typeof HIMG==='object'){HIMG.rubina=new Image();HIMG.rubina.src=A.rubinaChibi}
 if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
 
