@@ -1,84 +1,16 @@
 Ultimo import automatico
 
-c61_recluta_carta__nayeli__archer_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c61
-c61_recluta_chibi__nayeli__archer_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c61
-c61_recluta_v1_carta__nayeli__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c61
-c61_recluta_v1_chibi__nayeli__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c61
-c62_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c62
-c62_recluta_carta__katharina_von_bora__w_2.jpg -> alternativa non usata, archiviata in art-raw/c62
-c62_recluta_chibi__katharina_von_bora__w_2.jpg -> alternativa non usata, archiviata in art-raw/c62
-c62_recluta_v1_carta__katharina_von_bora_2.jpg -> alternativa non usata, archiviata in art-raw/c62
-c62_recluta_v1_chibi__katharina_von_bora_2.jpg -> alternativa non usata, archiviata in art-raw/c62
-c63_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c63
 c63_recluta_carta__agnese__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c63
 c63_recluta_chibi__agnese__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c63
 c63_recluta_v1_carta__agnese__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c63
 c63_recluta_v1_chibi__agnese__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c63
 c64_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c64
-item_22440__a_single_sun_empires_of_the__1.jpg -> item_22440.jpg
-item_22441__a_single_sun_empires_of_the__1.jpg -> item_22441.jpg
-item_22442__a_single_sun_empires_of_the__1.jpg -> item_22442.jpg
-item_22443__a_single_sun_empires_of_the__1.jpg -> item_22443.jpg
-item_22444__a_single_sun_empires_of_the__1.jpg -> item_22444.jpg
-item_22445__a_single_sun_empires_of_the__1.jpg -> item_22445.jpg
-item_22446__a_single_sun_empires_of_the__1.jpg -> item_22446.jpg
-item_22447__a_single_sun_empires_of_the__1.jpg -> item_22447.jpg
-item_22450__a_single_sun_empires_of_the__1.jpg -> item_22450.jpg
-item_22451__a_single_sun_empires_of_the__1.jpg -> item_22451.jpg
-item_22452__a_single_sun_empires_of_the__1.jpg -> item_22452.jpg
-item_22453__a_single_sun_empires_of_the__1.jpg -> item_22453.jpg
-item_22454__a_single_sun_empires_of_the__1.jpg -> item_22454.jpg
-item_22455__a_single_sun_empires_of_the__1.jpg -> item_22455.jpg
-item_22456__a_single_sun_empires_of_the__1.jpg -> item_22456.jpg
-item_22457__a_single_sun_empires_of_the__1.jpg -> item_22457.jpg
-item_22460__a_single_sun_empires_of_the__1.jpg -> item_22460.jpg
-item_22461__a_single_sun_empires_of_the__1.jpg -> item_22461.jpg
-item_22462__a_single_sun_empires_of_the__1.jpg -> item_22462.jpg
-item_22463__a_single_sun_empires_of_the__1.jpg -> item_22463.jpg
-item_22464__a_single_sun_empires_of_the__1.jpg -> item_22464.jpg
-item_22465__a_single_sun_empires_of_the__1.jpg -> item_22465.jpg
-item_22466__a_single_sun_empires_of_the__1.jpg -> item_22466.jpg
-item_22467__a_single_sun_empires_of_the__1.jpg -> item_22467.jpg
-item_22470__a_single_sun_empires_of_the__1.jpg -> item_22470.jpg
-item_22471__a_single_sun_empires_of_the__1.jpg -> item_22471.jpg
-item_22472__a_single_sun_empires_of_the__1.jpg -> item_22472.jpg
-item_22473__a_single_sun_empires_of_the__1.jpg -> item_22473.jpg
-item_22474__a_single_sun_empires_of_the__1.jpg -> item_22474.jpg
-item_22475__a_single_sun_empires_of_the__1.jpg -> item_22475.jpg
-item_22476__a_single_sun_empires_of_the__1.jpg -> item_22476.jpg
-item_22477__a_single_sun_empires_of_the__1.jpg -> item_22477.jpg
-item_22480__a_single_reformation_and_cou_1.jpg -> item_22480.jpg
-item_22481__a_single_reformation_and_cou_1.jpg -> item_22481.jpg
-item_22482__a_single_reformation_and_cou_1.jpg -> item_22482.jpg
-item_22483__a_single_reformation_and_cou_1.jpg -> item_22483.jpg
-item_22484__a_single_reformation_and_cou_1.jpg -> item_22484.jpg
-item_22485__a_single_reformation_and_cou_1.jpg -> item_22485.jpg
-item_22486__a_single_reformation_and_cou_1.jpg -> item_22486.jpg
-item_22487__a_single_reformation_and_cou_1.jpg -> item_22487.jpg
-item_22490__a_single_reformation_and_cou_1.jpg -> item_22490.jpg
-item_22491__a_single_reformation_and_cou_1.jpg -> item_22491.jpg
-item_22492__a_single_reformation_and_cou_1.jpg -> item_22492.jpg
-item_22493__a_single_reformation_and_cou_1.jpg -> item_22493.jpg
-item_22494__a_single_reformation_and_cou_1.jpg -> item_22494.jpg
-item_22495__a_single_reformation_and_cou_1.jpg -> item_22495.jpg
-item_22496__a_single_reformation_and_cou_1.jpg -> item_22496.jpg
-item_22497__a_single_reformation_and_cou_1.jpg -> item_22497.jpg
-item_22500__a_single_reformation_and_cou_1.jpg -> item_22500.jpg
-item_22501__a_single_reformation_and_cou_1.jpg -> item_22501.jpg
-item_22502__a_single_reformation_and_cou_1.jpg -> item_22502.jpg
-item_22503__a_single_reformation_and_cou_1.jpg -> item_22503.jpg
-item_22504__a_single_reformation_and_cou_1.jpg -> item_22504.jpg
-item_22505__a_single_reformation_and_cou_1.jpg -> item_22505.jpg
-item_22506__a_single_reformation_and_cou_1.jpg -> item_22506.jpg
-item_22507__a_single_reformation_and_cou_1.jpg -> item_22507.jpg
-item_22510__a_single_reformation_and_cou_1.jpg -> item_22510.jpg
-item_22511__a_single_reformation_and_cou_1.jpg -> item_22511.jpg
-item_22512__a_single_reformation_and_cou_1.jpg -> item_22512.jpg
-item_22513__a_single_reformation_and_cou_1.jpg -> item_22513.jpg
-item_22514__a_single_reformation_and_cou_1.jpg -> item_22514.jpg
-item_22515__a_single_reformation_and_cou_1.jpg -> item_22515.jpg
-item_22516__a_single_reformation_and_cou_1.jpg -> item_22516.jpg
-item_22517__a_single_reformation_and_cou_1.jpg -> item_22517.jpg
+c64_recluta_carta__galileo_galilei__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c64
+c64_recluta_chibi__galileo_galilei__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c64
+c64_recluta_v1_carta__galileo_galilei__a_2.jpg -> alternativa non usata, archiviata in art-raw/c64
+c64_recluta_v1_chibi__galileo_galilei__a_2.jpg -> alternativa non usata, archiviata in art-raw/c64
+c65_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c65
+c65_recluta_carta__barone_di_m_nchhausen_2.jpg -> alternativa non usata, archiviata in art-raw/c65
 item_22520__a_single_witch_hunts_warrior_1.jpg -> item_22520.jpg
 item_22521__a_single_witch_hunts_warrior_1.jpg -> item_22521.jpg
 item_22522__a_single_witch_hunts_warrior_1.jpg -> item_22522.jpg
@@ -111,43 +43,39 @@ item_22554__a_single_witch_hunts_rogue_s_1.jpg -> item_22554.jpg
 item_22555__a_single_witch_hunts_rogue_s_1.jpg -> item_22555.jpg
 item_22556__a_single_witch_hunts_rogue_s_1.jpg -> item_22556.jpg
 item_22557__a_single_witch_hunts_rogue_s_1.jpg -> item_22557.jpg
-c61_boss_carta__kan__villain_of_this_wor_1.jpg -> capitolo 61 (boss_carta)
-c61_boss_sprite__kan__boss__adult_man__i_1.jpg -> capitolo 61 (boss_sprite)
-c61_mob3_carta__war_llama__fantasy_creat_1.jpg -> capitolo 61 (mob3_carta)
-c61_recluta_carta__nayeli__archer_hero___1.jpg -> capitolo 61 (recluta_carta)
-c61_recluta_chibi__nayeli__archer_hero___1.jpg -> capitolo 61 (recluta_chibi)
-c61_recluta_suprema__nayeli__archer_hero_1.jpg -> capitolo 61 (recluta_suprema)
-c61_recluta_v1_carta__nayeli__archer_her_1.jpg -> capitolo 61 (recluta_v1_carta)
-c61_recluta_v1_chibi__nayeli__archer_her_1.jpg -> capitolo 61 (recluta_v1_chibi)
-c62_bg__reformation_and_counter_reformat_1.jpg -> capitolo 62 (bg)
-c62_boss_carta__martin_lutero__villain_o_1.jpg -> capitolo 62 (boss_carta)
-c62_boss_sprite__martin_lutero__boss__ad_1.jpg -> capitolo 62 (boss_sprite)
-c62_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 62 (map)
-c62_mob0__landsknecht__super_deformed_ch_1.jpg -> capitolo 62 (mob0)
-c62_mob0_carta__landsknecht__fantasy_cre_1.jpg -> capitolo 62 (mob0_carta)
-c62_mob1__fiery_preacher__super_deformed_1.jpg -> capitolo 62 (mob1)
-c62_mob1_carta__fiery_preacher__fantasy__1.jpg -> capitolo 62 (mob1_carta)
-c62_mob2__living_printing_press__super_d_1.jpg -> capitolo 62 (mob2)
-c62_mob2_carta__living_printing_press__f_1.jpg -> capitolo 62 (mob2_carta)
-c62_mob3__prince_s_guard__super_deformed_1.jpg -> capitolo 62 (mob3)
-c62_mob3_carta__prince_s_guard__fantasy__1.jpg -> capitolo 62 (mob3_carta)
-c62_recluta_carta__katharina_von_bora__w_1.jpg -> capitolo 62 (recluta_carta)
-c62_recluta_chibi__katharina_von_bora__w_1.jpg -> capitolo 62 (recluta_chibi)
-c62_recluta_suprema__katharina_von_bora__1.jpg -> capitolo 62 (recluta_suprema)
-c62_recluta_v1_carta__katharina_von_bora_1.jpg -> capitolo 62 (recluta_v1_carta)
-c62_recluta_v1_chibi__katharina_von_bora_1.jpg -> capitolo 62 (recluta_v1_chibi)
-c63_bg__witch_hunts__dark_forest_of_bene_1.jpg -> capitolo 63 (bg)
-c63_boss_carta__dottor_faust__villain_of_1.jpg -> capitolo 63 (boss_carta)
+item_22560__a_single_scientific_revoluti_1.jpg -> item_22560.jpg
+item_22561__a_single_scientific_revoluti_1.jpg -> item_22561.jpg
+item_22562__a_single_scientific_revoluti_1.jpg -> item_22562.jpg
+item_22563__a_single_scientific_revoluti_1.jpg -> item_22563.jpg
+item_22564__a_single_scientific_revoluti_1.jpg -> item_22564.jpg
+item_22565__a_single_scientific_revoluti_1.jpg -> item_22565.jpg
+item_22566__a_single_scientific_revoluti_1.jpg -> item_22566.jpg
+item_22567__a_single_scientific_revoluti_1.jpg -> item_22567.jpg
+item_22570__a_single_scientific_revoluti_1.jpg -> item_22570.jpg
+item_22571__a_single_scientific_revoluti_1.jpg -> item_22571.jpg
+item_22572__a_single_scientific_revoluti_1.jpg -> item_22572.jpg
+item_22573__a_single_scientific_revoluti_1.jpg -> item_22573.jpg
+item_22574__a_single_scientific_revoluti_1.jpg -> item_22574.jpg
+item_22575__a_single_scientific_revoluti_1.jpg -> item_22575.jpg
+item_22576__a_single_scientific_revoluti_1.jpg -> item_22576.jpg
+item_22577__a_single_scientific_revoluti_1.jpg -> item_22577.jpg
+item_22580__a_single_scientific_revoluti_1.jpg -> item_22580.jpg
+item_22581__a_single_scientific_revoluti_1.jpg -> item_22581.jpg
+item_22582__a_single_scientific_revoluti_1.jpg -> item_22582.jpg
+item_22583__a_single_scientific_revoluti_1.jpg -> item_22583.jpg
+item_22584__a_single_scientific_revoluti_1.jpg -> item_22584.jpg
+item_22585__a_single_scientific_revoluti_1.jpg -> item_22585.jpg
+item_22586__a_single_scientific_revoluti_1.jpg -> item_22586.jpg
+item_22587__a_single_scientific_revoluti_1.jpg -> item_22587.jpg
+item_22590__a_single_scientific_revoluti_1.jpg -> item_22590.jpg
+item_22591__a_single_scientific_revoluti_1.jpg -> item_22591.jpg
+item_22592__a_single_scientific_revoluti_1.jpg -> item_22592.jpg
+item_22593__a_single_scientific_revoluti_1.jpg -> item_22593.jpg
+item_22594__a_single_scientific_revoluti_1.jpg -> item_22594.jpg
+item_22595__a_single_scientific_revoluti_1.jpg -> item_22595.jpg
+item_22596__a_single_scientific_revoluti_1.jpg -> item_22596.jpg
+item_22597__a_single_scientific_revoluti_1.jpg -> item_22597.jpg
 c63_boss_sprite__dottor_faust__boss__adu_1.jpg -> capitolo 63 (boss_sprite)
-c63_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 63 (map)
-c63_mob0__witch_hunter__super_deformed_c_1.jpg -> capitolo 63 (mob0)
-c63_mob0_carta__witch_hunter__fantasy_cr_1.jpg -> capitolo 63 (mob0_carta)
-c63_mob1__black_cat_familiar__super_defo_1.jpg -> capitolo 63 (mob1)
-c63_mob1_carta__black_cat_familiar__fant_1.jpg -> capitolo 63 (mob1_carta)
-c63_mob2__pitchfork_mob_villager__super__1.jpg -> capitolo 63 (mob2)
-c63_mob2_carta__pitchfork_mob_villager___1.jpg -> capitolo 63 (mob2_carta)
-c63_mob3__faustian_demon__super_deformed_1.jpg -> capitolo 63 (mob3)
-c63_mob3_carta__faustian_demon__fantasy__1.jpg -> capitolo 63 (mob3_carta)
 c63_recluta_carta__agnese__mage_hero__ou_1.jpg -> capitolo 63 (recluta_carta)
 c63_recluta_chibi__agnese__mage_hero__ou_1.jpg -> capitolo 63 (recluta_chibi)
 c63_recluta_suprema__agnese__mage_hero___1.jpg -> capitolo 63 (recluta_suprema)
@@ -165,33 +93,25 @@ c64_mob2__medici_guard__super_deformed_c_1.jpg -> capitolo 64 (mob2)
 c64_mob2_carta__medici_guard__fantasy_cr_1.jpg -> capitolo 64 (mob2_carta)
 c64_mob3__giant_collector_s_beetle__supe_1.jpg -> capitolo 64 (mob3)
 c64_mob3_carta__giant_collector_s_beetle_1.jpg -> capitolo 64 (mob3_carta)
-c61_boss_carta__kan__villain_of_this_wor_2.jpg -> variante ill_c61_b_v.jpg
-c61_boss_sprite__kan__boss__adult_man__i_2.jpg -> variante spr_c61_b_v.webp
-c61_mob3_carta__war_llama__fantasy_creat_2.jpg -> variante ill_c61_3_v.jpg
-c61_recluta_suprema__nayeli__archer_hero_2.jpg -> variante sup_nayeli_v.jpg
-c62_bg__reformation_and_counter_reformat_2.jpg -> variante bg_c62_v.jpg
-c62_boss_carta__martin_lutero__villain_o_2.jpg -> variante ill_c62_b_v.jpg
-c62_boss_sprite__martin_lutero__boss__ad_2.jpg -> variante spr_c62_b_v.webp
-c62_mob0__landsknecht__super_deformed_ch_2.jpg -> variante spr_c62_0_v.webp
-c62_mob0_carta__landsknecht__fantasy_cre_2.jpg -> variante ill_c62_0_v.jpg
-c62_mob1__fiery_preacher__super_deformed_2.jpg -> variante spr_c62_1_v.webp
-c62_mob1_carta__fiery_preacher__fantasy__2.jpg -> variante ill_c62_1_v.jpg
-c62_mob2__living_printing_press__super_d_2.jpg -> variante spr_c62_2_v.webp
-c62_mob2_carta__living_printing_press__f_2.jpg -> variante ill_c62_2_v.jpg
-c62_mob3__prince_s_guard__super_deformed_2.jpg -> variante spr_c62_3_v.webp
-c62_mob3_carta__prince_s_guard__fantasy__2.jpg -> variante ill_c62_3_v.jpg
-c62_recluta_suprema__katharina_von_bora__2.jpg -> variante sup_katharina_v.jpg
-c63_bg__witch_hunts__dark_forest_of_bene_2.jpg -> variante bg_c63_v.jpg
-c63_boss_carta__dottor_faust__villain_of_2.jpg -> variante ill_c63_b_v.jpg
+c64_recluta_carta__galileo_galilei__arch_1.jpg -> capitolo 64 (recluta_carta)
+c64_recluta_chibi__galileo_galilei__arch_1.jpg -> capitolo 64 (recluta_chibi)
+c64_recluta_suprema__galileo_galilei__ar_1.jpg -> capitolo 64 (recluta_suprema)
+c64_recluta_v1_carta__galileo_galilei__a_1.jpg -> capitolo 64 (recluta_v1_carta)
+c64_recluta_v1_chibi__galileo_galilei__a_1.jpg -> capitolo 64 (recluta_v1_chibi)
+c65_bg__clockpunk_astronomy__moon_voyage_1.jpg -> capitolo 65 (bg)
+c65_boss_carta__margaret_cavendish__vill_1.jpg -> capitolo 65 (boss_carta)
+c65_boss_sprite__margaret_cavendish__bos_1.jpg -> capitolo 65 (boss_sprite)
+c65_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 65 (map)
+c65_mob0__moon_creature__super_deformed__1.jpg -> capitolo 65 (mob0)
+c65_mob0_carta__moon_creature__fantasy_c_1.jpg -> capitolo 65 (mob0_carta)
+c65_mob1__clockwork_soldier__super_defor_1.jpg -> capitolo 65 (mob1)
+c65_mob1_carta__clockwork_soldier__fanta_1.jpg -> capitolo 65 (mob1_carta)
+c65_mob2__cannoneer__super_deformed_chib_1.jpg -> capitolo 65 (mob2)
+c65_mob2_carta__cannoneer__fantasy_creat_1.jpg -> capitolo 65 (mob2_carta)
+c65_mob3__living_comet__super_deformed_c_1.jpg -> capitolo 65 (mob3)
+c65_mob3_carta__living_comet__fantasy_cr_1.jpg -> capitolo 65 (mob3_carta)
+c65_recluta_carta__barone_di_m_nchhausen_1.jpg -> capitolo 65 (recluta_carta)
 c63_boss_sprite__dottor_faust__boss__adu_2.jpg -> variante spr_c63_b_v.webp
-c63_mob0__witch_hunter__super_deformed_c_2.jpg -> variante spr_c63_0_v.webp
-c63_mob0_carta__witch_hunter__fantasy_cr_2.jpg -> variante ill_c63_0_v.jpg
-c63_mob1__black_cat_familiar__super_defo_2.jpg -> variante spr_c63_1_v.webp
-c63_mob1_carta__black_cat_familiar__fant_2.jpg -> variante ill_c63_1_v.jpg
-c63_mob2__pitchfork_mob_villager__super__2.jpg -> variante spr_c63_2_v.webp
-c63_mob2_carta__pitchfork_mob_villager___2.jpg -> variante ill_c63_2_v.jpg
-c63_mob3__faustian_demon__super_deformed_2.jpg -> variante spr_c63_3_v.webp
-c63_mob3_carta__faustian_demon__fantasy__2.jpg -> variante ill_c63_3_v.jpg
 c63_recluta_suprema__agnese__mage_hero___2.jpg -> variante sup_agnese_v.jpg
 c64_bg__scientific_revolution__galileo_s_2.jpg -> variante bg_c64_v.jpg
 c64_boss_carta__maria_sibylla_merian__vi_2.jpg -> variante ill_c64_b_v.jpg
@@ -204,70 +124,18 @@ c64_mob2__medici_guard__super_deformed_c_2.jpg -> variante spr_c64_2_v.webp
 c64_mob2_carta__medici_guard__fantasy_cr_2.jpg -> variante ill_c64_2_v.jpg
 c64_mob3__giant_collector_s_beetle__supe_2.jpg -> variante spr_c64_3_v.webp
 c64_mob3_carta__giant_collector_s_beetle_2.jpg -> variante ill_c64_3_v.jpg
-item_22440__a_single_sun_empires_of_the__2.jpg -> variante item_22440_v.jpg
-item_22441__a_single_sun_empires_of_the__2.jpg -> variante item_22441_v.jpg
-item_22442__a_single_sun_empires_of_the__2.jpg -> variante item_22442_v.jpg
-item_22443__a_single_sun_empires_of_the__2.jpg -> variante item_22443_v.jpg
-item_22444__a_single_sun_empires_of_the__2.jpg -> variante item_22444_v.jpg
-item_22445__a_single_sun_empires_of_the__2.jpg -> variante item_22445_v.jpg
-item_22446__a_single_sun_empires_of_the__2.jpg -> variante item_22446_v.jpg
-item_22447__a_single_sun_empires_of_the__2.jpg -> variante item_22447_v.jpg
-item_22450__a_single_sun_empires_of_the__2.jpg -> variante item_22450_v.jpg
-item_22451__a_single_sun_empires_of_the__2.jpg -> variante item_22451_v.jpg
-item_22452__a_single_sun_empires_of_the__2.jpg -> variante item_22452_v.jpg
-item_22453__a_single_sun_empires_of_the__2.jpg -> variante item_22453_v.jpg
-item_22454__a_single_sun_empires_of_the__2.jpg -> variante item_22454_v.jpg
-item_22455__a_single_sun_empires_of_the__2.jpg -> variante item_22455_v.jpg
-item_22456__a_single_sun_empires_of_the__2.jpg -> variante item_22456_v.jpg
-item_22457__a_single_sun_empires_of_the__2.jpg -> variante item_22457_v.jpg
-item_22460__a_single_sun_empires_of_the__2.jpg -> variante item_22460_v.jpg
-item_22461__a_single_sun_empires_of_the__2.jpg -> variante item_22461_v.jpg
-item_22462__a_single_sun_empires_of_the__2.jpg -> variante item_22462_v.jpg
-item_22463__a_single_sun_empires_of_the__2.jpg -> variante item_22463_v.jpg
-item_22464__a_single_sun_empires_of_the__2.jpg -> variante item_22464_v.jpg
-item_22465__a_single_sun_empires_of_the__2.jpg -> variante item_22465_v.jpg
-item_22466__a_single_sun_empires_of_the__2.jpg -> variante item_22466_v.jpg
-item_22467__a_single_sun_empires_of_the__2.jpg -> variante item_22467_v.jpg
-item_22470__a_single_sun_empires_of_the__2.jpg -> variante item_22470_v.jpg
-item_22471__a_single_sun_empires_of_the__2.jpg -> variante item_22471_v.jpg
-item_22472__a_single_sun_empires_of_the__2.jpg -> variante item_22472_v.jpg
-item_22473__a_single_sun_empires_of_the__2.jpg -> variante item_22473_v.jpg
-item_22474__a_single_sun_empires_of_the__2.jpg -> variante item_22474_v.jpg
-item_22475__a_single_sun_empires_of_the__2.jpg -> variante item_22475_v.jpg
-item_22476__a_single_sun_empires_of_the__2.jpg -> variante item_22476_v.jpg
-item_22477__a_single_sun_empires_of_the__2.jpg -> variante item_22477_v.jpg
-item_22480__a_single_reformation_and_cou_2.jpg -> variante item_22480_v.jpg
-item_22481__a_single_reformation_and_cou_2.jpg -> variante item_22481_v.jpg
-item_22482__a_single_reformation_and_cou_2.jpg -> variante item_22482_v.jpg
-item_22483__a_single_reformation_and_cou_2.jpg -> variante item_22483_v.jpg
-item_22484__a_single_reformation_and_cou_2.jpg -> variante item_22484_v.jpg
-item_22485__a_single_reformation_and_cou_2.jpg -> variante item_22485_v.jpg
-item_22486__a_single_reformation_and_cou_2.jpg -> variante item_22486_v.jpg
-item_22487__a_single_reformation_and_cou_2.jpg -> variante item_22487_v.jpg
-item_22490__a_single_reformation_and_cou_2.jpg -> variante item_22490_v.jpg
-item_22491__a_single_reformation_and_cou_2.jpg -> variante item_22491_v.jpg
-item_22492__a_single_reformation_and_cou_2.jpg -> variante item_22492_v.jpg
-item_22493__a_single_reformation_and_cou_2.jpg -> variante item_22493_v.jpg
-item_22494__a_single_reformation_and_cou_2.jpg -> variante item_22494_v.jpg
-item_22495__a_single_reformation_and_cou_2.jpg -> variante item_22495_v.jpg
-item_22496__a_single_reformation_and_cou_2.jpg -> variante item_22496_v.jpg
-item_22497__a_single_reformation_and_cou_2.jpg -> variante item_22497_v.jpg
-item_22500__a_single_reformation_and_cou_2.jpg -> variante item_22500_v.jpg
-item_22501__a_single_reformation_and_cou_2.jpg -> variante item_22501_v.jpg
-item_22502__a_single_reformation_and_cou_2.jpg -> variante item_22502_v.jpg
-item_22503__a_single_reformation_and_cou_2.jpg -> variante item_22503_v.jpg
-item_22504__a_single_reformation_and_cou_2.jpg -> variante item_22504_v.jpg
-item_22505__a_single_reformation_and_cou_2.jpg -> variante item_22505_v.jpg
-item_22506__a_single_reformation_and_cou_2.jpg -> variante item_22506_v.jpg
-item_22507__a_single_reformation_and_cou_2.jpg -> variante item_22507_v.jpg
-item_22510__a_single_reformation_and_cou_2.jpg -> variante item_22510_v.jpg
-item_22511__a_single_reformation_and_cou_2.jpg -> variante item_22511_v.jpg
-item_22512__a_single_reformation_and_cou_2.jpg -> variante item_22512_v.jpg
-item_22513__a_single_reformation_and_cou_2.jpg -> variante item_22513_v.jpg
-item_22514__a_single_reformation_and_cou_2.jpg -> variante item_22514_v.jpg
-item_22515__a_single_reformation_and_cou_2.jpg -> variante item_22515_v.jpg
-item_22516__a_single_reformation_and_cou_2.jpg -> variante item_22516_v.jpg
-item_22517__a_single_reformation_and_cou_2.jpg -> variante item_22517_v.jpg
+c64_recluta_suprema__galileo_galilei__ar_2.jpg -> variante sup_galileo_v.jpg
+c65_bg__clockpunk_astronomy__moon_voyage_2.jpg -> variante bg_c65_v.jpg
+c65_boss_carta__margaret_cavendish__vill_2.jpg -> variante ill_c65_b_v.jpg
+c65_boss_sprite__margaret_cavendish__bos_2.jpg -> variante spr_c65_b_v.webp
+c65_mob0__moon_creature__super_deformed__2.jpg -> variante spr_c65_0_v.webp
+c65_mob0_carta__moon_creature__fantasy_c_2.jpg -> variante ill_c65_0_v.jpg
+c65_mob1__clockwork_soldier__super_defor_2.jpg -> variante spr_c65_1_v.webp
+c65_mob1_carta__clockwork_soldier__fanta_2.jpg -> variante ill_c65_1_v.jpg
+c65_mob2__cannoneer__super_deformed_chib_2.jpg -> variante spr_c65_2_v.webp
+c65_mob2_carta__cannoneer__fantasy_creat_2.jpg -> variante ill_c65_2_v.jpg
+c65_mob3__living_comet__super_deformed_c_2.jpg -> variante spr_c65_3_v.webp
+c65_mob3_carta__living_comet__fantasy_cr_2.jpg -> variante ill_c65_3_v.jpg
 item_22520__a_single_witch_hunts_warrior_2.jpg -> variante item_22520_v.jpg
 item_22521__a_single_witch_hunts_warrior_2.jpg -> variante item_22521_v.jpg
 item_22522__a_single_witch_hunts_warrior_2.jpg -> variante item_22522_v.jpg
@@ -300,3 +168,35 @@ item_22554__a_single_witch_hunts_rogue_s_2.jpg -> variante item_22554_v.jpg
 item_22555__a_single_witch_hunts_rogue_s_2.jpg -> variante item_22555_v.jpg
 item_22556__a_single_witch_hunts_rogue_s_2.jpg -> variante item_22556_v.jpg
 item_22557__a_single_witch_hunts_rogue_s_2.jpg -> variante item_22557_v.jpg
+item_22560__a_single_scientific_revoluti_2.jpg -> variante item_22560_v.jpg
+item_22561__a_single_scientific_revoluti_2.jpg -> variante item_22561_v.jpg
+item_22562__a_single_scientific_revoluti_2.jpg -> variante item_22562_v.jpg
+item_22563__a_single_scientific_revoluti_2.jpg -> variante item_22563_v.jpg
+item_22564__a_single_scientific_revoluti_2.jpg -> variante item_22564_v.jpg
+item_22565__a_single_scientific_revoluti_2.jpg -> variante item_22565_v.jpg
+item_22566__a_single_scientific_revoluti_2.jpg -> variante item_22566_v.jpg
+item_22567__a_single_scientific_revoluti_2.jpg -> variante item_22567_v.jpg
+item_22570__a_single_scientific_revoluti_2.jpg -> variante item_22570_v.jpg
+item_22571__a_single_scientific_revoluti_2.jpg -> variante item_22571_v.jpg
+item_22572__a_single_scientific_revoluti_2.jpg -> variante item_22572_v.jpg
+item_22573__a_single_scientific_revoluti_2.jpg -> variante item_22573_v.jpg
+item_22574__a_single_scientific_revoluti_2.jpg -> variante item_22574_v.jpg
+item_22575__a_single_scientific_revoluti_2.jpg -> variante item_22575_v.jpg
+item_22576__a_single_scientific_revoluti_2.jpg -> variante item_22576_v.jpg
+item_22577__a_single_scientific_revoluti_2.jpg -> variante item_22577_v.jpg
+item_22580__a_single_scientific_revoluti_2.jpg -> variante item_22580_v.jpg
+item_22581__a_single_scientific_revoluti_2.jpg -> variante item_22581_v.jpg
+item_22582__a_single_scientific_revoluti_2.jpg -> variante item_22582_v.jpg
+item_22583__a_single_scientific_revoluti_2.jpg -> variante item_22583_v.jpg
+item_22584__a_single_scientific_revoluti_2.jpg -> variante item_22584_v.jpg
+item_22585__a_single_scientific_revoluti_2.jpg -> variante item_22585_v.jpg
+item_22586__a_single_scientific_revoluti_2.jpg -> variante item_22586_v.jpg
+item_22587__a_single_scientific_revoluti_2.jpg -> variante item_22587_v.jpg
+item_22590__a_single_scientific_revoluti_2.jpg -> variante item_22590_v.jpg
+item_22591__a_single_scientific_revoluti_2.jpg -> variante item_22591_v.jpg
+item_22592__a_single_scientific_revoluti_2.jpg -> variante item_22592_v.jpg
+item_22593__a_single_scientific_revoluti_2.jpg -> variante item_22593_v.jpg
+item_22594__a_single_scientific_revoluti_2.jpg -> variante item_22594_v.jpg
+item_22595__a_single_scientific_revoluti_2.jpg -> variante item_22595_v.jpg
+item_22596__a_single_scientific_revoluti_2.jpg -> variante item_22596_v.jpg
+item_22597__a_single_scientific_revoluti_2.jpg -> variante item_22597_v.jpg
