@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c41_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c41
-c41_recluta_carta__li_qingzhao__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c41
-c41_recluta_chibi__li_qingzhao__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c41
-c41_recluta_v1_carta__li_qingzhao__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c41
-c41_recluta_v1_chibi__li_qingzhao__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c41
-item_21625__a_single_islamic_golden_age__1.jpg -> item_21625.jpg
-item_21626__a_single_islamic_golden_age__1.jpg -> item_21626.jpg
-item_21627__a_single_islamic_golden_age__1.jpg -> item_21627.jpg
-item_21630__a_single_islamic_golden_age__1.jpg -> item_21630.jpg
-item_21631__a_single_islamic_golden_age__1.jpg -> item_21631.jpg
-item_21632__a_single_islamic_golden_age__1.jpg -> item_21632.jpg
-item_21633__a_single_islamic_golden_age__1.jpg -> item_21633.jpg
-item_21634__a_single_islamic_golden_age__1.jpg -> item_21634.jpg
-item_21635__a_single_islamic_golden_age__1.jpg -> item_21635.jpg
-item_21636__a_single_islamic_golden_age__1.jpg -> item_21636.jpg
-item_21637__a_single_islamic_golden_age__1.jpg -> item_21637.jpg
-item_21640__a_single_song_dynasty_china__1.jpg -> item_21640.jpg
-item_21641__a_single_song_dynasty_china__1.jpg -> item_21641.jpg
-item_21642__a_single_song_dynasty_china__1.jpg -> item_21642.jpg
-item_21643__a_single_song_dynasty_china__1.jpg -> item_21643.jpg
-item_21644__a_single_song_dynasty_china__1.jpg -> item_21644.jpg
-item_21645__a_single_song_dynasty_china__1.jpg -> item_21645.jpg
-item_21646__a_single_song_dynasty_china__1.jpg -> item_21646.jpg
-item_21647__a_single_song_dynasty_china__1.jpg -> item_21647.jpg
-item_21650__a_single_song_dynasty_china__1.jpg -> item_21650.jpg
-item_21651__a_single_song_dynasty_china__1.jpg -> item_21651.jpg
-item_21652__a_single_song_dynasty_china__1.jpg -> item_21652.jpg
-item_21653__a_single_song_dynasty_china__1.jpg -> item_21653.jpg
-item_21654__a_single_song_dynasty_china__1.jpg -> item_21654.jpg
-item_21655__a_single_song_dynasty_china__1.jpg -> item_21655.jpg
-item_21656__a_single_song_dynasty_china__1.jpg -> item_21656.jpg
-item_21657__a_single_song_dynasty_china__1.jpg -> item_21657.jpg
-item_21660__a_single_song_dynasty_china__1.jpg -> item_21660.jpg
-item_21661__a_single_song_dynasty_china__1.jpg -> item_21661.jpg
-item_21662__a_single_song_dynasty_china__1.jpg -> item_21662.jpg
-item_21663__a_single_song_dynasty_china__1.jpg -> item_21663.jpg
-item_21664__a_single_song_dynasty_china__1.jpg -> item_21664.jpg
-item_21665__a_single_song_dynasty_china__1.jpg -> item_21665.jpg
-c41_bg__song_dynasty_china__kaifeng__mov_1.jpg -> capitolo 41 (bg)
-c41_boss_carta__bi_sheng__villain_of_thi_1.jpg -> capitolo 41 (boss_carta)
-c41_boss_sprite__bi_sheng__boss__adult_m_1.jpg -> capitolo 41 (boss_sprite)
-c41_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 41 (map)
-c41_mob0__song_rocket_soldier__super_def_1.jpg -> capitolo 41 (mob0)
-c41_mob0_carta__song_rocket_soldier__fan_1.jpg -> capitolo 41 (mob0_carta)
-c41_mob1__living_movable_type_golem__sup_1.jpg -> capitolo 41 (mob1)
-c41_mob1_carta__living_movable_type_gole_1.jpg -> capitolo 41 (mob1_carta)
-c41_mob2__grand_canal_bandit__super_defo_1.jpg -> capitolo 41 (mob2)
-c41_mob2_carta__grand_canal_bandit__fant_1.jpg -> capitolo 41 (mob2_carta)
-c41_mob3__paper_dragon_kite__super_defor_1.jpg -> capitolo 41 (mob3)
-c41_mob3_carta__paper_dragon_kite__fanta_1.jpg -> capitolo 41 (mob3_carta)
-c41_recluta_carta__li_qingzhao__archer_h_1.jpg -> capitolo 41 (recluta_carta)
-c41_recluta_chibi__li_qingzhao__archer_h_1.jpg -> capitolo 41 (recluta_chibi)
-c41_recluta_suprema__li_qingzhao__archer_1.jpg -> capitolo 41 (recluta_suprema)
-c41_recluta_v1_carta__li_qingzhao__arche_1.jpg -> capitolo 41 (recluta_v1_carta)
-c41_recluta_v1_chibi__li_qingzhao__arche_1.jpg -> capitolo 41 (recluta_v1_chibi)
-c41_bg__song_dynasty_china__kaifeng__mov_2.jpg -> variante bg_c41_v.jpg
-c41_boss_carta__bi_sheng__villain_of_thi_2.jpg -> variante ill_c41_b_v.jpg
-c41_boss_sprite__bi_sheng__boss__adult_m_2.jpg -> variante spr_c41_b_v.webp
-c41_mob0__song_rocket_soldier__super_def_2.jpg -> variante spr_c41_0_v.webp
-c41_mob0_carta__song_rocket_soldier__fan_2.jpg -> variante ill_c41_0_v.jpg
-c41_mob1__living_movable_type_golem__sup_2.jpg -> variante spr_c41_1_v.webp
-c41_mob1_carta__living_movable_type_gole_2.jpg -> variante ill_c41_1_v.jpg
-c41_mob2__grand_canal_bandit__super_defo_2.jpg -> variante spr_c41_2_v.webp
-c41_mob2_carta__grand_canal_bandit__fant_2.jpg -> variante ill_c41_2_v.jpg
-c41_mob3__paper_dragon_kite__super_defor_2.jpg -> variante spr_c41_3_v.webp
-c41_mob3_carta__paper_dragon_kite__fanta_2.jpg -> variante ill_c41_3_v.jpg
-c41_recluta_suprema__li_qingzhao__archer_2.jpg -> variante sup_liqingzhao_v.jpg
-item_21625__a_single_islamic_golden_age__2.jpg -> variante item_21625_v.jpg
-item_21626__a_single_islamic_golden_age__2.jpg -> variante item_21626_v.jpg
-item_21627__a_single_islamic_golden_age__2.jpg -> variante item_21627_v.jpg
-item_21630__a_single_islamic_golden_age__2.jpg -> variante item_21630_v.jpg
-item_21631__a_single_islamic_golden_age__2.jpg -> variante item_21631_v.jpg
-item_21632__a_single_islamic_golden_age__2.jpg -> variante item_21632_v.jpg
-item_21633__a_single_islamic_golden_age__2.jpg -> variante item_21633_v.jpg
-item_21634__a_single_islamic_golden_age__2.jpg -> variante item_21634_v.jpg
-item_21635__a_single_islamic_golden_age__2.jpg -> variante item_21635_v.jpg
-item_21636__a_single_islamic_golden_age__2.jpg -> variante item_21636_v.jpg
-item_21637__a_single_islamic_golden_age__2.jpg -> variante item_21637_v.jpg
-item_21640__a_single_song_dynasty_china__2.jpg -> variante item_21640_v.jpg
-item_21641__a_single_song_dynasty_china__2.jpg -> variante item_21641_v.jpg
-item_21642__a_single_song_dynasty_china__2.jpg -> variante item_21642_v.jpg
-item_21643__a_single_song_dynasty_china__2.jpg -> variante item_21643_v.jpg
-item_21644__a_single_song_dynasty_china__2.jpg -> variante item_21644_v.jpg
-item_21645__a_single_song_dynasty_china__2.jpg -> variante item_21645_v.jpg
-item_21646__a_single_song_dynasty_china__2.jpg -> variante item_21646_v.jpg
-item_21647__a_single_song_dynasty_china__2.jpg -> variante item_21647_v.jpg
-item_21650__a_single_song_dynasty_china__2.jpg -> variante item_21650_v.jpg
-item_21651__a_single_song_dynasty_china__2.jpg -> variante item_21651_v.jpg
-item_21652__a_single_song_dynasty_china__2.jpg -> variante item_21652_v.jpg
-item_21653__a_single_song_dynasty_china__2.jpg -> variante item_21653_v.jpg
-item_21654__a_single_song_dynasty_china__2.jpg -> variante item_21654_v.jpg
-item_21655__a_single_song_dynasty_china__2.jpg -> variante item_21655_v.jpg
-item_21656__a_single_song_dynasty_china__2.jpg -> variante item_21656_v.jpg
-item_21657__a_single_song_dynasty_china__2.jpg -> variante item_21657_v.jpg
-item_21660__a_single_song_dynasty_china__2.jpg -> variante item_21660_v.jpg
-item_21661__a_single_song_dynasty_china__2.jpg -> variante item_21661_v.jpg
-item_21662__a_single_song_dynasty_china__2.jpg -> variante item_21662_v.jpg
-item_21663__a_single_song_dynasty_china__2.jpg -> variante item_21663_v.jpg
-item_21664__a_single_song_dynasty_china__2.jpg -> variante item_21664_v.jpg
-item_21665__a_single_song_dynasty_china__2.jpg -> variante item_21665_v.jpg
+c42_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c42
+c42_recluta_carta__sherazade__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c42
+c42_recluta_chibi__sherazade__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c42
+c42_recluta_v1_carta__sherazade__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c42
+c42_recluta_v1_chibi__sherazade__mage_he_2.jpg -> alternativa non usata, archiviata in art-raw/c42
+item_21666__a_single_song_dynasty_china__1.jpg -> item_21666.jpg
+item_21667__a_single_song_dynasty_china__1.jpg -> item_21667.jpg
+item_21670__a_single_song_dynasty_china__1.jpg -> item_21670.jpg
+item_21671__a_single_song_dynasty_china__1.jpg -> item_21671.jpg
+item_21672__a_single_song_dynasty_china__1.jpg -> item_21672.jpg
+item_21673__a_single_song_dynasty_china__1.jpg -> item_21673.jpg
+item_21674__a_single_song_dynasty_china__1.jpg -> item_21674.jpg
+item_21675__a_single_song_dynasty_china__1.jpg -> item_21675.jpg
+item_21676__a_single_song_dynasty_china__1.jpg -> item_21676.jpg
+item_21677__a_single_song_dynasty_china__1.jpg -> item_21677.jpg
+item_21680__a_single_one_thousand_and_on_1.jpg -> item_21680.jpg
+item_21681__a_single_one_thousand_and_on_1.jpg -> item_21681.jpg
+item_21682__a_single_one_thousand_and_on_1.jpg -> item_21682.jpg
+item_21683__a_single_one_thousand_and_on_1.jpg -> item_21683.jpg
+item_21684__a_single_one_thousand_and_on_1.jpg -> item_21684.jpg
+item_21685__a_single_one_thousand_and_on_1.jpg -> item_21685.jpg
+item_21686__a_single_one_thousand_and_on_1.jpg -> item_21686.jpg
+item_21687__a_single_one_thousand_and_on_1.jpg -> item_21687.jpg
+item_21690__a_single_one_thousand_and_on_1.jpg -> item_21690.jpg
+item_21691__a_single_one_thousand_and_on_1.jpg -> item_21691.jpg
+item_21692__a_single_one_thousand_and_on_1.jpg -> item_21692.jpg
+item_21693__a_single_one_thousand_and_on_1.jpg -> item_21693.jpg
+item_21694__a_single_one_thousand_and_on_1.jpg -> item_21694.jpg
+item_21695__a_single_one_thousand_and_on_1.jpg -> item_21695.jpg
+item_21696__a_single_one_thousand_and_on_1.jpg -> item_21696.jpg
+item_21697__a_single_one_thousand_and_on_1.jpg -> item_21697.jpg
+item_21700__a_single_one_thousand_and_on_1.jpg -> item_21700.jpg
+item_21701__a_single_one_thousand_and_on_1.jpg -> item_21701.jpg
+item_21702__a_single_one_thousand_and_on_1.jpg -> item_21702.jpg
+item_21703__a_single_one_thousand_and_on_1.jpg -> item_21703.jpg
+item_21704__a_single_one_thousand_and_on_1.jpg -> item_21704.jpg
+item_21705__a_single_one_thousand_and_on_1.jpg -> item_21705.jpg
+item_21706__a_single_one_thousand_and_on_1.jpg -> item_21706.jpg
+c42_bg__one_thousand_and_one_nights__bag_1.jpg -> capitolo 42 (bg)
+c42_boss_carta__sindbad__villain_of_this_1.jpg -> capitolo 42 (boss_carta)
+c42_boss_sprite__sindbad__boss__adult_ma_1.jpg -> capitolo 42 (boss_sprite)
+c42_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 42 (map)
+c42_mob0__ifrit_fire_genie__super_deform_1.jpg -> capitolo 42 (mob0)
+c42_mob0_carta__ifrit_fire_genie__fantas_1.jpg -> capitolo 42 (mob0_carta)
+c42_mob1__one_of_the_forty_thieves__supe_1.jpg -> capitolo 42 (mob1)
+c42_mob1_carta__one_of_the_forty_thieves_1.jpg -> capitolo 42 (mob1_carta)
+c42_mob2__giant_roc_bird__super_deformed_1.jpg -> capitolo 42 (mob2)
+c42_mob2_carta__giant_roc_bird__fantasy__1.jpg -> capitolo 42 (mob2_carta)
+c42_mob3__sultan_s_scimitar_guard__super_1.jpg -> capitolo 42 (mob3)
+c42_mob3_carta__sultan_s_scimitar_guard__1.jpg -> capitolo 42 (mob3_carta)
+c42_recluta_carta__sherazade__mage_hero__1.jpg -> capitolo 42 (recluta_carta)
+c42_recluta_chibi__sherazade__mage_hero__1.jpg -> capitolo 42 (recluta_chibi)
+c42_recluta_suprema__sherazade__mage_her_1.jpg -> capitolo 42 (recluta_suprema)
+c42_recluta_v1_carta__sherazade__mage_he_1.jpg -> capitolo 42 (recluta_v1_carta)
+c42_recluta_v1_chibi__sherazade__mage_he_1.jpg -> capitolo 42 (recluta_v1_chibi)
+c42_bg__one_thousand_and_one_nights__bag_2.jpg -> variante bg_c42_v.jpg
+c42_boss_carta__sindbad__villain_of_this_2.jpg -> variante ill_c42_b_v.jpg
+c42_boss_sprite__sindbad__boss__adult_ma_2.jpg -> variante spr_c42_b_v.webp
+c42_mob0__ifrit_fire_genie__super_deform_2.jpg -> variante spr_c42_0_v.webp
+c42_mob0_carta__ifrit_fire_genie__fantas_2.jpg -> variante ill_c42_0_v.jpg
+c42_mob1__one_of_the_forty_thieves__supe_2.jpg -> variante spr_c42_1_v.webp
+c42_mob1_carta__one_of_the_forty_thieves_2.jpg -> variante ill_c42_1_v.jpg
+c42_mob2__giant_roc_bird__super_deformed_2.jpg -> variante spr_c42_2_v.webp
+c42_mob2_carta__giant_roc_bird__fantasy__2.jpg -> variante ill_c42_2_v.jpg
+c42_mob3__sultan_s_scimitar_guard__super_2.jpg -> variante spr_c42_3_v.webp
+c42_mob3_carta__sultan_s_scimitar_guard__2.jpg -> variante ill_c42_3_v.jpg
+c42_recluta_suprema__sherazade__mage_her_2.jpg -> variante sup_sherazade_v.jpg
+item_21666__a_single_song_dynasty_china__2.jpg -> variante item_21666_v.jpg
+item_21667__a_single_song_dynasty_china__2.jpg -> variante item_21667_v.jpg
+item_21670__a_single_song_dynasty_china__2.jpg -> variante item_21670_v.jpg
+item_21671__a_single_song_dynasty_china__2.jpg -> variante item_21671_v.jpg
+item_21672__a_single_song_dynasty_china__2.jpg -> variante item_21672_v.jpg
+item_21673__a_single_song_dynasty_china__2.jpg -> variante item_21673_v.jpg
+item_21674__a_single_song_dynasty_china__2.jpg -> variante item_21674_v.jpg
+item_21675__a_single_song_dynasty_china__2.jpg -> variante item_21675_v.jpg
+item_21676__a_single_song_dynasty_china__2.jpg -> variante item_21676_v.jpg
+item_21677__a_single_song_dynasty_china__2.jpg -> variante item_21677_v.jpg
+item_21680__a_single_one_thousand_and_on_2.jpg -> variante item_21680_v.jpg
+item_21681__a_single_one_thousand_and_on_2.jpg -> variante item_21681_v.jpg
+item_21682__a_single_one_thousand_and_on_2.jpg -> variante item_21682_v.jpg
+item_21683__a_single_one_thousand_and_on_2.jpg -> variante item_21683_v.jpg
+item_21684__a_single_one_thousand_and_on_2.jpg -> variante item_21684_v.jpg
+item_21685__a_single_one_thousand_and_on_2.jpg -> variante item_21685_v.jpg
+item_21686__a_single_one_thousand_and_on_2.jpg -> variante item_21686_v.jpg
+item_21687__a_single_one_thousand_and_on_2.jpg -> variante item_21687_v.jpg
+item_21690__a_single_one_thousand_and_on_2.jpg -> variante item_21690_v.jpg
+item_21691__a_single_one_thousand_and_on_2.jpg -> variante item_21691_v.jpg
+item_21692__a_single_one_thousand_and_on_2.jpg -> variante item_21692_v.jpg
+item_21693__a_single_one_thousand_and_on_2.jpg -> variante item_21693_v.jpg
+item_21694__a_single_one_thousand_and_on_2.jpg -> variante item_21694_v.jpg
+item_21695__a_single_one_thousand_and_on_2.jpg -> variante item_21695_v.jpg
+item_21696__a_single_one_thousand_and_on_2.jpg -> variante item_21696_v.jpg
+item_21697__a_single_one_thousand_and_on_2.jpg -> variante item_21697_v.jpg
+item_21700__a_single_one_thousand_and_on_2.jpg -> variante item_21700_v.jpg
+item_21701__a_single_one_thousand_and_on_2.jpg -> variante item_21701_v.jpg
+item_21702__a_single_one_thousand_and_on_2.jpg -> variante item_21702_v.jpg
+item_21703__a_single_one_thousand_and_on_2.jpg -> variante item_21703_v.jpg
+item_21704__a_single_one_thousand_and_on_2.jpg -> variante item_21704_v.jpg
+item_21705__a_single_one_thousand_and_on_2.jpg -> variante item_21705_v.jpg
+item_21706__a_single_one_thousand_and_on_2.jpg -> variante item_21706_v.jpg
