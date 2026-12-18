@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c50_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c50
-c50_recluta_carta__sorghaghtani_beki__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c50
-c50_recluta_chibi__sorghaghtani_beki__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c50
-c50_recluta_v1_carta__sorghaghtani_beki__2.jpg -> alternativa non usata, archiviata in art-raw/c50
-c50_recluta_v1_chibi__sorghaghtani_beki__2.jpg -> alternativa non usata, archiviata in art-raw/c50
-item_21996__a_single_communes_and_jester_1.jpg -> item_21996.jpg
-item_21997__a_single_communes_and_jester_1.jpg -> item_21997.jpg
-item_22000__a_single_mongol_empire_warri_1.jpg -> item_22000.jpg
-item_22001__a_single_mongol_empire_warri_1.jpg -> item_22001.jpg
-item_22002__a_single_mongol_empire_warri_1.jpg -> item_22002.jpg
-item_22003__a_single_mongol_empire_warri_1.jpg -> item_22003.jpg
-item_22004__a_single_mongol_empire_warri_1.jpg -> item_22004.jpg
-item_22005__a_single_mongol_empire_warri_1.jpg -> item_22005.jpg
-item_22006__a_single_mongol_empire_warri_1.jpg -> item_22006.jpg
-item_22007__a_single_mongol_empire_warri_1.jpg -> item_22007.jpg
-item_22010__a_single_mongol_empire_mage__1.jpg -> item_22010.jpg
-item_22011__a_single_mongol_empire_mage__1.jpg -> item_22011.jpg
-item_22012__a_single_mongol_empire_mage__1.jpg -> item_22012.jpg
-item_22013__a_single_mongol_empire_mage__1.jpg -> item_22013.jpg
-item_22014__a_single_mongol_empire_mage__1.jpg -> item_22014.jpg
-item_22015__a_single_mongol_empire_mage__1.jpg -> item_22015.jpg
-item_22016__a_single_mongol_empire_mage__1.jpg -> item_22016.jpg
-item_22017__a_single_mongol_empire_mage__1.jpg -> item_22017.jpg
-item_22020__a_single_mongol_empire_arche_1.jpg -> item_22020.jpg
-item_22021__a_single_mongol_empire_arche_1.jpg -> item_22021.jpg
-item_22022__a_single_mongol_empire_arche_1.jpg -> item_22022.jpg
-item_22023__a_single_mongol_empire_arche_1.jpg -> item_22023.jpg
-item_22024__a_single_mongol_empire_arche_1.jpg -> item_22024.jpg
-item_22025__a_single_mongol_empire_arche_1.jpg -> item_22025.jpg
-item_22026__a_single_mongol_empire_arche_1.jpg -> item_22026.jpg
-item_22027__a_single_mongol_empire_arche_1.jpg -> item_22027.jpg
-item_22030__a_single_mongol_empire_rogue_1.jpg -> item_22030.jpg
-item_22031__a_single_mongol_empire_rogue_1.jpg -> item_22031.jpg
-item_22032__a_single_mongol_empire_rogue_1.jpg -> item_22032.jpg
-item_22033__a_single_mongol_empire_rogue_1.jpg -> item_22033.jpg
-item_22034__a_single_mongol_empire_rogue_1.jpg -> item_22034.jpg
-item_22035__a_single_mongol_empire_rogue_1.jpg -> item_22035.jpg
-item_22036__a_single_mongol_empire_rogue_1.jpg -> item_22036.jpg
-c50_bg__mongol_empire__steppes__yurts__h_1.jpg -> capitolo 50 (bg)
-c50_boss_carta__gengis_khan__villain_of__1.jpg -> capitolo 50 (boss_carta)
-c50_boss_sprite__gengis_khan__boss__adul_1.jpg -> capitolo 50 (boss_sprite)
-c50_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 50 (map)
-c50_mob0__mongol_horse_archer__super_def_1.jpg -> capitolo 50 (mob0)
-c50_mob0_carta__mongol_horse_archer__fan_1.jpg -> capitolo 50 (mob0_carta)
-c50_mob1__steppe_wolf__super_deformed_ch_1.jpg -> capitolo 50 (mob1)
-c50_mob1_carta__steppe_wolf__fantasy_cre_1.jpg -> capitolo 50 (mob1_carta)
-c50_mob2__golden_eagle__super_deformed_c_1.jpg -> capitolo 50 (mob2)
-c50_mob2_carta__golden_eagle__fantasy_cr_1.jpg -> capitolo 50 (mob2_carta)
-c50_mob3__steppe_wrestler__super_deforme_1.jpg -> capitolo 50 (mob3)
-c50_mob3_carta__steppe_wrestler__fantasy_1.jpg -> capitolo 50 (mob3_carta)
-c50_recluta_carta__sorghaghtani_beki__ar_1.jpg -> capitolo 50 (recluta_carta)
-c50_recluta_chibi__sorghaghtani_beki__ar_1.jpg -> capitolo 50 (recluta_chibi)
-c50_recluta_suprema__sorghaghtani_beki___1.jpg -> capitolo 50 (recluta_suprema)
-c50_recluta_v1_carta__sorghaghtani_beki__1.jpg -> capitolo 50 (recluta_v1_carta)
-c50_recluta_v1_chibi__sorghaghtani_beki__1.jpg -> capitolo 50 (recluta_v1_chibi)
-c50_bg__mongol_empire__steppes__yurts__h_2.jpg -> variante bg_c50_v.jpg
-c50_boss_carta__gengis_khan__villain_of__2.jpg -> variante ill_c50_b_v.jpg
-c50_boss_sprite__gengis_khan__boss__adul_2.jpg -> variante spr_c50_b_v.webp
-c50_mob0__mongol_horse_archer__super_def_2.jpg -> variante spr_c50_0_v.webp
-c50_mob0_carta__mongol_horse_archer__fan_2.jpg -> variante ill_c50_0_v.jpg
-c50_mob1__steppe_wolf__super_deformed_ch_2.jpg -> variante spr_c50_1_v.webp
-c50_mob1_carta__steppe_wolf__fantasy_cre_2.jpg -> variante ill_c50_1_v.jpg
-c50_mob2__golden_eagle__super_deformed_c_2.jpg -> variante spr_c50_2_v.webp
-c50_mob2_carta__golden_eagle__fantasy_cr_2.jpg -> variante ill_c50_2_v.jpg
-c50_mob3__steppe_wrestler__super_deforme_2.jpg -> variante spr_c50_3_v.webp
-c50_mob3_carta__steppe_wrestler__fantasy_2.jpg -> variante ill_c50_3_v.jpg
-c50_recluta_suprema__sorghaghtani_beki___2.jpg -> variante sup_sorghaghtani_v.jpg
-item_21996__a_single_communes_and_jester_2.jpg -> variante item_21996_v.jpg
-item_21997__a_single_communes_and_jester_2.jpg -> variante item_21997_v.jpg
-item_22000__a_single_mongol_empire_warri_2.jpg -> variante item_22000_v.jpg
-item_22001__a_single_mongol_empire_warri_2.jpg -> variante item_22001_v.jpg
-item_22002__a_single_mongol_empire_warri_2.jpg -> variante item_22002_v.jpg
-item_22003__a_single_mongol_empire_warri_2.jpg -> variante item_22003_v.jpg
-item_22004__a_single_mongol_empire_warri_2.jpg -> variante item_22004_v.jpg
-item_22005__a_single_mongol_empire_warri_2.jpg -> variante item_22005_v.jpg
-item_22006__a_single_mongol_empire_warri_2.jpg -> variante item_22006_v.jpg
-item_22007__a_single_mongol_empire_warri_2.jpg -> variante item_22007_v.jpg
-item_22010__a_single_mongol_empire_mage__2.jpg -> variante item_22010_v.jpg
-item_22011__a_single_mongol_empire_mage__2.jpg -> variante item_22011_v.jpg
-item_22012__a_single_mongol_empire_mage__2.jpg -> variante item_22012_v.jpg
-item_22013__a_single_mongol_empire_mage__2.jpg -> variante item_22013_v.jpg
-item_22014__a_single_mongol_empire_mage__2.jpg -> variante item_22014_v.jpg
-item_22015__a_single_mongol_empire_mage__2.jpg -> variante item_22015_v.jpg
-item_22016__a_single_mongol_empire_mage__2.jpg -> variante item_22016_v.jpg
-item_22017__a_single_mongol_empire_mage__2.jpg -> variante item_22017_v.jpg
-item_22020__a_single_mongol_empire_arche_2.jpg -> variante item_22020_v.jpg
-item_22021__a_single_mongol_empire_arche_2.jpg -> variante item_22021_v.jpg
-item_22022__a_single_mongol_empire_arche_2.jpg -> variante item_22022_v.jpg
-item_22023__a_single_mongol_empire_arche_2.jpg -> variante item_22023_v.jpg
-item_22024__a_single_mongol_empire_arche_2.jpg -> variante item_22024_v.jpg
-item_22025__a_single_mongol_empire_arche_2.jpg -> variante item_22025_v.jpg
-item_22026__a_single_mongol_empire_arche_2.jpg -> variante item_22026_v.jpg
-item_22027__a_single_mongol_empire_arche_2.jpg -> variante item_22027_v.jpg
-item_22030__a_single_mongol_empire_rogue_2.jpg -> variante item_22030_v.jpg
-item_22031__a_single_mongol_empire_rogue_2.jpg -> variante item_22031_v.jpg
-item_22032__a_single_mongol_empire_rogue_2.jpg -> variante item_22032_v.jpg
-item_22033__a_single_mongol_empire_rogue_2.jpg -> variante item_22033_v.jpg
-item_22034__a_single_mongol_empire_rogue_2.jpg -> variante item_22034_v.jpg
-item_22035__a_single_mongol_empire_rogue_2.jpg -> variante item_22035_v.jpg
-item_22036__a_single_mongol_empire_rogue_2.jpg -> variante item_22036_v.jpg
+c51_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c51
+c51_recluta_carta__s__hayato__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c51
+c51_recluta_chibi__s__hayato__archer_her_2.jpg -> alternativa non usata, archiviata in art-raw/c51
+c51_recluta_v1_carta__s__hayato__archer__2.jpg -> alternativa non usata, archiviata in art-raw/c51
+c51_recluta_v1_chibi__s__hayato__archer__2.jpg -> alternativa non usata, archiviata in art-raw/c51
+item_22037__a_single_mongol_empire_rogue_1.jpg -> item_22037.jpg
+item_22040__a_single_steppes_and_xanadu__1.jpg -> item_22040.jpg
+item_22041__a_single_steppes_and_xanadu__1.jpg -> item_22041.jpg
+item_22042__a_single_steppes_and_xanadu__1.jpg -> item_22042.jpg
+item_22043__a_single_steppes_and_xanadu__1.jpg -> item_22043.jpg
+item_22044__a_single_steppes_and_xanadu__1.jpg -> item_22044.jpg
+item_22045__a_single_steppes_and_xanadu__1.jpg -> item_22045.jpg
+item_22046__a_single_steppes_and_xanadu__1.jpg -> item_22046.jpg
+item_22047__a_single_steppes_and_xanadu__1.jpg -> item_22047.jpg
+item_22050__a_single_steppes_and_xanadu__1.jpg -> item_22050.jpg
+item_22051__a_single_steppes_and_xanadu__1.jpg -> item_22051.jpg
+item_22052__a_single_steppes_and_xanadu__1.jpg -> item_22052.jpg
+item_22053__a_single_steppes_and_xanadu__1.jpg -> item_22053.jpg
+item_22054__a_single_steppes_and_xanadu__1.jpg -> item_22054.jpg
+item_22055__a_single_steppes_and_xanadu__1.jpg -> item_22055.jpg
+item_22056__a_single_steppes_and_xanadu__1.jpg -> item_22056.jpg
+item_22057__a_single_steppes_and_xanadu__1.jpg -> item_22057.jpg
+item_22060__a_single_steppes_and_xanadu__1.jpg -> item_22060.jpg
+item_22061__a_single_steppes_and_xanadu__1.jpg -> item_22061.jpg
+item_22062__a_single_steppes_and_xanadu__1.jpg -> item_22062.jpg
+item_22063__a_single_steppes_and_xanadu__1.jpg -> item_22063.jpg
+item_22064__a_single_steppes_and_xanadu__1.jpg -> item_22064.jpg
+item_22065__a_single_steppes_and_xanadu__1.jpg -> item_22065.jpg
+item_22066__a_single_steppes_and_xanadu__1.jpg -> item_22066.jpg
+item_22067__a_single_steppes_and_xanadu__1.jpg -> item_22067.jpg
+item_22070__a_single_steppes_and_xanadu__1.jpg -> item_22070.jpg
+item_22071__a_single_steppes_and_xanadu__1.jpg -> item_22071.jpg
+item_22072__a_single_steppes_and_xanadu__1.jpg -> item_22072.jpg
+item_22073__a_single_steppes_and_xanadu__1.jpg -> item_22073.jpg
+item_22074__a_single_steppes_and_xanadu__1.jpg -> item_22074.jpg
+item_22075__a_single_steppes_and_xanadu__1.jpg -> item_22075.jpg
+item_22076__a_single_steppes_and_xanadu__1.jpg -> item_22076.jpg
+item_22077__a_single_steppes_and_xanadu__1.jpg -> item_22077.jpg
+c51_bg__steppes_and_xanadu__kublai_palac_1.jpg -> capitolo 51 (bg)
+c51_boss_carta__khutulun__villain_of_thi_1.jpg -> capitolo 51 (boss_carta)
+c51_boss_sprite__khutulun__boss__stunnin_1.jpg -> capitolo 51 (boss_sprite)
+c51_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 51 (map)
+c51_mob0__tsushima_samurai__super_deform_1.jpg -> capitolo 51 (mob0)
+c51_mob0_carta__tsushima_samurai__fantas_1.jpg -> capitolo 51 (mob0_carta)
+c51_mob1__xanadu_palace_guard__super_def_1.jpg -> capitolo 51 (mob1)
+c51_mob1_carta__xanadu_palace_guard__fan_1.jpg -> capitolo 51 (mob1_carta)
+c51_mob2__mongol_wrestler__super_deforme_1.jpg -> capitolo 51 (mob2)
+c51_mob2_carta__mongol_wrestler__fantasy_1.jpg -> capitolo 51 (mob2_carta)
+c51_mob3__kamikaze_wind_spirit__super_de_1.jpg -> capitolo 51 (mob3)
+c51_mob3_carta__kamikaze_wind_spirit__fa_1.jpg -> capitolo 51 (mob3_carta)
+c51_recluta_carta__s__hayato__archer_her_1.jpg -> capitolo 51 (recluta_carta)
+c51_recluta_chibi__s__hayato__archer_her_1.jpg -> capitolo 51 (recluta_chibi)
+c51_recluta_suprema__s__hayato__archer_h_1.jpg -> capitolo 51 (recluta_suprema)
+c51_recluta_v1_carta__s__hayato__archer__1.jpg -> capitolo 51 (recluta_v1_carta)
+c51_recluta_v1_chibi__s__hayato__archer__1.jpg -> capitolo 51 (recluta_v1_chibi)
+c51_bg__steppes_and_xanadu__kublai_palac_2.jpg -> variante bg_c51_v.jpg
+c51_boss_carta__khutulun__villain_of_thi_2.jpg -> variante ill_c51_b_v.jpg
+c51_boss_sprite__khutulun__boss__stunnin_2.jpg -> variante spr_c51_b_v.webp
+c51_mob0__tsushima_samurai__super_deform_2.jpg -> variante spr_c51_0_v.webp
+c51_mob0_carta__tsushima_samurai__fantas_2.jpg -> variante ill_c51_0_v.jpg
+c51_mob1__xanadu_palace_guard__super_def_2.jpg -> variante spr_c51_1_v.webp
+c51_mob1_carta__xanadu_palace_guard__fan_2.jpg -> variante ill_c51_1_v.jpg
+c51_mob2__mongol_wrestler__super_deforme_2.jpg -> variante spr_c51_2_v.webp
+c51_mob2_carta__mongol_wrestler__fantasy_2.jpg -> variante ill_c51_2_v.jpg
+c51_mob3__kamikaze_wind_spirit__super_de_2.jpg -> variante spr_c51_3_v.webp
+c51_mob3_carta__kamikaze_wind_spirit__fa_2.jpg -> variante ill_c51_3_v.jpg
+c51_recluta_suprema__s__hayato__archer_h_2.jpg -> variante sup_sohayato_v.jpg
+item_22037__a_single_mongol_empire_rogue_2.jpg -> variante item_22037_v.jpg
+item_22040__a_single_steppes_and_xanadu__2.jpg -> variante item_22040_v.jpg
+item_22041__a_single_steppes_and_xanadu__2.jpg -> variante item_22041_v.jpg
+item_22042__a_single_steppes_and_xanadu__2.jpg -> variante item_22042_v.jpg
+item_22043__a_single_steppes_and_xanadu__2.jpg -> variante item_22043_v.jpg
+item_22044__a_single_steppes_and_xanadu__2.jpg -> variante item_22044_v.jpg
+item_22045__a_single_steppes_and_xanadu__2.jpg -> variante item_22045_v.jpg
+item_22046__a_single_steppes_and_xanadu__2.jpg -> variante item_22046_v.jpg
+item_22047__a_single_steppes_and_xanadu__2.jpg -> variante item_22047_v.jpg
+item_22050__a_single_steppes_and_xanadu__2.jpg -> variante item_22050_v.jpg
+item_22051__a_single_steppes_and_xanadu__2.jpg -> variante item_22051_v.jpg
+item_22052__a_single_steppes_and_xanadu__2.jpg -> variante item_22052_v.jpg
+item_22053__a_single_steppes_and_xanadu__2.jpg -> variante item_22053_v.jpg
+item_22054__a_single_steppes_and_xanadu__2.jpg -> variante item_22054_v.jpg
+item_22055__a_single_steppes_and_xanadu__2.jpg -> variante item_22055_v.jpg
+item_22056__a_single_steppes_and_xanadu__2.jpg -> variante item_22056_v.jpg
+item_22057__a_single_steppes_and_xanadu__2.jpg -> variante item_22057_v.jpg
+item_22060__a_single_steppes_and_xanadu__2.jpg -> variante item_22060_v.jpg
+item_22061__a_single_steppes_and_xanadu__2.jpg -> variante item_22061_v.jpg
+item_22062__a_single_steppes_and_xanadu__2.jpg -> variante item_22062_v.jpg
+item_22063__a_single_steppes_and_xanadu__2.jpg -> variante item_22063_v.jpg
+item_22064__a_single_steppes_and_xanadu__2.jpg -> variante item_22064_v.jpg
+item_22065__a_single_steppes_and_xanadu__2.jpg -> variante item_22065_v.jpg
+item_22066__a_single_steppes_and_xanadu__2.jpg -> variante item_22066_v.jpg
+item_22067__a_single_steppes_and_xanadu__2.jpg -> variante item_22067_v.jpg
+item_22070__a_single_steppes_and_xanadu__2.jpg -> variante item_22070_v.jpg
+item_22071__a_single_steppes_and_xanadu__2.jpg -> variante item_22071_v.jpg
+item_22072__a_single_steppes_and_xanadu__2.jpg -> variante item_22072_v.jpg
+item_22073__a_single_steppes_and_xanadu__2.jpg -> variante item_22073_v.jpg
+item_22074__a_single_steppes_and_xanadu__2.jpg -> variante item_22074_v.jpg
+item_22075__a_single_steppes_and_xanadu__2.jpg -> variante item_22075_v.jpg
+item_22076__a_single_steppes_and_xanadu__2.jpg -> variante item_22076_v.jpg
+item_22077__a_single_steppes_and_xanadu__2.jpg -> variante item_22077_v.jpg
