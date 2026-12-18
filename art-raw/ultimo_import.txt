@@ -1,46 +1,13 @@
 Ultimo import automatico
 
-c65_recluta_chibi__barone_di_m_nchhausen_2.jpg -> alternativa non usata, archiviata in art-raw/c65
-c65_recluta_v1_carta__barone_di_m_nchhau_2.jpg -> alternativa non usata, archiviata in art-raw/c65
-c65_recluta_v1_chibi__barone_di_m_nchhau_2.jpg -> alternativa non usata, archiviata in art-raw/c65
-c66_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c66
-c66_recluta_carta__izumo_no_okuni__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c66
-c66_recluta_chibi__izumo_no_okuni__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c66
 c66_recluta_v1_carta__izumo_no_okuni__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c66
 c66_recluta_v1_chibi__izumo_no_okuni__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c66
 c67_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c67
-item_22600__a_single_clockpunk_astronomy_1.jpg -> item_22600.jpg
-item_22601__a_single_clockpunk_astronomy_1.jpg -> item_22601.jpg
-item_22602__a_single_clockpunk_astronomy_1.jpg -> item_22602.jpg
-item_22603__a_single_clockpunk_astronomy_1.jpg -> item_22603.jpg
-item_22604__a_single_clockpunk_astronomy_1.jpg -> item_22604.jpg
-item_22605__a_single_clockpunk_astronomy_1.jpg -> item_22605.jpg
-item_22606__a_single_clockpunk_astronomy_1.jpg -> item_22606.jpg
-item_22607__a_single_clockpunk_astronomy_1.jpg -> item_22607.jpg
-item_22610__a_single_clockpunk_astronomy_1.jpg -> item_22610.jpg
-item_22611__a_single_clockpunk_astronomy_1.jpg -> item_22611.jpg
-item_22612__a_single_clockpunk_astronomy_1.jpg -> item_22612.jpg
-item_22613__a_single_clockpunk_astronomy_1.jpg -> item_22613.jpg
-item_22614__a_single_clockpunk_astronomy_1.jpg -> item_22614.jpg
-item_22615__a_single_clockpunk_astronomy_1.jpg -> item_22615.jpg
-item_22616__a_single_clockpunk_astronomy_1.jpg -> item_22616.jpg
-item_22617__a_single_clockpunk_astronomy_1.jpg -> item_22617.jpg
-item_22620__a_single_clockpunk_astronomy_1.jpg -> item_22620.jpg
-item_22621__a_single_clockpunk_astronomy_1.jpg -> item_22621.jpg
-item_22622__a_single_clockpunk_astronomy_1.jpg -> item_22622.jpg
-item_22623__a_single_clockpunk_astronomy_1.jpg -> item_22623.jpg
-item_22624__a_single_clockpunk_astronomy_1.jpg -> item_22624.jpg
-item_22625__a_single_clockpunk_astronomy_1.jpg -> item_22625.jpg
-item_22626__a_single_clockpunk_astronomy_1.jpg -> item_22626.jpg
-item_22627__a_single_clockpunk_astronomy_1.jpg -> item_22627.jpg
-item_22630__a_single_clockpunk_astronomy_1.jpg -> item_22630.jpg
-item_22631__a_single_clockpunk_astronomy_1.jpg -> item_22631.jpg
-item_22632__a_single_clockpunk_astronomy_1.jpg -> item_22632.jpg
-item_22633__a_single_clockpunk_astronomy_1.jpg -> item_22633.jpg
-item_22634__a_single_clockpunk_astronomy_1.jpg -> item_22634.jpg
-item_22635__a_single_clockpunk_astronomy_1.jpg -> item_22635.jpg
-item_22636__a_single_clockpunk_astronomy_1.jpg -> item_22636.jpg
-item_22637__a_single_clockpunk_astronomy_1.jpg -> item_22637.jpg
+c68_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c68
+c68_recluta_carta__cardinale_richelieu___2.jpg -> alternativa non usata, archiviata in art-raw/c68
+c68_recluta_chibi__cardinale_richelieu___2.jpg -> alternativa non usata, archiviata in art-raw/c68
+c68_recluta_v1_carta__cardinale_richelie_2.jpg -> alternativa non usata, archiviata in art-raw/c68
+c68_recluta_v1_chibi__cardinale_richelie_2.jpg -> alternativa non usata, archiviata in art-raw/c68
 item_22640__a_single_edo_japan_warrior_s_1.jpg -> item_22640.jpg
 item_22641__a_single_edo_japan_warrior_s_1.jpg -> item_22641.jpg
 item_22642__a_single_edo_japan_warrior_s_1.jpg -> item_22642.jpg
@@ -76,24 +43,59 @@ item_22677__a_single_edo_japan_rogue_s_b_1.jpg -> item_22677.jpg
 item_22680__a_single_edo_y_kai_folklore__1.jpg -> item_22680.jpg
 item_22681__a_single_edo_y_kai_folklore__1.jpg -> item_22681.jpg
 item_22682__a_single_edo_y_kai_folklore__1.jpg -> item_22682.jpg
-c65_recluta_chibi__barone_di_m_nchhausen_1.jpg -> capitolo 65 (recluta_chibi)
-c65_recluta_suprema__barone_di_m_nchhaus_1.jpg -> capitolo 65 (recluta_suprema)
-c65_recluta_v1_carta__barone_di_m_nchhau_1.jpg -> capitolo 65 (recluta_v1_carta)
-c65_recluta_v1_chibi__barone_di_m_nchhau_1.jpg -> capitolo 65 (recluta_v1_chibi)
-c66_bg__edo_japan__kabuki_theatre__tokug_1.jpg -> capitolo 66 (bg)
-c66_boss_carta__tokugawa_ieyasu__villain_1.jpg -> capitolo 66 (boss_carta)
-c66_boss_sprite__tokugawa_ieyasu__boss___1.jpg -> capitolo 66 (boss_sprite)
-c66_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 66 (map)
-c66_mob0__ronin__super_deformed_chibi_ga_1.jpg -> capitolo 66 (mob0)
-c66_mob0_carta__ronin__fantasy_creature__1.jpg -> capitolo 66 (mob0_carta)
-c66_mob1__ninja__super_deformed_chibi_ga_1.jpg -> capitolo 66 (mob1)
-c66_mob1_carta__ninja__fantasy_creature__1.jpg -> capitolo 66 (mob1_carta)
-c66_mob2__tokugawa_samurai__super_deform_1.jpg -> capitolo 66 (mob2)
-c66_mob2_carta__tokugawa_samurai__fantas_1.jpg -> capitolo 66 (mob2_carta)
-c66_mob3__kabuki_actor_warrior__super_de_1.jpg -> capitolo 66 (mob3)
-c66_mob3_carta__kabuki_actor_warrior__fa_1.jpg -> capitolo 66 (mob3_carta)
-c66_recluta_carta__izumo_no_okuni__rogue_1.jpg -> capitolo 66 (recluta_carta)
-c66_recluta_chibi__izumo_no_okuni__rogue_1.jpg -> capitolo 66 (recluta_chibi)
+item_22683__a_single_edo_y_kai_folklore__1.jpg -> item_22683.jpg
+item_22684__a_single_edo_y_kai_folklore__1.jpg -> item_22684.jpg
+item_22685__a_single_edo_y_kai_folklore__1.jpg -> item_22685.jpg
+item_22686__a_single_edo_y_kai_folklore__1.jpg -> item_22686.jpg
+item_22687__a_single_edo_y_kai_folklore__1.jpg -> item_22687.jpg
+item_22690__a_single_edo_y_kai_folklore__1.jpg -> item_22690.jpg
+item_22691__a_single_edo_y_kai_folklore__1.jpg -> item_22691.jpg
+item_22692__a_single_edo_y_kai_folklore__1.jpg -> item_22692.jpg
+item_22693__a_single_edo_y_kai_folklore__1.jpg -> item_22693.jpg
+item_22694__a_single_edo_y_kai_folklore__1.jpg -> item_22694.jpg
+item_22695__a_single_edo_y_kai_folklore__1.jpg -> item_22695.jpg
+item_22696__a_single_edo_y_kai_folklore__1.jpg -> item_22696.jpg
+item_22697__a_single_edo_y_kai_folklore__1.jpg -> item_22697.jpg
+item_22700__a_single_edo_y_kai_folklore__1.jpg -> item_22700.jpg
+item_22701__a_single_edo_y_kai_folklore__1.jpg -> item_22701.jpg
+item_22702__a_single_edo_y_kai_folklore__1.jpg -> item_22702.jpg
+item_22703__a_single_edo_y_kai_folklore__1.jpg -> item_22703.jpg
+item_22704__a_single_edo_y_kai_folklore__1.jpg -> item_22704.jpg
+item_22705__a_single_edo_y_kai_folklore__1.jpg -> item_22705.jpg
+item_22706__a_single_edo_y_kai_folklore__1.jpg -> item_22706.jpg
+item_22707__a_single_edo_y_kai_folklore__1.jpg -> item_22707.jpg
+item_22710__a_single_edo_y_kai_folklore__1.jpg -> item_22710.jpg
+item_22711__a_single_edo_y_kai_folklore__1.jpg -> item_22711.jpg
+item_22712__a_single_edo_y_kai_folklore__1.jpg -> item_22712.jpg
+item_22713__a_single_edo_y_kai_folklore__1.jpg -> item_22713.jpg
+item_22714__a_single_edo_y_kai_folklore__1.jpg -> item_22714.jpg
+item_22715__a_single_edo_y_kai_folklore__1.jpg -> item_22715.jpg
+item_22716__a_single_edo_y_kai_folklore__1.jpg -> item_22716.jpg
+item_22717__a_single_edo_y_kai_folklore__1.jpg -> item_22717.jpg
+item_22720__a_single_thirty_years__war_w_1.jpg -> item_22720.jpg
+item_22721__a_single_thirty_years__war_w_1.jpg -> item_22721.jpg
+item_22722__a_single_thirty_years__war_w_1.jpg -> item_22722.jpg
+item_22723__a_single_thirty_years__war_w_1.jpg -> item_22723.jpg
+item_22724__a_single_thirty_years__war_w_1.jpg -> item_22724.jpg
+item_22725__a_single_thirty_years__war_w_1.jpg -> item_22725.jpg
+item_22726__a_single_thirty_years__war_w_1.jpg -> item_22726.jpg
+item_22727__a_single_thirty_years__war_w_1.jpg -> item_22727.jpg
+item_22730__a_single_thirty_years__war_m_1.jpg -> item_22730.jpg
+item_22731__a_single_thirty_years__war_m_1.jpg -> item_22731.jpg
+item_22732__a_single_thirty_years__war_m_1.jpg -> item_22732.jpg
+item_22733__a_single_thirty_years__war_m_1.jpg -> item_22733.jpg
+item_22734__a_single_thirty_years__war_m_1.jpg -> item_22734.jpg
+item_22735__a_single_thirty_years__war_m_1.jpg -> item_22735.jpg
+item_22736__a_single_thirty_years__war_m_1.jpg -> item_22736.jpg
+item_22737__a_single_thirty_years__war_m_1.jpg -> item_22737.jpg
+item_22740__a_single_thirty_years__war_a_1.jpg -> item_22740.jpg
+item_22741__a_single_thirty_years__war_a_1.jpg -> item_22741.jpg
+item_22742__a_single_thirty_years__war_a_1.jpg -> item_22742.jpg
+item_22743__a_single_thirty_years__war_a_1.jpg -> item_22743.jpg
+item_22744__a_single_thirty_years__war_a_1.jpg -> item_22744.jpg
+item_22745__a_single_thirty_years__war_a_1.jpg -> item_22745.jpg
+item_22746__a_single_thirty_years__war_a_1.jpg -> item_22746.jpg
+item_22747__a_single_thirty_years__war_a_1.jpg -> item_22747.jpg
 c66_recluta_suprema__izumo_no_okuni__rog_1.jpg -> capitolo 66 (recluta_suprema)
 c66_recluta_v1_carta__izumo_no_okuni__ro_1.jpg -> capitolo 66 (recluta_v1_carta)
 c66_recluta_v1_chibi__izumo_no_okuni__ro_1.jpg -> capitolo 66 (recluta_v1_chibi)
@@ -109,18 +111,23 @@ c67_mob2__chochin_obake_lantern__super_d_1.jpg -> capitolo 67 (mob2)
 c67_mob2_carta__chochin_obake_lantern__f_1.jpg -> capitolo 67 (mob2_carta)
 c67_mob3__tengu__super_deformed_chibi_ga_1.jpg -> capitolo 67 (mob3)
 c67_mob3_carta__tengu__fantasy_creature__1.jpg -> capitolo 67 (mob3_carta)
-c65_recluta_suprema__barone_di_m_nchhaus_2.jpg -> variante sup_munchhausen_v.jpg
-c66_bg__edo_japan__kabuki_theatre__tokug_2.jpg -> variante bg_c66_v.jpg
-c66_boss_carta__tokugawa_ieyasu__villain_2.jpg -> variante ill_c66_b_v.jpg
-c66_boss_sprite__tokugawa_ieyasu__boss___2.jpg -> variante spr_c66_b_v.webp
-c66_mob0__ronin__super_deformed_chibi_ga_2.jpg -> variante spr_c66_0_v.webp
-c66_mob0_carta__ronin__fantasy_creature__2.jpg -> variante ill_c66_0_v.jpg
-c66_mob1__ninja__super_deformed_chibi_ga_2.jpg -> variante spr_c66_1_v.webp
-c66_mob1_carta__ninja__fantasy_creature__2.jpg -> variante ill_c66_1_v.jpg
-c66_mob2__tokugawa_samurai__super_deform_2.jpg -> variante spr_c66_2_v.webp
-c66_mob2_carta__tokugawa_samurai__fantas_2.jpg -> variante ill_c66_2_v.jpg
-c66_mob3__kabuki_actor_warrior__super_de_2.jpg -> variante spr_c66_3_v.webp
-c66_mob3_carta__kabuki_actor_warrior__fa_2.jpg -> variante ill_c66_3_v.jpg
+c68_bg__thirty_years__war__richelieu_s_f_1.jpg -> capitolo 68 (bg)
+c68_boss_carta__cristina_di_svezia__vill_1.jpg -> capitolo 68 (boss_carta)
+c68_boss_sprite__cristina_di_svezia__bos_1.jpg -> capitolo 68 (boss_sprite)
+c68_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 68 (map)
+c68_mob0__musketeer__super_deformed_chib_1.jpg -> capitolo 68 (mob0)
+c68_mob0_carta__musketeer__fantasy_creat_1.jpg -> capitolo 68 (mob0_carta)
+c68_mob1__cuirassier__super_deformed_chi_1.jpg -> capitolo 68 (mob1)
+c68_mob1_carta__cuirassier__fantasy_crea_1.jpg -> capitolo 68 (mob1_carta)
+c68_mob2__pikeman__super_deformed_chibi__1.jpg -> capitolo 68 (mob2)
+c68_mob2_carta__pikeman__fantasy_creatur_1.jpg -> capitolo 68 (mob2_carta)
+c68_mob3__cardinal_s_spy__super_deformed_1.jpg -> capitolo 68 (mob3)
+c68_mob3_carta__cardinal_s_spy__fantasy__1.jpg -> capitolo 68 (mob3_carta)
+c68_recluta_carta__cardinale_richelieu___1.jpg -> capitolo 68 (recluta_carta)
+c68_recluta_chibi__cardinale_richelieu___1.jpg -> capitolo 68 (recluta_chibi)
+c68_recluta_suprema__cardinale_richelieu_1.jpg -> capitolo 68 (recluta_suprema)
+c68_recluta_v1_carta__cardinale_richelie_1.jpg -> capitolo 68 (recluta_v1_carta)
+c68_recluta_v1_chibi__cardinale_richelie_1.jpg -> capitolo 68 (recluta_v1_chibi)
 c66_recluta_suprema__izumo_no_okuni__rog_2.jpg -> variante sup_okuni_v.jpg
 c67_bg__edo_y_kai_folklore__haunted_temp_2.jpg -> variante bg_c67_v.jpg
 c67_boss_carta__miyamoto_musashi__villai_2.jpg -> variante ill_c67_b_v.jpg
@@ -133,38 +140,18 @@ c67_mob2__chochin_obake_lantern__super_d_2.jpg -> variante spr_c67_2_v.webp
 c67_mob2_carta__chochin_obake_lantern__f_2.jpg -> variante ill_c67_2_v.jpg
 c67_mob3__tengu__super_deformed_chibi_ga_2.jpg -> variante spr_c67_3_v.webp
 c67_mob3_carta__tengu__fantasy_creature__2.jpg -> variante ill_c67_3_v.jpg
-item_22600__a_single_clockpunk_astronomy_2.jpg -> variante item_22600_v.jpg
-item_22601__a_single_clockpunk_astronomy_2.jpg -> variante item_22601_v.jpg
-item_22602__a_single_clockpunk_astronomy_2.jpg -> variante item_22602_v.jpg
-item_22603__a_single_clockpunk_astronomy_2.jpg -> variante item_22603_v.jpg
-item_22604__a_single_clockpunk_astronomy_2.jpg -> variante item_22604_v.jpg
-item_22605__a_single_clockpunk_astronomy_2.jpg -> variante item_22605_v.jpg
-item_22606__a_single_clockpunk_astronomy_2.jpg -> variante item_22606_v.jpg
-item_22607__a_single_clockpunk_astronomy_2.jpg -> variante item_22607_v.jpg
-item_22610__a_single_clockpunk_astronomy_2.jpg -> variante item_22610_v.jpg
-item_22611__a_single_clockpunk_astronomy_2.jpg -> variante item_22611_v.jpg
-item_22612__a_single_clockpunk_astronomy_2.jpg -> variante item_22612_v.jpg
-item_22613__a_single_clockpunk_astronomy_2.jpg -> variante item_22613_v.jpg
-item_22614__a_single_clockpunk_astronomy_2.jpg -> variante item_22614_v.jpg
-item_22615__a_single_clockpunk_astronomy_2.jpg -> variante item_22615_v.jpg
-item_22616__a_single_clockpunk_astronomy_2.jpg -> variante item_22616_v.jpg
-item_22617__a_single_clockpunk_astronomy_2.jpg -> variante item_22617_v.jpg
-item_22620__a_single_clockpunk_astronomy_2.jpg -> variante item_22620_v.jpg
-item_22621__a_single_clockpunk_astronomy_2.jpg -> variante item_22621_v.jpg
-item_22622__a_single_clockpunk_astronomy_2.jpg -> variante item_22622_v.jpg
-item_22623__a_single_clockpunk_astronomy_2.jpg -> variante item_22623_v.jpg
-item_22624__a_single_clockpunk_astronomy_2.jpg -> variante item_22624_v.jpg
-item_22625__a_single_clockpunk_astronomy_2.jpg -> variante item_22625_v.jpg
-item_22626__a_single_clockpunk_astronomy_2.jpg -> variante item_22626_v.jpg
-item_22627__a_single_clockpunk_astronomy_2.jpg -> variante item_22627_v.jpg
-item_22630__a_single_clockpunk_astronomy_2.jpg -> variante item_22630_v.jpg
-item_22631__a_single_clockpunk_astronomy_2.jpg -> variante item_22631_v.jpg
-item_22632__a_single_clockpunk_astronomy_2.jpg -> variante item_22632_v.jpg
-item_22633__a_single_clockpunk_astronomy_2.jpg -> variante item_22633_v.jpg
-item_22634__a_single_clockpunk_astronomy_2.jpg -> variante item_22634_v.jpg
-item_22635__a_single_clockpunk_astronomy_2.jpg -> variante item_22635_v.jpg
-item_22636__a_single_clockpunk_astronomy_2.jpg -> variante item_22636_v.jpg
-item_22637__a_single_clockpunk_astronomy_2.jpg -> variante item_22637_v.jpg
+c68_bg__thirty_years__war__richelieu_s_f_2.jpg -> variante bg_c68_v.jpg
+c68_boss_carta__cristina_di_svezia__vill_2.jpg -> variante ill_c68_b_v.jpg
+c68_boss_sprite__cristina_di_svezia__bos_2.jpg -> variante spr_c68_b_v.webp
+c68_mob0__musketeer__super_deformed_chib_2.jpg -> variante spr_c68_0_v.webp
+c68_mob0_carta__musketeer__fantasy_creat_2.jpg -> variante ill_c68_0_v.jpg
+c68_mob1__cuirassier__super_deformed_chi_2.jpg -> variante spr_c68_1_v.webp
+c68_mob1_carta__cuirassier__fantasy_crea_2.jpg -> variante ill_c68_1_v.jpg
+c68_mob2__pikeman__super_deformed_chibi__2.jpg -> variante spr_c68_2_v.webp
+c68_mob2_carta__pikeman__fantasy_creatur_2.jpg -> variante ill_c68_2_v.jpg
+c68_mob3__cardinal_s_spy__super_deformed_2.jpg -> variante spr_c68_3_v.webp
+c68_mob3_carta__cardinal_s_spy__fantasy__2.jpg -> variante ill_c68_3_v.jpg
+c68_recluta_suprema__cardinale_richelieu_2.jpg -> variante sup_richelieu_v.jpg
 item_22640__a_single_edo_japan_warrior_s_2.jpg -> variante item_22640_v.jpg
 item_22641__a_single_edo_japan_warrior_s_2.jpg -> variante item_22641_v.jpg
 item_22642__a_single_edo_japan_warrior_s_2.jpg -> variante item_22642_v.jpg
@@ -200,3 +187,56 @@ item_22677__a_single_edo_japan_rogue_s_b_2.jpg -> variante item_22677_v.jpg
 item_22680__a_single_edo_y_kai_folklore__2.jpg -> variante item_22680_v.jpg
 item_22681__a_single_edo_y_kai_folklore__2.jpg -> variante item_22681_v.jpg
 item_22682__a_single_edo_y_kai_folklore__2.jpg -> variante item_22682_v.jpg
+item_22683__a_single_edo_y_kai_folklore__2.jpg -> variante item_22683_v.jpg
+item_22684__a_single_edo_y_kai_folklore__2.jpg -> variante item_22684_v.jpg
+item_22685__a_single_edo_y_kai_folklore__2.jpg -> variante item_22685_v.jpg
+item_22686__a_single_edo_y_kai_folklore__2.jpg -> variante item_22686_v.jpg
+item_22687__a_single_edo_y_kai_folklore__2.jpg -> variante item_22687_v.jpg
+item_22690__a_single_edo_y_kai_folklore__2.jpg -> variante item_22690_v.jpg
+item_22691__a_single_edo_y_kai_folklore__2.jpg -> variante item_22691_v.jpg
+item_22692__a_single_edo_y_kai_folklore__2.jpg -> variante item_22692_v.jpg
+item_22693__a_single_edo_y_kai_folklore__2.jpg -> variante item_22693_v.jpg
+item_22694__a_single_edo_y_kai_folklore__2.jpg -> variante item_22694_v.jpg
+item_22695__a_single_edo_y_kai_folklore__2.jpg -> variante item_22695_v.jpg
+item_22696__a_single_edo_y_kai_folklore__2.jpg -> variante item_22696_v.jpg
+item_22697__a_single_edo_y_kai_folklore__2.jpg -> variante item_22697_v.jpg
+item_22700__a_single_edo_y_kai_folklore__2.jpg -> variante item_22700_v.jpg
+item_22701__a_single_edo_y_kai_folklore__2.jpg -> variante item_22701_v.jpg
+item_22702__a_single_edo_y_kai_folklore__2.jpg -> variante item_22702_v.jpg
+item_22703__a_single_edo_y_kai_folklore__2.jpg -> variante item_22703_v.jpg
+item_22704__a_single_edo_y_kai_folklore__2.jpg -> variante item_22704_v.jpg
+item_22705__a_single_edo_y_kai_folklore__2.jpg -> variante item_22705_v.jpg
+item_22706__a_single_edo_y_kai_folklore__2.jpg -> variante item_22706_v.jpg
+item_22707__a_single_edo_y_kai_folklore__2.jpg -> variante item_22707_v.jpg
+item_22710__a_single_edo_y_kai_folklore__2.jpg -> variante item_22710_v.jpg
+item_22711__a_single_edo_y_kai_folklore__2.jpg -> variante item_22711_v.jpg
+item_22712__a_single_edo_y_kai_folklore__2.jpg -> variante item_22712_v.jpg
+item_22713__a_single_edo_y_kai_folklore__2.jpg -> variante item_22713_v.jpg
+item_22714__a_single_edo_y_kai_folklore__2.jpg -> variante item_22714_v.jpg
+item_22715__a_single_edo_y_kai_folklore__2.jpg -> variante item_22715_v.jpg
+item_22716__a_single_edo_y_kai_folklore__2.jpg -> variante item_22716_v.jpg
+item_22717__a_single_edo_y_kai_folklore__2.jpg -> variante item_22717_v.jpg
+item_22720__a_single_thirty_years__war_w_2.jpg -> variante item_22720_v.jpg
+item_22721__a_single_thirty_years__war_w_2.jpg -> variante item_22721_v.jpg
+item_22722__a_single_thirty_years__war_w_2.jpg -> variante item_22722_v.jpg
+item_22723__a_single_thirty_years__war_w_2.jpg -> variante item_22723_v.jpg
+item_22724__a_single_thirty_years__war_w_2.jpg -> variante item_22724_v.jpg
+item_22725__a_single_thirty_years__war_w_2.jpg -> variante item_22725_v.jpg
+item_22726__a_single_thirty_years__war_w_2.jpg -> variante item_22726_v.jpg
+item_22727__a_single_thirty_years__war_w_2.jpg -> variante item_22727_v.jpg
+item_22730__a_single_thirty_years__war_m_2.jpg -> variante item_22730_v.jpg
+item_22731__a_single_thirty_years__war_m_2.jpg -> variante item_22731_v.jpg
+item_22732__a_single_thirty_years__war_m_2.jpg -> variante item_22732_v.jpg
+item_22733__a_single_thirty_years__war_m_2.jpg -> variante item_22733_v.jpg
+item_22734__a_single_thirty_years__war_m_2.jpg -> variante item_22734_v.jpg
+item_22735__a_single_thirty_years__war_m_2.jpg -> variante item_22735_v.jpg
+item_22736__a_single_thirty_years__war_m_2.jpg -> variante item_22736_v.jpg
+item_22737__a_single_thirty_years__war_m_2.jpg -> variante item_22737_v.jpg
+item_22740__a_single_thirty_years__war_a_2.jpg -> variante item_22740_v.jpg
+item_22741__a_single_thirty_years__war_a_2.jpg -> variante item_22741_v.jpg
+item_22742__a_single_thirty_years__war_a_2.jpg -> variante item_22742_v.jpg
+item_22743__a_single_thirty_years__war_a_2.jpg -> variante item_22743_v.jpg
+item_22744__a_single_thirty_years__war_a_2.jpg -> variante item_22744_v.jpg
+item_22745__a_single_thirty_years__war_a_2.jpg -> variante item_22745_v.jpg
+item_22746__a_single_thirty_years__war_a_2.jpg -> variante item_22746_v.jpg
+item_22747__a_single_thirty_years__war_a_2.jpg -> variante item_22747_v.jpg
