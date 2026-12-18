@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c52_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c52
-c52_recluta_carta__caterina_da_siena__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c52
-c52_recluta_chibi__caterina_da_siena__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c52
-c52_recluta_v1_carta__caterina_da_siena__2.jpg -> alternativa non usata, archiviata in art-raw/c52
-c52_recluta_v1_chibi__caterina_da_siena__2.jpg -> alternativa non usata, archiviata in art-raw/c52
-item_22080__a_single_black_death_in_ital_1.jpg -> item_22080.jpg
-item_22081__a_single_black_death_in_ital_1.jpg -> item_22081.jpg
-item_22082__a_single_black_death_in_ital_1.jpg -> item_22082.jpg
-item_22083__a_single_black_death_in_ital_1.jpg -> item_22083.jpg
-item_22084__a_single_black_death_in_ital_1.jpg -> item_22084.jpg
-item_22085__a_single_black_death_in_ital_1.jpg -> item_22085.jpg
-item_22086__a_single_black_death_in_ital_1.jpg -> item_22086.jpg
-item_22087__a_single_black_death_in_ital_1.jpg -> item_22087.jpg
-item_22090__a_single_black_death_in_ital_1.jpg -> item_22090.jpg
-item_22091__a_single_black_death_in_ital_1.jpg -> item_22091.jpg
-item_22092__a_single_black_death_in_ital_1.jpg -> item_22092.jpg
-item_22093__a_single_black_death_in_ital_1.jpg -> item_22093.jpg
-item_22094__a_single_black_death_in_ital_1.jpg -> item_22094.jpg
-item_22095__a_single_black_death_in_ital_1.jpg -> item_22095.jpg
-item_22096__a_single_black_death_in_ital_1.jpg -> item_22096.jpg
-item_22097__a_single_black_death_in_ital_1.jpg -> item_22097.jpg
-item_22100__a_single_black_death_in_ital_1.jpg -> item_22100.jpg
-item_22101__a_single_black_death_in_ital_1.jpg -> item_22101.jpg
-item_22102__a_single_black_death_in_ital_1.jpg -> item_22102.jpg
-item_22103__a_single_black_death_in_ital_1.jpg -> item_22103.jpg
-item_22104__a_single_black_death_in_ital_1.jpg -> item_22104.jpg
-item_22105__a_single_black_death_in_ital_1.jpg -> item_22105.jpg
-item_22106__a_single_black_death_in_ital_1.jpg -> item_22106.jpg
-item_22107__a_single_black_death_in_ital_1.jpg -> item_22107.jpg
-item_22110__a_single_black_death_in_ital_1.jpg -> item_22110.jpg
-item_22111__a_single_black_death_in_ital_1.jpg -> item_22111.jpg
-item_22112__a_single_black_death_in_ital_1.jpg -> item_22112.jpg
-item_22113__a_single_black_death_in_ital_1.jpg -> item_22113.jpg
-item_22114__a_single_black_death_in_ital_1.jpg -> item_22114.jpg
-item_22115__a_single_black_death_in_ital_1.jpg -> item_22115.jpg
-item_22116__a_single_black_death_in_ital_1.jpg -> item_22116.jpg
-item_22117__a_single_black_death_in_ital_1.jpg -> item_22117.jpg
-c52_bg__black_death_in_italy__siena_and__1.jpg -> capitolo 52 (bg)
-c52_boss_carta__giovanni_boccaccio__vill_1.jpg -> capitolo 52 (boss_carta)
-c52_boss_sprite__giovanni_boccaccio__bos_1.jpg -> capitolo 52 (boss_sprite)
-c52_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 52 (map)
-c52_mob0__plague_doctor__super_deformed__1.jpg -> capitolo 52 (mob0)
-c52_mob0_carta__plague_doctor__fantasy_c_1.jpg -> capitolo 52 (mob0_carta)
-c52_mob1__giant_plague_rat__super_deform_1.jpg -> capitolo 52 (mob1)
-c52_mob1_carta__giant_plague_rat__fantas_1.jpg -> capitolo 52 (mob1_carta)
-c52_mob2__flagellant__super_deformed_chi_1.jpg -> capitolo 52 (mob2)
-c52_mob2_carta__flagellant__fantasy_crea_1.jpg -> capitolo 52 (mob2_carta)
-c52_mob3__condottiero_mercenary__super_d_1.jpg -> capitolo 52 (mob3)
-c52_mob3_carta__condottiero_mercenary__f_1.jpg -> capitolo 52 (mob3_carta)
-c52_recluta_carta__caterina_da_siena__ma_1.jpg -> capitolo 52 (recluta_carta)
-c52_recluta_chibi__caterina_da_siena__ma_1.jpg -> capitolo 52 (recluta_chibi)
-c52_recluta_suprema__caterina_da_siena___1.jpg -> capitolo 52 (recluta_suprema)
-c52_recluta_v1_carta__caterina_da_siena__1.jpg -> capitolo 52 (recluta_v1_carta)
-c52_recluta_v1_chibi__caterina_da_siena__1.jpg -> capitolo 52 (recluta_v1_chibi)
-c53_bg__plague_gothic__danse_macabre__ra_1.jpg -> capitolo 53 (bg)
-c52_bg__black_death_in_italy__siena_and__2.jpg -> variante bg_c52_v.jpg
-c52_boss_carta__giovanni_boccaccio__vill_2.jpg -> variante ill_c52_b_v.jpg
-c52_boss_sprite__giovanni_boccaccio__bos_2.jpg -> variante spr_c52_b_v.webp
-c52_mob0__plague_doctor__super_deformed__2.jpg -> variante spr_c52_0_v.webp
-c52_mob0_carta__plague_doctor__fantasy_c_2.jpg -> variante ill_c52_0_v.jpg
-c52_mob1__giant_plague_rat__super_deform_2.jpg -> variante spr_c52_1_v.webp
-c52_mob1_carta__giant_plague_rat__fantas_2.jpg -> variante ill_c52_1_v.jpg
-c52_mob2__flagellant__super_deformed_chi_2.jpg -> variante spr_c52_2_v.webp
-c52_mob2_carta__flagellant__fantasy_crea_2.jpg -> variante ill_c52_2_v.jpg
-c52_mob3__condottiero_mercenary__super_d_2.jpg -> variante spr_c52_3_v.webp
-c52_mob3_carta__condottiero_mercenary__f_2.jpg -> variante ill_c52_3_v.jpg
-c52_recluta_suprema__caterina_da_siena___2.jpg -> variante sup_caterina_v.jpg
-c53_bg__plague_gothic__danse_macabre__ra_2.jpg -> variante bg_c53_v.jpg
-item_22080__a_single_black_death_in_ital_2.jpg -> variante item_22080_v.jpg
-item_22081__a_single_black_death_in_ital_2.jpg -> variante item_22081_v.jpg
-item_22082__a_single_black_death_in_ital_2.jpg -> variante item_22082_v.jpg
-item_22083__a_single_black_death_in_ital_2.jpg -> variante item_22083_v.jpg
-item_22084__a_single_black_death_in_ital_2.jpg -> variante item_22084_v.jpg
-item_22085__a_single_black_death_in_ital_2.jpg -> variante item_22085_v.jpg
-item_22086__a_single_black_death_in_ital_2.jpg -> variante item_22086_v.jpg
-item_22087__a_single_black_death_in_ital_2.jpg -> variante item_22087_v.jpg
-item_22090__a_single_black_death_in_ital_2.jpg -> variante item_22090_v.jpg
-item_22091__a_single_black_death_in_ital_2.jpg -> variante item_22091_v.jpg
-item_22092__a_single_black_death_in_ital_2.jpg -> variante item_22092_v.jpg
-item_22093__a_single_black_death_in_ital_2.jpg -> variante item_22093_v.jpg
-item_22094__a_single_black_death_in_ital_2.jpg -> variante item_22094_v.jpg
-item_22095__a_single_black_death_in_ital_2.jpg -> variante item_22095_v.jpg
-item_22096__a_single_black_death_in_ital_2.jpg -> variante item_22096_v.jpg
-item_22097__a_single_black_death_in_ital_2.jpg -> variante item_22097_v.jpg
-item_22100__a_single_black_death_in_ital_2.jpg -> variante item_22100_v.jpg
-item_22101__a_single_black_death_in_ital_2.jpg -> variante item_22101_v.jpg
-item_22102__a_single_black_death_in_ital_2.jpg -> variante item_22102_v.jpg
-item_22103__a_single_black_death_in_ital_2.jpg -> variante item_22103_v.jpg
-item_22104__a_single_black_death_in_ital_2.jpg -> variante item_22104_v.jpg
-item_22105__a_single_black_death_in_ital_2.jpg -> variante item_22105_v.jpg
-item_22106__a_single_black_death_in_ital_2.jpg -> variante item_22106_v.jpg
-item_22107__a_single_black_death_in_ital_2.jpg -> variante item_22107_v.jpg
-item_22110__a_single_black_death_in_ital_2.jpg -> variante item_22110_v.jpg
-item_22111__a_single_black_death_in_ital_2.jpg -> variante item_22111_v.jpg
-item_22112__a_single_black_death_in_ital_2.jpg -> variante item_22112_v.jpg
-item_22113__a_single_black_death_in_ital_2.jpg -> variante item_22113_v.jpg
-item_22114__a_single_black_death_in_ital_2.jpg -> variante item_22114_v.jpg
-item_22115__a_single_black_death_in_ital_2.jpg -> variante item_22115_v.jpg
-item_22116__a_single_black_death_in_ital_2.jpg -> variante item_22116_v.jpg
-item_22117__a_single_black_death_in_ital_2.jpg -> variante item_22117_v.jpg
+c53_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c53
+c53_recluta_carta__albane_de_roche__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c53
+c53_recluta_chibi__albane_de_roche__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c53
+c53_recluta_v1_carta__albane_de_roche__a_2.jpg -> alternativa non usata, archiviata in art-raw/c53
+c53_recluta_v1_chibi__albane_de_roche__a_2.jpg -> alternativa non usata, archiviata in art-raw/c53
+c54_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c54
+item_22120__a_single_plague_gothic_warri_1.jpg -> item_22120.jpg
+item_22121__a_single_plague_gothic_warri_1.jpg -> item_22121.jpg
+item_22122__a_single_plague_gothic_warri_1.jpg -> item_22122.jpg
+item_22123__a_single_plague_gothic_warri_1.jpg -> item_22123.jpg
+item_22124__a_single_plague_gothic_warri_1.jpg -> item_22124.jpg
+item_22125__a_single_plague_gothic_warri_1.jpg -> item_22125.jpg
+item_22126__a_single_plague_gothic_warri_1.jpg -> item_22126.jpg
+item_22127__a_single_plague_gothic_warri_1.jpg -> item_22127.jpg
+item_22130__a_single_plague_gothic_mage__1.jpg -> item_22130.jpg
+item_22131__a_single_plague_gothic_mage__1.jpg -> item_22131.jpg
+item_22132__a_single_plague_gothic_mage__1.jpg -> item_22132.jpg
+item_22133__a_single_plague_gothic_mage__1.jpg -> item_22133.jpg
+item_22134__a_single_plague_gothic_mage__1.jpg -> item_22134.jpg
+item_22135__a_single_plague_gothic_mage__1.jpg -> item_22135.jpg
+item_22136__a_single_plague_gothic_mage__1.jpg -> item_22136.jpg
+item_22137__a_single_plague_gothic_mage__1.jpg -> item_22137.jpg
+item_22140__a_single_plague_gothic_arche_1.jpg -> item_22140.jpg
+item_22141__a_single_plague_gothic_arche_1.jpg -> item_22141.jpg
+item_22142__a_single_plague_gothic_arche_1.jpg -> item_22142.jpg
+item_22143__a_single_plague_gothic_arche_1.jpg -> item_22143.jpg
+item_22144__a_single_plague_gothic_arche_1.jpg -> item_22144.jpg
+item_22145__a_single_plague_gothic_arche_1.jpg -> item_22145.jpg
+item_22146__a_single_plague_gothic_arche_1.jpg -> item_22146.jpg
+item_22147__a_single_plague_gothic_arche_1.jpg -> item_22147.jpg
+item_22150__a_single_plague_gothic_rogue_1.jpg -> item_22150.jpg
+item_22151__a_single_plague_gothic_rogue_1.jpg -> item_22151.jpg
+item_22152__a_single_plague_gothic_rogue_1.jpg -> item_22152.jpg
+item_22153__a_single_plague_gothic_rogue_1.jpg -> item_22153.jpg
+item_22154__a_single_plague_gothic_rogue_1.jpg -> item_22154.jpg
+item_22155__a_single_plague_gothic_rogue_1.jpg -> item_22155.jpg
+item_22156__a_single_plague_gothic_rogue_1.jpg -> item_22156.jpg
+item_22157__a_single_plague_gothic_rogue_1.jpg -> item_22157.jpg
+c53_boss_carta__sire_anselmo__villain_of_1.jpg -> capitolo 53 (boss_carta)
+c53_boss_sprite__sire_anselmo__boss__adu_1.jpg -> capitolo 53 (boss_sprite)
+c53_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 53 (map)
+c53_mob0__dancing_skeleton__super_deform_1.jpg -> capitolo 53 (mob0)
+c53_mob0_carta__dancing_skeleton__fantas_1.jpg -> capitolo 53 (mob0_carta)
+c53_mob1__giant_raven__super_deformed_ch_1.jpg -> capitolo 53 (mob1)
+c53_mob1_carta__giant_raven__fantasy_cre_1.jpg -> capitolo 53 (mob1_carta)
+c53_mob2__death_knight__super_deformed_c_1.jpg -> capitolo 53 (mob2)
+c53_mob2_carta__death_knight__fantasy_cr_1.jpg -> capitolo 53 (mob2_carta)
+c53_mob3__living_chess_pawn__super_defor_1.jpg -> capitolo 53 (mob3)
+c53_mob3_carta__living_chess_pawn__fanta_1.jpg -> capitolo 53 (mob3_carta)
+c53_recluta_carta__albane_de_roche__arch_1.jpg -> capitolo 53 (recluta_carta)
+c53_recluta_chibi__albane_de_roche__arch_1.jpg -> capitolo 53 (recluta_chibi)
+c53_recluta_suprema__albane_de_roche__ar_1.jpg -> capitolo 53 (recluta_suprema)
+c53_recluta_v1_carta__albane_de_roche__a_1.jpg -> capitolo 53 (recluta_v1_carta)
+c53_recluta_v1_chibi__albane_de_roche__a_1.jpg -> capitolo 53 (recluta_v1_chibi)
+c54_bg__italian_renaissance__florence__l_1.jpg -> capitolo 54 (bg)
+c54_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 54 (map)
+c53_boss_carta__sire_anselmo__villain_of_2.jpg -> variante ill_c53_b_v.jpg
+c53_boss_sprite__sire_anselmo__boss__adu_2.jpg -> variante spr_c53_b_v.webp
+c53_mob0__dancing_skeleton__super_deform_2.jpg -> variante spr_c53_0_v.webp
+c53_mob0_carta__dancing_skeleton__fantas_2.jpg -> variante ill_c53_0_v.jpg
+c53_mob1__giant_raven__super_deformed_ch_2.jpg -> variante spr_c53_1_v.webp
+c53_mob1_carta__giant_raven__fantasy_cre_2.jpg -> variante ill_c53_1_v.jpg
+c53_mob2__death_knight__super_deformed_c_2.jpg -> variante spr_c53_2_v.webp
+c53_mob2_carta__death_knight__fantasy_cr_2.jpg -> variante ill_c53_2_v.jpg
+c53_mob3__living_chess_pawn__super_defor_2.jpg -> variante spr_c53_3_v.webp
+c53_mob3_carta__living_chess_pawn__fanta_2.jpg -> variante ill_c53_3_v.jpg
+c53_recluta_suprema__albane_de_roche__ar_2.jpg -> variante sup_albane_v.jpg
+c54_bg__italian_renaissance__florence__l_2.jpg -> variante bg_c54_v.jpg
+item_22120__a_single_plague_gothic_warri_2.jpg -> variante item_22120_v.jpg
+item_22121__a_single_plague_gothic_warri_2.jpg -> variante item_22121_v.jpg
+item_22122__a_single_plague_gothic_warri_2.jpg -> variante item_22122_v.jpg
+item_22123__a_single_plague_gothic_warri_2.jpg -> variante item_22123_v.jpg
+item_22124__a_single_plague_gothic_warri_2.jpg -> variante item_22124_v.jpg
+item_22125__a_single_plague_gothic_warri_2.jpg -> variante item_22125_v.jpg
+item_22126__a_single_plague_gothic_warri_2.jpg -> variante item_22126_v.jpg
+item_22127__a_single_plague_gothic_warri_2.jpg -> variante item_22127_v.jpg
+item_22130__a_single_plague_gothic_mage__2.jpg -> variante item_22130_v.jpg
+item_22131__a_single_plague_gothic_mage__2.jpg -> variante item_22131_v.jpg
+item_22132__a_single_plague_gothic_mage__2.jpg -> variante item_22132_v.jpg
+item_22133__a_single_plague_gothic_mage__2.jpg -> variante item_22133_v.jpg
+item_22134__a_single_plague_gothic_mage__2.jpg -> variante item_22134_v.jpg
+item_22135__a_single_plague_gothic_mage__2.jpg -> variante item_22135_v.jpg
+item_22136__a_single_plague_gothic_mage__2.jpg -> variante item_22136_v.jpg
+item_22137__a_single_plague_gothic_mage__2.jpg -> variante item_22137_v.jpg
+item_22140__a_single_plague_gothic_arche_2.jpg -> variante item_22140_v.jpg
+item_22141__a_single_plague_gothic_arche_2.jpg -> variante item_22141_v.jpg
+item_22142__a_single_plague_gothic_arche_2.jpg -> variante item_22142_v.jpg
+item_22143__a_single_plague_gothic_arche_2.jpg -> variante item_22143_v.jpg
+item_22144__a_single_plague_gothic_arche_2.jpg -> variante item_22144_v.jpg
+item_22145__a_single_plague_gothic_arche_2.jpg -> variante item_22145_v.jpg
+item_22146__a_single_plague_gothic_arche_2.jpg -> variante item_22146_v.jpg
+item_22147__a_single_plague_gothic_arche_2.jpg -> variante item_22147_v.jpg
+item_22150__a_single_plague_gothic_rogue_2.jpg -> variante item_22150_v.jpg
+item_22151__a_single_plague_gothic_rogue_2.jpg -> variante item_22151_v.jpg
+item_22152__a_single_plague_gothic_rogue_2.jpg -> variante item_22152_v.jpg
+item_22153__a_single_plague_gothic_rogue_2.jpg -> variante item_22153_v.jpg
+item_22154__a_single_plague_gothic_rogue_2.jpg -> variante item_22154_v.jpg
+item_22155__a_single_plague_gothic_rogue_2.jpg -> variante item_22155_v.jpg
+item_22156__a_single_plague_gothic_rogue_2.jpg -> variante item_22156_v.jpg
+item_22157__a_single_plague_gothic_rogue_2.jpg -> variante item_22157_v.jpg
