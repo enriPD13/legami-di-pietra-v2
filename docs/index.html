@@ -1277,13 +1277,17 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntsay i{flex:none;width:52px;height:52px;border-radius:50%;background:center 15%/cover;border:2px solid #ffd21a}
 .ntsay p{margin:0;font:700 14px/1.3 Nunito;color:#fff2d8}.ntsay b{display:block;color:#ff7a8a;font-size:12px}
 
+/* niente spoiler: eroine non ancora incontrate come sagoma scura e nome nascosto */
+.gro.lock .gro-i.sil{background-size:contain!important;background-repeat:no-repeat;background-position:center;filter:brightness(0) drop-shadow(0 0 2px #fff8)}
+.gro.lock b.qq{letter-spacing:.25em;opacity:.8}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.598 · aggiornato il 18/12/2026 17:41</div>
+<div id="verTag">v2.600 · aggiornato il 18/12/2026 17:49</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261218174111';if(location.protocol==='file:')return;
+(function(){var B='20261218174946';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3211,7 +3215,7 @@ function playDialog(lines){return new Promise(res=>{let i=0;const d=$('dlg');
 /* menu principale */
 /* barra «Novità»: prima le notizie del momento (calcolate a ogni giro), poi le ultime novità del gioco, dalla più recente.
    Quando si aggiunge una funzione importante, metterla in cima a NEWS e togliere in fondo le più vecchie (restano ~10) */
-const NEWS=['Forziere mitico in Bottega: un oggetto già potenziato (R, SR o UR) e una carta eroe SR o UR','Clessidre d\'argento: ognuna toglie 3 ore alla ricarica dei cuori della Scelta del Destino','Energia fino a 150: quella in più dei premi dura un\'ora','Bottega, sezione Diamanti: fulmini, clessidre, oro e diamanti ogni giorno','Oggetti con una sola rarità, da C a LMAX, come le carte eroe','Mondi bonus rinnovati: si aprono avanzando nella storia','Gli eroi salgono di livello con l\'oro, fino al livello del giocatore','Torre degli Inferi: tre difficoltà e nemici nuovi ogni settimana','Nuove reclute nella storia: Nausicaa e Orazio Coclite','Bottega settimanale: carte di ogni rarità ed equipaggiamento a rotazione'];
+const NEWS=['Forziere mitico in Bottega: un oggetto già potenziato (R, SR o UR) e una carta eroe SR o UR','Clessidre d\'argento: ognuna toglie 3 ore alla ricarica dei cuori della Scelta del Destino','Energia fino a 150: quella in più dei premi dura un\'ora','Bottega, sezione Diamanti: fulmini, clessidre, oro e diamanti ogni giorno','Oggetti con una sola rarità, da C a LMAX, come le carte eroe','Mondi bonus rinnovati: si aprono avanzando nella storia','Gli eroi salgono di livello con l\'oro, fino al livello del giocatore','Torre degli Inferi: tre difficoltà e nemici nuovi ogni settimana','Nuove reclute nella storia: due volti inediti nel Filler 4 e nell\'Epoca 9','Bottega settimanale: carte di ogni rarità ed equipaggiamento a rotazione'];
 function newsNow(){const out=[],days=7-((new Date().getDay()+6)%7),dd=days===1?'domani':'tra '+days+' giorni';
  try{if(typeof dshop==='function'&&!dshop().silver)out.push('Forziere d\'argento gratis oggi in Bottega')}catch(e){}
  try{if(typeof hellOpen==='function'&&hellOpen())out.push('Torre degli Inferi: nemici di '+chInfo(hellWeekCh()).n+', cambiano '+dd)}catch(e){}
@@ -3775,7 +3779,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${Math.min(100,st.lv/plv()*100)}%"></em><small>Liv. ${st.lv}/${plv()}</small></span></button>`
-  :`<div class="gro lock" style="--c:#555"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span><b>${esc(x.name)}</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':x.ev?(x.evt||'Evento di Natale, livello 6'):(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
+  :`<div class="gro lock" style="--c:#555"><span class="gro-i sil" style="background-image:url(${A[x.chibi]})"></span><b class="qq" aria-label="Personaggio non ancora incontrato">? ? ?</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':x.ev?(x.evt||'Evento di Natale, livello 6'):(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;
  const row=(lab,v,cv,suf='')=>v||cv?`<div class="ist"><span>${lab}</span><b>${v?'+'+fmt(v)+suf:'—'}${cu?(()=>{const d=Math.round(v-cv);return d?` <em class="${d>0?'up':'dn'}">${d>0?'▲':'▼'}${fmt(Math.abs(d))}</em>`:''})():''}</b></div>`:'';
@@ -4551,7 +4555,7 @@ function openTrama(){const ov=$('pkov'),T=PROLOGO.trama||{};
  const nx=Object.keys(CHAPTERS).map(Number).sort((a,b)=>a-b).find(c=>!chs.includes(c));
  const chRow=c=>{const C=CHAPTERS[c],done=chDoneT(c),t=T[c],lv=STAGES.filter(x=>x.ch===c&&!x.world),st=lv.map(x=>{const S2=STORY[x.id]||{},a=S.seen[x.id+'p']&&S2.pre&&S2.pre.length,b=S.seen[x.id+'o']&&S2.post&&S2.post.length;return a||b?`<div class="trl"><span><b>${x.id}</b> ${esc(x.n)}</span>${a?`<button type="button" class="btn2" data-tp="${x.id}|pre">Prima ▶</button>`:''}${b?`<button type="button" class="btn2" data-tp="${x.id}|post">Dopo ▶</button>`:''}</div>`:''}).join(''),n=(st.match(/data-tp/g)||[]).length;
   return`<details class="tram"${c===chs[chs.length-1]?' open':''}><summary><b>${esc(chShort(C,c))} · ${esc(chNameOnly(C))}</b><small>${done?'Capitolo completato':'In corso'} · ${n} ${n===1?'scena':'scene'}</small></summary>
-   ${t?(done?`<div class="trs"><h4>Racconta ${esc(SPK[t.pov]?SPK[t.pov].n:'')}</h4><p>${esc(t.t)}</p></div>`:'<p class="note">🔒 Il racconto del capitolo si sblocca completandolo.</p>'):(C.d?`<p class="trd">${esc(C.d)}</p>`:'')}
+   ${t?(done?`<div class="trs"><h4>Racconta ${esc(SPK[t.pov]?SPK[t.pov].n:'')}</h4><p>${esc(t.t)}</p></div>`:'<p class="note">🔒 Il racconto del capitolo si sblocca completandolo.</p>'):(C.d?(done?`<p class="trd">${esc(C.d)}</p>`:'<p class="note">🔒 La sinossi del capitolo si svela completandolo.</p>'):'')}
    ${st||'<p class="note">Nessuna scena vista finora.</p>'}</details>`};
  ov.innerHTML=`<div class="dlw trw"><div class="clh dlh"><b>Trama</b><button type="button" class="clx" id="trx" aria-label="Chiudi">✕</button></div><div class="dlb"><p class="note">Le scene si sbloccano giocando la storia: tocca ▶ per rivederle.</p>${chs.length?chs.map(chRow).join(''):'<p class="note">Gioca il primo livello per iniziare la storia.</p>'}${nx?`<div class="tram lock"><b>🔒 ${esc(chShort(CHAPTERS[nx],nx))}</b><small>Si apre avanzando nella storia</small></div>`:''}</div></div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;$('trx').onclick=()=>ov.classList.remove('on');
