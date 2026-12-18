@@ -169,3 +169,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 17/12: kweaponx: tolti i grezzi non girati di mob1/mob2/mob3 (restano i _f), sprite rifatti girati; `varianti.py` ora rispetta _f anche sulle varianti.
 - 17/12: `tools/perchance_auto.py` (sul PC di Enrico): incolla i prompt a blocchi di 10 nel pannello Perchance AutoGen con mouse e tastiera (pyautogui), avvia il batch, ne riconosce la fine dalla scritta «System Standing By.» e ricorda il punto; calibrazione con --calibra.
 - 17/12: perchance_auto.py: pulsante e stato riconosciuti dall'immagine (opencv) invece che da coordinate fisse, perché dopo l'incolla il pannello si allunga; il pannello viene riportato in cima prima di incollare.
+- 18/12: controllo direzione sprite c17-c52 e chibi reclute: girati c23_1, c23_1_v, c26_1_v, c35_2, c37_0, c39_2_v, c46_1, c50_2_v, c52_1, rc_khwarizmi_v1, rc_liqingzhao_v1 (aggiunti a tools/flip.txt).

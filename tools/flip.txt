@@ -17,3 +17,14 @@ sengoku_2
 c05_3_v
 c06_3_v
 c14_3_v
+c23_1
+c23_1_v
+c26_1_v
+c35_2
+c37_0
+c39_2_v
+c46_1
+c50_2_v
+c52_1
+rc_khwarizmi_v1
+rc_liqingzhao_v1
