@@ -7,13 +7,14 @@
    - se un avversario sta per mangiarti una pedina puoi spendere un lancio come scudo, altrimenti torna alla base;
    - caselle premio (valute, oggetti, carte, lancio bonus) e caselle speciali (avanti, indietro, scambio di posto);
    - vince chi porta tutte e 4 le pedine nel proprio corridoio d'arrivo. Una partita dura al massimo 3 giorni.
-   Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎 (poi 100 💎, massimo 2 acquisti al giorno); se ne guadagnano al massimo 20 al giorno
-   (i lanci bonus delle caselle e il doppio 6 non contano). Scorta massima 40.
+   Lanci (nessun limite giornaliero): 1 ogni 2 ore (la ricarica si ferma a 40), +1 da ogni forziere delle missioni, 5 per 50 💎
+   (poi 100 💎, massimo 2 acquisti al giorno). In 3 giorni: ~36 lanci solo con la ricarica (vittoria ~30%), ~51 con le missioni (~70%),
+   ~81 comprando anche i lanci (~95%); i lanci bonus e il doppio 6 aiutano ancora un po'.
    Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
    diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
 
-const NT_CAP=20,NT_MAX=40,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50],NT_BUYN=2;/* 5 lanci a 50 💎, poi 100 💎; al massimo 2 acquisti al giorno */
+const NT_MAX=40,NT_TOP=99,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50],NT_BUYN=2;/* 5 lanci a 50 💎, poi 100 💎; al massimo 2 acquisti al giorno */
 const ntBuyCost=()=>NT_BUY[1]*(1+(ntS().bn||0));
 const ntArt=f=>ARTF.has(f);
 /* ---- percorso: 40 caselle su una croce 11×11; i giocatori partono dalle caselle 0, 10, 20, 30 ---- */
@@ -46,11 +47,12 @@ function ntPrizeRw(k){const m=1;if(k==='gold')return{k:'gold',v:Math.max(100,Mat
 /* ---- stato ---- */
 function ntS(){if(!S.nt)S.nt={l:5,t:Date.now(),dd:dToday(),dg:0,wins:0,got:{},g:null,seen:0};const N=S.nt,n=Date.now();
  if(N.dd!==dToday()){N.dd=dToday();N.dg=0;N.bn=0}
- const k=Math.floor((n-N.t)/NT_MS);if(k>0){const add=Math.max(0,Math.min(k,NT_CAP-N.dg,NT_MAX-N.l));N.l+=add;N.dg+=add;N.t+=k*NT_MS}
- if(N.l>=NT_MAX||N.dg>=NT_CAP)N.t=n;return N}
+ const k=Math.floor((n-N.t)/NT_MS);if(k>0){const add=Math.max(0,Math.min(k,NT_MAX-N.l));N.l+=add;N.t+=k*NT_MS}
+ if(N.l>=NT_MAX)N.t=n;return N}
 /* lanci guadagnati (contano nel limite giornaliero); restituisce quanti ne sono entrati davvero */
-function ntEarn(v){const N=ntS(),add=Math.max(0,Math.min(v,NT_CAP-N.dg,NT_MAX-N.l));N.l+=add;N.dg+=add;save();ntBadge();return add}
-const ntNext=()=>{const N=ntS();if(N.dg>=NT_CAP)return'limite di oggi raggiunto';if(N.l>=NT_MAX)return'scorta piena';const m=Math.ceil((NT_MS-(Date.now()-N.t))/6e4);return'+1 tra '+(m>=60?Math.floor(m/60)+' h '+m%60+' min':m+' min')};
+/* lanci da forzieri e acquisti: nessun limite giornaliero (la ricarica a tempo si ferma a NT_MAX, il totale a NT_TOP) */
+function ntEarn(v){const N=ntS(),add=Math.max(0,Math.min(v,NT_TOP-N.l));N.l+=add;save();ntBadge();return add}
+const ntNext=()=>{const N=ntS();if(N.l>=NT_MAX)return'ricarica piena';const m=Math.ceil((NT_MS-(Date.now()-N.t))/6e4);return'+1 tra '+(m>=60?Math.floor(m/60)+' h '+m%60+' min':m+' min')};
 function ntNew(){const L=ntLayout();return{st:Date.now(),p:[[-1,-1,-1,-1],[-1,-1,-1,-1],[-1,-1,-1,-1],[-1,-1,-1,-1]],prize:L.prize,spec:L.spec,dice:null,free:0,log:[]}}
 const ntLeft=g=>g.st+NT_DAYS*864e5-Date.now();
 const ntLeftTxt=g=>{const h=Math.max(0,Math.ceil(ntLeft(g)/36e5));return h>=24?Math.floor(h/24)+' g '+h%24+' h':h+' h'};
@@ -229,7 +231,7 @@ async function ntEnd(win,pl){const N=ntS(),g=N.g,first=!N.got.hero&&!N.got.item;
  if(R.cards.length&&typeof cardReveal==='function')await cardReveal(R.cards,{title:R.lines.join(' · ')||'Premio leggendario'});
  ntMsg='';openDadi()}
 function ntBuy(){const N=ntS();if((N.bn||0)>=NT_BUYN){toast('Oggi hai già comprato '+NT_BUYN+' volte: si riparte a mezzanotte');return}
- if(N.dg+NT_BUY[0]>NT_CAP){toast('Hai quasi raggiunto i '+NT_CAP+' lanci di oggi');return}if(N.l+NT_BUY[0]>NT_MAX){toast('Scorta di lanci piena');return}
+ if(N.l+NT_BUY[0]>NT_TOP){toast('Hai già tanti lanci: usane qualcuno');return}
  const c=ntBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);N.bn=(N.bn||0)+1;const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
 function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2><ul class="ntrl">
  <li>Tu muovi le 4 eroine iniziali. Avversari: la Corte di Rubina (Rubina, il giullare, il cavaliere squattrinato e l'orso ballerino), i Moschettieri e la Danza Macabra.</li>
@@ -239,7 +241,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
- <li><b>Lanci:</b> 1 ogni 2 ore, 2 da ogni forziere delle Missioni; acquisto di ${NT_BUY[0]} lanci al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Al massimo ${NT_CAP} lanci guadagnati al giorno (i lanci bonus non contano); scorta massima ${NT_MAX}.</li>
+ <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
  <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più oro e diamanti; 2ª vittoria l'altro premio, più oro e diamanti; dalla 3ª più oro e diamanti. Se perdi o scade il tempo ricevi un premio per ogni pedina arrivata.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
@@ -251,8 +253,8 @@ async function openDadi(){const N=ntS(),ov=$('pkov');
  ntDraw()}
 
 /* ---- lanci dalle missioni: +2 da ogni forziere ---- */
-QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:2}])});
-{const q=qRw;qRw=function(r){if(r.k==='dado')return{...r,t:r.v+' Lanci di dadi',ic:'dado'};if(r.k==='roll')return{...r,t:ntRwT(r),ic:'dado'};return q(r)}}
+QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:1}])});
+{const q=qRw;qRw=function(r){if(r.k==='dado')return{...r,t:r.v===1?'1 Lancio di dadi':r.v+' Lanci di dadi',ic:'dado'};if(r.k==='roll')return{...r,t:ntRwT(r),ic:'dado'};return q(r)}}
 {const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}return gr(rw)}}
 
 /* ---- pulsante in lobby ---- */
