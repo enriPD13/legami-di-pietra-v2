@@ -180,3 +180,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 18/12: tabellone di Non t'arrabbiare con caselle più piccole e distanziate (6,9% invece di 8,8%), pedine al 10%; fumetto di Rubina col ritratto.
 - 18/12: tabellone: caselle più grandi (7,9%) e percorso allargato quasi fino al bordo (margine 1%), meno sfondo visibile.
 - 18/12: niente spoiler nella Squadra › Personaggi: chi non è ancora arruolato appare come sagoma nera del chibi con nome «? ? ?» (resta l'indicazione di dove si trova), come nell'album.
+- 18/12: Non t'arrabbiare con interfaccia da gioco mobile: titolo su nastro rosso e oro, contatore lanci a pastiglia, chip dei 4 giocatori con avatar e pallini delle pedine arrivate, vassoio di velluto per i dadi (dadi 3D, Somma e Passa come pulsanti), pulsante Lancia grande e luminoso, fondo con Compra (blu), timer e Regole (viola), richiesta di scudo con avatar e due pulsanti, regole in schede. Meccaniche invariate.
