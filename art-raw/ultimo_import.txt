@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c26_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c26
-c26_recluta_carta__guan_yu__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c26
-c26_recluta_chibi__guan_yu__warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c26
-c26_recluta_v1_carta__guan_yu__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c26
-c26_recluta_v1_chibi__guan_yu__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c26
-item_21006__a_single_roman_gladiatorial__1.jpg -> item_21006.jpg
-item_21007__a_single_roman_gladiatorial__1.jpg -> item_21007.jpg
-item_21010__a_single_roman_gladiatorial__1.jpg -> item_21010.jpg
-item_21011__a_single_roman_gladiatorial__1.jpg -> item_21011.jpg
-item_21012__a_single_roman_gladiatorial__1.jpg -> item_21012.jpg
-item_21013__a_single_roman_gladiatorial__1.jpg -> item_21013.jpg
-item_21014__a_single_roman_gladiatorial__1.jpg -> item_21014.jpg
-item_21015__a_single_roman_gladiatorial__1.jpg -> item_21015.jpg
-item_21016__a_single_roman_gladiatorial__1.jpg -> item_21016.jpg
-item_21017__a_single_roman_gladiatorial__1.jpg -> item_21017.jpg
-item_21020__a_single_roman_gladiatorial__1.jpg -> item_21020.jpg
-item_21021__a_single_roman_gladiatorial__1.jpg -> item_21021.jpg
-item_21022__a_single_roman_gladiatorial__1.jpg -> item_21022.jpg
-item_21023__a_single_roman_gladiatorial__1.jpg -> item_21023.jpg
-item_21024__a_single_roman_gladiatorial__1.jpg -> item_21024.jpg
-item_21025__a_single_roman_gladiatorial__1.jpg -> item_21025.jpg
-item_21026__a_single_roman_gladiatorial__1.jpg -> item_21026.jpg
-item_21027__a_single_roman_gladiatorial__1.jpg -> item_21027.jpg
-item_21030__a_single_roman_gladiatorial__1.jpg -> item_21030.jpg
-item_21031__a_single_roman_gladiatorial__1.jpg -> item_21031.jpg
-item_21032__a_single_roman_gladiatorial__1.jpg -> item_21032.jpg
-item_21033__a_single_roman_gladiatorial__1.jpg -> item_21033.jpg
-item_21034__a_single_roman_gladiatorial__1.jpg -> item_21034.jpg
-item_21035__a_single_roman_gladiatorial__1.jpg -> item_21035.jpg
-item_21036__a_single_roman_gladiatorial__1.jpg -> item_21036.jpg
-item_21037__a_single_roman_gladiatorial__1.jpg -> item_21037.jpg
-item_21040__a_single_three_kingdoms_chin_1.jpg -> item_21040.jpg
-item_21041__a_single_three_kingdoms_chin_1.jpg -> item_21041.jpg
-item_21042__a_single_three_kingdoms_chin_1.jpg -> item_21042.jpg
-item_21043__a_single_three_kingdoms_chin_1.jpg -> item_21043.jpg
-item_21044__a_single_three_kingdoms_chin_1.jpg -> item_21044.jpg
-item_21045__a_single_three_kingdoms_chin_1.jpg -> item_21045.jpg
-item_21046__a_single_three_kingdoms_chin_1.jpg -> item_21046.jpg
-c26_bg__three_kingdoms_china_and_silk_ro_1.jpg -> capitolo 26 (bg)
-c26_boss_carta__diaochan__villain_of_thi_1.jpg -> capitolo 26 (boss_carta)
-c26_boss_sprite__diaochan__boss__stunnin_1.jpg -> capitolo 26 (boss_sprite)
-c26_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 26 (map)
-c26_mob0__yellow_turban_rebel__super_def_1.jpg -> capitolo 26 (mob0)
-c26_mob0_carta__yellow_turban_rebel__fan_1.jpg -> capitolo 26 (mob0_carta)
-c26_mob1__steppe_horse_archer__super_def_1.jpg -> capitolo 26 (mob1)
-c26_mob1_carta__steppe_horse_archer__fan_1.jpg -> capitolo 26 (mob1_carta)
-c26_mob2__desert_caravan_raider__super_d_1.jpg -> capitolo 26 (mob2)
-c26_mob2_carta__desert_caravan_raider__f_1.jpg -> capitolo 26 (mob2_carta)
-c26_mob3__paper_talisman_strategist__sup_1.jpg -> capitolo 26 (mob3)
-c26_mob3_carta__paper_talisman_strategis_1.jpg -> capitolo 26 (mob3_carta)
-c26_recluta_carta__guan_yu__warrior_hero_1.jpg -> capitolo 26 (recluta_carta)
-c26_recluta_chibi__guan_yu__warrior_hero_1.jpg -> capitolo 26 (recluta_chibi)
-c26_recluta_suprema__guan_yu__warrior_he_1.jpg -> capitolo 26 (recluta_suprema)
-c26_recluta_v1_carta__guan_yu__warrior_h_1.jpg -> capitolo 26 (recluta_v1_carta)
-c26_recluta_v1_chibi__guan_yu__warrior_h_1.jpg -> capitolo 26 (recluta_v1_chibi)
-c26_bg__three_kingdoms_china_and_silk_ro_2.jpg -> variante bg_c26_v.jpg
-c26_boss_carta__diaochan__villain_of_thi_2.jpg -> variante ill_c26_b_v.jpg
-c26_boss_sprite__diaochan__boss__stunnin_2.jpg -> variante spr_c26_b_v.webp
-c26_mob0__yellow_turban_rebel__super_def_2.jpg -> variante spr_c26_0_v.webp
-c26_mob0_carta__yellow_turban_rebel__fan_2.jpg -> variante ill_c26_0_v.jpg
-c26_mob1__steppe_horse_archer__super_def_2.jpg -> variante spr_c26_1_v.webp
-c26_mob1_carta__steppe_horse_archer__fan_2.jpg -> variante ill_c26_1_v.jpg
-c26_mob2__desert_caravan_raider__super_d_2.jpg -> variante spr_c26_2_v.webp
-c26_mob2_carta__desert_caravan_raider__f_2.jpg -> variante ill_c26_2_v.jpg
-c26_mob3__paper_talisman_strategist__sup_2.jpg -> variante spr_c26_3_v.webp
-c26_mob3_carta__paper_talisman_strategis_2.jpg -> variante ill_c26_3_v.jpg
-c26_recluta_suprema__guan_yu__warrior_he_2.jpg -> variante sup_guanyu_v.jpg
-item_21006__a_single_roman_gladiatorial__2.jpg -> variante item_21006_v.jpg
-item_21007__a_single_roman_gladiatorial__2.jpg -> variante item_21007_v.jpg
-item_21010__a_single_roman_gladiatorial__2.jpg -> variante item_21010_v.jpg
-item_21011__a_single_roman_gladiatorial__2.jpg -> variante item_21011_v.jpg
-item_21012__a_single_roman_gladiatorial__2.jpg -> variante item_21012_v.jpg
-item_21013__a_single_roman_gladiatorial__2.jpg -> variante item_21013_v.jpg
-item_21014__a_single_roman_gladiatorial__2.jpg -> variante item_21014_v.jpg
-item_21015__a_single_roman_gladiatorial__2.jpg -> variante item_21015_v.jpg
-item_21016__a_single_roman_gladiatorial__2.jpg -> variante item_21016_v.jpg
-item_21017__a_single_roman_gladiatorial__2.jpg -> variante item_21017_v.jpg
-item_21020__a_single_roman_gladiatorial__2.jpg -> variante item_21020_v.jpg
-item_21021__a_single_roman_gladiatorial__2.jpg -> variante item_21021_v.jpg
-item_21022__a_single_roman_gladiatorial__2.jpg -> variante item_21022_v.jpg
-item_21023__a_single_roman_gladiatorial__2.jpg -> variante item_21023_v.jpg
-item_21024__a_single_roman_gladiatorial__2.jpg -> variante item_21024_v.jpg
-item_21025__a_single_roman_gladiatorial__2.jpg -> variante item_21025_v.jpg
-item_21026__a_single_roman_gladiatorial__2.jpg -> variante item_21026_v.jpg
-item_21027__a_single_roman_gladiatorial__2.jpg -> variante item_21027_v.jpg
-item_21030__a_single_roman_gladiatorial__2.jpg -> variante item_21030_v.jpg
-item_21031__a_single_roman_gladiatorial__2.jpg -> variante item_21031_v.jpg
-item_21032__a_single_roman_gladiatorial__2.jpg -> variante item_21032_v.jpg
-item_21033__a_single_roman_gladiatorial__2.jpg -> variante item_21033_v.jpg
-item_21034__a_single_roman_gladiatorial__2.jpg -> variante item_21034_v.jpg
-item_21035__a_single_roman_gladiatorial__2.jpg -> variante item_21035_v.jpg
-item_21036__a_single_roman_gladiatorial__2.jpg -> variante item_21036_v.jpg
-item_21037__a_single_roman_gladiatorial__2.jpg -> variante item_21037_v.jpg
-item_21040__a_single_three_kingdoms_chin_2.jpg -> variante item_21040_v.jpg
-item_21041__a_single_three_kingdoms_chin_2.jpg -> variante item_21041_v.jpg
-item_21042__a_single_three_kingdoms_chin_2.jpg -> variante item_21042_v.jpg
-item_21043__a_single_three_kingdoms_chin_2.jpg -> variante item_21043_v.jpg
-item_21044__a_single_three_kingdoms_chin_2.jpg -> variante item_21044_v.jpg
-item_21045__a_single_three_kingdoms_chin_2.jpg -> variante item_21045_v.jpg
-item_21046__a_single_three_kingdoms_chin_2.jpg -> variante item_21046_v.jpg
+c27_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c27
+c27_recluta_carta__zhang_qian__archer_he_2.jpg -> alternativa non usata, archiviata in art-raw/c27
+c27_recluta_chibi__zhang_qian__archer_he_2.jpg -> alternativa non usata, archiviata in art-raw/c27
+c27_recluta_v1_carta__zhang_qian__archer_2.jpg -> alternativa non usata, archiviata in art-raw/c27
+c27_recluta_v1_chibi__zhang_qian__archer_2.jpg -> alternativa non usata, archiviata in art-raw/c27
+item_21047__a_single_three_kingdoms_chin_1.jpg -> item_21047.jpg
+item_21050__a_single_three_kingdoms_chin_1.jpg -> item_21050.jpg
+item_21051__a_single_three_kingdoms_chin_1.jpg -> item_21051.jpg
+item_21052__a_single_three_kingdoms_chin_1.jpg -> item_21052.jpg
+item_21053__a_single_three_kingdoms_chin_1.jpg -> item_21053.jpg
+item_21054__a_single_three_kingdoms_chin_1.jpg -> item_21054.jpg
+item_21055__a_single_three_kingdoms_chin_1.jpg -> item_21055.jpg
+item_21056__a_single_three_kingdoms_chin_1.jpg -> item_21056.jpg
+item_21057__a_single_three_kingdoms_chin_1.jpg -> item_21057.jpg
+item_21060__a_single_three_kingdoms_chin_1.jpg -> item_21060.jpg
+item_21061__a_single_three_kingdoms_chin_1.jpg -> item_21061.jpg
+item_21062__a_single_three_kingdoms_chin_1.jpg -> item_21062.jpg
+item_21063__a_single_three_kingdoms_chin_1.jpg -> item_21063.jpg
+item_21064__a_single_three_kingdoms_chin_1.jpg -> item_21064.jpg
+item_21065__a_single_three_kingdoms_chin_1.jpg -> item_21065.jpg
+item_21066__a_single_three_kingdoms_chin_1.jpg -> item_21066.jpg
+item_21067__a_single_three_kingdoms_chin_1.jpg -> item_21067.jpg
+item_21070__a_single_three_kingdoms_chin_1.jpg -> item_21070.jpg
+item_21071__a_single_three_kingdoms_chin_1.jpg -> item_21071.jpg
+item_21072__a_single_three_kingdoms_chin_1.jpg -> item_21072.jpg
+item_21073__a_single_three_kingdoms_chin_1.jpg -> item_21073.jpg
+item_21074__a_single_three_kingdoms_chin_1.jpg -> item_21074.jpg
+item_21075__a_single_three_kingdoms_chin_1.jpg -> item_21075.jpg
+item_21076__a_single_three_kingdoms_chin_1.jpg -> item_21076.jpg
+item_21077__a_single_three_kingdoms_chin_1.jpg -> item_21077.jpg
+item_21080__a_single_han_dynasty_china_w_1.jpg -> item_21080.jpg
+item_21081__a_single_han_dynasty_china_w_1.jpg -> item_21081.jpg
+item_21082__a_single_han_dynasty_china_w_1.jpg -> item_21082.jpg
+item_21083__a_single_han_dynasty_china_w_1.jpg -> item_21083.jpg
+item_21084__a_single_han_dynasty_china_w_1.jpg -> item_21084.jpg
+item_21085__a_single_han_dynasty_china_w_1.jpg -> item_21085.jpg
+item_21086__a_single_han_dynasty_china_w_1.jpg -> item_21086.jpg
+item_21087__a_single_han_dynasty_china_w_1.jpg -> item_21087.jpg
+c27_bg__han_dynasty_china__silk_road_fro_1.jpg -> capitolo 27 (bg)
+c27_boss_carta__ban_zhao__villain_of_thi_1.jpg -> capitolo 27 (boss_carta)
+c27_boss_sprite__ban_zhao__boss__beautif_1.jpg -> capitolo 27 (boss_sprite)
+c27_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 27 (map)
+c27_mob0__heavenly_horse_of_ferghana__su_1.jpg -> capitolo 27 (mob0)
+c27_mob0_carta__heavenly_horse_of_fergha_1.jpg -> capitolo 27 (mob0_carta)
+c27_mob1__xiongnu_horse_archer__super_de_1.jpg -> capitolo 27 (mob1)
+c27_mob1_carta__xiongnu_horse_archer__fa_1.jpg -> capitolo 27 (mob1_carta)
+c27_mob2__han_halberdier__super_deformed_1.jpg -> capitolo 27 (mob2)
+c27_mob2_carta__han_halberdier__fantasy__1.jpg -> capitolo 27 (mob2_carta)
+c27_mob3__silk_road_bandit__super_deform_1.jpg -> capitolo 27 (mob3)
+c27_mob3_carta__silk_road_bandit__fantas_1.jpg -> capitolo 27 (mob3_carta)
+c27_recluta_carta__zhang_qian__archer_he_1.jpg -> capitolo 27 (recluta_carta)
+c27_recluta_chibi__zhang_qian__archer_he_1.jpg -> capitolo 27 (recluta_chibi)
+c27_recluta_suprema__zhang_qian__archer__1.jpg -> capitolo 27 (recluta_suprema)
+c27_recluta_v1_carta__zhang_qian__archer_1.jpg -> capitolo 27 (recluta_v1_carta)
+c27_recluta_v1_chibi__zhang_qian__archer_1.jpg -> capitolo 27 (recluta_v1_chibi)
+c27_bg__han_dynasty_china__silk_road_fro_2.jpg -> variante bg_c27_v.jpg
+c27_boss_carta__ban_zhao__villain_of_thi_2.jpg -> variante ill_c27_b_v.jpg
+c27_boss_sprite__ban_zhao__boss__beautif_2.jpg -> variante spr_c27_b_v.webp
+c27_mob0__heavenly_horse_of_ferghana__su_2.jpg -> variante spr_c27_0_v.webp
+c27_mob0_carta__heavenly_horse_of_fergha_2.jpg -> variante ill_c27_0_v.jpg
+c27_mob1__xiongnu_horse_archer__super_de_2.jpg -> variante spr_c27_1_v.webp
+c27_mob1_carta__xiongnu_horse_archer__fa_2.jpg -> variante ill_c27_1_v.jpg
+c27_mob2__han_halberdier__super_deformed_2.jpg -> variante spr_c27_2_v.webp
+c27_mob2_carta__han_halberdier__fantasy__2.jpg -> variante ill_c27_2_v.jpg
+c27_mob3__silk_road_bandit__super_deform_2.jpg -> variante spr_c27_3_v.webp
+c27_mob3_carta__silk_road_bandit__fantas_2.jpg -> variante ill_c27_3_v.jpg
+c27_recluta_suprema__zhang_qian__archer__2.jpg -> variante sup_zhangqian_v.jpg
+item_21047__a_single_three_kingdoms_chin_2.jpg -> variante item_21047_v.jpg
+item_21050__a_single_three_kingdoms_chin_2.jpg -> variante item_21050_v.jpg
+item_21051__a_single_three_kingdoms_chin_2.jpg -> variante item_21051_v.jpg
+item_21052__a_single_three_kingdoms_chin_2.jpg -> variante item_21052_v.jpg
+item_21053__a_single_three_kingdoms_chin_2.jpg -> variante item_21053_v.jpg
+item_21054__a_single_three_kingdoms_chin_2.jpg -> variante item_21054_v.jpg
+item_21055__a_single_three_kingdoms_chin_2.jpg -> variante item_21055_v.jpg
+item_21056__a_single_three_kingdoms_chin_2.jpg -> variante item_21056_v.jpg
+item_21057__a_single_three_kingdoms_chin_2.jpg -> variante item_21057_v.jpg
+item_21060__a_single_three_kingdoms_chin_2.jpg -> variante item_21060_v.jpg
+item_21061__a_single_three_kingdoms_chin_2.jpg -> variante item_21061_v.jpg
+item_21062__a_single_three_kingdoms_chin_2.jpg -> variante item_21062_v.jpg
+item_21063__a_single_three_kingdoms_chin_2.jpg -> variante item_21063_v.jpg
+item_21064__a_single_three_kingdoms_chin_2.jpg -> variante item_21064_v.jpg
+item_21065__a_single_three_kingdoms_chin_2.jpg -> variante item_21065_v.jpg
+item_21066__a_single_three_kingdoms_chin_2.jpg -> variante item_21066_v.jpg
+item_21067__a_single_three_kingdoms_chin_2.jpg -> variante item_21067_v.jpg
+item_21070__a_single_three_kingdoms_chin_2.jpg -> variante item_21070_v.jpg
+item_21071__a_single_three_kingdoms_chin_2.jpg -> variante item_21071_v.jpg
+item_21072__a_single_three_kingdoms_chin_2.jpg -> variante item_21072_v.jpg
+item_21073__a_single_three_kingdoms_chin_2.jpg -> variante item_21073_v.jpg
+item_21074__a_single_three_kingdoms_chin_2.jpg -> variante item_21074_v.jpg
+item_21075__a_single_three_kingdoms_chin_2.jpg -> variante item_21075_v.jpg
+item_21076__a_single_three_kingdoms_chin_2.jpg -> variante item_21076_v.jpg
+item_21077__a_single_three_kingdoms_chin_2.jpg -> variante item_21077_v.jpg
+item_21080__a_single_han_dynasty_china_w_2.jpg -> variante item_21080_v.jpg
+item_21081__a_single_han_dynasty_china_w_2.jpg -> variante item_21081_v.jpg
+item_21082__a_single_han_dynasty_china_w_2.jpg -> variante item_21082_v.jpg
+item_21083__a_single_han_dynasty_china_w_2.jpg -> variante item_21083_v.jpg
+item_21084__a_single_han_dynasty_china_w_2.jpg -> variante item_21084_v.jpg
+item_21085__a_single_han_dynasty_china_w_2.jpg -> variante item_21085_v.jpg
+item_21086__a_single_han_dynasty_china_w_2.jpg -> variante item_21086_v.jpg
+item_21087__a_single_han_dynasty_china_w_2.jpg -> variante item_21087_v.jpg
