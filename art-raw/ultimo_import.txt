@@ -1,4 +1,4 @@
 Ultimo import automatico
 
-nt_rubina_v1_carta.jpg -> Non t'arrabbiare (rubina_v1_carta)
-nt_rubina_v1_chibi.jpg -> Non t'arrabbiare (rubina_v1_chibi)
+nt_ico_lanci.png -> Non t'arrabbiare (ico_lanci)
+nt_ico_oro.png -> Non t'arrabbiare (ico_oro)
