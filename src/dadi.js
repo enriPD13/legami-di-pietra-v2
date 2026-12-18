@@ -1,0 +1,225 @@
+/* ================= NON T'ARRABBIARE: il Tavolo della Dama dei Dadi =================
+   Minigioco della lobby (pulsante «Dadi»). Regole di «Non t'arrabbiare» con due dadi:
+   - tu (le 4 eroine iniziali come pedine) contro 3 avversari guidati da Rubina, la Dama dei Dadi;
+   - a ogni lancio tiri due dadi e scegli: una pedina della somma, oppure due mosse, una per dado;
+   - per far uscire una pedina dalla base serve un 6 (su un dado; l'altro dado si usa per muovere); doppio 6 = lancio gratis;
+   - gli avversari tirano un dado solo (regola classica, 6 = ritira) e muovono dopo ogni tuo lancio;
+   - se un avversario sta per mangiarti una pedina puoi spendere un lancio come scudo, altrimenti torna alla base;
+   - caselle premio (valute, oggetti, carte, lancio bonus) e caselle speciali (avanti, indietro, scambio di posto);
+   - vince chi porta tutte e 4 le pedine nel proprio corridoio d'arrivo. Una partita dura al massimo 3 giorni.
+   Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎; se ne guadagnano al massimo 20 al giorno
+   (i lanci bonus delle caselle e il doppio 6 non contano). Scorta massima 40.
+   Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
+   diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
+   consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
+
+const NT_CAP=20,NT_MAX=40,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50];
+const ntArt=f=>ARTF.has(f);
+/* ---- percorso: 40 caselle su una croce 11×11; i giocatori partono dalle caselle 0, 10, 20, 30 ---- */
+const NT_PATH=[[0,4],[1,4],[2,4],[3,4],[4,4],[4,3],[4,2],[4,1],[4,0],[5,0],[6,0],[6,1],[6,2],[6,3],[6,4],[7,4],[8,4],[9,4],[10,4],[10,5],
+ [10,6],[9,6],[8,6],[7,6],[6,6],[6,7],[6,8],[6,9],[6,10],[5,10],[4,10],[4,9],[4,8],[4,7],[4,6],[3,6],[2,6],[1,6],[0,6],[0,5]];
+const NT_LANE=[[[1,5],[2,5],[3,5],[4,5]],[[5,1],[5,2],[5,3],[5,4]],[[9,5],[8,5],[7,5],[6,5]],[[5,9],[5,8],[5,7],[5,6]]];
+const NT_YARD=[[[0,0],[1,0],[0,1],[1,1]],[[9,0],[10,0],[9,1],[10,1]],[[9,9],[10,9],[9,10],[10,10]],[[0,9],[1,9],[0,10],[1,10]]];
+const NT_PL=[{n:'Tu',c:'#f2c230'},{n:'Rubina',c:'#d8203a'},{n:'Fante di Picche',c:'#3a7bff'},{n:'Regina di Fiori',c:'#3fbf5c'}];
+const NT_TEAM=['brace','nerea','silvana','aurea'];
+const ntAbs=(pl,p)=>(pl*10+p)%40;
+const ntXY=(pl,p,i)=>p<0?NT_YARD[pl][i]:p>=40?NT_LANE[pl][p-40]:NT_PATH[ntAbs(pl,p)];
+
+/* ---- caselle premio e speciali (diverse a ogni partita) ---- */
+const NT_PRZ=[['gold',3],['dia',2],['en',1],['hg',1],['item',1],['card',1],['roll',2]];
+const NT_SPC=[['av',2],['in',2],['sc',1]];
+const NT_SPT={av:'Avanti di 4',in:'Indietro di 3',sc:'Scambio di posto con l\'avversario più vicino davanti'};
+const NT_ICO={gold:'🪙',dia:'💎',en:'⚡',hg:'⌛',item:'🗡',card:'🃏',roll:'🎲',av:'⏩',in:'⏪',sc:'🔀'};
+function ntLayout(){const free=[...Array(40).keys()].filter(i=>i%10!==0&&i%10!==9),pick=()=>free.splice(Math.random()*free.length|0,1)[0],prize={},spec={};
+ NT_PRZ.forEach(([k,n])=>{for(let j=0;j<n;j++)prize[pick()]=k});NT_SPC.forEach(([k,n])=>{for(let j=0;j<n;j++)spec[pick()]=k});return{prize,spec}}
+function ntPrizeRw(k){const m=1;if(k==='gold')return{k:'gold',v:Math.max(100,Math.round(goldRw(.5)/50)*50)};if(k==='dia')return{k:'dia',v:15};if(k==='en')return{k:'en',v:15};
+ if(k==='hg')return{k:'hg',v:1};if(k==='item')return{k:'item',v:3};if(k==='card')return{k:'card',v:[5,5]};return{k:'roll',v:1}}
+
+/* ---- stato ---- */
+function ntS(){if(!S.nt)S.nt={l:5,t:Date.now(),dd:dToday(),dg:0,wins:0,got:{},g:null,seen:0};const N=S.nt,n=Date.now();
+ if(N.dd!==dToday()){N.dd=dToday();N.dg=0}
+ const k=Math.floor((n-N.t)/NT_MS);if(k>0){const add=Math.max(0,Math.min(k,NT_CAP-N.dg,NT_MAX-N.l));N.l+=add;N.dg+=add;N.t+=k*NT_MS}
+ if(N.l>=NT_MAX||N.dg>=NT_CAP)N.t=n;return N}
+/* lanci guadagnati (contano nel limite giornaliero); restituisce quanti ne sono entrati davvero */
+function ntEarn(v){const N=ntS(),add=Math.max(0,Math.min(v,NT_CAP-N.dg,NT_MAX-N.l));N.l+=add;N.dg+=add;save();ntBadge();return add}
+const ntNext=()=>{const N=ntS();if(N.dg>=NT_CAP)return'limite di oggi raggiunto';if(N.l>=NT_MAX)return'scorta piena';const m=Math.ceil((NT_MS-(Date.now()-N.t))/6e4);return'+1 tra '+(m>=60?Math.floor(m/60)+' h '+m%60+' min':m+' min')};
+function ntNew(){const L=ntLayout();return{st:Date.now(),p:[[-1,-1,-1,-1],[-1,-1,-1,-1],[-1,-1,-1,-1],[-1,-1,-1,-1]],prize:L.prize,spec:L.spec,dice:null,free:0,log:[]}}
+const ntLeft=g=>g.st+NT_DAYS*864e5-Date.now();
+const ntLeftTxt=g=>{const h=Math.max(0,Math.ceil(ntLeft(g)/36e5));return h>=24?Math.floor(h/24)+' g '+h%24+' h':h+' h'};
+const ntHome=(g,pl)=>g.p[pl].filter(p=>p>=40).length;
+
+/* ---- regole ---- */
+/* pedina del giocatore pl che si trova sulla casella assoluta a (solo percorso) */
+const ntAt=(g,a)=>{for(let pl=0;pl<4;pl++)for(let i=0;i<4;i++){const p=g.p[pl][i];if(p>=0&&p<40&&ntAbs(pl,p)===a)return[pl,i]}return null};
+/* dove finisce la pedina i del giocatore pl con v passi (null = mossa non valida); exit = v è il valore di un dado singolo */
+function ntDest(g,pl,i,v,single){const p=g.p[pl][i];
+ if(p<0){if(!(single&&v===6))return null;const o=ntAt(g,ntAbs(pl,0));return o&&o[0]===pl?null:0}
+ if(p>=40&&p+v>43)return null;const np=p+v;if(np>43)return null;
+ if(np>=40){if(g.p[pl].some((q,j)=>j!==i&&q===np))return null;return np}
+ const o=ntAt(g,ntAbs(pl,np));if(o&&o[0]===pl)return null;return np}
+/* mosse possibili del giocatore per i dadi non ancora usati: [{i,v,use:'a'|'b'|'s'}] */
+function ntMoves(g){const d=g.dice;if(!d)return[];const out=[],opt=[];if(!d.ua)opt.push(['a',d.a,1]);if(!d.ub)opt.push(['b',d.b,1]);if(!d.ua&&!d.ub)opt.push(['s',d.a+d.b,0]);
+ opt.forEach(([use,v,single])=>{for(let i=0;i<4;i++){const to=ntDest(g,0,i,v,single);if(to!=null)out.push({i,v,use,to})}});return out}
+/* sposta e mangia; restituisce la pedina mangiata [pl,i] o null */
+function ntPlace(g,pl,i,to){let eaten=null;if(to>=0&&to<40){const o=ntAt(g,ntAbs(pl,to));if(o&&o[0]!==pl){g.p[o[0]][o[1]]=-1;eaten=o}}g.p[pl][i]=to;return eaten}
+/* mossa dell'avversario pl con un dado: sceglie la migliore (mangiare > uscire > arrivare > far avanzare la più avanti) */
+function ntBotPick(g,pl,v){let best=null,bs=-1;for(let i=0;i<4;i++){const to=ntDest(g,pl,i,v,1);if(to==null)continue;const p=g.p[pl][i];let s=1+p/10;
+  if(to<40){const o=ntAt(g,ntAbs(pl,to));if(o&&o[0]!==pl)s+=o[0]===0?30:20}
+  if(p<0)s+=15;if(to>=40&&p<40)s+=12;
+  if(s>bs){bs=s;best={i,to}}}return best}
+
+/* ---- simulazione per il bilanciamento (usata dai test) ---- */
+function ntSim(maxTurns=60){const g=ntNew();for(let t=1;t<=maxTurns;t++){const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};
+  for(let k=0;k<2;k++){const m=ntMoves(g);if(!m.length)break;m.sort((x,y)=>ntScoreMv(g,y)-ntScoreMv(g,x));const x=m[0];ntPlace(g,0,x.i,x.to);if(x.use==='s')g.dice.ua=g.dice.ub=1;else g.dice['u'+x.use]=1}
+  if(ntHome(g,0)===4)return{w:0,t};
+  for(let pl=1;pl<4;pl++){let r=0,v;do{v=1+(Math.random()*6|0);const m=ntBotPick(g,pl,v);if(m)ntPlace(g,pl,m.i,m.to);r++}while(v===6&&r<3);if(ntHome(g,pl)===4)return{w:pl,t}}}
+ return{w:-1,t:maxTurns,h:ntHome(g,0)}}
+function ntScoreMv(g,m){const p=g.p[0][m.i];let s=m.v+(m.use==='s'?0:.5);if(m.to<40){const o=ntAt(g,ntAbs(0,m.to));if(o&&o[0]!==0)s+=25}if(p<0)s+=14;if(m.to>=40&&p<40)s+=10;return s}
+
+/* ---- personaggi ---- */
+SPK.rubina=ntArt('pt_rubina.jpg')?{n:'Rubina',img:'pt_rubina',side:'r'}:{n:'Rubina',ph:'R',col:'#d8203a',side:'r'};
+const NT_HERO={id:'rubina',name:'Rubina',el:'light',cls:4,key:KEYS[4],r:4,chibi:'rubinaChibi',card:'rubinaCard',ch:'NT',need:0,ev:'dadi',evt:'Vinci a Non t\'arrabbiare',join:'-',
+ sk:{id:'barrage',n:'Pioggia di carte',d:RC_SK.barrage[0],cd:RC_SK.barrage[1]},ps:{id:'firstcrit',d:'Passiva «Colpo truccato»: '+RC_PS.firstcrit.replace('Passiva: ','')},
+ bio:'Giullare di corte, la chiamano la Dama dei Dadi. Gioca con la sua bellezza per distrarre l\'avversario e intanto bara ai dadi. Si è unita alla squadra il giorno in cui qualcuno l\'ha battuta al suo tavolo.',
+ q:['Doppio sei. Che fortuna, vero?','Non guardare i dadi, guarda me.','Chi si arrabbia ha già perso.']};
+HEROES.push(NT_HERO);HERO.rubina=NT_HERO;
+A.rubinaChibi=ntArt('spr_rc_rubina.webp')?'img/spr_rc_rubina.webp':rcPh('Rubina',4,240,300);A.rubinaCard=ntArt('hero_rubinaCard.jpg')?'img/hero_rubinaCard.jpg':rcPh('Rubina',4,480,720,1);
+if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
+addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
+
+/* ---- i Dadi della Dama: pugnale leggendario da Ladro ---- */
+const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,it={id,g:5,cls:4,ev:'dadi',rare:0,k:'dagger',atk:Math.round(P.a*1.95*1.2),hp:0,
+ price:Math.round(pwGold(c)*24/100)*100,n:'Dadi della Dama'};ITEM[id]=it;
+ ABIL[id]={n:'Doppio sei',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'};
+ addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
+
+/* ---- premi della partita ---- */
+async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}return giveRw(rw)}
+const ntRwT=rw=>rw.k==='roll'?(rw.v>1?rw.v+' lanci bonus':'1 lancio bonus'):qRw(rw).t;
+function ntRwShow(rw){return rw.k==='roll'?{...rw,t:ntRwT(rw),ic:'dado'}:qRw(rw)}
+function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'Rubina: +1 copia'}
+ st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
+ ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
+/* premio finale; restituisce righe e carte da mostrare */
+function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
+ if(win){N.wins++;const w=N.wins;let big=null;
+  if(!N.got.hero||!N.got.item){big=!N.got.hero&&!N.got.item?(Math.random()<.5?'hero':'item'):(N.got.hero?'item':'hero');N.got[big]=1}
+  if(big==='hero'){lines.push(ntJoin().replace(/^🃏 /,''));cards.push({card:CARD['h:rubina'],isNew:true})}
+  if(big==='item'){const gr=grant(CARD['i:'+NT_ITEM.id]);lines.push(NT_ITEM.n+' (Leggendario)');cards.push({card:CARD['i:'+NT_ITEM.id],isNew:gr.isNew})}
+  const k=w<=2?1:1.8;rws.push({k:'gold',v:Math.round(goldRw(3*k)/50)*50},{k:'dia',v:Math.round(200*k)})}
+ else{const h=ntHome(g,0);if(h)rws.push({k:'gold',v:Math.max(100,Math.round(goldRw(.4*h)/50)*50)},{k:'dia',v:20*h});else rws.push({k:'gold',v:Math.max(100,Math.round(goldRw(.2)/50)*50)})}
+ N.g=null;save();return{lines,cards,rws}}
+
+/* ---- schermata ---- */
+let ntBusy=false;
+const ntCellPos=([x,y])=>`left:${(x+.5)/11*100}%;top:${(y+.5)/11*100}%`;
+function ntBoardHTML(g){let h='';
+ NT_PATH.forEach(([x,y],a)=>{const st=a%10===0?a/10:-1,pz=g.prize[a],sp=g.spec[a];
+  h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${NT_ICO[pz]}</b>`:sp?`<b class="sp">${NT_ICO[sp]}</b>`:''}</i>`});
+ NT_LANE.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc ln" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
+ NT_YARD.forEach((L,pl)=>L.forEach(c=>{h+=`<i class="ntc yd" style="${ntCellPos(c)};--pc:${NT_PL[pl].c}"></i>`}));
+ h+='<i class="ntmid"></i>';
+ g.p.forEach((P,pl)=>P.forEach((p,i)=>{const im=pl===0?heroChibi(HERO[NT_TEAM[i]]):pl===1?A.rubinaChibi:null;
+  h+=`<button type="button" class="ntp${pl===0?' me':''}" data-pl="${pl}" data-i="${i}" style="${ntCellPos(ntXY(pl,p,i))};--pc:${NT_PL[pl].c}" aria-label="${esc(NT_PL[pl].n)} pedina ${i+1}">${im?`<span style="background-image:url(${im})"></span>`:`<span class="nb">${pl===2?'♠':'♣'}</span>`}</button>`}));return h}
+const ntDie=(v,used,sel,k)=>`<button type="button" class="ntd${used?' used':''}${sel?' sel':''}" data-die="${k}" aria-label="Dado: ${v}">${[...Array(v)].map(()=>'<i></i>').join('')}</button>`;
+function ntHTML(){const N=ntS(),g=N.g,d=g.dice;
+ return`<div class="pkbox gsf ntw"><button type="button" class="x" id="ntX" aria-label="Chiudi">✕</button><h2>🎲 Non t'arrabbiare</h2>
+ <p class="sub"><b>🎲 ${N.l}</b> lanci · ${esc(ntNext())} · fine partita tra ${ntLeftTxt(g)}</p>
+ <div class="ntb${ntArt('nt_board.jpg')?' art':''}" id="ntB">${ntBoardHTML(g)}</div>
+ <div class="ntbar" id="ntBar">${d?`<div class="ntds">${ntDie(d.a,d.ua,ntSel==='a','a')}${ntDie(d.b,d.ub,ntSel==='b','b')}<button type="button" class="btn2 ntsum${ntSel==='s'?' sel':''}" data-die="s"${d.ua||d.ub?' disabled':''}>Somma ${d.a+d.b}</button></div>
+  <p class="note" id="ntMsg">${esc(ntMsg||'Scegli un dado o la somma, poi tocca una delle tue pedine illuminate.')}</p><button type="button" class="btn2" id="ntSkip">Passa</button>`
+  :`<button type="button" class="btn ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}>${g.free?'Lancio gratis! 🎲':'Lancia i dadi (1 🎲)'}</button><p class="note" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
+ <div class="ntlg">${NT_PL.map((P,pl)=>`<span style="--pc:${P.c}"><i></i>${esc(P.n)} ${ntHome(g,pl)}/4</span>`).join('')}</div>
+ <div class="xmbtn"><button type="button" class="btn2" id="ntBuy">${NT_BUY[0]} lanci · ${NT_BUY[1]} 💎</button><button type="button" class="btn2" id="ntRules">Regole e premi</button></div></div>`}
+let ntSel=null,ntMsg='';
+function ntDraw(){const ov=$('pkov');ov.innerHTML=ntHTML();ov.classList.add('on');ntBind();ntGlow()}
+function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
+ document.querySelectorAll('.ntp.me').forEach(b=>b.classList.toggle('can',ms.some(m=>m.i===+b.dataset.i)))}
+function ntBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+ $('ntX').onclick=()=>{if(ntBusy)return;ov.classList.remove('on');ov.innerHTML='';ntBadge()};
+ if($('ntRoll'))$('ntRoll').onclick=ntRoll;if($('ntSkip'))$('ntSkip').onclick=()=>{if(!ntBusy)ntEndTurn()};
+ ov.querySelectorAll('[data-die]').forEach(b=>b.onclick=()=>{if(ntBusy||b.disabled)return;const k=b.dataset.die,d=ntS().g.dice;if((k==='a'&&d.ua)||(k==='b'&&d.ub))return;ntSel=ntSel===k?null:k;ntMsg='';ntDraw()});
+ ov.querySelectorAll('.ntp.me').forEach(b=>b.onclick=()=>ntTap(+b.dataset.i));
+ $('ntBuy').onclick=ntBuy;$('ntRules').onclick=ntRules}
+const ntWait=ms=>new Promise(r=>setTimeout(r,window.__NTFAST?0:ms));
+/* anima una pedina casella per casella */
+async function ntAnim(pl,i,from,to){const b=document.querySelector(`.ntp[data-pl="${pl}"][data-i="${i}"]`);if(!b)return;b.classList.add('mv');
+ const steps=from<0||to<from||to<0?[to]:[...Array(to-from)].map((_,k)=>from+k+1);
+ for(const p of steps){b.setAttribute('style',`${ntCellPos(ntXY(pl,p,i))};--pc:${NT_PL[pl].c}`);await ntWait(steps.length>8?70:120)}b.classList.remove('mv')}
+async function ntRoll(){const N=ntS(),g=N.g;if(ntBusy||g.dice)return;if(g.free)g.free--;else{if(N.l<1){toast('Non hai lanci: aspetta la ricarica o fai le missioni');return}N.l--}
+ ntBusy=true;const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};ntSel=null;ntMsg=a===6&&b===6?'Doppio sei! Dopo questo turno hai un lancio gratis.':'';if(a===6&&b===6)g.free++;
+ save();ntDraw();document.querySelectorAll('.ntd').forEach(x=>x.classList.add('roll'));await ntWait(450);ntBusy=false;
+ if(!ntMoves(g).length){ntMsg='Nessuna mossa possibile con '+a+' e '+b+'.';ntDraw();await ntWait(900);ntEndTurn()}else ntGlow()}
+async function ntTap(i){const g=ntS().g;if(ntBusy||!g||!g.dice)return;let ms=ntMoves(g).filter(m=>m.i===i&&(!ntSel||m.use===ntSel));
+ if(!ms.length){toast(ntSel?'Con questo dado la pedina non può muoversi':'Questa pedina non può muoversi');return}
+ if(!ntSel&&ms.length>1){const order={s:0,a:1,b:2};ms=ms.filter(m=>m.use!=='s');if(!ms.length)ms=ntMoves(g).filter(m=>m.i===i);ms.sort((x,y)=>order[x.use]-order[y.use]);
+  if(new Set(ms.map(m=>m.use)).size>1&&ms.some(m=>m.v!==ms[0].v)){ntMsg='Prima scegli il dado (o la somma).';ntDraw();return}}
+ const m=ms[0];ntBusy=true;const from=g.p[0][i];const eaten=ntPlace(g,0,i,m.to);if(m.use==='s')g.dice.ua=g.dice.ub=1;else g.dice['u'+m.use]=1;ntSel=null;
+ await ntAnim(0,i,from,m.to);if(eaten){ntMsg='Hai mangiato una pedina di '+NT_PL[eaten[0]].n+'!';ntDraw();await ntWait(500)}
+ await ntLand(i);ntBusy=false;
+ if(ntHome(g,0)===4){await ntEnd(true);return}
+ if((g.dice.ua&&g.dice.ub)||!ntMoves(g).length){ntDraw();await ntWait(300);ntEndTurn()}else{ntDraw()}}
+/* effetto della casella su cui è arrivata la pedina i del giocatore */
+async function ntLand(i){const g=ntS().g,p=g.p[0][i];if(p<0||p>=40)return;const a=ntAbs(0,p);
+ if(g.prize[a]){const k=g.prize[a];delete g.prize[a];const rw=ntPrizeRw(k),c=await ntRw(rw);save();setGold();ntDraw();await rwPop([ntRwShow(rw)],'Casella premio');if(c&&c.card&&typeof cardReveal==='function')await cardReveal([c],{title:'Casella premio'});ntDraw();return}
+ const sp=g.spec[a];if(!sp)return;
+ if(sp==='av'||sp==='in'){const to=Math.max(0,Math.min(39,p+(sp==='av'?4:-3)));const o=ntAt(g,ntAbs(0,to));if(to===p||(o&&o[0]===0)){return}
+  ntMsg=NT_SPT[sp]+'!';ntDraw();await ntWait(350);const e=ntPlace(g,0,i,to);await ntAnim(0,i,sp==='av'?p:-2,to);if(e)ntMsg+=' E hai mangiato una pedina di '+NT_PL[e[0]].n+'!';save();ntDraw();await ntLand(i)}
+ else if(sp==='sc'){let best=null;for(let k=1;k<=12&&!best;k++){const o=ntAt(g,(a+k)%40);if(o&&o[0]!==0)best=o}
+  if(!best){ntMsg='Scambio di posto: nessun avversario davanti.';ntDraw();return}
+  const bp=g.p[best[0]][best[1]],ba=ntAbs(best[0],bp),myTo=(ba-0+40)%40;/* progressione del giocatore sulla casella dell'avversario */
+  if(myTo<p){ntMsg='Scambio di posto: nessun avversario davanti.';ntDraw();return}
+  g.p[0][i]=myTo;g.p[best[0]][best[1]]=((a-best[0]*10)%40+40)%40;ntMsg='Scambio di posto con '+NT_PL[best[0]].n+'!';save();ntDraw();await ntWait(500)}}
+/* turno degli avversari: un dado ciascuno, il 6 fa ritirare (massimo 3 tiri) */
+async function ntEndTurn(){const N=ntS(),g=N.g;if(!g)return;ntBusy=true;g.dice=null;ntSel=null;save();
+ for(let pl=1;pl<4;pl++){let r=0,v;do{v=1+(Math.random()*6|0);ntMsg=NT_PL[pl].n+' tira: '+v;ntDraw();await ntWait(420);const m=ntBotPick(g,pl,v);
+   if(m){const from=g.p[pl][m.i];let hit=m.to<40?ntAt(g,ntAbs(pl,m.to)):null;
+    if(hit&&hit[0]===0&&ntS().l>=1){ntBusy=false;const ok=await ntShield(pl,hit[1]);ntBusy=true;if(ok){ntS().l--;ntMsg='Scudo! La tua pedina è salva e '+NT_PL[pl].n+' resta ferma.';save();ntDraw();await ntWait(700);r++;continue}}
+    const e=ntPlace(g,pl,m.i,m.to);await ntAnim(pl,m.i,from,m.to);
+    if(e){ntMsg=NT_PL[pl].n+' ha mangiato '+(e[0]===0?'la tua pedina '+HERO[NT_TEAM[e[1]]].name:'una pedina di '+NT_PL[e[0]].n)+'!';ntDraw();await ntWait(700);
+     if(e[0]===0&&pl===1&&Math.random()<.6)await playDialog([['rubina',['Chi si arrabbia ha già perso.','Oh, scusa. Non l\'ho fatto apposta. Forse.','Torna a casa, piccola pedina.'][Math.random()*3|0]]])}}
+   save();if(ntHome(g,pl)===4){ntBusy=false;await ntEnd(false,pl);return}r++}while(v===6&&r<3)}
+ ntBusy=false;ntMsg=g.free?'Hai un lancio gratis!':'Tocca a te.';save();if(ntLeft(g)<=0){await ntEnd(false,-1);return}ntDraw()}
+function ntShield(pl,i){return new Promise(res=>{const bar=$('ntBar');bar.innerHTML=`<p class="note"><b>${esc(NT_PL[pl].n)}</b> sta per mangiare ${esc(HERO[NT_TEAM[i]].name)}! Usi uno scudo?</p>
+ <div class="row2"><button type="button" class="btn2" id="ntNo">No, torna alla base</button><button type="button" class="btn" id="ntYes">Scudo (1 🎲)</button></div>`;
+ $('ntYes').onclick=()=>res(true);$('ntNo').onclick=()=>res(false)})}
+async function ntEnd(win,pl){const N=ntS(),g=N.g,first=!N.got.hero&&!N.got.item;
+ if(win)await playDialog([['rubina','Tutte e quattro a casa… Mi hai battuta al mio tavolo. Non succedeva da un secolo.'],['rubina',N.wins===0?'Un patto è un patto: prenditi il premio. E la prossima volta non guardarmi negli occhi mentre tiro.':'Ancora tu? Va bene, va bene. Il banco paga.']]);
+ else await playDialog([['rubina',pl>0?(pl===1?'Tutte a casa le mie. Il banco vince sempre, tesoro.':NT_PL[pl].n+' ha finito prima di te. Che peccato.'):'Il tempo è scaduto. Il tavolo si chiude.'],['rubina','Ma sono generosa: qualcosa per le pedine che sono arrivate. Ci rivediamo alla prossima partita.']]);
+ const R=ntFinal(win);for(const rw of R.rws)await giveRw(rw);setGold();save();
+ await rwPop(R.rws.map(qRw),win?'Vittoria a Non t\'arrabbiare!':'Partita finita');
+ if(R.cards.length&&typeof cardReveal==='function')await cardReveal(R.cards,{title:R.lines.join(' · ')||'Premio leggendario'});
+ ntMsg='';openDadi()}
+function ntBuy(){const N=ntS();if(N.dg>=NT_CAP){toast('Hai già guadagnato '+NT_CAP+' lanci oggi');return}if(N.l>=NT_MAX){toast('Scorta di lanci piena');return}
+ if((S.dia||0)<NT_BUY[1]){toast('Diamanti insufficienti');return}addDia(-NT_BUY[1]);const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
+function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntw"><h2>Regole e premi</h2><ul class="ntrl">
+ <li>Tu muovi le 4 eroine iniziali; gli avversari sono Rubina, il Fante di Picche e la Regina di Fiori.</li>
+ <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio 6: lancio gratis.</li>
+ <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
+ <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
+ <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
+ <li>Caselle premio: ${NT_PRZ.map(([k])=>NT_ICO[k]).join(' ')} (una volta per partita). Caselle speciali: ⏩ avanti di 4, ⏪ indietro di 3, 🔀 scambio di posto con l'avversario più vicino davanti.</li>
+ <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
+ <li><b>Lanci:</b> 1 ogni 2 ore, 2 da ogni forziere delle Missioni, ${NT_BUY[0]} per ${NT_BUY[1]} 💎. Al massimo ${NT_CAP} lanci guadagnati al giorno (i lanci bonus non contano); scorta massima ${NT_MAX}.</li>
+ <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più oro e diamanti; 2ª vittoria l'altro premio, più oro e diamanti; dalla 3ª più oro e diamanti. Se perdi o scade il tempo ricevi un premio per ogni pedina arrivata.</li></ul>
+ <div class="row2"><button type="button" class="btn" id="ntBack">Torna al tavolo</button></div></div>`;
+ ov.classList.add('on');$('ntBack').onclick=openDadi}
+async function openDadi(){const N=ntS(),ov=$('pkov');
+ if(!N.seen){N.seen=1;save();ov.classList.remove('on');await playDialog([['rubina','Benvenute al mio tavolo, eroine. Io sono Rubina: qui mi chiamano la Dama dei Dadi.'],['aurea','Una giullare che gioca a dadi. Cosa potrebbe mai andare storto?'],
+  ['rubina','Le regole sono semplici: le vostre quattro pedine contro le mie. Chi porta tutte a casa per prima vince.'],['brace','E se vinciamo noi?'],['rubina','Allora vi darò qualcosa di molto prezioso. Forse perfino me stessa.'],['nerea','Bara, vero?'],['rubina','Io? Mai. (sorride) Quasi mai.']])}
+ if(N.g&&ntLeft(N.g)<=0){await ntEnd(false,-1);return}
+ if(!N.g){N.g=ntNew();ntMsg='Nuova partita! Hai '+NT_DAYS+' giorni per portare a casa le tue 4 pedine.';save()}
+ ntDraw()}
+
+/* ---- lanci dalle missioni: +2 da ogni forziere ---- */
+QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:2}])});
+{const q=qRw;qRw=function(r){if(r.k==='dado')return{...r,t:r.v+' Lanci di dadi',ic:'dado'};if(r.k==='roll')return{...r,t:ntRwT(r),ic:'dado'};return q(r)}}
+{const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}return gr(rw)}}
+
+/* ---- pulsante in lobby ---- */
+function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l}
+{const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=dadi]')){const b=document.createElement('button');b.type='button';b.dataset.side='dadi';
+ b.innerHTML='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><circle cx="8" cy="8" r="1.8" fill="#c0392b"/><circle cx="16" cy="8" r="1.8" fill="#c0392b"/><circle cx="12" cy="12" r="1.8" fill="#c0392b"/><circle cx="8" cy="16" r="1.8" fill="#c0392b"/><circle cx="16" cy="16" r="1.8" fill="#c0392b"/></svg><span>Dadi</span><em></em>';
+ b.onclick=()=>openDadi();side.appendChild(b)}}
+{const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{ntBadge()}catch(e){}return r}}
+{const nn=newsNow;newsNow=function(){const l=nn();try{const N=ntS();if(N.l>=1)l.push('🎲 Non t\'arrabbiare: hai '+N.l+' lanci da giocare al tavolo di Rubina')}catch(e){}return l}}

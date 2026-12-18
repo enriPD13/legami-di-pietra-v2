@@ -7,6 +7,7 @@ Nomi dei file (png, jpg o webp; maiuscole indifferenti, il resto del nome viene 
   item_<numero>                      (un oggetto: es. item_20530)
   evento di Natale: xm_ + le chiavi dei capitoli (recluta = Befana) e xm_reboss_sprite, xm_reboss_carta, xm_babbo_vero, xm_krampus,
   xm_pinolo, xm_costume_<brace|nerea|silvana|aurea>_<carta|chibi>
+  Non t'arrabbiare: nt_rubina_carta, nt_rubina_chibi, nt_tabellone
 Se per la stessa immagine carichi più versioni (es. _1 e _2), viene usata quella con _ok nel nome, altrimenti la prima in ordine
 alfabetico; la seconda diventa una variante (tools/grafica/varianti.py: nemico alfa, seconda fase del boss, sfondo dei
 livelli 4-7, seconda suprema, aspetto dell'oggetto da Ultra rara) e tutto finisce in art-raw/cNN o art-raw/items.
@@ -29,6 +30,7 @@ KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
 CKEYS = ['recluta_alt_carta', 'recluta_alt_chibi']   # costume alternativo della recluta del capitolo
 XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
+NKEYS = ['rubina_carta', 'rubina_chibi', 'tabellone']   # minigioco Non t'arrabbiare (src/dadi.js)
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
@@ -43,6 +45,17 @@ def natale_extra(key, path, flip):
     elif key in ('babbo_vero', 'krampus', 'pinolo'): IMP.pt(im, D + 'pt_xm_' + {'babbo_vero': 'babbo'}.get(key, key) + '.jpg')
     elif key.endswith('_carta'): IMP.fit(im, 400, 600, D + 'xm_' + key.split('_')[1] + 'Card.jpg', top=True)
     elif key.endswith('_chibi'): spr('xm_' + key.split('_')[1])
+
+def dadi_extra(key, path, flip):
+    """minigioco Non t'arrabbiare: Rubina (carta, ritratto, chibi) e tabellone"""
+    im = Image.open(path).convert('RGB')
+    if flip: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    D = os.path.join(ROOT, 'docs', 'img') + os.sep
+    if key == 'rubina_carta': IMP.fit(im, 400, 600, D + 'hero_rubinaCard.jpg', top=True); IMP.pt(im, D + 'pt_rubina.jpg')
+    elif key == 'rubina_chibi':
+        im.save(os.path.join(ROOT, 'art-raw', 'sprites', 'spr_rc_rubina.png'))
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'cut_sprite.py'), 'rc_rubina'], check=True)
+    elif key == 'tabellone': IMP.fit(im, 720, 720, D + 'nt_board.jpg')
 
 def alt_extra(pre, key, path, flip):
     """costume alternativo della recluta: carta alt_<id>Card.jpg e chibi spr_alt_<id>.webp"""
@@ -62,7 +75,7 @@ def archivia(path, sub):
 def main():
     os.makedirs(INBOX, exist_ok=True); os.makedirs(os.path.join(ROOT, 'art-raw', 'sprites'), exist_ok=True)
     files = sorted([os.path.join(INBOX, f) for f in os.listdir(INBOX) if f.lower().endswith(EXT)] +
-                   [os.path.join(ROOT, 'art-raw', f) for f in os.listdir(os.path.join(ROOT, 'art-raw')) if f.lower().endswith(EXT) and re.match(r'(c\d{2,3}_|item_|xm_)', f.lower())],
+                   [os.path.join(ROOT, 'art-raw', f) for f in os.listdir(os.path.join(ROOT, 'art-raw')) if f.lower().endswith(EXT) and re.match(r'(c\d{2,3}_|item_|xm_|nt_)', f.lower())],
                    key=lambda p: os.path.basename(p).lower())
     AVV = os.path.join(ROOT, 'art-raw', 'sprites', '_avvisi.txt')
     if os.path.exists(AVV): os.remove(AVV)
@@ -73,6 +86,8 @@ def main():
         if m: gruppi.setdefault(('item', m.group(1)), []).append(path); continue
         m = re.search(r'(?<![a-z0-9])xm_(' + '|'.join(sorted(KEYS + XKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if m: gruppi.setdefault(('xm', m.group(1)), []).append(path); continue
+        m = re.search(r'(?<![a-z0-9])nt_(' + '|'.join(NKEYS) + r')(?=[^a-z0-9]|$)', low)
+        if m: gruppi.setdefault(('nt', m.group(1)), []).append(path); continue
         m = re.search(r'(c\d{2,3})_(' + '|'.join(sorted(KEYS + CKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if not m:
             report.append(f'{f} -> NON RICONOSCIUTO (nome non valido), lasciato dov\'era'); continue
@@ -91,6 +106,8 @@ def main():
             archivia(path, sub)
         elif key in CKEYS:
             ok2 = alt_extra(pre, key, path, flip); report.append(f'{os.path.basename(path)} -> ' + ('costume alternativo della recluta' if ok2 else 'NESSUNA RECLUTA in questo capitolo')); archivia(path, sub)
+        elif pre == 'nt':
+            dadi_extra(key, path, flip); report.append(f'{os.path.basename(path)} -> Non t\'arrabbiare ({key})'); archivia(path, 'nt')
         elif pre == 'xm' and key in XKEYS:
             natale_extra(key, path, flip); report.append(f'{os.path.basename(path)} -> evento di Natale ({key})'); archivia(path, 'xm')
         else:
