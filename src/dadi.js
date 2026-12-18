@@ -2,13 +2,13 @@
    Minigioco della lobby (pulsante «Dadi»). Regole di «Non t'arrabbiare» con due dadi:
    - tu (le 4 eroine iniziali come pedine) contro 3 avversari guidati da Rubina, la Dama dei Dadi;
    - a ogni lancio tiri due dadi e scegli: una pedina della somma, oppure due mosse, una per dado;
-   - per far uscire una pedina dalla base serve un 6 (su un dado; l'altro dado si usa per muovere); doppio (due dadi uguali) = lancio gratis;
+   - per far uscire una pedina dalla base serve un 6 (su un dado; l'altro dado si usa per muovere); doppio 6 = lancio gratis;
    - gli avversari tirano un dado solo (regola classica, 6 = ritira) e muovono dopo ogni tuo lancio;
    - se un avversario sta per mangiarti una pedina puoi spendere un lancio come scudo, altrimenti torna alla base;
    - caselle premio (valute, oggetti, carte, lancio bonus) e caselle speciali (avanti, indietro, scambio di posto);
    - vince chi porta tutte e 4 le pedine nel proprio corridoio d'arrivo. Una partita dura al massimo 3 giorni.
    Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎 (poi 100 💎, massimo 2 acquisti al giorno); se ne guadagnano al massimo 20 al giorno
-   (i lanci bonus delle caselle e i doppi non contano). Scorta massima 40.
+   (i lanci bonus delle caselle e il doppio 6 non contano). Scorta massima 40.
    Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
    diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
@@ -127,7 +127,7 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
  N.g=null;save();return{lines,cards,rws}}
 
 /* ---- Rubina commenta: fumetto sopra il tabellone (doppi, pedine mangiate, caselle premio) ---- */
-const NT_SAY={dbl:['Doppio? Fortuna sfacciata… o mi hai rubato i dadi truccati?','Ritira pure. Tanto il banco vince sempre.','Due facce uguali, come me allo specchio.','Che mani fortunate. Quasi quasi le voglio al mio tavolo.'],
+const NT_SAY={dbl:['Doppio sei? Fortuna sfacciata… o mi hai rubato i dadi truccati?','Ritira pure. Tanto il banco vince sempre.','Due sei, come le mie carte migliori.','Che mani fortunate. Quasi quasi le voglio al mio tavolo.'],
  ate:['Ehi! Quella era una delle mie preferite.','Mangiare le pedine altrui? Che maleducazione. Mi piace.','Questa me la segno, tesoro.','Non mi arrabbio. Non mi arrabbio. Non mi…'],
  eat:['Chi si arrabbia ha già perso.','Oh, scusa. Non l\'ho fatto apposta. Forse.','Torna a casa, piccola pedina.','Gnam. Le eroine sanno di cannella.'],
  prize:['Un premio? Goditelo finché dura.','Hai trovato uno dei miei regalini. Non abituarti.','Il tavolo è generoso oggi. Io un po\' meno.','Prendi pure: è tutto messo sul conto.']};
@@ -137,7 +137,7 @@ function ntSay(k){const w=document.querySelector('.ntw');if(!w)return;let b=w.qu
 
 /* ---- schermata ---- */
 let ntBusy=false;
-const ntCellPos=([x,y])=>`left:${4+(x+.5)/11*92}%;top:${4+(y+.5)/11*92}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
+const ntCellPos=([x,y])=>`left:${1+(x+.5)/11*98}%;top:${1+(y+.5)/11*98}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
 function ntBoardHTML(g){let h='';
  NT_PATH.forEach(([x,y],a)=>{const st=a%10===0?a/10:-1,pz=g.prize[a],sp=g.spec[a];
   h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${NT_ICO[pz]}</b>`:sp?`<b class="sp">${NT_ICO[sp]}</b>`:''}</i>`});
@@ -171,7 +171,7 @@ async function ntAnim(pl,i,from,to){const b=document.querySelector(`.ntp[data-pl
  const steps=from<0||to<from||to<0?[to]:[...Array(to-from)].map((_,k)=>from+k+1);
  for(const p of steps){b.setAttribute('style',`${ntCellPos(ntXY(pl,p,i))};--pc:${NT_PL[pl].c}`);await ntWait(steps.length>8?70:120)}b.classList.remove('mv')}
 async function ntRoll(){const N=ntS(),g=N.g;if(ntBusy||g.dice)return;if(g.free)g.free--;else{if(N.l<1){toast('Non hai lanci: aspetta la ricarica o fai le missioni');return}N.l--}
- ntBusy=true;const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};ntSel=null;ntMsg=a===b?'Doppio '+a+'! Dopo questo turno ritiri gratis.':'';if(a===b){g.free++;setTimeout(()=>ntSay('dbl'),500)}
+ ntBusy=true;const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};ntSel=null;ntMsg=a===6&&b===6?'Doppio sei! Dopo questo turno ritiri gratis.':'';if(a===6&&b===6){g.free++;setTimeout(()=>ntSay('dbl'),500)}
  save();ntDraw();document.querySelectorAll('.ntd').forEach(x=>x.classList.add('roll'));await ntWait(450);ntBusy=false;
  if(!ntMoves(g).length){ntMsg='Nessuna mossa possibile con '+a+' e '+b+'.';ntDraw();await ntWait(900);ntEndTurn()}else ntGlow()}
 async function ntTap(i){const g=ntS().g;if(ntBusy||!g||!g.dice)return;let ms=ntMoves(g).filter(m=>m.i===i&&(!ntSel||m.use===ntSel));
@@ -219,7 +219,7 @@ function ntBuy(){const N=ntS();if((N.bn||0)>=NT_BUYN){toast('Oggi hai già compr
  const c=ntBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);N.bn=(N.bn||0)+1;const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
 function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2>Regole e premi</h2><ul class="ntrl">
  <li>Tu muovi le 4 eroine iniziali. Avversari: la Corte di Rubina (Rubina, il giullare, il cavaliere squattrinato e l'orso ballerino), i Moschettieri e la Danza Macabra.</li>
- <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio (due dadi uguali): ritiri gratis.</li>
+ <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio 6: ritiri gratis.</li>
  <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
  <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>

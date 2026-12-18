@@ -1206,11 +1206,11 @@ body:not(.nottl) header .engy .enclk{display:none}
 .side button em:empty{display:none}
 .ntb{position:relative;width:min(100%,calc(100dvh - 230px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));aspect-ratio:1;margin:0 auto;flex:none;border-radius:14px;border:3px solid #8a6a3a;background:radial-gradient(circle at 50% 45%,#5a4a3a,#2e241c 75%);box-shadow:inset 0 0 30px #000a,0 4px 12px #0008;overflow:hidden}
 .ntb.art{background:url(img/nt_board.jpg) center/cover}
-.ntc{position:absolute;width:6.9%;height:6.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
+.ntc{position:absolute;width:7.9%;height:7.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
 .ntc.st{background:radial-gradient(circle at 40% 35%,#fff,var(--pc));box-shadow:0 0 0 2px var(--pc),inset 0 -2px 3px #0006}
 .ntc.ln{background:radial-gradient(circle at 40% 35%,#fff8,var(--pc));opacity:.9}
 .ntc.yd{background:#0005;box-shadow:inset 0 0 0 2px var(--pc)}
-.ntc b{font-size:clamp(10px,3.2vw,15px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
+.ntc b{font-size:clamp(11px,3.6vw,17px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
 .ntc b.sp{opacity:.9}
 .ntmid{position:absolute;left:50%;top:50%;width:8.6%;height:8.6%;transform:translate(-50%,-50%) rotate(45deg);background:conic-gradient(#f2c230 0 25%,#3a7bff 0 50%,#3fbf5c 0 75%,#d8203a 0);border-radius:3px;box-shadow:0 0 8px #000a}
 .ntp{position:absolute;width:10%;height:10%;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2;cursor:default}
