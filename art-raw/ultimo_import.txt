@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c23_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c23
-c23_recluta_carta__fiocco_di_giada__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c23
-c23_recluta_chibi__fiocco_di_giada__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c23
-c23_recluta_v1_carta__fiocco_di_giada__a_2.jpg -> alternativa non usata, archiviata in art-raw/c23
-c23_recluta_v1_chibi__fiocco_di_giada__a_2.jpg -> alternativa non usata, archiviata in art-raw/c23
-item_20883__a_single_qin_dynasty_china_w_1.jpg -> item_20883.jpg
-item_20884__a_single_qin_dynasty_china_w_1.jpg -> item_20884.jpg
-item_20885__a_single_qin_dynasty_china_w_1.jpg -> item_20885.jpg
-item_20886__a_single_qin_dynasty_china_w_1.jpg -> item_20886.jpg
-item_20887__a_single_qin_dynasty_china_w_1.jpg -> item_20887.jpg
-item_20890__a_single_qin_dynasty_china_m_1.jpg -> item_20890.jpg
-item_20891__a_single_qin_dynasty_china_m_1.jpg -> item_20891.jpg
-item_20892__a_single_qin_dynasty_china_m_1.jpg -> item_20892.jpg
-item_20893__a_single_qin_dynasty_china_m_1.jpg -> item_20893.jpg
-item_20894__a_single_qin_dynasty_china_m_1.jpg -> item_20894.jpg
-item_20895__a_single_qin_dynasty_china_m_1.jpg -> item_20895.jpg
-item_20896__a_single_qin_dynasty_china_m_1.jpg -> item_20896.jpg
-item_20897__a_single_qin_dynasty_china_m_1.jpg -> item_20897.jpg
-item_20900__a_single_qin_dynasty_china_a_1.jpg -> item_20900.jpg
-item_20901__a_single_qin_dynasty_china_a_1.jpg -> item_20901.jpg
-item_20902__a_single_qin_dynasty_china_a_1.jpg -> item_20902.jpg
-item_20903__a_single_qin_dynasty_china_a_1.jpg -> item_20903.jpg
-item_20904__a_single_qin_dynasty_china_a_1.jpg -> item_20904.jpg
-item_20905__a_single_qin_dynasty_china_a_1.jpg -> item_20905.jpg
-item_20906__a_single_qin_dynasty_china_a_1.jpg -> item_20906.jpg
-item_20907__a_single_qin_dynasty_china_a_1.jpg -> item_20907.jpg
-item_20910__a_single_qin_dynasty_china_r_1.jpg -> item_20910.jpg
-item_20911__a_single_qin_dynasty_china_r_1.jpg -> item_20911.jpg
-item_20912__a_single_qin_dynasty_china_r_1.jpg -> item_20912.jpg
-item_20913__a_single_qin_dynasty_china_r_1.jpg -> item_20913.jpg
-item_20914__a_single_qin_dynasty_china_r_1.jpg -> item_20914.jpg
-item_20915__a_single_qin_dynasty_china_r_1.jpg -> item_20915.jpg
-item_20916__a_single_qin_dynasty_china_r_1.jpg -> item_20916.jpg
-item_20917__a_single_qin_dynasty_china_r_1.jpg -> item_20917.jpg
-item_20920__a_single_imperial_xianxia_wa_1.jpg -> item_20920.jpg
-item_20921__a_single_imperial_xianxia_wa_1.jpg -> item_20921.jpg
-item_20922__a_single_imperial_xianxia_wa_1.jpg -> item_20922.jpg
-item_20923__a_single_imperial_xianxia_wa_1.jpg -> item_20923.jpg
-c23_bg__imperial_xianxia__jade_mountains_1.jpg -> capitolo 23 (bg)
-c23_boss_carta__spada_del_vento__villain_1.jpg -> capitolo 23 (boss_carta)
-c23_boss_sprite__spada_del_vento__boss___1.jpg -> capitolo 23 (boss_sprite)
-c23_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 23 (map)
-c23_mob0__flying_sword_cultivator__super_1.jpg -> capitolo 23 (mob0)
-c23_mob0_carta__flying_sword_cultivator__1.jpg -> capitolo 23 (mob0_carta)
-c23_mob1__small_jade_dragon__super_defor_1.jpg -> capitolo 23 (mob1)
-c23_mob1_carta__small_jade_dragon__fanta_1.jpg -> capitolo 23 (mob1_carta)
-c23_mob2__lotus_ghost__super_deformed_ch_1.jpg -> capitolo 23 (mob2)
-c23_mob2_carta__lotus_ghost__fantasy_cre_1.jpg -> capitolo 23 (mob2_carta)
-c23_mob3__immortal_crane_spirit__super_d_1.jpg -> capitolo 23 (mob3)
-c23_mob3_carta__immortal_crane_spirit__f_1.jpg -> capitolo 23 (mob3_carta)
-c23_recluta_carta__fiocco_di_giada__arch_1.jpg -> capitolo 23 (recluta_carta)
-c23_recluta_chibi__fiocco_di_giada__arch_1.jpg -> capitolo 23 (recluta_chibi)
-c23_recluta_suprema__fiocco_di_giada__ar_1.jpg -> capitolo 23 (recluta_suprema)
-c23_recluta_v1_carta__fiocco_di_giada__a_1.jpg -> capitolo 23 (recluta_v1_carta)
-c23_recluta_v1_chibi__fiocco_di_giada__a_1.jpg -> capitolo 23 (recluta_v1_chibi)
-c23_bg__imperial_xianxia__jade_mountains_2.jpg -> variante bg_c23_v.jpg
-c23_boss_carta__spada_del_vento__villain_2.jpg -> variante ill_c23_b_v.jpg
-c23_boss_sprite__spada_del_vento__boss___2.jpg -> variante spr_c23_b_v.webp
-c23_mob0__flying_sword_cultivator__super_2.jpg -> variante spr_c23_0_v.webp
-c23_mob0_carta__flying_sword_cultivator__2.jpg -> variante ill_c23_0_v.jpg
-c23_mob1__small_jade_dragon__super_defor_2.jpg -> variante spr_c23_1_v.webp
-c23_mob1_carta__small_jade_dragon__fanta_2.jpg -> variante ill_c23_1_v.jpg
-c23_mob2__lotus_ghost__super_deformed_ch_2.jpg -> variante spr_c23_2_v.webp
-c23_mob2_carta__lotus_ghost__fantasy_cre_2.jpg -> variante ill_c23_2_v.jpg
-c23_mob3__immortal_crane_spirit__super_d_2.jpg -> variante spr_c23_3_v.webp
-c23_mob3_carta__immortal_crane_spirit__f_2.jpg -> variante ill_c23_3_v.jpg
-c23_recluta_suprema__fiocco_di_giada__ar_2.jpg -> variante sup_fioccogiada_v.jpg
-item_20883__a_single_qin_dynasty_china_w_2.jpg -> variante item_20883_v.jpg
-item_20884__a_single_qin_dynasty_china_w_2.jpg -> variante item_20884_v.jpg
-item_20885__a_single_qin_dynasty_china_w_2.jpg -> variante item_20885_v.jpg
-item_20886__a_single_qin_dynasty_china_w_2.jpg -> variante item_20886_v.jpg
-item_20887__a_single_qin_dynasty_china_w_2.jpg -> variante item_20887_v.jpg
-item_20890__a_single_qin_dynasty_china_m_2.jpg -> variante item_20890_v.jpg
-item_20891__a_single_qin_dynasty_china_m_2.jpg -> variante item_20891_v.jpg
-item_20892__a_single_qin_dynasty_china_m_2.jpg -> variante item_20892_v.jpg
-item_20893__a_single_qin_dynasty_china_m_2.jpg -> variante item_20893_v.jpg
-item_20894__a_single_qin_dynasty_china_m_2.jpg -> variante item_20894_v.jpg
-item_20895__a_single_qin_dynasty_china_m_2.jpg -> variante item_20895_v.jpg
-item_20896__a_single_qin_dynasty_china_m_2.jpg -> variante item_20896_v.jpg
-item_20897__a_single_qin_dynasty_china_m_2.jpg -> variante item_20897_v.jpg
-item_20900__a_single_qin_dynasty_china_a_2.jpg -> variante item_20900_v.jpg
-item_20901__a_single_qin_dynasty_china_a_2.jpg -> variante item_20901_v.jpg
-item_20902__a_single_qin_dynasty_china_a_2.jpg -> variante item_20902_v.jpg
-item_20903__a_single_qin_dynasty_china_a_2.jpg -> variante item_20903_v.jpg
-item_20904__a_single_qin_dynasty_china_a_2.jpg -> variante item_20904_v.jpg
-item_20905__a_single_qin_dynasty_china_a_2.jpg -> variante item_20905_v.jpg
-item_20906__a_single_qin_dynasty_china_a_2.jpg -> variante item_20906_v.jpg
-item_20907__a_single_qin_dynasty_china_a_2.jpg -> variante item_20907_v.jpg
-item_20910__a_single_qin_dynasty_china_r_2.jpg -> variante item_20910_v.jpg
-item_20911__a_single_qin_dynasty_china_r_2.jpg -> variante item_20911_v.jpg
-item_20912__a_single_qin_dynasty_china_r_2.jpg -> variante item_20912_v.jpg
-item_20913__a_single_qin_dynasty_china_r_2.jpg -> variante item_20913_v.jpg
-item_20914__a_single_qin_dynasty_china_r_2.jpg -> variante item_20914_v.jpg
-item_20915__a_single_qin_dynasty_china_r_2.jpg -> variante item_20915_v.jpg
-item_20916__a_single_qin_dynasty_china_r_2.jpg -> variante item_20916_v.jpg
-item_20917__a_single_qin_dynasty_china_r_2.jpg -> variante item_20917_v.jpg
-item_20920__a_single_imperial_xianxia_wa_2.jpg -> variante item_20920_v.jpg
-item_20921__a_single_imperial_xianxia_wa_2.jpg -> variante item_20921_v.jpg
-item_20922__a_single_imperial_xianxia_wa_2.jpg -> variante item_20922_v.jpg
-item_20923__a_single_imperial_xianxia_wa_2.jpg -> variante item_20923_v.jpg
+c24_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c24
+c24_recluta_carta__ottaviano_augusto__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c24
+c24_recluta_chibi__ottaviano_augusto__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c24
+c24_recluta_v1_carta__ottaviano_augusto__2.jpg -> alternativa non usata, archiviata in art-raw/c24
+c24_recluta_v1_chibi__ottaviano_augusto__2.jpg -> alternativa non usata, archiviata in art-raw/c24
+item_20924__a_single_imperial_xianxia_wa_1.jpg -> item_20924.jpg
+item_20925__a_single_imperial_xianxia_wa_1.jpg -> item_20925.jpg
+item_20926__a_single_imperial_xianxia_wa_1.jpg -> item_20926.jpg
+item_20927__a_single_imperial_xianxia_wa_1.jpg -> item_20927.jpg
+item_20930__a_single_imperial_xianxia_ma_1.jpg -> item_20930.jpg
+item_20931__a_single_imperial_xianxia_ma_1.jpg -> item_20931.jpg
+item_20932__a_single_imperial_xianxia_ma_1.jpg -> item_20932.jpg
+item_20933__a_single_imperial_xianxia_ma_1.jpg -> item_20933.jpg
+item_20934__a_single_imperial_xianxia_ma_1.jpg -> item_20934.jpg
+item_20935__a_single_imperial_xianxia_ma_1.jpg -> item_20935.jpg
+item_20936__a_single_imperial_xianxia_ma_1.jpg -> item_20936.jpg
+item_20937__a_single_imperial_xianxia_ma_1.jpg -> item_20937.jpg
+item_20940__a_single_imperial_xianxia_ar_1.jpg -> item_20940.jpg
+item_20941__a_single_imperial_xianxia_ar_1.jpg -> item_20941.jpg
+item_20942__a_single_imperial_xianxia_ar_1.jpg -> item_20942.jpg
+item_20943__a_single_imperial_xianxia_ar_1.jpg -> item_20943.jpg
+item_20944__a_single_imperial_xianxia_ar_1.jpg -> item_20944.jpg
+item_20945__a_single_imperial_xianxia_ar_1.jpg -> item_20945.jpg
+item_20946__a_single_imperial_xianxia_ar_1.jpg -> item_20946.jpg
+item_20947__a_single_imperial_xianxia_ar_1.jpg -> item_20947.jpg
+item_20950__a_single_imperial_xianxia_ro_1.jpg -> item_20950.jpg
+item_20951__a_single_imperial_xianxia_ro_1.jpg -> item_20951.jpg
+item_20952__a_single_imperial_xianxia_ro_1.jpg -> item_20952.jpg
+item_20953__a_single_imperial_xianxia_ro_1.jpg -> item_20953.jpg
+item_20954__a_single_imperial_xianxia_ro_1.jpg -> item_20954.jpg
+item_20955__a_single_imperial_xianxia_ro_1.jpg -> item_20955.jpg
+item_20956__a_single_imperial_xianxia_ro_1.jpg -> item_20956.jpg
+item_20957__a_single_imperial_xianxia_ro_1.jpg -> item_20957.jpg
+item_20960__a_single_pax_romana_warrior__1.jpg -> item_20960.jpg
+item_20961__a_single_pax_romana_warrior__1.jpg -> item_20961.jpg
+item_20962__a_single_pax_romana_warrior__1.jpg -> item_20962.jpg
+item_20963__a_single_pax_romana_warrior__1.jpg -> item_20963.jpg
+item_20964__a_single_pax_romana_warrior__1.jpg -> item_20964.jpg
+c24_bg__pax_romana__imperial_rome__praet_1.jpg -> capitolo 24 (bg)
+c24_boss_carta__livia_drusilla__villain__1.jpg -> capitolo 24 (boss_carta)
+c24_boss_sprite__livia_drusilla__boss__b_1.jpg -> capitolo 24 (boss_sprite)
+c24_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 24 (map)
+c24_mob0__praetorian_guard__super_deform_1.jpg -> capitolo 24 (mob0)
+c24_mob0_carta__praetorian_guard__fantas_1.jpg -> capitolo 24 (mob0_carta)
+c24_mob1__rebel_gladiator__super_deforme_1.jpg -> capitolo 24 (mob1)
+c24_mob1_carta__rebel_gladiator__fantasy_1.jpg -> capitolo 24 (mob1_carta)
+c24_mob2__animated_marble_statue__super__1.jpg -> capitolo 24 (mob2)
+c24_mob2_carta__animated_marble_statue___1.jpg -> capitolo 24 (mob2_carta)
+c24_mob3__palace_spy_with_poison__super__1.jpg -> capitolo 24 (mob3)
+c24_mob3_carta__palace_spy_with_poison___1.jpg -> capitolo 24 (mob3_carta)
+c24_recluta_carta__ottaviano_augusto__wa_1.jpg -> capitolo 24 (recluta_carta)
+c24_recluta_chibi__ottaviano_augusto__wa_1.jpg -> capitolo 24 (recluta_chibi)
+c24_recluta_suprema__ottaviano_augusto___1.jpg -> capitolo 24 (recluta_suprema)
+c24_recluta_v1_carta__ottaviano_augusto__1.jpg -> capitolo 24 (recluta_v1_carta)
+c24_recluta_v1_chibi__ottaviano_augusto__1.jpg -> capitolo 24 (recluta_v1_chibi)
+c24_bg__pax_romana__imperial_rome__praet_2.jpg -> variante bg_c24_v.jpg
+c24_boss_carta__livia_drusilla__villain__2.jpg -> variante ill_c24_b_v.jpg
+c24_boss_sprite__livia_drusilla__boss__b_2.jpg -> variante spr_c24_b_v.webp
+c24_mob0__praetorian_guard__super_deform_2.jpg -> variante spr_c24_0_v.webp
+c24_mob0_carta__praetorian_guard__fantas_2.jpg -> variante ill_c24_0_v.jpg
+c24_mob1__rebel_gladiator__super_deforme_2.jpg -> variante spr_c24_1_v.webp
+c24_mob1_carta__rebel_gladiator__fantasy_2.jpg -> variante ill_c24_1_v.jpg
+c24_mob2__animated_marble_statue__super__2.jpg -> variante spr_c24_2_v.webp
+c24_mob2_carta__animated_marble_statue___2.jpg -> variante ill_c24_2_v.jpg
+c24_mob3__palace_spy_with_poison__super__2.jpg -> variante spr_c24_3_v.webp
+c24_mob3_carta__palace_spy_with_poison___2.jpg -> variante ill_c24_3_v.jpg
+c24_recluta_suprema__ottaviano_augusto___2.jpg -> variante sup_augusto_v.jpg
+item_20924__a_single_imperial_xianxia_wa_2.jpg -> variante item_20924_v.jpg
+item_20925__a_single_imperial_xianxia_wa_2.jpg -> variante item_20925_v.jpg
+item_20926__a_single_imperial_xianxia_wa_2.jpg -> variante item_20926_v.jpg
+item_20927__a_single_imperial_xianxia_wa_2.jpg -> variante item_20927_v.jpg
+item_20930__a_single_imperial_xianxia_ma_2.jpg -> variante item_20930_v.jpg
+item_20931__a_single_imperial_xianxia_ma_2.jpg -> variante item_20931_v.jpg
+item_20932__a_single_imperial_xianxia_ma_2.jpg -> variante item_20932_v.jpg
+item_20933__a_single_imperial_xianxia_ma_2.jpg -> variante item_20933_v.jpg
+item_20934__a_single_imperial_xianxia_ma_2.jpg -> variante item_20934_v.jpg
+item_20935__a_single_imperial_xianxia_ma_2.jpg -> variante item_20935_v.jpg
+item_20936__a_single_imperial_xianxia_ma_2.jpg -> variante item_20936_v.jpg
+item_20937__a_single_imperial_xianxia_ma_2.jpg -> variante item_20937_v.jpg
+item_20940__a_single_imperial_xianxia_ar_2.jpg -> variante item_20940_v.jpg
+item_20941__a_single_imperial_xianxia_ar_2.jpg -> variante item_20941_v.jpg
+item_20942__a_single_imperial_xianxia_ar_2.jpg -> variante item_20942_v.jpg
+item_20943__a_single_imperial_xianxia_ar_2.jpg -> variante item_20943_v.jpg
+item_20944__a_single_imperial_xianxia_ar_2.jpg -> variante item_20944_v.jpg
+item_20945__a_single_imperial_xianxia_ar_2.jpg -> variante item_20945_v.jpg
+item_20946__a_single_imperial_xianxia_ar_2.jpg -> variante item_20946_v.jpg
+item_20947__a_single_imperial_xianxia_ar_2.jpg -> variante item_20947_v.jpg
+item_20950__a_single_imperial_xianxia_ro_2.jpg -> variante item_20950_v.jpg
+item_20951__a_single_imperial_xianxia_ro_2.jpg -> variante item_20951_v.jpg
+item_20952__a_single_imperial_xianxia_ro_2.jpg -> variante item_20952_v.jpg
+item_20953__a_single_imperial_xianxia_ro_2.jpg -> variante item_20953_v.jpg
+item_20954__a_single_imperial_xianxia_ro_2.jpg -> variante item_20954_v.jpg
+item_20955__a_single_imperial_xianxia_ro_2.jpg -> variante item_20955_v.jpg
+item_20956__a_single_imperial_xianxia_ro_2.jpg -> variante item_20956_v.jpg
+item_20957__a_single_imperial_xianxia_ro_2.jpg -> variante item_20957_v.jpg
+item_20960__a_single_pax_romana_warrior__2.jpg -> variante item_20960_v.jpg
+item_20961__a_single_pax_romana_warrior__2.jpg -> variante item_20961_v.jpg
+item_20962__a_single_pax_romana_warrior__2.jpg -> variante item_20962_v.jpg
+item_20963__a_single_pax_romana_warrior__2.jpg -> variante item_20963_v.jpg
+item_20964__a_single_pax_romana_warrior__2.jpg -> variante item_20964_v.jpg
