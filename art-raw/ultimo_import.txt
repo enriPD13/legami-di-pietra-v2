@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c44_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c44
-c44_recluta_carta__michele_cerulario__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c44
-c44_recluta_chibi__michele_cerulario__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c44
-c44_recluta_v1_carta__michele_cerulario__2.jpg -> alternativa non usata, archiviata in art-raw/c44
-c44_recluta_v1_chibi__michele_cerulario__2.jpg -> alternativa non usata, archiviata in art-raw/c44
-item_21750__a_single_water_margin_outlaw_1.jpg -> item_21750.jpg
-item_21751__a_single_water_margin_outlaw_1.jpg -> item_21751.jpg
-item_21752__a_single_water_margin_outlaw_1.jpg -> item_21752.jpg
-item_21753__a_single_water_margin_outlaw_1.jpg -> item_21753.jpg
-item_21754__a_single_water_margin_outlaw_1.jpg -> item_21754.jpg
-item_21755__a_single_water_margin_outlaw_1.jpg -> item_21755.jpg
-item_21756__a_single_water_margin_outlaw_1.jpg -> item_21756.jpg
-item_21757__a_single_water_margin_outlaw_1.jpg -> item_21757.jpg
-item_21760__a_single_east_west_schism_wa_1.jpg -> item_21760.jpg
-item_21761__a_single_east_west_schism_wa_1.jpg -> item_21761.jpg
-item_21762__a_single_east_west_schism_wa_1.jpg -> item_21762.jpg
-item_21763__a_single_east_west_schism_wa_1.jpg -> item_21763.jpg
-item_21764__a_single_east_west_schism_wa_1.jpg -> item_21764.jpg
-item_21765__a_single_east_west_schism_wa_1.jpg -> item_21765.jpg
-item_21766__a_single_east_west_schism_wa_1.jpg -> item_21766.jpg
-item_21767__a_single_east_west_schism_wa_1.jpg -> item_21767.jpg
-item_21770__a_single_east_west_schism_ma_1.jpg -> item_21770.jpg
-item_21771__a_single_east_west_schism_ma_1.jpg -> item_21771.jpg
-item_21772__a_single_east_west_schism_ma_1.jpg -> item_21772.jpg
-item_21773__a_single_east_west_schism_ma_1.jpg -> item_21773.jpg
-item_21774__a_single_east_west_schism_ma_1.jpg -> item_21774.jpg
-item_21775__a_single_east_west_schism_ma_1.jpg -> item_21775.jpg
-item_21776__a_single_east_west_schism_ma_1.jpg -> item_21776.jpg
-item_21777__a_single_east_west_schism_ma_1.jpg -> item_21777.jpg
-item_21780__a_single_east_west_schism_ar_1.jpg -> item_21780.jpg
-item_21781__a_single_east_west_schism_ar_1.jpg -> item_21781.jpg
-item_21782__a_single_east_west_schism_ar_1.jpg -> item_21782.jpg
-item_21783__a_single_east_west_schism_ar_1.jpg -> item_21783.jpg
-item_21784__a_single_east_west_schism_ar_1.jpg -> item_21784.jpg
-item_21785__a_single_east_west_schism_ar_1.jpg -> item_21785.jpg
-item_21786__a_single_east_west_schism_ar_1.jpg -> item_21786.jpg
-item_21787__a_single_east_west_schism_ar_1.jpg -> item_21787.jpg
-item_21790__a_single_east_west_schism_ro_1.jpg -> item_21790.jpg
-c44_bg__east_west_schism__constantinople_1.jpg -> capitolo 44 (bg)
-c44_boss_carta__zoe_porfirogenita__villa_1.jpg -> capitolo 44 (boss_carta)
-c44_boss_sprite__zoe_porfirogenita__boss_1.jpg -> capitolo 44 (boss_sprite)
-c44_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 44 (map)
-c44_mob0__varangian_guard_with_axe__supe_1.jpg -> capitolo 44 (mob0)
-c44_mob0_carta__varangian_guard_with_axe_1.jpg -> capitolo 44 (mob0_carta)
-c44_mob1__papal_legate_with_bull__super__1.jpg -> capitolo 44 (mob1)
-c44_mob1_carta__papal_legate_with_bull___1.jpg -> capitolo 44 (mob1_carta)
-c44_mob2__animated_icon__super_deformed__1.jpg -> capitolo 44 (mob2)
-c44_mob2_carta__animated_icon__fantasy_c_1.jpg -> capitolo 44 (mob2_carta)
-c44_mob3__norman_mercenary__super_deform_1.jpg -> capitolo 44 (mob3)
-c44_mob3_carta__norman_mercenary__fantas_1.jpg -> capitolo 44 (mob3_carta)
-c44_recluta_carta__michele_cerulario__ma_1.jpg -> capitolo 44 (recluta_carta)
-c44_recluta_chibi__michele_cerulario__ma_1.jpg -> capitolo 44 (recluta_chibi)
-c44_recluta_suprema__michele_cerulario___1.jpg -> capitolo 44 (recluta_suprema)
-c44_recluta_v1_carta__michele_cerulario__1.jpg -> capitolo 44 (recluta_v1_carta)
-c44_recluta_v1_chibi__michele_cerulario__1.jpg -> capitolo 44 (recluta_v1_chibi)
-c44_bg__east_west_schism__constantinople_2.jpg -> variante bg_c44_v.jpg
-c44_boss_carta__zoe_porfirogenita__villa_2.jpg -> variante ill_c44_b_v.jpg
-c44_boss_sprite__zoe_porfirogenita__boss_2.jpg -> variante spr_c44_b_v.webp
-c44_mob0__varangian_guard_with_axe__supe_2.jpg -> variante spr_c44_0_v.webp
-c44_mob0_carta__varangian_guard_with_axe_2.jpg -> variante ill_c44_0_v.jpg
-c44_mob1__papal_legate_with_bull__super__2.jpg -> variante spr_c44_1_v.webp
-c44_mob1_carta__papal_legate_with_bull___2.jpg -> variante ill_c44_1_v.jpg
-c44_mob2__animated_icon__super_deformed__2.jpg -> variante spr_c44_2_v.webp
-c44_mob2_carta__animated_icon__fantasy_c_2.jpg -> variante ill_c44_2_v.jpg
-c44_mob3__norman_mercenary__super_deform_2.jpg -> variante spr_c44_3_v.webp
-c44_mob3_carta__norman_mercenary__fantas_2.jpg -> variante ill_c44_3_v.jpg
-c44_recluta_suprema__michele_cerulario___2.jpg -> variante sup_cerulario_v.jpg
-item_21750__a_single_water_margin_outlaw_2.jpg -> variante item_21750_v.jpg
-item_21751__a_single_water_margin_outlaw_2.jpg -> variante item_21751_v.jpg
-item_21752__a_single_water_margin_outlaw_2.jpg -> variante item_21752_v.jpg
-item_21753__a_single_water_margin_outlaw_2.jpg -> variante item_21753_v.jpg
-item_21754__a_single_water_margin_outlaw_2.jpg -> variante item_21754_v.jpg
-item_21755__a_single_water_margin_outlaw_2.jpg -> variante item_21755_v.jpg
-item_21756__a_single_water_margin_outlaw_2.jpg -> variante item_21756_v.jpg
-item_21757__a_single_water_margin_outlaw_2.jpg -> variante item_21757_v.jpg
-item_21760__a_single_east_west_schism_wa_2.jpg -> variante item_21760_v.jpg
-item_21761__a_single_east_west_schism_wa_2.jpg -> variante item_21761_v.jpg
-item_21762__a_single_east_west_schism_wa_2.jpg -> variante item_21762_v.jpg
-item_21763__a_single_east_west_schism_wa_2.jpg -> variante item_21763_v.jpg
-item_21764__a_single_east_west_schism_wa_2.jpg -> variante item_21764_v.jpg
-item_21765__a_single_east_west_schism_wa_2.jpg -> variante item_21765_v.jpg
-item_21766__a_single_east_west_schism_wa_2.jpg -> variante item_21766_v.jpg
-item_21767__a_single_east_west_schism_wa_2.jpg -> variante item_21767_v.jpg
-item_21770__a_single_east_west_schism_ma_2.jpg -> variante item_21770_v.jpg
-item_21771__a_single_east_west_schism_ma_2.jpg -> variante item_21771_v.jpg
-item_21772__a_single_east_west_schism_ma_2.jpg -> variante item_21772_v.jpg
-item_21773__a_single_east_west_schism_ma_2.jpg -> variante item_21773_v.jpg
-item_21774__a_single_east_west_schism_ma_2.jpg -> variante item_21774_v.jpg
-item_21775__a_single_east_west_schism_ma_2.jpg -> variante item_21775_v.jpg
-item_21776__a_single_east_west_schism_ma_2.jpg -> variante item_21776_v.jpg
-item_21777__a_single_east_west_schism_ma_2.jpg -> variante item_21777_v.jpg
-item_21780__a_single_east_west_schism_ar_2.jpg -> variante item_21780_v.jpg
-item_21781__a_single_east_west_schism_ar_2.jpg -> variante item_21781_v.jpg
-item_21782__a_single_east_west_schism_ar_2.jpg -> variante item_21782_v.jpg
-item_21783__a_single_east_west_schism_ar_2.jpg -> variante item_21783_v.jpg
-item_21784__a_single_east_west_schism_ar_2.jpg -> variante item_21784_v.jpg
-item_21785__a_single_east_west_schism_ar_2.jpg -> variante item_21785_v.jpg
-item_21786__a_single_east_west_schism_ar_2.jpg -> variante item_21786_v.jpg
-item_21787__a_single_east_west_schism_ar_2.jpg -> variante item_21787_v.jpg
-item_21790__a_single_east_west_schism_ro_2.jpg -> variante item_21790_v.jpg
+c45_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c45
+c45_recluta_carta__teofano__mage_hero__o_2.jpg -> alternativa non usata, archiviata in art-raw/c45
+c45_recluta_chibi__teofano__mage_hero__o_2.jpg -> alternativa non usata, archiviata in art-raw/c45
+c45_recluta_v1_carta__teofano__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c45
+c45_recluta_v1_chibi__teofano__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c45
+item_21791__a_single_east_west_schism_ro_1.jpg -> item_21791.jpg
+item_21792__a_single_east_west_schism_ro_1.jpg -> item_21792.jpg
+item_21793__a_single_east_west_schism_ro_1.jpg -> item_21793.jpg
+item_21794__a_single_east_west_schism_ro_1.jpg -> item_21794.jpg
+item_21795__a_single_east_west_schism_ro_1.jpg -> item_21795.jpg
+item_21796__a_single_east_west_schism_ro_1.jpg -> item_21796.jpg
+item_21797__a_single_east_west_schism_ro_1.jpg -> item_21797.jpg
+item_21800__a_single_medieval_abbeys_and_1.jpg -> item_21800.jpg
+item_21801__a_single_medieval_abbeys_and_1.jpg -> item_21801.jpg
+item_21802__a_single_medieval_abbeys_and_1.jpg -> item_21802.jpg
+item_21803__a_single_medieval_abbeys_and_1.jpg -> item_21803.jpg
+item_21804__a_single_medieval_abbeys_and_1.jpg -> item_21804.jpg
+item_21805__a_single_medieval_abbeys_and_1.jpg -> item_21805.jpg
+item_21806__a_single_medieval_abbeys_and_1.jpg -> item_21806.jpg
+item_21807__a_single_medieval_abbeys_and_1.jpg -> item_21807.jpg
+item_21810__a_single_medieval_abbeys_and_1.jpg -> item_21810.jpg
+item_21811__a_single_medieval_abbeys_and_1.jpg -> item_21811.jpg
+item_21812__a_single_medieval_abbeys_and_1.jpg -> item_21812.jpg
+item_21813__a_single_medieval_abbeys_and_1.jpg -> item_21813.jpg
+item_21814__a_single_medieval_abbeys_and_1.jpg -> item_21814.jpg
+item_21815__a_single_medieval_abbeys_and_1.jpg -> item_21815.jpg
+item_21816__a_single_medieval_abbeys_and_1.jpg -> item_21816.jpg
+item_21817__a_single_medieval_abbeys_and_1.jpg -> item_21817.jpg
+item_21820__a_single_medieval_abbeys_and_1.jpg -> item_21820.jpg
+item_21821__a_single_medieval_abbeys_and_1.jpg -> item_21821.jpg
+item_21822__a_single_medieval_abbeys_and_1.jpg -> item_21822.jpg
+item_21823__a_single_medieval_abbeys_and_1.jpg -> item_21823.jpg
+item_21824__a_single_medieval_abbeys_and_1.jpg -> item_21824.jpg
+item_21825__a_single_medieval_abbeys_and_1.jpg -> item_21825.jpg
+item_21826__a_single_medieval_abbeys_and_1.jpg -> item_21826.jpg
+item_21827__a_single_medieval_abbeys_and_1.jpg -> item_21827.jpg
+item_21830__a_single_medieval_abbeys_and_1.jpg -> item_21830.jpg
+item_21831__a_single_medieval_abbeys_and_1.jpg -> item_21831.jpg
+c45_bg__medieval_abbeys_and_forbidden_ma_1.jpg -> capitolo 45 (bg)
+c45_boss_carta__guglielmo_da_volpiano__v_1.jpg -> capitolo 45 (boss_carta)
+c45_boss_sprite__guglielmo_da_volpiano___1.jpg -> capitolo 45 (boss_sprite)
+c45_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 45 (map)
+c45_mob0__hooded_monk__super_deformed_ch_1.jpg -> capitolo 45 (mob0)
+c45_mob0_carta__hooded_monk__fantasy_cre_1.jpg -> capitolo 45 (mob0_carta)
+c45_mob1__animated_forbidden_codex__supe_1.jpg -> capitolo 45 (mob1)
+c45_mob1_carta__animated_forbidden_codex_1.jpg -> capitolo 45 (mob1_carta)
+c45_mob2__stone_gargoyle__super_deformed_1.jpg -> capitolo 45 (mob2)
+c45_mob2_carta__stone_gargoyle__fantasy__1.jpg -> capitolo 45 (mob2_carta)
+c45_mob3__inquisitor_with_lantern__super_1.jpg -> capitolo 45 (mob3)
+c45_mob3_carta__inquisitor_with_lantern__1.jpg -> capitolo 45 (mob3_carta)
+c45_recluta_carta__teofano__mage_hero__o_1.jpg -> capitolo 45 (recluta_carta)
+c45_recluta_chibi__teofano__mage_hero__o_1.jpg -> capitolo 45 (recluta_chibi)
+c45_recluta_suprema__teofano__mage_hero__1.jpg -> capitolo 45 (recluta_suprema)
+c45_recluta_v1_carta__teofano__mage_hero_1.jpg -> capitolo 45 (recluta_v1_carta)
+c45_recluta_v1_chibi__teofano__mage_hero_1.jpg -> capitolo 45 (recluta_v1_chibi)
+c45_bg__medieval_abbeys_and_forbidden_ma_2.jpg -> variante bg_c45_v.jpg
+c45_boss_carta__guglielmo_da_volpiano__v_2.jpg -> variante ill_c45_b_v.jpg
+c45_boss_sprite__guglielmo_da_volpiano___2.jpg -> variante spr_c45_b_v.webp
+c45_mob0__hooded_monk__super_deformed_ch_2.jpg -> variante spr_c45_0_v.webp
+c45_mob0_carta__hooded_monk__fantasy_cre_2.jpg -> variante ill_c45_0_v.jpg
+c45_mob1__animated_forbidden_codex__supe_2.jpg -> variante spr_c45_1_v.webp
+c45_mob1_carta__animated_forbidden_codex_2.jpg -> variante ill_c45_1_v.jpg
+c45_mob2__stone_gargoyle__super_deformed_2.jpg -> variante spr_c45_2_v.webp
+c45_mob2_carta__stone_gargoyle__fantasy__2.jpg -> variante ill_c45_2_v.jpg
+c45_mob3__inquisitor_with_lantern__super_2.jpg -> variante spr_c45_3_v.webp
+c45_mob3_carta__inquisitor_with_lantern__2.jpg -> variante ill_c45_3_v.jpg
+c45_recluta_suprema__teofano__mage_hero__2.jpg -> variante sup_teofano_v.jpg
+item_21791__a_single_east_west_schism_ro_2.jpg -> variante item_21791_v.jpg
+item_21792__a_single_east_west_schism_ro_2.jpg -> variante item_21792_v.jpg
+item_21793__a_single_east_west_schism_ro_2.jpg -> variante item_21793_v.jpg
+item_21794__a_single_east_west_schism_ro_2.jpg -> variante item_21794_v.jpg
+item_21795__a_single_east_west_schism_ro_2.jpg -> variante item_21795_v.jpg
+item_21796__a_single_east_west_schism_ro_2.jpg -> variante item_21796_v.jpg
+item_21797__a_single_east_west_schism_ro_2.jpg -> variante item_21797_v.jpg
+item_21800__a_single_medieval_abbeys_and_2.jpg -> variante item_21800_v.jpg
+item_21801__a_single_medieval_abbeys_and_2.jpg -> variante item_21801_v.jpg
+item_21802__a_single_medieval_abbeys_and_2.jpg -> variante item_21802_v.jpg
+item_21803__a_single_medieval_abbeys_and_2.jpg -> variante item_21803_v.jpg
+item_21804__a_single_medieval_abbeys_and_2.jpg -> variante item_21804_v.jpg
+item_21805__a_single_medieval_abbeys_and_2.jpg -> variante item_21805_v.jpg
+item_21806__a_single_medieval_abbeys_and_2.jpg -> variante item_21806_v.jpg
+item_21807__a_single_medieval_abbeys_and_2.jpg -> variante item_21807_v.jpg
+item_21810__a_single_medieval_abbeys_and_2.jpg -> variante item_21810_v.jpg
+item_21811__a_single_medieval_abbeys_and_2.jpg -> variante item_21811_v.jpg
+item_21812__a_single_medieval_abbeys_and_2.jpg -> variante item_21812_v.jpg
+item_21813__a_single_medieval_abbeys_and_2.jpg -> variante item_21813_v.jpg
+item_21814__a_single_medieval_abbeys_and_2.jpg -> variante item_21814_v.jpg
+item_21815__a_single_medieval_abbeys_and_2.jpg -> variante item_21815_v.jpg
+item_21816__a_single_medieval_abbeys_and_2.jpg -> variante item_21816_v.jpg
+item_21817__a_single_medieval_abbeys_and_2.jpg -> variante item_21817_v.jpg
+item_21820__a_single_medieval_abbeys_and_2.jpg -> variante item_21820_v.jpg
+item_21821__a_single_medieval_abbeys_and_2.jpg -> variante item_21821_v.jpg
+item_21822__a_single_medieval_abbeys_and_2.jpg -> variante item_21822_v.jpg
+item_21823__a_single_medieval_abbeys_and_2.jpg -> variante item_21823_v.jpg
+item_21824__a_single_medieval_abbeys_and_2.jpg -> variante item_21824_v.jpg
+item_21825__a_single_medieval_abbeys_and_2.jpg -> variante item_21825_v.jpg
+item_21826__a_single_medieval_abbeys_and_2.jpg -> variante item_21826_v.jpg
+item_21827__a_single_medieval_abbeys_and_2.jpg -> variante item_21827_v.jpg
+item_21830__a_single_medieval_abbeys_and_2.jpg -> variante item_21830_v.jpg
+item_21831__a_single_medieval_abbeys_and_2.jpg -> variante item_21831_v.jpg
