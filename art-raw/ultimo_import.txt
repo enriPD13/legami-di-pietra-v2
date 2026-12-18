@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c48_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c48
-c48_recluta_carta__matilde_di_canossa__w_2.jpg -> alternativa non usata, archiviata in art-raw/c48
-c48_recluta_chibi__matilde_di_canossa__w_2.jpg -> alternativa non usata, archiviata in art-raw/c48
-c48_recluta_v1_carta__matilde_di_canossa_2.jpg -> alternativa non usata, archiviata in art-raw/c48
-c48_recluta_v1_chibi__matilde_di_canossa_2.jpg -> alternativa non usata, archiviata in art-raw/c48
-item_21914__a_single_templars_and_secret_1.jpg -> item_21914.jpg
-item_21915__a_single_templars_and_secret_1.jpg -> item_21915.jpg
-item_21916__a_single_templars_and_secret_1.jpg -> item_21916.jpg
-item_21917__a_single_templars_and_secret_1.jpg -> item_21917.jpg
-item_21920__a_single_italian_communes_an_1.jpg -> item_21920.jpg
-item_21921__a_single_italian_communes_an_1.jpg -> item_21921.jpg
-item_21922__a_single_italian_communes_an_1.jpg -> item_21922.jpg
-item_21923__a_single_italian_communes_an_1.jpg -> item_21923.jpg
-item_21924__a_single_italian_communes_an_1.jpg -> item_21924.jpg
-item_21925__a_single_italian_communes_an_1.jpg -> item_21925.jpg
-item_21926__a_single_italian_communes_an_1.jpg -> item_21926.jpg
-item_21927__a_single_italian_communes_an_1.jpg -> item_21927.jpg
-item_21930__a_single_italian_communes_an_1.jpg -> item_21930.jpg
-item_21931__a_single_italian_communes_an_1.jpg -> item_21931.jpg
-item_21932__a_single_italian_communes_an_1.jpg -> item_21932.jpg
-item_21933__a_single_italian_communes_an_1.jpg -> item_21933.jpg
-item_21934__a_single_italian_communes_an_1.jpg -> item_21934.jpg
-item_21935__a_single_italian_communes_an_1.jpg -> item_21935.jpg
-item_21936__a_single_italian_communes_an_1.jpg -> item_21936.jpg
-item_21937__a_single_italian_communes_an_1.jpg -> item_21937.jpg
-item_21940__a_single_italian_communes_an_1.jpg -> item_21940.jpg
-item_21941__a_single_italian_communes_an_1.jpg -> item_21941.jpg
-item_21942__a_single_italian_communes_an_1.jpg -> item_21942.jpg
-item_21943__a_single_italian_communes_an_1.jpg -> item_21943.jpg
-item_21944__a_single_italian_communes_an_1.jpg -> item_21944.jpg
-item_21945__a_single_italian_communes_an_1.jpg -> item_21945.jpg
-item_21946__a_single_italian_communes_an_1.jpg -> item_21946.jpg
-item_21947__a_single_italian_communes_an_1.jpg -> item_21947.jpg
-item_21950__a_single_italian_communes_an_1.jpg -> item_21950.jpg
-item_21951__a_single_italian_communes_an_1.jpg -> item_21951.jpg
-item_21952__a_single_italian_communes_an_1.jpg -> item_21952.jpg
-item_21953__a_single_italian_communes_an_1.jpg -> item_21953.jpg
-item_21954__a_single_italian_communes_an_1.jpg -> item_21954.jpg
-c48_bg__italian_communes_and_maritime_re_1.jpg -> capitolo 48 (bg)
-c48_boss_carta__federico_barbarossa__vil_1.jpg -> capitolo 48 (boss_carta)
-c48_boss_sprite__federico_barbarossa__bo_1.jpg -> capitolo 48 (boss_sprite)
-c48_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 48 (map)
-c48_mob0__genoese_crossbowman__super_def_1.jpg -> capitolo 48 (mob0)
-c48_mob0_carta__genoese_crossbowman__fan_1.jpg -> capitolo 48 (mob0_carta)
-c48_mob1__imperial_german_knight__super__1.jpg -> capitolo 48 (mob1)
-c48_mob1_carta__imperial_german_knight___1.jpg -> capitolo 48 (mob1_carta)
-c48_mob2__venetian_sailor__super_deforme_1.jpg -> capitolo 48 (mob2)
-c48_mob2_carta__venetian_sailor__fantasy_1.jpg -> capitolo 48 (mob2_carta)
-c48_mob3__communal_militia__super_deform_1.jpg -> capitolo 48 (mob3)
-c48_mob3_carta__communal_militia__fantas_1.jpg -> capitolo 48 (mob3_carta)
-c48_recluta_carta__matilde_di_canossa__w_1.jpg -> capitolo 48 (recluta_carta)
-c48_recluta_chibi__matilde_di_canossa__w_1.jpg -> capitolo 48 (recluta_chibi)
-c48_recluta_suprema__matilde_di_canossa__1.jpg -> capitolo 48 (recluta_suprema)
-c48_recluta_v1_carta__matilde_di_canossa_1.jpg -> capitolo 48 (recluta_v1_carta)
-c48_recluta_v1_chibi__matilde_di_canossa_1.jpg -> capitolo 48 (recluta_v1_chibi)
-c48_bg__italian_communes_and_maritime_re_2.jpg -> variante bg_c48_v.jpg
-c48_boss_carta__federico_barbarossa__vil_2.jpg -> variante ill_c48_b_v.jpg
-c48_boss_sprite__federico_barbarossa__bo_2.jpg -> variante spr_c48_b_v.webp
-c48_mob0__genoese_crossbowman__super_def_2.jpg -> variante spr_c48_0_v.webp
-c48_mob0_carta__genoese_crossbowman__fan_2.jpg -> variante ill_c48_0_v.jpg
-c48_mob1__imperial_german_knight__super__2.jpg -> variante spr_c48_1_v.webp
-c48_mob1_carta__imperial_german_knight___2.jpg -> variante ill_c48_1_v.jpg
-c48_mob2__venetian_sailor__super_deforme_2.jpg -> variante spr_c48_2_v.webp
-c48_mob2_carta__venetian_sailor__fantasy_2.jpg -> variante ill_c48_2_v.jpg
-c48_mob3__communal_militia__super_deform_2.jpg -> variante spr_c48_3_v.webp
-c48_mob3_carta__communal_militia__fantas_2.jpg -> variante ill_c48_3_v.jpg
-c48_recluta_suprema__matilde_di_canossa__2.jpg -> variante sup_matilde_v.jpg
-item_21914__a_single_templars_and_secret_2.jpg -> variante item_21914_v.jpg
-item_21915__a_single_templars_and_secret_2.jpg -> variante item_21915_v.jpg
-item_21916__a_single_templars_and_secret_2.jpg -> variante item_21916_v.jpg
-item_21917__a_single_templars_and_secret_2.jpg -> variante item_21917_v.jpg
-item_21920__a_single_italian_communes_an_2.jpg -> variante item_21920_v.jpg
-item_21921__a_single_italian_communes_an_2.jpg -> variante item_21921_v.jpg
-item_21922__a_single_italian_communes_an_2.jpg -> variante item_21922_v.jpg
-item_21923__a_single_italian_communes_an_2.jpg -> variante item_21923_v.jpg
-item_21924__a_single_italian_communes_an_2.jpg -> variante item_21924_v.jpg
-item_21925__a_single_italian_communes_an_2.jpg -> variante item_21925_v.jpg
-item_21926__a_single_italian_communes_an_2.jpg -> variante item_21926_v.jpg
-item_21927__a_single_italian_communes_an_2.jpg -> variante item_21927_v.jpg
-item_21930__a_single_italian_communes_an_2.jpg -> variante item_21930_v.jpg
-item_21931__a_single_italian_communes_an_2.jpg -> variante item_21931_v.jpg
-item_21932__a_single_italian_communes_an_2.jpg -> variante item_21932_v.jpg
-item_21933__a_single_italian_communes_an_2.jpg -> variante item_21933_v.jpg
-item_21934__a_single_italian_communes_an_2.jpg -> variante item_21934_v.jpg
-item_21935__a_single_italian_communes_an_2.jpg -> variante item_21935_v.jpg
-item_21936__a_single_italian_communes_an_2.jpg -> variante item_21936_v.jpg
-item_21937__a_single_italian_communes_an_2.jpg -> variante item_21937_v.jpg
-item_21940__a_single_italian_communes_an_2.jpg -> variante item_21940_v.jpg
-item_21941__a_single_italian_communes_an_2.jpg -> variante item_21941_v.jpg
-item_21942__a_single_italian_communes_an_2.jpg -> variante item_21942_v.jpg
-item_21943__a_single_italian_communes_an_2.jpg -> variante item_21943_v.jpg
-item_21944__a_single_italian_communes_an_2.jpg -> variante item_21944_v.jpg
-item_21945__a_single_italian_communes_an_2.jpg -> variante item_21945_v.jpg
-item_21946__a_single_italian_communes_an_2.jpg -> variante item_21946_v.jpg
-item_21947__a_single_italian_communes_an_2.jpg -> variante item_21947_v.jpg
-item_21950__a_single_italian_communes_an_2.jpg -> variante item_21950_v.jpg
-item_21951__a_single_italian_communes_an_2.jpg -> variante item_21951_v.jpg
-item_21952__a_single_italian_communes_an_2.jpg -> variante item_21952_v.jpg
-item_21953__a_single_italian_communes_an_2.jpg -> variante item_21953_v.jpg
-item_21954__a_single_italian_communes_an_2.jpg -> variante item_21954_v.jpg
+c49_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c49
+c49_recluta_carta__teodolinda__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c49
+c49_recluta_chibi__teodolinda__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c49
+c49_recluta_v1_carta__teodolinda__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c49
+c49_recluta_v1_chibi__teodolinda__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c49
+item_21955__a_single_italian_communes_an_1.jpg -> item_21955.jpg
+item_21956__a_single_italian_communes_an_1.jpg -> item_21956.jpg
+item_21957__a_single_italian_communes_an_1.jpg -> item_21957.jpg
+item_21960__a_single_communes_and_jester_1.jpg -> item_21960.jpg
+item_21961__a_single_communes_and_jester_1.jpg -> item_21961.jpg
+item_21962__a_single_communes_and_jester_1.jpg -> item_21962.jpg
+item_21963__a_single_communes_and_jester_1.jpg -> item_21963.jpg
+item_21964__a_single_communes_and_jester_1.jpg -> item_21964.jpg
+item_21965__a_single_communes_and_jester_1.jpg -> item_21965.jpg
+item_21966__a_single_communes_and_jester_1.jpg -> item_21966.jpg
+item_21967__a_single_communes_and_jester_1.jpg -> item_21967.jpg
+item_21970__a_single_communes_and_jester_1.jpg -> item_21970.jpg
+item_21971__a_single_communes_and_jester_1.jpg -> item_21971.jpg
+item_21972__a_single_communes_and_jester_1.jpg -> item_21972.jpg
+item_21973__a_single_communes_and_jester_1.jpg -> item_21973.jpg
+item_21974__a_single_communes_and_jester_1.jpg -> item_21974.jpg
+item_21975__a_single_communes_and_jester_1.jpg -> item_21975.jpg
+item_21976__a_single_communes_and_jester_1.jpg -> item_21976.jpg
+item_21977__a_single_communes_and_jester_1.jpg -> item_21977.jpg
+item_21980__a_single_communes_and_jester_1.jpg -> item_21980.jpg
+item_21981__a_single_communes_and_jester_1.jpg -> item_21981.jpg
+item_21982__a_single_communes_and_jester_1.jpg -> item_21982.jpg
+item_21983__a_single_communes_and_jester_1.jpg -> item_21983.jpg
+item_21984__a_single_communes_and_jester_1.jpg -> item_21984.jpg
+item_21985__a_single_communes_and_jester_1.jpg -> item_21985.jpg
+item_21986__a_single_communes_and_jester_1.jpg -> item_21986.jpg
+item_21987__a_single_communes_and_jester_1.jpg -> item_21987.jpg
+item_21990__a_single_communes_and_jester_1.jpg -> item_21990.jpg
+item_21991__a_single_communes_and_jester_1.jpg -> item_21991.jpg
+item_21992__a_single_communes_and_jester_1.jpg -> item_21992.jpg
+item_21993__a_single_communes_and_jester_1.jpg -> item_21993.jpg
+item_21994__a_single_communes_and_jester_1.jpg -> item_21994.jpg
+item_21995__a_single_communes_and_jester_1.jpg -> item_21995.jpg
+c49_bg__communes_and_jesters__lombard_co_1.jpg -> capitolo 49 (bg)
+c49_boss_carta__ser_smargiasso__villain__1.jpg -> capitolo 49 (boss_carta)
+c49_boss_sprite__ser_smargiasso__boss__a_1.jpg -> capitolo 49 (boss_sprite)
+c49_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 49 (map)
+c49_mob0__jester_with_juggling_knives__s_1.jpg -> capitolo 49 (mob0)
+c49_mob0_carta__jester_with_juggling_kni_1.jpg -> capitolo 49 (mob0_carta)
+c49_mob1__penniless_knight__super_deform_1.jpg -> capitolo 49 (mob1)
+c49_mob1_carta__penniless_knight__fantas_1.jpg -> capitolo 49 (mob1_carta)
+c49_mob2__dancing_bear__super_deformed_c_1.jpg -> capitolo 49 (mob2)
+c49_mob2_carta__dancing_bear__fantasy_cr_1.jpg -> capitolo 49 (mob2_carta)
+c49_mob3__lombard_guard__super_deformed__1.jpg -> capitolo 49 (mob3)
+c49_mob3_carta__lombard_guard__fantasy_c_1.jpg -> capitolo 49 (mob3_carta)
+c49_recluta_carta__teodolinda__mage_hero_1.jpg -> capitolo 49 (recluta_carta)
+c49_recluta_chibi__teodolinda__mage_hero_1.jpg -> capitolo 49 (recluta_chibi)
+c49_recluta_suprema__teodolinda__mage_he_1.jpg -> capitolo 49 (recluta_suprema)
+c49_recluta_v1_carta__teodolinda__mage_h_1.jpg -> capitolo 49 (recluta_v1_carta)
+c49_recluta_v1_chibi__teodolinda__mage_h_1.jpg -> capitolo 49 (recluta_v1_chibi)
+c49_bg__communes_and_jesters__lombard_co_2.jpg -> variante bg_c49_v.jpg
+c49_boss_carta__ser_smargiasso__villain__2.jpg -> variante ill_c49_b_v.jpg
+c49_boss_sprite__ser_smargiasso__boss__a_2.jpg -> variante spr_c49_b_v.webp
+c49_mob0__jester_with_juggling_knives__s_2.jpg -> variante spr_c49_0_v.webp
+c49_mob0_carta__jester_with_juggling_kni_2.jpg -> variante ill_c49_0_v.jpg
+c49_mob1__penniless_knight__super_deform_2.jpg -> variante spr_c49_1_v.webp
+c49_mob1_carta__penniless_knight__fantas_2.jpg -> variante ill_c49_1_v.jpg
+c49_mob2__dancing_bear__super_deformed_c_2.jpg -> variante spr_c49_2_v.webp
+c49_mob2_carta__dancing_bear__fantasy_cr_2.jpg -> variante ill_c49_2_v.jpg
+c49_mob3__lombard_guard__super_deformed__2.jpg -> variante spr_c49_3_v.webp
+c49_mob3_carta__lombard_guard__fantasy_c_2.jpg -> variante ill_c49_3_v.jpg
+c49_recluta_suprema__teodolinda__mage_he_2.jpg -> variante sup_teodolinda_v.jpg
+item_21955__a_single_italian_communes_an_2.jpg -> variante item_21955_v.jpg
+item_21956__a_single_italian_communes_an_2.jpg -> variante item_21956_v.jpg
+item_21957__a_single_italian_communes_an_2.jpg -> variante item_21957_v.jpg
+item_21960__a_single_communes_and_jester_2.jpg -> variante item_21960_v.jpg
+item_21961__a_single_communes_and_jester_2.jpg -> variante item_21961_v.jpg
+item_21962__a_single_communes_and_jester_2.jpg -> variante item_21962_v.jpg
+item_21963__a_single_communes_and_jester_2.jpg -> variante item_21963_v.jpg
+item_21964__a_single_communes_and_jester_2.jpg -> variante item_21964_v.jpg
+item_21965__a_single_communes_and_jester_2.jpg -> variante item_21965_v.jpg
+item_21966__a_single_communes_and_jester_2.jpg -> variante item_21966_v.jpg
+item_21967__a_single_communes_and_jester_2.jpg -> variante item_21967_v.jpg
+item_21970__a_single_communes_and_jester_2.jpg -> variante item_21970_v.jpg
+item_21971__a_single_communes_and_jester_2.jpg -> variante item_21971_v.jpg
+item_21972__a_single_communes_and_jester_2.jpg -> variante item_21972_v.jpg
+item_21973__a_single_communes_and_jester_2.jpg -> variante item_21973_v.jpg
+item_21974__a_single_communes_and_jester_2.jpg -> variante item_21974_v.jpg
+item_21975__a_single_communes_and_jester_2.jpg -> variante item_21975_v.jpg
+item_21976__a_single_communes_and_jester_2.jpg -> variante item_21976_v.jpg
+item_21977__a_single_communes_and_jester_2.jpg -> variante item_21977_v.jpg
+item_21980__a_single_communes_and_jester_2.jpg -> variante item_21980_v.jpg
+item_21981__a_single_communes_and_jester_2.jpg -> variante item_21981_v.jpg
+item_21982__a_single_communes_and_jester_2.jpg -> variante item_21982_v.jpg
+item_21983__a_single_communes_and_jester_2.jpg -> variante item_21983_v.jpg
+item_21984__a_single_communes_and_jester_2.jpg -> variante item_21984_v.jpg
+item_21985__a_single_communes_and_jester_2.jpg -> variante item_21985_v.jpg
+item_21986__a_single_communes_and_jester_2.jpg -> variante item_21986_v.jpg
+item_21987__a_single_communes_and_jester_2.jpg -> variante item_21987_v.jpg
+item_21990__a_single_communes_and_jester_2.jpg -> variante item_21990_v.jpg
+item_21991__a_single_communes_and_jester_2.jpg -> variante item_21991_v.jpg
+item_21992__a_single_communes_and_jester_2.jpg -> variante item_21992_v.jpg
+item_21993__a_single_communes_and_jester_2.jpg -> variante item_21993_v.jpg
+item_21994__a_single_communes_and_jester_2.jpg -> variante item_21994_v.jpg
+item_21995__a_single_communes_and_jester_2.jpg -> variante item_21995_v.jpg
