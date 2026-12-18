@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c27_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c27
-c27_recluta_carta__zhang_qian__archer_he_2.jpg -> alternativa non usata, archiviata in art-raw/c27
-c27_recluta_chibi__zhang_qian__archer_he_2.jpg -> alternativa non usata, archiviata in art-raw/c27
-c27_recluta_v1_carta__zhang_qian__archer_2.jpg -> alternativa non usata, archiviata in art-raw/c27
-c27_recluta_v1_chibi__zhang_qian__archer_2.jpg -> alternativa non usata, archiviata in art-raw/c27
-item_21047__a_single_three_kingdoms_chin_1.jpg -> item_21047.jpg
-item_21050__a_single_three_kingdoms_chin_1.jpg -> item_21050.jpg
-item_21051__a_single_three_kingdoms_chin_1.jpg -> item_21051.jpg
-item_21052__a_single_three_kingdoms_chin_1.jpg -> item_21052.jpg
-item_21053__a_single_three_kingdoms_chin_1.jpg -> item_21053.jpg
-item_21054__a_single_three_kingdoms_chin_1.jpg -> item_21054.jpg
-item_21055__a_single_three_kingdoms_chin_1.jpg -> item_21055.jpg
-item_21056__a_single_three_kingdoms_chin_1.jpg -> item_21056.jpg
-item_21057__a_single_three_kingdoms_chin_1.jpg -> item_21057.jpg
-item_21060__a_single_three_kingdoms_chin_1.jpg -> item_21060.jpg
-item_21061__a_single_three_kingdoms_chin_1.jpg -> item_21061.jpg
-item_21062__a_single_three_kingdoms_chin_1.jpg -> item_21062.jpg
-item_21063__a_single_three_kingdoms_chin_1.jpg -> item_21063.jpg
-item_21064__a_single_three_kingdoms_chin_1.jpg -> item_21064.jpg
-item_21065__a_single_three_kingdoms_chin_1.jpg -> item_21065.jpg
-item_21066__a_single_three_kingdoms_chin_1.jpg -> item_21066.jpg
-item_21067__a_single_three_kingdoms_chin_1.jpg -> item_21067.jpg
-item_21070__a_single_three_kingdoms_chin_1.jpg -> item_21070.jpg
-item_21071__a_single_three_kingdoms_chin_1.jpg -> item_21071.jpg
-item_21072__a_single_three_kingdoms_chin_1.jpg -> item_21072.jpg
-item_21073__a_single_three_kingdoms_chin_1.jpg -> item_21073.jpg
-item_21074__a_single_three_kingdoms_chin_1.jpg -> item_21074.jpg
-item_21075__a_single_three_kingdoms_chin_1.jpg -> item_21075.jpg
-item_21076__a_single_three_kingdoms_chin_1.jpg -> item_21076.jpg
-item_21077__a_single_three_kingdoms_chin_1.jpg -> item_21077.jpg
-item_21080__a_single_han_dynasty_china_w_1.jpg -> item_21080.jpg
-item_21081__a_single_han_dynasty_china_w_1.jpg -> item_21081.jpg
-item_21082__a_single_han_dynasty_china_w_1.jpg -> item_21082.jpg
-item_21083__a_single_han_dynasty_china_w_1.jpg -> item_21083.jpg
-item_21084__a_single_han_dynasty_china_w_1.jpg -> item_21084.jpg
-item_21085__a_single_han_dynasty_china_w_1.jpg -> item_21085.jpg
-item_21086__a_single_han_dynasty_china_w_1.jpg -> item_21086.jpg
-item_21087__a_single_han_dynasty_china_w_1.jpg -> item_21087.jpg
-c27_bg__han_dynasty_china__silk_road_fro_1.jpg -> capitolo 27 (bg)
-c27_boss_carta__ban_zhao__villain_of_thi_1.jpg -> capitolo 27 (boss_carta)
-c27_boss_sprite__ban_zhao__boss__beautif_1.jpg -> capitolo 27 (boss_sprite)
-c27_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 27 (map)
-c27_mob0__heavenly_horse_of_ferghana__su_1.jpg -> capitolo 27 (mob0)
-c27_mob0_carta__heavenly_horse_of_fergha_1.jpg -> capitolo 27 (mob0_carta)
-c27_mob1__xiongnu_horse_archer__super_de_1.jpg -> capitolo 27 (mob1)
-c27_mob1_carta__xiongnu_horse_archer__fa_1.jpg -> capitolo 27 (mob1_carta)
-c27_mob2__han_halberdier__super_deformed_1.jpg -> capitolo 27 (mob2)
-c27_mob2_carta__han_halberdier__fantasy__1.jpg -> capitolo 27 (mob2_carta)
-c27_mob3__silk_road_bandit__super_deform_1.jpg -> capitolo 27 (mob3)
-c27_mob3_carta__silk_road_bandit__fantas_1.jpg -> capitolo 27 (mob3_carta)
-c27_recluta_carta__zhang_qian__archer_he_1.jpg -> capitolo 27 (recluta_carta)
-c27_recluta_chibi__zhang_qian__archer_he_1.jpg -> capitolo 27 (recluta_chibi)
-c27_recluta_suprema__zhang_qian__archer__1.jpg -> capitolo 27 (recluta_suprema)
-c27_recluta_v1_carta__zhang_qian__archer_1.jpg -> capitolo 27 (recluta_v1_carta)
-c27_recluta_v1_chibi__zhang_qian__archer_1.jpg -> capitolo 27 (recluta_v1_chibi)
-c27_bg__han_dynasty_china__silk_road_fro_2.jpg -> variante bg_c27_v.jpg
-c27_boss_carta__ban_zhao__villain_of_thi_2.jpg -> variante ill_c27_b_v.jpg
-c27_boss_sprite__ban_zhao__boss__beautif_2.jpg -> variante spr_c27_b_v.webp
-c27_mob0__heavenly_horse_of_ferghana__su_2.jpg -> variante spr_c27_0_v.webp
-c27_mob0_carta__heavenly_horse_of_fergha_2.jpg -> variante ill_c27_0_v.jpg
-c27_mob1__xiongnu_horse_archer__super_de_2.jpg -> variante spr_c27_1_v.webp
-c27_mob1_carta__xiongnu_horse_archer__fa_2.jpg -> variante ill_c27_1_v.jpg
-c27_mob2__han_halberdier__super_deformed_2.jpg -> variante spr_c27_2_v.webp
-c27_mob2_carta__han_halberdier__fantasy__2.jpg -> variante ill_c27_2_v.jpg
-c27_mob3__silk_road_bandit__super_deform_2.jpg -> variante spr_c27_3_v.webp
-c27_mob3_carta__silk_road_bandit__fantas_2.jpg -> variante ill_c27_3_v.jpg
-c27_recluta_suprema__zhang_qian__archer__2.jpg -> variante sup_zhangqian_v.jpg
-item_21047__a_single_three_kingdoms_chin_2.jpg -> variante item_21047_v.jpg
-item_21050__a_single_three_kingdoms_chin_2.jpg -> variante item_21050_v.jpg
-item_21051__a_single_three_kingdoms_chin_2.jpg -> variante item_21051_v.jpg
-item_21052__a_single_three_kingdoms_chin_2.jpg -> variante item_21052_v.jpg
-item_21053__a_single_three_kingdoms_chin_2.jpg -> variante item_21053_v.jpg
-item_21054__a_single_three_kingdoms_chin_2.jpg -> variante item_21054_v.jpg
-item_21055__a_single_three_kingdoms_chin_2.jpg -> variante item_21055_v.jpg
-item_21056__a_single_three_kingdoms_chin_2.jpg -> variante item_21056_v.jpg
-item_21057__a_single_three_kingdoms_chin_2.jpg -> variante item_21057_v.jpg
-item_21060__a_single_three_kingdoms_chin_2.jpg -> variante item_21060_v.jpg
-item_21061__a_single_three_kingdoms_chin_2.jpg -> variante item_21061_v.jpg
-item_21062__a_single_three_kingdoms_chin_2.jpg -> variante item_21062_v.jpg
-item_21063__a_single_three_kingdoms_chin_2.jpg -> variante item_21063_v.jpg
-item_21064__a_single_three_kingdoms_chin_2.jpg -> variante item_21064_v.jpg
-item_21065__a_single_three_kingdoms_chin_2.jpg -> variante item_21065_v.jpg
-item_21066__a_single_three_kingdoms_chin_2.jpg -> variante item_21066_v.jpg
-item_21067__a_single_three_kingdoms_chin_2.jpg -> variante item_21067_v.jpg
-item_21070__a_single_three_kingdoms_chin_2.jpg -> variante item_21070_v.jpg
-item_21071__a_single_three_kingdoms_chin_2.jpg -> variante item_21071_v.jpg
-item_21072__a_single_three_kingdoms_chin_2.jpg -> variante item_21072_v.jpg
-item_21073__a_single_three_kingdoms_chin_2.jpg -> variante item_21073_v.jpg
-item_21074__a_single_three_kingdoms_chin_2.jpg -> variante item_21074_v.jpg
-item_21075__a_single_three_kingdoms_chin_2.jpg -> variante item_21075_v.jpg
-item_21076__a_single_three_kingdoms_chin_2.jpg -> variante item_21076_v.jpg
-item_21077__a_single_three_kingdoms_chin_2.jpg -> variante item_21077_v.jpg
-item_21080__a_single_han_dynasty_china_w_2.jpg -> variante item_21080_v.jpg
-item_21081__a_single_han_dynasty_china_w_2.jpg -> variante item_21081_v.jpg
-item_21082__a_single_han_dynasty_china_w_2.jpg -> variante item_21082_v.jpg
-item_21083__a_single_han_dynasty_china_w_2.jpg -> variante item_21083_v.jpg
-item_21084__a_single_han_dynasty_china_w_2.jpg -> variante item_21084_v.jpg
-item_21085__a_single_han_dynasty_china_w_2.jpg -> variante item_21085_v.jpg
-item_21086__a_single_han_dynasty_china_w_2.jpg -> variante item_21086_v.jpg
-item_21087__a_single_han_dynasty_china_w_2.jpg -> variante item_21087_v.jpg
+c28_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c28
+c28_recluta_carta__elena_flavia_giulia___2.jpg -> alternativa non usata, archiviata in art-raw/c28
+c28_recluta_chibi__elena_flavia_giulia___2.jpg -> alternativa non usata, archiviata in art-raw/c28
+c28_recluta_v1_carta__elena_flavia_giuli_2.jpg -> alternativa non usata, archiviata in art-raw/c28
+c28_recluta_v1_chibi__elena_flavia_giuli_2.jpg -> alternativa non usata, archiviata in art-raw/c28
+item_21090__a_single_han_dynasty_china_m_1.jpg -> item_21090.jpg
+item_21091__a_single_han_dynasty_china_m_1.jpg -> item_21091.jpg
+item_21092__a_single_han_dynasty_china_m_1.jpg -> item_21092.jpg
+item_21093__a_single_han_dynasty_china_m_1.jpg -> item_21093.jpg
+item_21094__a_single_han_dynasty_china_m_1.jpg -> item_21094.jpg
+item_21095__a_single_han_dynasty_china_m_1.jpg -> item_21095.jpg
+item_21096__a_single_han_dynasty_china_m_1.jpg -> item_21096.jpg
+item_21097__a_single_han_dynasty_china_m_1.jpg -> item_21097.jpg
+item_21100__a_single_han_dynasty_china_a_1.jpg -> item_21100.jpg
+item_21101__a_single_han_dynasty_china_a_1.jpg -> item_21101.jpg
+item_21102__a_single_han_dynasty_china_a_1.jpg -> item_21102.jpg
+item_21103__a_single_han_dynasty_china_a_1.jpg -> item_21103.jpg
+item_21104__a_single_han_dynasty_china_a_1.jpg -> item_21104.jpg
+item_21105__a_single_han_dynasty_china_a_1.jpg -> item_21105.jpg
+item_21106__a_single_han_dynasty_china_a_1.jpg -> item_21106.jpg
+item_21107__a_single_han_dynasty_china_a_1.jpg -> item_21107.jpg
+item_21110__a_single_han_dynasty_china_r_1.jpg -> item_21110.jpg
+item_21111__a_single_han_dynasty_china_r_1.jpg -> item_21111.jpg
+item_21112__a_single_han_dynasty_china_r_1.jpg -> item_21112.jpg
+item_21113__a_single_han_dynasty_china_r_1.jpg -> item_21113.jpg
+item_21114__a_single_han_dynasty_china_r_1.jpg -> item_21114.jpg
+item_21115__a_single_han_dynasty_china_r_1.jpg -> item_21115.jpg
+item_21116__a_single_han_dynasty_china_r_1.jpg -> item_21116.jpg
+item_21117__a_single_han_dynasty_china_r_1.jpg -> item_21117.jpg
+item_21120__a_single_late_antiquity_warr_1.jpg -> item_21120.jpg
+item_21121__a_single_late_antiquity_warr_1.jpg -> item_21121.jpg
+item_21122__a_single_late_antiquity_warr_1.jpg -> item_21122.jpg
+item_21123__a_single_late_antiquity_warr_1.jpg -> item_21123.jpg
+item_21124__a_single_late_antiquity_warr_1.jpg -> item_21124.jpg
+item_21125__a_single_late_antiquity_warr_1.jpg -> item_21125.jpg
+item_21126__a_single_late_antiquity_warr_1.jpg -> item_21126.jpg
+item_21127__a_single_late_antiquity_warr_1.jpg -> item_21127.jpg
+item_21130__a_single_late_antiquity_mage_1.jpg -> item_21130.jpg
+c28_bg__late_antiquity__constantinople_f_1.jpg -> capitolo 28 (bg)
+c28_boss_carta__costantino_i__villain_of_1.jpg -> capitolo 28 (boss_carta)
+c28_boss_sprite__costantino_i__boss__adu_1.jpg -> capitolo 28 (boss_sprite)
+c28_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 28 (map)
+c28_mob0__armored_cataphract__super_defo_1.jpg -> capitolo 28 (mob0)
+c28_mob0_carta__armored_cataphract__fant_1.jpg -> capitolo 28 (mob0_carta)
+c28_mob1__germanic_warrior__super_deform_1.jpg -> capitolo 28 (mob1)
+c28_mob1_carta__germanic_warrior__fantas_1.jpg -> capitolo 28 (mob1_carta)
+c28_mob2__fallen_praetorian__super_defor_1.jpg -> capitolo 28 (mob2)
+c28_mob2_carta__fallen_praetorian__fanta_1.jpg -> capitolo 28 (mob2_carta)
+c28_mob3__obsessed_pilgrim_with_relic__s_1.jpg -> capitolo 28 (mob3)
+c28_mob3_carta__obsessed_pilgrim_with_re_1.jpg -> capitolo 28 (mob3_carta)
+c28_recluta_carta__elena_flavia_giulia___1.jpg -> capitolo 28 (recluta_carta)
+c28_recluta_chibi__elena_flavia_giulia___1.jpg -> capitolo 28 (recluta_chibi)
+c28_recluta_suprema__elena_flavia_giulia_1.jpg -> capitolo 28 (recluta_suprema)
+c28_recluta_v1_carta__elena_flavia_giuli_1.jpg -> capitolo 28 (recluta_v1_carta)
+c28_recluta_v1_chibi__elena_flavia_giuli_1.jpg -> capitolo 28 (recluta_v1_chibi)
+c28_bg__late_antiquity__constantinople_f_2.jpg -> variante bg_c28_v.jpg
+c28_boss_carta__costantino_i__villain_of_2.jpg -> variante ill_c28_b_v.jpg
+c28_boss_sprite__costantino_i__boss__adu_2.jpg -> variante spr_c28_b_v.webp
+c28_mob0__armored_cataphract__super_defo_2.jpg -> variante spr_c28_0_v.webp
+c28_mob0_carta__armored_cataphract__fant_2.jpg -> variante ill_c28_0_v.jpg
+c28_mob1__germanic_warrior__super_deform_2.jpg -> variante spr_c28_1_v.webp
+c28_mob1_carta__germanic_warrior__fantas_2.jpg -> variante ill_c28_1_v.jpg
+c28_mob2__fallen_praetorian__super_defor_2.jpg -> variante spr_c28_2_v.webp
+c28_mob2_carta__fallen_praetorian__fanta_2.jpg -> variante ill_c28_2_v.jpg
+c28_mob3__obsessed_pilgrim_with_relic__s_2.jpg -> variante spr_c28_3_v.webp
+c28_mob3_carta__obsessed_pilgrim_with_re_2.jpg -> variante ill_c28_3_v.jpg
+c28_recluta_suprema__elena_flavia_giulia_2.jpg -> variante sup_elenaflavia_v.jpg
+item_21090__a_single_han_dynasty_china_m_2.jpg -> variante item_21090_v.jpg
+item_21091__a_single_han_dynasty_china_m_2.jpg -> variante item_21091_v.jpg
+item_21092__a_single_han_dynasty_china_m_2.jpg -> variante item_21092_v.jpg
+item_21093__a_single_han_dynasty_china_m_2.jpg -> variante item_21093_v.jpg
+item_21094__a_single_han_dynasty_china_m_2.jpg -> variante item_21094_v.jpg
+item_21095__a_single_han_dynasty_china_m_2.jpg -> variante item_21095_v.jpg
+item_21096__a_single_han_dynasty_china_m_2.jpg -> variante item_21096_v.jpg
+item_21097__a_single_han_dynasty_china_m_2.jpg -> variante item_21097_v.jpg
+item_21100__a_single_han_dynasty_china_a_2.jpg -> variante item_21100_v.jpg
+item_21101__a_single_han_dynasty_china_a_2.jpg -> variante item_21101_v.jpg
+item_21102__a_single_han_dynasty_china_a_2.jpg -> variante item_21102_v.jpg
+item_21103__a_single_han_dynasty_china_a_2.jpg -> variante item_21103_v.jpg
+item_21104__a_single_han_dynasty_china_a_2.jpg -> variante item_21104_v.jpg
+item_21105__a_single_han_dynasty_china_a_2.jpg -> variante item_21105_v.jpg
+item_21106__a_single_han_dynasty_china_a_2.jpg -> variante item_21106_v.jpg
+item_21107__a_single_han_dynasty_china_a_2.jpg -> variante item_21107_v.jpg
+item_21110__a_single_han_dynasty_china_r_2.jpg -> variante item_21110_v.jpg
+item_21111__a_single_han_dynasty_china_r_2.jpg -> variante item_21111_v.jpg
+item_21112__a_single_han_dynasty_china_r_2.jpg -> variante item_21112_v.jpg
+item_21113__a_single_han_dynasty_china_r_2.jpg -> variante item_21113_v.jpg
+item_21114__a_single_han_dynasty_china_r_2.jpg -> variante item_21114_v.jpg
+item_21115__a_single_han_dynasty_china_r_2.jpg -> variante item_21115_v.jpg
+item_21116__a_single_han_dynasty_china_r_2.jpg -> variante item_21116_v.jpg
+item_21117__a_single_han_dynasty_china_r_2.jpg -> variante item_21117_v.jpg
+item_21120__a_single_late_antiquity_warr_2.jpg -> variante item_21120_v.jpg
+item_21121__a_single_late_antiquity_warr_2.jpg -> variante item_21121_v.jpg
+item_21122__a_single_late_antiquity_warr_2.jpg -> variante item_21122_v.jpg
+item_21123__a_single_late_antiquity_warr_2.jpg -> variante item_21123_v.jpg
+item_21124__a_single_late_antiquity_warr_2.jpg -> variante item_21124_v.jpg
+item_21125__a_single_late_antiquity_warr_2.jpg -> variante item_21125_v.jpg
+item_21126__a_single_late_antiquity_warr_2.jpg -> variante item_21126_v.jpg
+item_21127__a_single_late_antiquity_warr_2.jpg -> variante item_21127_v.jpg
+item_21130__a_single_late_antiquity_mage_2.jpg -> variante item_21130_v.jpg
