@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c19_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c19
-c19_recluta_carta__talestri__archer_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c19
-c19_recluta_chibi__talestri__archer_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c19
-c19_recluta_v1_carta__talestri__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c19
-c19_recluta_v1_chibi__talestri__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c19
-item_20730__a_single_alexander_the_great_1 (1).jpg -> item_20730.jpg
-item_20731__a_single_alexander_the_great_1 (1).jpg -> item_20731.jpg
-item_20732__a_single_alexander_the_great_1 (1).jpg -> item_20732.jpg
-item_20733__a_single_alexander_the_great_1 (1).jpg -> item_20733.jpg
-item_20734__a_single_alexander_the_great_1 (1).jpg -> item_20734.jpg
-item_20735__a_single_alexander_the_great_1 (1).jpg -> item_20735.jpg
-item_20736__a_single_alexander_the_great_1 (1).jpg -> item_20736.jpg
-item_20737__a_single_alexander_the_great_1 (1).jpg -> item_20737.jpg
-item_20740__a_single_alexander_the_great_1 (1).jpg -> item_20740.jpg
-item_20741__a_single_alexander_the_great_1.jpg -> item_20741.jpg
-item_20742__a_single_alexander_the_great_1.jpg -> item_20742.jpg
-item_20743__a_single_alexander_the_great_1.jpg -> item_20743.jpg
-item_20744__a_single_alexander_the_great_1.jpg -> item_20744.jpg
-item_20745__a_single_alexander_the_great_1.jpg -> item_20745.jpg
-item_20746__a_single_alexander_the_great_1.jpg -> item_20746.jpg
-item_20747__a_single_alexander_the_great_1.jpg -> item_20747.jpg
-item_20750__a_single_alexander_the_great_1.jpg -> item_20750.jpg
-item_20751__a_single_alexander_the_great_1.jpg -> item_20751.jpg
-item_20752__a_single_alexander_the_great_1.jpg -> item_20752.jpg
-item_20753__a_single_alexander_the_great_1.jpg -> item_20753.jpg
-item_20754__a_single_alexander_the_great_1.jpg -> item_20754.jpg
-item_20755__a_single_alexander_the_great_1.jpg -> item_20755.jpg
-item_20756__a_single_alexander_the_great_1.jpg -> item_20756.jpg
-item_20757__a_single_alexander_the_great_1.jpg -> item_20757.jpg
-c19_bg__alexander_romance__griffins__wat_1.jpg -> capitolo 19 (bg)
-c19_boss_carta__efestione__villain_of_th_1.jpg -> capitolo 19 (boss_carta)
-c19_boss_sprite__efestione__boss__adult__1.jpg -> capitolo 19 (boss_sprite)
-c19_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 19 (map)
-c19_mob0__griffin__super_deformed_chibi__1.jpg -> capitolo 19 (mob0)
-c19_mob0_carta__griffin__fantasy_creatur_1.jpg -> capitolo 19 (mob0_carta)
-c19_mob1__amazon_rider__super_deformed_c_1.jpg -> capitolo 19 (mob1)
-c19_mob1_carta__amazon_rider__fantasy_cr_1.jpg -> capitolo 19 (mob1_carta)
-c19_mob2__blemmyae_headless_man__super_d_1.jpg -> capitolo 19 (mob2)
-c19_mob2_carta__blemmyae_headless_man__f_1.jpg -> capitolo 19 (mob2_carta)
-c19_mob3__giant_fish_of_legend__super_de_1.jpg -> capitolo 19 (mob3)
-c19_mob3_carta__giant_fish_of_legend__fa_1.jpg -> capitolo 19 (mob3_carta)
-c19_recluta_carta__talestri__archer_hero_1.jpg -> capitolo 19 (recluta_carta)
-c19_recluta_chibi__talestri__archer_hero_1.jpg -> capitolo 19 (recluta_chibi)
-c19_recluta_suprema__talestri__archer_he_1.jpg -> capitolo 19 (recluta_suprema)
-c19_recluta_v1_carta__talestri__archer_h_1.jpg -> capitolo 19 (recluta_v1_carta)
-c19_recluta_v1_chibi__talestri__archer_h_1.jpg -> capitolo 19 (recluta_v1_chibi)
-c19_bg__alexander_romance__griffins__wat_2.jpg -> variante bg_c19_v.jpg
-c19_boss_carta__efestione__villain_of_th_2.jpg -> variante ill_c19_b_v.jpg
-c19_boss_sprite__efestione__boss__adult__2.jpg -> variante spr_c19_b_v.webp
-c19_mob0__griffin__super_deformed_chibi__2.jpg -> variante spr_c19_0_v.webp
-c19_mob0_carta__griffin__fantasy_creatur_2.jpg -> variante ill_c19_0_v.jpg
-c19_mob1__amazon_rider__super_deformed_c_2.jpg -> variante spr_c19_1_v.webp
-c19_mob1_carta__amazon_rider__fantasy_cr_2.jpg -> variante ill_c19_1_v.jpg
-c19_mob2__blemmyae_headless_man__super_d_2.jpg -> variante spr_c19_2_v.webp
-c19_mob2_carta__blemmyae_headless_man__f_2.jpg -> variante ill_c19_2_v.jpg
-c19_mob3__giant_fish_of_legend__super_de_2.jpg -> variante spr_c19_3_v.webp
-c19_mob3_carta__giant_fish_of_legend__fa_2.jpg -> variante ill_c19_3_v.jpg
-c19_recluta_suprema__talestri__archer_he_2.jpg -> variante sup_talestri_v.jpg
-item_20730__a_single_alexander_the_great_1 (2).jpg -> variante item_20730_v.jpg
-item_20730__a_single_alexander_the_great_1.jpg -> variante item_20730_v.jpg
-item_20730__a_single_alexander_the_great_2.jpg -> variante item_20730_v.jpg
-item_20731__a_single_alexander_the_great_1.jpg -> variante item_20731_v.jpg
-item_20731__a_single_alexander_the_great_2 (1).jpg -> variante item_20731_v.jpg
-item_20731__a_single_alexander_the_great_2.jpg -> variante item_20731_v.jpg
-item_20732__a_single_alexander_the_great_1.jpg -> variante item_20732_v.jpg
-item_20732__a_single_alexander_the_great_2 (1).jpg -> variante item_20732_v.jpg
-item_20732__a_single_alexander_the_great_2.jpg -> variante item_20732_v.jpg
-item_20733__a_single_alexander_the_great_1.jpg -> variante item_20733_v.jpg
-item_20733__a_single_alexander_the_great_2 (1).jpg -> variante item_20733_v.jpg
-item_20733__a_single_alexander_the_great_2.jpg -> variante item_20733_v.jpg
-item_20734__a_single_alexander_the_great_1.jpg -> variante item_20734_v.jpg
-item_20734__a_single_alexander_the_great_2 (1).jpg -> variante item_20734_v.jpg
-item_20734__a_single_alexander_the_great_2.jpg -> variante item_20734_v.jpg
-item_20735__a_single_alexander_the_great_1.jpg -> variante item_20735_v.jpg
-item_20735__a_single_alexander_the_great_2 (1).jpg -> variante item_20735_v.jpg
-item_20735__a_single_alexander_the_great_2.jpg -> variante item_20735_v.jpg
-item_20736__a_single_alexander_the_great_1.jpg -> variante item_20736_v.jpg
-item_20736__a_single_alexander_the_great_2 (1).jpg -> variante item_20736_v.jpg
-item_20736__a_single_alexander_the_great_2.jpg -> variante item_20736_v.jpg
-item_20737__a_single_alexander_the_great_1.jpg -> variante item_20737_v.jpg
-item_20737__a_single_alexander_the_great_2 (1).jpg -> variante item_20737_v.jpg
-item_20737__a_single_alexander_the_great_2.jpg -> variante item_20737_v.jpg
-item_20740__a_single_alexander_the_great_1.jpg -> variante item_20740_v.jpg
-item_20740__a_single_alexander_the_great_2 (1).jpg -> variante item_20740_v.jpg
-item_20740__a_single_alexander_the_great_2.jpg -> variante item_20740_v.jpg
-item_20741__a_single_alexander_the_great_2.jpg -> variante item_20741_v.jpg
-item_20742__a_single_alexander_the_great_2.jpg -> variante item_20742_v.jpg
-item_20743__a_single_alexander_the_great_2.jpg -> variante item_20743_v.jpg
-item_20744__a_single_alexander_the_great_2.jpg -> variante item_20744_v.jpg
-item_20745__a_single_alexander_the_great_2.jpg -> variante item_20745_v.jpg
-item_20746__a_single_alexander_the_great_2.jpg -> variante item_20746_v.jpg
-item_20747__a_single_alexander_the_great_2.jpg -> variante item_20747_v.jpg
-item_20750__a_single_alexander_the_great_2.jpg -> variante item_20750_v.jpg
-item_20751__a_single_alexander_the_great_2.jpg -> variante item_20751_v.jpg
-item_20752__a_single_alexander_the_great_2.jpg -> variante item_20752_v.jpg
-item_20753__a_single_alexander_the_great_2.jpg -> variante item_20753_v.jpg
-item_20754__a_single_alexander_the_great_2.jpg -> variante item_20754_v.jpg
-item_20755__a_single_alexander_the_great_2.jpg -> variante item_20755_v.jpg
-item_20756__a_single_alexander_the_great_2.jpg -> variante item_20756_v.jpg
-item_20757__a_single_alexander_the_great_2.jpg -> variante item_20757_v.jpg
+c20_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c20
+c20_recluta_carta__clelia__warrior_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c20
+c20_recluta_chibi__clelia__warrior_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c20
+c20_recluta_v1_carta__clelia__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c20
+c20_recluta_v1_chibi__clelia__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c20
+item_20760__a_single_alexander_romance_w_1.jpg -> item_20760.jpg
+item_20761__a_single_alexander_romance_w_1.jpg -> item_20761.jpg
+item_20762__a_single_alexander_romance_w_1.jpg -> item_20762.jpg
+item_20763__a_single_alexander_romance_w_1.jpg -> item_20763.jpg
+item_20764__a_single_alexander_romance_w_1.jpg -> item_20764.jpg
+item_20765__a_single_alexander_romance_w_1.jpg -> item_20765.jpg
+item_20766__a_single_alexander_romance_w_1.jpg -> item_20766.jpg
+item_20767__a_single_alexander_romance_w_1.jpg -> item_20767.jpg
+item_20770__a_single_alexander_romance_m_1.jpg -> item_20770.jpg
+item_20771__a_single_alexander_romance_m_1.jpg -> item_20771.jpg
+item_20772__a_single_alexander_romance_m_1.jpg -> item_20772.jpg
+item_20773__a_single_alexander_romance_m_1.jpg -> item_20773.jpg
+item_20774__a_single_alexander_romance_m_1.jpg -> item_20774.jpg
+item_20775__a_single_alexander_romance_m_1.jpg -> item_20775.jpg
+item_20776__a_single_alexander_romance_m_1.jpg -> item_20776.jpg
+item_20777__a_single_alexander_romance_m_1.jpg -> item_20777.jpg
+item_20780__a_single_alexander_romance_a_1.jpg -> item_20780.jpg
+item_20781__a_single_alexander_romance_a_1.jpg -> item_20781.jpg
+item_20782__a_single_alexander_romance_a_1.jpg -> item_20782.jpg
+item_20783__a_single_alexander_romance_a_1.jpg -> item_20783.jpg
+item_20784__a_single_alexander_romance_a_1.jpg -> item_20784.jpg
+item_20785__a_single_alexander_romance_a_1.jpg -> item_20785.jpg
+item_20786__a_single_alexander_romance_a_1.jpg -> item_20786.jpg
+item_20787__a_single_alexander_romance_a_1.jpg -> item_20787.jpg
+item_20790__a_single_alexander_romance_r_1.jpg -> item_20790.jpg
+item_20791__a_single_alexander_romance_r_1.jpg -> item_20791.jpg
+item_20792__a_single_alexander_romance_r_1.jpg -> item_20792.jpg
+item_20793__a_single_alexander_romance_r_1.jpg -> item_20793.jpg
+item_20794__a_single_alexander_romance_r_1.jpg -> item_20794.jpg
+item_20795__a_single_alexander_romance_r_1.jpg -> item_20795.jpg
+item_20796__a_single_alexander_romance_r_1.jpg -> item_20796.jpg
+item_20797__a_single_alexander_romance_r_1.jpg -> item_20797.jpg
+item_20800__a_single_roman_republic_warr_1.jpg -> item_20800.jpg
+c20_bg__roman_republic__senate__legions__1.jpg -> capitolo 20 (bg)
+c20_boss_carta__cornelia__villain_of_thi_1.jpg -> capitolo 20 (boss_carta)
+c20_boss_sprite__cornelia__boss__beautif_1.jpg -> capitolo 20 (boss_sprite)
+c20_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 20 (map)
+c20_mob0__roman_legionary__super_deforme_1.jpg -> capitolo 20 (mob0)
+c20_mob0_carta__roman_legionary__fantasy_1.jpg -> capitolo 20 (mob0_carta)
+c20_mob1__gallic_warrior__super_deformed_1.jpg -> capitolo 20 (mob1)
+c20_mob1_carta__gallic_warrior__fantasy__1.jpg -> capitolo 20 (mob1_carta)
+c20_mob2__conspirator_senator_with_dagge_1.jpg -> capitolo 20 (mob2)
+c20_mob2_carta__conspirator_senator_with_1.jpg -> capitolo 20 (mob2_carta)
+c20_mob3__bronze_she_wolf_statue_alive___1.jpg -> capitolo 20 (mob3)
+c20_mob3_carta__bronze_she_wolf_statue_a_1.jpg -> capitolo 20 (mob3_carta)
+c20_recluta_carta__clelia__warrior_hero__1.jpg -> capitolo 20 (recluta_carta)
+c20_recluta_chibi__clelia__warrior_hero__1.jpg -> capitolo 20 (recluta_chibi)
+c20_recluta_suprema__clelia__warrior_her_1.jpg -> capitolo 20 (recluta_suprema)
+c20_recluta_v1_carta__clelia__warrior_he_1.jpg -> capitolo 20 (recluta_v1_carta)
+c20_recluta_v1_chibi__clelia__warrior_he_1.jpg -> capitolo 20 (recluta_v1_chibi)
+c20_bg__roman_republic__senate__legions__2.jpg -> variante bg_c20_v.jpg
+c20_boss_carta__cornelia__villain_of_thi_2.jpg -> variante ill_c20_b_v.jpg
+c20_boss_sprite__cornelia__boss__beautif_2.jpg -> variante spr_c20_b_v.webp
+c20_mob0__roman_legionary__super_deforme_2.jpg -> variante spr_c20_0_v.webp
+c20_mob0_carta__roman_legionary__fantasy_2.jpg -> variante ill_c20_0_v.jpg
+c20_mob1__gallic_warrior__super_deformed_2.jpg -> variante spr_c20_1_v.webp
+c20_mob1_carta__gallic_warrior__fantasy__2.jpg -> variante ill_c20_1_v.jpg
+c20_mob2__conspirator_senator_with_dagge_2.jpg -> variante spr_c20_2_v.webp
+c20_mob2_carta__conspirator_senator_with_2.jpg -> variante ill_c20_2_v.jpg
+c20_mob3__bronze_she_wolf_statue_alive___2.jpg -> variante spr_c20_3_v.webp
+c20_mob3_carta__bronze_she_wolf_statue_a_2.jpg -> variante ill_c20_3_v.jpg
+c20_recluta_suprema__clelia__warrior_her_2.jpg -> variante sup_clelia_v.jpg
+item_20760__a_single_alexander_romance_w_2.jpg -> variante item_20760_v.jpg
+item_20761__a_single_alexander_romance_w_2.jpg -> variante item_20761_v.jpg
+item_20762__a_single_alexander_romance_w_2.jpg -> variante item_20762_v.jpg
+item_20763__a_single_alexander_romance_w_2.jpg -> variante item_20763_v.jpg
+item_20764__a_single_alexander_romance_w_2.jpg -> variante item_20764_v.jpg
+item_20765__a_single_alexander_romance_w_2.jpg -> variante item_20765_v.jpg
+item_20766__a_single_alexander_romance_w_2.jpg -> variante item_20766_v.jpg
+item_20767__a_single_alexander_romance_w_2.jpg -> variante item_20767_v.jpg
+item_20770__a_single_alexander_romance_m_2.jpg -> variante item_20770_v.jpg
+item_20771__a_single_alexander_romance_m_2.jpg -> variante item_20771_v.jpg
+item_20772__a_single_alexander_romance_m_2.jpg -> variante item_20772_v.jpg
+item_20773__a_single_alexander_romance_m_2.jpg -> variante item_20773_v.jpg
+item_20774__a_single_alexander_romance_m_2.jpg -> variante item_20774_v.jpg
+item_20775__a_single_alexander_romance_m_2.jpg -> variante item_20775_v.jpg
+item_20776__a_single_alexander_romance_m_2.jpg -> variante item_20776_v.jpg
+item_20777__a_single_alexander_romance_m_2.jpg -> variante item_20777_v.jpg
+item_20780__a_single_alexander_romance_a_2.jpg -> variante item_20780_v.jpg
+item_20781__a_single_alexander_romance_a_2.jpg -> variante item_20781_v.jpg
+item_20782__a_single_alexander_romance_a_2.jpg -> variante item_20782_v.jpg
+item_20783__a_single_alexander_romance_a_2.jpg -> variante item_20783_v.jpg
+item_20784__a_single_alexander_romance_a_2.jpg -> variante item_20784_v.jpg
+item_20785__a_single_alexander_romance_a_2.jpg -> variante item_20785_v.jpg
+item_20786__a_single_alexander_romance_a_2.jpg -> variante item_20786_v.jpg
+item_20787__a_single_alexander_romance_a_2.jpg -> variante item_20787_v.jpg
+item_20790__a_single_alexander_romance_r_2.jpg -> variante item_20790_v.jpg
+item_20791__a_single_alexander_romance_r_2.jpg -> variante item_20791_v.jpg
+item_20792__a_single_alexander_romance_r_2.jpg -> variante item_20792_v.jpg
+item_20793__a_single_alexander_romance_r_2.jpg -> variante item_20793_v.jpg
+item_20794__a_single_alexander_romance_r_2.jpg -> variante item_20794_v.jpg
+item_20795__a_single_alexander_romance_r_2.jpg -> variante item_20795_v.jpg
+item_20796__a_single_alexander_romance_r_2.jpg -> variante item_20796_v.jpg
+item_20797__a_single_alexander_romance_r_2.jpg -> variante item_20797_v.jpg
+item_20800__a_single_roman_republic_warr_2.jpg -> variante item_20800_v.jpg
