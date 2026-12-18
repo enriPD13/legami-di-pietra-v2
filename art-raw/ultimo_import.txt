@@ -1,5 +1,4 @@
 Ultimo import automatico
 
-nt_rubina_alt_carta.jpg -> Non t'arrabbiare (rubina_alt_carta)
-nt_rubina_alt_chibi.jpg -> Non t'arrabbiare (rubina_alt_chibi)
-nt_rubina_suprema.jpg -> Non t'arrabbiare (rubina_suprema)
+nt_rubina_v1_carta.jpg -> Non t'arrabbiare (rubina_v1_carta)
+nt_rubina_v1_chibi.jpg -> Non t'arrabbiare (rubina_v1_chibi)
