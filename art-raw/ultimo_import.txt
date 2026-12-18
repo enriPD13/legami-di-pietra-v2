@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c28_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c28
-c28_recluta_carta__elena_flavia_giulia___2.jpg -> alternativa non usata, archiviata in art-raw/c28
-c28_recluta_chibi__elena_flavia_giulia___2.jpg -> alternativa non usata, archiviata in art-raw/c28
-c28_recluta_v1_carta__elena_flavia_giuli_2.jpg -> alternativa non usata, archiviata in art-raw/c28
-c28_recluta_v1_chibi__elena_flavia_giuli_2.jpg -> alternativa non usata, archiviata in art-raw/c28
-item_21090__a_single_han_dynasty_china_m_1.jpg -> item_21090.jpg
-item_21091__a_single_han_dynasty_china_m_1.jpg -> item_21091.jpg
-item_21092__a_single_han_dynasty_china_m_1.jpg -> item_21092.jpg
-item_21093__a_single_han_dynasty_china_m_1.jpg -> item_21093.jpg
-item_21094__a_single_han_dynasty_china_m_1.jpg -> item_21094.jpg
-item_21095__a_single_han_dynasty_china_m_1.jpg -> item_21095.jpg
-item_21096__a_single_han_dynasty_china_m_1.jpg -> item_21096.jpg
-item_21097__a_single_han_dynasty_china_m_1.jpg -> item_21097.jpg
-item_21100__a_single_han_dynasty_china_a_1.jpg -> item_21100.jpg
-item_21101__a_single_han_dynasty_china_a_1.jpg -> item_21101.jpg
-item_21102__a_single_han_dynasty_china_a_1.jpg -> item_21102.jpg
-item_21103__a_single_han_dynasty_china_a_1.jpg -> item_21103.jpg
-item_21104__a_single_han_dynasty_china_a_1.jpg -> item_21104.jpg
-item_21105__a_single_han_dynasty_china_a_1.jpg -> item_21105.jpg
-item_21106__a_single_han_dynasty_china_a_1.jpg -> item_21106.jpg
-item_21107__a_single_han_dynasty_china_a_1.jpg -> item_21107.jpg
-item_21110__a_single_han_dynasty_china_r_1.jpg -> item_21110.jpg
-item_21111__a_single_han_dynasty_china_r_1.jpg -> item_21111.jpg
-item_21112__a_single_han_dynasty_china_r_1.jpg -> item_21112.jpg
-item_21113__a_single_han_dynasty_china_r_1.jpg -> item_21113.jpg
-item_21114__a_single_han_dynasty_china_r_1.jpg -> item_21114.jpg
-item_21115__a_single_han_dynasty_china_r_1.jpg -> item_21115.jpg
-item_21116__a_single_han_dynasty_china_r_1.jpg -> item_21116.jpg
-item_21117__a_single_han_dynasty_china_r_1.jpg -> item_21117.jpg
-item_21120__a_single_late_antiquity_warr_1.jpg -> item_21120.jpg
-item_21121__a_single_late_antiquity_warr_1.jpg -> item_21121.jpg
-item_21122__a_single_late_antiquity_warr_1.jpg -> item_21122.jpg
-item_21123__a_single_late_antiquity_warr_1.jpg -> item_21123.jpg
-item_21124__a_single_late_antiquity_warr_1.jpg -> item_21124.jpg
-item_21125__a_single_late_antiquity_warr_1.jpg -> item_21125.jpg
-item_21126__a_single_late_antiquity_warr_1.jpg -> item_21126.jpg
-item_21127__a_single_late_antiquity_warr_1.jpg -> item_21127.jpg
-item_21130__a_single_late_antiquity_mage_1.jpg -> item_21130.jpg
-c28_bg__late_antiquity__constantinople_f_1.jpg -> capitolo 28 (bg)
-c28_boss_carta__costantino_i__villain_of_1.jpg -> capitolo 28 (boss_carta)
-c28_boss_sprite__costantino_i__boss__adu_1.jpg -> capitolo 28 (boss_sprite)
-c28_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 28 (map)
-c28_mob0__armored_cataphract__super_defo_1.jpg -> capitolo 28 (mob0)
-c28_mob0_carta__armored_cataphract__fant_1.jpg -> capitolo 28 (mob0_carta)
-c28_mob1__germanic_warrior__super_deform_1.jpg -> capitolo 28 (mob1)
-c28_mob1_carta__germanic_warrior__fantas_1.jpg -> capitolo 28 (mob1_carta)
-c28_mob2__fallen_praetorian__super_defor_1.jpg -> capitolo 28 (mob2)
-c28_mob2_carta__fallen_praetorian__fanta_1.jpg -> capitolo 28 (mob2_carta)
-c28_mob3__obsessed_pilgrim_with_relic__s_1.jpg -> capitolo 28 (mob3)
-c28_mob3_carta__obsessed_pilgrim_with_re_1.jpg -> capitolo 28 (mob3_carta)
-c28_recluta_carta__elena_flavia_giulia___1.jpg -> capitolo 28 (recluta_carta)
-c28_recluta_chibi__elena_flavia_giulia___1.jpg -> capitolo 28 (recluta_chibi)
-c28_recluta_suprema__elena_flavia_giulia_1.jpg -> capitolo 28 (recluta_suprema)
-c28_recluta_v1_carta__elena_flavia_giuli_1.jpg -> capitolo 28 (recluta_v1_carta)
-c28_recluta_v1_chibi__elena_flavia_giuli_1.jpg -> capitolo 28 (recluta_v1_chibi)
-c28_bg__late_antiquity__constantinople_f_2.jpg -> variante bg_c28_v.jpg
-c28_boss_carta__costantino_i__villain_of_2.jpg -> variante ill_c28_b_v.jpg
-c28_boss_sprite__costantino_i__boss__adu_2.jpg -> variante spr_c28_b_v.webp
-c28_mob0__armored_cataphract__super_defo_2.jpg -> variante spr_c28_0_v.webp
-c28_mob0_carta__armored_cataphract__fant_2.jpg -> variante ill_c28_0_v.jpg
-c28_mob1__germanic_warrior__super_deform_2.jpg -> variante spr_c28_1_v.webp
-c28_mob1_carta__germanic_warrior__fantas_2.jpg -> variante ill_c28_1_v.jpg
-c28_mob2__fallen_praetorian__super_defor_2.jpg -> variante spr_c28_2_v.webp
-c28_mob2_carta__fallen_praetorian__fanta_2.jpg -> variante ill_c28_2_v.jpg
-c28_mob3__obsessed_pilgrim_with_relic__s_2.jpg -> variante spr_c28_3_v.webp
-c28_mob3_carta__obsessed_pilgrim_with_re_2.jpg -> variante ill_c28_3_v.jpg
-c28_recluta_suprema__elena_flavia_giulia_2.jpg -> variante sup_elenaflavia_v.jpg
-item_21090__a_single_han_dynasty_china_m_2.jpg -> variante item_21090_v.jpg
-item_21091__a_single_han_dynasty_china_m_2.jpg -> variante item_21091_v.jpg
-item_21092__a_single_han_dynasty_china_m_2.jpg -> variante item_21092_v.jpg
-item_21093__a_single_han_dynasty_china_m_2.jpg -> variante item_21093_v.jpg
-item_21094__a_single_han_dynasty_china_m_2.jpg -> variante item_21094_v.jpg
-item_21095__a_single_han_dynasty_china_m_2.jpg -> variante item_21095_v.jpg
-item_21096__a_single_han_dynasty_china_m_2.jpg -> variante item_21096_v.jpg
-item_21097__a_single_han_dynasty_china_m_2.jpg -> variante item_21097_v.jpg
-item_21100__a_single_han_dynasty_china_a_2.jpg -> variante item_21100_v.jpg
-item_21101__a_single_han_dynasty_china_a_2.jpg -> variante item_21101_v.jpg
-item_21102__a_single_han_dynasty_china_a_2.jpg -> variante item_21102_v.jpg
-item_21103__a_single_han_dynasty_china_a_2.jpg -> variante item_21103_v.jpg
-item_21104__a_single_han_dynasty_china_a_2.jpg -> variante item_21104_v.jpg
-item_21105__a_single_han_dynasty_china_a_2.jpg -> variante item_21105_v.jpg
-item_21106__a_single_han_dynasty_china_a_2.jpg -> variante item_21106_v.jpg
-item_21107__a_single_han_dynasty_china_a_2.jpg -> variante item_21107_v.jpg
-item_21110__a_single_han_dynasty_china_r_2.jpg -> variante item_21110_v.jpg
-item_21111__a_single_han_dynasty_china_r_2.jpg -> variante item_21111_v.jpg
-item_21112__a_single_han_dynasty_china_r_2.jpg -> variante item_21112_v.jpg
-item_21113__a_single_han_dynasty_china_r_2.jpg -> variante item_21113_v.jpg
-item_21114__a_single_han_dynasty_china_r_2.jpg -> variante item_21114_v.jpg
-item_21115__a_single_han_dynasty_china_r_2.jpg -> variante item_21115_v.jpg
-item_21116__a_single_han_dynasty_china_r_2.jpg -> variante item_21116_v.jpg
-item_21117__a_single_han_dynasty_china_r_2.jpg -> variante item_21117_v.jpg
-item_21120__a_single_late_antiquity_warr_2.jpg -> variante item_21120_v.jpg
-item_21121__a_single_late_antiquity_warr_2.jpg -> variante item_21121_v.jpg
-item_21122__a_single_late_antiquity_warr_2.jpg -> variante item_21122_v.jpg
-item_21123__a_single_late_antiquity_warr_2.jpg -> variante item_21123_v.jpg
-item_21124__a_single_late_antiquity_warr_2.jpg -> variante item_21124_v.jpg
-item_21125__a_single_late_antiquity_warr_2.jpg -> variante item_21125_v.jpg
-item_21126__a_single_late_antiquity_warr_2.jpg -> variante item_21126_v.jpg
-item_21127__a_single_late_antiquity_warr_2.jpg -> variante item_21127_v.jpg
-item_21130__a_single_late_antiquity_mage_2.jpg -> variante item_21130_v.jpg
+c29_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c29
+c29_recluta_carta__ipazia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c29
+c29_recluta_chibi__ipazia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c29
+c29_recluta_v1_carta__ipazia__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c29
+c29_recluta_v1_chibi__ipazia__mage_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c29
+item_21131__a_single_late_antiquity_mage_1.jpg -> item_21131.jpg
+item_21132__a_single_late_antiquity_mage_1.jpg -> item_21132.jpg
+item_21133__a_single_late_antiquity_mage_1.jpg -> item_21133.jpg
+item_21134__a_single_late_antiquity_mage_1.jpg -> item_21134.jpg
+item_21135__a_single_late_antiquity_mage_1.jpg -> item_21135.jpg
+item_21136__a_single_late_antiquity_mage_1.jpg -> item_21136.jpg
+item_21137__a_single_late_antiquity_mage_1.jpg -> item_21137.jpg
+item_21140__a_single_late_antiquity_arch_1.jpg -> item_21140.jpg
+item_21141__a_single_late_antiquity_arch_1.jpg -> item_21141.jpg
+item_21142__a_single_late_antiquity_arch_1.jpg -> item_21142.jpg
+item_21143__a_single_late_antiquity_arch_1.jpg -> item_21143.jpg
+item_21144__a_single_late_antiquity_arch_1.jpg -> item_21144.jpg
+item_21145__a_single_late_antiquity_arch_1.jpg -> item_21145.jpg
+item_21146__a_single_late_antiquity_arch_1.jpg -> item_21146.jpg
+item_21147__a_single_late_antiquity_arch_1.jpg -> item_21147.jpg
+item_21150__a_single_late_antiquity_rogu_1.jpg -> item_21150.jpg
+item_21151__a_single_late_antiquity_rogu_1.jpg -> item_21151.jpg
+item_21152__a_single_late_antiquity_rogu_1.jpg -> item_21152.jpg
+item_21153__a_single_late_antiquity_rogu_1.jpg -> item_21153.jpg
+item_21154__a_single_late_antiquity_rogu_1.jpg -> item_21154.jpg
+item_21155__a_single_late_antiquity_rogu_1.jpg -> item_21155.jpg
+item_21156__a_single_late_antiquity_rogu_1.jpg -> item_21156.jpg
+item_21157__a_single_late_antiquity_rogu_1.jpg -> item_21157.jpg
+item_21160__a_single_dark_antiquity_alex_1.jpg -> item_21160.jpg
+item_21161__a_single_dark_antiquity_alex_1.jpg -> item_21161.jpg
+item_21162__a_single_dark_antiquity_alex_1.jpg -> item_21162.jpg
+item_21163__a_single_dark_antiquity_alex_1.jpg -> item_21163.jpg
+item_21164__a_single_dark_antiquity_alex_1.jpg -> item_21164.jpg
+item_21165__a_single_dark_antiquity_alex_1.jpg -> item_21165.jpg
+item_21166__a_single_dark_antiquity_alex_1.jpg -> item_21166.jpg
+item_21167__a_single_dark_antiquity_alex_1.jpg -> item_21167.jpg
+item_21170__a_single_dark_antiquity_alex_1.jpg -> item_21170.jpg
+item_21171__a_single_dark_antiquity_alex_1.jpg -> item_21171.jpg
+c29_bg__dark_antiquity_alexandria__burni_1.jpg -> capitolo 29 (bg)
+c29_boss_carta__cassio_varo__villain_of__1.jpg -> capitolo 29 (boss_carta)
+c29_boss_sprite__cassio_varo__boss__adul_1.jpg -> capitolo 29 (boss_sprite)
+c29_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 29 (map)
+c29_mob0__torch_bearing_zealot__super_de_1.jpg -> capitolo 29 (mob0)
+c29_mob0_carta__torch_bearing_zealot__fa_1.jpg -> capitolo 29 (mob0_carta)
+c29_mob1__serapeum_guard__super_deformed_1.jpg -> capitolo 29 (mob1)
+c29_mob1_carta__serapeum_guard__fantasy__1.jpg -> capitolo 29 (mob1_carta)
+c29_mob2__burning_library_ghost__super_d_1.jpg -> capitolo 29 (mob2)
+c29_mob2_carta__burning_library_ghost__f_1.jpg -> capitolo 29 (mob2_carta)
+c29_mob3__last_legionary_of_britannia__s_1.jpg -> capitolo 29 (mob3)
+c29_mob3_carta__last_legionary_of_britan_1.jpg -> capitolo 29 (mob3_carta)
+c29_recluta_carta__ipazia__mage_hero__ou_1.jpg -> capitolo 29 (recluta_carta)
+c29_recluta_chibi__ipazia__mage_hero__ou_1.jpg -> capitolo 29 (recluta_chibi)
+c29_recluta_suprema__ipazia__mage_hero___1.jpg -> capitolo 29 (recluta_suprema)
+c29_recluta_v1_carta__ipazia__mage_hero__1.jpg -> capitolo 29 (recluta_v1_carta)
+c29_recluta_v1_chibi__ipazia__mage_hero__1.jpg -> capitolo 29 (recluta_v1_chibi)
+c29_bg__dark_antiquity_alexandria__burni_2.jpg -> variante bg_c29_v.jpg
+c29_boss_carta__cassio_varo__villain_of__2.jpg -> variante ill_c29_b_v.jpg
+c29_boss_sprite__cassio_varo__boss__adul_2.jpg -> variante spr_c29_b_v.webp
+c29_mob0__torch_bearing_zealot__super_de_2.jpg -> variante spr_c29_0_v.webp
+c29_mob0_carta__torch_bearing_zealot__fa_2.jpg -> variante ill_c29_0_v.jpg
+c29_mob1__serapeum_guard__super_deformed_2.jpg -> variante spr_c29_1_v.webp
+c29_mob1_carta__serapeum_guard__fantasy__2.jpg -> variante ill_c29_1_v.jpg
+c29_mob2__burning_library_ghost__super_d_2.jpg -> variante spr_c29_2_v.webp
+c29_mob2_carta__burning_library_ghost__f_2.jpg -> variante ill_c29_2_v.jpg
+c29_mob3__last_legionary_of_britannia__s_2.jpg -> variante spr_c29_3_v.webp
+c29_mob3_carta__last_legionary_of_britan_2.jpg -> variante ill_c29_3_v.jpg
+c29_recluta_suprema__ipazia__mage_hero___2.jpg -> variante sup_ipazia_v.jpg
+item_21131__a_single_late_antiquity_mage_2.jpg -> variante item_21131_v.jpg
+item_21132__a_single_late_antiquity_mage_2.jpg -> variante item_21132_v.jpg
+item_21133__a_single_late_antiquity_mage_2.jpg -> variante item_21133_v.jpg
+item_21134__a_single_late_antiquity_mage_2.jpg -> variante item_21134_v.jpg
+item_21135__a_single_late_antiquity_mage_2.jpg -> variante item_21135_v.jpg
+item_21136__a_single_late_antiquity_mage_2.jpg -> variante item_21136_v.jpg
+item_21137__a_single_late_antiquity_mage_2.jpg -> variante item_21137_v.jpg
+item_21140__a_single_late_antiquity_arch_2.jpg -> variante item_21140_v.jpg
+item_21141__a_single_late_antiquity_arch_2.jpg -> variante item_21141_v.jpg
+item_21142__a_single_late_antiquity_arch_2.jpg -> variante item_21142_v.jpg
+item_21143__a_single_late_antiquity_arch_2.jpg -> variante item_21143_v.jpg
+item_21144__a_single_late_antiquity_arch_2.jpg -> variante item_21144_v.jpg
+item_21145__a_single_late_antiquity_arch_2.jpg -> variante item_21145_v.jpg
+item_21146__a_single_late_antiquity_arch_2.jpg -> variante item_21146_v.jpg
+item_21147__a_single_late_antiquity_arch_2.jpg -> variante item_21147_v.jpg
+item_21150__a_single_late_antiquity_rogu_2.jpg -> variante item_21150_v.jpg
+item_21151__a_single_late_antiquity_rogu_2.jpg -> variante item_21151_v.jpg
+item_21152__a_single_late_antiquity_rogu_2.jpg -> variante item_21152_v.jpg
+item_21153__a_single_late_antiquity_rogu_2.jpg -> variante item_21153_v.jpg
+item_21154__a_single_late_antiquity_rogu_2.jpg -> variante item_21154_v.jpg
+item_21155__a_single_late_antiquity_rogu_2.jpg -> variante item_21155_v.jpg
+item_21156__a_single_late_antiquity_rogu_2.jpg -> variante item_21156_v.jpg
+item_21157__a_single_late_antiquity_rogu_2.jpg -> variante item_21157_v.jpg
+item_21160__a_single_dark_antiquity_alex_2.jpg -> variante item_21160_v.jpg
+item_21161__a_single_dark_antiquity_alex_2.jpg -> variante item_21161_v.jpg
+item_21162__a_single_dark_antiquity_alex_2.jpg -> variante item_21162_v.jpg
+item_21163__a_single_dark_antiquity_alex_2.jpg -> variante item_21163_v.jpg
+item_21164__a_single_dark_antiquity_alex_2.jpg -> variante item_21164_v.jpg
+item_21165__a_single_dark_antiquity_alex_2.jpg -> variante item_21165_v.jpg
+item_21166__a_single_dark_antiquity_alex_2.jpg -> variante item_21166_v.jpg
+item_21167__a_single_dark_antiquity_alex_2.jpg -> variante item_21167_v.jpg
+item_21170__a_single_dark_antiquity_alex_2.jpg -> variante item_21170_v.jpg
+item_21171__a_single_dark_antiquity_alex_2.jpg -> variante item_21171_v.jpg
