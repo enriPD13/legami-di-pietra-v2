@@ -1258,3 +1258,7 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntsay.on{opacity:1;transform:none}
 .ntsay i{flex:none;width:52px;height:52px;border-radius:50%;background:center 15%/cover;border:2px solid #ffd21a}
 .ntsay p{margin:0;font:700 14px/1.3 Nunito;color:#fff2d8}.ntsay b{display:block;color:#ff7a8a;font-size:12px}
+
+/* niente spoiler: eroine non ancora incontrate come sagoma scura e nome nascosto */
+.gro.lock .gro-i.sil{background-size:contain!important;background-repeat:no-repeat;background-position:center;filter:brightness(0) drop-shadow(0 0 2px #fff8)}
+.gro.lock b.qq{letter-spacing:.25em;opacity:.8}

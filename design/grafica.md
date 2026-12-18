@@ -179,3 +179,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 18/12: Rubina Variante 1 «cyber» (v1_rubinaCard.jpg, spr_rc_rubina_v1.webp) e seconda Suprema (sup_rubina_v.jpg): capelli ricolorati da blu/rosa a verde/arancione per allontanarla da Harley Quinn / Jinx.
 - 18/12: tabellone di Non t'arrabbiare con caselle più piccole e distanziate (6,9% invece di 8,8%), pedine al 10%; fumetto di Rubina col ritratto.
 - 18/12: tabellone: caselle più grandi (7,9%) e percorso allargato quasi fino al bordo (margine 1%), meno sfondo visibile.
+- 18/12: niente spoiler nella Squadra › Personaggi: chi non è ancora arruolato appare come sagoma nera del chibi con nome «? ? ?» (resta l'indicazione di dove si trova), come nell'album.
