@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c46_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c46
-c46_recluta_carta__saladino__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c46
-c46_recluta_chibi__saladino__warrior_her_2.jpg -> alternativa non usata, archiviata in art-raw/c46
-c46_recluta_v1_carta__saladino__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c46
-c46_recluta_v1_chibi__saladino__warrior__2.jpg -> alternativa non usata, archiviata in art-raw/c46
-item_21832__a_single_medieval_abbeys_and_1.jpg -> item_21832.jpg
-item_21833__a_single_medieval_abbeys_and_1.jpg -> item_21833.jpg
-item_21834__a_single_medieval_abbeys_and_1.jpg -> item_21834.jpg
-item_21835__a_single_medieval_abbeys_and_1.jpg -> item_21835.jpg
-item_21836__a_single_medieval_abbeys_and_1.jpg -> item_21836.jpg
-item_21837__a_single_medieval_abbeys_and_1.jpg -> item_21837.jpg
-item_21840__a_single_the_crusades_warrio_1.jpg -> item_21840.jpg
-item_21841__a_single_the_crusades_warrio_1.jpg -> item_21841.jpg
-item_21842__a_single_the_crusades_warrio_1.jpg -> item_21842.jpg
-item_21843__a_single_the_crusades_warrio_1.jpg -> item_21843.jpg
-item_21844__a_single_the_crusades_warrio_1.jpg -> item_21844.jpg
-item_21845__a_single_the_crusades_warrio_1.jpg -> item_21845.jpg
-item_21846__a_single_the_crusades_warrio_1.jpg -> item_21846.jpg
-item_21847__a_single_the_crusades_warrio_1.jpg -> item_21847.jpg
-item_21850__a_single_the_crusades_mage_s_1.jpg -> item_21850.jpg
-item_21851__a_single_the_crusades_mage_s_1.jpg -> item_21851.jpg
-item_21852__a_single_the_crusades_mage_s_1.jpg -> item_21852.jpg
-item_21853__a_single_the_crusades_mage_s_1.jpg -> item_21853.jpg
-item_21854__a_single_the_crusades_mage_s_1.jpg -> item_21854.jpg
-item_21855__a_single_the_crusades_mage_s_1.jpg -> item_21855.jpg
-item_21856__a_single_the_crusades_mage_s_1.jpg -> item_21856.jpg
-item_21857__a_single_the_crusades_mage_s_1.jpg -> item_21857.jpg
-item_21860__a_single_the_crusades_archer_1.jpg -> item_21860.jpg
-item_21861__a_single_the_crusades_archer_1.jpg -> item_21861.jpg
-item_21862__a_single_the_crusades_archer_1.jpg -> item_21862.jpg
-item_21863__a_single_the_crusades_archer_1.jpg -> item_21863.jpg
-item_21864__a_single_the_crusades_archer_1.jpg -> item_21864.jpg
-item_21865__a_single_the_crusades_archer_1.jpg -> item_21865.jpg
-item_21866__a_single_the_crusades_archer_1.jpg -> item_21866.jpg
-item_21867__a_single_the_crusades_archer_1.jpg -> item_21867.jpg
-item_21870__a_single_the_crusades_rogue__1.jpg -> item_21870.jpg
-item_21871__a_single_the_crusades_rogue__1.jpg -> item_21871.jpg
-item_21872__a_single_the_crusades_rogue__1.jpg -> item_21872.jpg
-c46_bg__the_crusades__jerusalem__desert__1.jpg -> capitolo 46 (bg)
-c46_boss_carta__eleonora_d_aquitania__vi_1.jpg -> capitolo 46 (boss_carta)
-c46_boss_sprite__eleonora_d_aquitania__b_1.jpg -> capitolo 46 (boss_sprite)
-c46_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 46 (map)
-c46_mob0__crusader_knight__super_deforme_1.jpg -> capitolo 46 (mob0)
-c46_mob0_carta__crusader_knight__fantasy_1.jpg -> capitolo 46 (mob0_carta)
-c46_mob1__mamluk_cavalry__super_deformed_1.jpg -> capitolo 46 (mob1)
-c46_mob1_carta__mamluk_cavalry__fantasy__1.jpg -> capitolo 46 (mob1_carta)
-c46_mob2__templar_knight__super_deformed_1.jpg -> capitolo 46 (mob2)
-c46_mob2_carta__templar_knight__fantasy__1.jpg -> capitolo 46 (mob2_carta)
-c46_mob3__wall_assassin__super_deformed__1.jpg -> capitolo 46 (mob3)
-c46_mob3_carta__wall_assassin__fantasy_c_1.jpg -> capitolo 46 (mob3_carta)
-c46_recluta_carta__saladino__warrior_her_1.jpg -> capitolo 46 (recluta_carta)
-c46_recluta_chibi__saladino__warrior_her_1.jpg -> capitolo 46 (recluta_chibi)
-c46_recluta_suprema__saladino__warrior_h_1.jpg -> capitolo 46 (recluta_suprema)
-c46_recluta_v1_carta__saladino__warrior__1.jpg -> capitolo 46 (recluta_v1_carta)
-c46_recluta_v1_chibi__saladino__warrior__1.jpg -> capitolo 46 (recluta_v1_chibi)
-c46_bg__the_crusades__jerusalem__desert__2.jpg -> variante bg_c46_v.jpg
-c46_boss_carta__eleonora_d_aquitania__vi_2.jpg -> variante ill_c46_b_v.jpg
-c46_boss_sprite__eleonora_d_aquitania__b_2.jpg -> variante spr_c46_b_v.webp
-c46_mob0__crusader_knight__super_deforme_2.jpg -> variante spr_c46_0_v.webp
-c46_mob0_carta__crusader_knight__fantasy_2.jpg -> variante ill_c46_0_v.jpg
-c46_mob1__mamluk_cavalry__super_deformed_2.jpg -> variante spr_c46_1_v.webp
-c46_mob1_carta__mamluk_cavalry__fantasy__2.jpg -> variante ill_c46_1_v.jpg
-c46_mob2__templar_knight__super_deformed_2.jpg -> variante spr_c46_2_v.webp
-c46_mob2_carta__templar_knight__fantasy__2.jpg -> variante ill_c46_2_v.jpg
-c46_mob3__wall_assassin__super_deformed__2.jpg -> variante spr_c46_3_v.webp
-c46_mob3_carta__wall_assassin__fantasy_c_2.jpg -> variante ill_c46_3_v.jpg
-c46_recluta_suprema__saladino__warrior_h_2.jpg -> variante sup_saladino_v.jpg
-item_21832__a_single_medieval_abbeys_and_2.jpg -> variante item_21832_v.jpg
-item_21833__a_single_medieval_abbeys_and_2.jpg -> variante item_21833_v.jpg
-item_21834__a_single_medieval_abbeys_and_2.jpg -> variante item_21834_v.jpg
-item_21835__a_single_medieval_abbeys_and_2.jpg -> variante item_21835_v.jpg
-item_21836__a_single_medieval_abbeys_and_2.jpg -> variante item_21836_v.jpg
-item_21837__a_single_medieval_abbeys_and_2.jpg -> variante item_21837_v.jpg
-item_21840__a_single_the_crusades_warrio_2.jpg -> variante item_21840_v.jpg
-item_21841__a_single_the_crusades_warrio_2.jpg -> variante item_21841_v.jpg
-item_21842__a_single_the_crusades_warrio_2.jpg -> variante item_21842_v.jpg
-item_21843__a_single_the_crusades_warrio_2.jpg -> variante item_21843_v.jpg
-item_21844__a_single_the_crusades_warrio_2.jpg -> variante item_21844_v.jpg
-item_21845__a_single_the_crusades_warrio_2.jpg -> variante item_21845_v.jpg
-item_21846__a_single_the_crusades_warrio_2.jpg -> variante item_21846_v.jpg
-item_21847__a_single_the_crusades_warrio_2.jpg -> variante item_21847_v.jpg
-item_21850__a_single_the_crusades_mage_s_2.jpg -> variante item_21850_v.jpg
-item_21851__a_single_the_crusades_mage_s_2.jpg -> variante item_21851_v.jpg
-item_21852__a_single_the_crusades_mage_s_2.jpg -> variante item_21852_v.jpg
-item_21853__a_single_the_crusades_mage_s_2.jpg -> variante item_21853_v.jpg
-item_21854__a_single_the_crusades_mage_s_2.jpg -> variante item_21854_v.jpg
-item_21855__a_single_the_crusades_mage_s_2.jpg -> variante item_21855_v.jpg
-item_21856__a_single_the_crusades_mage_s_2.jpg -> variante item_21856_v.jpg
-item_21857__a_single_the_crusades_mage_s_2.jpg -> variante item_21857_v.jpg
-item_21860__a_single_the_crusades_archer_2.jpg -> variante item_21860_v.jpg
-item_21861__a_single_the_crusades_archer_2.jpg -> variante item_21861_v.jpg
-item_21862__a_single_the_crusades_archer_2.jpg -> variante item_21862_v.jpg
-item_21863__a_single_the_crusades_archer_2.jpg -> variante item_21863_v.jpg
-item_21864__a_single_the_crusades_archer_2.jpg -> variante item_21864_v.jpg
-item_21865__a_single_the_crusades_archer_2.jpg -> variante item_21865_v.jpg
-item_21866__a_single_the_crusades_archer_2.jpg -> variante item_21866_v.jpg
-item_21867__a_single_the_crusades_archer_2.jpg -> variante item_21867_v.jpg
-item_21870__a_single_the_crusades_rogue__2.jpg -> variante item_21870_v.jpg
-item_21871__a_single_the_crusades_rogue__2.jpg -> variante item_21871_v.jpg
-item_21872__a_single_the_crusades_rogue__2.jpg -> variante item_21872_v.jpg
+c47_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c47
+c47_recluta_carta__rashid_il_silenzioso__2.jpg -> alternativa non usata, archiviata in art-raw/c47
+c47_recluta_chibi__rashid_il_silenzioso__2.jpg -> alternativa non usata, archiviata in art-raw/c47
+c47_recluta_v1_carta__rashid_il_silenzio_2.jpg -> alternativa non usata, archiviata in art-raw/c47
+c47_recluta_v1_chibi__rashid_il_silenzio_2.jpg -> alternativa non usata, archiviata in art-raw/c47
+item_21873__a_single_the_crusades_rogue__1.jpg -> item_21873.jpg
+item_21874__a_single_the_crusades_rogue__1.jpg -> item_21874.jpg
+item_21875__a_single_the_crusades_rogue__1.jpg -> item_21875.jpg
+item_21876__a_single_the_crusades_rogue__1.jpg -> item_21876.jpg
+item_21877__a_single_the_crusades_rogue__1.jpg -> item_21877.jpg
+item_21880__a_single_templars_and_secret_1.jpg -> item_21880.jpg
+item_21881__a_single_templars_and_secret_1.jpg -> item_21881.jpg
+item_21882__a_single_templars_and_secret_1.jpg -> item_21882.jpg
+item_21883__a_single_templars_and_secret_1.jpg -> item_21883.jpg
+item_21884__a_single_templars_and_secret_1.jpg -> item_21884.jpg
+item_21885__a_single_templars_and_secret_1.jpg -> item_21885.jpg
+item_21886__a_single_templars_and_secret_1.jpg -> item_21886.jpg
+item_21887__a_single_templars_and_secret_1.jpg -> item_21887.jpg
+item_21890__a_single_templars_and_secret_1.jpg -> item_21890.jpg
+item_21891__a_single_templars_and_secret_1.jpg -> item_21891.jpg
+item_21892__a_single_templars_and_secret_1.jpg -> item_21892.jpg
+item_21893__a_single_templars_and_secret_1.jpg -> item_21893.jpg
+item_21894__a_single_templars_and_secret_1.jpg -> item_21894.jpg
+item_21895__a_single_templars_and_secret_1.jpg -> item_21895.jpg
+item_21896__a_single_templars_and_secret_1.jpg -> item_21896.jpg
+item_21897__a_single_templars_and_secret_1.jpg -> item_21897.jpg
+item_21900__a_single_templars_and_secret_1.jpg -> item_21900.jpg
+item_21901__a_single_templars_and_secret_1.jpg -> item_21901.jpg
+item_21902__a_single_templars_and_secret_1.jpg -> item_21902.jpg
+item_21903__a_single_templars_and_secret_1.jpg -> item_21903.jpg
+item_21904__a_single_templars_and_secret_1.jpg -> item_21904.jpg
+item_21905__a_single_templars_and_secret_1.jpg -> item_21905.jpg
+item_21906__a_single_templars_and_secret_1.jpg -> item_21906.jpg
+item_21907__a_single_templars_and_secret_1.jpg -> item_21907.jpg
+item_21910__a_single_templars_and_secret_1.jpg -> item_21910.jpg
+item_21911__a_single_templars_and_secret_1.jpg -> item_21911.jpg
+item_21912__a_single_templars_and_secret_1.jpg -> item_21912.jpg
+item_21913__a_single_templars_and_secret_1.jpg -> item_21913.jpg
+c47_bg__templars_and_secret_sect__alamut_1.jpg -> capitolo 47 (bg)
+c47_boss_carta__sibilla_di_gerusalemme___1.jpg -> capitolo 47 (boss_carta)
+c47_boss_sprite__sibilla_di_gerusalemme__1.jpg -> capitolo 47 (boss_sprite)
+c47_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 47 (map)
+c47_mob0__hidden_blade_fedayin__super_de_1.jpg -> capitolo 47 (mob0)
+c47_mob0_carta__hidden_blade_fedayin__fa_1.jpg -> capitolo 47 (mob0_carta)
+c47_mob1__templar_guardian__super_deform_1.jpg -> capitolo 47 (mob1)
+c47_mob1_carta__templar_guardian__fantas_1.jpg -> capitolo 47 (mob1_carta)
+c47_mob2__alamut_sentinel__super_deforme_1.jpg -> capitolo 47 (mob2)
+c47_mob2_carta__alamut_sentinel__fantasy_1.jpg -> capitolo 47 (mob2_carta)
+c47_mob3__grail_shadow_wraith__super_def_1.jpg -> capitolo 47 (mob3)
+c47_mob3_carta__grail_shadow_wraith__fan_1.jpg -> capitolo 47 (mob3_carta)
+c47_recluta_carta__rashid_il_silenzioso__1.jpg -> capitolo 47 (recluta_carta)
+c47_recluta_chibi__rashid_il_silenzioso__1.jpg -> capitolo 47 (recluta_chibi)
+c47_recluta_suprema__rashid_il_silenzios_1.jpg -> capitolo 47 (recluta_suprema)
+c47_recluta_v1_carta__rashid_il_silenzio_1.jpg -> capitolo 47 (recluta_v1_carta)
+c47_recluta_v1_chibi__rashid_il_silenzio_1.jpg -> capitolo 47 (recluta_v1_chibi)
+c47_bg__templars_and_secret_sect__alamut_2.jpg -> variante bg_c47_v.jpg
+c47_boss_carta__sibilla_di_gerusalemme___2.jpg -> variante ill_c47_b_v.jpg
+c47_boss_sprite__sibilla_di_gerusalemme__2.jpg -> variante spr_c47_b_v.webp
+c47_mob0__hidden_blade_fedayin__super_de_2.jpg -> variante spr_c47_0_v.webp
+c47_mob0_carta__hidden_blade_fedayin__fa_2.jpg -> variante ill_c47_0_v.jpg
+c47_mob1__templar_guardian__super_deform_2.jpg -> variante spr_c47_1_v.webp
+c47_mob1_carta__templar_guardian__fantas_2.jpg -> variante ill_c47_1_v.jpg
+c47_mob2__alamut_sentinel__super_deforme_2.jpg -> variante spr_c47_2_v.webp
+c47_mob2_carta__alamut_sentinel__fantasy_2.jpg -> variante ill_c47_2_v.jpg
+c47_mob3__grail_shadow_wraith__super_def_2.jpg -> variante spr_c47_3_v.webp
+c47_mob3_carta__grail_shadow_wraith__fan_2.jpg -> variante ill_c47_3_v.jpg
+c47_recluta_suprema__rashid_il_silenzios_2.jpg -> variante sup_rashid_v.jpg
+item_21873__a_single_the_crusades_rogue__2.jpg -> variante item_21873_v.jpg
+item_21874__a_single_the_crusades_rogue__2.jpg -> variante item_21874_v.jpg
+item_21875__a_single_the_crusades_rogue__2.jpg -> variante item_21875_v.jpg
+item_21876__a_single_the_crusades_rogue__2.jpg -> variante item_21876_v.jpg
+item_21877__a_single_the_crusades_rogue__2.jpg -> variante item_21877_v.jpg
+item_21880__a_single_templars_and_secret_2.jpg -> variante item_21880_v.jpg
+item_21881__a_single_templars_and_secret_2.jpg -> variante item_21881_v.jpg
+item_21882__a_single_templars_and_secret_2.jpg -> variante item_21882_v.jpg
+item_21883__a_single_templars_and_secret_2.jpg -> variante item_21883_v.jpg
+item_21884__a_single_templars_and_secret_2.jpg -> variante item_21884_v.jpg
+item_21885__a_single_templars_and_secret_2.jpg -> variante item_21885_v.jpg
+item_21886__a_single_templars_and_secret_2.jpg -> variante item_21886_v.jpg
+item_21887__a_single_templars_and_secret_2.jpg -> variante item_21887_v.jpg
+item_21890__a_single_templars_and_secret_2.jpg -> variante item_21890_v.jpg
+item_21891__a_single_templars_and_secret_2.jpg -> variante item_21891_v.jpg
+item_21892__a_single_templars_and_secret_2.jpg -> variante item_21892_v.jpg
+item_21893__a_single_templars_and_secret_2.jpg -> variante item_21893_v.jpg
+item_21894__a_single_templars_and_secret_2.jpg -> variante item_21894_v.jpg
+item_21895__a_single_templars_and_secret_2.jpg -> variante item_21895_v.jpg
+item_21896__a_single_templars_and_secret_2.jpg -> variante item_21896_v.jpg
+item_21897__a_single_templars_and_secret_2.jpg -> variante item_21897_v.jpg
+item_21900__a_single_templars_and_secret_2.jpg -> variante item_21900_v.jpg
+item_21901__a_single_templars_and_secret_2.jpg -> variante item_21901_v.jpg
+item_21902__a_single_templars_and_secret_2.jpg -> variante item_21902_v.jpg
+item_21903__a_single_templars_and_secret_2.jpg -> variante item_21903_v.jpg
+item_21904__a_single_templars_and_secret_2.jpg -> variante item_21904_v.jpg
+item_21905__a_single_templars_and_secret_2.jpg -> variante item_21905_v.jpg
+item_21906__a_single_templars_and_secret_2.jpg -> variante item_21906_v.jpg
+item_21907__a_single_templars_and_secret_2.jpg -> variante item_21907_v.jpg
+item_21910__a_single_templars_and_secret_2.jpg -> variante item_21910_v.jpg
+item_21911__a_single_templars_and_secret_2.jpg -> variante item_21911_v.jpg
+item_21912__a_single_templars_and_secret_2.jpg -> variante item_21912_v.jpg
+item_21913__a_single_templars_and_secret_2.jpg -> variante item_21913_v.jpg
