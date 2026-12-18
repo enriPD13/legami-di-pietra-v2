@@ -1224,11 +1224,11 @@ body:not(.nottl) header .engy .enclk{display:none}
 .side button em:empty{display:none}
 .ntb{position:relative;width:min(100%,calc(100dvh - 230px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));aspect-ratio:1;margin:0 auto;flex:none;border-radius:14px;border:3px solid #8a6a3a;background:radial-gradient(circle at 50% 45%,#5a4a3a,#2e241c 75%);box-shadow:inset 0 0 30px #000a,0 4px 12px #0008;overflow:hidden}
 .ntb.art{background:url(img/nt_board.jpg) center/cover}
-.ntc{position:absolute;width:6.9%;height:6.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
+.ntc{position:absolute;width:7.9%;height:7.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
 .ntc.st{background:radial-gradient(circle at 40% 35%,#fff,var(--pc));box-shadow:0 0 0 2px var(--pc),inset 0 -2px 3px #0006}
 .ntc.ln{background:radial-gradient(circle at 40% 35%,#fff8,var(--pc));opacity:.9}
 .ntc.yd{background:#0005;box-shadow:inset 0 0 0 2px var(--pc)}
-.ntc b{font-size:clamp(10px,3.2vw,15px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
+.ntc b{font-size:clamp(11px,3.6vw,17px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
 .ntc b.sp{opacity:.9}
 .ntmid{position:absolute;left:50%;top:50%;width:8.6%;height:8.6%;transform:translate(-50%,-50%) rotate(45deg);background:conic-gradient(#f2c230 0 25%,#3a7bff 0 50%,#3fbf5c 0 75%,#d8203a 0);border-radius:3px;box-shadow:0 0 8px #000a}
 .ntp{position:absolute;width:10%;height:10%;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2;cursor:default}
@@ -1280,10 +1280,10 @@ body:not(.nottl) header .engy .enclk{display:none}
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.594 · aggiornato il 18/12/2026 16:03</div>
+<div id="verTag">v2.596 · aggiornato il 18/12/2026 16:21</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261218160358';if(location.protocol==='file:')return;
+(function(){var B='20261218162151';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5771,13 +5771,13 @@ const altOn=h=>altOpen(h)&&!!(S.alt&&S.alt[h.id])&&hver(h)!=='v'&&!(typeof skinO
    Minigioco della lobby (pulsante «Dadi»). Regole di «Non t'arrabbiare» con due dadi:
    - tu (le 4 eroine iniziali come pedine) contro 3 avversari guidati da Rubina, la Dama dei Dadi;
    - a ogni lancio tiri due dadi e scegli: una pedina della somma, oppure due mosse, una per dado;
-   - per far uscire una pedina dalla base serve un 6 (su un dado; l'altro dado si usa per muovere); doppio (due dadi uguali) = lancio gratis;
+   - per far uscire una pedina dalla base serve un 6 (su un dado; l'altro dado si usa per muovere); doppio 6 = lancio gratis;
    - gli avversari tirano un dado solo (regola classica, 6 = ritira) e muovono dopo ogni tuo lancio;
    - se un avversario sta per mangiarti una pedina puoi spendere un lancio come scudo, altrimenti torna alla base;
    - caselle premio (valute, oggetti, carte, lancio bonus) e caselle speciali (avanti, indietro, scambio di posto);
    - vince chi porta tutte e 4 le pedine nel proprio corridoio d'arrivo. Una partita dura al massimo 3 giorni.
    Lanci: 1 ogni 2 ore, +2 da ogni forziere delle missioni, 5 per 50 💎 (poi 100 💎, massimo 2 acquisti al giorno); se ne guadagnano al massimo 20 al giorno
-   (i lanci bonus delle caselle e i doppi non contano). Scorta massima 40.
+   (i lanci bonus delle caselle e il doppio 6 non contano). Scorta massima 40.
    Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
    diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
@@ -5896,7 +5896,7 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
  N.g=null;save();return{lines,cards,rws}}
 
 /* ---- Rubina commenta: fumetto sopra il tabellone (doppi, pedine mangiate, caselle premio) ---- */
-const NT_SAY={dbl:['Doppio? Fortuna sfacciata… o mi hai rubato i dadi truccati?','Ritira pure. Tanto il banco vince sempre.','Due facce uguali, come me allo specchio.','Che mani fortunate. Quasi quasi le voglio al mio tavolo.'],
+const NT_SAY={dbl:['Doppio sei? Fortuna sfacciata… o mi hai rubato i dadi truccati?','Ritira pure. Tanto il banco vince sempre.','Due sei, come le mie carte migliori.','Che mani fortunate. Quasi quasi le voglio al mio tavolo.'],
  ate:['Ehi! Quella era una delle mie preferite.','Mangiare le pedine altrui? Che maleducazione. Mi piace.','Questa me la segno, tesoro.','Non mi arrabbio. Non mi arrabbio. Non mi…'],
  eat:['Chi si arrabbia ha già perso.','Oh, scusa. Non l\'ho fatto apposta. Forse.','Torna a casa, piccola pedina.','Gnam. Le eroine sanno di cannella.'],
  prize:['Un premio? Goditelo finché dura.','Hai trovato uno dei miei regalini. Non abituarti.','Il tavolo è generoso oggi. Io un po\' meno.','Prendi pure: è tutto messo sul conto.']};
@@ -5906,7 +5906,7 @@ function ntSay(k){const w=document.querySelector('.ntw');if(!w)return;let b=w.qu
 
 /* ---- schermata ---- */
 let ntBusy=false;
-const ntCellPos=([x,y])=>`left:${4+(x+.5)/11*92}%;top:${4+(y+.5)/11*92}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
+const ntCellPos=([x,y])=>`left:${1+(x+.5)/11*98}%;top:${1+(y+.5)/11*98}%`;/* margine interno: le pedine ai bordi non vengono tagliate */
 function ntBoardHTML(g){let h='';
  NT_PATH.forEach(([x,y],a)=>{const st=a%10===0?a/10:-1,pz=g.prize[a],sp=g.spec[a];
   h+=`<i class="ntc${st>=0?' st':''}" style="${ntCellPos([x,y])}${st>=0?';--pc:'+NT_PL[st].c:''}">${pz?`<b class="pz">${NT_ICO[pz]}</b>`:sp?`<b class="sp">${NT_ICO[sp]}</b>`:''}</i>`});
@@ -5940,7 +5940,7 @@ async function ntAnim(pl,i,from,to){const b=document.querySelector(`.ntp[data-pl
  const steps=from<0||to<from||to<0?[to]:[...Array(to-from)].map((_,k)=>from+k+1);
  for(const p of steps){b.setAttribute('style',`${ntCellPos(ntXY(pl,p,i))};--pc:${NT_PL[pl].c}`);await ntWait(steps.length>8?70:120)}b.classList.remove('mv')}
 async function ntRoll(){const N=ntS(),g=N.g;if(ntBusy||g.dice)return;if(g.free)g.free--;else{if(N.l<1){toast('Non hai lanci: aspetta la ricarica o fai le missioni');return}N.l--}
- ntBusy=true;const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};ntSel=null;ntMsg=a===b?'Doppio '+a+'! Dopo questo turno ritiri gratis.':'';if(a===b){g.free++;setTimeout(()=>ntSay('dbl'),500)}
+ ntBusy=true;const a=1+(Math.random()*6|0),b=1+(Math.random()*6|0);g.dice={a,b,ua:0,ub:0};ntSel=null;ntMsg=a===6&&b===6?'Doppio sei! Dopo questo turno ritiri gratis.':'';if(a===6&&b===6){g.free++;setTimeout(()=>ntSay('dbl'),500)}
  save();ntDraw();document.querySelectorAll('.ntd').forEach(x=>x.classList.add('roll'));await ntWait(450);ntBusy=false;
  if(!ntMoves(g).length){ntMsg='Nessuna mossa possibile con '+a+' e '+b+'.';ntDraw();await ntWait(900);ntEndTurn()}else ntGlow()}
 async function ntTap(i){const g=ntS().g;if(ntBusy||!g||!g.dice)return;let ms=ntMoves(g).filter(m=>m.i===i&&(!ntSel||m.use===ntSel));
@@ -5988,7 +5988,7 @@ function ntBuy(){const N=ntS();if((N.bn||0)>=NT_BUYN){toast('Oggi hai già compr
  const c=ntBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);N.bn=(N.bn||0)+1;const n=ntEarn(NT_BUY[0]);toast('+'+n+' lanci');save();setGold();ntDraw()}
 function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2>Regole e premi</h2><ul class="ntrl">
  <li>Tu muovi le 4 eroine iniziali. Avversari: la Corte di Rubina (Rubina, il giullare, il cavaliere squattrinato e l'orso ballerino), i Moschettieri e la Danza Macabra.</li>
- <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio (due dadi uguali): ritiri gratis.</li>
+ <li>A ogni lancio tiri due dadi: muovi una pedina della <b>somma</b> oppure fai <b>due mosse</b>, una per dado. Doppio 6: ritiri gratis.</li>
  <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
  <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
