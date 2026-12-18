@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c49_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c49
-c49_recluta_carta__teodolinda__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c49
-c49_recluta_chibi__teodolinda__mage_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c49
-c49_recluta_v1_carta__teodolinda__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c49
-c49_recluta_v1_chibi__teodolinda__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c49
-item_21955__a_single_italian_communes_an_1.jpg -> item_21955.jpg
-item_21956__a_single_italian_communes_an_1.jpg -> item_21956.jpg
-item_21957__a_single_italian_communes_an_1.jpg -> item_21957.jpg
-item_21960__a_single_communes_and_jester_1.jpg -> item_21960.jpg
-item_21961__a_single_communes_and_jester_1.jpg -> item_21961.jpg
-item_21962__a_single_communes_and_jester_1.jpg -> item_21962.jpg
-item_21963__a_single_communes_and_jester_1.jpg -> item_21963.jpg
-item_21964__a_single_communes_and_jester_1.jpg -> item_21964.jpg
-item_21965__a_single_communes_and_jester_1.jpg -> item_21965.jpg
-item_21966__a_single_communes_and_jester_1.jpg -> item_21966.jpg
-item_21967__a_single_communes_and_jester_1.jpg -> item_21967.jpg
-item_21970__a_single_communes_and_jester_1.jpg -> item_21970.jpg
-item_21971__a_single_communes_and_jester_1.jpg -> item_21971.jpg
-item_21972__a_single_communes_and_jester_1.jpg -> item_21972.jpg
-item_21973__a_single_communes_and_jester_1.jpg -> item_21973.jpg
-item_21974__a_single_communes_and_jester_1.jpg -> item_21974.jpg
-item_21975__a_single_communes_and_jester_1.jpg -> item_21975.jpg
-item_21976__a_single_communes_and_jester_1.jpg -> item_21976.jpg
-item_21977__a_single_communes_and_jester_1.jpg -> item_21977.jpg
-item_21980__a_single_communes_and_jester_1.jpg -> item_21980.jpg
-item_21981__a_single_communes_and_jester_1.jpg -> item_21981.jpg
-item_21982__a_single_communes_and_jester_1.jpg -> item_21982.jpg
-item_21983__a_single_communes_and_jester_1.jpg -> item_21983.jpg
-item_21984__a_single_communes_and_jester_1.jpg -> item_21984.jpg
-item_21985__a_single_communes_and_jester_1.jpg -> item_21985.jpg
-item_21986__a_single_communes_and_jester_1.jpg -> item_21986.jpg
-item_21987__a_single_communes_and_jester_1.jpg -> item_21987.jpg
-item_21990__a_single_communes_and_jester_1.jpg -> item_21990.jpg
-item_21991__a_single_communes_and_jester_1.jpg -> item_21991.jpg
-item_21992__a_single_communes_and_jester_1.jpg -> item_21992.jpg
-item_21993__a_single_communes_and_jester_1.jpg -> item_21993.jpg
-item_21994__a_single_communes_and_jester_1.jpg -> item_21994.jpg
-item_21995__a_single_communes_and_jester_1.jpg -> item_21995.jpg
-c49_bg__communes_and_jesters__lombard_co_1.jpg -> capitolo 49 (bg)
-c49_boss_carta__ser_smargiasso__villain__1.jpg -> capitolo 49 (boss_carta)
-c49_boss_sprite__ser_smargiasso__boss__a_1.jpg -> capitolo 49 (boss_sprite)
-c49_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 49 (map)
-c49_mob0__jester_with_juggling_knives__s_1.jpg -> capitolo 49 (mob0)
-c49_mob0_carta__jester_with_juggling_kni_1.jpg -> capitolo 49 (mob0_carta)
-c49_mob1__penniless_knight__super_deform_1.jpg -> capitolo 49 (mob1)
-c49_mob1_carta__penniless_knight__fantas_1.jpg -> capitolo 49 (mob1_carta)
-c49_mob2__dancing_bear__super_deformed_c_1.jpg -> capitolo 49 (mob2)
-c49_mob2_carta__dancing_bear__fantasy_cr_1.jpg -> capitolo 49 (mob2_carta)
-c49_mob3__lombard_guard__super_deformed__1.jpg -> capitolo 49 (mob3)
-c49_mob3_carta__lombard_guard__fantasy_c_1.jpg -> capitolo 49 (mob3_carta)
-c49_recluta_carta__teodolinda__mage_hero_1.jpg -> capitolo 49 (recluta_carta)
-c49_recluta_chibi__teodolinda__mage_hero_1.jpg -> capitolo 49 (recluta_chibi)
-c49_recluta_suprema__teodolinda__mage_he_1.jpg -> capitolo 49 (recluta_suprema)
-c49_recluta_v1_carta__teodolinda__mage_h_1.jpg -> capitolo 49 (recluta_v1_carta)
-c49_recluta_v1_chibi__teodolinda__mage_h_1.jpg -> capitolo 49 (recluta_v1_chibi)
-c49_bg__communes_and_jesters__lombard_co_2.jpg -> variante bg_c49_v.jpg
-c49_boss_carta__ser_smargiasso__villain__2.jpg -> variante ill_c49_b_v.jpg
-c49_boss_sprite__ser_smargiasso__boss__a_2.jpg -> variante spr_c49_b_v.webp
-c49_mob0__jester_with_juggling_knives__s_2.jpg -> variante spr_c49_0_v.webp
-c49_mob0_carta__jester_with_juggling_kni_2.jpg -> variante ill_c49_0_v.jpg
-c49_mob1__penniless_knight__super_deform_2.jpg -> variante spr_c49_1_v.webp
-c49_mob1_carta__penniless_knight__fantas_2.jpg -> variante ill_c49_1_v.jpg
-c49_mob2__dancing_bear__super_deformed_c_2.jpg -> variante spr_c49_2_v.webp
-c49_mob2_carta__dancing_bear__fantasy_cr_2.jpg -> variante ill_c49_2_v.jpg
-c49_mob3__lombard_guard__super_deformed__2.jpg -> variante spr_c49_3_v.webp
-c49_mob3_carta__lombard_guard__fantasy_c_2.jpg -> variante ill_c49_3_v.jpg
-c49_recluta_suprema__teodolinda__mage_he_2.jpg -> variante sup_teodolinda_v.jpg
-item_21955__a_single_italian_communes_an_2.jpg -> variante item_21955_v.jpg
-item_21956__a_single_italian_communes_an_2.jpg -> variante item_21956_v.jpg
-item_21957__a_single_italian_communes_an_2.jpg -> variante item_21957_v.jpg
-item_21960__a_single_communes_and_jester_2.jpg -> variante item_21960_v.jpg
-item_21961__a_single_communes_and_jester_2.jpg -> variante item_21961_v.jpg
-item_21962__a_single_communes_and_jester_2.jpg -> variante item_21962_v.jpg
-item_21963__a_single_communes_and_jester_2.jpg -> variante item_21963_v.jpg
-item_21964__a_single_communes_and_jester_2.jpg -> variante item_21964_v.jpg
-item_21965__a_single_communes_and_jester_2.jpg -> variante item_21965_v.jpg
-item_21966__a_single_communes_and_jester_2.jpg -> variante item_21966_v.jpg
-item_21967__a_single_communes_and_jester_2.jpg -> variante item_21967_v.jpg
-item_21970__a_single_communes_and_jester_2.jpg -> variante item_21970_v.jpg
-item_21971__a_single_communes_and_jester_2.jpg -> variante item_21971_v.jpg
-item_21972__a_single_communes_and_jester_2.jpg -> variante item_21972_v.jpg
-item_21973__a_single_communes_and_jester_2.jpg -> variante item_21973_v.jpg
-item_21974__a_single_communes_and_jester_2.jpg -> variante item_21974_v.jpg
-item_21975__a_single_communes_and_jester_2.jpg -> variante item_21975_v.jpg
-item_21976__a_single_communes_and_jester_2.jpg -> variante item_21976_v.jpg
-item_21977__a_single_communes_and_jester_2.jpg -> variante item_21977_v.jpg
-item_21980__a_single_communes_and_jester_2.jpg -> variante item_21980_v.jpg
-item_21981__a_single_communes_and_jester_2.jpg -> variante item_21981_v.jpg
-item_21982__a_single_communes_and_jester_2.jpg -> variante item_21982_v.jpg
-item_21983__a_single_communes_and_jester_2.jpg -> variante item_21983_v.jpg
-item_21984__a_single_communes_and_jester_2.jpg -> variante item_21984_v.jpg
-item_21985__a_single_communes_and_jester_2.jpg -> variante item_21985_v.jpg
-item_21986__a_single_communes_and_jester_2.jpg -> variante item_21986_v.jpg
-item_21987__a_single_communes_and_jester_2.jpg -> variante item_21987_v.jpg
-item_21990__a_single_communes_and_jester_2.jpg -> variante item_21990_v.jpg
-item_21991__a_single_communes_and_jester_2.jpg -> variante item_21991_v.jpg
-item_21992__a_single_communes_and_jester_2.jpg -> variante item_21992_v.jpg
-item_21993__a_single_communes_and_jester_2.jpg -> variante item_21993_v.jpg
-item_21994__a_single_communes_and_jester_2.jpg -> variante item_21994_v.jpg
-item_21995__a_single_communes_and_jester_2.jpg -> variante item_21995_v.jpg
+c50_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c50
+c50_recluta_carta__sorghaghtani_beki__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c50
+c50_recluta_chibi__sorghaghtani_beki__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c50
+c50_recluta_v1_carta__sorghaghtani_beki__2.jpg -> alternativa non usata, archiviata in art-raw/c50
+c50_recluta_v1_chibi__sorghaghtani_beki__2.jpg -> alternativa non usata, archiviata in art-raw/c50
+item_21996__a_single_communes_and_jester_1.jpg -> item_21996.jpg
+item_21997__a_single_communes_and_jester_1.jpg -> item_21997.jpg
+item_22000__a_single_mongol_empire_warri_1.jpg -> item_22000.jpg
+item_22001__a_single_mongol_empire_warri_1.jpg -> item_22001.jpg
+item_22002__a_single_mongol_empire_warri_1.jpg -> item_22002.jpg
+item_22003__a_single_mongol_empire_warri_1.jpg -> item_22003.jpg
+item_22004__a_single_mongol_empire_warri_1.jpg -> item_22004.jpg
+item_22005__a_single_mongol_empire_warri_1.jpg -> item_22005.jpg
+item_22006__a_single_mongol_empire_warri_1.jpg -> item_22006.jpg
+item_22007__a_single_mongol_empire_warri_1.jpg -> item_22007.jpg
+item_22010__a_single_mongol_empire_mage__1.jpg -> item_22010.jpg
+item_22011__a_single_mongol_empire_mage__1.jpg -> item_22011.jpg
+item_22012__a_single_mongol_empire_mage__1.jpg -> item_22012.jpg
+item_22013__a_single_mongol_empire_mage__1.jpg -> item_22013.jpg
+item_22014__a_single_mongol_empire_mage__1.jpg -> item_22014.jpg
+item_22015__a_single_mongol_empire_mage__1.jpg -> item_22015.jpg
+item_22016__a_single_mongol_empire_mage__1.jpg -> item_22016.jpg
+item_22017__a_single_mongol_empire_mage__1.jpg -> item_22017.jpg
+item_22020__a_single_mongol_empire_arche_1.jpg -> item_22020.jpg
+item_22021__a_single_mongol_empire_arche_1.jpg -> item_22021.jpg
+item_22022__a_single_mongol_empire_arche_1.jpg -> item_22022.jpg
+item_22023__a_single_mongol_empire_arche_1.jpg -> item_22023.jpg
+item_22024__a_single_mongol_empire_arche_1.jpg -> item_22024.jpg
+item_22025__a_single_mongol_empire_arche_1.jpg -> item_22025.jpg
+item_22026__a_single_mongol_empire_arche_1.jpg -> item_22026.jpg
+item_22027__a_single_mongol_empire_arche_1.jpg -> item_22027.jpg
+item_22030__a_single_mongol_empire_rogue_1.jpg -> item_22030.jpg
+item_22031__a_single_mongol_empire_rogue_1.jpg -> item_22031.jpg
+item_22032__a_single_mongol_empire_rogue_1.jpg -> item_22032.jpg
+item_22033__a_single_mongol_empire_rogue_1.jpg -> item_22033.jpg
+item_22034__a_single_mongol_empire_rogue_1.jpg -> item_22034.jpg
+item_22035__a_single_mongol_empire_rogue_1.jpg -> item_22035.jpg
+item_22036__a_single_mongol_empire_rogue_1.jpg -> item_22036.jpg
+c50_bg__mongol_empire__steppes__yurts__h_1.jpg -> capitolo 50 (bg)
+c50_boss_carta__gengis_khan__villain_of__1.jpg -> capitolo 50 (boss_carta)
+c50_boss_sprite__gengis_khan__boss__adul_1.jpg -> capitolo 50 (boss_sprite)
+c50_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 50 (map)
+c50_mob0__mongol_horse_archer__super_def_1.jpg -> capitolo 50 (mob0)
+c50_mob0_carta__mongol_horse_archer__fan_1.jpg -> capitolo 50 (mob0_carta)
+c50_mob1__steppe_wolf__super_deformed_ch_1.jpg -> capitolo 50 (mob1)
+c50_mob1_carta__steppe_wolf__fantasy_cre_1.jpg -> capitolo 50 (mob1_carta)
+c50_mob2__golden_eagle__super_deformed_c_1.jpg -> capitolo 50 (mob2)
+c50_mob2_carta__golden_eagle__fantasy_cr_1.jpg -> capitolo 50 (mob2_carta)
+c50_mob3__steppe_wrestler__super_deforme_1.jpg -> capitolo 50 (mob3)
+c50_mob3_carta__steppe_wrestler__fantasy_1.jpg -> capitolo 50 (mob3_carta)
+c50_recluta_carta__sorghaghtani_beki__ar_1.jpg -> capitolo 50 (recluta_carta)
+c50_recluta_chibi__sorghaghtani_beki__ar_1.jpg -> capitolo 50 (recluta_chibi)
+c50_recluta_suprema__sorghaghtani_beki___1.jpg -> capitolo 50 (recluta_suprema)
+c50_recluta_v1_carta__sorghaghtani_beki__1.jpg -> capitolo 50 (recluta_v1_carta)
+c50_recluta_v1_chibi__sorghaghtani_beki__1.jpg -> capitolo 50 (recluta_v1_chibi)
+c50_bg__mongol_empire__steppes__yurts__h_2.jpg -> variante bg_c50_v.jpg
+c50_boss_carta__gengis_khan__villain_of__2.jpg -> variante ill_c50_b_v.jpg
+c50_boss_sprite__gengis_khan__boss__adul_2.jpg -> variante spr_c50_b_v.webp
+c50_mob0__mongol_horse_archer__super_def_2.jpg -> variante spr_c50_0_v.webp
+c50_mob0_carta__mongol_horse_archer__fan_2.jpg -> variante ill_c50_0_v.jpg
+c50_mob1__steppe_wolf__super_deformed_ch_2.jpg -> variante spr_c50_1_v.webp
+c50_mob1_carta__steppe_wolf__fantasy_cre_2.jpg -> variante ill_c50_1_v.jpg
+c50_mob2__golden_eagle__super_deformed_c_2.jpg -> variante spr_c50_2_v.webp
+c50_mob2_carta__golden_eagle__fantasy_cr_2.jpg -> variante ill_c50_2_v.jpg
+c50_mob3__steppe_wrestler__super_deforme_2.jpg -> variante spr_c50_3_v.webp
+c50_mob3_carta__steppe_wrestler__fantasy_2.jpg -> variante ill_c50_3_v.jpg
+c50_recluta_suprema__sorghaghtani_beki___2.jpg -> variante sup_sorghaghtani_v.jpg
+item_21996__a_single_communes_and_jester_2.jpg -> variante item_21996_v.jpg
+item_21997__a_single_communes_and_jester_2.jpg -> variante item_21997_v.jpg
+item_22000__a_single_mongol_empire_warri_2.jpg -> variante item_22000_v.jpg
+item_22001__a_single_mongol_empire_warri_2.jpg -> variante item_22001_v.jpg
+item_22002__a_single_mongol_empire_warri_2.jpg -> variante item_22002_v.jpg
+item_22003__a_single_mongol_empire_warri_2.jpg -> variante item_22003_v.jpg
+item_22004__a_single_mongol_empire_warri_2.jpg -> variante item_22004_v.jpg
+item_22005__a_single_mongol_empire_warri_2.jpg -> variante item_22005_v.jpg
+item_22006__a_single_mongol_empire_warri_2.jpg -> variante item_22006_v.jpg
+item_22007__a_single_mongol_empire_warri_2.jpg -> variante item_22007_v.jpg
+item_22010__a_single_mongol_empire_mage__2.jpg -> variante item_22010_v.jpg
+item_22011__a_single_mongol_empire_mage__2.jpg -> variante item_22011_v.jpg
+item_22012__a_single_mongol_empire_mage__2.jpg -> variante item_22012_v.jpg
+item_22013__a_single_mongol_empire_mage__2.jpg -> variante item_22013_v.jpg
+item_22014__a_single_mongol_empire_mage__2.jpg -> variante item_22014_v.jpg
+item_22015__a_single_mongol_empire_mage__2.jpg -> variante item_22015_v.jpg
+item_22016__a_single_mongol_empire_mage__2.jpg -> variante item_22016_v.jpg
+item_22017__a_single_mongol_empire_mage__2.jpg -> variante item_22017_v.jpg
+item_22020__a_single_mongol_empire_arche_2.jpg -> variante item_22020_v.jpg
+item_22021__a_single_mongol_empire_arche_2.jpg -> variante item_22021_v.jpg
+item_22022__a_single_mongol_empire_arche_2.jpg -> variante item_22022_v.jpg
+item_22023__a_single_mongol_empire_arche_2.jpg -> variante item_22023_v.jpg
+item_22024__a_single_mongol_empire_arche_2.jpg -> variante item_22024_v.jpg
+item_22025__a_single_mongol_empire_arche_2.jpg -> variante item_22025_v.jpg
+item_22026__a_single_mongol_empire_arche_2.jpg -> variante item_22026_v.jpg
+item_22027__a_single_mongol_empire_arche_2.jpg -> variante item_22027_v.jpg
+item_22030__a_single_mongol_empire_rogue_2.jpg -> variante item_22030_v.jpg
+item_22031__a_single_mongol_empire_rogue_2.jpg -> variante item_22031_v.jpg
+item_22032__a_single_mongol_empire_rogue_2.jpg -> variante item_22032_v.jpg
+item_22033__a_single_mongol_empire_rogue_2.jpg -> variante item_22033_v.jpg
+item_22034__a_single_mongol_empire_rogue_2.jpg -> variante item_22034_v.jpg
+item_22035__a_single_mongol_empire_rogue_2.jpg -> variante item_22035_v.jpg
+item_22036__a_single_mongol_empire_rogue_2.jpg -> variante item_22036_v.jpg
