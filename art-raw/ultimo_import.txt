@@ -1,6 +1,5 @@
 Ultimo import automatico
 
-item_90100.png -> item_90100.jpg
-nt_rubina_carta.png -> Non t'arrabbiare (rubina_carta)
-nt_rubina_chibi.png -> Non t'arrabbiare (rubina_chibi)
-nt_tabellone.png -> Non t'arrabbiare (tabellone)
+nt_rubina_alt_carta.jpg -> Non t'arrabbiare (rubina_alt_carta)
+nt_rubina_alt_chibi.jpg -> Non t'arrabbiare (rubina_alt_chibi)
+nt_rubina_suprema.jpg -> Non t'arrabbiare (rubina_suprema)
