@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c47_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c47
-c47_recluta_carta__rashid_il_silenzioso__2.jpg -> alternativa non usata, archiviata in art-raw/c47
-c47_recluta_chibi__rashid_il_silenzioso__2.jpg -> alternativa non usata, archiviata in art-raw/c47
-c47_recluta_v1_carta__rashid_il_silenzio_2.jpg -> alternativa non usata, archiviata in art-raw/c47
-c47_recluta_v1_chibi__rashid_il_silenzio_2.jpg -> alternativa non usata, archiviata in art-raw/c47
-item_21873__a_single_the_crusades_rogue__1.jpg -> item_21873.jpg
-item_21874__a_single_the_crusades_rogue__1.jpg -> item_21874.jpg
-item_21875__a_single_the_crusades_rogue__1.jpg -> item_21875.jpg
-item_21876__a_single_the_crusades_rogue__1.jpg -> item_21876.jpg
-item_21877__a_single_the_crusades_rogue__1.jpg -> item_21877.jpg
-item_21880__a_single_templars_and_secret_1.jpg -> item_21880.jpg
-item_21881__a_single_templars_and_secret_1.jpg -> item_21881.jpg
-item_21882__a_single_templars_and_secret_1.jpg -> item_21882.jpg
-item_21883__a_single_templars_and_secret_1.jpg -> item_21883.jpg
-item_21884__a_single_templars_and_secret_1.jpg -> item_21884.jpg
-item_21885__a_single_templars_and_secret_1.jpg -> item_21885.jpg
-item_21886__a_single_templars_and_secret_1.jpg -> item_21886.jpg
-item_21887__a_single_templars_and_secret_1.jpg -> item_21887.jpg
-item_21890__a_single_templars_and_secret_1.jpg -> item_21890.jpg
-item_21891__a_single_templars_and_secret_1.jpg -> item_21891.jpg
-item_21892__a_single_templars_and_secret_1.jpg -> item_21892.jpg
-item_21893__a_single_templars_and_secret_1.jpg -> item_21893.jpg
-item_21894__a_single_templars_and_secret_1.jpg -> item_21894.jpg
-item_21895__a_single_templars_and_secret_1.jpg -> item_21895.jpg
-item_21896__a_single_templars_and_secret_1.jpg -> item_21896.jpg
-item_21897__a_single_templars_and_secret_1.jpg -> item_21897.jpg
-item_21900__a_single_templars_and_secret_1.jpg -> item_21900.jpg
-item_21901__a_single_templars_and_secret_1.jpg -> item_21901.jpg
-item_21902__a_single_templars_and_secret_1.jpg -> item_21902.jpg
-item_21903__a_single_templars_and_secret_1.jpg -> item_21903.jpg
-item_21904__a_single_templars_and_secret_1.jpg -> item_21904.jpg
-item_21905__a_single_templars_and_secret_1.jpg -> item_21905.jpg
-item_21906__a_single_templars_and_secret_1.jpg -> item_21906.jpg
-item_21907__a_single_templars_and_secret_1.jpg -> item_21907.jpg
-item_21910__a_single_templars_and_secret_1.jpg -> item_21910.jpg
-item_21911__a_single_templars_and_secret_1.jpg -> item_21911.jpg
-item_21912__a_single_templars_and_secret_1.jpg -> item_21912.jpg
-item_21913__a_single_templars_and_secret_1.jpg -> item_21913.jpg
-c47_bg__templars_and_secret_sect__alamut_1.jpg -> capitolo 47 (bg)
-c47_boss_carta__sibilla_di_gerusalemme___1.jpg -> capitolo 47 (boss_carta)
-c47_boss_sprite__sibilla_di_gerusalemme__1.jpg -> capitolo 47 (boss_sprite)
-c47_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 47 (map)
-c47_mob0__hidden_blade_fedayin__super_de_1.jpg -> capitolo 47 (mob0)
-c47_mob0_carta__hidden_blade_fedayin__fa_1.jpg -> capitolo 47 (mob0_carta)
-c47_mob1__templar_guardian__super_deform_1.jpg -> capitolo 47 (mob1)
-c47_mob1_carta__templar_guardian__fantas_1.jpg -> capitolo 47 (mob1_carta)
-c47_mob2__alamut_sentinel__super_deforme_1.jpg -> capitolo 47 (mob2)
-c47_mob2_carta__alamut_sentinel__fantasy_1.jpg -> capitolo 47 (mob2_carta)
-c47_mob3__grail_shadow_wraith__super_def_1.jpg -> capitolo 47 (mob3)
-c47_mob3_carta__grail_shadow_wraith__fan_1.jpg -> capitolo 47 (mob3_carta)
-c47_recluta_carta__rashid_il_silenzioso__1.jpg -> capitolo 47 (recluta_carta)
-c47_recluta_chibi__rashid_il_silenzioso__1.jpg -> capitolo 47 (recluta_chibi)
-c47_recluta_suprema__rashid_il_silenzios_1.jpg -> capitolo 47 (recluta_suprema)
-c47_recluta_v1_carta__rashid_il_silenzio_1.jpg -> capitolo 47 (recluta_v1_carta)
-c47_recluta_v1_chibi__rashid_il_silenzio_1.jpg -> capitolo 47 (recluta_v1_chibi)
-c47_bg__templars_and_secret_sect__alamut_2.jpg -> variante bg_c47_v.jpg
-c47_boss_carta__sibilla_di_gerusalemme___2.jpg -> variante ill_c47_b_v.jpg
-c47_boss_sprite__sibilla_di_gerusalemme__2.jpg -> variante spr_c47_b_v.webp
-c47_mob0__hidden_blade_fedayin__super_de_2.jpg -> variante spr_c47_0_v.webp
-c47_mob0_carta__hidden_blade_fedayin__fa_2.jpg -> variante ill_c47_0_v.jpg
-c47_mob1__templar_guardian__super_deform_2.jpg -> variante spr_c47_1_v.webp
-c47_mob1_carta__templar_guardian__fantas_2.jpg -> variante ill_c47_1_v.jpg
-c47_mob2__alamut_sentinel__super_deforme_2.jpg -> variante spr_c47_2_v.webp
-c47_mob2_carta__alamut_sentinel__fantasy_2.jpg -> variante ill_c47_2_v.jpg
-c47_mob3__grail_shadow_wraith__super_def_2.jpg -> variante spr_c47_3_v.webp
-c47_mob3_carta__grail_shadow_wraith__fan_2.jpg -> variante ill_c47_3_v.jpg
-c47_recluta_suprema__rashid_il_silenzios_2.jpg -> variante sup_rashid_v.jpg
-item_21873__a_single_the_crusades_rogue__2.jpg -> variante item_21873_v.jpg
-item_21874__a_single_the_crusades_rogue__2.jpg -> variante item_21874_v.jpg
-item_21875__a_single_the_crusades_rogue__2.jpg -> variante item_21875_v.jpg
-item_21876__a_single_the_crusades_rogue__2.jpg -> variante item_21876_v.jpg
-item_21877__a_single_the_crusades_rogue__2.jpg -> variante item_21877_v.jpg
-item_21880__a_single_templars_and_secret_2.jpg -> variante item_21880_v.jpg
-item_21881__a_single_templars_and_secret_2.jpg -> variante item_21881_v.jpg
-item_21882__a_single_templars_and_secret_2.jpg -> variante item_21882_v.jpg
-item_21883__a_single_templars_and_secret_2.jpg -> variante item_21883_v.jpg
-item_21884__a_single_templars_and_secret_2.jpg -> variante item_21884_v.jpg
-item_21885__a_single_templars_and_secret_2.jpg -> variante item_21885_v.jpg
-item_21886__a_single_templars_and_secret_2.jpg -> variante item_21886_v.jpg
-item_21887__a_single_templars_and_secret_2.jpg -> variante item_21887_v.jpg
-item_21890__a_single_templars_and_secret_2.jpg -> variante item_21890_v.jpg
-item_21891__a_single_templars_and_secret_2.jpg -> variante item_21891_v.jpg
-item_21892__a_single_templars_and_secret_2.jpg -> variante item_21892_v.jpg
-item_21893__a_single_templars_and_secret_2.jpg -> variante item_21893_v.jpg
-item_21894__a_single_templars_and_secret_2.jpg -> variante item_21894_v.jpg
-item_21895__a_single_templars_and_secret_2.jpg -> variante item_21895_v.jpg
-item_21896__a_single_templars_and_secret_2.jpg -> variante item_21896_v.jpg
-item_21897__a_single_templars_and_secret_2.jpg -> variante item_21897_v.jpg
-item_21900__a_single_templars_and_secret_2.jpg -> variante item_21900_v.jpg
-item_21901__a_single_templars_and_secret_2.jpg -> variante item_21901_v.jpg
-item_21902__a_single_templars_and_secret_2.jpg -> variante item_21902_v.jpg
-item_21903__a_single_templars_and_secret_2.jpg -> variante item_21903_v.jpg
-item_21904__a_single_templars_and_secret_2.jpg -> variante item_21904_v.jpg
-item_21905__a_single_templars_and_secret_2.jpg -> variante item_21905_v.jpg
-item_21906__a_single_templars_and_secret_2.jpg -> variante item_21906_v.jpg
-item_21907__a_single_templars_and_secret_2.jpg -> variante item_21907_v.jpg
-item_21910__a_single_templars_and_secret_2.jpg -> variante item_21910_v.jpg
-item_21911__a_single_templars_and_secret_2.jpg -> variante item_21911_v.jpg
-item_21912__a_single_templars_and_secret_2.jpg -> variante item_21912_v.jpg
-item_21913__a_single_templars_and_secret_2.jpg -> variante item_21913_v.jpg
+c48_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c48
+c48_recluta_carta__matilde_di_canossa__w_2.jpg -> alternativa non usata, archiviata in art-raw/c48
+c48_recluta_chibi__matilde_di_canossa__w_2.jpg -> alternativa non usata, archiviata in art-raw/c48
+c48_recluta_v1_carta__matilde_di_canossa_2.jpg -> alternativa non usata, archiviata in art-raw/c48
+c48_recluta_v1_chibi__matilde_di_canossa_2.jpg -> alternativa non usata, archiviata in art-raw/c48
+item_21914__a_single_templars_and_secret_1.jpg -> item_21914.jpg
+item_21915__a_single_templars_and_secret_1.jpg -> item_21915.jpg
+item_21916__a_single_templars_and_secret_1.jpg -> item_21916.jpg
+item_21917__a_single_templars_and_secret_1.jpg -> item_21917.jpg
+item_21920__a_single_italian_communes_an_1.jpg -> item_21920.jpg
+item_21921__a_single_italian_communes_an_1.jpg -> item_21921.jpg
+item_21922__a_single_italian_communes_an_1.jpg -> item_21922.jpg
+item_21923__a_single_italian_communes_an_1.jpg -> item_21923.jpg
+item_21924__a_single_italian_communes_an_1.jpg -> item_21924.jpg
+item_21925__a_single_italian_communes_an_1.jpg -> item_21925.jpg
+item_21926__a_single_italian_communes_an_1.jpg -> item_21926.jpg
+item_21927__a_single_italian_communes_an_1.jpg -> item_21927.jpg
+item_21930__a_single_italian_communes_an_1.jpg -> item_21930.jpg
+item_21931__a_single_italian_communes_an_1.jpg -> item_21931.jpg
+item_21932__a_single_italian_communes_an_1.jpg -> item_21932.jpg
+item_21933__a_single_italian_communes_an_1.jpg -> item_21933.jpg
+item_21934__a_single_italian_communes_an_1.jpg -> item_21934.jpg
+item_21935__a_single_italian_communes_an_1.jpg -> item_21935.jpg
+item_21936__a_single_italian_communes_an_1.jpg -> item_21936.jpg
+item_21937__a_single_italian_communes_an_1.jpg -> item_21937.jpg
+item_21940__a_single_italian_communes_an_1.jpg -> item_21940.jpg
+item_21941__a_single_italian_communes_an_1.jpg -> item_21941.jpg
+item_21942__a_single_italian_communes_an_1.jpg -> item_21942.jpg
+item_21943__a_single_italian_communes_an_1.jpg -> item_21943.jpg
+item_21944__a_single_italian_communes_an_1.jpg -> item_21944.jpg
+item_21945__a_single_italian_communes_an_1.jpg -> item_21945.jpg
+item_21946__a_single_italian_communes_an_1.jpg -> item_21946.jpg
+item_21947__a_single_italian_communes_an_1.jpg -> item_21947.jpg
+item_21950__a_single_italian_communes_an_1.jpg -> item_21950.jpg
+item_21951__a_single_italian_communes_an_1.jpg -> item_21951.jpg
+item_21952__a_single_italian_communes_an_1.jpg -> item_21952.jpg
+item_21953__a_single_italian_communes_an_1.jpg -> item_21953.jpg
+item_21954__a_single_italian_communes_an_1.jpg -> item_21954.jpg
+c48_bg__italian_communes_and_maritime_re_1.jpg -> capitolo 48 (bg)
+c48_boss_carta__federico_barbarossa__vil_1.jpg -> capitolo 48 (boss_carta)
+c48_boss_sprite__federico_barbarossa__bo_1.jpg -> capitolo 48 (boss_sprite)
+c48_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 48 (map)
+c48_mob0__genoese_crossbowman__super_def_1.jpg -> capitolo 48 (mob0)
+c48_mob0_carta__genoese_crossbowman__fan_1.jpg -> capitolo 48 (mob0_carta)
+c48_mob1__imperial_german_knight__super__1.jpg -> capitolo 48 (mob1)
+c48_mob1_carta__imperial_german_knight___1.jpg -> capitolo 48 (mob1_carta)
+c48_mob2__venetian_sailor__super_deforme_1.jpg -> capitolo 48 (mob2)
+c48_mob2_carta__venetian_sailor__fantasy_1.jpg -> capitolo 48 (mob2_carta)
+c48_mob3__communal_militia__super_deform_1.jpg -> capitolo 48 (mob3)
+c48_mob3_carta__communal_militia__fantas_1.jpg -> capitolo 48 (mob3_carta)
+c48_recluta_carta__matilde_di_canossa__w_1.jpg -> capitolo 48 (recluta_carta)
+c48_recluta_chibi__matilde_di_canossa__w_1.jpg -> capitolo 48 (recluta_chibi)
+c48_recluta_suprema__matilde_di_canossa__1.jpg -> capitolo 48 (recluta_suprema)
+c48_recluta_v1_carta__matilde_di_canossa_1.jpg -> capitolo 48 (recluta_v1_carta)
+c48_recluta_v1_chibi__matilde_di_canossa_1.jpg -> capitolo 48 (recluta_v1_chibi)
+c48_bg__italian_communes_and_maritime_re_2.jpg -> variante bg_c48_v.jpg
+c48_boss_carta__federico_barbarossa__vil_2.jpg -> variante ill_c48_b_v.jpg
+c48_boss_sprite__federico_barbarossa__bo_2.jpg -> variante spr_c48_b_v.webp
+c48_mob0__genoese_crossbowman__super_def_2.jpg -> variante spr_c48_0_v.webp
+c48_mob0_carta__genoese_crossbowman__fan_2.jpg -> variante ill_c48_0_v.jpg
+c48_mob1__imperial_german_knight__super__2.jpg -> variante spr_c48_1_v.webp
+c48_mob1_carta__imperial_german_knight___2.jpg -> variante ill_c48_1_v.jpg
+c48_mob2__venetian_sailor__super_deforme_2.jpg -> variante spr_c48_2_v.webp
+c48_mob2_carta__venetian_sailor__fantasy_2.jpg -> variante ill_c48_2_v.jpg
+c48_mob3__communal_militia__super_deform_2.jpg -> variante spr_c48_3_v.webp
+c48_mob3_carta__communal_militia__fantas_2.jpg -> variante ill_c48_3_v.jpg
+c48_recluta_suprema__matilde_di_canossa__2.jpg -> variante sup_matilde_v.jpg
+item_21914__a_single_templars_and_secret_2.jpg -> variante item_21914_v.jpg
+item_21915__a_single_templars_and_secret_2.jpg -> variante item_21915_v.jpg
+item_21916__a_single_templars_and_secret_2.jpg -> variante item_21916_v.jpg
+item_21917__a_single_templars_and_secret_2.jpg -> variante item_21917_v.jpg
+item_21920__a_single_italian_communes_an_2.jpg -> variante item_21920_v.jpg
+item_21921__a_single_italian_communes_an_2.jpg -> variante item_21921_v.jpg
+item_21922__a_single_italian_communes_an_2.jpg -> variante item_21922_v.jpg
+item_21923__a_single_italian_communes_an_2.jpg -> variante item_21923_v.jpg
+item_21924__a_single_italian_communes_an_2.jpg -> variante item_21924_v.jpg
+item_21925__a_single_italian_communes_an_2.jpg -> variante item_21925_v.jpg
+item_21926__a_single_italian_communes_an_2.jpg -> variante item_21926_v.jpg
+item_21927__a_single_italian_communes_an_2.jpg -> variante item_21927_v.jpg
+item_21930__a_single_italian_communes_an_2.jpg -> variante item_21930_v.jpg
+item_21931__a_single_italian_communes_an_2.jpg -> variante item_21931_v.jpg
+item_21932__a_single_italian_communes_an_2.jpg -> variante item_21932_v.jpg
+item_21933__a_single_italian_communes_an_2.jpg -> variante item_21933_v.jpg
+item_21934__a_single_italian_communes_an_2.jpg -> variante item_21934_v.jpg
+item_21935__a_single_italian_communes_an_2.jpg -> variante item_21935_v.jpg
+item_21936__a_single_italian_communes_an_2.jpg -> variante item_21936_v.jpg
+item_21937__a_single_italian_communes_an_2.jpg -> variante item_21937_v.jpg
+item_21940__a_single_italian_communes_an_2.jpg -> variante item_21940_v.jpg
+item_21941__a_single_italian_communes_an_2.jpg -> variante item_21941_v.jpg
+item_21942__a_single_italian_communes_an_2.jpg -> variante item_21942_v.jpg
+item_21943__a_single_italian_communes_an_2.jpg -> variante item_21943_v.jpg
+item_21944__a_single_italian_communes_an_2.jpg -> variante item_21944_v.jpg
+item_21945__a_single_italian_communes_an_2.jpg -> variante item_21945_v.jpg
+item_21946__a_single_italian_communes_an_2.jpg -> variante item_21946_v.jpg
+item_21947__a_single_italian_communes_an_2.jpg -> variante item_21947_v.jpg
+item_21950__a_single_italian_communes_an_2.jpg -> variante item_21950_v.jpg
+item_21951__a_single_italian_communes_an_2.jpg -> variante item_21951_v.jpg
+item_21952__a_single_italian_communes_an_2.jpg -> variante item_21952_v.jpg
+item_21953__a_single_italian_communes_an_2.jpg -> variante item_21953_v.jpg
+item_21954__a_single_italian_communes_an_2.jpg -> variante item_21954_v.jpg
