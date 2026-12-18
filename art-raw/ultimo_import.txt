@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c21_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c21
-c21_recluta_carta__sofonisba__rogue_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c21
-c21_recluta_chibi__sofonisba__rogue_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c21
-c21_recluta_v1_carta__sofonisba__rogue_h_2.jpg -> alternativa non usata, archiviata in art-raw/c21
-c21_recluta_v1_chibi__sofonisba__rogue_h_2.jpg -> alternativa non usata, archiviata in art-raw/c21
-item_20801__a_single_roman_republic_warr_1.jpg -> item_20801.jpg
-item_20802__a_single_roman_republic_warr_1.jpg -> item_20802.jpg
-item_20803__a_single_roman_republic_warr_1.jpg -> item_20803.jpg
-item_20804__a_single_roman_republic_warr_1.jpg -> item_20804.jpg
-item_20805__a_single_roman_republic_warr_1.jpg -> item_20805.jpg
-item_20806__a_single_roman_republic_warr_1.jpg -> item_20806.jpg
-item_20807__a_single_roman_republic_warr_1.jpg -> item_20807.jpg
-item_20810__a_single_roman_republic_mage_1.jpg -> item_20810.jpg
-item_20811__a_single_roman_republic_mage_1.jpg -> item_20811.jpg
-item_20812__a_single_roman_republic_mage_1.jpg -> item_20812.jpg
-item_20813__a_single_roman_republic_mage_1.jpg -> item_20813.jpg
-item_20814__a_single_roman_republic_mage_1.jpg -> item_20814.jpg
-item_20815__a_single_roman_republic_mage_1.jpg -> item_20815.jpg
-item_20816__a_single_roman_republic_mage_1.jpg -> item_20816.jpg
-item_20817__a_single_roman_republic_mage_1.jpg -> item_20817.jpg
-item_20820__a_single_roman_republic_arch_1.jpg -> item_20820.jpg
-item_20821__a_single_roman_republic_arch_1.jpg -> item_20821.jpg
-item_20822__a_single_roman_republic_arch_1.jpg -> item_20822.jpg
-item_20823__a_single_roman_republic_arch_1.jpg -> item_20823.jpg
-item_20824__a_single_roman_republic_arch_1.jpg -> item_20824.jpg
-item_20825__a_single_roman_republic_arch_1.jpg -> item_20825.jpg
-item_20826__a_single_roman_republic_arch_1.jpg -> item_20826.jpg
-item_20827__a_single_roman_republic_arch_1.jpg -> item_20827.jpg
-item_20830__a_single_roman_republic_rogu_1.jpg -> item_20830.jpg
-item_20831__a_single_roman_republic_rogu_1.jpg -> item_20831.jpg
-item_20832__a_single_roman_republic_rogu_1.jpg -> item_20832.jpg
-item_20833__a_single_roman_republic_rogu_1.jpg -> item_20833.jpg
-item_20834__a_single_roman_republic_rogu_1.jpg -> item_20834.jpg
-item_20835__a_single_roman_republic_rogu_1.jpg -> item_20835.jpg
-item_20836__a_single_roman_republic_rogu_1.jpg -> item_20836.jpg
-item_20837__a_single_roman_republic_rogu_1.jpg -> item_20837.jpg
-item_20840__a_single_sword_and_sandal_re_1.jpg -> item_20840.jpg
-item_20841__a_single_sword_and_sandal_re_1.jpg -> item_20841.jpg
-c21_bg__sword_and_sandal_republic__carth_1.jpg -> capitolo 21 (bg)
-c21_boss_carta__duro_di_gergovia__villai_1.jpg -> capitolo 21 (boss_carta)
-c21_boss_sprite__duro_di_gergovia__boss__1.jpg -> capitolo 21 (boss_sprite)
-c21_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 21 (map)
-c21_mob0__carthaginian_war_elephant__sup_1.jpg -> capitolo 21 (mob0)
-c21_mob0_carta__carthaginian_war_elephan_1.jpg -> capitolo 21 (mob0_carta)
-c21_mob1__numidian_horseman__super_defor_1.jpg -> capitolo 21 (mob1)
-c21_mob1_carta__numidian_horseman__fanta_1.jpg -> capitolo 21 (mob1_carta)
-c21_mob2__gallic_champion__super_deforme_1.jpg -> capitolo 21 (mob2)
-c21_mob2_carta__gallic_champion__fantasy_1.jpg -> capitolo 21 (mob2_carta)
-c21_mob3__balearic_slinger__super_deform_1.jpg -> capitolo 21 (mob3)
-c21_mob3_carta__balearic_slinger__fantas_1.jpg -> capitolo 21 (mob3_carta)
-c21_recluta_carta__sofonisba__rogue_hero_1.jpg -> capitolo 21 (recluta_carta)
-c21_recluta_chibi__sofonisba__rogue_hero_1.jpg -> capitolo 21 (recluta_chibi)
-c21_recluta_suprema__sofonisba__rogue_he_1.jpg -> capitolo 21 (recluta_suprema)
-c21_recluta_v1_carta__sofonisba__rogue_h_1.jpg -> capitolo 21 (recluta_v1_carta)
-c21_recluta_v1_chibi__sofonisba__rogue_h_1.jpg -> capitolo 21 (recluta_v1_chibi)
-c21_bg__sword_and_sandal_republic__carth_2.jpg -> variante bg_c21_v.jpg
-c21_boss_carta__duro_di_gergovia__villai_2.jpg -> variante ill_c21_b_v.jpg
-c21_boss_sprite__duro_di_gergovia__boss__2.jpg -> variante spr_c21_b_v.webp
-c21_mob0__carthaginian_war_elephant__sup_2.jpg -> variante spr_c21_0_v.webp
-c21_mob0_carta__carthaginian_war_elephan_2.jpg -> variante ill_c21_0_v.jpg
-c21_mob1__numidian_horseman__super_defor_2.jpg -> variante spr_c21_1_v.webp
-c21_mob1_carta__numidian_horseman__fanta_2.jpg -> variante ill_c21_1_v.jpg
-c21_mob2__gallic_champion__super_deforme_2.jpg -> variante spr_c21_2_v.webp
-c21_mob2_carta__gallic_champion__fantasy_2.jpg -> variante ill_c21_2_v.jpg
-c21_mob3__balearic_slinger__super_deform_2.jpg -> variante spr_c21_3_v.webp
-c21_mob3_carta__balearic_slinger__fantas_2.jpg -> variante ill_c21_3_v.jpg
-c21_recluta_suprema__sofonisba__rogue_he_2.jpg -> variante sup_sofonisba_v.jpg
-item_20801__a_single_roman_republic_warr_2.jpg -> variante item_20801_v.jpg
-item_20802__a_single_roman_republic_warr_2.jpg -> variante item_20802_v.jpg
-item_20803__a_single_roman_republic_warr_2.jpg -> variante item_20803_v.jpg
-item_20804__a_single_roman_republic_warr_2.jpg -> variante item_20804_v.jpg
-item_20805__a_single_roman_republic_warr_2.jpg -> variante item_20805_v.jpg
-item_20806__a_single_roman_republic_warr_2.jpg -> variante item_20806_v.jpg
-item_20807__a_single_roman_republic_warr_2.jpg -> variante item_20807_v.jpg
-item_20810__a_single_roman_republic_mage_2.jpg -> variante item_20810_v.jpg
-item_20811__a_single_roman_republic_mage_2.jpg -> variante item_20811_v.jpg
-item_20812__a_single_roman_republic_mage_2.jpg -> variante item_20812_v.jpg
-item_20813__a_single_roman_republic_mage_2.jpg -> variante item_20813_v.jpg
-item_20814__a_single_roman_republic_mage_2.jpg -> variante item_20814_v.jpg
-item_20815__a_single_roman_republic_mage_2.jpg -> variante item_20815_v.jpg
-item_20816__a_single_roman_republic_mage_2.jpg -> variante item_20816_v.jpg
-item_20817__a_single_roman_republic_mage_2.jpg -> variante item_20817_v.jpg
-item_20820__a_single_roman_republic_arch_2.jpg -> variante item_20820_v.jpg
-item_20821__a_single_roman_republic_arch_2.jpg -> variante item_20821_v.jpg
-item_20822__a_single_roman_republic_arch_2.jpg -> variante item_20822_v.jpg
-item_20823__a_single_roman_republic_arch_2.jpg -> variante item_20823_v.jpg
-item_20824__a_single_roman_republic_arch_2.jpg -> variante item_20824_v.jpg
-item_20825__a_single_roman_republic_arch_2.jpg -> variante item_20825_v.jpg
-item_20826__a_single_roman_republic_arch_2.jpg -> variante item_20826_v.jpg
-item_20827__a_single_roman_republic_arch_2.jpg -> variante item_20827_v.jpg
-item_20830__a_single_roman_republic_rogu_2.jpg -> variante item_20830_v.jpg
-item_20831__a_single_roman_republic_rogu_2.jpg -> variante item_20831_v.jpg
-item_20832__a_single_roman_republic_rogu_2.jpg -> variante item_20832_v.jpg
-item_20833__a_single_roman_republic_rogu_2.jpg -> variante item_20833_v.jpg
-item_20834__a_single_roman_republic_rogu_2.jpg -> variante item_20834_v.jpg
-item_20835__a_single_roman_republic_rogu_2.jpg -> variante item_20835_v.jpg
-item_20836__a_single_roman_republic_rogu_2.jpg -> variante item_20836_v.jpg
-item_20837__a_single_roman_republic_rogu_2.jpg -> variante item_20837_v.jpg
-item_20840__a_single_sword_and_sandal_re_2.jpg -> variante item_20840_v.jpg
-item_20841__a_single_sword_and_sandal_re_2.jpg -> variante item_20841_v.jpg
+c22_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c22
+c22_recluta_carta__vedova_qing__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c22
+c22_recluta_chibi__vedova_qing__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c22
+c22_recluta_v1_carta__vedova_qing__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c22
+c22_recluta_v1_chibi__vedova_qing__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c22
+item_20842__a_single_sword_and_sandal_re_1.jpg -> item_20842.jpg
+item_20843__a_single_sword_and_sandal_re_1.jpg -> item_20843.jpg
+item_20844__a_single_sword_and_sandal_re_1.jpg -> item_20844.jpg
+item_20845__a_single_sword_and_sandal_re_1.jpg -> item_20845.jpg
+item_20846__a_single_sword_and_sandal_re_1.jpg -> item_20846.jpg
+item_20847__a_single_sword_and_sandal_re_1.jpg -> item_20847.jpg
+item_20850__a_single_sword_and_sandal_re_1.jpg -> item_20850.jpg
+item_20851__a_single_sword_and_sandal_re_1.jpg -> item_20851.jpg
+item_20852__a_single_sword_and_sandal_re_1.jpg -> item_20852.jpg
+item_20853__a_single_sword_and_sandal_re_1.jpg -> item_20853.jpg
+item_20854__a_single_sword_and_sandal_re_1.jpg -> item_20854.jpg
+item_20855__a_single_sword_and_sandal_re_1.jpg -> item_20855.jpg
+item_20856__a_single_sword_and_sandal_re_1.jpg -> item_20856.jpg
+item_20857__a_single_sword_and_sandal_re_1.jpg -> item_20857.jpg
+item_20860__a_single_sword_and_sandal_re_1.jpg -> item_20860.jpg
+item_20861__a_single_sword_and_sandal_re_1.jpg -> item_20861.jpg
+item_20862__a_single_sword_and_sandal_re_1.jpg -> item_20862.jpg
+item_20863__a_single_sword_and_sandal_re_1.jpg -> item_20863.jpg
+item_20864__a_single_sword_and_sandal_re_1.jpg -> item_20864.jpg
+item_20865__a_single_sword_and_sandal_re_1.jpg -> item_20865.jpg
+item_20866__a_single_sword_and_sandal_re_1.jpg -> item_20866.jpg
+item_20867__a_single_sword_and_sandal_re_1.jpg -> item_20867.jpg
+item_20870__a_single_sword_and_sandal_re_1.jpg -> item_20870.jpg
+item_20871__a_single_sword_and_sandal_re_1.jpg -> item_20871.jpg
+item_20872__a_single_sword_and_sandal_re_1.jpg -> item_20872.jpg
+item_20873__a_single_sword_and_sandal_re_1.jpg -> item_20873.jpg
+item_20874__a_single_sword_and_sandal_re_1.jpg -> item_20874.jpg
+item_20875__a_single_sword_and_sandal_re_1.jpg -> item_20875.jpg
+item_20876__a_single_sword_and_sandal_re_1.jpg -> item_20876.jpg
+item_20877__a_single_sword_and_sandal_re_1.jpg -> item_20877.jpg
+item_20880__a_single_qin_dynasty_china_w_1.jpg -> item_20880.jpg
+item_20881__a_single_qin_dynasty_china_w_1.jpg -> item_20881.jpg
+item_20882__a_single_qin_dynasty_china_w_1.jpg -> item_20882.jpg
+c22_bg__qin_dynasty_china__terracotta_ar_1.jpg -> capitolo 22 (bg)
+c22_boss_carta__qin_shi_huang__villain_o_1.jpg -> capitolo 22 (boss_carta)
+c22_boss_sprite__qin_shi_huang__boss__ad_1.jpg -> capitolo 22 (boss_sprite)
+c22_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 22 (map)
+c22_mob0__terracotta_warrior_come_alive__1.jpg -> capitolo 22 (mob0)
+c22_mob0_carta__terracotta_warrior_come__1.jpg -> capitolo 22 (mob0_carta)
+c22_mob1__qin_crossbowman__super_deforme_1.jpg -> capitolo 22 (mob1)
+c22_mob1_carta__qin_crossbowman__fantasy_1.jpg -> capitolo 22 (mob1_carta)
+c22_mob2__cinnabar_alchemist__super_defo_1.jpg -> capitolo 22 (mob2)
+c22_mob2_carta__cinnabar_alchemist__fant_1.jpg -> capitolo 22 (mob2_carta)
+c22_mob3__terracotta_horse__super_deform_1.jpg -> capitolo 22 (mob3)
+c22_mob3_carta__terracotta_horse__fantas_1.jpg -> capitolo 22 (mob3_carta)
+c22_recluta_carta__vedova_qing__rogue_he_1.jpg -> capitolo 22 (recluta_carta)
+c22_recluta_chibi__vedova_qing__rogue_he_1.jpg -> capitolo 22 (recluta_chibi)
+c22_recluta_suprema__vedova_qing__rogue__1.jpg -> capitolo 22 (recluta_suprema)
+c22_recluta_v1_carta__vedova_qing__rogue_1.jpg -> capitolo 22 (recluta_v1_carta)
+c22_recluta_v1_chibi__vedova_qing__rogue_1.jpg -> capitolo 22 (recluta_v1_chibi)
+c22_bg__qin_dynasty_china__terracotta_ar_2.jpg -> variante bg_c22_v.jpg
+c22_boss_carta__qin_shi_huang__villain_o_2.jpg -> variante ill_c22_b_v.jpg
+c22_boss_sprite__qin_shi_huang__boss__ad_2.jpg -> variante spr_c22_b_v.webp
+c22_mob0__terracotta_warrior_come_alive__2.jpg -> variante spr_c22_0_v.webp
+c22_mob0_carta__terracotta_warrior_come__2.jpg -> variante ill_c22_0_v.jpg
+c22_mob1__qin_crossbowman__super_deforme_2.jpg -> variante spr_c22_1_v.webp
+c22_mob1_carta__qin_crossbowman__fantasy_2.jpg -> variante ill_c22_1_v.jpg
+c22_mob2__cinnabar_alchemist__super_defo_2.jpg -> variante spr_c22_2_v.webp
+c22_mob2_carta__cinnabar_alchemist__fant_2.jpg -> variante ill_c22_2_v.jpg
+c22_mob3__terracotta_horse__super_deform_2.jpg -> variante spr_c22_3_v.webp
+c22_mob3_carta__terracotta_horse__fantas_2.jpg -> variante ill_c22_3_v.jpg
+c22_recluta_suprema__vedova_qing__rogue__2.jpg -> variante sup_vedovaqing_v.jpg
+item_20842__a_single_sword_and_sandal_re_2.jpg -> variante item_20842_v.jpg
+item_20843__a_single_sword_and_sandal_re_2.jpg -> variante item_20843_v.jpg
+item_20844__a_single_sword_and_sandal_re_2.jpg -> variante item_20844_v.jpg
+item_20845__a_single_sword_and_sandal_re_2.jpg -> variante item_20845_v.jpg
+item_20846__a_single_sword_and_sandal_re_2.jpg -> variante item_20846_v.jpg
+item_20847__a_single_sword_and_sandal_re_2.jpg -> variante item_20847_v.jpg
+item_20850__a_single_sword_and_sandal_re_2.jpg -> variante item_20850_v.jpg
+item_20851__a_single_sword_and_sandal_re_2.jpg -> variante item_20851_v.jpg
+item_20852__a_single_sword_and_sandal_re_2.jpg -> variante item_20852_v.jpg
+item_20853__a_single_sword_and_sandal_re_2.jpg -> variante item_20853_v.jpg
+item_20854__a_single_sword_and_sandal_re_2.jpg -> variante item_20854_v.jpg
+item_20855__a_single_sword_and_sandal_re_2.jpg -> variante item_20855_v.jpg
+item_20856__a_single_sword_and_sandal_re_2.jpg -> variante item_20856_v.jpg
+item_20857__a_single_sword_and_sandal_re_2.jpg -> variante item_20857_v.jpg
+item_20860__a_single_sword_and_sandal_re_2.jpg -> variante item_20860_v.jpg
+item_20861__a_single_sword_and_sandal_re_2.jpg -> variante item_20861_v.jpg
+item_20862__a_single_sword_and_sandal_re_2.jpg -> variante item_20862_v.jpg
+item_20863__a_single_sword_and_sandal_re_2.jpg -> variante item_20863_v.jpg
+item_20864__a_single_sword_and_sandal_re_2.jpg -> variante item_20864_v.jpg
+item_20865__a_single_sword_and_sandal_re_2.jpg -> variante item_20865_v.jpg
+item_20866__a_single_sword_and_sandal_re_2.jpg -> variante item_20866_v.jpg
+item_20867__a_single_sword_and_sandal_re_2.jpg -> variante item_20867_v.jpg
+item_20870__a_single_sword_and_sandal_re_2.jpg -> variante item_20870_v.jpg
+item_20871__a_single_sword_and_sandal_re_2.jpg -> variante item_20871_v.jpg
+item_20872__a_single_sword_and_sandal_re_2.jpg -> variante item_20872_v.jpg
+item_20873__a_single_sword_and_sandal_re_2.jpg -> variante item_20873_v.jpg
+item_20874__a_single_sword_and_sandal_re_2.jpg -> variante item_20874_v.jpg
+item_20875__a_single_sword_and_sandal_re_2.jpg -> variante item_20875_v.jpg
+item_20876__a_single_sword_and_sandal_re_2.jpg -> variante item_20876_v.jpg
+item_20877__a_single_sword_and_sandal_re_2.jpg -> variante item_20877_v.jpg
+item_20880__a_single_qin_dynasty_china_w_2.jpg -> variante item_20880_v.jpg
+item_20881__a_single_qin_dynasty_china_w_2.jpg -> variante item_20881_v.jpg
+item_20882__a_single_qin_dynasty_china_w_2.jpg -> variante item_20882_v.jpg
