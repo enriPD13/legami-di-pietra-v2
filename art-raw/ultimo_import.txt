@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c58_recluta_carta__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
-c58_recluta_chibi__cristoforo_colombo__a_2.jpg -> alternativa non usata, archiviata in art-raw/c58
-c58_recluta_v1_carta__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
-c58_recluta_v1_chibi__cristoforo_colombo_2.jpg -> alternativa non usata, archiviata in art-raw/c58
-c59_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c59
 c59_recluta_carta__ramiro_lestofante__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c59
 c59_recluta_chibi__ramiro_lestofante__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c59
 c59_recluta_v1_carta__ramiro_lestofante__2.jpg -> alternativa non usata, archiviata in art-raw/c59
 c59_recluta_v1_chibi__ramiro_lestofante__2.jpg -> alternativa non usata, archiviata in art-raw/c59
 c60_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c60
-item_22320__a_single_age_of_discovery_wa_1.jpg -> item_22320.jpg
-item_22321__a_single_age_of_discovery_wa_1.jpg -> item_22321.jpg
-item_22322__a_single_age_of_discovery_wa_1.jpg -> item_22322.jpg
-item_22323__a_single_age_of_discovery_wa_1.jpg -> item_22323.jpg
-item_22324__a_single_age_of_discovery_wa_1.jpg -> item_22324.jpg
-item_22325__a_single_age_of_discovery_wa_1.jpg -> item_22325.jpg
-item_22326__a_single_age_of_discovery_wa_1.jpg -> item_22326.jpg
-item_22327__a_single_age_of_discovery_wa_1.jpg -> item_22327.jpg
-item_22330__a_single_age_of_discovery_ma_1.jpg -> item_22330.jpg
-item_22331__a_single_age_of_discovery_ma_1.jpg -> item_22331.jpg
-item_22332__a_single_age_of_discovery_ma_1.jpg -> item_22332.jpg
-item_22333__a_single_age_of_discovery_ma_1.jpg -> item_22333.jpg
-item_22334__a_single_age_of_discovery_ma_1.jpg -> item_22334.jpg
-item_22335__a_single_age_of_discovery_ma_1.jpg -> item_22335.jpg
-item_22336__a_single_age_of_discovery_ma_1.jpg -> item_22336.jpg
-item_22337__a_single_age_of_discovery_ma_1.jpg -> item_22337.jpg
-item_22340__a_single_age_of_discovery_ar_1.jpg -> item_22340.jpg
-item_22341__a_single_age_of_discovery_ar_1.jpg -> item_22341.jpg
-item_22342__a_single_age_of_discovery_ar_1.jpg -> item_22342.jpg
-item_22343__a_single_age_of_discovery_ar_1.jpg -> item_22343.jpg
-item_22344__a_single_age_of_discovery_ar_1.jpg -> item_22344.jpg
-item_22345__a_single_age_of_discovery_ar_1.jpg -> item_22345.jpg
-item_22346__a_single_age_of_discovery_ar_1.jpg -> item_22346.jpg
-item_22347__a_single_age_of_discovery_ar_1.jpg -> item_22347.jpg
-item_22350__a_single_age_of_discovery_ro_1.jpg -> item_22350.jpg
-item_22351__a_single_age_of_discovery_ro_1.jpg -> item_22351.jpg
-item_22352__a_single_age_of_discovery_ro_1.jpg -> item_22352.jpg
-item_22353__a_single_age_of_discovery_ro_1.jpg -> item_22353.jpg
-item_22354__a_single_age_of_discovery_ro_1.jpg -> item_22354.jpg
-item_22355__a_single_age_of_discovery_ro_1.jpg -> item_22355.jpg
-item_22356__a_single_age_of_discovery_ro_1.jpg -> item_22356.jpg
-item_22357__a_single_age_of_discovery_ro_1.jpg -> item_22357.jpg
+c60_recluta_carta__la_malinche__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c60
+c60_recluta_chibi__la_malinche__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c60
+c60_recluta_v1_carta__la_malinche__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c60
+c60_recluta_v1_chibi__la_malinche__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c60
+c61_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c61
 item_22360__a_single_el_dorado_myth_warr_1.jpg -> item_22360.jpg
 item_22361__a_single_el_dorado_myth_warr_1.jpg -> item_22361.jpg
 item_22362__a_single_el_dorado_myth_warr_1.jpg -> item_22362.jpg
@@ -74,26 +42,40 @@ item_22394__a_single_el_dorado_myth_rogu_1.jpg -> item_22394.jpg
 item_22395__a_single_el_dorado_myth_rogu_1.jpg -> item_22395.jpg
 item_22396__a_single_el_dorado_myth_rogu_1.jpg -> item_22396.jpg
 item_22397__a_single_el_dorado_myth_rogu_1.jpg -> item_22397.jpg
-c58_boss_carta__isabella_di_castiglia__v_1.jpg -> capitolo 58 (boss_carta)
-c58_boss_sprite__isabella_di_castiglia___1.jpg -> capitolo 58 (boss_sprite)
-c58_mob2__conquistador__super_deformed_c_1.jpg -> capitolo 58 (mob2)
-c58_mob2_carta__conquistador__fantasy_cr_1.jpg -> capitolo 58 (mob2_carta)
-c58_mob3__giant_parrot__super_deformed_c_1.jpg -> capitolo 58 (mob3)
-c58_mob3_carta__giant_parrot__fantasy_cr_1.jpg -> capitolo 58 (mob3_carta)
-c58_recluta_carta__cristoforo_colombo__a_1.jpg -> capitolo 58 (recluta_carta)
-c58_recluta_chibi__cristoforo_colombo__a_1.jpg -> capitolo 58 (recluta_chibi)
-c58_recluta_suprema__cristoforo_colombo__1.jpg -> capitolo 58 (recluta_suprema)
-c58_recluta_v1_carta__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_carta)
-c58_recluta_v1_chibi__cristoforo_colombo_1.jpg -> capitolo 58 (recluta_v1_chibi)
-c59_bg__el_dorado_myth__golden_city__jun_1.jpg -> capitolo 59 (bg)
+item_22400__a_single_conquest_of_the_ame_1.jpg -> item_22400.jpg
+item_22401__a_single_conquest_of_the_ame_1.jpg -> item_22401.jpg
+item_22402__a_single_conquest_of_the_ame_1.jpg -> item_22402.jpg
+item_22403__a_single_conquest_of_the_ame_1.jpg -> item_22403.jpg
+item_22404__a_single_conquest_of_the_ame_1.jpg -> item_22404.jpg
+item_22405__a_single_conquest_of_the_ame_1.jpg -> item_22405.jpg
+item_22406__a_single_conquest_of_the_ame_1.jpg -> item_22406.jpg
+item_22407__a_single_conquest_of_the_ame_1.jpg -> item_22407.jpg
+item_22410__a_single_conquest_of_the_ame_1.jpg -> item_22410.jpg
+item_22411__a_single_conquest_of_the_ame_1.jpg -> item_22411.jpg
+item_22412__a_single_conquest_of_the_ame_1.jpg -> item_22412.jpg
+item_22413__a_single_conquest_of_the_ame_1.jpg -> item_22413.jpg
+item_22414__a_single_conquest_of_the_ame_1.jpg -> item_22414.jpg
+item_22415__a_single_conquest_of_the_ame_1.jpg -> item_22415.jpg
+item_22416__a_single_conquest_of_the_ame_1.jpg -> item_22416.jpg
+item_22417__a_single_conquest_of_the_ame_1.jpg -> item_22417.jpg
+item_22420__a_single_conquest_of_the_ame_1.jpg -> item_22420.jpg
+item_22421__a_single_conquest_of_the_ame_1.jpg -> item_22421.jpg
+item_22422__a_single_conquest_of_the_ame_1.jpg -> item_22422.jpg
+item_22423__a_single_conquest_of_the_ame_1.jpg -> item_22423.jpg
+item_22424__a_single_conquest_of_the_ame_1.jpg -> item_22424.jpg
+item_22425__a_single_conquest_of_the_ame_1.jpg -> item_22425.jpg
+item_22426__a_single_conquest_of_the_ame_1.jpg -> item_22426.jpg
+item_22427__a_single_conquest_of_the_ame_1.jpg -> item_22427.jpg
+item_22430__a_single_conquest_of_the_ame_1.jpg -> item_22430.jpg
+item_22431__a_single_conquest_of_the_ame_1.jpg -> item_22431.jpg
+item_22432__a_single_conquest_of_the_ame_1.jpg -> item_22432.jpg
+item_22433__a_single_conquest_of_the_ame_1.jpg -> item_22433.jpg
+item_22434__a_single_conquest_of_the_ame_1.jpg -> item_22434.jpg
+item_22435__a_single_conquest_of_the_ame_1.jpg -> item_22435.jpg
+item_22436__a_single_conquest_of_the_ame_1.jpg -> item_22436.jpg
+item_22437__a_single_conquest_of_the_ame_1.jpg -> item_22437.jpg
 c59_boss_carta__itzel__villain_of_this_w_1.jpg -> capitolo 59 (boss_carta)
 c59_boss_sprite__itzel__boss__stunning_a_1.jpg -> capitolo 59 (boss_sprite)
-c59_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 59 (map)
-c59_mob0__golden_statue_guardian__super__1.jpg -> capitolo 59 (mob0)
-c59_mob0_carta__golden_statue_guardian___1.jpg -> capitolo 59 (mob0_carta)
-c59_mob1__jaguar__super_deformed_chibi_g_1.jpg -> capitolo 59 (mob1)
-c59_mob1_carta__jaguar__fantasy_creature_1.jpg -> capitolo 59 (mob1_carta)
-c59_mob2__gold_mad_prospector__super_def_1.jpg -> capitolo 59 (mob2)
 c59_mob2_carta__gold_mad_prospector__fan_1.jpg -> capitolo 59 (mob2_carta)
 c59_mob3__feathered_serpent__super_defor_1.jpg -> capitolo 59 (mob3)
 c59_mob3_carta__feathered_serpent__fanta_1.jpg -> capitolo 59 (mob3_carta)
@@ -103,6 +85,8 @@ c59_recluta_suprema__ramiro_lestofante___1.jpg -> capitolo 59 (recluta_suprema)
 c59_recluta_v1_carta__ramiro_lestofante__1.jpg -> capitolo 59 (recluta_v1_carta)
 c59_recluta_v1_chibi__ramiro_lestofante__1.jpg -> capitolo 59 (recluta_v1_chibi)
 c60_bg__conquest_of_the_americas__tenoch_1.jpg -> capitolo 60 (bg)
+c60_boss_carta__hern_n_cort_s__villain_o_1.jpg -> capitolo 60 (boss_carta)
+c60_boss_sprite__hern_n_cort_s__boss__ad_1.jpg -> capitolo 60 (boss_sprite)
 c60_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 60 (map)
 c60_mob0__aztec_jaguar_warrior__super_de_1.jpg -> capitolo 60 (mob0)
 c60_mob0_carta__aztec_jaguar_warrior__fa_1.jpg -> capitolo 60 (mob0_carta)
@@ -110,64 +94,48 @@ c60_mob1__aztec_eagle_warrior__super_def_1.jpg -> capitolo 60 (mob1)
 c60_mob1_carta__aztec_eagle_warrior__fan_1.jpg -> capitolo 60 (mob1_carta)
 c60_mob2__spanish_conquistador__super_de_1.jpg -> capitolo 60 (mob2)
 c60_mob2_carta__spanish_conquistador__fa_1.jpg -> capitolo 60 (mob2_carta)
-c58_boss_carta__isabella_di_castiglia__v_2.jpg -> variante ill_c58_b_v.jpg
-c58_boss_sprite__isabella_di_castiglia___2.jpg -> variante spr_c58_b_v.webp
-c58_mob2__conquistador__super_deformed_c_2.jpg -> variante spr_c58_2_v.webp
-c58_mob2_carta__conquistador__fantasy_cr_2.jpg -> variante ill_c58_2_v.jpg
-c58_mob3__giant_parrot__super_deformed_c_2.jpg -> variante spr_c58_3_v.webp
-c58_mob3_carta__giant_parrot__fantasy_cr_2.jpg -> variante ill_c58_3_v.jpg
-c58_recluta_suprema__cristoforo_colombo__2.jpg -> variante sup_colombo_v.jpg
-c59_bg__el_dorado_myth__golden_city__jun_2.jpg -> variante bg_c59_v.jpg
+c60_mob3__obsidian_priest__super_deforme_1.jpg -> capitolo 60 (mob3)
+c60_mob3_carta__obsidian_priest__fantasy_1.jpg -> capitolo 60 (mob3_carta)
+c60_recluta_carta__la_malinche__rogue_he_1.jpg -> capitolo 60 (recluta_carta)
+c60_recluta_chibi__la_malinche__rogue_he_1.jpg -> capitolo 60 (recluta_chibi)
+c60_recluta_suprema__la_malinche__rogue__1.jpg -> capitolo 60 (recluta_suprema)
+c60_recluta_v1_carta__la_malinche__rogue_1.jpg -> capitolo 60 (recluta_v1_carta)
+c60_recluta_v1_chibi__la_malinche__rogue_1.jpg -> capitolo 60 (recluta_v1_chibi)
+c61_bg__sun_empires_of_the_andes_and_jun_1.jpg -> capitolo 61 (bg)
+c61_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 61 (map)
+c61_mob0__andean_condor__super_deformed__1.jpg -> capitolo 61 (mob0)
+c61_mob0_carta__andean_condor__fantasy_c_1.jpg -> capitolo 61 (mob0_carta)
+c61_mob1__inca_warrior_with_star_mace__s_1.jpg -> capitolo 61 (mob1)
+c61_mob1_carta__inca_warrior_with_star_m_1.jpg -> capitolo 61 (mob1_carta)
+c61_mob2__jungle_hunter_with_blowgun__su_1.jpg -> capitolo 61 (mob2)
+c61_mob2_carta__jungle_hunter_with_blowg_1.jpg -> capitolo 61 (mob2_carta)
+c61_mob3__war_llama__super_deformed_chib_1.jpg -> capitolo 61 (mob3)
 c59_boss_carta__itzel__villain_of_this_w_2.jpg -> variante ill_c59_b_v.jpg
 c59_boss_sprite__itzel__boss__stunning_a_2.jpg -> variante spr_c59_b_v.webp
-c59_mob0__golden_statue_guardian__super__2.jpg -> variante spr_c59_0_v.webp
-c59_mob0_carta__golden_statue_guardian___2.jpg -> variante ill_c59_0_v.jpg
-c59_mob1__jaguar__super_deformed_chibi_g_2.jpg -> variante spr_c59_1_v.webp
-c59_mob1_carta__jaguar__fantasy_creature_2.jpg -> variante ill_c59_1_v.jpg
-c59_mob2__gold_mad_prospector__super_def_2.jpg -> variante spr_c59_2_v.webp
 c59_mob2_carta__gold_mad_prospector__fan_2.jpg -> variante ill_c59_2_v.jpg
 c59_mob3__feathered_serpent__super_defor_2.jpg -> variante spr_c59_3_v.webp
 c59_mob3_carta__feathered_serpent__fanta_2.jpg -> variante ill_c59_3_v.jpg
 c59_recluta_suprema__ramiro_lestofante___2.jpg -> variante sup_ramiro_v.jpg
 c60_bg__conquest_of_the_americas__tenoch_2.jpg -> variante bg_c60_v.jpg
+c60_boss_carta__hern_n_cort_s__villain_o_2.jpg -> variante ill_c60_b_v.jpg
+c60_boss_sprite__hern_n_cort_s__boss__ad_2.jpg -> variante spr_c60_b_v.webp
 c60_mob0__aztec_jaguar_warrior__super_de_2.jpg -> variante spr_c60_0_v.webp
 c60_mob0_carta__aztec_jaguar_warrior__fa_2.jpg -> variante ill_c60_0_v.jpg
 c60_mob1__aztec_eagle_warrior__super_def_2.jpg -> variante spr_c60_1_v.webp
 c60_mob1_carta__aztec_eagle_warrior__fan_2.jpg -> variante ill_c60_1_v.jpg
 c60_mob2__spanish_conquistador__super_de_2.jpg -> variante spr_c60_2_v.webp
 c60_mob2_carta__spanish_conquistador__fa_2.jpg -> variante ill_c60_2_v.jpg
-item_22320__a_single_age_of_discovery_wa_2.jpg -> variante item_22320_v.jpg
-item_22321__a_single_age_of_discovery_wa_2.jpg -> variante item_22321_v.jpg
-item_22322__a_single_age_of_discovery_wa_2.jpg -> variante item_22322_v.jpg
-item_22323__a_single_age_of_discovery_wa_2.jpg -> variante item_22323_v.jpg
-item_22324__a_single_age_of_discovery_wa_2.jpg -> variante item_22324_v.jpg
-item_22325__a_single_age_of_discovery_wa_2.jpg -> variante item_22325_v.jpg
-item_22326__a_single_age_of_discovery_wa_2.jpg -> variante item_22326_v.jpg
-item_22327__a_single_age_of_discovery_wa_2.jpg -> variante item_22327_v.jpg
-item_22330__a_single_age_of_discovery_ma_2.jpg -> variante item_22330_v.jpg
-item_22331__a_single_age_of_discovery_ma_2.jpg -> variante item_22331_v.jpg
-item_22332__a_single_age_of_discovery_ma_2.jpg -> variante item_22332_v.jpg
-item_22333__a_single_age_of_discovery_ma_2.jpg -> variante item_22333_v.jpg
-item_22334__a_single_age_of_discovery_ma_2.jpg -> variante item_22334_v.jpg
-item_22335__a_single_age_of_discovery_ma_2.jpg -> variante item_22335_v.jpg
-item_22336__a_single_age_of_discovery_ma_2.jpg -> variante item_22336_v.jpg
-item_22337__a_single_age_of_discovery_ma_2.jpg -> variante item_22337_v.jpg
-item_22340__a_single_age_of_discovery_ar_2.jpg -> variante item_22340_v.jpg
-item_22341__a_single_age_of_discovery_ar_2.jpg -> variante item_22341_v.jpg
-item_22342__a_single_age_of_discovery_ar_2.jpg -> variante item_22342_v.jpg
-item_22343__a_single_age_of_discovery_ar_2.jpg -> variante item_22343_v.jpg
-item_22344__a_single_age_of_discovery_ar_2.jpg -> variante item_22344_v.jpg
-item_22345__a_single_age_of_discovery_ar_2.jpg -> variante item_22345_v.jpg
-item_22346__a_single_age_of_discovery_ar_2.jpg -> variante item_22346_v.jpg
-item_22347__a_single_age_of_discovery_ar_2.jpg -> variante item_22347_v.jpg
-item_22350__a_single_age_of_discovery_ro_2.jpg -> variante item_22350_v.jpg
-item_22351__a_single_age_of_discovery_ro_2.jpg -> variante item_22351_v.jpg
-item_22352__a_single_age_of_discovery_ro_2.jpg -> variante item_22352_v.jpg
-item_22353__a_single_age_of_discovery_ro_2.jpg -> variante item_22353_v.jpg
-item_22354__a_single_age_of_discovery_ro_2.jpg -> variante item_22354_v.jpg
-item_22355__a_single_age_of_discovery_ro_2.jpg -> variante item_22355_v.jpg
-item_22356__a_single_age_of_discovery_ro_2.jpg -> variante item_22356_v.jpg
-item_22357__a_single_age_of_discovery_ro_2.jpg -> variante item_22357_v.jpg
+c60_mob3__obsidian_priest__super_deforme_2.jpg -> variante spr_c60_3_v.webp
+c60_mob3_carta__obsidian_priest__fantasy_2.jpg -> variante ill_c60_3_v.jpg
+c60_recluta_suprema__la_malinche__rogue__2.jpg -> variante sup_malinche_v.jpg
+c61_bg__sun_empires_of_the_andes_and_jun_2.jpg -> variante bg_c61_v.jpg
+c61_mob0__andean_condor__super_deformed__2.jpg -> variante spr_c61_0_v.webp
+c61_mob0_carta__andean_condor__fantasy_c_2.jpg -> variante ill_c61_0_v.jpg
+c61_mob1__inca_warrior_with_star_mace__s_2.jpg -> variante spr_c61_1_v.webp
+c61_mob1_carta__inca_warrior_with_star_m_2.jpg -> variante ill_c61_1_v.jpg
+c61_mob2__jungle_hunter_with_blowgun__su_2.jpg -> variante spr_c61_2_v.webp
+c61_mob2_carta__jungle_hunter_with_blowg_2.jpg -> variante ill_c61_2_v.jpg
+c61_mob3__war_llama__super_deformed_chib_2.jpg -> variante spr_c61_3_v.webp
 item_22360__a_single_el_dorado_myth_warr_2.jpg -> variante item_22360_v.jpg
 item_22361__a_single_el_dorado_myth_warr_2.jpg -> variante item_22361_v.jpg
 item_22362__a_single_el_dorado_myth_warr_2.jpg -> variante item_22362_v.jpg
@@ -200,3 +168,35 @@ item_22394__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22394_v.jpg
 item_22395__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22395_v.jpg
 item_22396__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22396_v.jpg
 item_22397__a_single_el_dorado_myth_rogu_2.jpg -> variante item_22397_v.jpg
+item_22400__a_single_conquest_of_the_ame_2.jpg -> variante item_22400_v.jpg
+item_22401__a_single_conquest_of_the_ame_2.jpg -> variante item_22401_v.jpg
+item_22402__a_single_conquest_of_the_ame_2.jpg -> variante item_22402_v.jpg
+item_22403__a_single_conquest_of_the_ame_2.jpg -> variante item_22403_v.jpg
+item_22404__a_single_conquest_of_the_ame_2.jpg -> variante item_22404_v.jpg
+item_22405__a_single_conquest_of_the_ame_2.jpg -> variante item_22405_v.jpg
+item_22406__a_single_conquest_of_the_ame_2.jpg -> variante item_22406_v.jpg
+item_22407__a_single_conquest_of_the_ame_2.jpg -> variante item_22407_v.jpg
+item_22410__a_single_conquest_of_the_ame_2.jpg -> variante item_22410_v.jpg
+item_22411__a_single_conquest_of_the_ame_2.jpg -> variante item_22411_v.jpg
+item_22412__a_single_conquest_of_the_ame_2.jpg -> variante item_22412_v.jpg
+item_22413__a_single_conquest_of_the_ame_2.jpg -> variante item_22413_v.jpg
+item_22414__a_single_conquest_of_the_ame_2.jpg -> variante item_22414_v.jpg
+item_22415__a_single_conquest_of_the_ame_2.jpg -> variante item_22415_v.jpg
+item_22416__a_single_conquest_of_the_ame_2.jpg -> variante item_22416_v.jpg
+item_22417__a_single_conquest_of_the_ame_2.jpg -> variante item_22417_v.jpg
+item_22420__a_single_conquest_of_the_ame_2.jpg -> variante item_22420_v.jpg
+item_22421__a_single_conquest_of_the_ame_2.jpg -> variante item_22421_v.jpg
+item_22422__a_single_conquest_of_the_ame_2.jpg -> variante item_22422_v.jpg
+item_22423__a_single_conquest_of_the_ame_2.jpg -> variante item_22423_v.jpg
+item_22424__a_single_conquest_of_the_ame_2.jpg -> variante item_22424_v.jpg
+item_22425__a_single_conquest_of_the_ame_2.jpg -> variante item_22425_v.jpg
+item_22426__a_single_conquest_of_the_ame_2.jpg -> variante item_22426_v.jpg
+item_22427__a_single_conquest_of_the_ame_2.jpg -> variante item_22427_v.jpg
+item_22430__a_single_conquest_of_the_ame_2.jpg -> variante item_22430_v.jpg
+item_22431__a_single_conquest_of_the_ame_2.jpg -> variante item_22431_v.jpg
+item_22432__a_single_conquest_of_the_ame_2.jpg -> variante item_22432_v.jpg
+item_22433__a_single_conquest_of_the_ame_2.jpg -> variante item_22433_v.jpg
+item_22434__a_single_conquest_of_the_ame_2.jpg -> variante item_22434_v.jpg
+item_22435__a_single_conquest_of_the_ame_2.jpg -> variante item_22435_v.jpg
+item_22436__a_single_conquest_of_the_ame_2.jpg -> variante item_22436_v.jpg
+item_22437__a_single_conquest_of_the_ame_2.jpg -> variante item_22437_v.jpg
