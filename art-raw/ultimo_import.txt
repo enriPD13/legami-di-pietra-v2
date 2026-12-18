@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c31_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c31
-c31_recluta_carta__re_art___warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c31
-c31_recluta_chibi__re_art___warrior_hero_2.jpg -> alternativa non usata, archiviata in art-raw/c31
-c31_recluta_v1_carta__re_art___warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c31
-c31_recluta_v1_chibi__re_art___warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c31
-item_21213__a_single_fall_of_the_western_1.jpg -> item_21213.jpg
-item_21214__a_single_fall_of_the_western_1.jpg -> item_21214.jpg
-item_21215__a_single_fall_of_the_western_1.jpg -> item_21215.jpg
-item_21216__a_single_fall_of_the_western_1.jpg -> item_21216.jpg
-item_21217__a_single_fall_of_the_western_1.jpg -> item_21217.jpg
-item_21220__a_single_fall_of_the_western_1.jpg -> item_21220.jpg
-item_21221__a_single_fall_of_the_western_1.jpg -> item_21221.jpg
-item_21222__a_single_fall_of_the_western_1.jpg -> item_21222.jpg
-item_21223__a_single_fall_of_the_western_1.jpg -> item_21223.jpg
-item_21224__a_single_fall_of_the_western_1.jpg -> item_21224.jpg
-item_21225__a_single_fall_of_the_western_1.jpg -> item_21225.jpg
-item_21226__a_single_fall_of_the_western_1.jpg -> item_21226.jpg
-item_21227__a_single_fall_of_the_western_1.jpg -> item_21227.jpg
-item_21230__a_single_fall_of_the_western_1.jpg -> item_21230.jpg
-item_21231__a_single_fall_of_the_western_1.jpg -> item_21231.jpg
-item_21232__a_single_fall_of_the_western_1.jpg -> item_21232.jpg
-item_21233__a_single_fall_of_the_western_1.jpg -> item_21233.jpg
-item_21234__a_single_fall_of_the_western_1.jpg -> item_21234.jpg
-item_21235__a_single_fall_of_the_western_1.jpg -> item_21235.jpg
-item_21236__a_single_fall_of_the_western_1.jpg -> item_21236.jpg
-item_21237__a_single_fall_of_the_western_1.jpg -> item_21237.jpg
-item_21240__a_single_arthurian_legend_wa_1.jpg -> item_21240.jpg
-item_21241__a_single_arthurian_legend_wa_1.jpg -> item_21241.jpg
-item_21242__a_single_arthurian_legend_wa_1.jpg -> item_21242.jpg
-item_21243__a_single_arthurian_legend_wa_1.jpg -> item_21243.jpg
-item_21244__a_single_arthurian_legend_wa_1.jpg -> item_21244.jpg
-item_21245__a_single_arthurian_legend_wa_1.jpg -> item_21245.jpg
-item_21246__a_single_arthurian_legend_wa_1.jpg -> item_21246.jpg
-item_21247__a_single_arthurian_legend_wa_1.jpg -> item_21247.jpg
-item_21250__a_single_arthurian_legend_ma_1.jpg -> item_21250.jpg
-item_21251__a_single_arthurian_legend_ma_1.jpg -> item_21251.jpg
-item_21252__a_single_arthurian_legend_ma_1.jpg -> item_21252.jpg
-item_21253__a_single_arthurian_legend_ma_1.jpg -> item_21253.jpg
-c31_bg__arthurian_legend__camelot__misty_1.jpg -> capitolo 31 (bg)
-c31_boss_carta__morgana__villain_of_this_1.jpg -> capitolo 31 (boss_carta)
-c31_boss_sprite__morgana__boss__stunning_1.jpg -> capitolo 31 (boss_sprite)
-c31_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 31 (map)
-c31_mob0__black_knight__super_deformed_c_1.jpg -> capitolo 31 (mob0)
-c31_mob0_carta__black_knight__fantasy_cr_1.jpg -> capitolo 31 (mob0_carta)
-c31_mob1__avalon_mist_wraith__super_defo_1.jpg -> capitolo 31 (mob1)
-c31_mob1_carta__avalon_mist_wraith__fant_1.jpg -> capitolo 31 (mob1_carta)
-c31_mob2__small_white_dragon__super_defo_1.jpg -> capitolo 31 (mob2)
-c31_mob2_carta__small_white_dragon__fant_1.jpg -> capitolo 31 (mob2_carta)
-c31_mob3__saxon_warrior__super_deformed__1.jpg -> capitolo 31 (mob3)
-c31_mob3_carta__saxon_warrior__fantasy_c_1.jpg -> capitolo 31 (mob3_carta)
-c31_recluta_carta__re_art___warrior_hero_1.jpg -> capitolo 31 (recluta_carta)
-c31_recluta_chibi__re_art___warrior_hero_1.jpg -> capitolo 31 (recluta_chibi)
-c31_recluta_suprema__re_art___warrior_he_1.jpg -> capitolo 31 (recluta_suprema)
-c31_recluta_v1_carta__re_art___warrior_h_1.jpg -> capitolo 31 (recluta_v1_carta)
-c31_recluta_v1_chibi__re_art___warrior_h_1.jpg -> capitolo 31 (recluta_v1_chibi)
-c31_bg__arthurian_legend__camelot__misty_2.jpg -> variante bg_c31_v.jpg
-c31_boss_carta__morgana__villain_of_this_2.jpg -> variante ill_c31_b_v.jpg
-c31_boss_sprite__morgana__boss__stunning_2.jpg -> variante spr_c31_b_v.webp
-c31_mob0__black_knight__super_deformed_c_2.jpg -> variante spr_c31_0_v.webp
-c31_mob0_carta__black_knight__fantasy_cr_2.jpg -> variante ill_c31_0_v.jpg
-c31_mob1__avalon_mist_wraith__super_defo_2.jpg -> variante spr_c31_1_v.webp
-c31_mob1_carta__avalon_mist_wraith__fant_2.jpg -> variante ill_c31_1_v.jpg
-c31_mob2__small_white_dragon__super_defo_2.jpg -> variante spr_c31_2_v.webp
-c31_mob2_carta__small_white_dragon__fant_2.jpg -> variante ill_c31_2_v.jpg
-c31_mob3__saxon_warrior__super_deformed__2.jpg -> variante spr_c31_3_v.webp
-c31_mob3_carta__saxon_warrior__fantasy_c_2.jpg -> variante ill_c31_3_v.jpg
-c31_recluta_suprema__re_art___warrior_he_2.jpg -> variante sup_artu_v.jpg
-item_21213__a_single_fall_of_the_western_2.jpg -> variante item_21213_v.jpg
-item_21214__a_single_fall_of_the_western_2.jpg -> variante item_21214_v.jpg
-item_21215__a_single_fall_of_the_western_2.jpg -> variante item_21215_v.jpg
-item_21216__a_single_fall_of_the_western_2.jpg -> variante item_21216_v.jpg
-item_21217__a_single_fall_of_the_western_2.jpg -> variante item_21217_v.jpg
-item_21220__a_single_fall_of_the_western_2.jpg -> variante item_21220_v.jpg
-item_21221__a_single_fall_of_the_western_2.jpg -> variante item_21221_v.jpg
-item_21222__a_single_fall_of_the_western_2.jpg -> variante item_21222_v.jpg
-item_21223__a_single_fall_of_the_western_2.jpg -> variante item_21223_v.jpg
-item_21224__a_single_fall_of_the_western_2.jpg -> variante item_21224_v.jpg
-item_21225__a_single_fall_of_the_western_2.jpg -> variante item_21225_v.jpg
-item_21226__a_single_fall_of_the_western_2.jpg -> variante item_21226_v.jpg
-item_21227__a_single_fall_of_the_western_2.jpg -> variante item_21227_v.jpg
-item_21230__a_single_fall_of_the_western_2.jpg -> variante item_21230_v.jpg
-item_21231__a_single_fall_of_the_western_2.jpg -> variante item_21231_v.jpg
-item_21232__a_single_fall_of_the_western_2.jpg -> variante item_21232_v.jpg
-item_21233__a_single_fall_of_the_western_2.jpg -> variante item_21233_v.jpg
-item_21234__a_single_fall_of_the_western_2.jpg -> variante item_21234_v.jpg
-item_21235__a_single_fall_of_the_western_2.jpg -> variante item_21235_v.jpg
-item_21236__a_single_fall_of_the_western_2.jpg -> variante item_21236_v.jpg
-item_21237__a_single_fall_of_the_western_2.jpg -> variante item_21237_v.jpg
-item_21240__a_single_arthurian_legend_wa_2.jpg -> variante item_21240_v.jpg
-item_21241__a_single_arthurian_legend_wa_2.jpg -> variante item_21241_v.jpg
-item_21242__a_single_arthurian_legend_wa_2.jpg -> variante item_21242_v.jpg
-item_21243__a_single_arthurian_legend_wa_2.jpg -> variante item_21243_v.jpg
-item_21244__a_single_arthurian_legend_wa_2.jpg -> variante item_21244_v.jpg
-item_21245__a_single_arthurian_legend_wa_2.jpg -> variante item_21245_v.jpg
-item_21246__a_single_arthurian_legend_wa_2.jpg -> variante item_21246_v.jpg
-item_21247__a_single_arthurian_legend_wa_2.jpg -> variante item_21247_v.jpg
-item_21250__a_single_arthurian_legend_ma_2.jpg -> variante item_21250_v.jpg
-item_21251__a_single_arthurian_legend_ma_2.jpg -> variante item_21251_v.jpg
-item_21252__a_single_arthurian_legend_ma_2.jpg -> variante item_21252_v.jpg
-item_21253__a_single_arthurian_legend_ma_2.jpg -> variante item_21253_v.jpg
+c32_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c32
+c32_recluta_carta__teodora__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c32
+c32_recluta_chibi__teodora__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c32
+c32_recluta_v1_carta__teodora__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c32
+c32_recluta_v1_chibi__teodora__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c32
+item_21254__a_single_arthurian_legend_ma_1.jpg -> item_21254.jpg
+item_21255__a_single_arthurian_legend_ma_1.jpg -> item_21255.jpg
+item_21256__a_single_arthurian_legend_ma_1.jpg -> item_21256.jpg
+item_21257__a_single_arthurian_legend_ma_1.jpg -> item_21257.jpg
+item_21260__a_single_arthurian_legend_ar_1.jpg -> item_21260.jpg
+item_21261__a_single_arthurian_legend_ar_1.jpg -> item_21261.jpg
+item_21262__a_single_arthurian_legend_ar_1.jpg -> item_21262.jpg
+item_21263__a_single_arthurian_legend_ar_1.jpg -> item_21263.jpg
+item_21264__a_single_arthurian_legend_ar_1.jpg -> item_21264.jpg
+item_21265__a_single_arthurian_legend_ar_1.jpg -> item_21265.jpg
+item_21266__a_single_arthurian_legend_ar_1.jpg -> item_21266.jpg
+item_21267__a_single_arthurian_legend_ar_1.jpg -> item_21267.jpg
+item_21270__a_single_arthurian_legend_ro_1.jpg -> item_21270.jpg
+item_21271__a_single_arthurian_legend_ro_1.jpg -> item_21271.jpg
+item_21272__a_single_arthurian_legend_ro_1.jpg -> item_21272.jpg
+item_21273__a_single_arthurian_legend_ro_1.jpg -> item_21273.jpg
+item_21274__a_single_arthurian_legend_ro_1.jpg -> item_21274.jpg
+item_21275__a_single_arthurian_legend_ro_1.jpg -> item_21275.jpg
+item_21276__a_single_arthurian_legend_ro_1.jpg -> item_21276.jpg
+item_21277__a_single_arthurian_legend_ro_1.jpg -> item_21277.jpg
+item_21280__a_single_byzantium_of_justin_1.jpg -> item_21280.jpg
+item_21281__a_single_byzantium_of_justin_1.jpg -> item_21281.jpg
+item_21282__a_single_byzantium_of_justin_1.jpg -> item_21282.jpg
+item_21283__a_single_byzantium_of_justin_1.jpg -> item_21283.jpg
+item_21284__a_single_byzantium_of_justin_1.jpg -> item_21284.jpg
+item_21285__a_single_byzantium_of_justin_1.jpg -> item_21285.jpg
+item_21286__a_single_byzantium_of_justin_1.jpg -> item_21286.jpg
+item_21287__a_single_byzantium_of_justin_1.jpg -> item_21287.jpg
+item_21290__a_single_byzantium_of_justin_1.jpg -> item_21290.jpg
+item_21291__a_single_byzantium_of_justin_1.jpg -> item_21291.jpg
+item_21292__a_single_byzantium_of_justin_1.jpg -> item_21292.jpg
+item_21293__a_single_byzantium_of_justin_1.jpg -> item_21293.jpg
+item_21294__a_single_byzantium_of_justin_1.jpg -> item_21294.jpg
+c32_bg__byzantium_of_justinian__hagia_so_1.jpg -> capitolo 32 (bg)
+c32_boss_carta__giustiniano_i__villain_o_1.jpg -> capitolo 32 (boss_carta)
+c32_boss_sprite__giustiniano_i__boss__ad_1.jpg -> capitolo 32 (boss_sprite)
+c32_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 32 (map)
+c32_mob0__green_faction_charioteer__supe_1.jpg -> capitolo 32 (mob0)
+c32_mob0_carta__green_faction_charioteer_1.jpg -> capitolo 32 (mob0_carta)
+c32_mob1__nika_riot_rebel__super_deforme_1.jpg -> capitolo 32 (mob1)
+c32_mob1_carta__nika_riot_rebel__fantasy_1.jpg -> capitolo 32 (mob1_carta)
+c32_mob2__byzantine_scholae_guard__super_1.jpg -> capitolo 32 (mob2)
+c32_mob2_carta__byzantine_scholae_guard__1.jpg -> capitolo 32 (mob2_carta)
+c32_mob3__golden_mechanical_lion__super__1.jpg -> capitolo 32 (mob3)
+c32_mob3_carta__golden_mechanical_lion___1.jpg -> capitolo 32 (mob3_carta)
+c32_recluta_carta__teodora__rogue_hero___1.jpg -> capitolo 32 (recluta_carta)
+c32_recluta_chibi__teodora__rogue_hero___1.jpg -> capitolo 32 (recluta_chibi)
+c32_recluta_suprema__teodora__rogue_hero_1.jpg -> capitolo 32 (recluta_suprema)
+c32_recluta_v1_carta__teodora__rogue_her_1.jpg -> capitolo 32 (recluta_v1_carta)
+c32_recluta_v1_chibi__teodora__rogue_her_1.jpg -> capitolo 32 (recluta_v1_chibi)
+c32_bg__byzantium_of_justinian__hagia_so_2.jpg -> variante bg_c32_v.jpg
+c32_boss_carta__giustiniano_i__villain_o_2.jpg -> variante ill_c32_b_v.jpg
+c32_boss_sprite__giustiniano_i__boss__ad_2.jpg -> variante spr_c32_b_v.webp
+c32_mob0__green_faction_charioteer__supe_2.jpg -> variante spr_c32_0_v.webp
+c32_mob0_carta__green_faction_charioteer_2.jpg -> variante ill_c32_0_v.jpg
+c32_mob1__nika_riot_rebel__super_deforme_2.jpg -> variante spr_c32_1_v.webp
+c32_mob1_carta__nika_riot_rebel__fantasy_2.jpg -> variante ill_c32_1_v.jpg
+c32_mob2__byzantine_scholae_guard__super_2.jpg -> variante spr_c32_2_v.webp
+c32_mob2_carta__byzantine_scholae_guard__2.jpg -> variante ill_c32_2_v.jpg
+c32_mob3__golden_mechanical_lion__super__2.jpg -> variante spr_c32_3_v.webp
+c32_mob3_carta__golden_mechanical_lion___2.jpg -> variante ill_c32_3_v.jpg
+c32_recluta_suprema__teodora__rogue_hero_2.jpg -> variante sup_teodora_v.jpg
+item_21254__a_single_arthurian_legend_ma_2.jpg -> variante item_21254_v.jpg
+item_21255__a_single_arthurian_legend_ma_2.jpg -> variante item_21255_v.jpg
+item_21256__a_single_arthurian_legend_ma_2.jpg -> variante item_21256_v.jpg
+item_21257__a_single_arthurian_legend_ma_2.jpg -> variante item_21257_v.jpg
+item_21260__a_single_arthurian_legend_ar_2.jpg -> variante item_21260_v.jpg
+item_21261__a_single_arthurian_legend_ar_2.jpg -> variante item_21261_v.jpg
+item_21262__a_single_arthurian_legend_ar_2.jpg -> variante item_21262_v.jpg
+item_21263__a_single_arthurian_legend_ar_2.jpg -> variante item_21263_v.jpg
+item_21264__a_single_arthurian_legend_ar_2.jpg -> variante item_21264_v.jpg
+item_21265__a_single_arthurian_legend_ar_2.jpg -> variante item_21265_v.jpg
+item_21266__a_single_arthurian_legend_ar_2.jpg -> variante item_21266_v.jpg
+item_21267__a_single_arthurian_legend_ar_2.jpg -> variante item_21267_v.jpg
+item_21270__a_single_arthurian_legend_ro_2.jpg -> variante item_21270_v.jpg
+item_21271__a_single_arthurian_legend_ro_2.jpg -> variante item_21271_v.jpg
+item_21272__a_single_arthurian_legend_ro_2.jpg -> variante item_21272_v.jpg
+item_21273__a_single_arthurian_legend_ro_2.jpg -> variante item_21273_v.jpg
+item_21274__a_single_arthurian_legend_ro_2.jpg -> variante item_21274_v.jpg
+item_21275__a_single_arthurian_legend_ro_2.jpg -> variante item_21275_v.jpg
+item_21276__a_single_arthurian_legend_ro_2.jpg -> variante item_21276_v.jpg
+item_21277__a_single_arthurian_legend_ro_2.jpg -> variante item_21277_v.jpg
+item_21280__a_single_byzantium_of_justin_2.jpg -> variante item_21280_v.jpg
+item_21281__a_single_byzantium_of_justin_2.jpg -> variante item_21281_v.jpg
+item_21282__a_single_byzantium_of_justin_2.jpg -> variante item_21282_v.jpg
+item_21283__a_single_byzantium_of_justin_2.jpg -> variante item_21283_v.jpg
+item_21284__a_single_byzantium_of_justin_2.jpg -> variante item_21284_v.jpg
+item_21285__a_single_byzantium_of_justin_2.jpg -> variante item_21285_v.jpg
+item_21286__a_single_byzantium_of_justin_2.jpg -> variante item_21286_v.jpg
+item_21287__a_single_byzantium_of_justin_2.jpg -> variante item_21287_v.jpg
+item_21290__a_single_byzantium_of_justin_2.jpg -> variante item_21290_v.jpg
+item_21291__a_single_byzantium_of_justin_2.jpg -> variante item_21291_v.jpg
+item_21292__a_single_byzantium_of_justin_2.jpg -> variante item_21292_v.jpg
+item_21293__a_single_byzantium_of_justin_2.jpg -> variante item_21293_v.jpg
+item_21294__a_single_byzantium_of_justin_2.jpg -> variante item_21294_v.jpg
