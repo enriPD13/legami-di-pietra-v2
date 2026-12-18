@@ -1,102 +1,102 @@
 Ultimo import automatico
 
-c54_recluta_carta__leonardo_da_vinci__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c54
-c54_recluta_chibi__leonardo_da_vinci__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c54
-c54_recluta_v1_carta__leonardo_da_vinci__2.jpg -> alternativa non usata, archiviata in art-raw/c54
-c54_recluta_v1_chibi__leonardo_da_vinci__2.jpg -> alternativa non usata, archiviata in art-raw/c54
-c55_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c55
-item_22160__a_single_italian_renaissance_1.jpg -> item_22160.jpg
-item_22161__a_single_italian_renaissance_1.jpg -> item_22161.jpg
-item_22162__a_single_italian_renaissance_1.jpg -> item_22162.jpg
-item_22163__a_single_italian_renaissance_1.jpg -> item_22163.jpg
-item_22164__a_single_italian_renaissance_1.jpg -> item_22164.jpg
-item_22165__a_single_italian_renaissance_1.jpg -> item_22165.jpg
-item_22166__a_single_italian_renaissance_1.jpg -> item_22166.jpg
-item_22167__a_single_italian_renaissance_1.jpg -> item_22167.jpg
-item_22170__a_single_italian_renaissance_1.jpg -> item_22170.jpg
-item_22171__a_single_italian_renaissance_1.jpg -> item_22171.jpg
-item_22172__a_single_italian_renaissance_1.jpg -> item_22172.jpg
-item_22173__a_single_italian_renaissance_1.jpg -> item_22173.jpg
-item_22174__a_single_italian_renaissance_1.jpg -> item_22174.jpg
-item_22175__a_single_italian_renaissance_1.jpg -> item_22175.jpg
-item_22176__a_single_italian_renaissance_1.jpg -> item_22176.jpg
-item_22177__a_single_italian_renaissance_1.jpg -> item_22177.jpg
-item_22180__a_single_italian_renaissance_1.jpg -> item_22180.jpg
-item_22181__a_single_italian_renaissance_1.jpg -> item_22181.jpg
-item_22182__a_single_italian_renaissance_1.jpg -> item_22182.jpg
-item_22183__a_single_italian_renaissance_1.jpg -> item_22183.jpg
-item_22184__a_single_italian_renaissance_1.jpg -> item_22184.jpg
-item_22185__a_single_italian_renaissance_1.jpg -> item_22185.jpg
-item_22186__a_single_italian_renaissance_1.jpg -> item_22186.jpg
-item_22187__a_single_italian_renaissance_1.jpg -> item_22187.jpg
-item_22190__a_single_italian_renaissance_1.jpg -> item_22190.jpg
-item_22191__a_single_italian_renaissance_1.jpg -> item_22191.jpg
-item_22192__a_single_italian_renaissance_1.jpg -> item_22192.jpg
-item_22193__a_single_italian_renaissance_1.jpg -> item_22193.jpg
-item_22194__a_single_italian_renaissance_1.jpg -> item_22194.jpg
-item_22195__a_single_italian_renaissance_1.jpg -> item_22195.jpg
-item_22196__a_single_italian_renaissance_1.jpg -> item_22196.jpg
-item_22197__a_single_italian_renaissance_1.jpg -> item_22197.jpg
-c54_boss_carta__isabella_d_este__villain_1.jpg -> capitolo 54 (boss_carta)
-c54_boss_sprite__isabella_d_este__boss___1.jpg -> capitolo 54 (boss_sprite)
-c54_mob0__leonardo_war_machine__super_de_1.jpg -> capitolo 54 (mob0)
-c54_mob0_carta__leonardo_war_machine__fa_1.jpg -> capitolo 54 (mob0_carta)
-c54_mob1__pazzi_conspirator__super_defor_1.jpg -> capitolo 54 (mob1)
-c54_mob1_carta__pazzi_conspirator__fanta_1.jpg -> capitolo 54 (mob1_carta)
-c54_mob2__swiss_pikeman__super_deformed__1.jpg -> capitolo 54 (mob2)
-c54_mob2_carta__swiss_pikeman__fantasy_c_1.jpg -> capitolo 54 (mob2_carta)
-c54_mob3__workshop_automaton__super_defo_1.jpg -> capitolo 54 (mob3)
-c54_mob3_carta__workshop_automaton__fant_1.jpg -> capitolo 54 (mob3_carta)
-c54_recluta_carta__leonardo_da_vinci__ar_1.jpg -> capitolo 54 (recluta_carta)
-c54_recluta_chibi__leonardo_da_vinci__ar_1.jpg -> capitolo 54 (recluta_chibi)
-c54_recluta_suprema__leonardo_da_vinci___1.jpg -> capitolo 54 (recluta_suprema)
-c54_recluta_v1_carta__leonardo_da_vinci__1.jpg -> capitolo 54 (recluta_v1_carta)
-c54_recluta_v1_chibi__leonardo_da_vinci__1.jpg -> capitolo 54 (recluta_v1_chibi)
-c55_bg__clockpunk_renaissance__brass_aut_1.jpg -> capitolo 55 (bg)
-c55_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 55 (map)
-c55_mob0__brass_clockwork_soldier__super_1.jpg -> capitolo 55 (mob0)
-c54_boss_carta__isabella_d_este__villain_2.jpg -> variante ill_c54_b_v.jpg
-c54_boss_sprite__isabella_d_este__boss___2.jpg -> variante spr_c54_b_v.webp
-c54_mob0__leonardo_war_machine__super_de_2.jpg -> variante spr_c54_0_v.webp
-c54_mob0_carta__leonardo_war_machine__fa_2.jpg -> variante ill_c54_0_v.jpg
-c54_mob1__pazzi_conspirator__super_defor_2.jpg -> variante spr_c54_1_v.webp
-c54_mob1_carta__pazzi_conspirator__fanta_2.jpg -> variante ill_c54_1_v.jpg
-c54_mob2__swiss_pikeman__super_deformed__2.jpg -> variante spr_c54_2_v.webp
-c54_mob2_carta__swiss_pikeman__fantasy_c_2.jpg -> variante ill_c54_2_v.jpg
-c54_mob3__workshop_automaton__super_defo_2.jpg -> variante spr_c54_3_v.webp
-c54_mob3_carta__workshop_automaton__fant_2.jpg -> variante ill_c54_3_v.jpg
-c54_recluta_suprema__leonardo_da_vinci___2.jpg -> variante sup_leonardo_v.jpg
-c55_bg__clockpunk_renaissance__brass_aut_2.jpg -> variante bg_c55_v.jpg
-c55_mob0__brass_clockwork_soldier__super_2.jpg -> variante spr_c55_0_v.webp
-item_22160__a_single_italian_renaissance_2.jpg -> variante item_22160_v.jpg
-item_22161__a_single_italian_renaissance_2.jpg -> variante item_22161_v.jpg
-item_22162__a_single_italian_renaissance_2.jpg -> variante item_22162_v.jpg
-item_22163__a_single_italian_renaissance_2.jpg -> variante item_22163_v.jpg
-item_22164__a_single_italian_renaissance_2.jpg -> variante item_22164_v.jpg
-item_22165__a_single_italian_renaissance_2.jpg -> variante item_22165_v.jpg
-item_22166__a_single_italian_renaissance_2.jpg -> variante item_22166_v.jpg
-item_22167__a_single_italian_renaissance_2.jpg -> variante item_22167_v.jpg
-item_22170__a_single_italian_renaissance_2.jpg -> variante item_22170_v.jpg
-item_22171__a_single_italian_renaissance_2.jpg -> variante item_22171_v.jpg
-item_22172__a_single_italian_renaissance_2.jpg -> variante item_22172_v.jpg
-item_22173__a_single_italian_renaissance_2.jpg -> variante item_22173_v.jpg
-item_22174__a_single_italian_renaissance_2.jpg -> variante item_22174_v.jpg
-item_22175__a_single_italian_renaissance_2.jpg -> variante item_22175_v.jpg
-item_22176__a_single_italian_renaissance_2.jpg -> variante item_22176_v.jpg
-item_22177__a_single_italian_renaissance_2.jpg -> variante item_22177_v.jpg
-item_22180__a_single_italian_renaissance_2.jpg -> variante item_22180_v.jpg
-item_22181__a_single_italian_renaissance_2.jpg -> variante item_22181_v.jpg
-item_22182__a_single_italian_renaissance_2.jpg -> variante item_22182_v.jpg
-item_22183__a_single_italian_renaissance_2.jpg -> variante item_22183_v.jpg
-item_22184__a_single_italian_renaissance_2.jpg -> variante item_22184_v.jpg
-item_22185__a_single_italian_renaissance_2.jpg -> variante item_22185_v.jpg
-item_22186__a_single_italian_renaissance_2.jpg -> variante item_22186_v.jpg
-item_22187__a_single_italian_renaissance_2.jpg -> variante item_22187_v.jpg
-item_22190__a_single_italian_renaissance_2.jpg -> variante item_22190_v.jpg
-item_22191__a_single_italian_renaissance_2.jpg -> variante item_22191_v.jpg
-item_22192__a_single_italian_renaissance_2.jpg -> variante item_22192_v.jpg
-item_22193__a_single_italian_renaissance_2.jpg -> variante item_22193_v.jpg
-item_22194__a_single_italian_renaissance_2.jpg -> variante item_22194_v.jpg
-item_22195__a_single_italian_renaissance_2.jpg -> variante item_22195_v.jpg
-item_22196__a_single_italian_renaissance_2.jpg -> variante item_22196_v.jpg
-item_22197__a_single_italian_renaissance_2.jpg -> variante item_22197_v.jpg
+c55_recluta_carta__tancredi_vallombrosa__2.jpg -> alternativa non usata, archiviata in art-raw/c55
+c55_recluta_chibi__tancredi_vallombrosa__2.jpg -> alternativa non usata, archiviata in art-raw/c55
+c55_recluta_v1_carta__tancredi_vallombro_2.jpg -> alternativa non usata, archiviata in art-raw/c55
+c55_recluta_v1_chibi__tancredi_vallombro_2.jpg -> alternativa non usata, archiviata in art-raw/c55
+c56_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c56
+item_22200__a_single_clockpunk_renaissan_1.jpg -> item_22200.jpg
+item_22201__a_single_clockpunk_renaissan_1.jpg -> item_22201.jpg
+item_22202__a_single_clockpunk_renaissan_1.jpg -> item_22202.jpg
+item_22203__a_single_clockpunk_renaissan_1.jpg -> item_22203.jpg
+item_22204__a_single_clockpunk_renaissan_1.jpg -> item_22204.jpg
+item_22205__a_single_clockpunk_renaissan_1.jpg -> item_22205.jpg
+item_22206__a_single_clockpunk_renaissan_1.jpg -> item_22206.jpg
+item_22207__a_single_clockpunk_renaissan_1.jpg -> item_22207.jpg
+item_22210__a_single_clockpunk_renaissan_1.jpg -> item_22210.jpg
+item_22211__a_single_clockpunk_renaissan_1.jpg -> item_22211.jpg
+item_22212__a_single_clockpunk_renaissan_1.jpg -> item_22212.jpg
+item_22213__a_single_clockpunk_renaissan_1.jpg -> item_22213.jpg
+item_22214__a_single_clockpunk_renaissan_1.jpg -> item_22214.jpg
+item_22215__a_single_clockpunk_renaissan_1.jpg -> item_22215.jpg
+item_22216__a_single_clockpunk_renaissan_1.jpg -> item_22216.jpg
+item_22217__a_single_clockpunk_renaissan_1.jpg -> item_22217.jpg
+item_22220__a_single_clockpunk_renaissan_1.jpg -> item_22220.jpg
+item_22221__a_single_clockpunk_renaissan_1.jpg -> item_22221.jpg
+item_22222__a_single_clockpunk_renaissan_1.jpg -> item_22222.jpg
+item_22223__a_single_clockpunk_renaissan_1.jpg -> item_22223.jpg
+item_22224__a_single_clockpunk_renaissan_1.jpg -> item_22224.jpg
+item_22225__a_single_clockpunk_renaissan_1.jpg -> item_22225.jpg
+item_22226__a_single_clockpunk_renaissan_1.jpg -> item_22226.jpg
+item_22227__a_single_clockpunk_renaissan_1.jpg -> item_22227.jpg
+item_22230__a_single_clockpunk_renaissan_1.jpg -> item_22230.jpg
+item_22231__a_single_clockpunk_renaissan_1.jpg -> item_22231.jpg
+item_22232__a_single_clockpunk_renaissan_1.jpg -> item_22232.jpg
+item_22233__a_single_clockpunk_renaissan_1.jpg -> item_22233.jpg
+item_22234__a_single_clockpunk_renaissan_1.jpg -> item_22234.jpg
+item_22235__a_single_clockpunk_renaissan_1.jpg -> item_22235.jpg
+item_22236__a_single_clockpunk_renaissan_1.jpg -> item_22236.jpg
+item_22237__a_single_clockpunk_renaissan_1.jpg -> item_22237.jpg
+c55_boss_carta__caterina_sforza__villain_1.jpg -> capitolo 55 (boss_carta)
+c55_boss_sprite__caterina_sforza__boss___1.jpg -> capitolo 55 (boss_sprite)
+c55_mob0_carta__brass_clockwork_soldier__1.jpg -> capitolo 55 (mob0_carta)
+c55_mob1__ornithopter__super_deformed_ch_1.jpg -> capitolo 55 (mob1)
+c55_mob1_carta__ornithopter__fantasy_cre_1.jpg -> capitolo 55 (mob1_carta)
+c55_mob2__clockwork_duelist__super_defor_1.jpg -> capitolo 55 (mob2)
+c55_mob2_carta__clockwork_duelist__fanta_1.jpg -> capitolo 55 (mob2_carta)
+c55_mob3__mechanical_lion__super_deforme_1.jpg -> capitolo 55 (mob3)
+c55_mob3_carta__mechanical_lion__fantasy_1.jpg -> capitolo 55 (mob3_carta)
+c55_recluta_carta__tancredi_vallombrosa__1.jpg -> capitolo 55 (recluta_carta)
+c55_recluta_chibi__tancredi_vallombrosa__1.jpg -> capitolo 55 (recluta_chibi)
+c55_recluta_suprema__tancredi_vallombros_1.jpg -> capitolo 55 (recluta_suprema)
+c55_recluta_v1_carta__tancredi_vallombro_1.jpg -> capitolo 55 (recluta_v1_carta)
+c55_recluta_v1_chibi__tancredi_vallombro_1.jpg -> capitolo 55 (recluta_v1_chibi)
+c56_bg__fall_of_constantinople_1453__the_1.jpg -> capitolo 56 (bg)
+c56_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 56 (map)
+c56_mob0__janissary__super_deformed_chib_1.jpg -> capitolo 56 (mob0)
+c56_mob0_carta__janissary__fantasy_creat_1.jpg -> capitolo 56 (mob0_carta)
+c55_boss_carta__caterina_sforza__villain_2.jpg -> variante ill_c55_b_v.jpg
+c55_boss_sprite__caterina_sforza__boss___2.jpg -> variante spr_c55_b_v.webp
+c55_mob0_carta__brass_clockwork_soldier__2.jpg -> variante ill_c55_0_v.jpg
+c55_mob1__ornithopter__super_deformed_ch_2.jpg -> variante spr_c55_1_v.webp
+c55_mob1_carta__ornithopter__fantasy_cre_2.jpg -> variante ill_c55_1_v.jpg
+c55_mob2__clockwork_duelist__super_defor_2.jpg -> variante spr_c55_2_v.webp
+c55_mob2_carta__clockwork_duelist__fanta_2.jpg -> variante ill_c55_2_v.jpg
+c55_mob3__mechanical_lion__super_deforme_2.jpg -> variante spr_c55_3_v.webp
+c55_mob3_carta__mechanical_lion__fantasy_2.jpg -> variante ill_c55_3_v.jpg
+c55_recluta_suprema__tancredi_vallombros_2.jpg -> variante sup_tancredi_v.jpg
+c56_bg__fall_of_constantinople_1453__the_2.jpg -> variante bg_c56_v.jpg
+c56_mob0__janissary__super_deformed_chib_2.jpg -> variante spr_c56_0_v.webp
+c56_mob0_carta__janissary__fantasy_creat_2.jpg -> variante ill_c56_0_v.jpg
+item_22200__a_single_clockpunk_renaissan_2.jpg -> variante item_22200_v.jpg
+item_22201__a_single_clockpunk_renaissan_2.jpg -> variante item_22201_v.jpg
+item_22202__a_single_clockpunk_renaissan_2.jpg -> variante item_22202_v.jpg
+item_22203__a_single_clockpunk_renaissan_2.jpg -> variante item_22203_v.jpg
+item_22204__a_single_clockpunk_renaissan_2.jpg -> variante item_22204_v.jpg
+item_22205__a_single_clockpunk_renaissan_2.jpg -> variante item_22205_v.jpg
+item_22206__a_single_clockpunk_renaissan_2.jpg -> variante item_22206_v.jpg
+item_22207__a_single_clockpunk_renaissan_2.jpg -> variante item_22207_v.jpg
+item_22210__a_single_clockpunk_renaissan_2.jpg -> variante item_22210_v.jpg
+item_22211__a_single_clockpunk_renaissan_2.jpg -> variante item_22211_v.jpg
+item_22212__a_single_clockpunk_renaissan_2.jpg -> variante item_22212_v.jpg
+item_22213__a_single_clockpunk_renaissan_2.jpg -> variante item_22213_v.jpg
+item_22214__a_single_clockpunk_renaissan_2.jpg -> variante item_22214_v.jpg
+item_22215__a_single_clockpunk_renaissan_2.jpg -> variante item_22215_v.jpg
+item_22216__a_single_clockpunk_renaissan_2.jpg -> variante item_22216_v.jpg
+item_22217__a_single_clockpunk_renaissan_2.jpg -> variante item_22217_v.jpg
+item_22220__a_single_clockpunk_renaissan_2.jpg -> variante item_22220_v.jpg
+item_22221__a_single_clockpunk_renaissan_2.jpg -> variante item_22221_v.jpg
+item_22222__a_single_clockpunk_renaissan_2.jpg -> variante item_22222_v.jpg
+item_22223__a_single_clockpunk_renaissan_2.jpg -> variante item_22223_v.jpg
+item_22224__a_single_clockpunk_renaissan_2.jpg -> variante item_22224_v.jpg
+item_22225__a_single_clockpunk_renaissan_2.jpg -> variante item_22225_v.jpg
+item_22226__a_single_clockpunk_renaissan_2.jpg -> variante item_22226_v.jpg
+item_22227__a_single_clockpunk_renaissan_2.jpg -> variante item_22227_v.jpg
+item_22230__a_single_clockpunk_renaissan_2.jpg -> variante item_22230_v.jpg
+item_22231__a_single_clockpunk_renaissan_2.jpg -> variante item_22231_v.jpg
+item_22232__a_single_clockpunk_renaissan_2.jpg -> variante item_22232_v.jpg
+item_22233__a_single_clockpunk_renaissan_2.jpg -> variante item_22233_v.jpg
+item_22234__a_single_clockpunk_renaissan_2.jpg -> variante item_22234_v.jpg
+item_22235__a_single_clockpunk_renaissan_2.jpg -> variante item_22235_v.jpg
+item_22236__a_single_clockpunk_renaissan_2.jpg -> variante item_22236_v.jpg
+item_22237__a_single_clockpunk_renaissan_2.jpg -> variante item_22237_v.jpg
