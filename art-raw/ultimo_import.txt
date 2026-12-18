@@ -1,4 +1,3 @@
 Ultimo import automatico
 
-nt_ico_lanci.png -> Non t'arrabbiare (ico_lanci)
-nt_ico_oro.png -> Non t'arrabbiare (ico_oro)
+nt_titolo.png -> Non t'arrabbiare (titolo)
