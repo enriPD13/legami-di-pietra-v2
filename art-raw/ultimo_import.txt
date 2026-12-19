@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c84_recluta_carta__harriet_tubman__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c84
-c84_recluta_chibi__harriet_tubman__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c84
-c84_recluta_v1_carta__harriet_tubman__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c84
-c84_recluta_v1_chibi__harriet_tubman__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c84
-c85_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c85
 c85_recluta_carta__cole_harlan__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c85
 c85_recluta_chibi__cole_harlan__archer_h_2.jpg -> alternativa non usata, archiviata in art-raw/c85
 c85_recluta_v1_carta__cole_harlan__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c85
 c85_recluta_v1_chibi__cole_harlan__arche_2.jpg -> alternativa non usata, archiviata in art-raw/c85
 c86_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c86
-item_23360__a_single_american_civil_war__1.jpg -> item_23360.jpg
-item_23361__a_single_american_civil_war__1.jpg -> item_23361.jpg
-item_23362__a_single_american_civil_war__1.jpg -> item_23362.jpg
-item_23363__a_single_american_civil_war__1.jpg -> item_23363.jpg
-item_23364__a_single_american_civil_war__1.jpg -> item_23364.jpg
-item_23365__a_single_american_civil_war__1.jpg -> item_23365.jpg
-item_23366__a_single_american_civil_war__1.jpg -> item_23366.jpg
-item_23367__a_single_american_civil_war__1.jpg -> item_23367.jpg
-item_23370__a_single_american_civil_war__1.jpg -> item_23370.jpg
-item_23371__a_single_american_civil_war__1.jpg -> item_23371.jpg
-item_23372__a_single_american_civil_war__1.jpg -> item_23372.jpg
-item_23373__a_single_american_civil_war__1.jpg -> item_23373.jpg
-item_23374__a_single_american_civil_war__1.jpg -> item_23374.jpg
-item_23375__a_single_american_civil_war__1.jpg -> item_23375.jpg
-item_23376__a_single_american_civil_war__1.jpg -> item_23376.jpg
-item_23377__a_single_american_civil_war__1.jpg -> item_23377.jpg
-item_23380__a_single_american_civil_war__1.jpg -> item_23380.jpg
-item_23381__a_single_american_civil_war__1.jpg -> item_23381.jpg
-item_23382__a_single_american_civil_war__1.jpg -> item_23382.jpg
-item_23383__a_single_american_civil_war__1.jpg -> item_23383.jpg
-item_23384__a_single_american_civil_war__1.jpg -> item_23384.jpg
-item_23385__a_single_american_civil_war__1.jpg -> item_23385.jpg
-item_23386__a_single_american_civil_war__1.jpg -> item_23386.jpg
-item_23387__a_single_american_civil_war__1.jpg -> item_23387.jpg
-item_23390__a_single_american_civil_war__1.jpg -> item_23390.jpg
-item_23391__a_single_american_civil_war__1.jpg -> item_23391.jpg
-item_23392__a_single_american_civil_war__1.jpg -> item_23392.jpg
-item_23393__a_single_american_civil_war__1.jpg -> item_23393.jpg
-item_23394__a_single_american_civil_war__1.jpg -> item_23394.jpg
-item_23395__a_single_american_civil_war__1.jpg -> item_23395.jpg
-item_23396__a_single_american_civil_war__1.jpg -> item_23396.jpg
-item_23397__a_single_american_civil_war__1.jpg -> item_23397.jpg
+c86_recluta_carta__marie_curie__mage_her_2.jpg -> alternativa non usata, archiviata in art-raw/c86
+c86_recluta_chibi__marie_curie__mage_her_2.jpg -> alternativa non usata, archiviata in art-raw/c86
+c86_recluta_v1_carta__marie_curie__mage__2.jpg -> alternativa non usata, archiviata in art-raw/c86
+c86_recluta_v1_chibi__marie_curie__mage__2.jpg -> alternativa non usata, archiviata in art-raw/c86
+c87_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c87
 item_23400__a_single_weird_west_warrior__1.jpg -> item_23400.jpg
 item_23401__a_single_weird_west_warrior__1.jpg -> item_23401.jpg
 item_23402__a_single_weird_west_warrior__1.jpg -> item_23402.jpg
@@ -74,26 +42,40 @@ item_23434__a_single_weird_west_rogue_s__1.jpg -> item_23434.jpg
 item_23435__a_single_weird_west_rogue_s__1.jpg -> item_23435.jpg
 item_23436__a_single_weird_west_rogue_s__1.jpg -> item_23436.jpg
 item_23437__a_single_weird_west_rogue_s__1.jpg -> item_23437.jpg
-c84_boss_carta__gen__cornelius_ferrocate_1.jpg -> capitolo 84 (boss_carta)
-c84_boss_sprite__gen__cornelius_ferrocat_1.jpg -> capitolo 84 (boss_sprite)
-c84_mob2_carta__tracking_bloodhound__fan_1.jpg -> capitolo 84 (mob2_carta)
-c84_mob3__union_soldier__super_deformed__1.jpg -> capitolo 84 (mob3)
-c84_mob3_carta__union_soldier__fantasy_c_1.jpg -> capitolo 84 (mob3_carta)
-c84_recluta_carta__harriet_tubman__arche_1.jpg -> capitolo 84 (recluta_carta)
-c84_recluta_chibi__harriet_tubman__arche_1.jpg -> capitolo 84 (recluta_chibi)
-c84_recluta_suprema__harriet_tubman__arc_1.jpg -> capitolo 84 (recluta_suprema)
-c84_recluta_v1_carta__harriet_tubman__ar_1.jpg -> capitolo 84 (recluta_v1_carta)
-c84_recluta_v1_chibi__harriet_tubman__ar_1.jpg -> capitolo 84 (recluta_v1_chibi)
-c85_bg__weird_west__haunted_canyons__gho_1.jpg -> capitolo 85 (bg)
+item_23440__a_single_second_industrial_r_1.jpg -> item_23440.jpg
+item_23441__a_single_second_industrial_r_1.jpg -> item_23441.jpg
+item_23442__a_single_second_industrial_r_1.jpg -> item_23442.jpg
+item_23443__a_single_second_industrial_r_1.jpg -> item_23443.jpg
+item_23444__a_single_second_industrial_r_1.jpg -> item_23444.jpg
+item_23445__a_single_second_industrial_r_1.jpg -> item_23445.jpg
+item_23446__a_single_second_industrial_r_1.jpg -> item_23446.jpg
+item_23447__a_single_second_industrial_r_1.jpg -> item_23447.jpg
+item_23450__a_single_second_industrial_r_1.jpg -> item_23450.jpg
+item_23451__a_single_second_industrial_r_1.jpg -> item_23451.jpg
+item_23452__a_single_second_industrial_r_1.jpg -> item_23452.jpg
+item_23453__a_single_second_industrial_r_1.jpg -> item_23453.jpg
+item_23454__a_single_second_industrial_r_1.jpg -> item_23454.jpg
+item_23455__a_single_second_industrial_r_1.jpg -> item_23455.jpg
+item_23456__a_single_second_industrial_r_1.jpg -> item_23456.jpg
+item_23457__a_single_second_industrial_r_1.jpg -> item_23457.jpg
+item_23460__a_single_second_industrial_r_1.jpg -> item_23460.jpg
+item_23461__a_single_second_industrial_r_1.jpg -> item_23461.jpg
+item_23462__a_single_second_industrial_r_1.jpg -> item_23462.jpg
+item_23463__a_single_second_industrial_r_1.jpg -> item_23463.jpg
+item_23464__a_single_second_industrial_r_1.jpg -> item_23464.jpg
+item_23465__a_single_second_industrial_r_1.jpg -> item_23465.jpg
+item_23466__a_single_second_industrial_r_1.jpg -> item_23466.jpg
+item_23467__a_single_second_industrial_r_1.jpg -> item_23467.jpg
+item_23470__a_single_second_industrial_r_1.jpg -> item_23470.jpg
+item_23471__a_single_second_industrial_r_1.jpg -> item_23471.jpg
+item_23472__a_single_second_industrial_r_1.jpg -> item_23472.jpg
+item_23473__a_single_second_industrial_r_1.jpg -> item_23473.jpg
+item_23474__a_single_second_industrial_r_1.jpg -> item_23474.jpg
+item_23475__a_single_second_industrial_r_1.jpg -> item_23475.jpg
+item_23476__a_single_second_industrial_r_1.jpg -> item_23476.jpg
+item_23477__a_single_second_industrial_r_1.jpg -> item_23477.jpg
 c85_boss_carta__rosamunda_delacroix__vil_1.jpg -> capitolo 85 (boss_carta)
 c85_boss_sprite__rosamunda_delacroix__bo_1.jpg -> capitolo 85 (boss_sprite)
-c85_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 85 (map)
-c85_mob0__ghost_gunslinger__super_deform_1.jpg -> capitolo 85 (mob0)
-c85_mob0_carta__ghost_gunslinger__fantas_1.jpg -> capitolo 85 (mob0_carta)
-c85_mob1__demon_coyote__super_deformed_c_1.jpg -> capitolo 85 (mob1)
-c85_mob1_carta__demon_coyote__fantasy_cr_1.jpg -> capitolo 85 (mob1_carta)
-c85_mob2__hellish_locomotive__super_defo_1.jpg -> capitolo 85 (mob2)
-c85_mob2_carta__hellish_locomotive__fant_1.jpg -> capitolo 85 (mob2_carta)
 c85_mob3__outlaw_bandit__super_deformed__1.jpg -> capitolo 85 (mob3)
 c85_mob3_carta__outlaw_bandit__fantasy_c_1.jpg -> capitolo 85 (mob3_carta)
 c85_recluta_carta__cole_harlan__archer_h_1.jpg -> capitolo 85 (recluta_carta)
@@ -102,6 +84,8 @@ c85_recluta_suprema__cole_harlan__archer_1.jpg -> capitolo 85 (recluta_suprema)
 c85_recluta_v1_carta__cole_harlan__arche_1.jpg -> capitolo 85 (recluta_v1_carta)
 c85_recluta_v1_chibi__cole_harlan__arche_1.jpg -> capitolo 85 (recluta_v1_chibi)
 c86_bg__second_industrial_revolution__el_1.jpg -> capitolo 86 (bg)
+c86_boss_carta__thomas_edison__villain_o_1.jpg -> capitolo 86 (boss_carta)
+c86_boss_sprite__thomas_edison__boss__ad_1.jpg -> capitolo 86 (boss_sprite)
 c86_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 86 (map)
 c86_mob0__electric_automaton__super_defo_1.jpg -> capitolo 86 (mob0)
 c86_mob0_carta__electric_automaton__fant_1.jpg -> capitolo 86 (mob0_carta)
@@ -110,25 +94,30 @@ c86_mob1_carta__living_dynamo__fantasy_c_1.jpg -> capitolo 86 (mob1_carta)
 c86_mob2__steel_worker__super_deformed_c_1.jpg -> capitolo 86 (mob2)
 c86_mob2_carta__steel_worker__fantasy_cr_1.jpg -> capitolo 86 (mob2_carta)
 c86_mob3__glowing_radium_specter__super__1.jpg -> capitolo 86 (mob3)
-c84_boss_carta__gen__cornelius_ferrocate_2.jpg -> variante ill_c84_b_v.jpg
-c84_boss_sprite__gen__cornelius_ferrocat_2.jpg -> variante spr_c84_b_v.webp
-c84_mob2_carta__tracking_bloodhound__fan_2.jpg -> variante ill_c84_2_v.jpg
-c84_mob3__union_soldier__super_deformed__2.jpg -> variante spr_c84_3_v.webp
-c84_mob3_carta__union_soldier__fantasy_c_2.jpg -> variante ill_c84_3_v.jpg
-c84_recluta_suprema__harriet_tubman__arc_2.jpg -> variante sup_harriet_v.jpg
-c85_bg__weird_west__haunted_canyons__gho_2.jpg -> variante bg_c85_v.jpg
+c86_mob3_carta__glowing_radium_specter___1.jpg -> capitolo 86 (mob3_carta)
+c86_recluta_carta__marie_curie__mage_her_1.jpg -> capitolo 86 (recluta_carta)
+c86_recluta_chibi__marie_curie__mage_her_1.jpg -> capitolo 86 (recluta_chibi)
+c86_recluta_suprema__marie_curie__mage_h_1.jpg -> capitolo 86 (recluta_suprema)
+c86_recluta_v1_carta__marie_curie__mage__1.jpg -> capitolo 86 (recluta_v1_carta)
+c86_recluta_v1_chibi__marie_curie__mage__1.jpg -> capitolo 86 (recluta_v1_chibi)
+c87_bg__jules_verne_extraordinary_voyage_1.jpg -> capitolo 87 (bg)
+c87_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 87 (map)
+c87_mob0__giant_squid__super_deformed_ch_1.jpg -> capitolo 87 (mob0)
+c87_mob0_carta__giant_squid__fantasy_cre_1.jpg -> capitolo 87 (mob0_carta)
+c87_mob1__deep_sea_diver__super_deformed_1.jpg -> capitolo 87 (mob1)
+c87_mob1_carta__deep_sea_diver__fantasy__1.jpg -> capitolo 87 (mob1_carta)
+c87_mob2__sky_pirate__super_deformed_chi_1.jpg -> capitolo 87 (mob2)
+c87_mob2_carta__sky_pirate__fantasy_crea_1.jpg -> capitolo 87 (mob2_carta)
+c87_mob3__mechanical_shark__super_deform_1.jpg -> capitolo 87 (mob3)
+c87_mob3_carta__mechanical_shark__fantas_1.jpg -> capitolo 87 (mob3_carta)
 c85_boss_carta__rosamunda_delacroix__vil_2.jpg -> variante ill_c85_b_v.jpg
 c85_boss_sprite__rosamunda_delacroix__bo_2.jpg -> variante spr_c85_b_v.webp
-c85_mob0__ghost_gunslinger__super_deform_2.jpg -> variante spr_c85_0_v.webp
-c85_mob0_carta__ghost_gunslinger__fantas_2.jpg -> variante ill_c85_0_v.jpg
-c85_mob1__demon_coyote__super_deformed_c_2.jpg -> variante spr_c85_1_v.webp
-c85_mob1_carta__demon_coyote__fantasy_cr_2.jpg -> variante ill_c85_1_v.jpg
-c85_mob2__hellish_locomotive__super_defo_2.jpg -> variante spr_c85_2_v.webp
-c85_mob2_carta__hellish_locomotive__fant_2.jpg -> variante ill_c85_2_v.jpg
 c85_mob3__outlaw_bandit__super_deformed__2.jpg -> variante spr_c85_3_v.webp
 c85_mob3_carta__outlaw_bandit__fantasy_c_2.jpg -> variante ill_c85_3_v.jpg
 c85_recluta_suprema__cole_harlan__archer_2.jpg -> variante sup_cole_v.jpg
 c86_bg__second_industrial_revolution__el_2.jpg -> variante bg_c86_v.jpg
+c86_boss_carta__thomas_edison__villain_o_2.jpg -> variante ill_c86_b_v.jpg
+c86_boss_sprite__thomas_edison__boss__ad_2.jpg -> variante spr_c86_b_v.webp
 c86_mob0__electric_automaton__super_defo_2.jpg -> variante spr_c86_0_v.webp
 c86_mob0_carta__electric_automaton__fant_2.jpg -> variante ill_c86_0_v.jpg
 c86_mob1__living_dynamo__super_deformed__2.jpg -> variante spr_c86_1_v.webp
@@ -136,38 +125,17 @@ c86_mob1_carta__living_dynamo__fantasy_c_2.jpg -> variante ill_c86_1_v.jpg
 c86_mob2__steel_worker__super_deformed_c_2.jpg -> variante spr_c86_2_v.webp
 c86_mob2_carta__steel_worker__fantasy_cr_2.jpg -> variante ill_c86_2_v.jpg
 c86_mob3__glowing_radium_specter__super__2.jpg -> variante spr_c86_3_v.webp
-item_23360__a_single_american_civil_war__2.jpg -> variante item_23360_v.jpg
-item_23361__a_single_american_civil_war__2.jpg -> variante item_23361_v.jpg
-item_23362__a_single_american_civil_war__2.jpg -> variante item_23362_v.jpg
-item_23363__a_single_american_civil_war__2.jpg -> variante item_23363_v.jpg
-item_23364__a_single_american_civil_war__2.jpg -> variante item_23364_v.jpg
-item_23365__a_single_american_civil_war__2.jpg -> variante item_23365_v.jpg
-item_23366__a_single_american_civil_war__2.jpg -> variante item_23366_v.jpg
-item_23367__a_single_american_civil_war__2.jpg -> variante item_23367_v.jpg
-item_23370__a_single_american_civil_war__2.jpg -> variante item_23370_v.jpg
-item_23371__a_single_american_civil_war__2.jpg -> variante item_23371_v.jpg
-item_23372__a_single_american_civil_war__2.jpg -> variante item_23372_v.jpg
-item_23373__a_single_american_civil_war__2.jpg -> variante item_23373_v.jpg
-item_23374__a_single_american_civil_war__2.jpg -> variante item_23374_v.jpg
-item_23375__a_single_american_civil_war__2.jpg -> variante item_23375_v.jpg
-item_23376__a_single_american_civil_war__2.jpg -> variante item_23376_v.jpg
-item_23377__a_single_american_civil_war__2.jpg -> variante item_23377_v.jpg
-item_23380__a_single_american_civil_war__2.jpg -> variante item_23380_v.jpg
-item_23381__a_single_american_civil_war__2.jpg -> variante item_23381_v.jpg
-item_23382__a_single_american_civil_war__2.jpg -> variante item_23382_v.jpg
-item_23383__a_single_american_civil_war__2.jpg -> variante item_23383_v.jpg
-item_23384__a_single_american_civil_war__2.jpg -> variante item_23384_v.jpg
-item_23385__a_single_american_civil_war__2.jpg -> variante item_23385_v.jpg
-item_23386__a_single_american_civil_war__2.jpg -> variante item_23386_v.jpg
-item_23387__a_single_american_civil_war__2.jpg -> variante item_23387_v.jpg
-item_23390__a_single_american_civil_war__2.jpg -> variante item_23390_v.jpg
-item_23391__a_single_american_civil_war__2.jpg -> variante item_23391_v.jpg
-item_23392__a_single_american_civil_war__2.jpg -> variante item_23392_v.jpg
-item_23393__a_single_american_civil_war__2.jpg -> variante item_23393_v.jpg
-item_23394__a_single_american_civil_war__2.jpg -> variante item_23394_v.jpg
-item_23395__a_single_american_civil_war__2.jpg -> variante item_23395_v.jpg
-item_23396__a_single_american_civil_war__2.jpg -> variante item_23396_v.jpg
-item_23397__a_single_american_civil_war__2.jpg -> variante item_23397_v.jpg
+c86_mob3_carta__glowing_radium_specter___2.jpg -> variante ill_c86_3_v.jpg
+c86_recluta_suprema__marie_curie__mage_h_2.jpg -> variante sup_curie_v.jpg
+c87_bg__jules_verne_extraordinary_voyage_2.jpg -> variante bg_c87_v.jpg
+c87_mob0__giant_squid__super_deformed_ch_2.jpg -> variante spr_c87_0_v.webp
+c87_mob0_carta__giant_squid__fantasy_cre_2.jpg -> variante ill_c87_0_v.jpg
+c87_mob1__deep_sea_diver__super_deformed_2.jpg -> variante spr_c87_1_v.webp
+c87_mob1_carta__deep_sea_diver__fantasy__2.jpg -> variante ill_c87_1_v.jpg
+c87_mob2__sky_pirate__super_deformed_chi_2.jpg -> variante spr_c87_2_v.webp
+c87_mob2_carta__sky_pirate__fantasy_crea_2.jpg -> variante ill_c87_2_v.jpg
+c87_mob3__mechanical_shark__super_deform_2.jpg -> variante spr_c87_3_v.webp
+c87_mob3_carta__mechanical_shark__fantas_2.jpg -> variante ill_c87_3_v.jpg
 item_23400__a_single_weird_west_warrior__2.jpg -> variante item_23400_v.jpg
 item_23401__a_single_weird_west_warrior__2.jpg -> variante item_23401_v.jpg
 item_23402__a_single_weird_west_warrior__2.jpg -> variante item_23402_v.jpg
@@ -200,3 +168,35 @@ item_23434__a_single_weird_west_rogue_s__2.jpg -> variante item_23434_v.jpg
 item_23435__a_single_weird_west_rogue_s__2.jpg -> variante item_23435_v.jpg
 item_23436__a_single_weird_west_rogue_s__2.jpg -> variante item_23436_v.jpg
 item_23437__a_single_weird_west_rogue_s__2.jpg -> variante item_23437_v.jpg
+item_23440__a_single_second_industrial_r_2.jpg -> variante item_23440_v.jpg
+item_23441__a_single_second_industrial_r_2.jpg -> variante item_23441_v.jpg
+item_23442__a_single_second_industrial_r_2.jpg -> variante item_23442_v.jpg
+item_23443__a_single_second_industrial_r_2.jpg -> variante item_23443_v.jpg
+item_23444__a_single_second_industrial_r_2.jpg -> variante item_23444_v.jpg
+item_23445__a_single_second_industrial_r_2.jpg -> variante item_23445_v.jpg
+item_23446__a_single_second_industrial_r_2.jpg -> variante item_23446_v.jpg
+item_23447__a_single_second_industrial_r_2.jpg -> variante item_23447_v.jpg
+item_23450__a_single_second_industrial_r_2.jpg -> variante item_23450_v.jpg
+item_23451__a_single_second_industrial_r_2.jpg -> variante item_23451_v.jpg
+item_23452__a_single_second_industrial_r_2.jpg -> variante item_23452_v.jpg
+item_23453__a_single_second_industrial_r_2.jpg -> variante item_23453_v.jpg
+item_23454__a_single_second_industrial_r_2.jpg -> variante item_23454_v.jpg
+item_23455__a_single_second_industrial_r_2.jpg -> variante item_23455_v.jpg
+item_23456__a_single_second_industrial_r_2.jpg -> variante item_23456_v.jpg
+item_23457__a_single_second_industrial_r_2.jpg -> variante item_23457_v.jpg
+item_23460__a_single_second_industrial_r_2.jpg -> variante item_23460_v.jpg
+item_23461__a_single_second_industrial_r_2.jpg -> variante item_23461_v.jpg
+item_23462__a_single_second_industrial_r_2.jpg -> variante item_23462_v.jpg
+item_23463__a_single_second_industrial_r_2.jpg -> variante item_23463_v.jpg
+item_23464__a_single_second_industrial_r_2.jpg -> variante item_23464_v.jpg
+item_23465__a_single_second_industrial_r_2.jpg -> variante item_23465_v.jpg
+item_23466__a_single_second_industrial_r_2.jpg -> variante item_23466_v.jpg
+item_23467__a_single_second_industrial_r_2.jpg -> variante item_23467_v.jpg
+item_23470__a_single_second_industrial_r_2.jpg -> variante item_23470_v.jpg
+item_23471__a_single_second_industrial_r_2.jpg -> variante item_23471_v.jpg
+item_23472__a_single_second_industrial_r_2.jpg -> variante item_23472_v.jpg
+item_23473__a_single_second_industrial_r_2.jpg -> variante item_23473_v.jpg
+item_23474__a_single_second_industrial_r_2.jpg -> variante item_23474_v.jpg
+item_23475__a_single_second_industrial_r_2.jpg -> variante item_23475_v.jpg
+item_23476__a_single_second_industrial_r_2.jpg -> variante item_23476_v.jpg
+item_23477__a_single_second_industrial_r_2.jpg -> variante item_23477_v.jpg
