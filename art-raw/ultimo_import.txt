@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c81_recluta_carta__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
-c81_recluta_chibi__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
-c81_recluta_v1_carta__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
-c81_recluta_v1_chibi__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
-c82_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 c82_recluta_carta__camillo_benso_di_cavo_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 c82_recluta_chibi__camillo_benso_di_cavo_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 c82_recluta_v1_carta__camillo_benso_di_c_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 c82_recluta_v1_chibi__camillo_benso_di_c_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 c83_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c83
-item_23240__a_single_paris_barricades_of_1.jpg -> item_23240.jpg
-item_23241__a_single_paris_barricades_of_1.jpg -> item_23241.jpg
-item_23242__a_single_paris_barricades_of_1.jpg -> item_23242.jpg
-item_23243__a_single_paris_barricades_of_1.jpg -> item_23243.jpg
-item_23244__a_single_paris_barricades_of_1.jpg -> item_23244.jpg
-item_23245__a_single_paris_barricades_of_1.jpg -> item_23245.jpg
-item_23246__a_single_paris_barricades_of_1.jpg -> item_23246.jpg
-item_23247__a_single_paris_barricades_of_1.jpg -> item_23247.jpg
-item_23250__a_single_paris_barricades_of_1.jpg -> item_23250.jpg
-item_23251__a_single_paris_barricades_of_1.jpg -> item_23251.jpg
-item_23252__a_single_paris_barricades_of_1.jpg -> item_23252.jpg
-item_23253__a_single_paris_barricades_of_1.jpg -> item_23253.jpg
-item_23254__a_single_paris_barricades_of_1.jpg -> item_23254.jpg
-item_23255__a_single_paris_barricades_of_1.jpg -> item_23255.jpg
-item_23256__a_single_paris_barricades_of_1.jpg -> item_23256.jpg
-item_23257__a_single_paris_barricades_of_1.jpg -> item_23257.jpg
-item_23260__a_single_paris_barricades_of_1.jpg -> item_23260.jpg
-item_23261__a_single_paris_barricades_of_1.jpg -> item_23261.jpg
-item_23262__a_single_paris_barricades_of_1.jpg -> item_23262.jpg
-item_23263__a_single_paris_barricades_of_1.jpg -> item_23263.jpg
-item_23264__a_single_paris_barricades_of_1.jpg -> item_23264.jpg
-item_23265__a_single_paris_barricades_of_1.jpg -> item_23265.jpg
-item_23266__a_single_paris_barricades_of_1.jpg -> item_23266.jpg
-item_23267__a_single_paris_barricades_of_1.jpg -> item_23267.jpg
-item_23270__a_single_paris_barricades_of_1.jpg -> item_23270.jpg
-item_23271__a_single_paris_barricades_of_1.jpg -> item_23271.jpg
-item_23272__a_single_paris_barricades_of_1.jpg -> item_23272.jpg
-item_23273__a_single_paris_barricades_of_1.jpg -> item_23273.jpg
-item_23274__a_single_paris_barricades_of_1.jpg -> item_23274.jpg
-item_23275__a_single_paris_barricades_of_1.jpg -> item_23275.jpg
-item_23276__a_single_paris_barricades_of_1.jpg -> item_23276.jpg
-item_23277__a_single_paris_barricades_of_1.jpg -> item_23277.jpg
+c83_recluta_carta__rosalia__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c83
+c83_recluta_chibi__rosalia__rogue_hero___2.jpg -> alternativa non usata, archiviata in art-raw/c83
+c83_recluta_v1_carta__rosalia__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c83
+c83_recluta_v1_chibi__rosalia__rogue_her_2.jpg -> alternativa non usata, archiviata in art-raw/c83
+c84_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c84
 item_23280__a_single_italian_risorgiment_1.jpg -> item_23280.jpg
 item_23281__a_single_italian_risorgiment_1.jpg -> item_23281.jpg
 item_23282__a_single_italian_risorgiment_1.jpg -> item_23282.jpg
@@ -74,26 +42,40 @@ item_23314__a_single_italian_risorgiment_1.jpg -> item_23314.jpg
 item_23315__a_single_italian_risorgiment_1.jpg -> item_23315.jpg
 item_23316__a_single_italian_risorgiment_1.jpg -> item_23316.jpg
 item_23317__a_single_italian_risorgiment_1.jpg -> item_23317.jpg
-c81_boss_carta__javert__villain_of_this__1.jpg -> capitolo 81 (boss_carta)
-c81_boss_sprite__javert__boss__adult_man_1.jpg -> capitolo 81 (boss_sprite)
-c81_mob1__sewer_thief__super_deformed_ch_1.jpg -> capitolo 81 (mob1)
-c81_mob1_carta__sewer_thief__fantasy_cre_1.jpg -> capitolo 81 (mob1_carta)
-c81_mob2__police_inspector_agent__super__1.jpg -> capitolo 81 (mob2)
-c81_mob2_carta__police_inspector_agent___1.jpg -> capitolo 81 (mob2_carta)
-c81_mob3__sewer_rat__super_deformed_chib_1.jpg -> capitolo 81 (mob3)
-c81_mob3_carta__sewer_rat__fantasy_creat_1.jpg -> capitolo 81 (mob3_carta)
-c81_recluta_carta__jean_valjean__warrior_1.jpg -> capitolo 81 (recluta_carta)
-c81_recluta_chibi__jean_valjean__warrior_1.jpg -> capitolo 81 (recluta_chibi)
-c81_recluta_suprema__jean_valjean__warri_1.jpg -> capitolo 81 (recluta_suprema)
-c81_recluta_v1_carta__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_carta)
-c81_recluta_v1_chibi__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_chibi)
-c82_bg__italian_risorgimento__garibaldi__1.jpg -> capitolo 82 (bg)
+item_23320__a_single_aristocratic_decade_1.jpg -> item_23320.jpg
+item_23321__a_single_aristocratic_decade_1.jpg -> item_23321.jpg
+item_23322__a_single_aristocratic_decade_1.jpg -> item_23322.jpg
+item_23323__a_single_aristocratic_decade_1.jpg -> item_23323.jpg
+item_23324__a_single_aristocratic_decade_1.jpg -> item_23324.jpg
+item_23325__a_single_aristocratic_decade_1.jpg -> item_23325.jpg
+item_23326__a_single_aristocratic_decade_1.jpg -> item_23326.jpg
+item_23327__a_single_aristocratic_decade_1.jpg -> item_23327.jpg
+item_23330__a_single_aristocratic_decade_1.jpg -> item_23330.jpg
+item_23331__a_single_aristocratic_decade_1.jpg -> item_23331.jpg
+item_23332__a_single_aristocratic_decade_1.jpg -> item_23332.jpg
+item_23333__a_single_aristocratic_decade_1.jpg -> item_23333.jpg
+item_23334__a_single_aristocratic_decade_1.jpg -> item_23334.jpg
+item_23335__a_single_aristocratic_decade_1.jpg -> item_23335.jpg
+item_23336__a_single_aristocratic_decade_1.jpg -> item_23336.jpg
+item_23337__a_single_aristocratic_decade_1.jpg -> item_23337.jpg
+item_23340__a_single_aristocratic_decade_1.jpg -> item_23340.jpg
+item_23341__a_single_aristocratic_decade_1.jpg -> item_23341.jpg
+item_23342__a_single_aristocratic_decade_1.jpg -> item_23342.jpg
+item_23343__a_single_aristocratic_decade_1.jpg -> item_23343.jpg
+item_23344__a_single_aristocratic_decade_1.jpg -> item_23344.jpg
+item_23345__a_single_aristocratic_decade_1.jpg -> item_23345.jpg
+item_23346__a_single_aristocratic_decade_1.jpg -> item_23346.jpg
+item_23347__a_single_aristocratic_decade_1.jpg -> item_23347.jpg
+item_23350__a_single_aristocratic_decade_1.jpg -> item_23350.jpg
+item_23351__a_single_aristocratic_decade_1.jpg -> item_23351.jpg
+item_23352__a_single_aristocratic_decade_1.jpg -> item_23352.jpg
+item_23353__a_single_aristocratic_decade_1.jpg -> item_23353.jpg
+item_23354__a_single_aristocratic_decade_1.jpg -> item_23354.jpg
+item_23355__a_single_aristocratic_decade_1.jpg -> item_23355.jpg
+item_23356__a_single_aristocratic_decade_1.jpg -> item_23356.jpg
+item_23357__a_single_aristocratic_decade_1.jpg -> item_23357.jpg
 c82_boss_carta__anita_garibaldi__villain_1.jpg -> capitolo 82 (boss_carta)
 c82_boss_sprite__anita_garibaldi__boss___1.jpg -> capitolo 82 (boss_sprite)
-c82_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 82 (map)
-c82_mob0__red_shirt_volunteer__super_def_1.jpg -> capitolo 82 (mob0)
-c82_mob0_carta__red_shirt_volunteer__fan_1.jpg -> capitolo 82 (mob0_carta)
-c82_mob1__bourbon_soldier__super_deforme_1.jpg -> capitolo 82 (mob1)
 c82_mob1_carta__bourbon_soldier__fantasy_1.jpg -> capitolo 82 (mob1_carta)
 c82_mob2__bersagliere__super_deformed_ch_1.jpg -> capitolo 82 (mob2)
 c82_mob2_carta__bersagliere__fantasy_cre_1.jpg -> capitolo 82 (mob2_carta)
@@ -105,26 +87,31 @@ c82_recluta_suprema__camillo_benso_di_ca_1.jpg -> capitolo 82 (recluta_suprema)
 c82_recluta_v1_carta__camillo_benso_di_c_1.jpg -> capitolo 82 (recluta_v1_carta)
 c82_recluta_v1_chibi__camillo_benso_di_c_1.jpg -> capitolo 82 (recluta_v1_chibi)
 c83_bg__aristocratic_decadence__sicilian_1.jpg -> capitolo 83 (bg)
+c83_boss_carta__principe_di_montefalco___1.jpg -> capitolo 83 (boss_carta)
+c83_boss_sprite__principe_di_montefalco__1.jpg -> capitolo 83 (boss_sprite)
 c83_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 83 (map)
 c83_mob0__loyal_footman__super_deformed__1.jpg -> capitolo 83 (mob0)
 c83_mob0_carta__loyal_footman__fantasy_c_1.jpg -> capitolo 83 (mob0_carta)
 c83_mob1__noble_duelist__super_deformed__1.jpg -> capitolo 83 (mob1)
 c83_mob1_carta__noble_duelist__fantasy_c_1.jpg -> capitolo 83 (mob1_carta)
-c81_boss_carta__javert__villain_of_this__2.jpg -> variante ill_c81_b_v.jpg
-c81_boss_sprite__javert__boss__adult_man_2.jpg -> variante spr_c81_b_v.webp
-c81_mob1__sewer_thief__super_deformed_ch_2.jpg -> variante spr_c81_1_v.webp
-c81_mob1_carta__sewer_thief__fantasy_cre_2.jpg -> variante ill_c81_1_v.jpg
-c81_mob2__police_inspector_agent__super__2.jpg -> variante spr_c81_2_v.webp
-c81_mob2_carta__police_inspector_agent___2.jpg -> variante ill_c81_2_v.jpg
-c81_mob3__sewer_rat__super_deformed_chib_2.jpg -> variante spr_c81_3_v.webp
-c81_mob3_carta__sewer_rat__fantasy_creat_2.jpg -> variante ill_c81_3_v.jpg
-c81_recluta_suprema__jean_valjean__warri_2.jpg -> variante sup_jeanvaljean_v.jpg
-c82_bg__italian_risorgimento__garibaldi__2.jpg -> variante bg_c82_v.jpg
+c83_mob2__rebel_peasant__super_deformed__1.jpg -> capitolo 83 (mob2)
+c83_mob2_carta__rebel_peasant__fantasy_c_1.jpg -> capitolo 83 (mob2_carta)
+c83_mob3__hunting_hound__super_deformed__1.jpg -> capitolo 83 (mob3)
+c83_mob3_carta__hunting_hound__fantasy_c_1.jpg -> capitolo 83 (mob3_carta)
+c83_recluta_carta__rosalia__rogue_hero___1.jpg -> capitolo 83 (recluta_carta)
+c83_recluta_chibi__rosalia__rogue_hero___1.jpg -> capitolo 83 (recluta_chibi)
+c83_recluta_suprema__rosalia__rogue_hero_1.jpg -> capitolo 83 (recluta_suprema)
+c83_recluta_v1_carta__rosalia__rogue_her_1.jpg -> capitolo 83 (recluta_v1_carta)
+c83_recluta_v1_chibi__rosalia__rogue_her_1.jpg -> capitolo 83 (recluta_v1_chibi)
+c84_bg__american_civil_war__underground__1.jpg -> capitolo 84 (bg)
+c84_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 84 (map)
+c84_mob0__confederate_soldier__super_def_1.jpg -> capitolo 84 (mob0)
+c84_mob0_carta__confederate_soldier__fan_1.jpg -> capitolo 84 (mob0_carta)
+c84_mob1__slave_catcher__super_deformed__1.jpg -> capitolo 84 (mob1)
+c84_mob1_carta__slave_catcher__fantasy_c_1.jpg -> capitolo 84 (mob1_carta)
+c84_mob2__tracking_bloodhound__super_def_1.jpg -> capitolo 84 (mob2)
 c82_boss_carta__anita_garibaldi__villain_2.jpg -> variante ill_c82_b_v.jpg
 c82_boss_sprite__anita_garibaldi__boss___2.jpg -> variante spr_c82_b_v.webp
-c82_mob0__red_shirt_volunteer__super_def_2.jpg -> variante spr_c82_0_v.webp
-c82_mob0_carta__red_shirt_volunteer__fan_2.jpg -> variante ill_c82_0_v.jpg
-c82_mob1__bourbon_soldier__super_deforme_2.jpg -> variante spr_c82_1_v.webp
 c82_mob1_carta__bourbon_soldier__fantasy_2.jpg -> variante ill_c82_1_v.jpg
 c82_mob2__bersagliere__super_deformed_ch_2.jpg -> variante spr_c82_2_v.webp
 c82_mob2_carta__bersagliere__fantasy_cre_2.jpg -> variante ill_c82_2_v.jpg
@@ -132,42 +119,23 @@ c82_mob3__southern_brigand__super_deform_2.jpg -> variante spr_c82_3_v.webp
 c82_mob3_carta__southern_brigand__fantas_2.jpg -> variante ill_c82_3_v.jpg
 c82_recluta_suprema__camillo_benso_di_ca_2.jpg -> variante sup_cavour_v.jpg
 c83_bg__aristocratic_decadence__sicilian_2.jpg -> variante bg_c83_v.jpg
+c83_boss_carta__principe_di_montefalco___2.jpg -> variante ill_c83_b_v.jpg
+c83_boss_sprite__principe_di_montefalco__2.jpg -> variante spr_c83_b_v.webp
 c83_mob0__loyal_footman__super_deformed__2.jpg -> variante spr_c83_0_v.webp
 c83_mob0_carta__loyal_footman__fantasy_c_2.jpg -> variante ill_c83_0_v.jpg
 c83_mob1__noble_duelist__super_deformed__2.jpg -> variante spr_c83_1_v.webp
 c83_mob1_carta__noble_duelist__fantasy_c_2.jpg -> variante ill_c83_1_v.jpg
-item_23240__a_single_paris_barricades_of_2.jpg -> variante item_23240_v.jpg
-item_23241__a_single_paris_barricades_of_2.jpg -> variante item_23241_v.jpg
-item_23242__a_single_paris_barricades_of_2.jpg -> variante item_23242_v.jpg
-item_23243__a_single_paris_barricades_of_2.jpg -> variante item_23243_v.jpg
-item_23244__a_single_paris_barricades_of_2.jpg -> variante item_23244_v.jpg
-item_23245__a_single_paris_barricades_of_2.jpg -> variante item_23245_v.jpg
-item_23246__a_single_paris_barricades_of_2.jpg -> variante item_23246_v.jpg
-item_23247__a_single_paris_barricades_of_2.jpg -> variante item_23247_v.jpg
-item_23250__a_single_paris_barricades_of_2.jpg -> variante item_23250_v.jpg
-item_23251__a_single_paris_barricades_of_2.jpg -> variante item_23251_v.jpg
-item_23252__a_single_paris_barricades_of_2.jpg -> variante item_23252_v.jpg
-item_23253__a_single_paris_barricades_of_2.jpg -> variante item_23253_v.jpg
-item_23254__a_single_paris_barricades_of_2.jpg -> variante item_23254_v.jpg
-item_23255__a_single_paris_barricades_of_2.jpg -> variante item_23255_v.jpg
-item_23256__a_single_paris_barricades_of_2.jpg -> variante item_23256_v.jpg
-item_23257__a_single_paris_barricades_of_2.jpg -> variante item_23257_v.jpg
-item_23260__a_single_paris_barricades_of_2.jpg -> variante item_23260_v.jpg
-item_23261__a_single_paris_barricades_of_2.jpg -> variante item_23261_v.jpg
-item_23262__a_single_paris_barricades_of_2.jpg -> variante item_23262_v.jpg
-item_23263__a_single_paris_barricades_of_2.jpg -> variante item_23263_v.jpg
-item_23264__a_single_paris_barricades_of_2.jpg -> variante item_23264_v.jpg
-item_23265__a_single_paris_barricades_of_2.jpg -> variante item_23265_v.jpg
-item_23266__a_single_paris_barricades_of_2.jpg -> variante item_23266_v.jpg
-item_23267__a_single_paris_barricades_of_2.jpg -> variante item_23267_v.jpg
-item_23270__a_single_paris_barricades_of_2.jpg -> variante item_23270_v.jpg
-item_23271__a_single_paris_barricades_of_2.jpg -> variante item_23271_v.jpg
-item_23272__a_single_paris_barricades_of_2.jpg -> variante item_23272_v.jpg
-item_23273__a_single_paris_barricades_of_2.jpg -> variante item_23273_v.jpg
-item_23274__a_single_paris_barricades_of_2.jpg -> variante item_23274_v.jpg
-item_23275__a_single_paris_barricades_of_2.jpg -> variante item_23275_v.jpg
-item_23276__a_single_paris_barricades_of_2.jpg -> variante item_23276_v.jpg
-item_23277__a_single_paris_barricades_of_2.jpg -> variante item_23277_v.jpg
+c83_mob2__rebel_peasant__super_deformed__2.jpg -> variante spr_c83_2_v.webp
+c83_mob2_carta__rebel_peasant__fantasy_c_2.jpg -> variante ill_c83_2_v.jpg
+c83_mob3__hunting_hound__super_deformed__2.jpg -> variante spr_c83_3_v.webp
+c83_mob3_carta__hunting_hound__fantasy_c_2.jpg -> variante ill_c83_3_v.jpg
+c83_recluta_suprema__rosalia__rogue_hero_2.jpg -> variante sup_rosalia_v.jpg
+c84_bg__american_civil_war__underground__2.jpg -> variante bg_c84_v.jpg
+c84_mob0__confederate_soldier__super_def_2.jpg -> variante spr_c84_0_v.webp
+c84_mob0_carta__confederate_soldier__fan_2.jpg -> variante ill_c84_0_v.jpg
+c84_mob1__slave_catcher__super_deformed__2.jpg -> variante spr_c84_1_v.webp
+c84_mob1_carta__slave_catcher__fantasy_c_2.jpg -> variante ill_c84_1_v.jpg
+c84_mob2__tracking_bloodhound__super_def_2.jpg -> variante spr_c84_2_v.webp
 item_23280__a_single_italian_risorgiment_2.jpg -> variante item_23280_v.jpg
 item_23281__a_single_italian_risorgiment_2.jpg -> variante item_23281_v.jpg
 item_23282__a_single_italian_risorgiment_2.jpg -> variante item_23282_v.jpg
@@ -200,3 +168,35 @@ item_23314__a_single_italian_risorgiment_2.jpg -> variante item_23314_v.jpg
 item_23315__a_single_italian_risorgiment_2.jpg -> variante item_23315_v.jpg
 item_23316__a_single_italian_risorgiment_2.jpg -> variante item_23316_v.jpg
 item_23317__a_single_italian_risorgiment_2.jpg -> variante item_23317_v.jpg
+item_23320__a_single_aristocratic_decade_2.jpg -> variante item_23320_v.jpg
+item_23321__a_single_aristocratic_decade_2.jpg -> variante item_23321_v.jpg
+item_23322__a_single_aristocratic_decade_2.jpg -> variante item_23322_v.jpg
+item_23323__a_single_aristocratic_decade_2.jpg -> variante item_23323_v.jpg
+item_23324__a_single_aristocratic_decade_2.jpg -> variante item_23324_v.jpg
+item_23325__a_single_aristocratic_decade_2.jpg -> variante item_23325_v.jpg
+item_23326__a_single_aristocratic_decade_2.jpg -> variante item_23326_v.jpg
+item_23327__a_single_aristocratic_decade_2.jpg -> variante item_23327_v.jpg
+item_23330__a_single_aristocratic_decade_2.jpg -> variante item_23330_v.jpg
+item_23331__a_single_aristocratic_decade_2.jpg -> variante item_23331_v.jpg
+item_23332__a_single_aristocratic_decade_2.jpg -> variante item_23332_v.jpg
+item_23333__a_single_aristocratic_decade_2.jpg -> variante item_23333_v.jpg
+item_23334__a_single_aristocratic_decade_2.jpg -> variante item_23334_v.jpg
+item_23335__a_single_aristocratic_decade_2.jpg -> variante item_23335_v.jpg
+item_23336__a_single_aristocratic_decade_2.jpg -> variante item_23336_v.jpg
+item_23337__a_single_aristocratic_decade_2.jpg -> variante item_23337_v.jpg
+item_23340__a_single_aristocratic_decade_2.jpg -> variante item_23340_v.jpg
+item_23341__a_single_aristocratic_decade_2.jpg -> variante item_23341_v.jpg
+item_23342__a_single_aristocratic_decade_2.jpg -> variante item_23342_v.jpg
+item_23343__a_single_aristocratic_decade_2.jpg -> variante item_23343_v.jpg
+item_23344__a_single_aristocratic_decade_2.jpg -> variante item_23344_v.jpg
+item_23345__a_single_aristocratic_decade_2.jpg -> variante item_23345_v.jpg
+item_23346__a_single_aristocratic_decade_2.jpg -> variante item_23346_v.jpg
+item_23347__a_single_aristocratic_decade_2.jpg -> variante item_23347_v.jpg
+item_23350__a_single_aristocratic_decade_2.jpg -> variante item_23350_v.jpg
+item_23351__a_single_aristocratic_decade_2.jpg -> variante item_23351_v.jpg
+item_23352__a_single_aristocratic_decade_2.jpg -> variante item_23352_v.jpg
+item_23353__a_single_aristocratic_decade_2.jpg -> variante item_23353_v.jpg
+item_23354__a_single_aristocratic_decade_2.jpg -> variante item_23354_v.jpg
+item_23355__a_single_aristocratic_decade_2.jpg -> variante item_23355_v.jpg
+item_23356__a_single_aristocratic_decade_2.jpg -> variante item_23356_v.jpg
+item_23357__a_single_aristocratic_decade_2.jpg -> variante item_23357_v.jpg
