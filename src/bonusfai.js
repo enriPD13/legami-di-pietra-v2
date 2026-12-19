@@ -13,7 +13,7 @@ BONUS_FAI.forEach(B=>{const k=B.key,p=B.pre,N=B.lv.length,art=f=>ARTF.has(f);
  const mob=B.mob.map((n,i)=>{const id=p+'_'+i,a=art('spr_'+id+'.webp');EN[id]={n,img:a?id:BF_PH[i],col:'#ffd27a',elite:i>=2?1:0,...(art('ill_'+id+'.jpg')?{ill:id}:{})};
   if(a&&art('spr_'+id+'_v.webp'))EN[id+'v']={...EN[id],n:n+' alfa',img:id+'_v',...(art('ill_'+id+'_v.jpg')?{ill:id+'_v'}:{}),alfa:1};return id});
  const bid=p+'_b';EN[bid]={n:B.boss,img:art('spr_'+bid+'.webp')?bid:BF_PHB,col:'#ff8a5a',boss:1,...(art('ill_'+bid+'.jpg')?{ill:bid}:{})};
- [...mob,bid].forEach(id=>[EN[id].img,EN[id+'v']&&EN[id+'v'].img].filter(Boolean).forEach(im=>{if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp'}}));
+ [...mob,bid].forEach(id=>[EN[id].img,EN[id+'v']&&EN[id+'v'].img].filter(Boolean).forEach(im=>{if(!IMG[im]){IMG[im]=new Image();IMG[im].dataset.src='img/spr_'+im+'.webp'}}));
  /* il mondo */
  BCH[k]={n:B.n,lab:'Mondo bonus',t:'Capitolo bonus',bg:art('bg_'+p+'.jpg')?p:null,map:art('map_'+p+'.jpg')?'map_'+p:'bg_map',tint:art('bg_'+p+'.jpg')?null:['#c08aff',.3],d:B.d||'Un capitolo bonus fuori dalla storia.'};
  BONUS_AT[k]=B.need+1;if(!BONUS_ORDER.includes(k))BONUS_ORDER.push(k);

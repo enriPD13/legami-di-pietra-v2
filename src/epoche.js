@@ -145,7 +145,7 @@ Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
  /* forma «alfa» del nemico dall'immagine di riserva (spr_cNN_N_v): compare nei livelli 4-7, un po' più forte */
  L.mob.forEach(k=>{if(ARTF.has('spr_'+k+'_v.webp'))EN[k+'v']={...EN[k],n:EN[k].n+' alfa',img:k+'_v',...(ARTF.has('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1}});
- [...L.mob,L.bs,...L.mob.filter(k=>EN[k+'v']).map(k=>k+'_v'),...(ARTF.has('spr_'+L.bs+'_v.webp')?[L.bs+'_v']:[])].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}})});
+ [...L.mob,L.bs,...L.mob.filter(k=>EN[k+'v']).map(k=>k+'_v'),...(ARTF.has('spr_'+L.bs+'_v.webp')?[L.bs+'_v']:[])].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].dataset.src='img/spr_'+k+'.webp'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 /* ogni capitolo, anche i filler, ha 7 livelli: ai filler (5 livelli) se ne aggiungono 2 prima del boss.

@@ -293,8 +293,10 @@ const STAGES=[
  {ch:3,id:'3-4',at:[30,44],n:'Torre della Campana',d:'Ogni volta che la campana suona, un\'isola si sposta. Nerea vuole sapere chi tira la corda.',par:13,gold:3300,exp:580,foe:'mudS',waves:[[e('goblinS',3400,1000,2,0,'earth'),e('goblinS',3400,1000,2,0,'earth'),e('mudS',4600,960,3,0,'light')],[e('orcS',7400,1160,3,100,'light'),e('orcS',7400,1160,3,100,'light')],[e('mudK',5200,1020,2,60,'earth'),e('mudS',5200,1020,2,60,'light')]]},
  {ch:3,id:'3-5',at:[51,13],n:'Guglia di Cristallo',d:'La guglia canta quando la tocchi. Il canto arriva fino al palazzo al centro del cielo.',par:14,gold:3700,exp:640,foe:'orcS',waves:[[e('mudK',5000,1040,3,0,'earth'),e('goblinS',3600,1060,2,0,'earth'),e('mudS',5000,1040,3,0,'light')],[e('orcS',8200,1240,3,110,'light'),e('mudK',5000,1040,3,0,'earth')],[e('orcS',9600,1320,2,130,'light')]]},
  {ch:3,id:'3-6',at:[48,37],n:'Palazzo Sospeso',d:'Il Treant di cristallo è nato dai semi del primo Treant, portati dal vento fin quassù. Custodisce la terza Pietra.',par:16,gold:6000,exp:720,boss:1,foe:'treantC',waves:[[e('orcS',8000,1200,3,100,'light'),e('mudS',5200,1060,3,0,'light')],[e('treantC',42000,2100,3,200,'light'),e('goblinS',3800,1080,2,0,'earth')]]}];
-Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].src='img/spr_'+f.img+'.webp'}});
-function spriteOf(f){const b=IMG[f.img];return b&&b.complete&&b.naturalWidth?b:null}
+Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].dataset.src='img/spr_'+f.img+'.webp'}});
+/* immagini caricate solo quando servono (prima si scaricavano tutte all'avvio: ~1400 file e schermata bianca lunga) */
+function ldI(im){if(im&&!im.getAttribute('src')&&im.dataset&&im.dataset.src)im.src=im.dataset.src;return im}
+function spriteOf(f){const b=ldI(IMG[f.img]);return b&&b.complete&&b.naturalWidth?b:null}
 /*@STORY*/
 /*@RECLUTE*/
 /* mondi oltre i portali: ogni mondo è un episodio di 3 livelli con nemici e scenario propri */
@@ -326,10 +328,10 @@ const WCH={
  sengoku:{n:'Giappone feudale',t:'Epoche storiche',tint:['#c83a3a',.32],gim:'lock',gn:'Sigilli del clan',ga:'ai sigilli del clan',wk:'earth',g:'linear-gradient(135deg,#2a0a0a,#c83a3a 50%,#f0d8a0)',
   d:'Castelli, risaie e clan in guerra. Il Collezionista si è fatto assumere come consigliere di un signore della guerra.',foes:'ashigaru, ronin, tengu; boss: il Signore senza volto',
   mob:['Ashigaru','Ronin','Tengu','Samurai corazzato'],boss:'Signore senza volto'}};
-['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp'}});
+['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].dataset.src='img/spr_'+k+'.webp'}});
 const BCH={};/* mondi bonus del menu Battaglia (riempito in epoche.js e guest.js) */
 const chInfo=ch=>CHAPTERS[ch]||BCH[ch]||WCH[ch];
-Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp'}})});
+Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].dataset.src='img/spr_'+key+'.webp'}})});
 /* i mondi diventano i capitoli 4-11, in ordine di difficoltà crescente */
 Object.assign(SPK,{eco:{n:'Eco del Collezionista',img:'pt_collezionista',cut:1,side:'r'}});
 const CH_ORDER=['roma','egitto','grecia','sengoku','anime','heroes','neon','orbit'];

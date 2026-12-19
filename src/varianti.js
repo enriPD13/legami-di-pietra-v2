@@ -8,7 +8,7 @@
 
 /* ---- seconda fase dei boss: sotto metà vita il boss cambia aspetto e si infuria (+15% attacco) ---- */
 const bossV=f=>f&&f.boss&&!f.ph2&&ARTF.has('spr_'+f.img+'_v.webp');
-Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[f.img+'_v']){IMG[f.img+'_v']=new Image();IMG[f.img+'_v'].src='img/spr_'+f.img+'_v.webp'}});
+Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[f.img+'_v']){IMG[f.img+'_v']=new Image();IMG[f.img+'_v'].dataset.src='img/spr_'+f.img+'_v.webp'}});
 {const hf=hitFoe;hitFoe=function(f,dmg,el,big){hf(f,dmg,el,big);
  if(bossV(f)&&!f.dead&&f.hp>0&&f.hp<=f.max/2){f.ph2=1;f.img=f.img+'_v';f.atk=Math.round(f.atk*1.15);
   if(f.ill&&ARTF.has('ill_'+f.ill+'_v.jpg')){f.ill=f.ill+'_v';const sp=$('splash');sp.innerHTML=`<div><img src="img/ill_${f.ill}.jpg" alt=""><b>${esc(f.n)}</b><div class="note">Seconda fase · attacco +15%</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),1600)}

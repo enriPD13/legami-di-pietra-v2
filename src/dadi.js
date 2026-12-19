@@ -105,7 +105,7 @@ SUP.rubina={n:'Doppio Sei',k:'skill',need:3,c:['#d8203a','#ffd21a'],p:'gold',d:'
  if(d1===d2){SUPS.crit=2;float(150,370,'Doppio! Critici garantiti','#ffe27a',1)}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,SUP.rubina.c[1],10,4));await sleep(450)}}
 A.rubinaChibi=ntArt('spr_rc_rubina.webp')?'img/spr_rc_rubina.webp':rcPh('Rubina',4,240,300);A.rubinaCard=ntArt('hero_rubinaCard.jpg')?'img/hero_rubinaCard.jpg':rcPh('Rubina',4,480,720,1);
-if(typeof HIMG==='object'){HIMG.rubina=new Image();HIMG.rubina.src=A.rubinaChibi}
+if(typeof HIMG==='object'){HIMG.rubina=new Image();HIMG.rubina.dataset.src=A.rubinaChibi}
 if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
 

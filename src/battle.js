@@ -30,7 +30,7 @@ const cx=c=>OX+c*DX,cy=(c,r)=>OY+r*DY+(c%2?DY/2:0);
 const BLOCK_ICON=blockIcon(R-3);
 let grid=[],chain=[],drag=false,parts=[],texts=[],fx=[],shake=0,flash=0,t=0,busy=true,running=false;
 let team,foes=[],wave,combo=-1,PERM,railPos=0,rail=null,bag=[],stage=null,stageIdx=0,moves=0,target=0;
-const HIMG={};HEROES.forEach(h=>{HIMG[h.id]=new Image();HIMG[h.id].src=A[h.chibi]});
+const HIMG={};HEROES.forEach(h=>{HIMG[h.id]=new Image();HIMG[h.id].dataset.src=A[h.chibi]});
 /* squadra in battaglia: 4 posizioni fisse (retro sx/dx, fronte sx/dx), lo stesso colore può ripetersi */
 const POS=[[62,302],[188,302],[118,350],[226,350]];let TEAM=[],guard=0,GT={},BS={};
 const hasPs=id=>TEAM.filter(u=>u.ps===id).length;
@@ -59,10 +59,10 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
-function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
+function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);S.team.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
  const p=START[Math.random()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes);
  grid=[...Array(COLS)].map(()=>[]);CELLS.forEach(([c,r],k)=>{grid[c][r]={...fromCode(codes[k]),y:cy(c,r)-420-r*24}});
- TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:HIMG[id],lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
+ TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:ldI(HIMG[id]),lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
  {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}guard=0;
  TEAM.forEach(u=>{const g=gearStats(u.h);u.crit=g.crit;u.cx=1.5;u.ab=g.ab.filter(a=>a.t==='a').map(a=>({...a,c:a.cd}));u.pf={};g.ab.filter(a=>a.t==='p').forEach(a=>u.pf[a.fx]=(u.pf[a.fx]||0)+(a.v||1));if(u.pf.deadly)u.cx=u.pf.deadly;u.cd=Math.max(0,u.cd-g.rapid)});
  GT={...teamGear(S.team),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
@@ -204,8 +204,8 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
 /* disegno */
-const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean),...STAGES.map(s=>s.bgv).filter(Boolean),...Object.values(BCH).map(c=>c.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].src='img/bg_'+k+'.jpg'});
-function scene(){const wb=WBG[stage.bgv||chInfo(stage.ch).bg];/* bgv: sfondo alternativo dei livelli 4-7 */const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,365-.585*bh),SZ,bh)/* capitoli 1-3: il bordo anteriore della piattaforma di pietra (58% dell'immagine) sotto i piedi dei personaggi */}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
+const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean),...STAGES.map(s=>s.bgv).filter(Boolean),...Object.values(BCH).map(c=>c.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].dataset.src='img/bg_'+k+'.jpg'});
+function scene(){const wb=ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);/* bgv: sfondo alternativo dei livelli 4-7 */const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,365-.585*bh),SZ,bh)/* capitoli 1-3: il bordo anteriore della piattaforma di pietra (58% dell'immagine) sotto i piedi dei personaggi */}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
  const tn=!(wb&&wb.naturalWidth)&&chInfo(stage.ch).tint;if(tn){ctx.save();ctx.globalCompositeOperation='color';ctx.globalAlpha=tn[1];ctx.fillStyle=tn[0];ctx.fillRect(0,-DYT,W,430+DYT);ctx.globalCompositeOperation='soft-light';ctx.globalAlpha=tn[1]*.8;ctx.fillRect(0,-DYT,W,430+DYT);ctx.restore()}
  const v=ctx.createLinearGradient(0,-DYT,0,120-DYT);v.addColorStop(0,'#0008');v.addColorStop(1,'#0000');ctx.fillStyle=v;ctx.fillRect(0,-DYT,W,120);
  for(let i=0;i<9;i++){ctx.fillStyle=`rgba(160,255,230,${.35+.3*Math.sin(t/25+i*2)})`;ctx.beginPath();ctx.arc((i*61+t*.3)%W,180+70*Math.sin(i+t/80),2,0,7);ctx.fill()}}

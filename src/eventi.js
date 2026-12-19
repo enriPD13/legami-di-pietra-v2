@@ -29,8 +29,8 @@ const xmArt=f=>ARTF.has(f);
 const XM_EN=[['xm_0','Pupazzo di neve furioso','mudN',0,0],['xm_1','Soldatino schiaccianoci','roma_3',0,0],['xm_2','Omino di pan di zenzero','goblinS',1,0],
  ['xm_3','Renna stregata','egitto_1',1,0],['xm_m','Re dei Topi','orc2',0,1],['xm_b','Babbo Natale','heroes_b',0,1]];
 XM_EN.forEach(([k,n,ph,el,bo])=>{const art=xmArt('spr_'+k+'.webp');EN[k]={n,img:art?k:ph,col:bo?'#ff8a5a':'#ffd27a',...(el?{elite:1}:{}),...(bo?{boss:1}:{}),...(xmArt('ill_'+k+'.jpg')?{ill:k}:{})};
- const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp'}
- if(art&&xmArt('spr_'+k+'_v.webp')){EN[k+'v']={...EN[k],n:n+(bo?'':' alfa'),img:k+'_v',...(xmArt('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1};IMG[k+'_v']=new Image();IMG[k+'_v'].src='img/spr_'+k+'_v.webp'}});
+ const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].dataset.src='img/spr_'+im+'.webp'}
+ if(art&&xmArt('spr_'+k+'_v.webp')){EN[k+'v']={...EN[k],n:n+(bo?'':' alfa'),img:k+'_v',...(xmArt('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1};IMG[k+'_v']=new Image();IMG[k+'_v'].dataset.src='img/spr_'+k+'_v.webp'}});
 
 /* ---- personaggi dei dialoghi ---- */
 const xmPt=(k,n,ph,col,img)=>{SPK[k]=xmArt(img+'.jpg')?{n,img,side:'r'}:{n,ph,col,side:'r'}};
@@ -150,7 +150,7 @@ XM_D.forEach((D,d)=>{const k='XN'+d,art=xmArt('bg_xm.jpg');
 const xmSeen=(s,x)=>[0,1,2].some(d=>S.seen['xm-'+d+'-'+s+x]);
 {const ss=startStage;startStage=function(i){const t=STAGES[i];
  if(t&&t.xm){['p','o'].forEach(x=>{if(xmSeen(t.xs,x))[0,1,2].forEach(d=>S.seen['xm-'+d+'-'+t.xs+x]=1)});
-  const bg=chInfo(t.ch).bg;if(bg&&typeof WBG!=='undefined'&&!WBG[bg]){WBG[bg]=new Image();WBG[bg].src='img/bg_'+bg+'.jpg'}}
+  const bg=chInfo(t.ch).bg;if(bg&&typeof WBG!=='undefined'&&!WBG[bg]){WBG[bg]=new Image();WBG[bg].dataset.src='img/bg_'+bg+'.jpg'}}
  xmGems(!!(t&&t.xm));const r=ss(i);
  if(Array.isArray(TEAM))TEAM.forEach(u=>{if(skinOn(u.h)&&skinChibi(u.id)&&hver(u.h)!=='v'){const im=new Image();im.src=skinChibi(u.id);u.img=im}});return r}}
 
