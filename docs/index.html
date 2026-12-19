@@ -1372,10 +1372,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.765 · aggiornato il 19/12/2026 15:54</div>
+<div id="verTag">v2.767 · aggiornato il 19/12/2026 16:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261219155426';if(location.protocol==='file:')return;
+(function(){var B='20261219160422';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1840,8 +1840,10 @@ const STAGES=[
  {ch:3,id:'3-4',at:[30,44],n:'Torre della Campana',d:'Ogni volta che la campana suona, un\'isola si sposta. Nerea vuole sapere chi tira la corda.',par:13,gold:3300,exp:580,foe:'mudS',waves:[[e('goblinS',3400,1000,2,0,'earth'),e('goblinS',3400,1000,2,0,'earth'),e('mudS',4600,960,3,0,'light')],[e('orcS',7400,1160,3,100,'light'),e('orcS',7400,1160,3,100,'light')],[e('mudK',5200,1020,2,60,'earth'),e('mudS',5200,1020,2,60,'light')]]},
  {ch:3,id:'3-5',at:[51,13],n:'Guglia di Cristallo',d:'La guglia canta quando la tocchi. Il canto arriva fino al palazzo al centro del cielo.',par:14,gold:3700,exp:640,foe:'orcS',waves:[[e('mudK',5000,1040,3,0,'earth'),e('goblinS',3600,1060,2,0,'earth'),e('mudS',5000,1040,3,0,'light')],[e('orcS',8200,1240,3,110,'light'),e('mudK',5000,1040,3,0,'earth')],[e('orcS',9600,1320,2,130,'light')]]},
  {ch:3,id:'3-6',at:[48,37],n:'Palazzo Sospeso',d:'Il Treant di cristallo è nato dai semi del primo Treant, portati dal vento fin quassù. Custodisce la terza Pietra.',par:16,gold:6000,exp:720,boss:1,foe:'treantC',waves:[[e('orcS',8000,1200,3,100,'light'),e('mudS',5200,1060,3,0,'light')],[e('treantC',42000,2100,3,200,'light'),e('goblinS',3800,1080,2,0,'earth')]]}];
-Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].src='img/spr_'+f.img+'.webp?v=9'}});
-function spriteOf(f){const b=IMG[f.img];return b&&b.complete&&b.naturalWidth?b:null}
+Object.entries(EN).forEach(([k,f])=>{if(!IMG[f.img]){IMG[f.img]=new Image();IMG[f.img].dataset.src='img/spr_'+f.img+'.webp?v=9'}});
+/* immagini caricate solo quando servono (prima si scaricavano tutte all'avvio: ~1400 file e schermata bianca lunga) */
+function ldI(im){if(im&&!im.getAttribute('src')&&im.dataset&&im.dataset.src)im.src=im.dataset.src;return im}
+function spriteOf(f){const b=ldI(IMG[f.img]);return b&&b.complete&&b.naturalWidth?b:null}
 /* ===== STORIA =====
    Tutti i testi narrativi del gioco: chi parla (SPK), dialoghi dei capitoli 1-3 (STORY), dei mondi 4-11 (WSTORY, CH_EXTRA),
    citazioni (QUOTES), nomi e descrizioni delle tappe 7 (ST7), gag di Gnocco (GNOCCO), incontri e ingressi delle reclute (RSTORY).
@@ -3114,10 +3116,10 @@ const WCH={
  sengoku:{n:'Giappone feudale',t:'Epoche storiche',tint:['#c83a3a',.32],gim:'lock',gn:'Sigilli del clan',ga:'ai sigilli del clan',wk:'earth',g:'linear-gradient(135deg,#2a0a0a,#c83a3a 50%,#f0d8a0)',
   d:'Castelli, risaie e clan in guerra. Il Collezionista si è fatto assumere come consigliere di un signore della guerra.',foes:'ashigaru, ronin, tengu; boss: il Signore senza volto',
   mob:['Ashigaru','Ronin','Tengu','Samurai corazzato'],boss:'Signore senza volto'}};
-['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=9'}});
+['shadow_orc','shadow_goblin','shadow_mudN','shadow_orc2','shadow_treant'].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].dataset.src='img/spr_'+k+'.webp?v=9'}});
 const BCH={};/* mondi bonus del menu Battaglia (riempito in epoche.js e guest.js) */
 const chInfo=ch=>CHAPTERS[ch]||BCH[ch]||WCH[ch];
-Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].src='img/spr_'+key+'.webp?v=9'}})});
+Object.keys(WCH).forEach(k=>{const w=WCH[k];w.mob.forEach((n,i)=>EN[k+'_'+i]={n,img:k+'_'+i,col:'#ffd27a',elite:i>=2?1:0});EN[k+'_b']={n:w.boss,img:k+'_b',col:'#ff8a5a',boss:1};[0,1,2,3,'b'].forEach(j=>{const key=k+'_'+j;if(!IMG[key]){IMG[key]=new Image();IMG[key].dataset.src='img/spr_'+key+'.webp?v=9'}})});
 /* i mondi diventano i capitoli 4-11, in ordine di difficoltà crescente */
 Object.assign(SPK,{eco:{n:'Eco del Collezionista',img:'pt_collezionista',cut:1,side:'r'}});
 const CH_ORDER=['roma','egitto','grecia','sengoku','anime','heroes','neon','orbit'];
@@ -4830,7 +4832,7 @@ Object.entries(EP_ART).forEach(([c,mob])=>{const E=EPOCHE[c-4],L=EP_LOOK[E.key],
  Object.assign(L,{bg:p,map:'map_'+p,tint:null,bs:p+'_b',mob:mob.map((n,i)=>{const k=p+'_'+i;EN[k]={n,img:k,...(EP_NOCARD.has(+c)?{}:{ill:k}),col:'#ffd27a',elite:i>=2?1:0};return k})});
  /* forma «alfa» del nemico dall'immagine di riserva (spr_cNN_N_v): compare nei livelli 4-7, un po' più forte */
  L.mob.forEach(k=>{if(ARTF.has('spr_'+k+'_v.webp'))EN[k+'v']={...EN[k],n:EN[k].n+' alfa',img:k+'_v',...(ARTF.has('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1}});
- [...L.mob,L.bs,...L.mob.filter(k=>EN[k+'v']).map(k=>k+'_v'),...(ARTF.has('spr_'+L.bs+'_v.webp')?[L.bs+'_v']:[])].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].src='img/spr_'+k+'.webp?v=9'}})});
+ [...L.mob,L.bs,...L.mob.filter(k=>EN[k+'v']).map(k=>k+'_v'),...(ARTF.has('spr_'+L.bs+'_v.webp')?[L.bs+'_v']:[])].forEach(k=>{if(!IMG[k]){IMG[k]=new Image();IMG[k].dataset.src='img/spr_'+k+'.webp?v=9'}})});
 /* i capitoli */
 const recruited=id=>!!(stoS().rec||{})[id]&&!stoS().f['morto_'+id];
 /* ogni capitolo, anche i filler, ha 7 livelli: ai filler (5 livelli) se ne aggiungono 2 prima del boss.
@@ -5047,8 +5049,8 @@ const xmArt=f=>ARTF.has(f);
 const XM_EN=[['xm_0','Pupazzo di neve furioso','mudN',0,0],['xm_1','Soldatino schiaccianoci','roma_3',0,0],['xm_2','Omino di pan di zenzero','goblinS',1,0],
  ['xm_3','Renna stregata','egitto_1',1,0],['xm_m','Re dei Topi','orc2',0,1],['xm_b','Babbo Natale','heroes_b',0,1]];
 XM_EN.forEach(([k,n,ph,el,bo])=>{const art=xmArt('spr_'+k+'.webp');EN[k]={n,img:art?k:ph,col:bo?'#ff8a5a':'#ffd27a',...(el?{elite:1}:{}),...(bo?{boss:1}:{}),...(xmArt('ill_'+k+'.jpg')?{ill:k}:{})};
- const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp?v=9'}
- if(art&&xmArt('spr_'+k+'_v.webp')){EN[k+'v']={...EN[k],n:n+(bo?'':' alfa'),img:k+'_v',...(xmArt('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1};IMG[k+'_v']=new Image();IMG[k+'_v'].src='img/spr_'+k+'_v.webp?v=9'}});
+ const im=EN[k].img;if(!IMG[im]){IMG[im]=new Image();IMG[im].dataset.src='img/spr_'+im+'.webp?v=9'}
+ if(art&&xmArt('spr_'+k+'_v.webp')){EN[k+'v']={...EN[k],n:n+(bo?'':' alfa'),img:k+'_v',...(xmArt('ill_'+k+'_v.jpg')?{ill:k+'_v'}:{}),alfa:1};IMG[k+'_v']=new Image();IMG[k+'_v'].dataset.src='img/spr_'+k+'_v.webp?v=9'}});
 
 /* ---- personaggi dei dialoghi ---- */
 const xmPt=(k,n,ph,col,img)=>{SPK[k]=xmArt(img+'.jpg')?{n,img,side:'r'}:{n,ph,col,side:'r'}};
@@ -5168,7 +5170,7 @@ XM_D.forEach((D,d)=>{const k='XN'+d,art=xmArt('bg_xm.jpg');
 const xmSeen=(s,x)=>[0,1,2].some(d=>S.seen['xm-'+d+'-'+s+x]);
 {const ss=startStage;startStage=function(i){const t=STAGES[i];
  if(t&&t.xm){['p','o'].forEach(x=>{if(xmSeen(t.xs,x))[0,1,2].forEach(d=>S.seen['xm-'+d+'-'+t.xs+x]=1)});
-  const bg=chInfo(t.ch).bg;if(bg&&typeof WBG!=='undefined'&&!WBG[bg]){WBG[bg]=new Image();WBG[bg].src='img/bg_'+bg+'.jpg'}}
+  const bg=chInfo(t.ch).bg;if(bg&&typeof WBG!=='undefined'&&!WBG[bg]){WBG[bg]=new Image();WBG[bg].dataset.src='img/bg_'+bg+'.jpg'}}
  xmGems(!!(t&&t.xm));const r=ss(i);
  if(Array.isArray(TEAM))TEAM.forEach(u=>{if(skinOn(u.h)&&skinChibi(u.id)&&hver(u.h)!=='v'){const im=new Image();im.src=skinChibi(u.id);u.img=im}});return r}}
 
@@ -5305,7 +5307,7 @@ BONUS_FAI.forEach(B=>{const k=B.key,p=B.pre,N=B.lv.length,art=f=>ARTF.has(f);
  const mob=B.mob.map((n,i)=>{const id=p+'_'+i,a=art('spr_'+id+'.webp');EN[id]={n,img:a?id:BF_PH[i],col:'#ffd27a',elite:i>=2?1:0,...(art('ill_'+id+'.jpg')?{ill:id}:{})};
   if(a&&art('spr_'+id+'_v.webp'))EN[id+'v']={...EN[id],n:n+' alfa',img:id+'_v',...(art('ill_'+id+'_v.jpg')?{ill:id+'_v'}:{}),alfa:1};return id});
  const bid=p+'_b';EN[bid]={n:B.boss,img:art('spr_'+bid+'.webp')?bid:BF_PHB,col:'#ff8a5a',boss:1,...(art('ill_'+bid+'.jpg')?{ill:bid}:{})};
- [...mob,bid].forEach(id=>[EN[id].img,EN[id+'v']&&EN[id+'v'].img].filter(Boolean).forEach(im=>{if(!IMG[im]){IMG[im]=new Image();IMG[im].src='img/spr_'+im+'.webp?v=9'}}));
+ [...mob,bid].forEach(id=>[EN[id].img,EN[id+'v']&&EN[id+'v'].img].filter(Boolean).forEach(im=>{if(!IMG[im]){IMG[im]=new Image();IMG[im].dataset.src='img/spr_'+im+'.webp?v=9'}}));
  /* il mondo */
  BCH[k]={n:B.n,lab:'Mondo bonus',t:'Capitolo bonus',bg:art('bg_'+p+'.jpg')?p:null,map:art('map_'+p+'.jpg')?'map_'+p:'bg_map',tint:art('bg_'+p+'.jpg')?null:['#c08aff',.3],d:B.d||'Un capitolo bonus fuori dalla storia.'};
  BONUS_AT[k]=B.need+1;if(!BONUS_ORDER.includes(k))BONUS_ORDER.push(k);
@@ -5374,7 +5376,7 @@ const cx=c=>OX+c*DX,cy=(c,r)=>OY+r*DY+(c%2?DY/2:0);
 const BLOCK_ICON=blockIcon(R-3);
 let grid=[],chain=[],drag=false,parts=[],texts=[],fx=[],shake=0,flash=0,t=0,busy=true,running=false;
 let team,foes=[],wave,combo=-1,PERM,railPos=0,rail=null,bag=[],stage=null,stageIdx=0,moves=0,target=0;
-const HIMG={};HEROES.forEach(h=>{HIMG[h.id]=new Image();HIMG[h.id].src=A[h.chibi]});
+const HIMG={};HEROES.forEach(h=>{HIMG[h.id]=new Image();HIMG[h.id].dataset.src=A[h.chibi]});
 /* squadra in battaglia: 4 posizioni fisse (retro sx/dx, fronte sx/dx), lo stesso colore può ripetersi */
 const POS=[[62,302],[188,302],[118,350],[226,350]];let TEAM=[],guard=0,GT={},BS={};
 const hasPs=id=>TEAM.filter(u=>u.ps===id).length;
@@ -5403,10 +5405,10 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=9" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
-function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
+function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);S.team.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
  const p=START[Math.random()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes);
  grid=[...Array(COLS)].map(()=>[]);CELLS.forEach(([c,r],k)=>{grid[c][r]={...fromCode(codes[k]),y:cy(c,r)-420-r*24}});
- TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:HIMG[id],lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
+ TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:ldI(HIMG[id]),lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
  {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}guard=0;
  TEAM.forEach(u=>{const g=gearStats(u.h);u.crit=g.crit;u.cx=1.5;u.ab=g.ab.filter(a=>a.t==='a').map(a=>({...a,c:a.cd}));u.pf={};g.ab.filter(a=>a.t==='p').forEach(a=>u.pf[a.fx]=(u.pf[a.fx]||0)+(a.v||1));if(u.pf.deadly)u.cx=u.pf.deadly;u.cd=Math.max(0,u.cd-g.rapid)});
  GT={...teamGear(S.team),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
@@ -5548,8 +5550,8 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[]
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
 /* disegno */
-const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean),...STAGES.map(s=>s.bgv).filter(Boolean),...Object.values(BCH).map(c=>c.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].src='img/bg_'+k+'.jpg'});
-function scene(){const wb=WBG[stage.bgv||chInfo(stage.ch).bg];/* bgv: sfondo alternativo dei livelli 4-7 */const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,365-.585*bh),SZ,bh)/* capitoli 1-3: il bordo anteriore della piattaforma di pietra (58% dell'immagine) sotto i piedi dei personaggi */}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
+const WBG={};[...new Set(['roma','egitto','neon','heroes','orbit','anime','grecia','sengoku',...Object.values(EP_LOOK).map(l=>l.bg).filter(Boolean),...STAGES.map(s=>s.bgv).filter(Boolean),...Object.values(BCH).map(c=>c.bg).filter(Boolean)])].forEach(k=>{WBG[k]=new Image();WBG[k].dataset.src='img/bg_'+k+'.jpg'});
+function scene(){const wb=ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);/* bgv: sfondo alternativo dei livelli 4-7 */const SZ=Math.max(W,430+DYT);if(wb&&wb.complete&&wb.naturalWidth){ctx.drawImage(wb,(W-SZ)/2,430-SZ,SZ,SZ)}else if(BG.complete&&BG.naturalWidth){const bh=SZ*BG.naturalHeight/BG.naturalWidth;ctx.drawImage(BG,(W-SZ)/2,Math.min(-DYT,365-.585*bh),SZ,bh)/* capitoli 1-3: il bordo anteriore della piattaforma di pietra (58% dell'immagine) sotto i piedi dei personaggi */}else{ctx.fillStyle='#1d2a3a';ctx.fillRect(0,-DYT,W,430+DYT)}
  const tn=!(wb&&wb.naturalWidth)&&chInfo(stage.ch).tint;if(tn){ctx.save();ctx.globalCompositeOperation='color';ctx.globalAlpha=tn[1];ctx.fillStyle=tn[0];ctx.fillRect(0,-DYT,W,430+DYT);ctx.globalCompositeOperation='soft-light';ctx.globalAlpha=tn[1]*.8;ctx.fillRect(0,-DYT,W,430+DYT);ctx.restore()}
  const v=ctx.createLinearGradient(0,-DYT,0,120-DYT);v.addColorStop(0,'#0008');v.addColorStop(1,'#0000');ctx.fillStyle=v;ctx.fillRect(0,-DYT,W,120);
  for(let i=0;i<9;i++){ctx.fillStyle=`rgba(160,255,230,${.35+.3*Math.sin(t/25+i*2)})`;ctx.beginPath();ctx.arc((i*61+t*.3)%W,180+70*Math.sin(i+t/80),2,0,7);ctx.fill()}}
@@ -5851,7 +5853,7 @@ function tgCheck(){TG.forEach(a=>{const g=tgTier(a);if(g>(tgNote[a.id]??tgGot(a)
 
 /* ---- seconda fase dei boss: sotto metà vita il boss cambia aspetto e si infuria (+15% attacco) ---- */
 const bossV=f=>f&&f.boss&&!f.ph2&&ARTF.has('spr_'+f.img+'_v.webp');
-Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[f.img+'_v']){IMG[f.img+'_v']=new Image();IMG[f.img+'_v'].src='img/spr_'+f.img+'_v.webp?v=9'}});
+Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[f.img+'_v']){IMG[f.img+'_v']=new Image();IMG[f.img+'_v'].dataset.src='img/spr_'+f.img+'_v.webp?v=9'}});
 {const hf=hitFoe;hitFoe=function(f,dmg,el,big){hf(f,dmg,el,big);
  if(bossV(f)&&!f.dead&&f.hp>0&&f.hp<=f.max/2){f.ph2=1;f.img=f.img+'_v';f.atk=Math.round(f.atk*1.15);
   if(f.ill&&ARTF.has('ill_'+f.ill+'_v.jpg')){f.ill=f.ill+'_v';const sp=$('splash');sp.innerHTML=`<div><img src="img/ill_${f.ill}.jpg" alt=""><b>${esc(f.n)}</b><div class="note">Seconda fase · attacco +15%</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),1600)}
@@ -5974,7 +5976,7 @@ SUP.rubina={n:'Doppio Sei',k:'skill',need:3,c:['#d8203a','#ffd21a'],p:'gold',d:'
  if(d1===d2){SUPS.crit=2;float(150,370,'Doppio! Critici garantiti','#ffe27a',1)}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,SUP.rubina.c[1],10,4));await sleep(450)}}
 A.rubinaChibi=ntArt('spr_rc_rubina.webp')?'img/spr_rc_rubina.webp?v=9':rcPh('Rubina',4,240,300);A.rubinaCard=ntArt('hero_rubinaCard.jpg')?'img/hero_rubinaCard.jpg':rcPh('Rubina',4,480,720,1);
-if(typeof HIMG==='object'){HIMG.rubina=new Image();HIMG.rubina.src=A.rubinaChibi}
+if(typeof HIMG==='object'){HIMG.rubina=new Image();HIMG.rubina.dataset.src=A.rubinaChibi}
 if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
 
