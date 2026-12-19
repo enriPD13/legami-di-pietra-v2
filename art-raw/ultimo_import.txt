@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c100_map__illustrated_fantasy_parchment__2.jpg -> alternativa non usata, archiviata in art-raw/c100
-c100_recluta_carta__michail_gorba__v__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c100
-c100_recluta_chibi__michail_gorba__v__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c100
-c100_recluta_v1_carta__michail_gorba__v__2.jpg -> alternativa non usata, archiviata in art-raw/c100
-c100_recluta_v1_chibi__michail_gorba__v__2.jpg -> alternativa non usata, archiviata in art-raw/c100
 c101_map__illustrated_fantasy_parchment__2.jpg -> alternativa non usata, archiviata in art-raw/c101
 c101_recluta_carta__ilse_frost__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c101
 c101_recluta_chibi__ilse_frost__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c101
 c101_recluta_v1_carta__ilse_frost__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c101
 c101_recluta_v1_chibi__ilse_frost__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c101
-item_23992__a_single_magical_realism_rog_1.jpg -> item_23992.jpg
-item_23993__a_single_magical_realism_rog_1.jpg -> item_23993.jpg
-item_23994__a_single_magical_realism_rog_1.jpg -> item_23994.jpg
-item_23995__a_single_magical_realism_rog_1.jpg -> item_23995.jpg
-item_23996__a_single_magical_realism_rog_1.jpg -> item_23996.jpg
-item_23997__a_single_magical_realism_rog_1.jpg -> item_23997.jpg
-item_24000__a_single_fall_of_the_berlin__1.jpg -> item_24000.jpg
-item_24001__a_single_fall_of_the_berlin__1.jpg -> item_24001.jpg
-item_24002__a_single_fall_of_the_berlin__1.jpg -> item_24002.jpg
-item_24003__a_single_fall_of_the_berlin__1.jpg -> item_24003.jpg
-item_24004__a_single_fall_of_the_berlin__1.jpg -> item_24004.jpg
-item_24005__a_single_fall_of_the_berlin__1.jpg -> item_24005.jpg
-item_24006__a_single_fall_of_the_berlin__1.jpg -> item_24006.jpg
-item_24007__a_single_fall_of_the_berlin__1.jpg -> item_24007.jpg
-item_24010__a_single_fall_of_the_berlin__1.jpg -> item_24010.jpg
-item_24011__a_single_fall_of_the_berlin__1.jpg -> item_24011.jpg
-item_24012__a_single_fall_of_the_berlin__1.jpg -> item_24012.jpg
-item_24013__a_single_fall_of_the_berlin__1.jpg -> item_24013.jpg
-item_24014__a_single_fall_of_the_berlin__1.jpg -> item_24014.jpg
-item_24015__a_single_fall_of_the_berlin__1.jpg -> item_24015.jpg
-item_24016__a_single_fall_of_the_berlin__1.jpg -> item_24016.jpg
-item_24017__a_single_fall_of_the_berlin__1.jpg -> item_24017.jpg
-item_24020__a_single_fall_of_the_berlin__1.jpg -> item_24020.jpg
-item_24021__a_single_fall_of_the_berlin__1.jpg -> item_24021.jpg
-item_24022__a_single_fall_of_the_berlin__1.jpg -> item_24022.jpg
-item_24023__a_single_fall_of_the_berlin__1.jpg -> item_24023.jpg
-item_24024__a_single_fall_of_the_berlin__1.jpg -> item_24024.jpg
-item_24025__a_single_fall_of_the_berlin__1.jpg -> item_24025.jpg
-item_24026__a_single_fall_of_the_berlin__1.jpg -> item_24026.jpg
-item_24027__a_single_fall_of_the_berlin__1.jpg -> item_24027.jpg
-item_24030__a_single_fall_of_the_berlin__1.jpg -> item_24030.jpg
-item_24031__a_single_fall_of_the_berlin__1.jpg -> item_24031.jpg
-item_24032__a_single_fall_of_the_berlin__1.jpg -> item_24032.jpg
+c102_map__illustrated_fantasy_parchment__2.jpg -> alternativa non usata, archiviata in art-raw/c102
+c102_recluta_carta__malika_pennadoro__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c102
+c102_recluta_chibi__malika_pennadoro__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c102
+c102_recluta_v1_carta__malika_pennadoro__2.jpg -> alternativa non usata, archiviata in art-raw/c102
+c102_recluta_v1_chibi__malika_pennadoro__2.jpg -> alternativa non usata, archiviata in art-raw/c102
 item_24033__a_single_fall_of_the_berlin__1.jpg -> item_24033.jpg
 item_24034__a_single_fall_of_the_berlin__1.jpg -> item_24034.jpg
 item_24035__a_single_fall_of_the_berlin__1.jpg -> item_24035.jpg
@@ -76,23 +43,39 @@ item_24070__a_single_noir_berlin_after_t_1.jpg -> item_24070.jpg
 item_24071__a_single_noir_berlin_after_t_1.jpg -> item_24071.jpg
 item_24072__a_single_noir_berlin_after_t_1.jpg -> item_24072.jpg
 item_24073__a_single_noir_berlin_after_t_1.jpg -> item_24073.jpg
-c100_bg__fall_of_the_berlin_wall__checkp_1.jpg -> capitolo 100 (bg)
-c100_boss_carta__kanzlerin_rautenmutti___1.jpg -> capitolo 100 (boss_carta)
-c100_boss_sprite__kanzlerin_rautenmutti__1.jpg -> capitolo 100 (boss_sprite)
-c100_map__illustrated_fantasy_parchment__1.jpg -> capitolo 100 (map)
-c100_mob0__border_guard__super_deformed__1.jpg -> capitolo 100 (mob0)
-c100_mob0_carta__border_guard__fantasy_c_1.jpg -> capitolo 100 (mob0_carta)
-c100_mob1__stasi_agent__super_deformed_c_1.jpg -> capitolo 100 (mob1)
-c100_mob1_carta__stasi_agent__fantasy_cr_1.jpg -> capitolo 100 (mob1_carta)
-c100_mob2__living_wall_segment__super_de_1.jpg -> capitolo 100 (mob2)
-c100_mob2_carta__living_wall_segment__fa_1.jpg -> capitolo 100 (mob2_carta)
-c100_mob3__border_dog__super_deformed_ch_1.jpg -> capitolo 100 (mob3)
-c100_mob3_carta__border_dog__fantasy_cre_1.jpg -> capitolo 100 (mob3_carta)
-c100_recluta_carta__michail_gorba__v__ro_1.jpg -> capitolo 100 (recluta_carta)
-c100_recluta_chibi__michail_gorba__v__ro_1.jpg -> capitolo 100 (recluta_chibi)
-c100_recluta_suprema__michail_gorba__v___1.jpg -> capitolo 100 (recluta_suprema)
-c100_recluta_v1_carta__michail_gorba__v__1.jpg -> capitolo 100 (recluta_v1_carta)
-c100_recluta_v1_chibi__michail_gorba__v__1.jpg -> capitolo 100 (recluta_v1_chibi)
+item_24074__a_single_noir_berlin_after_t_1.jpg -> item_24074.jpg
+item_24075__a_single_noir_berlin_after_t_1.jpg -> item_24075.jpg
+item_24076__a_single_noir_berlin_after_t_1.jpg -> item_24076.jpg
+item_24077__a_single_noir_berlin_after_t_1.jpg -> item_24077.jpg
+item_24080__a_single_digital_revolution__1.jpg -> item_24080.jpg
+item_24081__a_single_digital_revolution__1.jpg -> item_24081.jpg
+item_24082__a_single_digital_revolution__1.jpg -> item_24082.jpg
+item_24083__a_single_digital_revolution__1.jpg -> item_24083.jpg
+item_24084__a_single_digital_revolution__1.jpg -> item_24084.jpg
+item_24085__a_single_digital_revolution__1.jpg -> item_24085.jpg
+item_24086__a_single_digital_revolution__1.jpg -> item_24086.jpg
+item_24087__a_single_digital_revolution__1.jpg -> item_24087.jpg
+item_24090__a_single_digital_revolution__1.jpg -> item_24090.jpg
+item_24091__a_single_digital_revolution__1.jpg -> item_24091.jpg
+item_24092__a_single_digital_revolution__1.jpg -> item_24092.jpg
+item_24093__a_single_digital_revolution__1.jpg -> item_24093.jpg
+item_24094__a_single_digital_revolution__1.jpg -> item_24094.jpg
+item_24095__a_single_digital_revolution__1.jpg -> item_24095.jpg
+item_24096__a_single_digital_revolution__1.jpg -> item_24096.jpg
+item_24097__a_single_digital_revolution__1.jpg -> item_24097.jpg
+item_24100__a_single_digital_revolution__1.jpg -> item_24100.jpg
+item_24101__a_single_digital_revolution__1.jpg -> item_24101.jpg
+item_24102__a_single_digital_revolution__1.jpg -> item_24102.jpg
+item_24103__a_single_digital_revolution__1.jpg -> item_24103.jpg
+item_24104__a_single_digital_revolution__1.jpg -> item_24104.jpg
+item_24105__a_single_digital_revolution__1.jpg -> item_24105.jpg
+item_24106__a_single_digital_revolution__1.jpg -> item_24106.jpg
+item_24107__a_single_digital_revolution__1.jpg -> item_24107.jpg
+item_24110__a_single_digital_revolution__1.jpg -> item_24110.jpg
+item_24111__a_single_digital_revolution__1.jpg -> item_24111.jpg
+item_24112__a_single_digital_revolution__1.jpg -> item_24112.jpg
+item_24113__a_single_digital_revolution__1.jpg -> item_24113.jpg
+item_24114__a_single_digital_revolution__1.jpg -> item_24114.jpg
 c101_bg__noir_berlin_after_the_wall__rai_1.jpg -> capitolo 101 (bg)
 c101_boss_carta__lukas_brandt__villain_o_1.jpg -> capitolo 101 (boss_carta)
 c101_boss_sprite__lukas_brandt__boss__ad_1.jpg -> capitolo 101 (boss_sprite)
@@ -110,18 +93,23 @@ c101_recluta_chibi__ilse_frost__rogue_he_1.jpg -> capitolo 101 (recluta_chibi)
 c101_recluta_suprema__ilse_frost__rogue__1.jpg -> capitolo 101 (recluta_suprema)
 c101_recluta_v1_carta__ilse_frost__rogue_1.jpg -> capitolo 101 (recluta_v1_carta)
 c101_recluta_v1_chibi__ilse_frost__rogue_1.jpg -> capitolo 101 (recluta_v1_chibi)
-c100_bg__fall_of_the_berlin_wall__checkp_2.jpg -> variante bg_c100_v.jpg
-c100_boss_carta__kanzlerin_rautenmutti___2.jpg -> variante ill_c100_b_v.jpg
-c100_boss_sprite__kanzlerin_rautenmutti__2.jpg -> variante spr_c100_b_v.webp
-c100_mob0__border_guard__super_deformed__2.jpg -> variante spr_c100_0_v.webp
-c100_mob0_carta__border_guard__fantasy_c_2.jpg -> variante ill_c100_0_v.jpg
-c100_mob1__stasi_agent__super_deformed_c_2.jpg -> variante spr_c100_1_v.webp
-c100_mob1_carta__stasi_agent__fantasy_cr_2.jpg -> variante ill_c100_1_v.jpg
-c100_mob2__living_wall_segment__super_de_2.jpg -> variante spr_c100_2_v.webp
-c100_mob2_carta__living_wall_segment__fa_2.jpg -> variante ill_c100_2_v.jpg
-c100_mob3__border_dog__super_deformed_ch_2.jpg -> variante spr_c100_3_v.webp
-c100_mob3_carta__border_dog__fantasy_cre_2.jpg -> variante ill_c100_3_v.jpg
-c100_recluta_suprema__michail_gorba__v___2.jpg -> variante sup_gorbaciov_v.jpg
+c102_bg__digital_revolution__servers__ea_1.jpg -> capitolo 102 (bg)
+c102_boss_carta__sir_tim_ragnatela__vill_1.jpg -> capitolo 102 (boss_carta)
+c102_boss_sprite__sir_tim_ragnatela__bos_1.jpg -> capitolo 102 (boss_sprite)
+c102_map__illustrated_fantasy_parchment__1.jpg -> capitolo 102 (map)
+c102_mob0__computer_virus_creature__supe_1.jpg -> capitolo 102 (mob0)
+c102_mob0_carta__computer_virus_creature_1.jpg -> capitolo 102 (mob0_carta)
+c102_mob1__quadcopter_drone__super_defor_1.jpg -> capitolo 102 (mob1)
+c102_mob1_carta__quadcopter_drone__fanta_1.jpg -> capitolo 102 (mob1_carta)
+c102_mob2__living_server_tower__super_de_1.jpg -> capitolo 102 (mob2)
+c102_mob2_carta__living_server_tower__fa_1.jpg -> capitolo 102 (mob2_carta)
+c102_mob3__internet_troll_gremlin__super_1.jpg -> capitolo 102 (mob3)
+c102_mob3_carta__internet_troll_gremlin__1.jpg -> capitolo 102 (mob3_carta)
+c102_recluta_carta__malika_pennadoro__ma_1.jpg -> capitolo 102 (recluta_carta)
+c102_recluta_chibi__malika_pennadoro__ma_1.jpg -> capitolo 102 (recluta_chibi)
+c102_recluta_suprema__malika_pennadoro___1.jpg -> capitolo 102 (recluta_suprema)
+c102_recluta_v1_carta__malika_pennadoro__1.jpg -> capitolo 102 (recluta_v1_carta)
+c102_recluta_v1_chibi__malika_pennadoro__1.jpg -> capitolo 102 (recluta_v1_chibi)
 c101_bg__noir_berlin_after_the_wall__rai_2.jpg -> variante bg_c101_v.jpg
 c101_boss_carta__lukas_brandt__villain_o_2.jpg -> variante ill_c101_b_v.jpg
 c101_boss_sprite__lukas_brandt__boss__ad_2.jpg -> variante spr_c101_b_v.webp
@@ -134,39 +122,18 @@ c101_mob2_carta__rain_shadow__fantasy_cr_2.jpg -> variante ill_c101_2_v.jpg
 c101_mob3__rooftop_sniper__super_deforme_2.jpg -> variante spr_c101_3_v.webp
 c101_mob3_carta__rooftop_sniper__fantasy_2.jpg -> variante ill_c101_3_v.jpg
 c101_recluta_suprema__ilse_frost__rogue__2.jpg -> variante sup_ilse_v.jpg
-item_23992__a_single_magical_realism_rog_2.jpg -> variante item_23992_v.jpg
-item_23993__a_single_magical_realism_rog_2.jpg -> variante item_23993_v.jpg
-item_23994__a_single_magical_realism_rog_2.jpg -> variante item_23994_v.jpg
-item_23995__a_single_magical_realism_rog_2.jpg -> variante item_23995_v.jpg
-item_23996__a_single_magical_realism_rog_2.jpg -> variante item_23996_v.jpg
-item_23997__a_single_magical_realism_rog_2.jpg -> variante item_23997_v.jpg
-item_24000__a_single_fall_of_the_berlin__2.jpg -> variante item_24000_v.jpg
-item_24001__a_single_fall_of_the_berlin__2.jpg -> variante item_24001_v.jpg
-item_24002__a_single_fall_of_the_berlin__2.jpg -> variante item_24002_v.jpg
-item_24003__a_single_fall_of_the_berlin__2.jpg -> variante item_24003_v.jpg
-item_24004__a_single_fall_of_the_berlin__2.jpg -> variante item_24004_v.jpg
-item_24005__a_single_fall_of_the_berlin__2.jpg -> variante item_24005_v.jpg
-item_24006__a_single_fall_of_the_berlin__2.jpg -> variante item_24006_v.jpg
-item_24007__a_single_fall_of_the_berlin__2.jpg -> variante item_24007_v.jpg
-item_24010__a_single_fall_of_the_berlin__2.jpg -> variante item_24010_v.jpg
-item_24011__a_single_fall_of_the_berlin__2.jpg -> variante item_24011_v.jpg
-item_24012__a_single_fall_of_the_berlin__2.jpg -> variante item_24012_v.jpg
-item_24013__a_single_fall_of_the_berlin__2.jpg -> variante item_24013_v.jpg
-item_24014__a_single_fall_of_the_berlin__2.jpg -> variante item_24014_v.jpg
-item_24015__a_single_fall_of_the_berlin__2.jpg -> variante item_24015_v.jpg
-item_24016__a_single_fall_of_the_berlin__2.jpg -> variante item_24016_v.jpg
-item_24017__a_single_fall_of_the_berlin__2.jpg -> variante item_24017_v.jpg
-item_24020__a_single_fall_of_the_berlin__2.jpg -> variante item_24020_v.jpg
-item_24021__a_single_fall_of_the_berlin__2.jpg -> variante item_24021_v.jpg
-item_24022__a_single_fall_of_the_berlin__2.jpg -> variante item_24022_v.jpg
-item_24023__a_single_fall_of_the_berlin__2.jpg -> variante item_24023_v.jpg
-item_24024__a_single_fall_of_the_berlin__2.jpg -> variante item_24024_v.jpg
-item_24025__a_single_fall_of_the_berlin__2.jpg -> variante item_24025_v.jpg
-item_24026__a_single_fall_of_the_berlin__2.jpg -> variante item_24026_v.jpg
-item_24027__a_single_fall_of_the_berlin__2.jpg -> variante item_24027_v.jpg
-item_24030__a_single_fall_of_the_berlin__2.jpg -> variante item_24030_v.jpg
-item_24031__a_single_fall_of_the_berlin__2.jpg -> variante item_24031_v.jpg
-item_24032__a_single_fall_of_the_berlin__2.jpg -> variante item_24032_v.jpg
+c102_bg__digital_revolution__servers__ea_2.jpg -> variante bg_c102_v.jpg
+c102_boss_carta__sir_tim_ragnatela__vill_2.jpg -> variante ill_c102_b_v.jpg
+c102_boss_sprite__sir_tim_ragnatela__bos_2.jpg -> variante spr_c102_b_v.webp
+c102_mob0__computer_virus_creature__supe_2.jpg -> variante spr_c102_0_v.webp
+c102_mob0_carta__computer_virus_creature_2.jpg -> variante ill_c102_0_v.jpg
+c102_mob1__quadcopter_drone__super_defor_2.jpg -> variante spr_c102_1_v.webp
+c102_mob1_carta__quadcopter_drone__fanta_2.jpg -> variante ill_c102_1_v.jpg
+c102_mob2__living_server_tower__super_de_2.jpg -> variante spr_c102_2_v.webp
+c102_mob2_carta__living_server_tower__fa_2.jpg -> variante ill_c102_2_v.jpg
+c102_mob3__internet_troll_gremlin__super_2.jpg -> variante spr_c102_3_v.webp
+c102_mob3_carta__internet_troll_gremlin__2.jpg -> variante ill_c102_3_v.jpg
+c102_recluta_suprema__malika_pennadoro___2.jpg -> variante sup_malika_v.jpg
 item_24033__a_single_fall_of_the_berlin__2.jpg -> variante item_24033_v.jpg
 item_24034__a_single_fall_of_the_berlin__2.jpg -> variante item_24034_v.jpg
 item_24035__a_single_fall_of_the_berlin__2.jpg -> variante item_24035_v.jpg
@@ -200,3 +167,36 @@ item_24070__a_single_noir_berlin_after_t_2.jpg -> variante item_24070_v.jpg
 item_24071__a_single_noir_berlin_after_t_2.jpg -> variante item_24071_v.jpg
 item_24072__a_single_noir_berlin_after_t_2.jpg -> variante item_24072_v.jpg
 item_24073__a_single_noir_berlin_after_t_2.jpg -> variante item_24073_v.jpg
+item_24074__a_single_noir_berlin_after_t_2.jpg -> variante item_24074_v.jpg
+item_24075__a_single_noir_berlin_after_t_2.jpg -> variante item_24075_v.jpg
+item_24076__a_single_noir_berlin_after_t_2.jpg -> variante item_24076_v.jpg
+item_24077__a_single_noir_berlin_after_t_2.jpg -> variante item_24077_v.jpg
+item_24080__a_single_digital_revolution__2.jpg -> variante item_24080_v.jpg
+item_24081__a_single_digital_revolution__2.jpg -> variante item_24081_v.jpg
+item_24082__a_single_digital_revolution__2.jpg -> variante item_24082_v.jpg
+item_24083__a_single_digital_revolution__2.jpg -> variante item_24083_v.jpg
+item_24084__a_single_digital_revolution__2.jpg -> variante item_24084_v.jpg
+item_24085__a_single_digital_revolution__2.jpg -> variante item_24085_v.jpg
+item_24086__a_single_digital_revolution__2.jpg -> variante item_24086_v.jpg
+item_24087__a_single_digital_revolution__2.jpg -> variante item_24087_v.jpg
+item_24090__a_single_digital_revolution__2.jpg -> variante item_24090_v.jpg
+item_24091__a_single_digital_revolution__2.jpg -> variante item_24091_v.jpg
+item_24092__a_single_digital_revolution__2.jpg -> variante item_24092_v.jpg
+item_24093__a_single_digital_revolution__2.jpg -> variante item_24093_v.jpg
+item_24094__a_single_digital_revolution__2.jpg -> variante item_24094_v.jpg
+item_24095__a_single_digital_revolution__2.jpg -> variante item_24095_v.jpg
+item_24096__a_single_digital_revolution__2.jpg -> variante item_24096_v.jpg
+item_24097__a_single_digital_revolution__2.jpg -> variante item_24097_v.jpg
+item_24100__a_single_digital_revolution__2.jpg -> variante item_24100_v.jpg
+item_24101__a_single_digital_revolution__2.jpg -> variante item_24101_v.jpg
+item_24102__a_single_digital_revolution__2.jpg -> variante item_24102_v.jpg
+item_24103__a_single_digital_revolution__2.jpg -> variante item_24103_v.jpg
+item_24104__a_single_digital_revolution__2.jpg -> variante item_24104_v.jpg
+item_24105__a_single_digital_revolution__2.jpg -> variante item_24105_v.jpg
+item_24106__a_single_digital_revolution__2.jpg -> variante item_24106_v.jpg
+item_24107__a_single_digital_revolution__2.jpg -> variante item_24107_v.jpg
+item_24110__a_single_digital_revolution__2.jpg -> variante item_24110_v.jpg
+item_24111__a_single_digital_revolution__2.jpg -> variante item_24111_v.jpg
+item_24112__a_single_digital_revolution__2.jpg -> variante item_24112_v.jpg
+item_24113__a_single_digital_revolution__2.jpg -> variante item_24113_v.jpg
+item_24114__a_single_digital_revolution__2.jpg -> variante item_24114_v.jpg
