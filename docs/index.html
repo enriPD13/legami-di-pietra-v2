@@ -1350,10 +1350,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.699 · aggiornato il 19/12/2026 12:45</div>
+<div id="verTag">v2.701 · aggiornato il 19/12/2026 12:53</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261219124507';if(location.protocol==='file:')return;
+(function(){var B='20261219125307';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6097,7 +6097,7 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:1}])});
 {const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}return gr(rw)}}
 
 /* ---- pulsante in lobby ---- */
-function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l}
+function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l>0?N.l:''}/* senza lanci niente pallino rosso */
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=dadi]')){const b=document.createElement('button');b.type='button';b.dataset.side='dadi';
  b.innerHTML='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><circle cx="8" cy="8" r="1.8" fill="#c0392b"/><circle cx="16" cy="8" r="1.8" fill="#c0392b"/><circle cx="12" cy="12" r="1.8" fill="#c0392b"/><circle cx="8" cy="16" r="1.8" fill="#c0392b"/><circle cx="16" cy="16" r="1.8" fill="#c0392b"/></svg><span>Dadi</span><em></em>';
  b.onclick=()=>openDadi();side.appendChild(b)}}
