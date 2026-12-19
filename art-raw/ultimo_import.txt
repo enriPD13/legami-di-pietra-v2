@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c91_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c91
-c91_recluta_carta__vera_sne_naja__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c91
-c91_recluta_chibi__vera_sne_naja__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c91
-c91_recluta_v1_carta__vera_sne_naja__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c91
-c91_recluta_v1_chibi__vera_sne_naja__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c91
 c92_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c92
 c92_recluta_carta__hannah_arendt__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c92
 c92_recluta_chibi__hannah_arendt__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c92
 c92_recluta_v1_carta__hannah_arendt__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c92
 c92_recluta_v1_chibi__hannah_arendt__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c92
-item_23621__a_single_russian_revolution__1.jpg -> item_23621.jpg
-item_23622__a_single_russian_revolution__1.jpg -> item_23622.jpg
-item_23623__a_single_russian_revolution__1.jpg -> item_23623.jpg
-item_23624__a_single_russian_revolution__1.jpg -> item_23624.jpg
-item_23625__a_single_russian_revolution__1.jpg -> item_23625.jpg
-item_23626__a_single_russian_revolution__1.jpg -> item_23626.jpg
-item_23627__a_single_russian_revolution__1.jpg -> item_23627.jpg
-item_23630__a_single_russian_revolution__1.jpg -> item_23630.jpg
-item_23631__a_single_russian_revolution__1.jpg -> item_23631.jpg
-item_23632__a_single_russian_revolution__1.jpg -> item_23632.jpg
-item_23633__a_single_russian_revolution__1.jpg -> item_23633.jpg
-item_23634__a_single_russian_revolution__1.jpg -> item_23634.jpg
-item_23635__a_single_russian_revolution__1.jpg -> item_23635.jpg
-item_23636__a_single_russian_revolution__1.jpg -> item_23636.jpg
-item_23637__a_single_russian_revolution__1.jpg -> item_23637.jpg
-item_23640__a_single_red_fantasy_warrior_1.jpg -> item_23640.jpg
-item_23641__a_single_red_fantasy_warrior_1.jpg -> item_23641.jpg
-item_23642__a_single_red_fantasy_warrior_1.jpg -> item_23642.jpg
-item_23643__a_single_red_fantasy_warrior_1.jpg -> item_23643.jpg
-item_23644__a_single_red_fantasy_warrior_1.jpg -> item_23644.jpg
-item_23645__a_single_red_fantasy_warrior_1.jpg -> item_23645.jpg
-item_23646__a_single_red_fantasy_warrior_1.jpg -> item_23646.jpg
-item_23647__a_single_red_fantasy_warrior_1.jpg -> item_23647.jpg
-item_23650__a_single_red_fantasy_mage_s__1.jpg -> item_23650.jpg
-item_23651__a_single_red_fantasy_mage_s__1.jpg -> item_23651.jpg
-item_23652__a_single_red_fantasy_mage_s__1.jpg -> item_23652.jpg
-item_23653__a_single_red_fantasy_mage_s__1.jpg -> item_23653.jpg
-item_23654__a_single_red_fantasy_mage_s__1.jpg -> item_23654.jpg
-item_23655__a_single_red_fantasy_mage_s__1.jpg -> item_23655.jpg
-item_23656__a_single_red_fantasy_mage_s__1.jpg -> item_23656.jpg
-item_23657__a_single_red_fantasy_mage_s__1.jpg -> item_23657.jpg
-item_23660__a_single_red_fantasy_archer__1.jpg -> item_23660.jpg
-item_23661__a_single_red_fantasy_archer__1.jpg -> item_23661.jpg
+c93_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c93
+c93_recluta_carta__prof__jack_calloway___2.jpg -> alternativa non usata, archiviata in art-raw/c93
+c93_recluta_chibi__prof__jack_calloway___2.jpg -> alternativa non usata, archiviata in art-raw/c93
+c93_recluta_v1_carta__prof__jack_callowa_2.jpg -> alternativa non usata, archiviata in art-raw/c93
+c93_recluta_v1_chibi__prof__jack_callowa_2.jpg -> alternativa non usata, archiviata in art-raw/c93
 item_23662__a_single_red_fantasy_archer__1.jpg -> item_23662.jpg
 item_23663__a_single_red_fantasy_archer__1.jpg -> item_23663.jpg
 item_23664__a_single_red_fantasy_archer__1.jpg -> item_23664.jpg
@@ -76,23 +43,39 @@ item_23697__a_single_great_depression_an_1.jpg -> item_23697.jpg
 item_23700__a_single_great_depression_an_1.jpg -> item_23700.jpg
 item_23701__a_single_great_depression_an_1.jpg -> item_23701.jpg
 item_23702__a_single_great_depression_an_1.jpg -> item_23702.jpg
-c91_bg__red_fantasy__snowy_taiga__folklo_1.jpg -> capitolo 91 (bg)
-c91_boss_carta__rasputin__villain_of_thi_1.jpg -> capitolo 91 (boss_carta)
-c91_boss_sprite__rasputin__boss__adult_m_1.jpg -> capitolo 91 (boss_sprite)
-c91_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 91 (map)
-c91_mob0__iron_bear__super_deformed_chib_1.jpg -> capitolo 91 (mob0)
-c91_mob0_carta__iron_bear__fantasy_creat_1.jpg -> capitolo 91 (mob0_carta)
-c91_mob1__taiga_wolf__super_deformed_chi_1.jpg -> capitolo 91 (mob1)
-c91_mob1_carta__taiga_wolf__fantasy_crea_1.jpg -> capitolo 91 (mob1_carta)
-c91_mob2__snow_spirit__super_deformed_ch_1.jpg -> capitolo 91 (mob2)
-c91_mob2_carta__snow_spirit__fantasy_cre_1.jpg -> capitolo 91 (mob2_carta)
-c91_mob3__ice_soldier__super_deformed_ch_1.jpg -> capitolo 91 (mob3)
-c91_mob3_carta__ice_soldier__fantasy_cre_1.jpg -> capitolo 91 (mob3_carta)
-c91_recluta_carta__vera_sne_naja__mage_h_1.jpg -> capitolo 91 (recluta_carta)
-c91_recluta_chibi__vera_sne_naja__mage_h_1.jpg -> capitolo 91 (recluta_chibi)
-c91_recluta_suprema__vera_sne_naja__mage_1.jpg -> capitolo 91 (recluta_suprema)
-c91_recluta_v1_carta__vera_sne_naja__mag_1.jpg -> capitolo 91 (recluta_v1_carta)
-c91_recluta_v1_chibi__vera_sne_naja__mag_1.jpg -> capitolo 91 (recluta_v1_chibi)
+item_23703__a_single_great_depression_an_1.jpg -> item_23703.jpg
+item_23704__a_single_great_depression_an_1.jpg -> item_23704.jpg
+item_23705__a_single_great_depression_an_1.jpg -> item_23705.jpg
+item_23706__a_single_great_depression_an_1.jpg -> item_23706.jpg
+item_23707__a_single_great_depression_an_1.jpg -> item_23707.jpg
+item_23710__a_single_great_depression_an_1.jpg -> item_23710.jpg
+item_23711__a_single_great_depression_an_1.jpg -> item_23711.jpg
+item_23712__a_single_great_depression_an_1.jpg -> item_23712.jpg
+item_23713__a_single_great_depression_an_1.jpg -> item_23713.jpg
+item_23714__a_single_great_depression_an_1.jpg -> item_23714.jpg
+item_23715__a_single_great_depression_an_1.jpg -> item_23715.jpg
+item_23716__a_single_great_depression_an_1.jpg -> item_23716.jpg
+item_23717__a_single_great_depression_an_1.jpg -> item_23717.jpg
+item_23720__a_single_pulp_1930s_adventur_1.jpg -> item_23720.jpg
+item_23721__a_single_pulp_1930s_adventur_1.jpg -> item_23721.jpg
+item_23722__a_single_pulp_1930s_adventur_1.jpg -> item_23722.jpg
+item_23723__a_single_pulp_1930s_adventur_1.jpg -> item_23723.jpg
+item_23724__a_single_pulp_1930s_adventur_1.jpg -> item_23724.jpg
+item_23725__a_single_pulp_1930s_adventur_1.jpg -> item_23725.jpg
+item_23726__a_single_pulp_1930s_adventur_1.jpg -> item_23726.jpg
+item_23727__a_single_pulp_1930s_adventur_1.jpg -> item_23727.jpg
+item_23730__a_single_pulp_1930s_adventur_1.jpg -> item_23730.jpg
+item_23731__a_single_pulp_1930s_adventur_1.jpg -> item_23731.jpg
+item_23732__a_single_pulp_1930s_adventur_1.jpg -> item_23732.jpg
+item_23733__a_single_pulp_1930s_adventur_1.jpg -> item_23733.jpg
+item_23734__a_single_pulp_1930s_adventur_1.jpg -> item_23734.jpg
+item_23735__a_single_pulp_1930s_adventur_1.jpg -> item_23735.jpg
+item_23736__a_single_pulp_1930s_adventur_1.jpg -> item_23736.jpg
+item_23737__a_single_pulp_1930s_adventur_1.jpg -> item_23737.jpg
+item_23740__a_single_pulp_1930s_adventur_1.jpg -> item_23740.jpg
+item_23741__a_single_pulp_1930s_adventur_1.jpg -> item_23741.jpg
+item_23742__a_single_pulp_1930s_adventur_1.jpg -> item_23742.jpg
+item_23743__a_single_pulp_1930s_adventur_1.jpg -> item_23743.jpg
 c92_bg__great_depression_and_totalitaria_1.jpg -> capitolo 92 (bg)
 c92_boss_carta__il_grande_oratore__villa_1.jpg -> capitolo 92 (boss_carta)
 c92_boss_sprite__il_grande_oratore__boss_1.jpg -> capitolo 92 (boss_sprite)
@@ -110,18 +93,23 @@ c92_recluta_chibi__hannah_arendt__mage_h_1.jpg -> capitolo 92 (recluta_chibi)
 c92_recluta_suprema__hannah_arendt__mage_1.jpg -> capitolo 92 (recluta_suprema)
 c92_recluta_v1_carta__hannah_arendt__mag_1.jpg -> capitolo 92 (recluta_v1_carta)
 c92_recluta_v1_chibi__hannah_arendt__mag_1.jpg -> capitolo 92 (recluta_v1_chibi)
-c91_bg__red_fantasy__snowy_taiga__folklo_2.jpg -> variante bg_c91_v.jpg
-c91_boss_carta__rasputin__villain_of_thi_2.jpg -> variante ill_c91_b_v.jpg
-c91_boss_sprite__rasputin__boss__adult_m_2.jpg -> variante spr_c91_b_v.webp
-c91_mob0__iron_bear__super_deformed_chib_2.jpg -> variante spr_c91_0_v.webp
-c91_mob0_carta__iron_bear__fantasy_creat_2.jpg -> variante ill_c91_0_v.jpg
-c91_mob1__taiga_wolf__super_deformed_chi_2.jpg -> variante spr_c91_1_v.webp
-c91_mob1_carta__taiga_wolf__fantasy_crea_2.jpg -> variante ill_c91_1_v.jpg
-c91_mob2__snow_spirit__super_deformed_ch_2.jpg -> variante spr_c91_2_v.webp
-c91_mob2_carta__snow_spirit__fantasy_cre_2.jpg -> variante ill_c91_2_v.jpg
-c91_mob3__ice_soldier__super_deformed_ch_2.jpg -> variante spr_c91_3_v.webp
-c91_mob3_carta__ice_soldier__fantasy_cre_2.jpg -> variante ill_c91_3_v.jpg
-c91_recluta_suprema__vera_sne_naja__mage_2.jpg -> variante sup_vera_v.jpg
+c93_bg__pulp_1930s_adventure__lost_templ_1.jpg -> capitolo 93 (bg)
+c93_boss_carta__rita_malloy__villain_of__1.jpg -> capitolo 93 (boss_carta)
+c93_boss_sprite__rita_malloy__boss__stun_1.jpg -> capitolo 93 (boss_sprite)
+c93_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 93 (map)
+c93_mob0__mummy__super_deformed_chibi_ga_1.jpg -> capitolo 93 (mob0)
+c93_mob0_carta__mummy__fantasy_creature__1.jpg -> capitolo 93 (mob0_carta)
+c93_mob1__pulp_mercenary__super_deformed_1.jpg -> capitolo 93 (mob1)
+c93_mob1_carta__pulp_mercenary__fantasy__1.jpg -> capitolo 93 (mob1_carta)
+c93_mob2__living_idol__super_deformed_ch_1.jpg -> capitolo 93 (mob2)
+c93_mob2_carta__living_idol__fantasy_cre_1.jpg -> capitolo 93 (mob2_carta)
+c93_mob3__temple_snake__super_deformed_c_1.jpg -> capitolo 93 (mob3)
+c93_mob3_carta__temple_snake__fantasy_cr_1.jpg -> capitolo 93 (mob3_carta)
+c93_recluta_carta__prof__jack_calloway___1.jpg -> capitolo 93 (recluta_carta)
+c93_recluta_chibi__prof__jack_calloway___1.jpg -> capitolo 93 (recluta_chibi)
+c93_recluta_suprema__prof__jack_calloway_1.jpg -> capitolo 93 (recluta_suprema)
+c93_recluta_v1_carta__prof__jack_callowa_1.jpg -> capitolo 93 (recluta_v1_carta)
+c93_recluta_v1_chibi__prof__jack_callowa_1.jpg -> capitolo 93 (recluta_v1_chibi)
 c92_bg__great_depression_and_totalitaria_2.jpg -> variante bg_c92_v.jpg
 c92_boss_carta__il_grande_oratore__villa_2.jpg -> variante ill_c92_b_v.jpg
 c92_boss_sprite__il_grande_oratore__boss_2.jpg -> variante spr_c92_b_v.webp
@@ -134,39 +122,18 @@ c92_mob2_carta__propaganda_megaphone_man_2.jpg -> variante ill_c92_2_v.jpg
 c92_mob3__gangster__super_deformed_chibi_2.jpg -> variante spr_c92_3_v.webp
 c92_mob3_carta__gangster__fantasy_creatu_2.jpg -> variante ill_c92_3_v.jpg
 c92_recluta_suprema__hannah_arendt__mage_2.jpg -> variante sup_arendt_v.jpg
-item_23621__a_single_russian_revolution__2.jpg -> variante item_23621_v.jpg
-item_23622__a_single_russian_revolution__2.jpg -> variante item_23622_v.jpg
-item_23623__a_single_russian_revolution__2.jpg -> variante item_23623_v.jpg
-item_23624__a_single_russian_revolution__2.jpg -> variante item_23624_v.jpg
-item_23625__a_single_russian_revolution__2.jpg -> variante item_23625_v.jpg
-item_23626__a_single_russian_revolution__2.jpg -> variante item_23626_v.jpg
-item_23627__a_single_russian_revolution__2.jpg -> variante item_23627_v.jpg
-item_23630__a_single_russian_revolution__2.jpg -> variante item_23630_v.jpg
-item_23631__a_single_russian_revolution__2.jpg -> variante item_23631_v.jpg
-item_23632__a_single_russian_revolution__2.jpg -> variante item_23632_v.jpg
-item_23633__a_single_russian_revolution__2.jpg -> variante item_23633_v.jpg
-item_23634__a_single_russian_revolution__2.jpg -> variante item_23634_v.jpg
-item_23635__a_single_russian_revolution__2.jpg -> variante item_23635_v.jpg
-item_23636__a_single_russian_revolution__2.jpg -> variante item_23636_v.jpg
-item_23637__a_single_russian_revolution__2.jpg -> variante item_23637_v.jpg
-item_23640__a_single_red_fantasy_warrior_2.jpg -> variante item_23640_v.jpg
-item_23641__a_single_red_fantasy_warrior_2.jpg -> variante item_23641_v.jpg
-item_23642__a_single_red_fantasy_warrior_2.jpg -> variante item_23642_v.jpg
-item_23643__a_single_red_fantasy_warrior_2.jpg -> variante item_23643_v.jpg
-item_23644__a_single_red_fantasy_warrior_2.jpg -> variante item_23644_v.jpg
-item_23645__a_single_red_fantasy_warrior_2.jpg -> variante item_23645_v.jpg
-item_23646__a_single_red_fantasy_warrior_2.jpg -> variante item_23646_v.jpg
-item_23647__a_single_red_fantasy_warrior_2.jpg -> variante item_23647_v.jpg
-item_23650__a_single_red_fantasy_mage_s__2.jpg -> variante item_23650_v.jpg
-item_23651__a_single_red_fantasy_mage_s__2.jpg -> variante item_23651_v.jpg
-item_23652__a_single_red_fantasy_mage_s__2.jpg -> variante item_23652_v.jpg
-item_23653__a_single_red_fantasy_mage_s__2.jpg -> variante item_23653_v.jpg
-item_23654__a_single_red_fantasy_mage_s__2.jpg -> variante item_23654_v.jpg
-item_23655__a_single_red_fantasy_mage_s__2.jpg -> variante item_23655_v.jpg
-item_23656__a_single_red_fantasy_mage_s__2.jpg -> variante item_23656_v.jpg
-item_23657__a_single_red_fantasy_mage_s__2.jpg -> variante item_23657_v.jpg
-item_23660__a_single_red_fantasy_archer__2.jpg -> variante item_23660_v.jpg
-item_23661__a_single_red_fantasy_archer__2.jpg -> variante item_23661_v.jpg
+c93_bg__pulp_1930s_adventure__lost_templ_2.jpg -> variante bg_c93_v.jpg
+c93_boss_carta__rita_malloy__villain_of__2.jpg -> variante ill_c93_b_v.jpg
+c93_boss_sprite__rita_malloy__boss__stun_2.jpg -> variante spr_c93_b_v.webp
+c93_mob0__mummy__super_deformed_chibi_ga_2.jpg -> variante spr_c93_0_v.webp
+c93_mob0_carta__mummy__fantasy_creature__2.jpg -> variante ill_c93_0_v.jpg
+c93_mob1__pulp_mercenary__super_deformed_2.jpg -> variante spr_c93_1_v.webp
+c93_mob1_carta__pulp_mercenary__fantasy__2.jpg -> variante ill_c93_1_v.jpg
+c93_mob2__living_idol__super_deformed_ch_2.jpg -> variante spr_c93_2_v.webp
+c93_mob2_carta__living_idol__fantasy_cre_2.jpg -> variante ill_c93_2_v.jpg
+c93_mob3__temple_snake__super_deformed_c_2.jpg -> variante spr_c93_3_v.webp
+c93_mob3_carta__temple_snake__fantasy_cr_2.jpg -> variante ill_c93_3_v.jpg
+c93_recluta_suprema__prof__jack_calloway_2.jpg -> variante sup_jackcalloway_v.jpg
 item_23662__a_single_red_fantasy_archer__2.jpg -> variante item_23662_v.jpg
 item_23663__a_single_red_fantasy_archer__2.jpg -> variante item_23663_v.jpg
 item_23664__a_single_red_fantasy_archer__2.jpg -> variante item_23664_v.jpg
@@ -200,3 +167,36 @@ item_23697__a_single_great_depression_an_2.jpg -> variante item_23697_v.jpg
 item_23700__a_single_great_depression_an_2.jpg -> variante item_23700_v.jpg
 item_23701__a_single_great_depression_an_2.jpg -> variante item_23701_v.jpg
 item_23702__a_single_great_depression_an_2.jpg -> variante item_23702_v.jpg
+item_23703__a_single_great_depression_an_2.jpg -> variante item_23703_v.jpg
+item_23704__a_single_great_depression_an_2.jpg -> variante item_23704_v.jpg
+item_23705__a_single_great_depression_an_2.jpg -> variante item_23705_v.jpg
+item_23706__a_single_great_depression_an_2.jpg -> variante item_23706_v.jpg
+item_23707__a_single_great_depression_an_2.jpg -> variante item_23707_v.jpg
+item_23710__a_single_great_depression_an_2.jpg -> variante item_23710_v.jpg
+item_23711__a_single_great_depression_an_2.jpg -> variante item_23711_v.jpg
+item_23712__a_single_great_depression_an_2.jpg -> variante item_23712_v.jpg
+item_23713__a_single_great_depression_an_2.jpg -> variante item_23713_v.jpg
+item_23714__a_single_great_depression_an_2.jpg -> variante item_23714_v.jpg
+item_23715__a_single_great_depression_an_2.jpg -> variante item_23715_v.jpg
+item_23716__a_single_great_depression_an_2.jpg -> variante item_23716_v.jpg
+item_23717__a_single_great_depression_an_2.jpg -> variante item_23717_v.jpg
+item_23720__a_single_pulp_1930s_adventur_2.jpg -> variante item_23720_v.jpg
+item_23721__a_single_pulp_1930s_adventur_2.jpg -> variante item_23721_v.jpg
+item_23722__a_single_pulp_1930s_adventur_2.jpg -> variante item_23722_v.jpg
+item_23723__a_single_pulp_1930s_adventur_2.jpg -> variante item_23723_v.jpg
+item_23724__a_single_pulp_1930s_adventur_2.jpg -> variante item_23724_v.jpg
+item_23725__a_single_pulp_1930s_adventur_2.jpg -> variante item_23725_v.jpg
+item_23726__a_single_pulp_1930s_adventur_2.jpg -> variante item_23726_v.jpg
+item_23727__a_single_pulp_1930s_adventur_2.jpg -> variante item_23727_v.jpg
+item_23730__a_single_pulp_1930s_adventur_2.jpg -> variante item_23730_v.jpg
+item_23731__a_single_pulp_1930s_adventur_2.jpg -> variante item_23731_v.jpg
+item_23732__a_single_pulp_1930s_adventur_2.jpg -> variante item_23732_v.jpg
+item_23733__a_single_pulp_1930s_adventur_2.jpg -> variante item_23733_v.jpg
+item_23734__a_single_pulp_1930s_adventur_2.jpg -> variante item_23734_v.jpg
+item_23735__a_single_pulp_1930s_adventur_2.jpg -> variante item_23735_v.jpg
+item_23736__a_single_pulp_1930s_adventur_2.jpg -> variante item_23736_v.jpg
+item_23737__a_single_pulp_1930s_adventur_2.jpg -> variante item_23737_v.jpg
+item_23740__a_single_pulp_1930s_adventur_2.jpg -> variante item_23740_v.jpg
+item_23741__a_single_pulp_1930s_adventur_2.jpg -> variante item_23741_v.jpg
+item_23742__a_single_pulp_1930s_adventur_2.jpg -> variante item_23742_v.jpg
+item_23743__a_single_pulp_1930s_adventur_2.jpg -> variante item_23743_v.jpg
