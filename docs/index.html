@@ -555,7 +555,7 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .ginv .icell .ccount{right:2px;top:auto;bottom:24px}
 .groster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
 .gro{position:relative;display:flex;flex-direction:column;padding:3px;border-radius:12px;border:2px solid var(--c);background:linear-gradient(color-mix(in srgb,var(--c) 40%,#2a1d4f),#1a1130);color:#fff;cursor:pointer;font:inherit;overflow:hidden;box-shadow:0 3px 0 #0008}
-.gro.sel{outline:3px solid #8dffb0;outline-offset:1px}
+.gro.sel{outline:none;box-shadow:0 0 0 2px #fff,0 0 10px 3px #ffffffcc,0 0 22px 6px #bfe8ff88;border-color:#fff}
 .gro-i{display:block;aspect-ratio:1;border-radius:9px;background-size:cover;background-position:50% 12%}
 .gro b{font:900 11.5px Nunito;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 .gro-l{position:relative;display:block;height:15px;border-radius:8px;background:#0008;overflow:hidden}.gro-l em{position:absolute;inset:0 auto 0 0;background:linear-gradient(#7dff9a,#2fae4f)}.gro-l small{position:relative;display:block;font:900 9.5px/15px Nunito;text-align:center;text-shadow:0 1px 0 #000}
@@ -1347,13 +1347,18 @@ img.emo{height:1.15em;width:auto;vertical-align:-.22em;display:inline-block;filt
 i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no-repeat!important;clip-path:none!important;filter:drop-shadow(0 1px 1px #0008)!important}
 #res .ren img.emo{height:24px;vertical-align:-6px;margin:-2px 0}
 
+/* scheda personaggio: livello con due pulsanti affiancati, costumi */
+.hclv{margin:10px 0 4px}.hclvt{display:flex;align-items:baseline;gap:8px;font:800 15px Nunito;color:#fff}.hclvt b{font-size:20px}.hclvt small{font-size:11.5px;opacity:.7;font-weight:700}
+.hclvb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.hclvb .btn2{min-height:52px;padding:6px 8px;font-size:14px;line-height:1.2}.hclvb .btn2:only-child{grid-column:span 2}
+.hcbio{margin-top:12px}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.701 · aggiornato il 19/12/2026 12:53</div>
+<div id="verTag">v2.703 · aggiornato il 19/12/2026 13:24</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261219125307';if(location.protocol==='file:')return;
+(function(){var B='20261219132431';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1501,7 +1506,7 @@ const heroByEl=el=>HEROES.find(h=>h.el===el);
 const EVN=[1,2,3,4,5,6,7].map(n=>'Evoluzione '+n),EVC=[5,10,20,30,40,50],EVG=[2500,10000,20000,30000,40000,50000],EVM=[1,1.08,1.17,1.27,1.38,1.5,1.65];
 const hev=h=>(S.heroes[h.id]&&S.heroes[h.id].ev)||0;
 const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''},x:{r:7,n:'Immersiva',b:1.1,v:3,fx:'holo'},c:{r:8,n:'Corona',b:1.2,v:6,fx:'gold'}},VORD=['h','x','c'];
-const hver=h=>(S.heroes[h.id]&&S.heroes[h.id].ver)||'h';
+const hver=h=>'h';/* una sola carta per personaggio: le varianti sono costumi (costumi.js) */
 const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
 /* ===== RARITÀ DELLE CARTE (eroi, reclute, varianti e oggetti) =====
    Tutte partono da Comune. Due carte uguali della stessa rarità si fondono in una della rarità successiva:
@@ -1513,7 +1518,7 @@ const RKM=[1,1.15,1.32,1.52,1.75,2.05,2.45,3.2],RCAP=[30,35,40,45,50,55,60,70],F
 const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 /* copie per rarità di una linea ('h' carta base, 'v' variante) */
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
-function rkOf(h,line){line=line||(hver(h)==='v'?'v':'h');const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
+function rkOf(h,line){line=line||'h';const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
 const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
@@ -3163,7 +3168,7 @@ load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u}};
-function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*VER[hver(h)].b;let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
+function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
 function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
@@ -3243,10 +3248,10 @@ const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
    · Versione (Illustrazione, Immersiva, Corona, Variante 1: collezione, simboli ★ ♛ ✦) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
-function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(VER[hver(h)].b>1)p.push(`${VER[hver(h)].n} +${Math.round((VER[hver(h)].b-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
+function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
 function heroArt(h){return h.card?A[h.card]:A[h.chibi]}
 function renderTeam(){if(albCat!=='hero'&&albCat!=='guest'){$('team').innerHTML=renderAlbumTabs()+renderAlbumCards(albCat);bindAlb();return}$('team').innerHTML=renderAlbumTabs()+`<p class="note">Tocca una carta per vederla ed evolverla fondendo le copie. Il numero nell'angolo indica quante copie possiedi.</p>`+ELS.filter(el=>albCat!=='guest'||HEROES.some(h=>h.guest&&h.el===el)).map(el=>{const hs=HEROES.filter(h=>h.el===el&&!!h.guest===(albCat==='guest')),own=hs.filter(owned).length;
-  return`<div class="alb"><h3 style="--c:${EL[el].c}"><i></i>${EL[el].n}<span>${own} / ${hs.length}</span></h3><div class="albgrid">${hs.map(h=>{const st=S.heroes[h.id];const mr=Math.max(rkOf(h,'h'),rkOf(h,'v'));/* bordo del colore della rarità più alta posseduta (linea base o Variante) */return owned(h)?`<button type="button" class="fig fnk${mr>=7?' fmax':''}${canEvolve(h)?' canev':''}" style="--nc:${RK[mr].c}" data-h="${h.id}" aria-label="${h.name}"><span class="fimg" style="background-image:url(${heroArt(h)})"></span>${rkLabel(mr)}<span class="ccount" aria-label="copie possedute">×${ensureC().cards[hver(h)+':'+h.id]||0}</span>${canEvolve(h)?'<span class="evready">Evolvi!</span>':''}<b>${h.name}</b><small>Liv. ${st.lv} · ${RK[mr].n}</small></button>`:`<div class="fig empty"><span class="fimg lockimg" style="background-image:url(${A[h.chibi]})"></span><b>Da reclutare</b><small>${h.guest?'Sfida in Battaglia':'Cap. '+h.ch+' · '+h.need+'★'}</small></div>`}).join('')}</div></div>`}).join('');
+  return`<div class="alb"><h3 style="--c:${EL[el].c}"><i></i>${EL[el].n}<span>${own} / ${hs.length}</span></h3><div class="albgrid">${hs.map(h=>{const st=S.heroes[h.id];const mr=Math.max(rkOf(h,'h'),rkOf(h,'v'));/* bordo del colore della rarità più alta posseduta (linea base o Variante) */return owned(h)?`<button type="button" class="fig fnk${mr>=7?' fmax':''}${canEvolve(h)?' canev':''}" style="--nc:${RK[mr].c}" data-h="${h.id}" aria-label="${h.name}"><span class="fimg" style="background-image:url(${typeof baseArt==='function'?baseArt(h):heroArt(h)})"></span>${rkLabel(mr)}<span class="ccount" aria-label="copie possedute">×${ensureC().cards[hver(h)+':'+h.id]||0}</span>${canEvolve(h)?'<span class="evready">Evolvi!</span>':''}<b>${h.name}</b><small>Liv. ${st.lv} · ${RK[mr].n}</small></button>`:`<div class="fig empty"><span class="fimg lockimg" style="background-image:url(${A[h.chibi]})"></span><b>Da reclutare</b><small>${h.guest?'Sfida in Battaglia':'Cap. '+h.ch+' · '+h.need+'★'}</small></div>`}).join('')}</div></div>`}).join('');
  $('team').querySelectorAll('.fig[data-h]').forEach(b=>b.onclick=()=>openHeroCard(b.dataset.h));bindAlb()}
 function bindAlb(){$('team').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{albCat=b.dataset.a;renderTeam()});$('team').querySelectorAll('.cfig[data-c],.icell[data-c]').forEach(b=>b.onclick=()=>openCard(b.dataset.c))}
 /* ===== SQUADRA: formazione, livello, evoluzione, equipaggiamento (tutto in una pagina, senza finestre sovrapposte) ===== */
@@ -3260,7 +3265,7 @@ function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stat
  const dots=hs=>`<span class="tdots">${hs.map(h=>`<i style="--c:${EL[h.el].c}" title="${esc(h.name)}"></i>`).join('')}</span>`,nm=hs=>hs.map(h=>h.name).join(', ');
  const bon=[];if(nC)bon.push({who:cs.map(u=>u.h),t:'Comando',d:`ATK di tutta la squadra +${10*nC}%`});if(nD)bon.push({who:ds.map(u=>u.h),t:'Scudo',d:`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}%`});
  us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,'')})}
-  if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(VER[hver(u.h)].b>1)bon.push({who:[u.h],t:'Versione '+VER[hver(u.h)].n,d:`+${Math.round((VER[hver(u.h)].b-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
+  if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(typeof cosM==='function'&&cosM(u.h)>1)bon.push({who:[u.h],t:'Costume '+cosName(u.h),d:`+${Math.round((cosM(u.h)-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
  return`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}
  <div class="tsum-sk"><b>Abilità attive</b>${us.map((u,i)=>`<div class="tsk" style="--c:${EL[u.h.el].c}"><span class="n">${i+1}</span><span><b>${esc(u.h.name)} · ${esc(u.h.sk.n)}</b><small>${esc(u.h.sk.d)} Ricarica ${u.h.sk.cd} turni.</small></span></div>`).join('')}</div>
  <div class="tsum-sk"><b>Poteri e bonus</b>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div></div>`}
@@ -3556,20 +3561,29 @@ async function fuseGo(h,line,r,after){const done=[];
  /* si mostrano le carte che si fondono (rarità di partenza) e la carta che ne esce (rarità successiva) */
  await evoAnim(cardHTML(h,line,t),RK[t].n+'!',`${h.name}: 2 × ${RK[a].k} → ${RK[t].k}${done.length>1?' · '+done.length+' fusioni':''} · tetto livello ${RCAP[t]}`,{from:cardHTML(h,line,a),pair:1,col:RK[t].c,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
 function bindFuse(root,h,after){root.querySelectorAll('[data-fuse]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuse[0],b.dataset.fuse.slice(1),after));root.querySelectorAll('[data-fuseall]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuseall,'all',after))}
-function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];v=v==='v'?'v':(v||(hver(h)==='v'?'v':'h'));
- const hasV=typeof v1Ok==='function'&&v1Ok(h)&&rkCounts(h,'v').some(n=>n>0),cur=hver(h)==='v'?'v':'h';
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardHTML(h,v)}</div>
- <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}${typeof ricordiHTML==='function'?ricordiHTML(h):''}
- ${hasV?`<div class="vers">${['h','v'].map(x=>`<button type="button" class="vbtn${x===v?' on':''}" data-v="${x}">${x==='v'?'✦ Variante':'Carta base'}<small>${RK[rkOf(h,x)].k}</small>${x===cur?'<i>in campo</i>':''}</button>`).join('')}</div>`:''}
- ${v!==cur?`<button type="button" class="btn2 wide" id="setver">Metti in campo ${v==='v'?'la Variante':'la carta base'}</button>`:''}
- ${fuseHTML(h,v)}
- <button type="button" class="btn2 wide" id="tosq">Gestisci in Squadra</button>`;
+/* scheda del personaggio (si apre toccandolo in Squadra › Personaggi o nell'album):
+   carta, mossa suprema, livello (due pulsanti affiancati), costumi posseduti, fusione, ricordi, biografia.
+   v = costume da mostrare in anteprima ('h' carta base, 'v' Variante 1, 'a' costume, 'x'/'n' Natalizia) */
+function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==='function')cosSync();
+ v=v==='n'?'x':v;const cur=typeof cosOf==='function'?cosOf(h)||'h':'h';if(!v||(v!=='h'&&!(typeof cosHas==='function'&&cosHas(h,v))))v=cur;
+ const own=typeof COS_ORD!=='undefined'?COS_ORD.filter(k=>cosHas(h,k)):[];
+ const art=v==='h'?null:cosArt(h,v);let card=cardHTML(h,'h');if(art)card=card.split(A[h.card]).join(art);
+ const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
+ const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
+  ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':COS[k].ic+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+  ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
+ <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}
+ ${lvl}${cosb}${fuseHTML(h,'h')}${typeof ricordiHTML==='function'?ricordiHTML(h):''}${h.bio?`<p class="note hcbio">${esc(h.bio)}</p>`:''}`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+ const after=()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team')&&$('v-team').classList.contains('on'))renderTeam();if($('v-squad')&&$('v-squad').classList.contains('on')&&typeof renderSquad==='function')renderSquad()};
  $('modalBox').querySelectorAll('.vbtn').forEach(b=>b.onclick=()=>openHeroCard(id,b.dataset.v));
- if($('setver'))$('setver').onclick=()=>{st.ver=v;save();toast(h.name+': '+(v==='v'?'Variante':'carta base')+' in campo');openHeroCard(id,v)};
- $('tosq').onclick=()=>{closeModal();openHero(id)};
- $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${v==='v'?v1Card(h):heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
- bindFuse($('modalBox'),h,()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()})}
+ if($('setcos'))$('setcos').onclick=()=>{st.cos=v==='h'?'':v;save();toast(h.name+': '+(v==='h'?'carta base':COS[v].n)+' in campo');after()};
+ const tr=mxx=>{const up=lvBuy(h,mxx);if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!');after()};
+ if($('hcTrain'))$('hcTrain').onclick=()=>tr(false);if($('hcTrainMax'))$('hcTrainMax').onclick=()=>tr(true);
+ $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${art||baseArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
+ bindFuse($('modalBox'),h,after)}
 /* ---- oggetti in stile «inventario» dei giochi d'azione mobile: riquadri quadrati colorati per rarità ----
    una sola rarità, la stessa delle carte eroe (C → LMAX): colore di sfondo, bordo e stelline vengono dalla fusione.
    Il grado interno dell'oggetto (1-5) decide solo i valori di base e il prezzo: si mostra come «qualità» a parole, senza colori */
@@ -3822,7 +3836,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gstats"><div class="gs atk"><i>⚔</i><span>Attacco</span><b>${fmt(s.atk)}</b>${s.ea?`<em>+${fmt(s.ea)}</em>`:''}</div><div class="gs hp"><i>❤</i><span>Vita</span><b>${fmt(s.hp)}</b>${s.eh?`<em>+${fmt(s.eh)}</em>`:''}</div></div>
   ${secChips(g)?`<div class="gchips">${secChips(g)}</div>`:''}
   <details class="gabl"><summary><span class="gab2 sk">⚡ ${esc(h.sk.n)}</span>${h.ps?'<span class="gab2 p">◆ Passiva</span>':''}${g.ab.map(a=>`<span class="gab2 ${a.t}">${a.t==='a'?'⚡':'◆'} ${esc(a.n)}</span>`).join('')}<em>dettagli ▾</em></summary>${abl}</details></div>`;
- const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['eroe','Eroe'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
+ const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
  let body='';
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>(b.s||0)-(a.s||0)||b.g-a.g||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
@@ -3830,7 +3844,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gfil"><button type="button" data-act="filt" data-k="-1" aria-pressed="${gFilt<0}">Tutti</button>${GSLOT.map((x,k)=>`<button type="button" data-act="filt" data-k="${k}" aria-pressed="${gFilt===k}" aria-label="${x.n}">${icon(x.ic)}</button>`).join('')}</div>
   ${l.length?`<div class="igrid ginv">${l.map(it=>{const by=equippedBy(it.u),ab=ABIL[it.id],up=better(it,h);return`<button type="button" class="icell${by===h?' cur':''}${it.cls&&it.cls!==h.cls?' half':''}" data-act="gitem" data-u="${it.u}">${itemTile(it.id,{u:it.u,who:by?by.name.split(' ').pop():''})}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?'<i class="gup" title="Migliore di quello equipaggiato">▲</i>':''}${it.cnt>1&&!by?`<span class="ccount">×${it.cnt}</span>`:''}<small>${esc(it.n)}</small></button>`}).join('')}</div>`:`<p class="note">${gFilt>=0?'Nessun oggetto di tipo '+GSLOT[gFilt].n.toLowerCase()+': cercalo in Negozio, nelle buste o vincendo i livelli.':'Zaino vuoto: compra qualcosa in Negozio o vinci un livello.'}</p>`}
   <p class="note">▲ = migliore di quello che ${esc(h.name)} indossa ora · ⚡ abilità attiva · ◆ abilità passiva · in arancio gli oggetti di un'altra classe: valori dimezzati, niente poteri né bonus di set.</p>`}
- else if(gTab==='eroe'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
+ else if(gTab==='eroe'&&0){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
   <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
   ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
@@ -3873,7 +3887,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='filt')gFilt=+b.dataset.k;else if(act==='mine')gMine=gMine?0:1;
  else if(act==='slot'){const i=+b.dataset.i;sqSlot=sqSlot===i?null:i}
  else if(act==='cancel')sqSlot=null;
- else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;appEl().scrollTo({top:0,behavior:'smooth'})}}
+ else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;if(gTab==='pers'){openHeroCard(id);return}appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
@@ -4237,14 +4251,15 @@ enDraw();setInterval(enDraw,1000);
    - Premio mensile: 28 giorni di accesso consecutivi (e ogni 28 giorni dopo)
    La Variante 1 vale 10 copie per l'evoluzione e si può mettere in campo come le altre versioni. */
 RAR[9]={s:'✦',n:'Variante 1'};PTS_COST[9]=99999;
-VER.v={r:9,n:'Variante 1',b:1.35,v:10,fx:'v1'};VORD.push('v');
+VER.v={r:9,n:'Variante 1',b:1,v:0,fx:'v1'};/* dal 19/12 la Variante 1 è un costume (costumi.js): niente linea di rarità a parte */VORD.push('v');
 const V1_PACK=.003,V1_BOSS=10,V1_MONTH=28;
 const v1Ok=h=>!h.guest&&(!h.rc||!!(RC_ART[h.id]&&RC_ART[h.id].v1));
 const v1Chibi=h=>h.rc?'img/spr_rc_'+h.id+'_v1.webp?v=9':'img/v1_'+h.id+'Chibi.png?v=9',v1Card=h=>'img/v1_'+h.id+'Card.jpg';
 HEROES.filter(v1Ok).forEach(h=>addCard({id:'v:'+h.id,t:'hero',r:9,n:h.name+' · Variante 1',hero:h.id,img:v1Card(h),pack:[],cat:'v1',fx:'v1'}));
 /* arte: la versione in campo decide illustrazione e chibi */
-const _ha=heroArt;heroArt=function(h){return hver(h)==='v'?v1Card(h):_ha(h)};
-function heroChibi(h){return hver(h)==='v'?v1Chibi(h):A[h.chibi]}
+const cosV=h=>!!(S.heroes[h.id]&&S.heroes[h.id].cos==='v');
+const _ha=heroArt;heroArt=function(h){return cosV(h)?v1Card(h):_ha(h)};
+function heroChibi(h){return cosV(h)?v1Chibi(h):A[h.chibi]}
 /* collezione a parte */
 ACAT.splice(2,0,['v1','Variante 1']);
 /* scelta della Variante 1 da assegnare: prima i personaggi posseduti che non l'hanno ancora */
@@ -4263,7 +4278,7 @@ async function v1Give(why){const card=v1Pick();if(!card)return null;const g=gran
 /* 3) premio mensile: 28 giorni di accesso consecutivi */
 {const dc=dClaim;dClaim=async function(){const before=dS().streak,was=dState().done;await dc();const n=dS().streak;if(!was&&n>before&&n%V1_MONTH===0)await v1Give('Premio mensile: '+n+' giorni di fila')}}
 /* il bonus statistiche di VER.b vale già in stats(); qui solo le immagini */
-{const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(hver(u.h)==='v'){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}
+{const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(cosV(u.h)){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}
 
 /* ================= MOSSA SUPREMA =================
    Si aggiunge all'abilità attiva. Si sblocca quando la carta raggiunge la rarità Super Rara (SR).
@@ -5041,11 +5056,10 @@ const xmPiece=()=>{const l=xmMissing(),p=l.length?l:XM_ITEMS;return p[Math.rando
 
 /* ---- costumi natalizi delle 4 eroine iniziali ---- */
 const XM_SKIN=[['brace','Brace in rosso Natale'],['nerea','Nerea dei ghiacci'],['silvana','Silvana del vischio'],['aurea','Aurea della stella']];
-const skinOn=h=>!!(h&&S.ev&&S.ev.natale&&S.ev.natale.skin[h.id]&&S.ev.natale.on[h.id]);
+const skinOn=h=>!!(h&&S.heroes[h.id]&&S.heroes[h.id].cos==='x'&&S.ev&&S.ev.natale&&S.ev.natale.skin[h.id]);/* costume indossato: S.heroes[id].cos (costumi.js) */
 const skinCard=id=>xmArt('xm_'+id+'Card.jpg')?'img/xm_'+id+'Card.jpg':null,skinChibi=id=>xmArt('spr_xm_'+id+'.webp')?'img/spr_xm_'+id+'.webp?v=9':null;
 {const ha=heroArt;heroArt=function(h){return skinOn(h)&&hver(h)!=='v'&&skinCard(h.id)?skinCard(h.id):ha(h)}}
 {const hc=heroChibi;heroChibi=function(h){return skinOn(h)&&hver(h)!=='v'&&skinChibi(h.id)?skinChibi(h.id):hc(h)}}
-{const st0=stats;stats=function(h){const r=st0(h);if(skinOn(h)){r.atk=Math.round(r.atk*1.05);r.hp=Math.round(r.hp*1.05)}return r}}
 
 /* ---- gemme innevate nei livelli dell'evento ---- */
 const XGEM={};
@@ -5169,21 +5183,21 @@ const XM_SKIN_COST=400,XM_PIECE_COST=[180,120];
 function xmBuy(cost,go){const X=xmS();if(X.fio<cost){toast('Fiocchi di neve insufficienti');return false}X.fio-=cost;go();save();setGold();return true}
 function xmShop(){$('pkov').classList.remove('on');const X=xmS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Negozio natalizio</h2><p class="note">Hai <b>❄ ${X.fio}</b> Fiocchi di neve · i limiti ripartono a ogni Natale</p>
- <h3 class="sub">Costumi natalizi <small>+5% Attacco e Vita mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
+ <h3 class="sub">Costumi natalizi <small>bonus del costume mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
  <h3 class="sub">Set natalizio <small>Leggendario, cresce con la storia</small></h3><div class="xmshop">${XM_ITEMS.map(it=>{const c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];return`<button type="button" class="xmit" data-it="${it.id}"><span class="xmart">${itemArt(it)}</span><b>${esc(it.n)}</b><small>${CLS[it.cls]} · ❄ ${c}${itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''}</small></button>`}).join('')}</div>
  <h3 class="sub">Altro</h3><div class="xmshop">${XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return`<button type="button" class="xmit" data-o="${o.id}"${n>=o.lim?' disabled':''}><span class="xmart">${o.id==='pk'?'🎁':o.id==='dia'?'💎':o.id==='en'?'⚡':'⌛'}</span><b>${esc(o.n)}</b><small>❄ ${o.p} · ${n}/${o.lim}</small></button>`}).join('')}</div>`;
  $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;X.on[id]=1})){toast('Costume sbloccato e indossato');xmShop()}});
+ $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;S.heroes[id].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+id)})){toast('Costume sbloccato e indossato');xmShop()}});
  $('modalBox').querySelectorAll('[data-it]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.it],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}});
  $('modalBox').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=XM_SHOP.find(q=>q.id===b.dataset.o);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}})}
 
 /* ---- Costumi: indossa / togli ---- */
 function xmSkins(){$('pkov').classList.remove('on');const X=xmS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Costumi natalizi</h2><p class="note">Le 4 eroine iniziali in abito natalizio. Mentre lo indossano: +5% Attacco e Vita. Si comprano nel Negozio natalizio e restano tuoi anche dopo l'evento.</p>
- <div class="xmshop">${XM_SKIN.map(([id,n])=>{const have=X.skin[id],on=X.on[id];return`<button type="button" class="xmit" data-w="${id}"${have?'':' disabled'}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${!have?'Nel negozio · ❄ '+XM_SKIN_COST:on?'Indossato ✔ · tocca per toglierlo':'Tocca per indossarlo'}</small></button>`}).join('')}</div>
+ <div class="xmshop">${XM_SKIN.map(([id,n])=>{const have=X.skin[id],on=S.heroes[id].cos==='x';return`<button type="button" class="xmit" data-w="${id}"${have?'':' disabled'}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${!have?'Nel negozio · ❄ '+XM_SKIN_COST:on?'Indossato ✔ · tocca per toglierlo':'Tocca per indossarlo'}</small></button>`}).join('')}</div>
  ${XM_SKIN.some(([id])=>!skinCard(id))?'<p class="note">Le illustrazioni dei costumi sono in arrivo: il bonus vale già.</p>':''}`;
  $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const id=b.dataset.w;X.on[id]=X.on[id]?0:1;save();xmSkins()})}
+ $('modalBox').querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const id=b.dataset.w;S.heroes[id].cos=S.heroes[id].cos==='x'?'':'x';save();xmSkins()})}
 
 /* ---- la schermata dell'evento ---- */
 function xmProg(d){const L=STAGES.filter(s=>s.ch==='XN'+d);return[L.filter(s=>S.stars[s.id]).length,L.length]}
@@ -5241,19 +5255,7 @@ function xmLobby(){const lob=document.querySelector('#v-lobby .lob');if(!lob)ret
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra(cat);if(cat!=='item')return h;const l=XM_ITEMS.map(it=>CARD['i:'+it.id]);
  return h+`<div class="alb"><h3><i style="background:#e8202a"></i>Evento · Set natalizio<span>${l.filter(hasCard).length} / ${l.length}</span></h3>${itemAlbum(l)}</div>`}}
 
-/* ---- costumi natalizi come varianti nella scheda dell'eroina: il pulsante «🎄 Natale» accanto a carta base / Variante
-   mette in campo o toglie il costume (illustrazione, chibi e +5%) ---- */
-{const oh=openHeroCard;openHeroCard=function(id,v){const r=oh(id,v),h=HERO[id],X=S.ev&&S.ev.natale;if(!X||!X.skin||!X.skin[id])return r;
- const box=$('modalBox');if(!box)return r;const on=skinOn(h);let vers=box.querySelector('.vers');
- if(!vers){vers=document.createElement('div');vers.className='vers';const n=box.querySelector('h2+.note');if(n)n.after(vers);else $('tosq').before(vers);
-  vers.innerHTML=`<button type="button" class="vbtn${on?'':' on'}" data-v="h">Carta base<small>${RK[rkOf(h,'h')].k}</small></button>`;vers.querySelector('.vbtn').onclick=()=>openHeroCard(id,'h')}
- if(on){vers.querySelectorAll('.vbtn i').forEach(i=>i.remove());const cz=$('czoom'),sc=skinCard(id);if(cz&&sc&&v!=='v')cz.innerHTML=cz.innerHTML.split(A[h.card]).join(sc)}
- const b=document.createElement('button');b.type='button';b.className='vbtn xmv'+(on?' on':'');b.innerHTML=`🎄 Natale<small>+5%</small>${on?'<i>in campo</i>':''}`;
- b.onclick=()=>{const st=S.heroes[id];X.on[id]=on?0:1;if(!on){if(hver(h)==='v')st.ver='h';if(S.alt)S.alt[id]=0}save();
-  toast(h.name+': '+(on?'costume natalizio tolto':'costume natalizio in campo'));openHeroCard(id,'h');if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()};
- vers.appendChild(b);
- const sv=$('setver');if(sv&&on){const f=sv.onclick;sv.onclick=()=>{X.on[id]=0;save();f()}}
- return r}}
+
 
 /* ================= CAPITOLI BONUS «FAI DA TE» =================
    Scritti da Enrico in bonus/<nome>/capitolo.txt e letti da tools/grafica/bonus_fai.py al momento del build (BONUS_FAI).
@@ -5827,15 +5829,10 @@ Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[
 const ALT_RK=3;
 const altHas=h=>!!h&&ARTF.has('alt_'+h.id+'Card.jpg')&&ARTF.has('spr_alt_'+h.id+'.webp');
 const altOpen=h=>altHas(h)&&rkOf(h,'h')>=ALT_RK;
-const altOn=h=>altOpen(h)&&!!(S.alt&&S.alt[h.id])&&hver(h)!=='v'&&!(typeof skinOn==='function'&&skinOn(h));
+const altOn=h=>altHas(h)&&!!S.heroes[h.id]&&S.heroes[h.id].cos==='a';/* costume indossato: S.heroes[id].cos (costumi.js) */
 {const ha=heroArt;heroArt=function(h){return altOn(h)?'img/alt_'+h.id+'Card.jpg':ha(h)}}
 {const hc=heroChibi;heroChibi=function(h){return altOn(h)?'img/spr_alt_'+h.id+'.webp?v=9':hc(h)}}
 {const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(altOn(u.h)){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}
-{const oh=openHeroCard;openHeroCard=function(id,v){const r=oh(id,v),h=HERO[id];if(!altHas(h))return r;const box=$('modalBox'),to=$('tosq');if(!box||!to)return r;
- const d=document.createElement('div');d.className='altbox';const on=!!(S.alt&&S.alt[id]);
- d.innerHTML=altOpen(h)?`<span class="altpv" style="background-image:url(img/alt_${id}Card.jpg)"></span><span><b>Costume alternativo</b><small>${on?'Indossato: illustrazione e chibi':'Sbloccato'}</small></span><button type="button" class="btn2" id="altgo">${on?'Togli':'Indossa'}</button>`
-  :`<span class="altpv lk" style="background-image:url(img/alt_${id}Card.jpg)"></span><span><b>Costume alternativo</b><small>Si sblocca quando la carta base arriva a ${RK[ALT_RK].n}</small></span>`;
- to.before(d);const b=$('altgo');if(b)b.onclick=()=>{S.alt=S.alt||{};S.alt[id]=on?0:1;save();toast(h.name+': '+(on?'costume originale':'costume alternativo'));openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()};return r}}
 
 /* ================= NON T'ARRABBIARE: il Tavolo della Dama dei Dadi =================
    Minigioco della lobby (pulsante «Dadi»). Regole di «Non t'arrabbiare» con due dadi:
@@ -6103,6 +6100,51 @@ function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)
  b.onclick=()=>openDadi();side.appendChild(b)}}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{ntBadge()}catch(e){}return r}}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const N=ntS();if(N.l>=1)l.push('🎲 Non t\'arrabbiare: hai '+N.l+' lanci da giocare al tavolo di Rubina')}catch(e){}return l}}
+
+/* ================= COSTUMI (dal 19/12) =================
+   Ogni personaggio ha UNA sola carta (linea di rarità 'h'). Le varianti sono costumi:
+   - v  Variante 1      (carta 'v:id', album «Variante 1», arte v1_<id>Card.jpg / chibi)
+   - a  Costume         (carta 'a:id', album «Costumi», arte alt_<id>Card.jpg / spr_alt_<id>.webp; si sblocca alla carta base Super rara)
+   - x  Natalizia       (carta 'n:id', album «Natalizia», si compra nel negozio dell'evento di Natale)
+   Ogni carta costume che arriva (busta, premio, acquisto, sblocco) vale 1 copia Comune della carta base: si fonde con e come una carta normale.
+   Il costume si indossa dalla scheda del personaggio (S.heroes[id].cos = '' | 'v' | 'a' | 'x'): cambia illustrazione e chibi e dà un bonus
+   alle statistiche = base del tipo × fascino del personaggio (massimo +18%).
+   Migrazione (S.cosmig): le copie e le rarità della vecchia linea Variante si sommano alla carta base; Variante/costume indossati restano indossati. */
+const COS={v:{n:'Variante 1',ic:'✦',b:.12,card:id=>'v:'+id},a:{n:'Costume',ic:'🎭',b:.08,card:id=>'a:'+id},x:{n:'Natalizia',ic:'🎄',b:.06,card:id=>'n:'+id}};
+const COS_ORD=['v','a','x'];
+/* fascino: ×1,5 protagoniste e reclute leggendarie (r 4), ×1,25 reclute r 3, ×1 le altre. Correzioni a mano in COS_FASC */
+const COS_FASC={brace:1.5,nerea:1.5,silvana:1.5,aurea:1.5,rubina:1.5,befana:1.25};
+const cosFasc=h=>COS_FASC[h.id]||(h.r>=4?1.5:h.r>=3?1.25:1);
+const cosStOf=h=>S.heroes[h.id]||{};
+/* il personaggio possiede il costume? (carta nell'album) */
+function cosHas(h,k){const c=ensureC();if(k==='v')return typeof v1Ok==='function'&&v1Ok(h)&&(c.cards['v:'+h.id]||0)>0;
+ if(k==='a')return typeof altHas==='function'&&altHas(h)&&(c.cards['a:'+h.id]||0)>0;
+ if(k==='x')return !!(S.ev&&S.ev.natale&&S.ev.natale.skin&&S.ev.natale.skin[h.id]);return false}
+function cosOf(h){const k=cosStOf(h).cos;return k&&cosHas(h,k)?k:''}
+function cosM(h){const k=cosOf(h);return k?1+Math.round(COS[k].b*cosFasc(h)*100)/100:1}
+const cosName=h=>{const k=cosOf(h);return k?COS[k].n:''};
+const cosArt=(h,k)=>k==='v'?v1Card(h):k==='a'?'img/alt_'+h.id+'Card.jpg':k==='x'&&typeof skinCard==='function'?skinCard(h.id):null;
+/* immagine standard (l'album mostra sempre questa) */
+function baseArt(h){const st=S.heroes[h.id];if(!st)return heroArt(h);const c=st.cos;st.cos='';const a=heroArt(h);st.cos=c;return a}
+/* carte album dei costumi natalizi e alternativi */
+ACAT.splice(ACAT.findIndex(a=>a[0]==='v1')+1,0,['cos','Costumi'],['xmas','Natalizia']);
+if(typeof XM_SKIN!=='undefined')XM_SKIN.forEach(([id])=>{const h=HERO[id];if(h)addCard({id:'n:'+id,t:'hero',r:7,n:h.name+' · Natalizia',hero:id,img:(typeof skinCard==='function'&&skinCard(id))||A[h.card],pack:[],cat:'xmas',fx:'holo'})});
+HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Costume',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
+/* arriva una carta costume: segna il costume come posseduto e aggiunge 1 copia Comune alla carta base */
+function cosGrant(cid){const x=CARD[cid],c=ensureC();if(!x)return{card:x,isNew:false};const isNew=!(c.cards[cid]>0);c.cards[cid]=1;c.cards['h:'+x.hero]=(c.cards['h:'+x.hero]||0)+1;save();return{card:x,isNew}}
+{const g0=grant;grant=function(x){if(x&&x.t==='hero'&&/^[van]:/.test(x.id))return cosGrant(x.id);return g0.apply(this,arguments)}}
+/* il costume alternativo si sblocca quando la carta base arriva a Super rara: la carta entra nell'album */
+function cosSync(){let ch=0;HEROES.forEach(h=>{if(owned(h)&&typeof altOpen==='function'&&altOpen(h)&&CARD['a:'+h.id]&&!(ensureC().cards['a:'+h.id]>0)){cosGrant('a:'+h.id);ch=1}});if(ch)save()}
+/* migrazione dei salvataggi */
+(function(){if(!S||S.cosmig)return;const c=ensureC(),X=S.ev&&S.ev.natale;
+ HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st)return;
+  const nv=c.cards['v:'+h.id]||0,rv=st.rkv||[];const had=nv>0||rv.some(n=>n>0);
+  if(had){st.rk=st.rk||[0,0,0,0,0,0,0,0];for(let r=1;r<=7;r++)st.rk[r]=(st.rk[r]||0)+(rv[r]||0);c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+nv;c.cards['v:'+h.id]=1}
+  delete st.rkv;
+  let cos='';if(st.ver==='v'&&had)cos='v';if(X&&X.on&&X.on[h.id]&&X.skin&&X.skin[h.id])cos='x';if(S.alt&&S.alt[h.id])cos='a';st.ver='h';st.cos=cos;
+  if(X&&X.skin&&X.skin[h.id]&&CARD['n:'+h.id]&&!(c.cards['n:'+h.id]>0))cosGrant('n:'+h.id)});
+ if(X)X.on={};S.alt={};S.cosmig=1;save()})();
+cosSync();
 
 /* ================= ICONE DISEGNATE AL POSTO DELLE EMOJI (in tutto il gioco) =================
    ⚡ energia, 💎 diamanti, ⌛ clessidre (argento, sabbia blu), ⏳ clessidra d'oro: se l'immagine docs/img/nt_ico_<nome>.webp
