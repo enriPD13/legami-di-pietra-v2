@@ -91,7 +91,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gstats"><div class="gs atk"><i>⚔</i><span>Attacco</span><b>${fmt(s.atk)}</b>${s.ea?`<em>+${fmt(s.ea)}</em>`:''}</div><div class="gs hp"><i>❤</i><span>Vita</span><b>${fmt(s.hp)}</b>${s.eh?`<em>+${fmt(s.eh)}</em>`:''}</div></div>
   ${secChips(g)?`<div class="gchips">${secChips(g)}</div>`:''}
   <details class="gabl"><summary><span class="gab2 sk">⚡ ${esc(h.sk.n)}</span>${h.ps?'<span class="gab2 p">◆ Passiva</span>':''}${g.ab.map(a=>`<span class="gab2 ${a.t}">${a.t==='a'?'⚡':'◆'} ${esc(a.n)}</span>`).join('')}<em>dettagli ▾</em></summary>${abl}</details></div>`;
- const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['eroe','Eroe'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
+ const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
  let body='';
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>(b.s||0)-(a.s||0)||b.g-a.g||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
@@ -99,7 +99,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gfil"><button type="button" data-act="filt" data-k="-1" aria-pressed="${gFilt<0}">Tutti</button>${GSLOT.map((x,k)=>`<button type="button" data-act="filt" data-k="${k}" aria-pressed="${gFilt===k}" aria-label="${x.n}">${icon(x.ic)}</button>`).join('')}</div>
   ${l.length?`<div class="igrid ginv">${l.map(it=>{const by=equippedBy(it.u),ab=ABIL[it.id],up=better(it,h);return`<button type="button" class="icell${by===h?' cur':''}${it.cls&&it.cls!==h.cls?' half':''}" data-act="gitem" data-u="${it.u}">${itemTile(it.id,{u:it.u,who:by?by.name.split(' ').pop():''})}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?'<i class="gup" title="Migliore di quello equipaggiato">▲</i>':''}${it.cnt>1&&!by?`<span class="ccount">×${it.cnt}</span>`:''}<small>${esc(it.n)}</small></button>`}).join('')}</div>`:`<p class="note">${gFilt>=0?'Nessun oggetto di tipo '+GSLOT[gFilt].n.toLowerCase()+': cercalo in Negozio, nelle buste o vincendo i livelli.':'Zaino vuoto: compra qualcosa in Negozio o vinci un livello.'}</p>`}
   <p class="note">▲ = migliore di quello che ${esc(h.name)} indossa ora · ⚡ abilità attiva · ◆ abilità passiva · in arancio gli oggetti di un'altra classe: valori dimezzati, niente poteri né bonus di set.</p>`}
- else if(gTab==='eroe'){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
+ else if(gTab==='eroe'&&0){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
   <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
   ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
@@ -142,7 +142,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='filt')gFilt=+b.dataset.k;else if(act==='mine')gMine=gMine?0:1;
  else if(act==='slot'){const i=+b.dataset.i;sqSlot=sqSlot===i?null:i}
  else if(act==='cancel')sqSlot=null;
- else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;appEl().scrollTo({top:0,behavior:'smooth'})}}
+ else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;if(gTab==='pers'){openHeroCard(id);return}appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}

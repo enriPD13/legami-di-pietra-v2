@@ -537,7 +537,7 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .ginv .icell .ccount{right:2px;top:auto;bottom:24px}
 .groster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
 .gro{position:relative;display:flex;flex-direction:column;padding:3px;border-radius:12px;border:2px solid var(--c);background:linear-gradient(color-mix(in srgb,var(--c) 40%,#2a1d4f),#1a1130);color:#fff;cursor:pointer;font:inherit;overflow:hidden;box-shadow:0 3px 0 #0008}
-.gro.sel{outline:3px solid #8dffb0;outline-offset:1px}
+.gro.sel{outline:none;box-shadow:0 0 0 2px #fff,0 0 10px 3px #ffffffcc,0 0 22px 6px #bfe8ff88;border-color:#fff}
 .gro-i{display:block;aspect-ratio:1;border-radius:9px;background-size:cover;background-position:50% 12%}
 .gro b{font:900 11.5px Nunito;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 .gro-l{position:relative;display:block;height:15px;border-radius:8px;background:#0008;overflow:hidden}.gro-l em{position:absolute;inset:0 auto 0 0;background:linear-gradient(#7dff9a,#2fae4f)}.gro-l small{position:relative;display:block;font:900 9.5px/15px Nunito;text-align:center;text-shadow:0 1px 0 #000}
@@ -1328,3 +1328,8 @@ body:not(.nottl) header .engy .enclk{display:none}
 img.emo{height:1.15em;width:auto;vertical-align:-.22em;display:inline-block;filter:drop-shadow(0 1px 1px #0007)}
 i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no-repeat!important;clip-path:none!important;filter:drop-shadow(0 1px 1px #0008)!important}
 #res .ren img.emo{height:24px;vertical-align:-6px;margin:-2px 0}
+
+/* scheda personaggio: livello con due pulsanti affiancati, costumi */
+.hclv{margin:10px 0 4px}.hclvt{display:flex;align-items:baseline;gap:8px;font:800 15px Nunito;color:#fff}.hclvt b{font-size:20px}.hclvt small{font-size:11.5px;opacity:.7;font-weight:700}
+.hclvb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.hclvb .btn2{min-height:52px;padding:6px 8px;font-size:14px;line-height:1.2}.hclvb .btn2:only-child{grid-column:span 2}
+.hcbio{margin-top:12px}

@@ -71,11 +71,10 @@ const xmPiece=()=>{const l=xmMissing(),p=l.length?l:XM_ITEMS;return p[Math.rando
 
 /* ---- costumi natalizi delle 4 eroine iniziali ---- */
 const XM_SKIN=[['brace','Brace in rosso Natale'],['nerea','Nerea dei ghiacci'],['silvana','Silvana del vischio'],['aurea','Aurea della stella']];
-const skinOn=h=>!!(h&&S.ev&&S.ev.natale&&S.ev.natale.skin[h.id]&&S.ev.natale.on[h.id]);
+const skinOn=h=>!!(h&&S.heroes[h.id]&&S.heroes[h.id].cos==='x'&&S.ev&&S.ev.natale&&S.ev.natale.skin[h.id]);/* costume indossato: S.heroes[id].cos (costumi.js) */
 const skinCard=id=>xmArt('xm_'+id+'Card.jpg')?'img/xm_'+id+'Card.jpg':null,skinChibi=id=>xmArt('spr_xm_'+id+'.webp')?'img/spr_xm_'+id+'.webp':null;
 {const ha=heroArt;heroArt=function(h){return skinOn(h)&&hver(h)!=='v'&&skinCard(h.id)?skinCard(h.id):ha(h)}}
 {const hc=heroChibi;heroChibi=function(h){return skinOn(h)&&hver(h)!=='v'&&skinChibi(h.id)?skinChibi(h.id):hc(h)}}
-{const st0=stats;stats=function(h){const r=st0(h);if(skinOn(h)){r.atk=Math.round(r.atk*1.05);r.hp=Math.round(r.hp*1.05)}return r}}
 
 /* ---- gemme innevate nei livelli dell'evento ---- */
 const XGEM={};
@@ -199,21 +198,21 @@ const XM_SKIN_COST=400,XM_PIECE_COST=[180,120];
 function xmBuy(cost,go){const X=xmS();if(X.fio<cost){toast('Fiocchi di neve insufficienti');return false}X.fio-=cost;go();save();setGold();return true}
 function xmShop(){$('pkov').classList.remove('on');const X=xmS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Negozio natalizio</h2><p class="note">Hai <b>❄ ${X.fio}</b> Fiocchi di neve · i limiti ripartono a ogni Natale</p>
- <h3 class="sub">Costumi natalizi <small>+5% Attacco e Vita mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
+ <h3 class="sub">Costumi natalizi <small>bonus del costume mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
  <h3 class="sub">Set natalizio <small>Leggendario, cresce con la storia</small></h3><div class="xmshop">${XM_ITEMS.map(it=>{const c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];return`<button type="button" class="xmit" data-it="${it.id}"><span class="xmart">${itemArt(it)}</span><b>${esc(it.n)}</b><small>${CLS[it.cls]} · ❄ ${c}${itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''}</small></button>`}).join('')}</div>
  <h3 class="sub">Altro</h3><div class="xmshop">${XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return`<button type="button" class="xmit" data-o="${o.id}"${n>=o.lim?' disabled':''}><span class="xmart">${o.id==='pk'?'🎁':o.id==='dia'?'💎':o.id==='en'?'⚡':'⌛'}</span><b>${esc(o.n)}</b><small>❄ ${o.p} · ${n}/${o.lim}</small></button>`}).join('')}</div>`;
  $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;X.on[id]=1})){toast('Costume sbloccato e indossato');xmShop()}});
+ $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;S.heroes[id].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+id)})){toast('Costume sbloccato e indossato');xmShop()}});
  $('modalBox').querySelectorAll('[data-it]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.it],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}});
  $('modalBox').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=XM_SHOP.find(q=>q.id===b.dataset.o);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}})}
 
 /* ---- Costumi: indossa / togli ---- */
 function xmSkins(){$('pkov').classList.remove('on');const X=xmS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Costumi natalizi</h2><p class="note">Le 4 eroine iniziali in abito natalizio. Mentre lo indossano: +5% Attacco e Vita. Si comprano nel Negozio natalizio e restano tuoi anche dopo l'evento.</p>
- <div class="xmshop">${XM_SKIN.map(([id,n])=>{const have=X.skin[id],on=X.on[id];return`<button type="button" class="xmit" data-w="${id}"${have?'':' disabled'}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${!have?'Nel negozio · ❄ '+XM_SKIN_COST:on?'Indossato ✔ · tocca per toglierlo':'Tocca per indossarlo'}</small></button>`}).join('')}</div>
+ <div class="xmshop">${XM_SKIN.map(([id,n])=>{const have=X.skin[id],on=S.heroes[id].cos==='x';return`<button type="button" class="xmit" data-w="${id}"${have?'':' disabled'}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${!have?'Nel negozio · ❄ '+XM_SKIN_COST:on?'Indossato ✔ · tocca per toglierlo':'Tocca per indossarlo'}</small></button>`}).join('')}</div>
  ${XM_SKIN.some(([id])=>!skinCard(id))?'<p class="note">Le illustrazioni dei costumi sono in arrivo: il bonus vale già.</p>':''}`;
  $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const id=b.dataset.w;X.on[id]=X.on[id]?0:1;save();xmSkins()})}
+ $('modalBox').querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const id=b.dataset.w;S.heroes[id].cos=S.heroes[id].cos==='x'?'':'x';save();xmSkins()})}
 
 /* ---- la schermata dell'evento ---- */
 function xmProg(d){const L=STAGES.filter(s=>s.ch==='XN'+d);return[L.filter(s=>S.stars[s.id]).length,L.length]}
@@ -271,16 +270,4 @@ function xmLobby(){const lob=document.querySelector('#v-lobby .lob');if(!lob)ret
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra(cat);if(cat!=='item')return h;const l=XM_ITEMS.map(it=>CARD['i:'+it.id]);
  return h+`<div class="alb"><h3><i style="background:#e8202a"></i>Evento · Set natalizio<span>${l.filter(hasCard).length} / ${l.length}</span></h3>${itemAlbum(l)}</div>`}}
 
-/* ---- costumi natalizi come varianti nella scheda dell'eroina: il pulsante «🎄 Natale» accanto a carta base / Variante
-   mette in campo o toglie il costume (illustrazione, chibi e +5%) ---- */
-{const oh=openHeroCard;openHeroCard=function(id,v){const r=oh(id,v),h=HERO[id],X=S.ev&&S.ev.natale;if(!X||!X.skin||!X.skin[id])return r;
- const box=$('modalBox');if(!box)return r;const on=skinOn(h);let vers=box.querySelector('.vers');
- if(!vers){vers=document.createElement('div');vers.className='vers';const n=box.querySelector('h2+.note');if(n)n.after(vers);else $('tosq').before(vers);
-  vers.innerHTML=`<button type="button" class="vbtn${on?'':' on'}" data-v="h">Carta base<small>${RK[rkOf(h,'h')].k}</small></button>`;vers.querySelector('.vbtn').onclick=()=>openHeroCard(id,'h')}
- if(on){vers.querySelectorAll('.vbtn i').forEach(i=>i.remove());const cz=$('czoom'),sc=skinCard(id);if(cz&&sc&&v!=='v')cz.innerHTML=cz.innerHTML.split(A[h.card]).join(sc)}
- const b=document.createElement('button');b.type='button';b.className='vbtn xmv'+(on?' on':'');b.innerHTML=`🎄 Natale<small>+5%</small>${on?'<i>in campo</i>':''}`;
- b.onclick=()=>{const st=S.heroes[id];X.on[id]=on?0:1;if(!on){if(hver(h)==='v')st.ver='h';if(S.alt)S.alt[id]=0}save();
-  toast(h.name+': '+(on?'costume natalizio tolto':'costume natalizio in campo'));openHeroCard(id,'h');if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()};
- vers.appendChild(b);
- const sv=$('setver');if(sv&&on){const f=sv.onclick;sv.onclick=()=>{X.on[id]=0;save();f()}}
- return r}}
+

@@ -19,12 +19,7 @@ Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[
 const ALT_RK=3;
 const altHas=h=>!!h&&ARTF.has('alt_'+h.id+'Card.jpg')&&ARTF.has('spr_alt_'+h.id+'.webp');
 const altOpen=h=>altHas(h)&&rkOf(h,'h')>=ALT_RK;
-const altOn=h=>altOpen(h)&&!!(S.alt&&S.alt[h.id])&&hver(h)!=='v'&&!(typeof skinOn==='function'&&skinOn(h));
+const altOn=h=>altHas(h)&&!!S.heroes[h.id]&&S.heroes[h.id].cos==='a';/* costume indossato: S.heroes[id].cos (costumi.js) */
 {const ha=heroArt;heroArt=function(h){return altOn(h)?'img/alt_'+h.id+'Card.jpg':ha(h)}}
 {const hc=heroChibi;heroChibi=function(h){return altOn(h)?'img/spr_alt_'+h.id+'.webp':hc(h)}}
 {const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(altOn(u.h)){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}
-{const oh=openHeroCard;openHeroCard=function(id,v){const r=oh(id,v),h=HERO[id];if(!altHas(h))return r;const box=$('modalBox'),to=$('tosq');if(!box||!to)return r;
- const d=document.createElement('div');d.className='altbox';const on=!!(S.alt&&S.alt[id]);
- d.innerHTML=altOpen(h)?`<span class="altpv" style="background-image:url(img/alt_${id}Card.jpg)"></span><span><b>Costume alternativo</b><small>${on?'Indossato: illustrazione e chibi':'Sbloccato'}</small></span><button type="button" class="btn2" id="altgo">${on?'Togli':'Indossa'}</button>`
-  :`<span class="altpv lk" style="background-image:url(img/alt_${id}Card.jpg)"></span><span><b>Costume alternativo</b><small>Si sblocca quando la carta base arriva a ${RK[ALT_RK].n}</small></span>`;
- to.before(d);const b=$('altgo');if(b)b.onclick=()=>{S.alt=S.alt||{};S.alt[id]=on?0:1;save();toast(h.name+': '+(on?'costume originale':'costume alternativo'));openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()};return r}}

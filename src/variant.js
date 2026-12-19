@@ -6,14 +6,15 @@
    - Premio mensile: 28 giorni di accesso consecutivi (e ogni 28 giorni dopo)
    La Variante 1 vale 10 copie per l'evoluzione e si può mettere in campo come le altre versioni. */
 RAR[9]={s:'✦',n:'Variante 1'};PTS_COST[9]=99999;
-VER.v={r:9,n:'Variante 1',b:1.35,v:10,fx:'v1'};VORD.push('v');
+VER.v={r:9,n:'Variante 1',b:1,v:0,fx:'v1'};/* dal 19/12 la Variante 1 è un costume (costumi.js): niente linea di rarità a parte */VORD.push('v');
 const V1_PACK=.003,V1_BOSS=10,V1_MONTH=28;
 const v1Ok=h=>!h.guest&&(!h.rc||!!(RC_ART[h.id]&&RC_ART[h.id].v1));
 const v1Chibi=h=>h.rc?'img/spr_rc_'+h.id+'_v1.webp':'img/v1_'+h.id+'Chibi.png',v1Card=h=>'img/v1_'+h.id+'Card.jpg';
 HEROES.filter(v1Ok).forEach(h=>addCard({id:'v:'+h.id,t:'hero',r:9,n:h.name+' · Variante 1',hero:h.id,img:v1Card(h),pack:[],cat:'v1',fx:'v1'}));
 /* arte: la versione in campo decide illustrazione e chibi */
-const _ha=heroArt;heroArt=function(h){return hver(h)==='v'?v1Card(h):_ha(h)};
-function heroChibi(h){return hver(h)==='v'?v1Chibi(h):A[h.chibi]}
+const cosV=h=>!!(S.heroes[h.id]&&S.heroes[h.id].cos==='v');
+const _ha=heroArt;heroArt=function(h){return cosV(h)?v1Card(h):_ha(h)};
+function heroChibi(h){return cosV(h)?v1Chibi(h):A[h.chibi]}
 /* collezione a parte */
 ACAT.splice(2,0,['v1','Variante 1']);
 /* scelta della Variante 1 da assegnare: prima i personaggi posseduti che non l'hanno ancora */
@@ -32,4 +33,4 @@ async function v1Give(why){const card=v1Pick();if(!card)return null;const g=gran
 /* 3) premio mensile: 28 giorni di accesso consecutivi */
 {const dc=dClaim;dClaim=async function(){const before=dS().streak,was=dState().done;await dc();const n=dS().streak;if(!was&&n>before&&n%V1_MONTH===0)await v1Give('Premio mensile: '+n+' giorni di fila')}}
 /* il bonus statistiche di VER.b vale già in stats(); qui solo le immagini */
-{const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(hver(u.h)==='v'){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}
+{const ss=startStage;startStage=function(i){const r=ss(i);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(cosV(u.h)){const im=new Image();im.src=heroChibi(u.h);u.img=im}});return r}}

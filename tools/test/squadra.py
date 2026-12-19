@@ -12,9 +12,16 @@ async def m():
         await pg.evaluate("window.scrollTo(0,700)");await pg.wait_for_timeout(300);await pg.screenshot(path='/tmp/sq2.png')
         await pg.click('.gsl.full >> nth=0');await pg.wait_for_timeout(400);await pg.screenshot(path='/tmp/sq3.png')
         await pg.evaluate("__close()");await pg.click('.garr.r');await pg.wait_for_timeout(300)
-        for t in ['eroe','form','pers']:
+        print('schede:',await pg.evaluate("[...document.querySelectorAll('.gtabs [data-t]')].map(b=>b.dataset.t).join(',')"))
+        for t in ['form','pers']:
             await pg.click(f'.gtabs [data-t={t}]');await pg.wait_for_timeout(300)
         await pg.screenshot(path='/tmp/sq4.png',full_page=True)
+        # Personaggi: toccando un personaggio si apre la sua scheda (livello, costumi, fusione, ricordi)
+        await pg.click('.gro[data-h] >> nth=0');await pg.wait_for_timeout(400)
+        print('scheda:',await pg.evaluate("[!!document.querySelector('#modal.on .hclv'),!!document.querySelector('#modal.on .fuse,#modal.on [data-fuse],#modal.on .fus'),!document.querySelector('#tosq')]"))
+        if await pg.evaluate("!!document.querySelector('#hcTrain:not([disabled])')"):
+            l0=await pg.evaluate("__ev('S.heroes[sqHero].lv')");await pg.click('#hcTrain');await pg.wait_for_timeout(300);print('livello:',l0,'->',await pg.evaluate("__ev('S.heroes[sqHero].lv')"))
+        await pg.screenshot(path='/tmp/sq6.png',full_page=True);await pg.evaluate("__close()")
         # battaglia con l'equipaggiamento
         await pg.evaluate("__start(__idx('1-3'))");await pg.wait_for_timeout(1200)
         for i in range(8):

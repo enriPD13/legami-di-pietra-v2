@@ -58,20 +58,29 @@ async function fuseGo(h,line,r,after){const done=[];
  /* si mostrano le carte che si fondono (rarità di partenza) e la carta che ne esce (rarità successiva) */
  await evoAnim(cardHTML(h,line,t),RK[t].n+'!',`${h.name}: 2 × ${RK[a].k} → ${RK[t].k}${done.length>1?' · '+done.length+' fusioni':''} · tetto livello ${RCAP[t]}`,{from:cardHTML(h,line,a),pair:1,col:RK[t].c,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
 function bindFuse(root,h,after){root.querySelectorAll('[data-fuse]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuse[0],b.dataset.fuse.slice(1),after));root.querySelectorAll('[data-fuseall]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuseall,'all',after))}
-function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];v=v==='v'?'v':(v||(hver(h)==='v'?'v':'h'));
- const hasV=typeof v1Ok==='function'&&v1Ok(h)&&rkCounts(h,'v').some(n=>n>0),cur=hver(h)==='v'?'v':'h';
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardHTML(h,v)}</div>
- <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}${typeof ricordiHTML==='function'?ricordiHTML(h):''}
- ${hasV?`<div class="vers">${['h','v'].map(x=>`<button type="button" class="vbtn${x===v?' on':''}" data-v="${x}">${x==='v'?'✦ Variante':'Carta base'}<small>${RK[rkOf(h,x)].k}</small>${x===cur?'<i>in campo</i>':''}</button>`).join('')}</div>`:''}
- ${v!==cur?`<button type="button" class="btn2 wide" id="setver">Metti in campo ${v==='v'?'la Variante':'la carta base'}</button>`:''}
- ${fuseHTML(h,v)}
- <button type="button" class="btn2 wide" id="tosq">Gestisci in Squadra</button>`;
+/* scheda del personaggio (si apre toccandolo in Squadra › Personaggi o nell'album):
+   carta, mossa suprema, livello (due pulsanti affiancati), costumi posseduti, fusione, ricordi, biografia.
+   v = costume da mostrare in anteprima ('h' carta base, 'v' Variante 1, 'a' costume, 'x'/'n' Natalizia) */
+function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==='function')cosSync();
+ v=v==='n'?'x':v;const cur=typeof cosOf==='function'?cosOf(h)||'h':'h';if(!v||(v!=='h'&&!(typeof cosHas==='function'&&cosHas(h,v))))v=cur;
+ const own=typeof COS_ORD!=='undefined'?COS_ORD.filter(k=>cosHas(h,k)):[];
+ const art=v==='h'?null:cosArt(h,v);let card=cardHTML(h,'h');if(art)card=card.split(A[h.card]).join(art);
+ const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
+ const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
+  ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':COS[k].ic+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+  ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
+ <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}
+ ${lvl}${cosb}${fuseHTML(h,'h')}${typeof ricordiHTML==='function'?ricordiHTML(h):''}${h.bio?`<p class="note hcbio">${esc(h.bio)}</p>`:''}`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+ const after=()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team')&&$('v-team').classList.contains('on'))renderTeam();if($('v-squad')&&$('v-squad').classList.contains('on')&&typeof renderSquad==='function')renderSquad()};
  $('modalBox').querySelectorAll('.vbtn').forEach(b=>b.onclick=()=>openHeroCard(id,b.dataset.v));
- if($('setver'))$('setver').onclick=()=>{st.ver=v;save();toast(h.name+': '+(v==='v'?'Variante':'carta base')+' in campo');openHeroCard(id,v)};
- $('tosq').onclick=()=>{closeModal();openHero(id)};
- $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${v==='v'?v1Card(h):heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
- bindFuse($('modalBox'),h,()=>{openHeroCard(id,v);if(typeof renderTeam==='function'&&$('v-team').classList.contains('on'))renderTeam()})}
+ if($('setcos'))$('setcos').onclick=()=>{st.cos=v==='h'?'':v;save();toast(h.name+': '+(v==='h'?'carta base':COS[v].n)+' in campo');after()};
+ const tr=mxx=>{const up=lvBuy(h,mxx);if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!');after()};
+ if($('hcTrain'))$('hcTrain').onclick=()=>tr(false);if($('hcTrainMax'))$('hcTrainMax').onclick=()=>tr(true);
+ $('czoom').onclick=()=>{const f=$('fs');f.innerHTML=`<img src="${art||baseArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on')};
+ bindFuse($('modalBox'),h,after)}
 /* ---- oggetti in stile «inventario» dei giochi d'azione mobile: riquadri quadrati colorati per rarità ----
    una sola rarità, la stessa delle carte eroe (C → LMAX): colore di sfondo, bordo e stelline vengono dalla fusione.
    Il grado interno dell'oggetto (1-5) decide solo i valori di base e il prezzo: si mostra come «qualità» a parole, senza colori */
