@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c73_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c73
-c73_recluta_carta__lemuel_gulliver__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c73
-c73_recluta_chibi__lemuel_gulliver__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c73
-c73_recluta_v1_carta__lemuel_gulliver__a_2.jpg -> alternativa non usata, archiviata in art-raw/c73
-c73_recluta_v1_chibi__lemuel_gulliver__a_2.jpg -> alternativa non usata, archiviata in art-raw/c73
 c74_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c74
 c74_recluta_carta__elizabeth_fry__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c74
 c74_recluta_chibi__elizabeth_fry__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c74
 c74_recluta_v1_carta__elizabeth_fry__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c74
 c74_recluta_v1_chibi__elizabeth_fry__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c74
-item_22914__a_single_enlightenment_rogue_1.jpg -> item_22914.jpg
-item_22915__a_single_enlightenment_rogue_1.jpg -> item_22915.jpg
-item_22916__a_single_enlightenment_rogue_1.jpg -> item_22916.jpg
-item_22917__a_single_enlightenment_rogue_1.jpg -> item_22917.jpg
-item_22920__a_single_impossible_voyages__1.jpg -> item_22920.jpg
-item_22921__a_single_impossible_voyages__1.jpg -> item_22921.jpg
-item_22922__a_single_impossible_voyages__1.jpg -> item_22922.jpg
-item_22923__a_single_impossible_voyages__1.jpg -> item_22923.jpg
-item_22924__a_single_impossible_voyages__1.jpg -> item_22924.jpg
-item_22925__a_single_impossible_voyages__1.jpg -> item_22925.jpg
-item_22926__a_single_impossible_voyages__1.jpg -> item_22926.jpg
-item_22927__a_single_impossible_voyages__1.jpg -> item_22927.jpg
-item_22930__a_single_impossible_voyages__1.jpg -> item_22930.jpg
-item_22931__a_single_impossible_voyages__1.jpg -> item_22931.jpg
-item_22932__a_single_impossible_voyages__1.jpg -> item_22932.jpg
-item_22933__a_single_impossible_voyages__1.jpg -> item_22933.jpg
-item_22934__a_single_impossible_voyages__1.jpg -> item_22934.jpg
-item_22935__a_single_impossible_voyages__1.jpg -> item_22935.jpg
-item_22936__a_single_impossible_voyages__1.jpg -> item_22936.jpg
-item_22937__a_single_impossible_voyages__1.jpg -> item_22937.jpg
-item_22940__a_single_impossible_voyages__1.jpg -> item_22940.jpg
-item_22941__a_single_impossible_voyages__1.jpg -> item_22941.jpg
-item_22942__a_single_impossible_voyages__1.jpg -> item_22942.jpg
-item_22943__a_single_impossible_voyages__1.jpg -> item_22943.jpg
-item_22944__a_single_impossible_voyages__1.jpg -> item_22944.jpg
-item_22945__a_single_impossible_voyages__1.jpg -> item_22945.jpg
-item_22946__a_single_impossible_voyages__1.jpg -> item_22946.jpg
-item_22947__a_single_impossible_voyages__1.jpg -> item_22947.jpg
-item_22950__a_single_impossible_voyages__1.jpg -> item_22950.jpg
-item_22951__a_single_impossible_voyages__1.jpg -> item_22951.jpg
-item_22952__a_single_impossible_voyages__1.jpg -> item_22952.jpg
-item_22953__a_single_impossible_voyages__1.jpg -> item_22953.jpg
-item_22954__a_single_impossible_voyages__1.jpg -> item_22954.jpg
+c75_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c75
+c75_recluta_carta__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
+c75_recluta_chibi__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
+c75_recluta_v1_carta__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
+c75_recluta_v1_chibi__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
 item_22955__a_single_impossible_voyages__1.jpg -> item_22955.jpg
 item_22956__a_single_impossible_voyages__1.jpg -> item_22956.jpg
 item_22957__a_single_impossible_voyages__1.jpg -> item_22957.jpg
@@ -76,23 +43,39 @@ item_22992__a_single_first_industrial_re_1.jpg -> item_22992.jpg
 item_22993__a_single_first_industrial_re_1.jpg -> item_22993.jpg
 item_22994__a_single_first_industrial_re_1.jpg -> item_22994.jpg
 item_22995__a_single_first_industrial_re_1.jpg -> item_22995.jpg
-c73_bg__impossible_voyages_of_gulliver___1.jpg -> capitolo 73 (bg)
-c73_boss_carta__regina_di_brobdingnag__v_1.jpg -> capitolo 73 (boss_carta)
-c73_boss_sprite__regina_di_brobdingnag___1.jpg -> capitolo 73 (boss_sprite)
-c73_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 73 (map)
-c73_mob0__tiny_lilliputian_soldiers__sup_1.jpg -> capitolo 73 (mob0)
-c73_mob0_carta__tiny_lilliputian_soldier_1.jpg -> capitolo 73 (mob0_carta)
-c73_mob1__brobdingnag_giant__super_defor_1.jpg -> capitolo 73 (mob1)
-c73_mob1_carta__brobdingnag_giant__fanta_1.jpg -> capitolo 73 (mob1_carta)
-c73_mob2__laputan_scientist__super_defor_1.jpg -> capitolo 73 (mob2)
-c73_mob2_carta__laputan_scientist__fanta_1.jpg -> capitolo 73 (mob2_carta)
-c73_mob3__yahoo_creature__super_deformed_1.jpg -> capitolo 73 (mob3)
-c73_mob3_carta__yahoo_creature__fantasy__1.jpg -> capitolo 73 (mob3_carta)
-c73_recluta_carta__lemuel_gulliver__arch_1.jpg -> capitolo 73 (recluta_carta)
-c73_recluta_chibi__lemuel_gulliver__arch_1.jpg -> capitolo 73 (recluta_chibi)
-c73_recluta_suprema__lemuel_gulliver__ar_1.jpg -> capitolo 73 (recluta_suprema)
-c73_recluta_v1_carta__lemuel_gulliver__a_1.jpg -> capitolo 73 (recluta_v1_carta)
-c73_recluta_v1_chibi__lemuel_gulliver__a_1.jpg -> capitolo 73 (recluta_v1_chibi)
+item_22996__a_single_first_industrial_re_1.jpg -> item_22996.jpg
+item_22997__a_single_first_industrial_re_1.jpg -> item_22997.jpg
+item_23000__a_single_gothic_romanticism__1.jpg -> item_23000.jpg
+item_23001__a_single_gothic_romanticism__1.jpg -> item_23001.jpg
+item_23002__a_single_gothic_romanticism__1.jpg -> item_23002.jpg
+item_23003__a_single_gothic_romanticism__1.jpg -> item_23003.jpg
+item_23004__a_single_gothic_romanticism__1.jpg -> item_23004.jpg
+item_23005__a_single_gothic_romanticism__1.jpg -> item_23005.jpg
+item_23006__a_single_gothic_romanticism__1.jpg -> item_23006.jpg
+item_23007__a_single_gothic_romanticism__1.jpg -> item_23007.jpg
+item_23010__a_single_gothic_romanticism__1.jpg -> item_23010.jpg
+item_23011__a_single_gothic_romanticism__1.jpg -> item_23011.jpg
+item_23012__a_single_gothic_romanticism__1.jpg -> item_23012.jpg
+item_23013__a_single_gothic_romanticism__1.jpg -> item_23013.jpg
+item_23014__a_single_gothic_romanticism__1.jpg -> item_23014.jpg
+item_23015__a_single_gothic_romanticism__1.jpg -> item_23015.jpg
+item_23016__a_single_gothic_romanticism__1.jpg -> item_23016.jpg
+item_23017__a_single_gothic_romanticism__1.jpg -> item_23017.jpg
+item_23020__a_single_gothic_romanticism__1.jpg -> item_23020.jpg
+item_23021__a_single_gothic_romanticism__1.jpg -> item_23021.jpg
+item_23022__a_single_gothic_romanticism__1.jpg -> item_23022.jpg
+item_23023__a_single_gothic_romanticism__1.jpg -> item_23023.jpg
+item_23024__a_single_gothic_romanticism__1.jpg -> item_23024.jpg
+item_23025__a_single_gothic_romanticism__1.jpg -> item_23025.jpg
+item_23026__a_single_gothic_romanticism__1.jpg -> item_23026.jpg
+item_23027__a_single_gothic_romanticism__1.jpg -> item_23027.jpg
+item_23030__a_single_gothic_romanticism__1.jpg -> item_23030.jpg
+item_23031__a_single_gothic_romanticism__1.jpg -> item_23031.jpg
+item_23032__a_single_gothic_romanticism__1.jpg -> item_23032.jpg
+item_23033__a_single_gothic_romanticism__1.jpg -> item_23033.jpg
+item_23034__a_single_gothic_romanticism__1.jpg -> item_23034.jpg
+item_23035__a_single_gothic_romanticism__1.jpg -> item_23035.jpg
+item_23036__a_single_gothic_romanticism__1.jpg -> item_23036.jpg
 c74_bg__first_industrial_revolution__fac_1.jpg -> capitolo 74 (bg)
 c74_boss_carta__james_watt__villain_of_t_1.jpg -> capitolo 74 (boss_carta)
 c74_boss_sprite__james_watt__boss__adult_1.jpg -> capitolo 74 (boss_sprite)
@@ -110,18 +93,23 @@ c74_recluta_chibi__elizabeth_fry__mage_h_1.jpg -> capitolo 74 (recluta_chibi)
 c74_recluta_suprema__elizabeth_fry__mage_1.jpg -> capitolo 74 (recluta_suprema)
 c74_recluta_v1_carta__elizabeth_fry__mag_1.jpg -> capitolo 74 (recluta_v1_carta)
 c74_recluta_v1_chibi__elizabeth_fry__mag_1.jpg -> capitolo 74 (recluta_v1_chibi)
-c73_bg__impossible_voyages_of_gulliver___2.jpg -> variante bg_c73_v.jpg
-c73_boss_carta__regina_di_brobdingnag__v_2.jpg -> variante ill_c73_b_v.jpg
-c73_boss_sprite__regina_di_brobdingnag___2.jpg -> variante spr_c73_b_v.webp
-c73_mob0__tiny_lilliputian_soldiers__sup_2.jpg -> variante spr_c73_0_v.webp
-c73_mob0_carta__tiny_lilliputian_soldier_2.jpg -> variante ill_c73_0_v.jpg
-c73_mob1__brobdingnag_giant__super_defor_2.jpg -> variante spr_c73_1_v.webp
-c73_mob1_carta__brobdingnag_giant__fanta_2.jpg -> variante ill_c73_1_v.jpg
-c73_mob2__laputan_scientist__super_defor_2.jpg -> variante spr_c73_2_v.webp
-c73_mob2_carta__laputan_scientist__fanta_2.jpg -> variante ill_c73_2_v.jpg
-c73_mob3__yahoo_creature__super_deformed_2.jpg -> variante spr_c73_3_v.webp
-c73_mob3_carta__yahoo_creature__fantasy__2.jpg -> variante ill_c73_3_v.jpg
-c73_recluta_suprema__lemuel_gulliver__ar_2.jpg -> variante sup_gulliver_v.jpg
+c75_bg__gothic_romanticism__geneva__alps_1.jpg -> capitolo 75 (bg)
+c75_boss_carta__victor_frankenstein__vil_1.jpg -> capitolo 75 (boss_carta)
+c75_boss_sprite__victor_frankenstein__bo_1.jpg -> capitolo 75 (boss_sprite)
+c75_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 75 (map)
+c75_mob0__galvanic_creature__super_defor_1.jpg -> capitolo 75 (mob0)
+c75_mob0_carta__galvanic_creature__fanta_1.jpg -> capitolo 75 (mob0_carta)
+c75_mob1__alpine_wolf__super_deformed_ch_1.jpg -> capitolo 75 (mob1)
+c75_mob1_carta__alpine_wolf__fantasy_cre_1.jpg -> capitolo 75 (mob1_carta)
+c75_mob2__castle_raven__super_deformed_c_1.jpg -> capitolo 75 (mob2)
+c75_mob2_carta__castle_raven__fantasy_cr_1.jpg -> capitolo 75 (mob2_carta)
+c75_mob3__lab_assistant__super_deformed__1.jpg -> capitolo 75 (mob3)
+c75_mob3_carta__lab_assistant__fantasy_c_1.jpg -> capitolo 75 (mob3_carta)
+c75_recluta_carta__elizabeth_lavenza__ma_1.jpg -> capitolo 75 (recluta_carta)
+c75_recluta_chibi__elizabeth_lavenza__ma_1.jpg -> capitolo 75 (recluta_chibi)
+c75_recluta_suprema__elizabeth_lavenza___1.jpg -> capitolo 75 (recluta_suprema)
+c75_recluta_v1_carta__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_carta)
+c75_recluta_v1_chibi__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_chibi)
 c74_bg__first_industrial_revolution__fac_2.jpg -> variante bg_c74_v.jpg
 c74_boss_carta__james_watt__villain_of_t_2.jpg -> variante ill_c74_b_v.jpg
 c74_boss_sprite__james_watt__boss__adult_2.jpg -> variante spr_c74_b_v.webp
@@ -134,39 +122,18 @@ c74_mob2_carta__chimney_sweep__fantasy_c_2.jpg -> variante ill_c74_2_v.jpg
 c74_mob3__newgate_prison_guard__super_de_2.jpg -> variante spr_c74_3_v.webp
 c74_mob3_carta__newgate_prison_guard__fa_2.jpg -> variante ill_c74_3_v.jpg
 c74_recluta_suprema__elizabeth_fry__mage_2.jpg -> variante sup_elizabethfry_v.jpg
-item_22914__a_single_enlightenment_rogue_2.jpg -> variante item_22914_v.jpg
-item_22915__a_single_enlightenment_rogue_2.jpg -> variante item_22915_v.jpg
-item_22916__a_single_enlightenment_rogue_2.jpg -> variante item_22916_v.jpg
-item_22917__a_single_enlightenment_rogue_2.jpg -> variante item_22917_v.jpg
-item_22920__a_single_impossible_voyages__2.jpg -> variante item_22920_v.jpg
-item_22921__a_single_impossible_voyages__2.jpg -> variante item_22921_v.jpg
-item_22922__a_single_impossible_voyages__2.jpg -> variante item_22922_v.jpg
-item_22923__a_single_impossible_voyages__2.jpg -> variante item_22923_v.jpg
-item_22924__a_single_impossible_voyages__2.jpg -> variante item_22924_v.jpg
-item_22925__a_single_impossible_voyages__2.jpg -> variante item_22925_v.jpg
-item_22926__a_single_impossible_voyages__2.jpg -> variante item_22926_v.jpg
-item_22927__a_single_impossible_voyages__2.jpg -> variante item_22927_v.jpg
-item_22930__a_single_impossible_voyages__2.jpg -> variante item_22930_v.jpg
-item_22931__a_single_impossible_voyages__2.jpg -> variante item_22931_v.jpg
-item_22932__a_single_impossible_voyages__2.jpg -> variante item_22932_v.jpg
-item_22933__a_single_impossible_voyages__2.jpg -> variante item_22933_v.jpg
-item_22934__a_single_impossible_voyages__2.jpg -> variante item_22934_v.jpg
-item_22935__a_single_impossible_voyages__2.jpg -> variante item_22935_v.jpg
-item_22936__a_single_impossible_voyages__2.jpg -> variante item_22936_v.jpg
-item_22937__a_single_impossible_voyages__2.jpg -> variante item_22937_v.jpg
-item_22940__a_single_impossible_voyages__2.jpg -> variante item_22940_v.jpg
-item_22941__a_single_impossible_voyages__2.jpg -> variante item_22941_v.jpg
-item_22942__a_single_impossible_voyages__2.jpg -> variante item_22942_v.jpg
-item_22943__a_single_impossible_voyages__2.jpg -> variante item_22943_v.jpg
-item_22944__a_single_impossible_voyages__2.jpg -> variante item_22944_v.jpg
-item_22945__a_single_impossible_voyages__2.jpg -> variante item_22945_v.jpg
-item_22946__a_single_impossible_voyages__2.jpg -> variante item_22946_v.jpg
-item_22947__a_single_impossible_voyages__2.jpg -> variante item_22947_v.jpg
-item_22950__a_single_impossible_voyages__2.jpg -> variante item_22950_v.jpg
-item_22951__a_single_impossible_voyages__2.jpg -> variante item_22951_v.jpg
-item_22952__a_single_impossible_voyages__2.jpg -> variante item_22952_v.jpg
-item_22953__a_single_impossible_voyages__2.jpg -> variante item_22953_v.jpg
-item_22954__a_single_impossible_voyages__2.jpg -> variante item_22954_v.jpg
+c75_bg__gothic_romanticism__geneva__alps_2.jpg -> variante bg_c75_v.jpg
+c75_boss_carta__victor_frankenstein__vil_2.jpg -> variante ill_c75_b_v.jpg
+c75_boss_sprite__victor_frankenstein__bo_2.jpg -> variante spr_c75_b_v.webp
+c75_mob0__galvanic_creature__super_defor_2.jpg -> variante spr_c75_0_v.webp
+c75_mob0_carta__galvanic_creature__fanta_2.jpg -> variante ill_c75_0_v.jpg
+c75_mob1__alpine_wolf__super_deformed_ch_2.jpg -> variante spr_c75_1_v.webp
+c75_mob1_carta__alpine_wolf__fantasy_cre_2.jpg -> variante ill_c75_1_v.jpg
+c75_mob2__castle_raven__super_deformed_c_2.jpg -> variante spr_c75_2_v.webp
+c75_mob2_carta__castle_raven__fantasy_cr_2.jpg -> variante ill_c75_2_v.jpg
+c75_mob3__lab_assistant__super_deformed__2.jpg -> variante spr_c75_3_v.webp
+c75_mob3_carta__lab_assistant__fantasy_c_2.jpg -> variante ill_c75_3_v.jpg
+c75_recluta_suprema__elizabeth_lavenza___2.jpg -> variante sup_elizabethlavenza_v.jpg
 item_22955__a_single_impossible_voyages__2.jpg -> variante item_22955_v.jpg
 item_22956__a_single_impossible_voyages__2.jpg -> variante item_22956_v.jpg
 item_22957__a_single_impossible_voyages__2.jpg -> variante item_22957_v.jpg
@@ -200,3 +167,36 @@ item_22992__a_single_first_industrial_re_2.jpg -> variante item_22992_v.jpg
 item_22993__a_single_first_industrial_re_2.jpg -> variante item_22993_v.jpg
 item_22994__a_single_first_industrial_re_2.jpg -> variante item_22994_v.jpg
 item_22995__a_single_first_industrial_re_2.jpg -> variante item_22995_v.jpg
+item_22996__a_single_first_industrial_re_2.jpg -> variante item_22996_v.jpg
+item_22997__a_single_first_industrial_re_2.jpg -> variante item_22997_v.jpg
+item_23000__a_single_gothic_romanticism__2.jpg -> variante item_23000_v.jpg
+item_23001__a_single_gothic_romanticism__2.jpg -> variante item_23001_v.jpg
+item_23002__a_single_gothic_romanticism__2.jpg -> variante item_23002_v.jpg
+item_23003__a_single_gothic_romanticism__2.jpg -> variante item_23003_v.jpg
+item_23004__a_single_gothic_romanticism__2.jpg -> variante item_23004_v.jpg
+item_23005__a_single_gothic_romanticism__2.jpg -> variante item_23005_v.jpg
+item_23006__a_single_gothic_romanticism__2.jpg -> variante item_23006_v.jpg
+item_23007__a_single_gothic_romanticism__2.jpg -> variante item_23007_v.jpg
+item_23010__a_single_gothic_romanticism__2.jpg -> variante item_23010_v.jpg
+item_23011__a_single_gothic_romanticism__2.jpg -> variante item_23011_v.jpg
+item_23012__a_single_gothic_romanticism__2.jpg -> variante item_23012_v.jpg
+item_23013__a_single_gothic_romanticism__2.jpg -> variante item_23013_v.jpg
+item_23014__a_single_gothic_romanticism__2.jpg -> variante item_23014_v.jpg
+item_23015__a_single_gothic_romanticism__2.jpg -> variante item_23015_v.jpg
+item_23016__a_single_gothic_romanticism__2.jpg -> variante item_23016_v.jpg
+item_23017__a_single_gothic_romanticism__2.jpg -> variante item_23017_v.jpg
+item_23020__a_single_gothic_romanticism__2.jpg -> variante item_23020_v.jpg
+item_23021__a_single_gothic_romanticism__2.jpg -> variante item_23021_v.jpg
+item_23022__a_single_gothic_romanticism__2.jpg -> variante item_23022_v.jpg
+item_23023__a_single_gothic_romanticism__2.jpg -> variante item_23023_v.jpg
+item_23024__a_single_gothic_romanticism__2.jpg -> variante item_23024_v.jpg
+item_23025__a_single_gothic_romanticism__2.jpg -> variante item_23025_v.jpg
+item_23026__a_single_gothic_romanticism__2.jpg -> variante item_23026_v.jpg
+item_23027__a_single_gothic_romanticism__2.jpg -> variante item_23027_v.jpg
+item_23030__a_single_gothic_romanticism__2.jpg -> variante item_23030_v.jpg
+item_23031__a_single_gothic_romanticism__2.jpg -> variante item_23031_v.jpg
+item_23032__a_single_gothic_romanticism__2.jpg -> variante item_23032_v.jpg
+item_23033__a_single_gothic_romanticism__2.jpg -> variante item_23033_v.jpg
+item_23034__a_single_gothic_romanticism__2.jpg -> variante item_23034_v.jpg
+item_23035__a_single_gothic_romanticism__2.jpg -> variante item_23035_v.jpg
+item_23036__a_single_gothic_romanticism__2.jpg -> variante item_23036_v.jpg
