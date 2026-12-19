@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c71_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c71
-c71_recluta_carta__d_artagnan__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c71
-c71_recluta_chibi__d_artagnan__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c71
-c71_recluta_v1_carta__d_artagnan__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c71
-c71_recluta_v1_chibi__d_artagnan__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c71
 c72_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c72
 c72_recluta_carta__voltaire__rogue_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c72
 c72_recluta_chibi__voltaire__rogue_hero__2.jpg -> alternativa non usata, archiviata in art-raw/c72
 c72_recluta_v1_carta__voltaire__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c72
 c72_recluta_v1_chibi__voltaire__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c72
-item_22832__a_single_louis_xiv_rogue_s_j_1.jpg -> item_22832.jpg
-item_22833__a_single_louis_xiv_rogue_s_g_1.jpg -> item_22833.jpg
-item_22834__a_single_louis_xiv_rogue_s_s_1.jpg -> item_22834.jpg
-item_22835__a_single_louis_xiv_rogue_s_p_1.jpg -> item_22835.jpg
-item_22836__a_single_louis_xiv_rogue_s_r_1.jpg -> item_22836.jpg
-item_22837__a_single_louis_xiv_rogue_s_b_1.jpg -> item_22837.jpg
-item_22840__a_single_swashbuckling_cloak_1.jpg -> item_22840.jpg
-item_22841__a_single_swashbuckling_cloak_1.jpg -> item_22841.jpg
-item_22842__a_single_swashbuckling_cloak_1.jpg -> item_22842.jpg
-item_22843__a_single_swashbuckling_cloak_1.jpg -> item_22843.jpg
-item_22844__a_single_swashbuckling_cloak_1.jpg -> item_22844.jpg
-item_22845__a_single_swashbuckling_cloak_1.jpg -> item_22845.jpg
-item_22846__a_single_swashbuckling_cloak_1.jpg -> item_22846.jpg
-item_22847__a_single_swashbuckling_cloak_1.jpg -> item_22847.jpg
-item_22850__a_single_swashbuckling_cloak_1.jpg -> item_22850.jpg
-item_22851__a_single_swashbuckling_cloak_1.jpg -> item_22851.jpg
-item_22852__a_single_swashbuckling_cloak_1.jpg -> item_22852.jpg
-item_22853__a_single_swashbuckling_cloak_1.jpg -> item_22853.jpg
-item_22854__a_single_swashbuckling_cloak_1.jpg -> item_22854.jpg
-item_22855__a_single_swashbuckling_cloak_1.jpg -> item_22855.jpg
-item_22856__a_single_swashbuckling_cloak_1.jpg -> item_22856.jpg
-item_22857__a_single_swashbuckling_cloak_1.jpg -> item_22857.jpg
-item_22860__a_single_swashbuckling_cloak_1.jpg -> item_22860.jpg
-item_22861__a_single_swashbuckling_cloak_1.jpg -> item_22861.jpg
-item_22862__a_single_swashbuckling_cloak_1.jpg -> item_22862.jpg
-item_22863__a_single_swashbuckling_cloak_1.jpg -> item_22863.jpg
-item_22864__a_single_swashbuckling_cloak_1.jpg -> item_22864.jpg
-item_22865__a_single_swashbuckling_cloak_1.jpg -> item_22865.jpg
-item_22866__a_single_swashbuckling_cloak_1.jpg -> item_22866.jpg
-item_22867__a_single_swashbuckling_cloak_1.jpg -> item_22867.jpg
-item_22870__a_single_swashbuckling_cloak_1.jpg -> item_22870.jpg
-item_22871__a_single_swashbuckling_cloak_1.jpg -> item_22871.jpg
-item_22872__a_single_swashbuckling_cloak_1.jpg -> item_22872.jpg
+c73_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c73
+c73_recluta_carta__lemuel_gulliver__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c73
+c73_recluta_chibi__lemuel_gulliver__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c73
+c73_recluta_v1_carta__lemuel_gulliver__a_2.jpg -> alternativa non usata, archiviata in art-raw/c73
+c73_recluta_v1_chibi__lemuel_gulliver__a_2.jpg -> alternativa non usata, archiviata in art-raw/c73
 item_22873__a_single_swashbuckling_cloak_1.jpg -> item_22873.jpg
 item_22874__a_single_swashbuckling_cloak_1.jpg -> item_22874.jpg
 item_22875__a_single_swashbuckling_cloak_1.jpg -> item_22875.jpg
@@ -76,23 +43,39 @@ item_22910__a_single_enlightenment_rogue_1.jpg -> item_22910.jpg
 item_22911__a_single_enlightenment_rogue_1.jpg -> item_22911.jpg
 item_22912__a_single_enlightenment_rogue_1.jpg -> item_22912.jpg
 item_22913__a_single_enlightenment_rogue_1.jpg -> item_22913.jpg
-c71_bg__swashbuckling_cloak_and_dagger___1.jpg -> capitolo 71 (bg)
-c71_boss_carta__milady_de_winter__villai_1.jpg -> capitolo 71 (boss_carta)
-c71_boss_sprite__milady_de_winter__boss__1.jpg -> capitolo 71 (boss_sprite)
-c71_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 71 (map)
-c71_mob0__cardinal_s_guard__super_deform_1.jpg -> capitolo 71 (mob0)
-c71_mob0_carta__cardinal_s_guard__fantas_1.jpg -> capitolo 71 (mob0_carta)
-c71_mob1__masked_swordsman__super_deform_1.jpg -> capitolo 71 (mob1)
-c71_mob1_carta__masked_swordsman__fantas_1.jpg -> capitolo 71 (mob1_carta)
-c71_mob2__hired_assassin__super_deformed_1.jpg -> capitolo 71 (mob2)
-c71_mob2_carta__hired_assassin__fantasy__1.jpg -> capitolo 71 (mob2_carta)
-c71_mob3__highway_robber__super_deformed_1.jpg -> capitolo 71 (mob3)
-c71_mob3_carta__highway_robber__fantasy__1.jpg -> capitolo 71 (mob3_carta)
-c71_recluta_carta__d_artagnan__warrior_h_1.jpg -> capitolo 71 (recluta_carta)
-c71_recluta_chibi__d_artagnan__warrior_h_1.jpg -> capitolo 71 (recluta_chibi)
-c71_recluta_suprema__d_artagnan__warrior_1.jpg -> capitolo 71 (recluta_suprema)
-c71_recluta_v1_carta__d_artagnan__warrio_1.jpg -> capitolo 71 (recluta_v1_carta)
-c71_recluta_v1_chibi__d_artagnan__warrio_1.jpg -> capitolo 71 (recluta_v1_chibi)
+item_22914__a_single_enlightenment_rogue_1.jpg -> item_22914.jpg
+item_22915__a_single_enlightenment_rogue_1.jpg -> item_22915.jpg
+item_22916__a_single_enlightenment_rogue_1.jpg -> item_22916.jpg
+item_22917__a_single_enlightenment_rogue_1.jpg -> item_22917.jpg
+item_22920__a_single_impossible_voyages__1.jpg -> item_22920.jpg
+item_22921__a_single_impossible_voyages__1.jpg -> item_22921.jpg
+item_22922__a_single_impossible_voyages__1.jpg -> item_22922.jpg
+item_22923__a_single_impossible_voyages__1.jpg -> item_22923.jpg
+item_22924__a_single_impossible_voyages__1.jpg -> item_22924.jpg
+item_22925__a_single_impossible_voyages__1.jpg -> item_22925.jpg
+item_22926__a_single_impossible_voyages__1.jpg -> item_22926.jpg
+item_22927__a_single_impossible_voyages__1.jpg -> item_22927.jpg
+item_22930__a_single_impossible_voyages__1.jpg -> item_22930.jpg
+item_22931__a_single_impossible_voyages__1.jpg -> item_22931.jpg
+item_22932__a_single_impossible_voyages__1.jpg -> item_22932.jpg
+item_22933__a_single_impossible_voyages__1.jpg -> item_22933.jpg
+item_22934__a_single_impossible_voyages__1.jpg -> item_22934.jpg
+item_22935__a_single_impossible_voyages__1.jpg -> item_22935.jpg
+item_22936__a_single_impossible_voyages__1.jpg -> item_22936.jpg
+item_22937__a_single_impossible_voyages__1.jpg -> item_22937.jpg
+item_22940__a_single_impossible_voyages__1.jpg -> item_22940.jpg
+item_22941__a_single_impossible_voyages__1.jpg -> item_22941.jpg
+item_22942__a_single_impossible_voyages__1.jpg -> item_22942.jpg
+item_22943__a_single_impossible_voyages__1.jpg -> item_22943.jpg
+item_22944__a_single_impossible_voyages__1.jpg -> item_22944.jpg
+item_22945__a_single_impossible_voyages__1.jpg -> item_22945.jpg
+item_22946__a_single_impossible_voyages__1.jpg -> item_22946.jpg
+item_22947__a_single_impossible_voyages__1.jpg -> item_22947.jpg
+item_22950__a_single_impossible_voyages__1.jpg -> item_22950.jpg
+item_22951__a_single_impossible_voyages__1.jpg -> item_22951.jpg
+item_22952__a_single_impossible_voyages__1.jpg -> item_22952.jpg
+item_22953__a_single_impossible_voyages__1.jpg -> item_22953.jpg
+item_22954__a_single_impossible_voyages__1.jpg -> item_22954.jpg
 c72_bg__enlightenment__salons__encyclope_1.jpg -> capitolo 72 (bg)
 c72_boss_carta___milie_du_ch_telet__vill_1.jpg -> capitolo 72 (boss_carta)
 c72_boss_sprite___milie_du_ch_telet__bos_1.jpg -> capitolo 72 (boss_sprite)
@@ -110,18 +93,23 @@ c72_recluta_chibi__voltaire__rogue_hero__1.jpg -> capitolo 72 (recluta_chibi)
 c72_recluta_suprema__voltaire__rogue_her_1.jpg -> capitolo 72 (recluta_suprema)
 c72_recluta_v1_carta__voltaire__rogue_he_1.jpg -> capitolo 72 (recluta_v1_carta)
 c72_recluta_v1_chibi__voltaire__rogue_he_1.jpg -> capitolo 72 (recluta_v1_chibi)
-c71_bg__swashbuckling_cloak_and_dagger___2.jpg -> variante bg_c71_v.jpg
-c71_boss_carta__milady_de_winter__villai_2.jpg -> variante ill_c71_b_v.jpg
-c71_boss_sprite__milady_de_winter__boss__2.jpg -> variante spr_c71_b_v.webp
-c71_mob0__cardinal_s_guard__super_deform_2.jpg -> variante spr_c71_0_v.webp
-c71_mob0_carta__cardinal_s_guard__fantas_2.jpg -> variante ill_c71_0_v.jpg
-c71_mob1__masked_swordsman__super_deform_2.jpg -> variante spr_c71_1_v.webp
-c71_mob1_carta__masked_swordsman__fantas_2.jpg -> variante ill_c71_1_v.jpg
-c71_mob2__hired_assassin__super_deformed_2.jpg -> variante spr_c71_2_v.webp
-c71_mob2_carta__hired_assassin__fantasy__2.jpg -> variante ill_c71_2_v.jpg
-c71_mob3__highway_robber__super_deformed_2.jpg -> variante spr_c71_3_v.webp
-c71_mob3_carta__highway_robber__fantasy__2.jpg -> variante ill_c71_3_v.jpg
-c71_recluta_suprema__d_artagnan__warrior_2.jpg -> variante sup_dartagnan_v.jpg
+c73_bg__impossible_voyages_of_gulliver___1.jpg -> capitolo 73 (bg)
+c73_boss_carta__regina_di_brobdingnag__v_1.jpg -> capitolo 73 (boss_carta)
+c73_boss_sprite__regina_di_brobdingnag___1.jpg -> capitolo 73 (boss_sprite)
+c73_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 73 (map)
+c73_mob0__tiny_lilliputian_soldiers__sup_1.jpg -> capitolo 73 (mob0)
+c73_mob0_carta__tiny_lilliputian_soldier_1.jpg -> capitolo 73 (mob0_carta)
+c73_mob1__brobdingnag_giant__super_defor_1.jpg -> capitolo 73 (mob1)
+c73_mob1_carta__brobdingnag_giant__fanta_1.jpg -> capitolo 73 (mob1_carta)
+c73_mob2__laputan_scientist__super_defor_1.jpg -> capitolo 73 (mob2)
+c73_mob2_carta__laputan_scientist__fanta_1.jpg -> capitolo 73 (mob2_carta)
+c73_mob3__yahoo_creature__super_deformed_1.jpg -> capitolo 73 (mob3)
+c73_mob3_carta__yahoo_creature__fantasy__1.jpg -> capitolo 73 (mob3_carta)
+c73_recluta_carta__lemuel_gulliver__arch_1.jpg -> capitolo 73 (recluta_carta)
+c73_recluta_chibi__lemuel_gulliver__arch_1.jpg -> capitolo 73 (recluta_chibi)
+c73_recluta_suprema__lemuel_gulliver__ar_1.jpg -> capitolo 73 (recluta_suprema)
+c73_recluta_v1_carta__lemuel_gulliver__a_1.jpg -> capitolo 73 (recluta_v1_carta)
+c73_recluta_v1_chibi__lemuel_gulliver__a_1.jpg -> capitolo 73 (recluta_v1_chibi)
 c72_bg__enlightenment__salons__encyclope_2.jpg -> variante bg_c72_v.jpg
 c72_boss_carta___milie_du_ch_telet__vill_2.jpg -> variante ill_c72_b_v.jpg
 c72_boss_sprite___milie_du_ch_telet__bos_2.jpg -> variante spr_c72_b_v.webp
@@ -134,39 +122,18 @@ c72_mob2_carta__living_encyclopedia__fan_2.jpg -> variante ill_c72_2_v.jpg
 c72_mob3__gendarme__super_deformed_chibi_2.jpg -> variante spr_c72_3_v.webp
 c72_mob3_carta__gendarme__fantasy_creatu_2.jpg -> variante ill_c72_3_v.jpg
 c72_recluta_suprema__voltaire__rogue_her_2.jpg -> variante sup_voltaire_v.jpg
-item_22832__a_single_louis_xiv_rogue_s_j_2.jpg -> variante item_22832_v.jpg
-item_22833__a_single_louis_xiv_rogue_s_g_2.jpg -> variante item_22833_v.jpg
-item_22834__a_single_louis_xiv_rogue_s_s_2.jpg -> variante item_22834_v.jpg
-item_22835__a_single_louis_xiv_rogue_s_p_2.jpg -> variante item_22835_v.jpg
-item_22836__a_single_louis_xiv_rogue_s_r_2.jpg -> variante item_22836_v.jpg
-item_22837__a_single_louis_xiv_rogue_s_b_2.jpg -> variante item_22837_v.jpg
-item_22840__a_single_swashbuckling_cloak_2.jpg -> variante item_22840_v.jpg
-item_22841__a_single_swashbuckling_cloak_2.jpg -> variante item_22841_v.jpg
-item_22842__a_single_swashbuckling_cloak_2.jpg -> variante item_22842_v.jpg
-item_22843__a_single_swashbuckling_cloak_2.jpg -> variante item_22843_v.jpg
-item_22844__a_single_swashbuckling_cloak_2.jpg -> variante item_22844_v.jpg
-item_22845__a_single_swashbuckling_cloak_2.jpg -> variante item_22845_v.jpg
-item_22846__a_single_swashbuckling_cloak_2.jpg -> variante item_22846_v.jpg
-item_22847__a_single_swashbuckling_cloak_2.jpg -> variante item_22847_v.jpg
-item_22850__a_single_swashbuckling_cloak_2.jpg -> variante item_22850_v.jpg
-item_22851__a_single_swashbuckling_cloak_2.jpg -> variante item_22851_v.jpg
-item_22852__a_single_swashbuckling_cloak_2.jpg -> variante item_22852_v.jpg
-item_22853__a_single_swashbuckling_cloak_2.jpg -> variante item_22853_v.jpg
-item_22854__a_single_swashbuckling_cloak_2.jpg -> variante item_22854_v.jpg
-item_22855__a_single_swashbuckling_cloak_2.jpg -> variante item_22855_v.jpg
-item_22856__a_single_swashbuckling_cloak_2.jpg -> variante item_22856_v.jpg
-item_22857__a_single_swashbuckling_cloak_2.jpg -> variante item_22857_v.jpg
-item_22860__a_single_swashbuckling_cloak_2.jpg -> variante item_22860_v.jpg
-item_22861__a_single_swashbuckling_cloak_2.jpg -> variante item_22861_v.jpg
-item_22862__a_single_swashbuckling_cloak_2.jpg -> variante item_22862_v.jpg
-item_22863__a_single_swashbuckling_cloak_2.jpg -> variante item_22863_v.jpg
-item_22864__a_single_swashbuckling_cloak_2.jpg -> variante item_22864_v.jpg
-item_22865__a_single_swashbuckling_cloak_2.jpg -> variante item_22865_v.jpg
-item_22866__a_single_swashbuckling_cloak_2.jpg -> variante item_22866_v.jpg
-item_22867__a_single_swashbuckling_cloak_2.jpg -> variante item_22867_v.jpg
-item_22870__a_single_swashbuckling_cloak_2.jpg -> variante item_22870_v.jpg
-item_22871__a_single_swashbuckling_cloak_2.jpg -> variante item_22871_v.jpg
-item_22872__a_single_swashbuckling_cloak_2.jpg -> variante item_22872_v.jpg
+c73_bg__impossible_voyages_of_gulliver___2.jpg -> variante bg_c73_v.jpg
+c73_boss_carta__regina_di_brobdingnag__v_2.jpg -> variante ill_c73_b_v.jpg
+c73_boss_sprite__regina_di_brobdingnag___2.jpg -> variante spr_c73_b_v.webp
+c73_mob0__tiny_lilliputian_soldiers__sup_2.jpg -> variante spr_c73_0_v.webp
+c73_mob0_carta__tiny_lilliputian_soldier_2.jpg -> variante ill_c73_0_v.jpg
+c73_mob1__brobdingnag_giant__super_defor_2.jpg -> variante spr_c73_1_v.webp
+c73_mob1_carta__brobdingnag_giant__fanta_2.jpg -> variante ill_c73_1_v.jpg
+c73_mob2__laputan_scientist__super_defor_2.jpg -> variante spr_c73_2_v.webp
+c73_mob2_carta__laputan_scientist__fanta_2.jpg -> variante ill_c73_2_v.jpg
+c73_mob3__yahoo_creature__super_deformed_2.jpg -> variante spr_c73_3_v.webp
+c73_mob3_carta__yahoo_creature__fantasy__2.jpg -> variante ill_c73_3_v.jpg
+c73_recluta_suprema__lemuel_gulliver__ar_2.jpg -> variante sup_gulliver_v.jpg
 item_22873__a_single_swashbuckling_cloak_2.jpg -> variante item_22873_v.jpg
 item_22874__a_single_swashbuckling_cloak_2.jpg -> variante item_22874_v.jpg
 item_22875__a_single_swashbuckling_cloak_2.jpg -> variante item_22875_v.jpg
@@ -200,3 +167,36 @@ item_22910__a_single_enlightenment_rogue_2.jpg -> variante item_22910_v.jpg
 item_22911__a_single_enlightenment_rogue_2.jpg -> variante item_22911_v.jpg
 item_22912__a_single_enlightenment_rogue_2.jpg -> variante item_22912_v.jpg
 item_22913__a_single_enlightenment_rogue_2.jpg -> variante item_22913_v.jpg
+item_22914__a_single_enlightenment_rogue_2.jpg -> variante item_22914_v.jpg
+item_22915__a_single_enlightenment_rogue_2.jpg -> variante item_22915_v.jpg
+item_22916__a_single_enlightenment_rogue_2.jpg -> variante item_22916_v.jpg
+item_22917__a_single_enlightenment_rogue_2.jpg -> variante item_22917_v.jpg
+item_22920__a_single_impossible_voyages__2.jpg -> variante item_22920_v.jpg
+item_22921__a_single_impossible_voyages__2.jpg -> variante item_22921_v.jpg
+item_22922__a_single_impossible_voyages__2.jpg -> variante item_22922_v.jpg
+item_22923__a_single_impossible_voyages__2.jpg -> variante item_22923_v.jpg
+item_22924__a_single_impossible_voyages__2.jpg -> variante item_22924_v.jpg
+item_22925__a_single_impossible_voyages__2.jpg -> variante item_22925_v.jpg
+item_22926__a_single_impossible_voyages__2.jpg -> variante item_22926_v.jpg
+item_22927__a_single_impossible_voyages__2.jpg -> variante item_22927_v.jpg
+item_22930__a_single_impossible_voyages__2.jpg -> variante item_22930_v.jpg
+item_22931__a_single_impossible_voyages__2.jpg -> variante item_22931_v.jpg
+item_22932__a_single_impossible_voyages__2.jpg -> variante item_22932_v.jpg
+item_22933__a_single_impossible_voyages__2.jpg -> variante item_22933_v.jpg
+item_22934__a_single_impossible_voyages__2.jpg -> variante item_22934_v.jpg
+item_22935__a_single_impossible_voyages__2.jpg -> variante item_22935_v.jpg
+item_22936__a_single_impossible_voyages__2.jpg -> variante item_22936_v.jpg
+item_22937__a_single_impossible_voyages__2.jpg -> variante item_22937_v.jpg
+item_22940__a_single_impossible_voyages__2.jpg -> variante item_22940_v.jpg
+item_22941__a_single_impossible_voyages__2.jpg -> variante item_22941_v.jpg
+item_22942__a_single_impossible_voyages__2.jpg -> variante item_22942_v.jpg
+item_22943__a_single_impossible_voyages__2.jpg -> variante item_22943_v.jpg
+item_22944__a_single_impossible_voyages__2.jpg -> variante item_22944_v.jpg
+item_22945__a_single_impossible_voyages__2.jpg -> variante item_22945_v.jpg
+item_22946__a_single_impossible_voyages__2.jpg -> variante item_22946_v.jpg
+item_22947__a_single_impossible_voyages__2.jpg -> variante item_22947_v.jpg
+item_22950__a_single_impossible_voyages__2.jpg -> variante item_22950_v.jpg
+item_22951__a_single_impossible_voyages__2.jpg -> variante item_22951_v.jpg
+item_22952__a_single_impossible_voyages__2.jpg -> variante item_22952_v.jpg
+item_22953__a_single_impossible_voyages__2.jpg -> variante item_22953_v.jpg
+item_22954__a_single_impossible_voyages__2.jpg -> variante item_22954_v.jpg
