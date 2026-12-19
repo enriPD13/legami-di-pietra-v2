@@ -258,7 +258,7 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:1}])});
 {const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}return gr(rw)}}
 
 /* ---- pulsante in lobby ---- */
-function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l}
+function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l>0?N.l:''}/* senza lanci niente pallino rosso */
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=dadi]')){const b=document.createElement('button');b.type='button';b.dataset.side='dadi';
  b.innerHTML='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><circle cx="8" cy="8" r="1.8" fill="#c0392b"/><circle cx="16" cy="8" r="1.8" fill="#c0392b"/><circle cx="12" cy="12" r="1.8" fill="#c0392b"/><circle cx="8" cy="16" r="1.8" fill="#c0392b"/><circle cx="16" cy="16" r="1.8" fill="#c0392b"/></svg><span>Dadi</span><em></em>';
  b.onclick=()=>openDadi();side.appendChild(b)}}

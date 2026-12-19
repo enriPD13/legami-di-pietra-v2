@@ -159,3 +159,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 18/12: Non t'arrabbiare: ogni doppio (non solo il doppio 6) fa ritirare gratis; Rubina commenta con un fumetto sotto il tabellone i doppi, le pedine mangiate (tue e sue) e le caselle premio (7 volte su 10).
 - 18/12: tornato al solo doppio 6 = lancio gratis (Rubina commenta il doppio 6).
 - 18/12: Non t'arrabbiare senza limite giornaliero di lanci: ricarica 1 ogni 2 ore fino a 40, forzieri delle missioni +1 (prima +2), acquisti 2 al giorno (5 lanci a 50 e 100 💎), totale massimo 99. Ricalibrato con la simulazione (3000 partite): 36 lanci in 3 giorni ≈ 22% di vittorie, 45 ≈ 52%, 50 ≈ 64%, 60 ≈ 82%, 70 ≈ 91% (senza contare doppi 6 e caselle lancio bonus). Quindi: solo ricarica ~30%, ricarica + missioni ~70%, comprando anche i lanci ~95%.
+- 19/12: pulsante Dadi in lobby: il pallino rosso col numero di lanci sparisce quando i lanci sono 0.
