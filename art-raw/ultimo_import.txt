@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c75_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c75
-c75_recluta_carta__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
-c75_recluta_chibi__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
-c75_recluta_v1_carta__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
-c75_recluta_v1_chibi__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
 c76_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c76
 c76_recluta_carta__george_washington__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c76
 c76_recluta_chibi__george_washington__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c76
 c76_recluta_v1_carta__george_washington__2.jpg -> alternativa non usata, archiviata in art-raw/c76
 c76_recluta_v1_chibi__george_washington__2.jpg -> alternativa non usata, archiviata in art-raw/c76
-item_22996__a_single_first_industrial_re_1.jpg -> item_22996.jpg
-item_22997__a_single_first_industrial_re_1.jpg -> item_22997.jpg
-item_23000__a_single_gothic_romanticism__1.jpg -> item_23000.jpg
-item_23001__a_single_gothic_romanticism__1.jpg -> item_23001.jpg
-item_23002__a_single_gothic_romanticism__1.jpg -> item_23002.jpg
-item_23003__a_single_gothic_romanticism__1.jpg -> item_23003.jpg
-item_23004__a_single_gothic_romanticism__1.jpg -> item_23004.jpg
-item_23005__a_single_gothic_romanticism__1.jpg -> item_23005.jpg
-item_23006__a_single_gothic_romanticism__1.jpg -> item_23006.jpg
-item_23007__a_single_gothic_romanticism__1.jpg -> item_23007.jpg
-item_23010__a_single_gothic_romanticism__1.jpg -> item_23010.jpg
-item_23011__a_single_gothic_romanticism__1.jpg -> item_23011.jpg
-item_23012__a_single_gothic_romanticism__1.jpg -> item_23012.jpg
-item_23013__a_single_gothic_romanticism__1.jpg -> item_23013.jpg
-item_23014__a_single_gothic_romanticism__1.jpg -> item_23014.jpg
-item_23015__a_single_gothic_romanticism__1.jpg -> item_23015.jpg
-item_23016__a_single_gothic_romanticism__1.jpg -> item_23016.jpg
-item_23017__a_single_gothic_romanticism__1.jpg -> item_23017.jpg
-item_23020__a_single_gothic_romanticism__1.jpg -> item_23020.jpg
-item_23021__a_single_gothic_romanticism__1.jpg -> item_23021.jpg
-item_23022__a_single_gothic_romanticism__1.jpg -> item_23022.jpg
-item_23023__a_single_gothic_romanticism__1.jpg -> item_23023.jpg
-item_23024__a_single_gothic_romanticism__1.jpg -> item_23024.jpg
-item_23025__a_single_gothic_romanticism__1.jpg -> item_23025.jpg
-item_23026__a_single_gothic_romanticism__1.jpg -> item_23026.jpg
-item_23027__a_single_gothic_romanticism__1.jpg -> item_23027.jpg
-item_23030__a_single_gothic_romanticism__1.jpg -> item_23030.jpg
-item_23031__a_single_gothic_romanticism__1.jpg -> item_23031.jpg
-item_23032__a_single_gothic_romanticism__1.jpg -> item_23032.jpg
-item_23033__a_single_gothic_romanticism__1.jpg -> item_23033.jpg
-item_23034__a_single_gothic_romanticism__1.jpg -> item_23034.jpg
-item_23035__a_single_gothic_romanticism__1.jpg -> item_23035.jpg
-item_23036__a_single_gothic_romanticism__1.jpg -> item_23036.jpg
+c77_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c77
+c77_recluta_carta__ichabod_crane__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c77
+c77_recluta_chibi__ichabod_crane__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c77
+c77_recluta_v1_carta__ichabod_crane__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c77
+c77_recluta_v1_chibi__ichabod_crane__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c77
 item_23037__a_single_gothic_romanticism__1.jpg -> item_23037.jpg
 item_23040__a_single_american_revolution_1.jpg -> item_23040.jpg
 item_23041__a_single_american_revolution_1.jpg -> item_23041.jpg
@@ -76,23 +43,38 @@ item_23074__a_single_american_revolution_1.jpg -> item_23074.jpg
 item_23075__a_single_american_revolution_1.jpg -> item_23075.jpg
 item_23076__a_single_american_revolution_1.jpg -> item_23076.jpg
 item_23077__a_single_american_revolution_1.jpg -> item_23077.jpg
-c75_bg__gothic_romanticism__geneva__alps_1.jpg -> capitolo 75 (bg)
-c75_boss_carta__victor_frankenstein__vil_1.jpg -> capitolo 75 (boss_carta)
-c75_boss_sprite__victor_frankenstein__bo_1.jpg -> capitolo 75 (boss_sprite)
-c75_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 75 (map)
-c75_mob0__galvanic_creature__super_defor_1.jpg -> capitolo 75 (mob0)
-c75_mob0_carta__galvanic_creature__fanta_1.jpg -> capitolo 75 (mob0_carta)
-c75_mob1__alpine_wolf__super_deformed_ch_1.jpg -> capitolo 75 (mob1)
-c75_mob1_carta__alpine_wolf__fantasy_cre_1.jpg -> capitolo 75 (mob1_carta)
-c75_mob2__castle_raven__super_deformed_c_1.jpg -> capitolo 75 (mob2)
-c75_mob2_carta__castle_raven__fantasy_cr_1.jpg -> capitolo 75 (mob2_carta)
-c75_mob3__lab_assistant__super_deformed__1.jpg -> capitolo 75 (mob3)
-c75_mob3_carta__lab_assistant__fantasy_c_1.jpg -> capitolo 75 (mob3_carta)
-c75_recluta_carta__elizabeth_lavenza__ma_1.jpg -> capitolo 75 (recluta_carta)
-c75_recluta_chibi__elizabeth_lavenza__ma_1.jpg -> capitolo 75 (recluta_chibi)
-c75_recluta_suprema__elizabeth_lavenza___1.jpg -> capitolo 75 (recluta_suprema)
-c75_recluta_v1_carta__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_carta)
-c75_recluta_v1_chibi__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_chibi)
+item_23080__a_single_colonial_folklore_w_1.jpg -> item_23080.jpg
+item_23081__a_single_colonial_folklore_w_1.jpg -> item_23081.jpg
+item_23082__a_single_colonial_folklore_w_1.jpg -> item_23082.jpg
+item_23083__a_single_colonial_folklore_w_1.jpg -> item_23083.jpg
+item_23084__a_single_colonial_folklore_w_1.jpg -> item_23084.jpg
+item_23085__a_single_colonial_folklore_w_1.jpg -> item_23085.jpg
+item_23086__a_single_colonial_folklore_w_1.jpg -> item_23086.jpg
+item_23087__a_single_colonial_folklore_w_1.jpg -> item_23087.jpg
+item_23090__a_single_colonial_folklore_m_1.jpg -> item_23090.jpg
+item_23091__a_single_colonial_folklore_m_1.jpg -> item_23091.jpg
+item_23092__a_single_colonial_folklore_m_1.jpg -> item_23092.jpg
+item_23093__a_single_colonial_folklore_m_1.jpg -> item_23093.jpg
+item_23094__a_single_colonial_folklore_m_1.jpg -> item_23094.jpg
+item_23095__a_single_colonial_folklore_m_1.jpg -> item_23095.jpg
+item_23096__a_single_colonial_folklore_m_1.jpg -> item_23096.jpg
+item_23097__a_single_colonial_folklore_m_1.jpg -> item_23097.jpg
+item_23100__a_single_colonial_folklore_a_1.jpg -> item_23100.jpg
+item_23101__a_single_colonial_folklore_a_1.jpg -> item_23101.jpg
+item_23102__a_single_colonial_folklore_a_1.jpg -> item_23102.jpg
+item_23103__a_single_colonial_folklore_a_1.jpg -> item_23103.jpg
+item_23104__a_single_colonial_folklore_a_1.jpg -> item_23104.jpg
+item_23105__a_single_colonial_folklore_a_1.jpg -> item_23105.jpg
+item_23106__a_single_colonial_folklore_a_1.jpg -> item_23106.jpg
+item_23107__a_single_colonial_folklore_a_1.jpg -> item_23107.jpg
+item_23110__a_single_colonial_folklore_r_1.jpg -> item_23110.jpg
+item_23111__a_single_colonial_folklore_r_1.jpg -> item_23111.jpg
+item_23112__a_single_colonial_folklore_r_1.jpg -> item_23112.jpg
+item_23113__a_single_colonial_folklore_r_1.jpg -> item_23113.jpg
+item_23114__a_single_colonial_folklore_r_1.jpg -> item_23114.jpg
+item_23115__a_single_colonial_folklore_r_1.jpg -> item_23115.jpg
+item_23116__a_single_colonial_folklore_r_1.jpg -> item_23116.jpg
+item_23117__a_single_colonial_folklore_r_1.jpg -> item_23117.jpg
 c76_bg__american_revolution__boston__con_1.jpg -> capitolo 76 (bg)
 c76_boss_carta__abigail_adams__villain_o_1.jpg -> capitolo 76 (boss_carta)
 c76_boss_sprite__abigail_adams__boss__be_1.jpg -> capitolo 76 (boss_sprite)
@@ -110,18 +92,24 @@ c76_recluta_chibi__george_washington__wa_1.jpg -> capitolo 76 (recluta_chibi)
 c76_recluta_suprema__george_washington___1.jpg -> capitolo 76 (recluta_suprema)
 c76_recluta_v1_carta__george_washington__1.jpg -> capitolo 76 (recluta_v1_carta)
 c76_recluta_v1_chibi__george_washington__1.jpg -> capitolo 76 (recluta_v1_chibi)
-c75_bg__gothic_romanticism__geneva__alps_2.jpg -> variante bg_c75_v.jpg
-c75_boss_carta__victor_frankenstein__vil_2.jpg -> variante ill_c75_b_v.jpg
-c75_boss_sprite__victor_frankenstein__bo_2.jpg -> variante spr_c75_b_v.webp
-c75_mob0__galvanic_creature__super_defor_2.jpg -> variante spr_c75_0_v.webp
-c75_mob0_carta__galvanic_creature__fanta_2.jpg -> variante ill_c75_0_v.jpg
-c75_mob1__alpine_wolf__super_deformed_ch_2.jpg -> variante spr_c75_1_v.webp
-c75_mob1_carta__alpine_wolf__fantasy_cre_2.jpg -> variante ill_c75_1_v.jpg
-c75_mob2__castle_raven__super_deformed_c_2.jpg -> variante spr_c75_2_v.webp
-c75_mob2_carta__castle_raven__fantasy_cr_2.jpg -> variante ill_c75_2_v.jpg
-c75_mob3__lab_assistant__super_deformed__2.jpg -> variante spr_c75_3_v.webp
-c75_mob3_carta__lab_assistant__fantasy_c_2.jpg -> variante ill_c75_3_v.jpg
-c75_recluta_suprema__elizabeth_lavenza___2.jpg -> variante sup_elizabethlavenza_v.jpg
+c77_bg__colonial_folklore__sleepy_hollow_1.jpg -> capitolo 77 (bg)
+c77_boss_carta__katrina_van_tassel__vill_1.jpg -> capitolo 77 (boss_carta)
+c77_boss_sprite__katrina_van_tassel__bos_1.jpg -> capitolo 77 (boss_sprite)
+c77_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 77 (map)
+c77_mob0__headless_horseman__super_defor_1.jpg -> capitolo 77 (mob0)
+c77_mob0_carta__headless_horseman__fanta_1.jpg -> capitolo 77 (mob0_carta)
+c77_mob1__haunted_jack_o_lantern__super__1.jpg -> capitolo 77 (mob1)
+c77_mob1_carta__haunted_jack_o_lantern___1.jpg -> capitolo 77 (mob1_carta)
+c77_mob2__forest_specter__super_deformed_1.jpg -> capitolo 77 (mob2)
+c77_mob2_carta__forest_specter__fantasy__1.jpg -> capitolo 77 (mob2_carta)
+c77_mob3__sleepy_hollow_crow__super_defo_1.jpg -> capitolo 77 (mob3)
+c77_mob3_carta__sleepy_hollow_crow__fant_1.jpg -> capitolo 77 (mob3_carta)
+c77_recluta_carta__ichabod_crane__rogue__1.jpg -> capitolo 77 (recluta_carta)
+c77_recluta_chibi__ichabod_crane__rogue__1.jpg -> capitolo 77 (recluta_chibi)
+c77_recluta_suprema__ichabod_crane__rogu_1.jpg -> capitolo 77 (recluta_suprema)
+c77_recluta_v1_carta__ichabod_crane__rog_1.jpg -> capitolo 77 (recluta_v1_carta)
+c77_recluta_v1_chibi__ichabod_crane__rog_1.jpg -> capitolo 77 (recluta_v1_chibi)
+c78_bg__french_revolution_and_napoleon___1.jpg -> capitolo 78 (bg)
 c76_bg__american_revolution__boston__con_2.jpg -> variante bg_c76_v.jpg
 c76_boss_carta__abigail_adams__villain_o_2.jpg -> variante ill_c76_b_v.jpg
 c76_boss_sprite__abigail_adams__boss__be_2.jpg -> variante spr_c76_b_v.webp
@@ -134,39 +122,19 @@ c76_mob2_carta__hessian_soldier__fantasy_2.jpg -> variante ill_c76_2_v.jpg
 c76_mob3__boston_cannon_crew__super_defo_2.jpg -> variante spr_c76_3_v.webp
 c76_mob3_carta__boston_cannon_crew__fant_2.jpg -> variante ill_c76_3_v.jpg
 c76_recluta_suprema__george_washington___2.jpg -> variante sup_washington_v.jpg
-item_22996__a_single_first_industrial_re_2.jpg -> variante item_22996_v.jpg
-item_22997__a_single_first_industrial_re_2.jpg -> variante item_22997_v.jpg
-item_23000__a_single_gothic_romanticism__2.jpg -> variante item_23000_v.jpg
-item_23001__a_single_gothic_romanticism__2.jpg -> variante item_23001_v.jpg
-item_23002__a_single_gothic_romanticism__2.jpg -> variante item_23002_v.jpg
-item_23003__a_single_gothic_romanticism__2.jpg -> variante item_23003_v.jpg
-item_23004__a_single_gothic_romanticism__2.jpg -> variante item_23004_v.jpg
-item_23005__a_single_gothic_romanticism__2.jpg -> variante item_23005_v.jpg
-item_23006__a_single_gothic_romanticism__2.jpg -> variante item_23006_v.jpg
-item_23007__a_single_gothic_romanticism__2.jpg -> variante item_23007_v.jpg
-item_23010__a_single_gothic_romanticism__2.jpg -> variante item_23010_v.jpg
-item_23011__a_single_gothic_romanticism__2.jpg -> variante item_23011_v.jpg
-item_23012__a_single_gothic_romanticism__2.jpg -> variante item_23012_v.jpg
-item_23013__a_single_gothic_romanticism__2.jpg -> variante item_23013_v.jpg
-item_23014__a_single_gothic_romanticism__2.jpg -> variante item_23014_v.jpg
-item_23015__a_single_gothic_romanticism__2.jpg -> variante item_23015_v.jpg
-item_23016__a_single_gothic_romanticism__2.jpg -> variante item_23016_v.jpg
-item_23017__a_single_gothic_romanticism__2.jpg -> variante item_23017_v.jpg
-item_23020__a_single_gothic_romanticism__2.jpg -> variante item_23020_v.jpg
-item_23021__a_single_gothic_romanticism__2.jpg -> variante item_23021_v.jpg
-item_23022__a_single_gothic_romanticism__2.jpg -> variante item_23022_v.jpg
-item_23023__a_single_gothic_romanticism__2.jpg -> variante item_23023_v.jpg
-item_23024__a_single_gothic_romanticism__2.jpg -> variante item_23024_v.jpg
-item_23025__a_single_gothic_romanticism__2.jpg -> variante item_23025_v.jpg
-item_23026__a_single_gothic_romanticism__2.jpg -> variante item_23026_v.jpg
-item_23027__a_single_gothic_romanticism__2.jpg -> variante item_23027_v.jpg
-item_23030__a_single_gothic_romanticism__2.jpg -> variante item_23030_v.jpg
-item_23031__a_single_gothic_romanticism__2.jpg -> variante item_23031_v.jpg
-item_23032__a_single_gothic_romanticism__2.jpg -> variante item_23032_v.jpg
-item_23033__a_single_gothic_romanticism__2.jpg -> variante item_23033_v.jpg
-item_23034__a_single_gothic_romanticism__2.jpg -> variante item_23034_v.jpg
-item_23035__a_single_gothic_romanticism__2.jpg -> variante item_23035_v.jpg
-item_23036__a_single_gothic_romanticism__2.jpg -> variante item_23036_v.jpg
+c77_bg__colonial_folklore__sleepy_hollow_2.jpg -> variante bg_c77_v.jpg
+c77_boss_carta__katrina_van_tassel__vill_2.jpg -> variante ill_c77_b_v.jpg
+c77_boss_sprite__katrina_van_tassel__bos_2.jpg -> variante spr_c77_b_v.webp
+c77_mob0__headless_horseman__super_defor_2.jpg -> variante spr_c77_0_v.webp
+c77_mob0_carta__headless_horseman__fanta_2.jpg -> variante ill_c77_0_v.jpg
+c77_mob1__haunted_jack_o_lantern__super__2.jpg -> variante spr_c77_1_v.webp
+c77_mob1_carta__haunted_jack_o_lantern___2.jpg -> variante ill_c77_1_v.jpg
+c77_mob2__forest_specter__super_deformed_2.jpg -> variante spr_c77_2_v.webp
+c77_mob2_carta__forest_specter__fantasy__2.jpg -> variante ill_c77_2_v.jpg
+c77_mob3__sleepy_hollow_crow__super_defo_2.jpg -> variante spr_c77_3_v.webp
+c77_mob3_carta__sleepy_hollow_crow__fant_2.jpg -> variante ill_c77_3_v.jpg
+c77_recluta_suprema__ichabod_crane__rogu_2.jpg -> variante sup_ichabod_v.jpg
+c78_bg__french_revolution_and_napoleon___2.jpg -> variante bg_c78_v.jpg
 item_23037__a_single_gothic_romanticism__2.jpg -> variante item_23037_v.jpg
 item_23040__a_single_american_revolution_2.jpg -> variante item_23040_v.jpg
 item_23041__a_single_american_revolution_2.jpg -> variante item_23041_v.jpg
@@ -200,3 +168,35 @@ item_23074__a_single_american_revolution_2.jpg -> variante item_23074_v.jpg
 item_23075__a_single_american_revolution_2.jpg -> variante item_23075_v.jpg
 item_23076__a_single_american_revolution_2.jpg -> variante item_23076_v.jpg
 item_23077__a_single_american_revolution_2.jpg -> variante item_23077_v.jpg
+item_23080__a_single_colonial_folklore_w_2.jpg -> variante item_23080_v.jpg
+item_23081__a_single_colonial_folklore_w_2.jpg -> variante item_23081_v.jpg
+item_23082__a_single_colonial_folklore_w_2.jpg -> variante item_23082_v.jpg
+item_23083__a_single_colonial_folklore_w_2.jpg -> variante item_23083_v.jpg
+item_23084__a_single_colonial_folklore_w_2.jpg -> variante item_23084_v.jpg
+item_23085__a_single_colonial_folklore_w_2.jpg -> variante item_23085_v.jpg
+item_23086__a_single_colonial_folklore_w_2.jpg -> variante item_23086_v.jpg
+item_23087__a_single_colonial_folklore_w_2.jpg -> variante item_23087_v.jpg
+item_23090__a_single_colonial_folklore_m_2.jpg -> variante item_23090_v.jpg
+item_23091__a_single_colonial_folklore_m_2.jpg -> variante item_23091_v.jpg
+item_23092__a_single_colonial_folklore_m_2.jpg -> variante item_23092_v.jpg
+item_23093__a_single_colonial_folklore_m_2.jpg -> variante item_23093_v.jpg
+item_23094__a_single_colonial_folklore_m_2.jpg -> variante item_23094_v.jpg
+item_23095__a_single_colonial_folklore_m_2.jpg -> variante item_23095_v.jpg
+item_23096__a_single_colonial_folklore_m_2.jpg -> variante item_23096_v.jpg
+item_23097__a_single_colonial_folklore_m_2.jpg -> variante item_23097_v.jpg
+item_23100__a_single_colonial_folklore_a_2.jpg -> variante item_23100_v.jpg
+item_23101__a_single_colonial_folklore_a_2.jpg -> variante item_23101_v.jpg
+item_23102__a_single_colonial_folklore_a_2.jpg -> variante item_23102_v.jpg
+item_23103__a_single_colonial_folklore_a_2.jpg -> variante item_23103_v.jpg
+item_23104__a_single_colonial_folklore_a_2.jpg -> variante item_23104_v.jpg
+item_23105__a_single_colonial_folklore_a_2.jpg -> variante item_23105_v.jpg
+item_23106__a_single_colonial_folklore_a_2.jpg -> variante item_23106_v.jpg
+item_23107__a_single_colonial_folklore_a_2.jpg -> variante item_23107_v.jpg
+item_23110__a_single_colonial_folklore_r_2.jpg -> variante item_23110_v.jpg
+item_23111__a_single_colonial_folklore_r_2.jpg -> variante item_23111_v.jpg
+item_23112__a_single_colonial_folklore_r_2.jpg -> variante item_23112_v.jpg
+item_23113__a_single_colonial_folklore_r_2.jpg -> variante item_23113_v.jpg
+item_23114__a_single_colonial_folklore_r_2.jpg -> variante item_23114_v.jpg
+item_23115__a_single_colonial_folklore_r_2.jpg -> variante item_23115_v.jpg
+item_23116__a_single_colonial_folklore_r_2.jpg -> variante item_23116_v.jpg
+item_23117__a_single_colonial_folklore_r_2.jpg -> variante item_23117_v.jpg
