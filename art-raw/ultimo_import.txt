@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c69_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c69
-c69_recluta_carta__simplicius_simpliciss_2.jpg -> alternativa non usata, archiviata in art-raw/c69
-c69_recluta_chibi__simplicius_simpliciss_2.jpg -> alternativa non usata, archiviata in art-raw/c69
-c69_recluta_v1_carta__simplicius_simplic_2.jpg -> alternativa non usata, archiviata in art-raw/c69
-c69_recluta_v1_chibi__simplicius_simplic_2.jpg -> alternativa non usata, archiviata in art-raw/c69
 c70_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c70
 c70_recluta_carta__luigi_xiv__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c70
 c70_recluta_chibi__luigi_xiv__warrior_he_2.jpg -> alternativa non usata, archiviata in art-raw/c70
 c70_recluta_v1_carta__luigi_xiv__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c70
 c70_recluta_v1_chibi__luigi_xiv__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c70
-item_22750__a_single_thirty_years__war_r_1.jpg -> item_22750.jpg
-item_22751__a_single_thirty_years__war_r_1.jpg -> item_22751.jpg
-item_22752__a_single_thirty_years__war_r_1.jpg -> item_22752.jpg
-item_22753__a_single_thirty_years__war_r_1.jpg -> item_22753.jpg
-item_22754__a_single_thirty_years__war_r_1.jpg -> item_22754.jpg
-item_22755__a_single_thirty_years__war_r_1.jpg -> item_22755.jpg
-item_22756__a_single_thirty_years__war_r_1.jpg -> item_22756.jpg
-item_22757__a_single_thirty_years__war_r_1.jpg -> item_22757.jpg
-item_22760__a_single_thirty_years__war_p_1.jpg -> item_22760.jpg
-item_22761__a_single_thirty_years__war_p_1.jpg -> item_22761.jpg
-item_22762__a_single_thirty_years__war_p_1.jpg -> item_22762.jpg
-item_22763__a_single_thirty_years__war_p_1.jpg -> item_22763.jpg
-item_22764__a_single_thirty_years__war_p_1.jpg -> item_22764.jpg
-item_22765__a_single_thirty_years__war_p_1.jpg -> item_22765.jpg
-item_22766__a_single_thirty_years__war_p_1.jpg -> item_22766.jpg
-item_22767__a_single_thirty_years__war_p_1.jpg -> item_22767.jpg
-item_22770__a_single_thirty_years__war_p_1.jpg -> item_22770.jpg
-item_22771__a_single_thirty_years__war_p_1.jpg -> item_22771.jpg
-item_22772__a_single_thirty_years__war_p_1.jpg -> item_22772.jpg
-item_22773__a_single_thirty_years__war_p_1.jpg -> item_22773.jpg
-item_22774__a_single_thirty_years__war_p_1.jpg -> item_22774.jpg
-item_22775__a_single_thirty_years__war_p_1.jpg -> item_22775.jpg
-item_22776__a_single_thirty_years__war_p_1.jpg -> item_22776.jpg
-item_22777__a_single_thirty_years__war_p_1.jpg -> item_22777.jpg
-item_22780__a_single_thirty_years__war_p_1.jpg -> item_22780.jpg
-item_22781__a_single_thirty_years__war_p_1.jpg -> item_22781.jpg
-item_22782__a_single_thirty_years__war_p_1.jpg -> item_22782.jpg
-item_22783__a_single_thirty_years__war_p_1.jpg -> item_22783.jpg
-item_22784__a_single_thirty_years__war_p_1.jpg -> item_22784.jpg
-item_22785__a_single_thirty_years__war_p_1.jpg -> item_22785.jpg
-item_22786__a_single_thirty_years__war_p_1.jpg -> item_22786.jpg
-item_22787__a_single_thirty_years__war_p_1.jpg -> item_22787.jpg
-item_22790__a_single_thirty_years__war_p_1.jpg -> item_22790.jpg
+c71_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c71
+c71_recluta_carta__d_artagnan__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c71
+c71_recluta_chibi__d_artagnan__warrior_h_2.jpg -> alternativa non usata, archiviata in art-raw/c71
+c71_recluta_v1_carta__d_artagnan__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c71
+c71_recluta_v1_chibi__d_artagnan__warrio_2.jpg -> alternativa non usata, archiviata in art-raw/c71
 item_22791__a_single_thirty_years__war_p_1.jpg -> item_22791.jpg
 item_22792__a_single_thirty_years__war_p_1.jpg -> item_22792.jpg
 item_22793__a_single_thirty_years__war_p_1.jpg -> item_22793.jpg
@@ -76,23 +43,39 @@ item_22826__a_single_louis_xiv_archer_s__1.jpg -> item_22826.jpg
 item_22827__a_single_louis_xiv_archer_s__1.jpg -> item_22827.jpg
 item_22830__a_single_louis_xiv_rogue_s_d_1.jpg -> item_22830.jpg
 item_22831__a_single_louis_xiv_rogue_s_h_1.jpg -> item_22831.jpg
-c69_bg__thirty_years__war_picaresque__bu_1.jpg -> capitolo 69 (bg)
-c69_boss_carta__mamma_pagnotta__villain__1.jpg -> capitolo 69 (boss_carta)
-c69_boss_sprite__mamma_pagnotta__boss__s_1.jpg -> capitolo 69 (boss_sprite)
-c69_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 69 (map)
-c69_mob0__mercenary_soldier__super_defor_1.jpg -> capitolo 69 (mob0)
-c69_mob0_carta__mercenary_soldier__fanta_1.jpg -> capitolo 69 (mob0_carta)
-c69_mob1__clay_golem__super_deformed_chi_1.jpg -> capitolo 69 (mob1)
-c69_mob1_carta__clay_golem__fantasy_crea_1.jpg -> capitolo 69 (mob1_carta)
-c69_mob2__starving_wolf__super_deformed__1.jpg -> capitolo 69 (mob2)
-c69_mob2_carta__starving_wolf__fantasy_c_1.jpg -> capitolo 69 (mob2_carta)
-c69_mob3__looter__super_deformed_chibi_g_1.jpg -> capitolo 69 (mob3)
-c69_mob3_carta__looter__fantasy_creature_1.jpg -> capitolo 69 (mob3_carta)
-c69_recluta_carta__simplicius_simpliciss_1.jpg -> capitolo 69 (recluta_carta)
-c69_recluta_chibi__simplicius_simpliciss_1.jpg -> capitolo 69 (recluta_chibi)
-c69_recluta_suprema__simplicius_simplici_1.jpg -> capitolo 69 (recluta_suprema)
-c69_recluta_v1_carta__simplicius_simplic_1.jpg -> capitolo 69 (recluta_v1_carta)
-c69_recluta_v1_chibi__simplicius_simplic_1.jpg -> capitolo 69 (recluta_v1_chibi)
+item_22832__a_single_louis_xiv_rogue_s_j_1.jpg -> item_22832.jpg
+item_22833__a_single_louis_xiv_rogue_s_g_1.jpg -> item_22833.jpg
+item_22834__a_single_louis_xiv_rogue_s_s_1.jpg -> item_22834.jpg
+item_22835__a_single_louis_xiv_rogue_s_p_1.jpg -> item_22835.jpg
+item_22836__a_single_louis_xiv_rogue_s_r_1.jpg -> item_22836.jpg
+item_22837__a_single_louis_xiv_rogue_s_b_1.jpg -> item_22837.jpg
+item_22840__a_single_swashbuckling_cloak_1.jpg -> item_22840.jpg
+item_22841__a_single_swashbuckling_cloak_1.jpg -> item_22841.jpg
+item_22842__a_single_swashbuckling_cloak_1.jpg -> item_22842.jpg
+item_22843__a_single_swashbuckling_cloak_1.jpg -> item_22843.jpg
+item_22844__a_single_swashbuckling_cloak_1.jpg -> item_22844.jpg
+item_22845__a_single_swashbuckling_cloak_1.jpg -> item_22845.jpg
+item_22846__a_single_swashbuckling_cloak_1.jpg -> item_22846.jpg
+item_22847__a_single_swashbuckling_cloak_1.jpg -> item_22847.jpg
+item_22850__a_single_swashbuckling_cloak_1.jpg -> item_22850.jpg
+item_22851__a_single_swashbuckling_cloak_1.jpg -> item_22851.jpg
+item_22852__a_single_swashbuckling_cloak_1.jpg -> item_22852.jpg
+item_22853__a_single_swashbuckling_cloak_1.jpg -> item_22853.jpg
+item_22854__a_single_swashbuckling_cloak_1.jpg -> item_22854.jpg
+item_22855__a_single_swashbuckling_cloak_1.jpg -> item_22855.jpg
+item_22856__a_single_swashbuckling_cloak_1.jpg -> item_22856.jpg
+item_22857__a_single_swashbuckling_cloak_1.jpg -> item_22857.jpg
+item_22860__a_single_swashbuckling_cloak_1.jpg -> item_22860.jpg
+item_22861__a_single_swashbuckling_cloak_1.jpg -> item_22861.jpg
+item_22862__a_single_swashbuckling_cloak_1.jpg -> item_22862.jpg
+item_22863__a_single_swashbuckling_cloak_1.jpg -> item_22863.jpg
+item_22864__a_single_swashbuckling_cloak_1.jpg -> item_22864.jpg
+item_22865__a_single_swashbuckling_cloak_1.jpg -> item_22865.jpg
+item_22866__a_single_swashbuckling_cloak_1.jpg -> item_22866.jpg
+item_22867__a_single_swashbuckling_cloak_1.jpg -> item_22867.jpg
+item_22870__a_single_swashbuckling_cloak_1.jpg -> item_22870.jpg
+item_22871__a_single_swashbuckling_cloak_1.jpg -> item_22871.jpg
+item_22872__a_single_swashbuckling_cloak_1.jpg -> item_22872.jpg
 c70_bg__louis_xiv__versailles__hall_of_m_1.jpg -> capitolo 70 (bg)
 c70_boss_carta__madame_de_maintenon__vil_1.jpg -> capitolo 70 (boss_carta)
 c70_boss_sprite__madame_de_maintenon__bo_1.jpg -> capitolo 70 (boss_sprite)
@@ -110,18 +93,23 @@ c70_recluta_chibi__luigi_xiv__warrior_he_1.jpg -> capitolo 70 (recluta_chibi)
 c70_recluta_suprema__luigi_xiv__warrior__1.jpg -> capitolo 70 (recluta_suprema)
 c70_recluta_v1_carta__luigi_xiv__warrior_1.jpg -> capitolo 70 (recluta_v1_carta)
 c70_recluta_v1_chibi__luigi_xiv__warrior_1.jpg -> capitolo 70 (recluta_v1_chibi)
-c69_bg__thirty_years__war_picaresque__bu_2.jpg -> variante bg_c69_v.jpg
-c69_boss_carta__mamma_pagnotta__villain__2.jpg -> variante ill_c69_b_v.jpg
-c69_boss_sprite__mamma_pagnotta__boss__s_2.jpg -> variante spr_c69_b_v.webp
-c69_mob0__mercenary_soldier__super_defor_2.jpg -> variante spr_c69_0_v.webp
-c69_mob0_carta__mercenary_soldier__fanta_2.jpg -> variante ill_c69_0_v.jpg
-c69_mob1__clay_golem__super_deformed_chi_2.jpg -> variante spr_c69_1_v.webp
-c69_mob1_carta__clay_golem__fantasy_crea_2.jpg -> variante ill_c69_1_v.jpg
-c69_mob2__starving_wolf__super_deformed__2.jpg -> variante spr_c69_2_v.webp
-c69_mob2_carta__starving_wolf__fantasy_c_2.jpg -> variante ill_c69_2_v.jpg
-c69_mob3__looter__super_deformed_chibi_g_2.jpg -> variante spr_c69_3_v.webp
-c69_mob3_carta__looter__fantasy_creature_2.jpg -> variante ill_c69_3_v.jpg
-c69_recluta_suprema__simplicius_simplici_2.jpg -> variante sup_simplicius_v.jpg
+c71_bg__swashbuckling_cloak_and_dagger___1.jpg -> capitolo 71 (bg)
+c71_boss_carta__milady_de_winter__villai_1.jpg -> capitolo 71 (boss_carta)
+c71_boss_sprite__milady_de_winter__boss__1.jpg -> capitolo 71 (boss_sprite)
+c71_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 71 (map)
+c71_mob0__cardinal_s_guard__super_deform_1.jpg -> capitolo 71 (mob0)
+c71_mob0_carta__cardinal_s_guard__fantas_1.jpg -> capitolo 71 (mob0_carta)
+c71_mob1__masked_swordsman__super_deform_1.jpg -> capitolo 71 (mob1)
+c71_mob1_carta__masked_swordsman__fantas_1.jpg -> capitolo 71 (mob1_carta)
+c71_mob2__hired_assassin__super_deformed_1.jpg -> capitolo 71 (mob2)
+c71_mob2_carta__hired_assassin__fantasy__1.jpg -> capitolo 71 (mob2_carta)
+c71_mob3__highway_robber__super_deformed_1.jpg -> capitolo 71 (mob3)
+c71_mob3_carta__highway_robber__fantasy__1.jpg -> capitolo 71 (mob3_carta)
+c71_recluta_carta__d_artagnan__warrior_h_1.jpg -> capitolo 71 (recluta_carta)
+c71_recluta_chibi__d_artagnan__warrior_h_1.jpg -> capitolo 71 (recluta_chibi)
+c71_recluta_suprema__d_artagnan__warrior_1.jpg -> capitolo 71 (recluta_suprema)
+c71_recluta_v1_carta__d_artagnan__warrio_1.jpg -> capitolo 71 (recluta_v1_carta)
+c71_recluta_v1_chibi__d_artagnan__warrio_1.jpg -> capitolo 71 (recluta_v1_chibi)
 c70_bg__louis_xiv__versailles__hall_of_m_2.jpg -> variante bg_c70_v.jpg
 c70_boss_carta__madame_de_maintenon__vil_2.jpg -> variante ill_c70_b_v.jpg
 c70_boss_sprite__madame_de_maintenon__bo_2.jpg -> variante spr_c70_b_v.webp
@@ -134,39 +122,18 @@ c70_mob2_carta__scheming_courtier__fanta_2.jpg -> variante ill_c70_2_v.jpg
 c70_mob3__royal_stag__super_deformed_chi_2.jpg -> variante spr_c70_3_v.webp
 c70_mob3_carta__royal_stag__fantasy_crea_2.jpg -> variante ill_c70_3_v.jpg
 c70_recluta_suprema__luigi_xiv__warrior__2.jpg -> variante sup_luigixiv_v.jpg
-item_22750__a_single_thirty_years__war_r_2.jpg -> variante item_22750_v.jpg
-item_22751__a_single_thirty_years__war_r_2.jpg -> variante item_22751_v.jpg
-item_22752__a_single_thirty_years__war_r_2.jpg -> variante item_22752_v.jpg
-item_22753__a_single_thirty_years__war_r_2.jpg -> variante item_22753_v.jpg
-item_22754__a_single_thirty_years__war_r_2.jpg -> variante item_22754_v.jpg
-item_22755__a_single_thirty_years__war_r_2.jpg -> variante item_22755_v.jpg
-item_22756__a_single_thirty_years__war_r_2.jpg -> variante item_22756_v.jpg
-item_22757__a_single_thirty_years__war_r_2.jpg -> variante item_22757_v.jpg
-item_22760__a_single_thirty_years__war_p_2.jpg -> variante item_22760_v.jpg
-item_22761__a_single_thirty_years__war_p_2.jpg -> variante item_22761_v.jpg
-item_22762__a_single_thirty_years__war_p_2.jpg -> variante item_22762_v.jpg
-item_22763__a_single_thirty_years__war_p_2.jpg -> variante item_22763_v.jpg
-item_22764__a_single_thirty_years__war_p_2.jpg -> variante item_22764_v.jpg
-item_22765__a_single_thirty_years__war_p_2.jpg -> variante item_22765_v.jpg
-item_22766__a_single_thirty_years__war_p_2.jpg -> variante item_22766_v.jpg
-item_22767__a_single_thirty_years__war_p_2.jpg -> variante item_22767_v.jpg
-item_22770__a_single_thirty_years__war_p_2.jpg -> variante item_22770_v.jpg
-item_22771__a_single_thirty_years__war_p_2.jpg -> variante item_22771_v.jpg
-item_22772__a_single_thirty_years__war_p_2.jpg -> variante item_22772_v.jpg
-item_22773__a_single_thirty_years__war_p_2.jpg -> variante item_22773_v.jpg
-item_22774__a_single_thirty_years__war_p_2.jpg -> variante item_22774_v.jpg
-item_22775__a_single_thirty_years__war_p_2.jpg -> variante item_22775_v.jpg
-item_22776__a_single_thirty_years__war_p_2.jpg -> variante item_22776_v.jpg
-item_22777__a_single_thirty_years__war_p_2.jpg -> variante item_22777_v.jpg
-item_22780__a_single_thirty_years__war_p_2.jpg -> variante item_22780_v.jpg
-item_22781__a_single_thirty_years__war_p_2.jpg -> variante item_22781_v.jpg
-item_22782__a_single_thirty_years__war_p_2.jpg -> variante item_22782_v.jpg
-item_22783__a_single_thirty_years__war_p_2.jpg -> variante item_22783_v.jpg
-item_22784__a_single_thirty_years__war_p_2.jpg -> variante item_22784_v.jpg
-item_22785__a_single_thirty_years__war_p_2.jpg -> variante item_22785_v.jpg
-item_22786__a_single_thirty_years__war_p_2.jpg -> variante item_22786_v.jpg
-item_22787__a_single_thirty_years__war_p_2.jpg -> variante item_22787_v.jpg
-item_22790__a_single_thirty_years__war_p_2.jpg -> variante item_22790_v.jpg
+c71_bg__swashbuckling_cloak_and_dagger___2.jpg -> variante bg_c71_v.jpg
+c71_boss_carta__milady_de_winter__villai_2.jpg -> variante ill_c71_b_v.jpg
+c71_boss_sprite__milady_de_winter__boss__2.jpg -> variante spr_c71_b_v.webp
+c71_mob0__cardinal_s_guard__super_deform_2.jpg -> variante spr_c71_0_v.webp
+c71_mob0_carta__cardinal_s_guard__fantas_2.jpg -> variante ill_c71_0_v.jpg
+c71_mob1__masked_swordsman__super_deform_2.jpg -> variante spr_c71_1_v.webp
+c71_mob1_carta__masked_swordsman__fantas_2.jpg -> variante ill_c71_1_v.jpg
+c71_mob2__hired_assassin__super_deformed_2.jpg -> variante spr_c71_2_v.webp
+c71_mob2_carta__hired_assassin__fantasy__2.jpg -> variante ill_c71_2_v.jpg
+c71_mob3__highway_robber__super_deformed_2.jpg -> variante spr_c71_3_v.webp
+c71_mob3_carta__highway_robber__fantasy__2.jpg -> variante ill_c71_3_v.jpg
+c71_recluta_suprema__d_artagnan__warrior_2.jpg -> variante sup_dartagnan_v.jpg
 item_22791__a_single_thirty_years__war_p_2.jpg -> variante item_22791_v.jpg
 item_22792__a_single_thirty_years__war_p_2.jpg -> variante item_22792_v.jpg
 item_22793__a_single_thirty_years__war_p_2.jpg -> variante item_22793_v.jpg
@@ -200,3 +167,36 @@ item_22826__a_single_louis_xiv_archer_s__2.jpg -> variante item_22826_v.jpg
 item_22827__a_single_louis_xiv_archer_s__2.jpg -> variante item_22827_v.jpg
 item_22830__a_single_louis_xiv_rogue_s_d_2.jpg -> variante item_22830_v.jpg
 item_22831__a_single_louis_xiv_rogue_s_h_2.jpg -> variante item_22831_v.jpg
+item_22832__a_single_louis_xiv_rogue_s_j_2.jpg -> variante item_22832_v.jpg
+item_22833__a_single_louis_xiv_rogue_s_g_2.jpg -> variante item_22833_v.jpg
+item_22834__a_single_louis_xiv_rogue_s_s_2.jpg -> variante item_22834_v.jpg
+item_22835__a_single_louis_xiv_rogue_s_p_2.jpg -> variante item_22835_v.jpg
+item_22836__a_single_louis_xiv_rogue_s_r_2.jpg -> variante item_22836_v.jpg
+item_22837__a_single_louis_xiv_rogue_s_b_2.jpg -> variante item_22837_v.jpg
+item_22840__a_single_swashbuckling_cloak_2.jpg -> variante item_22840_v.jpg
+item_22841__a_single_swashbuckling_cloak_2.jpg -> variante item_22841_v.jpg
+item_22842__a_single_swashbuckling_cloak_2.jpg -> variante item_22842_v.jpg
+item_22843__a_single_swashbuckling_cloak_2.jpg -> variante item_22843_v.jpg
+item_22844__a_single_swashbuckling_cloak_2.jpg -> variante item_22844_v.jpg
+item_22845__a_single_swashbuckling_cloak_2.jpg -> variante item_22845_v.jpg
+item_22846__a_single_swashbuckling_cloak_2.jpg -> variante item_22846_v.jpg
+item_22847__a_single_swashbuckling_cloak_2.jpg -> variante item_22847_v.jpg
+item_22850__a_single_swashbuckling_cloak_2.jpg -> variante item_22850_v.jpg
+item_22851__a_single_swashbuckling_cloak_2.jpg -> variante item_22851_v.jpg
+item_22852__a_single_swashbuckling_cloak_2.jpg -> variante item_22852_v.jpg
+item_22853__a_single_swashbuckling_cloak_2.jpg -> variante item_22853_v.jpg
+item_22854__a_single_swashbuckling_cloak_2.jpg -> variante item_22854_v.jpg
+item_22855__a_single_swashbuckling_cloak_2.jpg -> variante item_22855_v.jpg
+item_22856__a_single_swashbuckling_cloak_2.jpg -> variante item_22856_v.jpg
+item_22857__a_single_swashbuckling_cloak_2.jpg -> variante item_22857_v.jpg
+item_22860__a_single_swashbuckling_cloak_2.jpg -> variante item_22860_v.jpg
+item_22861__a_single_swashbuckling_cloak_2.jpg -> variante item_22861_v.jpg
+item_22862__a_single_swashbuckling_cloak_2.jpg -> variante item_22862_v.jpg
+item_22863__a_single_swashbuckling_cloak_2.jpg -> variante item_22863_v.jpg
+item_22864__a_single_swashbuckling_cloak_2.jpg -> variante item_22864_v.jpg
+item_22865__a_single_swashbuckling_cloak_2.jpg -> variante item_22865_v.jpg
+item_22866__a_single_swashbuckling_cloak_2.jpg -> variante item_22866_v.jpg
+item_22867__a_single_swashbuckling_cloak_2.jpg -> variante item_22867_v.jpg
+item_22870__a_single_swashbuckling_cloak_2.jpg -> variante item_22870_v.jpg
+item_22871__a_single_swashbuckling_cloak_2.jpg -> variante item_22871_v.jpg
+item_22872__a_single_swashbuckling_cloak_2.jpg -> variante item_22872_v.jpg
