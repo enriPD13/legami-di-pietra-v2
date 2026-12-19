@@ -5,6 +5,11 @@ c90_recluta_carta__aleksandra_kollontaj__2.jpg -> alternativa non usata, archivi
 c90_recluta_chibi__aleksandra_kollontaj__2.jpg -> alternativa non usata, archiviata in art-raw/c90
 c90_recluta_v1_carta__aleksandra_kollont_2.jpg -> alternativa non usata, archiviata in art-raw/c90
 c90_recluta_v1_chibi__aleksandra_kollont_2.jpg -> alternativa non usata, archiviata in art-raw/c90
+c91_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c91
+c91_recluta_carta__vera_sne_naja__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c91
+c91_recluta_chibi__vera_sne_naja__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c91
+c91_recluta_v1_carta__vera_sne_naja__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c91
+c91_recluta_v1_chibi__vera_sne_naja__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c91
 item_23580__a_single_dieselpunk_trenches_1.jpg -> item_23580.jpg
 item_23581__a_single_dieselpunk_trenches_1.jpg -> item_23581.jpg
 item_23582__a_single_dieselpunk_trenches_1.jpg -> item_23582.jpg
@@ -38,6 +43,39 @@ item_23615__a_single_russian_revolution__1.jpg -> item_23615.jpg
 item_23616__a_single_russian_revolution__1.jpg -> item_23616.jpg
 item_23617__a_single_russian_revolution__1.jpg -> item_23617.jpg
 item_23620__a_single_russian_revolution__1.jpg -> item_23620.jpg
+item_23621__a_single_russian_revolution__1.jpg -> item_23621.jpg
+item_23622__a_single_russian_revolution__1.jpg -> item_23622.jpg
+item_23623__a_single_russian_revolution__1.jpg -> item_23623.jpg
+item_23624__a_single_russian_revolution__1.jpg -> item_23624.jpg
+item_23625__a_single_russian_revolution__1.jpg -> item_23625.jpg
+item_23626__a_single_russian_revolution__1.jpg -> item_23626.jpg
+item_23627__a_single_russian_revolution__1.jpg -> item_23627.jpg
+item_23630__a_single_russian_revolution__1.jpg -> item_23630.jpg
+item_23631__a_single_russian_revolution__1.jpg -> item_23631.jpg
+item_23632__a_single_russian_revolution__1.jpg -> item_23632.jpg
+item_23633__a_single_russian_revolution__1.jpg -> item_23633.jpg
+item_23634__a_single_russian_revolution__1.jpg -> item_23634.jpg
+item_23635__a_single_russian_revolution__1.jpg -> item_23635.jpg
+item_23636__a_single_russian_revolution__1.jpg -> item_23636.jpg
+item_23637__a_single_russian_revolution__1.jpg -> item_23637.jpg
+item_23640__a_single_red_fantasy_warrior_1.jpg -> item_23640.jpg
+item_23641__a_single_red_fantasy_warrior_1.jpg -> item_23641.jpg
+item_23642__a_single_red_fantasy_warrior_1.jpg -> item_23642.jpg
+item_23643__a_single_red_fantasy_warrior_1.jpg -> item_23643.jpg
+item_23644__a_single_red_fantasy_warrior_1.jpg -> item_23644.jpg
+item_23645__a_single_red_fantasy_warrior_1.jpg -> item_23645.jpg
+item_23646__a_single_red_fantasy_warrior_1.jpg -> item_23646.jpg
+item_23647__a_single_red_fantasy_warrior_1.jpg -> item_23647.jpg
+item_23650__a_single_red_fantasy_mage_s__1.jpg -> item_23650.jpg
+item_23651__a_single_red_fantasy_mage_s__1.jpg -> item_23651.jpg
+item_23652__a_single_red_fantasy_mage_s__1.jpg -> item_23652.jpg
+item_23653__a_single_red_fantasy_mage_s__1.jpg -> item_23653.jpg
+item_23654__a_single_red_fantasy_mage_s__1.jpg -> item_23654.jpg
+item_23655__a_single_red_fantasy_mage_s__1.jpg -> item_23655.jpg
+item_23656__a_single_red_fantasy_mage_s__1.jpg -> item_23656.jpg
+item_23657__a_single_red_fantasy_mage_s__1.jpg -> item_23657.jpg
+item_23660__a_single_red_fantasy_archer__1.jpg -> item_23660.jpg
+item_23661__a_single_red_fantasy_archer__1.jpg -> item_23661.jpg
 c90_bg__russian_revolution__petrograd__w_1.jpg -> capitolo 90 (bg)
 c90_boss_carta__vladimir_lenin__villain__1.jpg -> capitolo 90 (boss_carta)
 c90_boss_sprite__vladimir_lenin__boss__a_1.jpg -> capitolo 90 (boss_sprite)
@@ -55,6 +93,23 @@ c90_recluta_chibi__aleksandra_kollontaj__1.jpg -> capitolo 90 (recluta_chibi)
 c90_recluta_suprema__aleksandra_kollonta_1.jpg -> capitolo 90 (recluta_suprema)
 c90_recluta_v1_carta__aleksandra_kollont_1.jpg -> capitolo 90 (recluta_v1_carta)
 c90_recluta_v1_chibi__aleksandra_kollont_1.jpg -> capitolo 90 (recluta_v1_chibi)
+c91_bg__red_fantasy__snowy_taiga__folklo_1.jpg -> capitolo 91 (bg)
+c91_boss_carta__rasputin__villain_of_thi_1.jpg -> capitolo 91 (boss_carta)
+c91_boss_sprite__rasputin__boss__adult_m_1.jpg -> capitolo 91 (boss_sprite)
+c91_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 91 (map)
+c91_mob0__iron_bear__super_deformed_chib_1.jpg -> capitolo 91 (mob0)
+c91_mob0_carta__iron_bear__fantasy_creat_1.jpg -> capitolo 91 (mob0_carta)
+c91_mob1__taiga_wolf__super_deformed_chi_1.jpg -> capitolo 91 (mob1)
+c91_mob1_carta__taiga_wolf__fantasy_crea_1.jpg -> capitolo 91 (mob1_carta)
+c91_mob2__snow_spirit__super_deformed_ch_1.jpg -> capitolo 91 (mob2)
+c91_mob2_carta__snow_spirit__fantasy_cre_1.jpg -> capitolo 91 (mob2_carta)
+c91_mob3__ice_soldier__super_deformed_ch_1.jpg -> capitolo 91 (mob3)
+c91_mob3_carta__ice_soldier__fantasy_cre_1.jpg -> capitolo 91 (mob3_carta)
+c91_recluta_carta__vera_sne_naja__mage_h_1.jpg -> capitolo 91 (recluta_carta)
+c91_recluta_chibi__vera_sne_naja__mage_h_1.jpg -> capitolo 91 (recluta_chibi)
+c91_recluta_suprema__vera_sne_naja__mage_1.jpg -> capitolo 91 (recluta_suprema)
+c91_recluta_v1_carta__vera_sne_naja__mag_1.jpg -> capitolo 91 (recluta_v1_carta)
+c91_recluta_v1_chibi__vera_sne_naja__mag_1.jpg -> capitolo 91 (recluta_v1_chibi)
 c90_bg__russian_revolution__petrograd__w_2.jpg -> variante bg_c90_v.jpg
 c90_boss_carta__vladimir_lenin__villain__2.jpg -> variante ill_c90_b_v.jpg
 c90_boss_sprite__vladimir_lenin__boss__a_2.jpg -> variante spr_c90_b_v.webp
@@ -67,6 +122,18 @@ c90_mob2_carta__white_army_officer__fant_2.jpg -> variante ill_c90_2_v.jpg
 c90_mob3__armored_train__super_deformed__2.jpg -> variante spr_c90_3_v.webp
 c90_mob3_carta__armored_train__fantasy_c_2.jpg -> variante ill_c90_3_v.jpg
 c90_recluta_suprema__aleksandra_kollonta_2.jpg -> variante sup_kollontaj_v.jpg
+c91_bg__red_fantasy__snowy_taiga__folklo_2.jpg -> variante bg_c91_v.jpg
+c91_boss_carta__rasputin__villain_of_thi_2.jpg -> variante ill_c91_b_v.jpg
+c91_boss_sprite__rasputin__boss__adult_m_2.jpg -> variante spr_c91_b_v.webp
+c91_mob0__iron_bear__super_deformed_chib_2.jpg -> variante spr_c91_0_v.webp
+c91_mob0_carta__iron_bear__fantasy_creat_2.jpg -> variante ill_c91_0_v.jpg
+c91_mob1__taiga_wolf__super_deformed_chi_2.jpg -> variante spr_c91_1_v.webp
+c91_mob1_carta__taiga_wolf__fantasy_crea_2.jpg -> variante ill_c91_1_v.jpg
+c91_mob2__snow_spirit__super_deformed_ch_2.jpg -> variante spr_c91_2_v.webp
+c91_mob2_carta__snow_spirit__fantasy_cre_2.jpg -> variante ill_c91_2_v.jpg
+c91_mob3__ice_soldier__super_deformed_ch_2.jpg -> variante spr_c91_3_v.webp
+c91_mob3_carta__ice_soldier__fantasy_cre_2.jpg -> variante ill_c91_3_v.jpg
+c91_recluta_suprema__vera_sne_naja__mage_2.jpg -> variante sup_vera_v.jpg
 item_23580__a_single_dieselpunk_trenches_2.jpg -> variante item_23580_v.jpg
 item_23581__a_single_dieselpunk_trenches_2.jpg -> variante item_23581_v.jpg
 item_23582__a_single_dieselpunk_trenches_2.jpg -> variante item_23582_v.jpg
@@ -100,3 +167,36 @@ item_23615__a_single_russian_revolution__2.jpg -> variante item_23615_v.jpg
 item_23616__a_single_russian_revolution__2.jpg -> variante item_23616_v.jpg
 item_23617__a_single_russian_revolution__2.jpg -> variante item_23617_v.jpg
 item_23620__a_single_russian_revolution__2.jpg -> variante item_23620_v.jpg
+item_23621__a_single_russian_revolution__2.jpg -> variante item_23621_v.jpg
+item_23622__a_single_russian_revolution__2.jpg -> variante item_23622_v.jpg
+item_23623__a_single_russian_revolution__2.jpg -> variante item_23623_v.jpg
+item_23624__a_single_russian_revolution__2.jpg -> variante item_23624_v.jpg
+item_23625__a_single_russian_revolution__2.jpg -> variante item_23625_v.jpg
+item_23626__a_single_russian_revolution__2.jpg -> variante item_23626_v.jpg
+item_23627__a_single_russian_revolution__2.jpg -> variante item_23627_v.jpg
+item_23630__a_single_russian_revolution__2.jpg -> variante item_23630_v.jpg
+item_23631__a_single_russian_revolution__2.jpg -> variante item_23631_v.jpg
+item_23632__a_single_russian_revolution__2.jpg -> variante item_23632_v.jpg
+item_23633__a_single_russian_revolution__2.jpg -> variante item_23633_v.jpg
+item_23634__a_single_russian_revolution__2.jpg -> variante item_23634_v.jpg
+item_23635__a_single_russian_revolution__2.jpg -> variante item_23635_v.jpg
+item_23636__a_single_russian_revolution__2.jpg -> variante item_23636_v.jpg
+item_23637__a_single_russian_revolution__2.jpg -> variante item_23637_v.jpg
+item_23640__a_single_red_fantasy_warrior_2.jpg -> variante item_23640_v.jpg
+item_23641__a_single_red_fantasy_warrior_2.jpg -> variante item_23641_v.jpg
+item_23642__a_single_red_fantasy_warrior_2.jpg -> variante item_23642_v.jpg
+item_23643__a_single_red_fantasy_warrior_2.jpg -> variante item_23643_v.jpg
+item_23644__a_single_red_fantasy_warrior_2.jpg -> variante item_23644_v.jpg
+item_23645__a_single_red_fantasy_warrior_2.jpg -> variante item_23645_v.jpg
+item_23646__a_single_red_fantasy_warrior_2.jpg -> variante item_23646_v.jpg
+item_23647__a_single_red_fantasy_warrior_2.jpg -> variante item_23647_v.jpg
+item_23650__a_single_red_fantasy_mage_s__2.jpg -> variante item_23650_v.jpg
+item_23651__a_single_red_fantasy_mage_s__2.jpg -> variante item_23651_v.jpg
+item_23652__a_single_red_fantasy_mage_s__2.jpg -> variante item_23652_v.jpg
+item_23653__a_single_red_fantasy_mage_s__2.jpg -> variante item_23653_v.jpg
+item_23654__a_single_red_fantasy_mage_s__2.jpg -> variante item_23654_v.jpg
+item_23655__a_single_red_fantasy_mage_s__2.jpg -> variante item_23655_v.jpg
+item_23656__a_single_red_fantasy_mage_s__2.jpg -> variante item_23656_v.jpg
+item_23657__a_single_red_fantasy_mage_s__2.jpg -> variante item_23657_v.jpg
+item_23660__a_single_red_fantasy_archer__2.jpg -> variante item_23660_v.jpg
+item_23661__a_single_red_fantasy_archer__2.jpg -> variante item_23661_v.jpg
