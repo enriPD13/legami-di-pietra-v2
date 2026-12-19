@@ -91,7 +91,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gstats"><div class="gs atk"><i>⚔</i><span>Attacco</span><b>${fmt(s.atk)}</b>${s.ea?`<em>+${fmt(s.ea)}</em>`:''}</div><div class="gs hp"><i>❤</i><span>Vita</span><b>${fmt(s.hp)}</b>${s.eh?`<em>+${fmt(s.eh)}</em>`:''}</div></div>
   ${secChips(g)?`<div class="gchips">${secChips(g)}</div>`:''}
   <details class="gabl"><summary><span class="gab2 sk">⚡ ${esc(h.sk.n)}</span>${h.ps?'<span class="gab2 p">◆ Passiva</span>':''}${g.ab.map(a=>`<span class="gab2 ${a.t}">${a.t==='a'?'⚡':'◆'} ${esc(a.n)}</span>`).join('')}<em>dettagli ▾</em></summary>${abl}</details></div>`;
- const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
+ const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['abil','Abilità'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
  let body='';
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>(b.s||0)-(a.s||0)||b.g-a.g||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
@@ -110,6 +110,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   body=`<p class="note">Tocca una posizione e poi un personaggio. Attacca per primo chi è in alto a sinistra, poi in alto a destra, in basso a sinistra e in basso a destra. I colori senza personaggi non fanno danni.</p><div class="form">${[0,1,2,3].map(slot).join('')}</div>
   ${sqSlot!==null?`<p class="note hint2">Scegli chi mettere in <b>${TEAM_POS[sqSlot]}</b> <button type="button" class="btn2 sm" data-act="cancel">Annulla</button></p>${rosterHTML()}`:''}
   ${miss.length?`<p class="note warn">Nessun personaggio di ${miss.map(e=>EL[e].n).join(', ')}: le gemme di quel colore non fanno danni.</p>`:''}${teamSummary()}`}
+ else if(gTab==='abil')body=abilHTML();
  else body=`<p class="note">Tocca un personaggio per vederlo in alto con il suo equipaggiamento.</p>${rosterHTML()}`;
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];

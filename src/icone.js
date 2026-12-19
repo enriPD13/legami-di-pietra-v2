@@ -17,3 +17,7 @@ if(EMO_RE&&typeof MutationObserver!=='undefined'){let q=new Set(),sch=false;
  new MutationObserver(ms=>{ms.forEach(m=>{if(m.type==='characterData')q.add(m.target);else m.addedNodes.forEach(n=>{if(n.nodeType===1||n.nodeType===3)q.add(n)})});
   if(q.size&&!sch){sch=true;requestAnimationFrame(run)}}).observe(document.body,{childList:true,subtree:true,characterData:true});
  emoSwap(document.body)}
+/* icone dell'interfaccia (UIC): clessidre d'oro e d'argento disegnate; icona della scheda Squadra › Abilità */
+if(ARTF.has('nt_ico_clessidra_oro.webp'))UIC.hgG='<img class="emo" src="img/nt_ico_clessidra_oro.webp" alt="">';
+if(ARTF.has('nt_ico_clessidra.webp'))UIC.hgS='<img class="emo" src="img/nt_ico_clessidra.webp" alt="">';
+UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.6 6.2 6.6.5-5 4.3 1.6 6.5L12 16.5 6.2 20l1.6-6.5-5-4.3 6.6-.5z"/><path d="M12 8.5v4M10 10.5h4"/></svg>';

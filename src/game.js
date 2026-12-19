@@ -31,7 +31,13 @@ const HEROES=[
    join = livello boss del capitolo; need = stelle minime nei livelli 1-5 del capitolo (più alta per i più rari) */
 HEROES.forEach(h=>{h.start=1});
 /* correzione di scala delle chibi in battaglia, perché abbiano tutte un'altezza simile */
-const HSZ={elena:1.1,tomoe:1.04,kaori:1.04,vipra:1.03};
+const HSZ={};
+/* proporzioni dei chibi in battaglia: fattore per file, così le teste hanno più o meno la stessa grandezza (riferimento: reclute standard).
+   Misurato a occhio sul confronto affiancato del 19/12; i chibi delle reclute sono già uniformi */
+const CHIBI_SC={'hero_bramanteChibi.png':.8,'hero_cesareChibi.png':.85,'hero_elenaChibi.png':.95,'hero_grifoChibi.png':.9,'hero_ix9Chibi.png':.85,'hero_mageChibi.png':.9,'hero_rancoreChibi.png':.85,'hero_tomoeChibi.png':1.15,'hero_vipraChibi.png':1.05,
+ 'v1_aureaChibi.png':1.05,'v1_braceChibi.png':1.25,'v1_bramanteChibi.png':1.25,'v1_cesareChibi.png':.85,'v1_cleopatraChibi.png':1.2,'v1_elenaChibi.png':1.1,'v1_ix9Chibi.png':1.2,'v1_kaoriChibi.png':1.25,'v1_nereaChibi.png':1.15,'v1_rancoreChibi.png':1.15,'v1_silvanaChibi.png':1.25,'v1_tomoeChibi.png':1.15,'v1_vipraChibi.png':1.15,
+ 'spr_xm_brace.webp':.85,'spr_xm_silvana.webp':.9};
+const chibiSc=im=>{const f=((im&&im.src)||'').split('/').pop().split('?')[0];return CHIBI_SC[f]||1};
 HEROES.push(
  {id:'bramante',name:'Sir Bramante',el:'fire',cls:1,key:1,r:1,chibi:'bramanteChibi',card:'bramanteCard',ch:1,need:8,
   sk:{id:'guard',n:'Scudo d\'onore',d:'Per i prossimi 2 attacchi nemici la squadra subisce metà danni.',cd:4},
@@ -487,7 +493,7 @@ function bindAlb(){$('team').querySelectorAll('[data-a]').forEach(b=>b.onclick=(
 let sqHero='brace',sqSlot=null;
 /* riepilogo della squadra: attacco e vita totali, attacco per colore, abilità e bonus attivi */
 const PSN={atkbuf:'Comando',def:'Scudo',bias:'Richiamo delle gemme',clean:'Purificazione',firstcrit:'Primo colpo',lowhp:'Furia',multi:'Colpo multiplo',regen:'Rigenerazione',stun:'Stordimento'};
-function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),cs=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf'),ds=us.filter(u=>u.h.ps&&u.h.ps.id==='def'),nC=cs.length,nD=ds.length,ab=1+.1*nC;
+function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),cs=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf'),ds=us.filter(u=>u.h.ps&&u.h.ps.id==='def'),nC=cs.length,nD=ds.length,ab=1+.1*nC;
  const ua=us.map(u=>Math.round(u.s.atk*ab)),atk=ua.reduce((a,b)=>a+b,0),hp=us.reduce((a,u)=>a+u.s.hp,0),num=v=>v.toLocaleString('it-IT');
  /* grafico a barre: una barra per titolare, del colore della sua classe */
  const chart=(tit,tot,vals)=>{const mx=Math.max(1,...vals);return`<div class="tch"><div class="tch-h"><span>${tit}</span><b>${num(tot)}</b></div><div class="tch-st">${us.map((u,i)=>`<em style="--c:${EL[u.h.el].c};flex:${vals[i]||0}"></em>`).join('')}</div>${us.map((u,i)=>`<div class="tel" style="--c:${EL[u.h.el].c}"><span>${esc(u.h.name)}</span><i><em style="width:${Math.max(3,vals[i]/mx*100)}%"></em></i><b>${num(vals[i])}</b></div>`).join('')}</div>`};
@@ -495,9 +501,18 @@ function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stat
  const bon=[];if(nC)bon.push({who:cs.map(u=>u.h),t:'Comando',d:`ATK di tutta la squadra +${10*nC}%`});if(nD)bon.push({who:ds.map(u=>u.h),t:'Scudo',d:`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}%`});
  us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,'')})}
   if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(typeof cosM==='function'&&cosM(u.h)>1)bon.push({who:[u.h],t:'Costume '+cosName(u.h),d:`+${Math.round((cosM(u.h)-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
- return`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}
- <div class="tsum-sk"><b>Abilità attive</b>${us.map((u,i)=>`<div class="tsk" style="--c:${EL[u.h.el].c}"><span class="n">${i+1}</span><span><b>${esc(u.h.name)} · ${esc(u.h.sk.n)}</b><small>${esc(u.h.sk.d)} Ricarica ${u.h.sk.cd} turni.</small></span></div>`).join('')}</div>
- <div class="tsum-sk"><b>Poteri e bonus</b>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div></div>`}
+ return mode==='abil'?{us,bon,dots,nm}:`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}</div>`}
+/* scheda Squadra › Abilità: abilità attive, passive, mosse supreme e bonus della squadra in campo */
+function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
+ const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supOk(h);
+  return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
+   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>
+   <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
+   ${ps?`<div class="abs pas"><span class="abt">Passiva</span><b>${esc(PSN[ps.id]||'Passiva')}</b><p>${esc(ps.d.replace(/^Passiva[^:]*: /,''))}</p></div>`:''}
+   ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}</div>`};
+ return`<p class="note">In battaglia tocca il personaggio quando la sua abilità è pronta. La mossa suprema si carica come indicato e si attiva da sola.</p>
+ <div class="abgrid">${us.map(card).join('')}</div>
+ <div class="abbon"><h3 class="sub">Poteri e bonus della squadra</h3>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div>`}
 /* inventario raggruppato: esemplari uguali e liberi in una riga con il numero di copie */
 function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u),by=equippedBy(x.u);if(by){out.push({...it,cnt:1});return}const key=x.id+'.'+(x.s||0);if(seen[key]){seen[key].cnt++;return}seen[key]={...it,cnt:1};out.push(seen[key])});return out}
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
