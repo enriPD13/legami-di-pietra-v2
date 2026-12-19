@@ -1,10 +1,5 @@
 Ultimo import automatico
 
-c96_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c96
-c96_recluta_carta__john_f__kennedy__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c96
-c96_recluta_chibi__john_f__kennedy__arch_2.jpg -> alternativa non usata, archiviata in art-raw/c96
-c96_recluta_v1_carta__john_f__kennedy__a_2.jpg -> alternativa non usata, archiviata in art-raw/c96
-c96_recluta_v1_chibi__john_f__kennedy__a_2.jpg -> alternativa non usata, archiviata in art-raw/c96
 c97_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c97
 c97_recluta_carta__agente_rex_valentine__2.jpg -> alternativa non usata, archiviata in art-raw/c97
 c97_recluta_chibi__agente_rex_valentine__2.jpg -> alternativa non usata, archiviata in art-raw/c97
@@ -15,39 +10,11 @@ c98_recluta_carta__mahatma_gandhi__mage__2.jpg -> alternativa non usata, archivi
 c98_recluta_chibi__mahatma_gandhi__mage__2.jpg -> alternativa non usata, archiviata in art-raw/c98
 c98_recluta_v1_carta__mahatma_gandhi__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c98
 c98_recluta_v1_chibi__mahatma_gandhi__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c98
-item_23826__a_single_weird_wwii_archer_s_1.jpg -> item_23826.jpg
-item_23827__a_single_weird_wwii_archer_s_1.jpg -> item_23827.jpg
-item_23830__a_single_weird_wwii_rogue_s__1.jpg -> item_23830.jpg
-item_23831__a_single_weird_wwii_rogue_s__1.jpg -> item_23831.jpg
-item_23832__a_single_weird_wwii_rogue_s__1.jpg -> item_23832.jpg
-item_23833__a_single_weird_wwii_rogue_s__1.jpg -> item_23833.jpg
-item_23834__a_single_weird_wwii_rogue_s__1.jpg -> item_23834.jpg
-item_23835__a_single_weird_wwii_rogue_s__1.jpg -> item_23835.jpg
-item_23836__a_single_weird_wwii_rogue_s__1.jpg -> item_23836.jpg
-item_23837__a_single_weird_wwii_rogue_s__1.jpg -> item_23837.jpg
-item_23840__a_single_cold_war_warrior_s__1.jpg -> item_23840.jpg
-item_23841__a_single_cold_war_warrior_s__1.jpg -> item_23841.jpg
-item_23842__a_single_cold_war_warrior_s__1.jpg -> item_23842.jpg
-item_23843__a_single_cold_war_warrior_s__1.jpg -> item_23843.jpg
-item_23844__a_single_cold_war_warrior_s__1.jpg -> item_23844.jpg
-item_23845__a_single_cold_war_warrior_s__1.jpg -> item_23845.jpg
-item_23846__a_single_cold_war_warrior_s__1.jpg -> item_23846.jpg
-item_23847__a_single_cold_war_warrior_s__1.jpg -> item_23847.jpg
-item_23850__a_single_cold_war_mage_s_mag_1.jpg -> item_23850.jpg
-item_23851__a_single_cold_war_mage_s_dia_1.jpg -> item_23851.jpg
-item_23852__a_single_cold_war_mage_s_rob_1.jpg -> item_23852.jpg
-item_23853__a_single_cold_war_mage_s_glo_1.jpg -> item_23853.jpg
-item_23854__a_single_cold_war_mage_s_aeg_1.jpg -> item_23854.jpg
-item_23855__a_single_cold_war_mage_s_amu_1.jpg -> item_23855.jpg
-item_23856__a_single_cold_war_mage_s_rin_1.jpg -> item_23856.jpg
-item_23857__a_single_cold_war_mage_s_sli_1.jpg -> item_23857.jpg
-item_23860__a_single_cold_war_archer_s_b_1.jpg -> item_23860.jpg
-item_23861__a_single_cold_war_archer_s_l_1.jpg -> item_23861.jpg
-item_23862__a_single_cold_war_archer_s_t_1.jpg -> item_23862.jpg
-item_23863__a_single_cold_war_archer_s_b_1.jpg -> item_23863.jpg
-item_23864__a_single_cold_war_archer_s_b_1.jpg -> item_23864.jpg
-item_23865__a_single_cold_war_archer_s_n_1.jpg -> item_23865.jpg
-item_23866__a_single_cold_war_archer_s_r_1.jpg -> item_23866.jpg
+c99_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c99
+c99_recluta_carta__nia__mage_hero__outfi_2.jpg -> alternativa non usata, archiviata in art-raw/c99
+c99_recluta_chibi__nia__mage_hero__outfi_2.jpg -> alternativa non usata, archiviata in art-raw/c99
+c99_recluta_v1_carta__nia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c99
+c99_recluta_v1_chibi__nia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c99
 item_23867__a_single_cold_war_archer_s_b_1.jpg -> item_23867.jpg
 item_23870__a_single_cold_war_rogue_s_da_1.jpg -> item_23870.jpg
 item_23871__a_single_cold_war_rogue_s_ho_1.jpg -> item_23871.jpg
@@ -114,23 +81,39 @@ item_23945__a_single_decolonization_arch_1.jpg -> item_23945.jpg
 item_23946__a_single_decolonization_arch_1.jpg -> item_23946.jpg
 item_23947__a_single_decolonization_arch_1.jpg -> item_23947.jpg
 item_23950__a_single_decolonization_rogu_1.jpg -> item_23950.jpg
-c96_bg__cold_war__berlin__space_race__sp_1.jpg -> capitolo 96 (bg)
-c96_boss_carta__comandante__ajka__villai_1.jpg -> capitolo 96 (boss_carta)
-c96_boss_sprite__comandante__ajka__boss__1.jpg -> capitolo 96 (boss_sprite)
-c96_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 96 (map)
-c96_mob0__cold_war_spy__super_deformed_c_1.jpg -> capitolo 96 (mob0)
-c96_mob0_carta__cold_war_spy__fantasy_cr_1.jpg -> capitolo 96 (mob0_carta)
-c96_mob1__space_suit_soldier__super_defo_1.jpg -> capitolo 96 (mob1)
-c96_mob1_carta__space_suit_soldier__fant_1.jpg -> capitolo 96 (mob1_carta)
-c96_mob2__wall_border_guard__super_defor_1.jpg -> capitolo 96 (mob2)
-c96_mob2_carta__wall_border_guard__fanta_1.jpg -> capitolo 96 (mob2_carta)
-c96_mob3__living_satellite__super_deform_1.jpg -> capitolo 96 (mob3)
-c96_mob3_carta__living_satellite__fantas_1.jpg -> capitolo 96 (mob3_carta)
-c96_recluta_carta__john_f__kennedy__arch_1.jpg -> capitolo 96 (recluta_carta)
-c96_recluta_chibi__john_f__kennedy__arch_1.jpg -> capitolo 96 (recluta_chibi)
-c96_recluta_suprema__john_f__kennedy__ar_1.jpg -> capitolo 96 (recluta_suprema)
-c96_recluta_v1_carta__john_f__kennedy__a_1.jpg -> capitolo 96 (recluta_v1_carta)
-c96_recluta_v1_chibi__john_f__kennedy__a_1.jpg -> capitolo 96 (recluta_v1_chibi)
+item_23951__a_single_decolonization_rogu_1.jpg -> item_23951.jpg
+item_23952__a_single_decolonization_rogu_1.jpg -> item_23952.jpg
+item_23953__a_single_decolonization_rogu_1.jpg -> item_23953.jpg
+item_23954__a_single_decolonization_rogu_1.jpg -> item_23954.jpg
+item_23955__a_single_decolonization_rogu_1.jpg -> item_23955.jpg
+item_23956__a_single_decolonization_rogu_1.jpg -> item_23956.jpg
+item_23957__a_single_decolonization_rogu_1.jpg -> item_23957.jpg
+item_23960__a_single_magical_realism_war_1.jpg -> item_23960.jpg
+item_23961__a_single_magical_realism_war_1.jpg -> item_23961.jpg
+item_23962__a_single_magical_realism_war_1.jpg -> item_23962.jpg
+item_23963__a_single_magical_realism_war_1.jpg -> item_23963.jpg
+item_23964__a_single_magical_realism_war_1.jpg -> item_23964.jpg
+item_23965__a_single_magical_realism_war_1.jpg -> item_23965.jpg
+item_23966__a_single_magical_realism_war_1.jpg -> item_23966.jpg
+item_23967__a_single_magical_realism_war_1.jpg -> item_23967.jpg
+item_23970__a_single_magical_realism_mag_1.jpg -> item_23970.jpg
+item_23971__a_single_magical_realism_mag_1.jpg -> item_23971.jpg
+item_23972__a_single_magical_realism_mag_1.jpg -> item_23972.jpg
+item_23973__a_single_magical_realism_mag_1.jpg -> item_23973.jpg
+item_23974__a_single_magical_realism_mag_1.jpg -> item_23974.jpg
+item_23975__a_single_magical_realism_mag_1.jpg -> item_23975.jpg
+item_23976__a_single_magical_realism_mag_1.jpg -> item_23976.jpg
+item_23977__a_single_magical_realism_mag_1.jpg -> item_23977.jpg
+item_23980__a_single_magical_realism_arc_1.jpg -> item_23980.jpg
+item_23981__a_single_magical_realism_arc_1.jpg -> item_23981.jpg
+item_23982__a_single_magical_realism_arc_1.jpg -> item_23982.jpg
+item_23983__a_single_magical_realism_arc_1.jpg -> item_23983.jpg
+item_23984__a_single_magical_realism_arc_1.jpg -> item_23984.jpg
+item_23985__a_single_magical_realism_arc_1.jpg -> item_23985.jpg
+item_23986__a_single_magical_realism_arc_1.jpg -> item_23986.jpg
+item_23987__a_single_magical_realism_arc_1.jpg -> item_23987.jpg
+item_23990__a_single_magical_realism_rog_1.jpg -> item_23990.jpg
+item_23991__a_single_magical_realism_rog_1.jpg -> item_23991.jpg
 c97_bg__atompunk_spies__ray_guns__secret_1.jpg -> capitolo 97 (bg)
 c97_boss_carta__amara_sol__villain_of_th_1.jpg -> capitolo 97 (boss_carta)
 c97_boss_sprite__amara_sol__boss__stunni_1.jpg -> capitolo 97 (boss_sprite)
@@ -165,18 +148,23 @@ c98_recluta_chibi__mahatma_gandhi__mage__1.jpg -> capitolo 98 (recluta_chibi)
 c98_recluta_suprema__mahatma_gandhi__mag_1.jpg -> capitolo 98 (recluta_suprema)
 c98_recluta_v1_carta__mahatma_gandhi__ma_1.jpg -> capitolo 98 (recluta_v1_carta)
 c98_recluta_v1_chibi__mahatma_gandhi__ma_1.jpg -> capitolo 98 (recluta_v1_chibi)
-c96_bg__cold_war__berlin__space_race__sp_2.jpg -> variante bg_c96_v.jpg
-c96_boss_carta__comandante__ajka__villai_2.jpg -> variante ill_c96_b_v.jpg
-c96_boss_sprite__comandante__ajka__boss__2.jpg -> variante spr_c96_b_v.webp
-c96_mob0__cold_war_spy__super_deformed_c_2.jpg -> variante spr_c96_0_v.webp
-c96_mob0_carta__cold_war_spy__fantasy_cr_2.jpg -> variante ill_c96_0_v.jpg
-c96_mob1__space_suit_soldier__super_defo_2.jpg -> variante spr_c96_1_v.webp
-c96_mob1_carta__space_suit_soldier__fant_2.jpg -> variante ill_c96_1_v.jpg
-c96_mob2__wall_border_guard__super_defor_2.jpg -> variante spr_c96_2_v.webp
-c96_mob2_carta__wall_border_guard__fanta_2.jpg -> variante ill_c96_2_v.jpg
-c96_mob3__living_satellite__super_deform_2.jpg -> variante spr_c96_3_v.webp
-c96_mob3_carta__living_satellite__fantas_2.jpg -> variante ill_c96_3_v.jpg
-c96_recluta_suprema__john_f__kennedy__ar_2.jpg -> variante sup_kennedy_v.jpg
+c99_bg__magical_realism__tropical_town___1.jpg -> capitolo 99 (bg)
+c99_boss_carta__ravi_anand__villain_of_t_1.jpg -> capitolo 99 (boss_carta)
+c99_boss_sprite__ravi_anand__boss__adult_1.jpg -> capitolo 99 (boss_sprite)
+c99_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 99 (map)
+c99_mob0__giant_yellow_butterfly__super__1.jpg -> capitolo 99 (mob0)
+c99_mob0_carta__giant_yellow_butterfly___1.jpg -> capitolo 99 (mob0_carta)
+c99_mob1__plantation_ghost__super_deform_1.jpg -> capitolo 99 (mob1)
+c99_mob1_carta__plantation_ghost__fantas_1.jpg -> capitolo 99 (mob1_carta)
+c99_mob2__caiman__super_deformed_chibi_g_1.jpg -> capitolo 99 (mob2)
+c99_mob2_carta__caiman__fantasy_creature_1.jpg -> capitolo 99 (mob2_carta)
+c99_mob3__telepath_agent__super_deformed_1.jpg -> capitolo 99 (mob3)
+c99_mob3_carta__telepath_agent__fantasy__1.jpg -> capitolo 99 (mob3_carta)
+c99_recluta_carta__nia__mage_hero__outfi_1.jpg -> capitolo 99 (recluta_carta)
+c99_recluta_chibi__nia__mage_hero__outfi_1.jpg -> capitolo 99 (recluta_chibi)
+c99_recluta_suprema__nia__mage_hero__out_1.jpg -> capitolo 99 (recluta_suprema)
+c99_recluta_v1_carta__nia__mage_hero__ou_1.jpg -> capitolo 99 (recluta_v1_carta)
+c99_recluta_v1_chibi__nia__mage_hero__ou_1.jpg -> capitolo 99 (recluta_v1_chibi)
 c97_bg__atompunk_spies__ray_guns__secret_2.jpg -> variante bg_c97_v.jpg
 c97_boss_carta__amara_sol__villain_of_th_2.jpg -> variante ill_c97_b_v.jpg
 c97_boss_sprite__amara_sol__boss__stunni_2.jpg -> variante spr_c97_b_v.webp
@@ -201,39 +189,18 @@ c98_mob2_carta__opium_merchant__fantasy__2.jpg -> variante ill_c98_2_v.jpg
 c98_mob3__bengal_tiger__super_deformed_c_2.jpg -> variante spr_c98_3_v.webp
 c98_mob3_carta__bengal_tiger__fantasy_cr_2.jpg -> variante ill_c98_3_v.jpg
 c98_recluta_suprema__mahatma_gandhi__mag_2.jpg -> variante sup_gandhi_v.jpg
-item_23826__a_single_weird_wwii_archer_s_2.jpg -> variante item_23826_v.jpg
-item_23827__a_single_weird_wwii_archer_s_2.jpg -> variante item_23827_v.jpg
-item_23830__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23830_v.jpg
-item_23831__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23831_v.jpg
-item_23832__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23832_v.jpg
-item_23833__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23833_v.jpg
-item_23834__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23834_v.jpg
-item_23835__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23835_v.jpg
-item_23836__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23836_v.jpg
-item_23837__a_single_weird_wwii_rogue_s__2.jpg -> variante item_23837_v.jpg
-item_23840__a_single_cold_war_warrior_s__2.jpg -> variante item_23840_v.jpg
-item_23841__a_single_cold_war_warrior_s__2.jpg -> variante item_23841_v.jpg
-item_23842__a_single_cold_war_warrior_s__2.jpg -> variante item_23842_v.jpg
-item_23843__a_single_cold_war_warrior_s__2.jpg -> variante item_23843_v.jpg
-item_23844__a_single_cold_war_warrior_s__2.jpg -> variante item_23844_v.jpg
-item_23845__a_single_cold_war_warrior_s__2.jpg -> variante item_23845_v.jpg
-item_23846__a_single_cold_war_warrior_s__2.jpg -> variante item_23846_v.jpg
-item_23847__a_single_cold_war_warrior_s__2.jpg -> variante item_23847_v.jpg
-item_23850__a_single_cold_war_mage_s_mag_2.jpg -> variante item_23850_v.jpg
-item_23851__a_single_cold_war_mage_s_dia_2.jpg -> variante item_23851_v.jpg
-item_23852__a_single_cold_war_mage_s_rob_2.jpg -> variante item_23852_v.jpg
-item_23853__a_single_cold_war_mage_s_glo_2.jpg -> variante item_23853_v.jpg
-item_23854__a_single_cold_war_mage_s_aeg_2.jpg -> variante item_23854_v.jpg
-item_23855__a_single_cold_war_mage_s_amu_2.jpg -> variante item_23855_v.jpg
-item_23856__a_single_cold_war_mage_s_rin_2.jpg -> variante item_23856_v.jpg
-item_23857__a_single_cold_war_mage_s_sli_2.jpg -> variante item_23857_v.jpg
-item_23860__a_single_cold_war_archer_s_b_2.jpg -> variante item_23860_v.jpg
-item_23861__a_single_cold_war_archer_s_l_2.jpg -> variante item_23861_v.jpg
-item_23862__a_single_cold_war_archer_s_t_2.jpg -> variante item_23862_v.jpg
-item_23863__a_single_cold_war_archer_s_b_2.jpg -> variante item_23863_v.jpg
-item_23864__a_single_cold_war_archer_s_b_2.jpg -> variante item_23864_v.jpg
-item_23865__a_single_cold_war_archer_s_n_2.jpg -> variante item_23865_v.jpg
-item_23866__a_single_cold_war_archer_s_r_2.jpg -> variante item_23866_v.jpg
+c99_bg__magical_realism__tropical_town___2.jpg -> variante bg_c99_v.jpg
+c99_boss_carta__ravi_anand__villain_of_t_2.jpg -> variante ill_c99_b_v.jpg
+c99_boss_sprite__ravi_anand__boss__adult_2.jpg -> variante spr_c99_b_v.webp
+c99_mob0__giant_yellow_butterfly__super__2.jpg -> variante spr_c99_0_v.webp
+c99_mob0_carta__giant_yellow_butterfly___2.jpg -> variante ill_c99_0_v.jpg
+c99_mob1__plantation_ghost__super_deform_2.jpg -> variante spr_c99_1_v.webp
+c99_mob1_carta__plantation_ghost__fantas_2.jpg -> variante ill_c99_1_v.jpg
+c99_mob2__caiman__super_deformed_chibi_g_2.jpg -> variante spr_c99_2_v.webp
+c99_mob2_carta__caiman__fantasy_creature_2.jpg -> variante ill_c99_2_v.jpg
+c99_mob3__telepath_agent__super_deformed_2.jpg -> variante spr_c99_3_v.webp
+c99_mob3_carta__telepath_agent__fantasy__2.jpg -> variante ill_c99_3_v.jpg
+c99_recluta_suprema__nia__mage_hero__out_2.jpg -> variante sup_nia_v.jpg
 item_23867__a_single_cold_war_archer_s_b_2.jpg -> variante item_23867_v.jpg
 item_23870__a_single_cold_war_rogue_s_da_2.jpg -> variante item_23870_v.jpg
 item_23871__a_single_cold_war_rogue_s_ho_2.jpg -> variante item_23871_v.jpg
@@ -300,3 +267,36 @@ item_23945__a_single_decolonization_arch_2.jpg -> variante item_23945_v.jpg
 item_23946__a_single_decolonization_arch_2.jpg -> variante item_23946_v.jpg
 item_23947__a_single_decolonization_arch_2.jpg -> variante item_23947_v.jpg
 item_23950__a_single_decolonization_rogu_2.jpg -> variante item_23950_v.jpg
+item_23951__a_single_decolonization_rogu_2.jpg -> variante item_23951_v.jpg
+item_23952__a_single_decolonization_rogu_2.jpg -> variante item_23952_v.jpg
+item_23953__a_single_decolonization_rogu_2.jpg -> variante item_23953_v.jpg
+item_23954__a_single_decolonization_rogu_2.jpg -> variante item_23954_v.jpg
+item_23955__a_single_decolonization_rogu_2.jpg -> variante item_23955_v.jpg
+item_23956__a_single_decolonization_rogu_2.jpg -> variante item_23956_v.jpg
+item_23957__a_single_decolonization_rogu_2.jpg -> variante item_23957_v.jpg
+item_23960__a_single_magical_realism_war_2.jpg -> variante item_23960_v.jpg
+item_23961__a_single_magical_realism_war_2.jpg -> variante item_23961_v.jpg
+item_23962__a_single_magical_realism_war_2.jpg -> variante item_23962_v.jpg
+item_23963__a_single_magical_realism_war_2.jpg -> variante item_23963_v.jpg
+item_23964__a_single_magical_realism_war_2.jpg -> variante item_23964_v.jpg
+item_23965__a_single_magical_realism_war_2.jpg -> variante item_23965_v.jpg
+item_23966__a_single_magical_realism_war_2.jpg -> variante item_23966_v.jpg
+item_23967__a_single_magical_realism_war_2.jpg -> variante item_23967_v.jpg
+item_23970__a_single_magical_realism_mag_2.jpg -> variante item_23970_v.jpg
+item_23971__a_single_magical_realism_mag_2.jpg -> variante item_23971_v.jpg
+item_23972__a_single_magical_realism_mag_2.jpg -> variante item_23972_v.jpg
+item_23973__a_single_magical_realism_mag_2.jpg -> variante item_23973_v.jpg
+item_23974__a_single_magical_realism_mag_2.jpg -> variante item_23974_v.jpg
+item_23975__a_single_magical_realism_mag_2.jpg -> variante item_23975_v.jpg
+item_23976__a_single_magical_realism_mag_2.jpg -> variante item_23976_v.jpg
+item_23977__a_single_magical_realism_mag_2.jpg -> variante item_23977_v.jpg
+item_23980__a_single_magical_realism_arc_2.jpg -> variante item_23980_v.jpg
+item_23981__a_single_magical_realism_arc_2.jpg -> variante item_23981_v.jpg
+item_23982__a_single_magical_realism_arc_2.jpg -> variante item_23982_v.jpg
+item_23983__a_single_magical_realism_arc_2.jpg -> variante item_23983_v.jpg
+item_23984__a_single_magical_realism_arc_2.jpg -> variante item_23984_v.jpg
+item_23985__a_single_magical_realism_arc_2.jpg -> variante item_23985_v.jpg
+item_23986__a_single_magical_realism_arc_2.jpg -> variante item_23986_v.jpg
+item_23987__a_single_magical_realism_arc_2.jpg -> variante item_23987_v.jpg
+item_23990__a_single_magical_realism_rog_2.jpg -> variante item_23990_v.jpg
+item_23991__a_single_magical_realism_rog_2.jpg -> variante item_23991_v.jpg
