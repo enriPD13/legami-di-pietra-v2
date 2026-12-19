@@ -1,48 +1,15 @@
 Ultimo import automatico
 
-c74_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c74
-c74_recluta_carta__elizabeth_fry__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c74
-c74_recluta_chibi__elizabeth_fry__mage_h_2.jpg -> alternativa non usata, archiviata in art-raw/c74
-c74_recluta_v1_carta__elizabeth_fry__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c74
-c74_recluta_v1_chibi__elizabeth_fry__mag_2.jpg -> alternativa non usata, archiviata in art-raw/c74
 c75_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c75
 c75_recluta_carta__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
 c75_recluta_chibi__elizabeth_lavenza__ma_2.jpg -> alternativa non usata, archiviata in art-raw/c75
 c75_recluta_v1_carta__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
 c75_recluta_v1_chibi__elizabeth_lavenza__2.jpg -> alternativa non usata, archiviata in art-raw/c75
-item_22955__a_single_impossible_voyages__1.jpg -> item_22955.jpg
-item_22956__a_single_impossible_voyages__1.jpg -> item_22956.jpg
-item_22957__a_single_impossible_voyages__1.jpg -> item_22957.jpg
-item_22960__a_single_first_industrial_re_1.jpg -> item_22960.jpg
-item_22961__a_single_first_industrial_re_1.jpg -> item_22961.jpg
-item_22962__a_single_first_industrial_re_1.jpg -> item_22962.jpg
-item_22963__a_single_first_industrial_re_1.jpg -> item_22963.jpg
-item_22964__a_single_first_industrial_re_1.jpg -> item_22964.jpg
-item_22965__a_single_first_industrial_re_1.jpg -> item_22965.jpg
-item_22966__a_single_first_industrial_re_1.jpg -> item_22966.jpg
-item_22967__a_single_first_industrial_re_1.jpg -> item_22967.jpg
-item_22970__a_single_first_industrial_re_1.jpg -> item_22970.jpg
-item_22971__a_single_first_industrial_re_1.jpg -> item_22971.jpg
-item_22972__a_single_first_industrial_re_1.jpg -> item_22972.jpg
-item_22973__a_single_first_industrial_re_1.jpg -> item_22973.jpg
-item_22974__a_single_first_industrial_re_1.jpg -> item_22974.jpg
-item_22975__a_single_first_industrial_re_1.jpg -> item_22975.jpg
-item_22976__a_single_first_industrial_re_1.jpg -> item_22976.jpg
-item_22977__a_single_first_industrial_re_1.jpg -> item_22977.jpg
-item_22980__a_single_first_industrial_re_1.jpg -> item_22980.jpg
-item_22981__a_single_first_industrial_re_1.jpg -> item_22981.jpg
-item_22982__a_single_first_industrial_re_1.jpg -> item_22982.jpg
-item_22983__a_single_first_industrial_re_1.jpg -> item_22983.jpg
-item_22984__a_single_first_industrial_re_1.jpg -> item_22984.jpg
-item_22985__a_single_first_industrial_re_1.jpg -> item_22985.jpg
-item_22986__a_single_first_industrial_re_1.jpg -> item_22986.jpg
-item_22987__a_single_first_industrial_re_1.jpg -> item_22987.jpg
-item_22990__a_single_first_industrial_re_1.jpg -> item_22990.jpg
-item_22991__a_single_first_industrial_re_1.jpg -> item_22991.jpg
-item_22992__a_single_first_industrial_re_1.jpg -> item_22992.jpg
-item_22993__a_single_first_industrial_re_1.jpg -> item_22993.jpg
-item_22994__a_single_first_industrial_re_1.jpg -> item_22994.jpg
-item_22995__a_single_first_industrial_re_1.jpg -> item_22995.jpg
+c76_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c76
+c76_recluta_carta__george_washington__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c76
+c76_recluta_chibi__george_washington__wa_2.jpg -> alternativa non usata, archiviata in art-raw/c76
+c76_recluta_v1_carta__george_washington__2.jpg -> alternativa non usata, archiviata in art-raw/c76
+c76_recluta_v1_chibi__george_washington__2.jpg -> alternativa non usata, archiviata in art-raw/c76
 item_22996__a_single_first_industrial_re_1.jpg -> item_22996.jpg
 item_22997__a_single_first_industrial_re_1.jpg -> item_22997.jpg
 item_23000__a_single_gothic_romanticism__1.jpg -> item_23000.jpg
@@ -76,23 +43,39 @@ item_23033__a_single_gothic_romanticism__1.jpg -> item_23033.jpg
 item_23034__a_single_gothic_romanticism__1.jpg -> item_23034.jpg
 item_23035__a_single_gothic_romanticism__1.jpg -> item_23035.jpg
 item_23036__a_single_gothic_romanticism__1.jpg -> item_23036.jpg
-c74_bg__first_industrial_revolution__fac_1.jpg -> capitolo 74 (bg)
-c74_boss_carta__james_watt__villain_of_t_1.jpg -> capitolo 74 (boss_carta)
-c74_boss_sprite__james_watt__boss__adult_1.jpg -> capitolo 74 (boss_sprite)
-c74_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 74 (map)
-c74_mob0__steam_engine_golem__super_defo_1.jpg -> capitolo 74 (mob0)
-c74_mob0_carta__steam_engine_golem__fant_1.jpg -> capitolo 74 (mob0_carta)
-c74_mob1__foundry_worker__super_deformed_1.jpg -> capitolo 74 (mob1)
-c74_mob1_carta__foundry_worker__fantasy__1.jpg -> capitolo 74 (mob1_carta)
-c74_mob2__chimney_sweep__super_deformed__1.jpg -> capitolo 74 (mob2)
-c74_mob2_carta__chimney_sweep__fantasy_c_1.jpg -> capitolo 74 (mob2_carta)
-c74_mob3__newgate_prison_guard__super_de_1.jpg -> capitolo 74 (mob3)
-c74_mob3_carta__newgate_prison_guard__fa_1.jpg -> capitolo 74 (mob3_carta)
-c74_recluta_carta__elizabeth_fry__mage_h_1.jpg -> capitolo 74 (recluta_carta)
-c74_recluta_chibi__elizabeth_fry__mage_h_1.jpg -> capitolo 74 (recluta_chibi)
-c74_recluta_suprema__elizabeth_fry__mage_1.jpg -> capitolo 74 (recluta_suprema)
-c74_recluta_v1_carta__elizabeth_fry__mag_1.jpg -> capitolo 74 (recluta_v1_carta)
-c74_recluta_v1_chibi__elizabeth_fry__mag_1.jpg -> capitolo 74 (recluta_v1_chibi)
+item_23037__a_single_gothic_romanticism__1.jpg -> item_23037.jpg
+item_23040__a_single_american_revolution_1.jpg -> item_23040.jpg
+item_23041__a_single_american_revolution_1.jpg -> item_23041.jpg
+item_23042__a_single_american_revolution_1.jpg -> item_23042.jpg
+item_23043__a_single_american_revolution_1.jpg -> item_23043.jpg
+item_23044__a_single_american_revolution_1.jpg -> item_23044.jpg
+item_23045__a_single_american_revolution_1.jpg -> item_23045.jpg
+item_23046__a_single_american_revolution_1.jpg -> item_23046.jpg
+item_23047__a_single_american_revolution_1.jpg -> item_23047.jpg
+item_23050__a_single_american_revolution_1.jpg -> item_23050.jpg
+item_23051__a_single_american_revolution_1.jpg -> item_23051.jpg
+item_23052__a_single_american_revolution_1.jpg -> item_23052.jpg
+item_23053__a_single_american_revolution_1.jpg -> item_23053.jpg
+item_23054__a_single_american_revolution_1.jpg -> item_23054.jpg
+item_23055__a_single_american_revolution_1.jpg -> item_23055.jpg
+item_23056__a_single_american_revolution_1.jpg -> item_23056.jpg
+item_23057__a_single_american_revolution_1.jpg -> item_23057.jpg
+item_23060__a_single_american_revolution_1.jpg -> item_23060.jpg
+item_23061__a_single_american_revolution_1.jpg -> item_23061.jpg
+item_23062__a_single_american_revolution_1.jpg -> item_23062.jpg
+item_23063__a_single_american_revolution_1.jpg -> item_23063.jpg
+item_23064__a_single_american_revolution_1.jpg -> item_23064.jpg
+item_23065__a_single_american_revolution_1.jpg -> item_23065.jpg
+item_23066__a_single_american_revolution_1.jpg -> item_23066.jpg
+item_23067__a_single_american_revolution_1.jpg -> item_23067.jpg
+item_23070__a_single_american_revolution_1.jpg -> item_23070.jpg
+item_23071__a_single_american_revolution_1.jpg -> item_23071.jpg
+item_23072__a_single_american_revolution_1.jpg -> item_23072.jpg
+item_23073__a_single_american_revolution_1.jpg -> item_23073.jpg
+item_23074__a_single_american_revolution_1.jpg -> item_23074.jpg
+item_23075__a_single_american_revolution_1.jpg -> item_23075.jpg
+item_23076__a_single_american_revolution_1.jpg -> item_23076.jpg
+item_23077__a_single_american_revolution_1.jpg -> item_23077.jpg
 c75_bg__gothic_romanticism__geneva__alps_1.jpg -> capitolo 75 (bg)
 c75_boss_carta__victor_frankenstein__vil_1.jpg -> capitolo 75 (boss_carta)
 c75_boss_sprite__victor_frankenstein__bo_1.jpg -> capitolo 75 (boss_sprite)
@@ -110,18 +93,23 @@ c75_recluta_chibi__elizabeth_lavenza__ma_1.jpg -> capitolo 75 (recluta_chibi)
 c75_recluta_suprema__elizabeth_lavenza___1.jpg -> capitolo 75 (recluta_suprema)
 c75_recluta_v1_carta__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_carta)
 c75_recluta_v1_chibi__elizabeth_lavenza__1.jpg -> capitolo 75 (recluta_v1_chibi)
-c74_bg__first_industrial_revolution__fac_2.jpg -> variante bg_c74_v.jpg
-c74_boss_carta__james_watt__villain_of_t_2.jpg -> variante ill_c74_b_v.jpg
-c74_boss_sprite__james_watt__boss__adult_2.jpg -> variante spr_c74_b_v.webp
-c74_mob0__steam_engine_golem__super_defo_2.jpg -> variante spr_c74_0_v.webp
-c74_mob0_carta__steam_engine_golem__fant_2.jpg -> variante ill_c74_0_v.jpg
-c74_mob1__foundry_worker__super_deformed_2.jpg -> variante spr_c74_1_v.webp
-c74_mob1_carta__foundry_worker__fantasy__2.jpg -> variante ill_c74_1_v.jpg
-c74_mob2__chimney_sweep__super_deformed__2.jpg -> variante spr_c74_2_v.webp
-c74_mob2_carta__chimney_sweep__fantasy_c_2.jpg -> variante ill_c74_2_v.jpg
-c74_mob3__newgate_prison_guard__super_de_2.jpg -> variante spr_c74_3_v.webp
-c74_mob3_carta__newgate_prison_guard__fa_2.jpg -> variante ill_c74_3_v.jpg
-c74_recluta_suprema__elizabeth_fry__mage_2.jpg -> variante sup_elizabethfry_v.jpg
+c76_bg__american_revolution__boston__con_1.jpg -> capitolo 76 (bg)
+c76_boss_carta__abigail_adams__villain_o_1.jpg -> capitolo 76 (boss_carta)
+c76_boss_sprite__abigail_adams__boss__be_1.jpg -> capitolo 76 (boss_sprite)
+c76_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 76 (map)
+c76_mob0__british_redcoat__super_deforme_1.jpg -> capitolo 76 (mob0)
+c76_mob0_carta__british_redcoat__fantasy_1.jpg -> capitolo 76 (mob0_carta)
+c76_mob1__minuteman__super_deformed_chib_1.jpg -> capitolo 76 (mob1)
+c76_mob1_carta__minuteman__fantasy_creat_1.jpg -> capitolo 76 (mob1_carta)
+c76_mob2__hessian_soldier__super_deforme_1.jpg -> capitolo 76 (mob2)
+c76_mob2_carta__hessian_soldier__fantasy_1.jpg -> capitolo 76 (mob2_carta)
+c76_mob3__boston_cannon_crew__super_defo_1.jpg -> capitolo 76 (mob3)
+c76_mob3_carta__boston_cannon_crew__fant_1.jpg -> capitolo 76 (mob3_carta)
+c76_recluta_carta__george_washington__wa_1.jpg -> capitolo 76 (recluta_carta)
+c76_recluta_chibi__george_washington__wa_1.jpg -> capitolo 76 (recluta_chibi)
+c76_recluta_suprema__george_washington___1.jpg -> capitolo 76 (recluta_suprema)
+c76_recluta_v1_carta__george_washington__1.jpg -> capitolo 76 (recluta_v1_carta)
+c76_recluta_v1_chibi__george_washington__1.jpg -> capitolo 76 (recluta_v1_chibi)
 c75_bg__gothic_romanticism__geneva__alps_2.jpg -> variante bg_c75_v.jpg
 c75_boss_carta__victor_frankenstein__vil_2.jpg -> variante ill_c75_b_v.jpg
 c75_boss_sprite__victor_frankenstein__bo_2.jpg -> variante spr_c75_b_v.webp
@@ -134,39 +122,18 @@ c75_mob2_carta__castle_raven__fantasy_cr_2.jpg -> variante ill_c75_2_v.jpg
 c75_mob3__lab_assistant__super_deformed__2.jpg -> variante spr_c75_3_v.webp
 c75_mob3_carta__lab_assistant__fantasy_c_2.jpg -> variante ill_c75_3_v.jpg
 c75_recluta_suprema__elizabeth_lavenza___2.jpg -> variante sup_elizabethlavenza_v.jpg
-item_22955__a_single_impossible_voyages__2.jpg -> variante item_22955_v.jpg
-item_22956__a_single_impossible_voyages__2.jpg -> variante item_22956_v.jpg
-item_22957__a_single_impossible_voyages__2.jpg -> variante item_22957_v.jpg
-item_22960__a_single_first_industrial_re_2.jpg -> variante item_22960_v.jpg
-item_22961__a_single_first_industrial_re_2.jpg -> variante item_22961_v.jpg
-item_22962__a_single_first_industrial_re_2.jpg -> variante item_22962_v.jpg
-item_22963__a_single_first_industrial_re_2.jpg -> variante item_22963_v.jpg
-item_22964__a_single_first_industrial_re_2.jpg -> variante item_22964_v.jpg
-item_22965__a_single_first_industrial_re_2.jpg -> variante item_22965_v.jpg
-item_22966__a_single_first_industrial_re_2.jpg -> variante item_22966_v.jpg
-item_22967__a_single_first_industrial_re_2.jpg -> variante item_22967_v.jpg
-item_22970__a_single_first_industrial_re_2.jpg -> variante item_22970_v.jpg
-item_22971__a_single_first_industrial_re_2.jpg -> variante item_22971_v.jpg
-item_22972__a_single_first_industrial_re_2.jpg -> variante item_22972_v.jpg
-item_22973__a_single_first_industrial_re_2.jpg -> variante item_22973_v.jpg
-item_22974__a_single_first_industrial_re_2.jpg -> variante item_22974_v.jpg
-item_22975__a_single_first_industrial_re_2.jpg -> variante item_22975_v.jpg
-item_22976__a_single_first_industrial_re_2.jpg -> variante item_22976_v.jpg
-item_22977__a_single_first_industrial_re_2.jpg -> variante item_22977_v.jpg
-item_22980__a_single_first_industrial_re_2.jpg -> variante item_22980_v.jpg
-item_22981__a_single_first_industrial_re_2.jpg -> variante item_22981_v.jpg
-item_22982__a_single_first_industrial_re_2.jpg -> variante item_22982_v.jpg
-item_22983__a_single_first_industrial_re_2.jpg -> variante item_22983_v.jpg
-item_22984__a_single_first_industrial_re_2.jpg -> variante item_22984_v.jpg
-item_22985__a_single_first_industrial_re_2.jpg -> variante item_22985_v.jpg
-item_22986__a_single_first_industrial_re_2.jpg -> variante item_22986_v.jpg
-item_22987__a_single_first_industrial_re_2.jpg -> variante item_22987_v.jpg
-item_22990__a_single_first_industrial_re_2.jpg -> variante item_22990_v.jpg
-item_22991__a_single_first_industrial_re_2.jpg -> variante item_22991_v.jpg
-item_22992__a_single_first_industrial_re_2.jpg -> variante item_22992_v.jpg
-item_22993__a_single_first_industrial_re_2.jpg -> variante item_22993_v.jpg
-item_22994__a_single_first_industrial_re_2.jpg -> variante item_22994_v.jpg
-item_22995__a_single_first_industrial_re_2.jpg -> variante item_22995_v.jpg
+c76_bg__american_revolution__boston__con_2.jpg -> variante bg_c76_v.jpg
+c76_boss_carta__abigail_adams__villain_o_2.jpg -> variante ill_c76_b_v.jpg
+c76_boss_sprite__abigail_adams__boss__be_2.jpg -> variante spr_c76_b_v.webp
+c76_mob0__british_redcoat__super_deforme_2.jpg -> variante spr_c76_0_v.webp
+c76_mob0_carta__british_redcoat__fantasy_2.jpg -> variante ill_c76_0_v.jpg
+c76_mob1__minuteman__super_deformed_chib_2.jpg -> variante spr_c76_1_v.webp
+c76_mob1_carta__minuteman__fantasy_creat_2.jpg -> variante ill_c76_1_v.jpg
+c76_mob2__hessian_soldier__super_deforme_2.jpg -> variante spr_c76_2_v.webp
+c76_mob2_carta__hessian_soldier__fantasy_2.jpg -> variante ill_c76_2_v.jpg
+c76_mob3__boston_cannon_crew__super_defo_2.jpg -> variante spr_c76_3_v.webp
+c76_mob3_carta__boston_cannon_crew__fant_2.jpg -> variante ill_c76_3_v.jpg
+c76_recluta_suprema__george_washington___2.jpg -> variante sup_washington_v.jpg
 item_22996__a_single_first_industrial_re_2.jpg -> variante item_22996_v.jpg
 item_22997__a_single_first_industrial_re_2.jpg -> variante item_22997_v.jpg
 item_23000__a_single_gothic_romanticism__2.jpg -> variante item_23000_v.jpg
@@ -200,3 +167,36 @@ item_23033__a_single_gothic_romanticism__2.jpg -> variante item_23033_v.jpg
 item_23034__a_single_gothic_romanticism__2.jpg -> variante item_23034_v.jpg
 item_23035__a_single_gothic_romanticism__2.jpg -> variante item_23035_v.jpg
 item_23036__a_single_gothic_romanticism__2.jpg -> variante item_23036_v.jpg
+item_23037__a_single_gothic_romanticism__2.jpg -> variante item_23037_v.jpg
+item_23040__a_single_american_revolution_2.jpg -> variante item_23040_v.jpg
+item_23041__a_single_american_revolution_2.jpg -> variante item_23041_v.jpg
+item_23042__a_single_american_revolution_2.jpg -> variante item_23042_v.jpg
+item_23043__a_single_american_revolution_2.jpg -> variante item_23043_v.jpg
+item_23044__a_single_american_revolution_2.jpg -> variante item_23044_v.jpg
+item_23045__a_single_american_revolution_2.jpg -> variante item_23045_v.jpg
+item_23046__a_single_american_revolution_2.jpg -> variante item_23046_v.jpg
+item_23047__a_single_american_revolution_2.jpg -> variante item_23047_v.jpg
+item_23050__a_single_american_revolution_2.jpg -> variante item_23050_v.jpg
+item_23051__a_single_american_revolution_2.jpg -> variante item_23051_v.jpg
+item_23052__a_single_american_revolution_2.jpg -> variante item_23052_v.jpg
+item_23053__a_single_american_revolution_2.jpg -> variante item_23053_v.jpg
+item_23054__a_single_american_revolution_2.jpg -> variante item_23054_v.jpg
+item_23055__a_single_american_revolution_2.jpg -> variante item_23055_v.jpg
+item_23056__a_single_american_revolution_2.jpg -> variante item_23056_v.jpg
+item_23057__a_single_american_revolution_2.jpg -> variante item_23057_v.jpg
+item_23060__a_single_american_revolution_2.jpg -> variante item_23060_v.jpg
+item_23061__a_single_american_revolution_2.jpg -> variante item_23061_v.jpg
+item_23062__a_single_american_revolution_2.jpg -> variante item_23062_v.jpg
+item_23063__a_single_american_revolution_2.jpg -> variante item_23063_v.jpg
+item_23064__a_single_american_revolution_2.jpg -> variante item_23064_v.jpg
+item_23065__a_single_american_revolution_2.jpg -> variante item_23065_v.jpg
+item_23066__a_single_american_revolution_2.jpg -> variante item_23066_v.jpg
+item_23067__a_single_american_revolution_2.jpg -> variante item_23067_v.jpg
+item_23070__a_single_american_revolution_2.jpg -> variante item_23070_v.jpg
+item_23071__a_single_american_revolution_2.jpg -> variante item_23071_v.jpg
+item_23072__a_single_american_revolution_2.jpg -> variante item_23072_v.jpg
+item_23073__a_single_american_revolution_2.jpg -> variante item_23073_v.jpg
+item_23074__a_single_american_revolution_2.jpg -> variante item_23074_v.jpg
+item_23075__a_single_american_revolution_2.jpg -> variante item_23075_v.jpg
+item_23076__a_single_american_revolution_2.jpg -> variante item_23076_v.jpg
+item_23077__a_single_american_revolution_2.jpg -> variante item_23077_v.jpg
