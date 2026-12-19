@@ -1,3 +1,102 @@
 Ultimo import automatico
 
-nt_titolo.png -> Non t'arrabbiare (titolo)
+c69_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c69
+c69_recluta_carta__simplicius_simpliciss_2.jpg -> alternativa non usata, archiviata in art-raw/c69
+c69_recluta_chibi__simplicius_simpliciss_2.jpg -> alternativa non usata, archiviata in art-raw/c69
+c69_recluta_v1_carta__simplicius_simplic_2.jpg -> alternativa non usata, archiviata in art-raw/c69
+c69_recluta_v1_chibi__simplicius_simplic_2.jpg -> alternativa non usata, archiviata in art-raw/c69
+item_22750__a_single_thirty_years__war_r_1.jpg -> item_22750.jpg
+item_22751__a_single_thirty_years__war_r_1.jpg -> item_22751.jpg
+item_22752__a_single_thirty_years__war_r_1.jpg -> item_22752.jpg
+item_22753__a_single_thirty_years__war_r_1.jpg -> item_22753.jpg
+item_22754__a_single_thirty_years__war_r_1.jpg -> item_22754.jpg
+item_22755__a_single_thirty_years__war_r_1.jpg -> item_22755.jpg
+item_22756__a_single_thirty_years__war_r_1.jpg -> item_22756.jpg
+item_22757__a_single_thirty_years__war_r_1.jpg -> item_22757.jpg
+item_22760__a_single_thirty_years__war_p_1.jpg -> item_22760.jpg
+item_22761__a_single_thirty_years__war_p_1.jpg -> item_22761.jpg
+item_22762__a_single_thirty_years__war_p_1.jpg -> item_22762.jpg
+item_22763__a_single_thirty_years__war_p_1.jpg -> item_22763.jpg
+item_22764__a_single_thirty_years__war_p_1.jpg -> item_22764.jpg
+item_22765__a_single_thirty_years__war_p_1.jpg -> item_22765.jpg
+item_22766__a_single_thirty_years__war_p_1.jpg -> item_22766.jpg
+item_22767__a_single_thirty_years__war_p_1.jpg -> item_22767.jpg
+item_22770__a_single_thirty_years__war_p_1.jpg -> item_22770.jpg
+item_22771__a_single_thirty_years__war_p_1.jpg -> item_22771.jpg
+item_22772__a_single_thirty_years__war_p_1.jpg -> item_22772.jpg
+item_22773__a_single_thirty_years__war_p_1.jpg -> item_22773.jpg
+item_22774__a_single_thirty_years__war_p_1.jpg -> item_22774.jpg
+item_22775__a_single_thirty_years__war_p_1.jpg -> item_22775.jpg
+item_22776__a_single_thirty_years__war_p_1.jpg -> item_22776.jpg
+item_22777__a_single_thirty_years__war_p_1.jpg -> item_22777.jpg
+item_22780__a_single_thirty_years__war_p_1.jpg -> item_22780.jpg
+item_22781__a_single_thirty_years__war_p_1.jpg -> item_22781.jpg
+item_22782__a_single_thirty_years__war_p_1.jpg -> item_22782.jpg
+item_22783__a_single_thirty_years__war_p_1.jpg -> item_22783.jpg
+item_22784__a_single_thirty_years__war_p_1.jpg -> item_22784.jpg
+item_22785__a_single_thirty_years__war_p_1.jpg -> item_22785.jpg
+item_22786__a_single_thirty_years__war_p_1.jpg -> item_22786.jpg
+item_22787__a_single_thirty_years__war_p_1.jpg -> item_22787.jpg
+item_22790__a_single_thirty_years__war_p_1.jpg -> item_22790.jpg
+c69_bg__thirty_years__war_picaresque__bu_1.jpg -> capitolo 69 (bg)
+c69_boss_carta__mamma_pagnotta__villain__1.jpg -> capitolo 69 (boss_carta)
+c69_boss_sprite__mamma_pagnotta__boss__s_1.jpg -> capitolo 69 (boss_sprite)
+c69_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 69 (map)
+c69_mob0__mercenary_soldier__super_defor_1.jpg -> capitolo 69 (mob0)
+c69_mob0_carta__mercenary_soldier__fanta_1.jpg -> capitolo 69 (mob0_carta)
+c69_mob1__clay_golem__super_deformed_chi_1.jpg -> capitolo 69 (mob1)
+c69_mob1_carta__clay_golem__fantasy_crea_1.jpg -> capitolo 69 (mob1_carta)
+c69_mob2__starving_wolf__super_deformed__1.jpg -> capitolo 69 (mob2)
+c69_mob2_carta__starving_wolf__fantasy_c_1.jpg -> capitolo 69 (mob2_carta)
+c69_mob3__looter__super_deformed_chibi_g_1.jpg -> capitolo 69 (mob3)
+c69_mob3_carta__looter__fantasy_creature_1.jpg -> capitolo 69 (mob3_carta)
+c69_recluta_carta__simplicius_simpliciss_1.jpg -> capitolo 69 (recluta_carta)
+c69_recluta_chibi__simplicius_simpliciss_1.jpg -> capitolo 69 (recluta_chibi)
+c69_recluta_suprema__simplicius_simplici_1.jpg -> capitolo 69 (recluta_suprema)
+c69_recluta_v1_carta__simplicius_simplic_1.jpg -> capitolo 69 (recluta_v1_carta)
+c69_recluta_v1_chibi__simplicius_simplic_1.jpg -> capitolo 69 (recluta_v1_chibi)
+c69_bg__thirty_years__war_picaresque__bu_2.jpg -> variante bg_c69_v.jpg
+c69_boss_carta__mamma_pagnotta__villain__2.jpg -> variante ill_c69_b_v.jpg
+c69_boss_sprite__mamma_pagnotta__boss__s_2.jpg -> variante spr_c69_b_v.webp
+c69_mob0__mercenary_soldier__super_defor_2.jpg -> variante spr_c69_0_v.webp
+c69_mob0_carta__mercenary_soldier__fanta_2.jpg -> variante ill_c69_0_v.jpg
+c69_mob1__clay_golem__super_deformed_chi_2.jpg -> variante spr_c69_1_v.webp
+c69_mob1_carta__clay_golem__fantasy_crea_2.jpg -> variante ill_c69_1_v.jpg
+c69_mob2__starving_wolf__super_deformed__2.jpg -> variante spr_c69_2_v.webp
+c69_mob2_carta__starving_wolf__fantasy_c_2.jpg -> variante ill_c69_2_v.jpg
+c69_mob3__looter__super_deformed_chibi_g_2.jpg -> variante spr_c69_3_v.webp
+c69_mob3_carta__looter__fantasy_creature_2.jpg -> variante ill_c69_3_v.jpg
+c69_recluta_suprema__simplicius_simplici_2.jpg -> variante sup_simplicius_v.jpg
+item_22750__a_single_thirty_years__war_r_2.jpg -> variante item_22750_v.jpg
+item_22751__a_single_thirty_years__war_r_2.jpg -> variante item_22751_v.jpg
+item_22752__a_single_thirty_years__war_r_2.jpg -> variante item_22752_v.jpg
+item_22753__a_single_thirty_years__war_r_2.jpg -> variante item_22753_v.jpg
+item_22754__a_single_thirty_years__war_r_2.jpg -> variante item_22754_v.jpg
+item_22755__a_single_thirty_years__war_r_2.jpg -> variante item_22755_v.jpg
+item_22756__a_single_thirty_years__war_r_2.jpg -> variante item_22756_v.jpg
+item_22757__a_single_thirty_years__war_r_2.jpg -> variante item_22757_v.jpg
+item_22760__a_single_thirty_years__war_p_2.jpg -> variante item_22760_v.jpg
+item_22761__a_single_thirty_years__war_p_2.jpg -> variante item_22761_v.jpg
+item_22762__a_single_thirty_years__war_p_2.jpg -> variante item_22762_v.jpg
+item_22763__a_single_thirty_years__war_p_2.jpg -> variante item_22763_v.jpg
+item_22764__a_single_thirty_years__war_p_2.jpg -> variante item_22764_v.jpg
+item_22765__a_single_thirty_years__war_p_2.jpg -> variante item_22765_v.jpg
+item_22766__a_single_thirty_years__war_p_2.jpg -> variante item_22766_v.jpg
+item_22767__a_single_thirty_years__war_p_2.jpg -> variante item_22767_v.jpg
+item_22770__a_single_thirty_years__war_p_2.jpg -> variante item_22770_v.jpg
+item_22771__a_single_thirty_years__war_p_2.jpg -> variante item_22771_v.jpg
+item_22772__a_single_thirty_years__war_p_2.jpg -> variante item_22772_v.jpg
+item_22773__a_single_thirty_years__war_p_2.jpg -> variante item_22773_v.jpg
+item_22774__a_single_thirty_years__war_p_2.jpg -> variante item_22774_v.jpg
+item_22775__a_single_thirty_years__war_p_2.jpg -> variante item_22775_v.jpg
+item_22776__a_single_thirty_years__war_p_2.jpg -> variante item_22776_v.jpg
+item_22777__a_single_thirty_years__war_p_2.jpg -> variante item_22777_v.jpg
+item_22780__a_single_thirty_years__war_p_2.jpg -> variante item_22780_v.jpg
+item_22781__a_single_thirty_years__war_p_2.jpg -> variante item_22781_v.jpg
+item_22782__a_single_thirty_years__war_p_2.jpg -> variante item_22782_v.jpg
+item_22783__a_single_thirty_years__war_p_2.jpg -> variante item_22783_v.jpg
+item_22784__a_single_thirty_years__war_p_2.jpg -> variante item_22784_v.jpg
+item_22785__a_single_thirty_years__war_p_2.jpg -> variante item_22785_v.jpg
+item_22786__a_single_thirty_years__war_p_2.jpg -> variante item_22786_v.jpg
+item_22787__a_single_thirty_years__war_p_2.jpg -> variante item_22787_v.jpg
+item_22790__a_single_thirty_years__war_p_2.jpg -> variante item_22790_v.jpg
