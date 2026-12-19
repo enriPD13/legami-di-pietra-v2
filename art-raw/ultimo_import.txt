@@ -5,44 +5,11 @@ c100_recluta_carta__michail_gorba__v__ro_2.jpg -> alternativa non usata, archivi
 c100_recluta_chibi__michail_gorba__v__ro_2.jpg -> alternativa non usata, archiviata in art-raw/c100
 c100_recluta_v1_carta__michail_gorba__v__2.jpg -> alternativa non usata, archiviata in art-raw/c100
 c100_recluta_v1_chibi__michail_gorba__v__2.jpg -> alternativa non usata, archiviata in art-raw/c100
-c99_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c99
-c99_recluta_carta__nia__mage_hero__outfi_2.jpg -> alternativa non usata, archiviata in art-raw/c99
-c99_recluta_chibi__nia__mage_hero__outfi_2.jpg -> alternativa non usata, archiviata in art-raw/c99
-c99_recluta_v1_carta__nia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c99
-c99_recluta_v1_chibi__nia__mage_hero__ou_2.jpg -> alternativa non usata, archiviata in art-raw/c99
-item_23951__a_single_decolonization_rogu_1.jpg -> item_23951.jpg
-item_23952__a_single_decolonization_rogu_1.jpg -> item_23952.jpg
-item_23953__a_single_decolonization_rogu_1.jpg -> item_23953.jpg
-item_23954__a_single_decolonization_rogu_1.jpg -> item_23954.jpg
-item_23955__a_single_decolonization_rogu_1.jpg -> item_23955.jpg
-item_23956__a_single_decolonization_rogu_1.jpg -> item_23956.jpg
-item_23957__a_single_decolonization_rogu_1.jpg -> item_23957.jpg
-item_23960__a_single_magical_realism_war_1.jpg -> item_23960.jpg
-item_23961__a_single_magical_realism_war_1.jpg -> item_23961.jpg
-item_23962__a_single_magical_realism_war_1.jpg -> item_23962.jpg
-item_23963__a_single_magical_realism_war_1.jpg -> item_23963.jpg
-item_23964__a_single_magical_realism_war_1.jpg -> item_23964.jpg
-item_23965__a_single_magical_realism_war_1.jpg -> item_23965.jpg
-item_23966__a_single_magical_realism_war_1.jpg -> item_23966.jpg
-item_23967__a_single_magical_realism_war_1.jpg -> item_23967.jpg
-item_23970__a_single_magical_realism_mag_1.jpg -> item_23970.jpg
-item_23971__a_single_magical_realism_mag_1.jpg -> item_23971.jpg
-item_23972__a_single_magical_realism_mag_1.jpg -> item_23972.jpg
-item_23973__a_single_magical_realism_mag_1.jpg -> item_23973.jpg
-item_23974__a_single_magical_realism_mag_1.jpg -> item_23974.jpg
-item_23975__a_single_magical_realism_mag_1.jpg -> item_23975.jpg
-item_23976__a_single_magical_realism_mag_1.jpg -> item_23976.jpg
-item_23977__a_single_magical_realism_mag_1.jpg -> item_23977.jpg
-item_23980__a_single_magical_realism_arc_1.jpg -> item_23980.jpg
-item_23981__a_single_magical_realism_arc_1.jpg -> item_23981.jpg
-item_23982__a_single_magical_realism_arc_1.jpg -> item_23982.jpg
-item_23983__a_single_magical_realism_arc_1.jpg -> item_23983.jpg
-item_23984__a_single_magical_realism_arc_1.jpg -> item_23984.jpg
-item_23985__a_single_magical_realism_arc_1.jpg -> item_23985.jpg
-item_23986__a_single_magical_realism_arc_1.jpg -> item_23986.jpg
-item_23987__a_single_magical_realism_arc_1.jpg -> item_23987.jpg
-item_23990__a_single_magical_realism_rog_1.jpg -> item_23990.jpg
-item_23991__a_single_magical_realism_rog_1.jpg -> item_23991.jpg
+c101_map__illustrated_fantasy_parchment__2.jpg -> alternativa non usata, archiviata in art-raw/c101
+c101_recluta_carta__ilse_frost__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c101
+c101_recluta_chibi__ilse_frost__rogue_he_2.jpg -> alternativa non usata, archiviata in art-raw/c101
+c101_recluta_v1_carta__ilse_frost__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c101
+c101_recluta_v1_chibi__ilse_frost__rogue_2.jpg -> alternativa non usata, archiviata in art-raw/c101
 item_23992__a_single_magical_realism_rog_1.jpg -> item_23992.jpg
 item_23993__a_single_magical_realism_rog_1.jpg -> item_23993.jpg
 item_23994__a_single_magical_realism_rog_1.jpg -> item_23994.jpg
@@ -76,6 +43,39 @@ item_24027__a_single_fall_of_the_berlin__1.jpg -> item_24027.jpg
 item_24030__a_single_fall_of_the_berlin__1.jpg -> item_24030.jpg
 item_24031__a_single_fall_of_the_berlin__1.jpg -> item_24031.jpg
 item_24032__a_single_fall_of_the_berlin__1.jpg -> item_24032.jpg
+item_24033__a_single_fall_of_the_berlin__1.jpg -> item_24033.jpg
+item_24034__a_single_fall_of_the_berlin__1.jpg -> item_24034.jpg
+item_24035__a_single_fall_of_the_berlin__1.jpg -> item_24035.jpg
+item_24036__a_single_fall_of_the_berlin__1.jpg -> item_24036.jpg
+item_24037__a_single_fall_of_the_berlin__1.jpg -> item_24037.jpg
+item_24040__a_single_noir_berlin_after_t_1.jpg -> item_24040.jpg
+item_24041__a_single_noir_berlin_after_t_1.jpg -> item_24041.jpg
+item_24042__a_single_noir_berlin_after_t_1.jpg -> item_24042.jpg
+item_24043__a_single_noir_berlin_after_t_1.jpg -> item_24043.jpg
+item_24044__a_single_noir_berlin_after_t_1.jpg -> item_24044.jpg
+item_24045__a_single_noir_berlin_after_t_1.jpg -> item_24045.jpg
+item_24046__a_single_noir_berlin_after_t_1.jpg -> item_24046.jpg
+item_24047__a_single_noir_berlin_after_t_1.jpg -> item_24047.jpg
+item_24050__a_single_noir_berlin_after_t_1.jpg -> item_24050.jpg
+item_24051__a_single_noir_berlin_after_t_1.jpg -> item_24051.jpg
+item_24052__a_single_noir_berlin_after_t_1.jpg -> item_24052.jpg
+item_24053__a_single_noir_berlin_after_t_1.jpg -> item_24053.jpg
+item_24054__a_single_noir_berlin_after_t_1.jpg -> item_24054.jpg
+item_24055__a_single_noir_berlin_after_t_1.jpg -> item_24055.jpg
+item_24056__a_single_noir_berlin_after_t_1.jpg -> item_24056.jpg
+item_24057__a_single_noir_berlin_after_t_1.jpg -> item_24057.jpg
+item_24060__a_single_noir_berlin_after_t_1.jpg -> item_24060.jpg
+item_24061__a_single_noir_berlin_after_t_1.jpg -> item_24061.jpg
+item_24062__a_single_noir_berlin_after_t_1.jpg -> item_24062.jpg
+item_24063__a_single_noir_berlin_after_t_1.jpg -> item_24063.jpg
+item_24064__a_single_noir_berlin_after_t_1.jpg -> item_24064.jpg
+item_24065__a_single_noir_berlin_after_t_1.jpg -> item_24065.jpg
+item_24066__a_single_noir_berlin_after_t_1.jpg -> item_24066.jpg
+item_24067__a_single_noir_berlin_after_t_1.jpg -> item_24067.jpg
+item_24070__a_single_noir_berlin_after_t_1.jpg -> item_24070.jpg
+item_24071__a_single_noir_berlin_after_t_1.jpg -> item_24071.jpg
+item_24072__a_single_noir_berlin_after_t_1.jpg -> item_24072.jpg
+item_24073__a_single_noir_berlin_after_t_1.jpg -> item_24073.jpg
 c100_bg__fall_of_the_berlin_wall__checkp_1.jpg -> capitolo 100 (bg)
 c100_boss_carta__kanzlerin_rautenmutti___1.jpg -> capitolo 100 (boss_carta)
 c100_boss_sprite__kanzlerin_rautenmutti__1.jpg -> capitolo 100 (boss_sprite)
@@ -93,23 +93,23 @@ c100_recluta_chibi__michail_gorba__v__ro_1.jpg -> capitolo 100 (recluta_chibi)
 c100_recluta_suprema__michail_gorba__v___1.jpg -> capitolo 100 (recluta_suprema)
 c100_recluta_v1_carta__michail_gorba__v__1.jpg -> capitolo 100 (recluta_v1_carta)
 c100_recluta_v1_chibi__michail_gorba__v__1.jpg -> capitolo 100 (recluta_v1_chibi)
-c99_bg__magical_realism__tropical_town___1.jpg -> capitolo 99 (bg)
-c99_boss_carta__ravi_anand__villain_of_t_1.jpg -> capitolo 99 (boss_carta)
-c99_boss_sprite__ravi_anand__boss__adult_1.jpg -> capitolo 99 (boss_sprite)
-c99_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 99 (map)
-c99_mob0__giant_yellow_butterfly__super__1.jpg -> capitolo 99 (mob0)
-c99_mob0_carta__giant_yellow_butterfly___1.jpg -> capitolo 99 (mob0_carta)
-c99_mob1__plantation_ghost__super_deform_1.jpg -> capitolo 99 (mob1)
-c99_mob1_carta__plantation_ghost__fantas_1.jpg -> capitolo 99 (mob1_carta)
-c99_mob2__caiman__super_deformed_chibi_g_1.jpg -> capitolo 99 (mob2)
-c99_mob2_carta__caiman__fantasy_creature_1.jpg -> capitolo 99 (mob2_carta)
-c99_mob3__telepath_agent__super_deformed_1.jpg -> capitolo 99 (mob3)
-c99_mob3_carta__telepath_agent__fantasy__1.jpg -> capitolo 99 (mob3_carta)
-c99_recluta_carta__nia__mage_hero__outfi_1.jpg -> capitolo 99 (recluta_carta)
-c99_recluta_chibi__nia__mage_hero__outfi_1.jpg -> capitolo 99 (recluta_chibi)
-c99_recluta_suprema__nia__mage_hero__out_1.jpg -> capitolo 99 (recluta_suprema)
-c99_recluta_v1_carta__nia__mage_hero__ou_1.jpg -> capitolo 99 (recluta_v1_carta)
-c99_recluta_v1_chibi__nia__mage_hero__ou_1.jpg -> capitolo 99 (recluta_v1_chibi)
+c101_bg__noir_berlin_after_the_wall__rai_1.jpg -> capitolo 101 (bg)
+c101_boss_carta__lukas_brandt__villain_o_1.jpg -> capitolo 101 (boss_carta)
+c101_boss_sprite__lukas_brandt__boss__ad_1.jpg -> capitolo 101 (boss_sprite)
+c101_map__illustrated_fantasy_parchment__1.jpg -> capitolo 101 (map)
+c101_mob0__noir_gangster__super_deformed_1.jpg -> capitolo 101 (mob0)
+c101_mob0_carta__noir_gangster__fantasy__1.jpg -> capitolo 101 (mob0_carta)
+c101_mob1__double_agent__super_deformed__1.jpg -> capitolo 101 (mob1)
+c101_mob1_carta__double_agent__fantasy_c_1.jpg -> capitolo 101 (mob1_carta)
+c101_mob2__rain_shadow__super_deformed_c_1.jpg -> capitolo 101 (mob2)
+c101_mob2_carta__rain_shadow__fantasy_cr_1.jpg -> capitolo 101 (mob2_carta)
+c101_mob3__rooftop_sniper__super_deforme_1.jpg -> capitolo 101 (mob3)
+c101_mob3_carta__rooftop_sniper__fantasy_1.jpg -> capitolo 101 (mob3_carta)
+c101_recluta_carta__ilse_frost__rogue_he_1.jpg -> capitolo 101 (recluta_carta)
+c101_recluta_chibi__ilse_frost__rogue_he_1.jpg -> capitolo 101 (recluta_chibi)
+c101_recluta_suprema__ilse_frost__rogue__1.jpg -> capitolo 101 (recluta_suprema)
+c101_recluta_v1_carta__ilse_frost__rogue_1.jpg -> capitolo 101 (recluta_v1_carta)
+c101_recluta_v1_chibi__ilse_frost__rogue_1.jpg -> capitolo 101 (recluta_v1_chibi)
 c100_bg__fall_of_the_berlin_wall__checkp_2.jpg -> variante bg_c100_v.jpg
 c100_boss_carta__kanzlerin_rautenmutti___2.jpg -> variante ill_c100_b_v.jpg
 c100_boss_sprite__kanzlerin_rautenmutti__2.jpg -> variante spr_c100_b_v.webp
@@ -122,51 +122,18 @@ c100_mob2_carta__living_wall_segment__fa_2.jpg -> variante ill_c100_2_v.jpg
 c100_mob3__border_dog__super_deformed_ch_2.jpg -> variante spr_c100_3_v.webp
 c100_mob3_carta__border_dog__fantasy_cre_2.jpg -> variante ill_c100_3_v.jpg
 c100_recluta_suprema__michail_gorba__v___2.jpg -> variante sup_gorbaciov_v.jpg
-c99_bg__magical_realism__tropical_town___2.jpg -> variante bg_c99_v.jpg
-c99_boss_carta__ravi_anand__villain_of_t_2.jpg -> variante ill_c99_b_v.jpg
-c99_boss_sprite__ravi_anand__boss__adult_2.jpg -> variante spr_c99_b_v.webp
-c99_mob0__giant_yellow_butterfly__super__2.jpg -> variante spr_c99_0_v.webp
-c99_mob0_carta__giant_yellow_butterfly___2.jpg -> variante ill_c99_0_v.jpg
-c99_mob1__plantation_ghost__super_deform_2.jpg -> variante spr_c99_1_v.webp
-c99_mob1_carta__plantation_ghost__fantas_2.jpg -> variante ill_c99_1_v.jpg
-c99_mob2__caiman__super_deformed_chibi_g_2.jpg -> variante spr_c99_2_v.webp
-c99_mob2_carta__caiman__fantasy_creature_2.jpg -> variante ill_c99_2_v.jpg
-c99_mob3__telepath_agent__super_deformed_2.jpg -> variante spr_c99_3_v.webp
-c99_mob3_carta__telepath_agent__fantasy__2.jpg -> variante ill_c99_3_v.jpg
-c99_recluta_suprema__nia__mage_hero__out_2.jpg -> variante sup_nia_v.jpg
-item_23951__a_single_decolonization_rogu_2.jpg -> variante item_23951_v.jpg
-item_23952__a_single_decolonization_rogu_2.jpg -> variante item_23952_v.jpg
-item_23953__a_single_decolonization_rogu_2.jpg -> variante item_23953_v.jpg
-item_23954__a_single_decolonization_rogu_2.jpg -> variante item_23954_v.jpg
-item_23955__a_single_decolonization_rogu_2.jpg -> variante item_23955_v.jpg
-item_23956__a_single_decolonization_rogu_2.jpg -> variante item_23956_v.jpg
-item_23957__a_single_decolonization_rogu_2.jpg -> variante item_23957_v.jpg
-item_23960__a_single_magical_realism_war_2.jpg -> variante item_23960_v.jpg
-item_23961__a_single_magical_realism_war_2.jpg -> variante item_23961_v.jpg
-item_23962__a_single_magical_realism_war_2.jpg -> variante item_23962_v.jpg
-item_23963__a_single_magical_realism_war_2.jpg -> variante item_23963_v.jpg
-item_23964__a_single_magical_realism_war_2.jpg -> variante item_23964_v.jpg
-item_23965__a_single_magical_realism_war_2.jpg -> variante item_23965_v.jpg
-item_23966__a_single_magical_realism_war_2.jpg -> variante item_23966_v.jpg
-item_23967__a_single_magical_realism_war_2.jpg -> variante item_23967_v.jpg
-item_23970__a_single_magical_realism_mag_2.jpg -> variante item_23970_v.jpg
-item_23971__a_single_magical_realism_mag_2.jpg -> variante item_23971_v.jpg
-item_23972__a_single_magical_realism_mag_2.jpg -> variante item_23972_v.jpg
-item_23973__a_single_magical_realism_mag_2.jpg -> variante item_23973_v.jpg
-item_23974__a_single_magical_realism_mag_2.jpg -> variante item_23974_v.jpg
-item_23975__a_single_magical_realism_mag_2.jpg -> variante item_23975_v.jpg
-item_23976__a_single_magical_realism_mag_2.jpg -> variante item_23976_v.jpg
-item_23977__a_single_magical_realism_mag_2.jpg -> variante item_23977_v.jpg
-item_23980__a_single_magical_realism_arc_2.jpg -> variante item_23980_v.jpg
-item_23981__a_single_magical_realism_arc_2.jpg -> variante item_23981_v.jpg
-item_23982__a_single_magical_realism_arc_2.jpg -> variante item_23982_v.jpg
-item_23983__a_single_magical_realism_arc_2.jpg -> variante item_23983_v.jpg
-item_23984__a_single_magical_realism_arc_2.jpg -> variante item_23984_v.jpg
-item_23985__a_single_magical_realism_arc_2.jpg -> variante item_23985_v.jpg
-item_23986__a_single_magical_realism_arc_2.jpg -> variante item_23986_v.jpg
-item_23987__a_single_magical_realism_arc_2.jpg -> variante item_23987_v.jpg
-item_23990__a_single_magical_realism_rog_2.jpg -> variante item_23990_v.jpg
-item_23991__a_single_magical_realism_rog_2.jpg -> variante item_23991_v.jpg
+c101_bg__noir_berlin_after_the_wall__rai_2.jpg -> variante bg_c101_v.jpg
+c101_boss_carta__lukas_brandt__villain_o_2.jpg -> variante ill_c101_b_v.jpg
+c101_boss_sprite__lukas_brandt__boss__ad_2.jpg -> variante spr_c101_b_v.webp
+c101_mob0__noir_gangster__super_deformed_2.jpg -> variante spr_c101_0_v.webp
+c101_mob0_carta__noir_gangster__fantasy__2.jpg -> variante ill_c101_0_v.jpg
+c101_mob1__double_agent__super_deformed__2.jpg -> variante spr_c101_1_v.webp
+c101_mob1_carta__double_agent__fantasy_c_2.jpg -> variante ill_c101_1_v.jpg
+c101_mob2__rain_shadow__super_deformed_c_2.jpg -> variante spr_c101_2_v.webp
+c101_mob2_carta__rain_shadow__fantasy_cr_2.jpg -> variante ill_c101_2_v.jpg
+c101_mob3__rooftop_sniper__super_deforme_2.jpg -> variante spr_c101_3_v.webp
+c101_mob3_carta__rooftop_sniper__fantasy_2.jpg -> variante ill_c101_3_v.jpg
+c101_recluta_suprema__ilse_frost__rogue__2.jpg -> variante sup_ilse_v.jpg
 item_23992__a_single_magical_realism_rog_2.jpg -> variante item_23992_v.jpg
 item_23993__a_single_magical_realism_rog_2.jpg -> variante item_23993_v.jpg
 item_23994__a_single_magical_realism_rog_2.jpg -> variante item_23994_v.jpg
@@ -200,3 +167,36 @@ item_24027__a_single_fall_of_the_berlin__2.jpg -> variante item_24027_v.jpg
 item_24030__a_single_fall_of_the_berlin__2.jpg -> variante item_24030_v.jpg
 item_24031__a_single_fall_of_the_berlin__2.jpg -> variante item_24031_v.jpg
 item_24032__a_single_fall_of_the_berlin__2.jpg -> variante item_24032_v.jpg
+item_24033__a_single_fall_of_the_berlin__2.jpg -> variante item_24033_v.jpg
+item_24034__a_single_fall_of_the_berlin__2.jpg -> variante item_24034_v.jpg
+item_24035__a_single_fall_of_the_berlin__2.jpg -> variante item_24035_v.jpg
+item_24036__a_single_fall_of_the_berlin__2.jpg -> variante item_24036_v.jpg
+item_24037__a_single_fall_of_the_berlin__2.jpg -> variante item_24037_v.jpg
+item_24040__a_single_noir_berlin_after_t_2.jpg -> variante item_24040_v.jpg
+item_24041__a_single_noir_berlin_after_t_2.jpg -> variante item_24041_v.jpg
+item_24042__a_single_noir_berlin_after_t_2.jpg -> variante item_24042_v.jpg
+item_24043__a_single_noir_berlin_after_t_2.jpg -> variante item_24043_v.jpg
+item_24044__a_single_noir_berlin_after_t_2.jpg -> variante item_24044_v.jpg
+item_24045__a_single_noir_berlin_after_t_2.jpg -> variante item_24045_v.jpg
+item_24046__a_single_noir_berlin_after_t_2.jpg -> variante item_24046_v.jpg
+item_24047__a_single_noir_berlin_after_t_2.jpg -> variante item_24047_v.jpg
+item_24050__a_single_noir_berlin_after_t_2.jpg -> variante item_24050_v.jpg
+item_24051__a_single_noir_berlin_after_t_2.jpg -> variante item_24051_v.jpg
+item_24052__a_single_noir_berlin_after_t_2.jpg -> variante item_24052_v.jpg
+item_24053__a_single_noir_berlin_after_t_2.jpg -> variante item_24053_v.jpg
+item_24054__a_single_noir_berlin_after_t_2.jpg -> variante item_24054_v.jpg
+item_24055__a_single_noir_berlin_after_t_2.jpg -> variante item_24055_v.jpg
+item_24056__a_single_noir_berlin_after_t_2.jpg -> variante item_24056_v.jpg
+item_24057__a_single_noir_berlin_after_t_2.jpg -> variante item_24057_v.jpg
+item_24060__a_single_noir_berlin_after_t_2.jpg -> variante item_24060_v.jpg
+item_24061__a_single_noir_berlin_after_t_2.jpg -> variante item_24061_v.jpg
+item_24062__a_single_noir_berlin_after_t_2.jpg -> variante item_24062_v.jpg
+item_24063__a_single_noir_berlin_after_t_2.jpg -> variante item_24063_v.jpg
+item_24064__a_single_noir_berlin_after_t_2.jpg -> variante item_24064_v.jpg
+item_24065__a_single_noir_berlin_after_t_2.jpg -> variante item_24065_v.jpg
+item_24066__a_single_noir_berlin_after_t_2.jpg -> variante item_24066_v.jpg
+item_24067__a_single_noir_berlin_after_t_2.jpg -> variante item_24067_v.jpg
+item_24070__a_single_noir_berlin_after_t_2.jpg -> variante item_24070_v.jpg
+item_24071__a_single_noir_berlin_after_t_2.jpg -> variante item_24071_v.jpg
+item_24072__a_single_noir_berlin_after_t_2.jpg -> variante item_24072_v.jpg
+item_24073__a_single_noir_berlin_after_t_2.jpg -> variante item_24073_v.jpg
