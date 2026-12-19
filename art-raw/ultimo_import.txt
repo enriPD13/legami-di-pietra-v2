@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c80_recluta_carta__cristina_di_belgiojos_2.jpg -> alternativa non usata, archiviata in art-raw/c80
-c80_recluta_chibi__cristina_di_belgiojos_2.jpg -> alternativa non usata, archiviata in art-raw/c80
-c80_recluta_v1_carta__cristina_di_belgio_2.jpg -> alternativa non usata, archiviata in art-raw/c80
-c80_recluta_v1_chibi__cristina_di_belgio_2.jpg -> alternativa non usata, archiviata in art-raw/c80
-c81_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c81
 c81_recluta_carta__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
 c81_recluta_chibi__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
 c81_recluta_v1_carta__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
 c81_recluta_v1_chibi__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
 c82_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c82
-item_23200__a_single_restoration_and_upr_1.jpg -> item_23200.jpg
-item_23201__a_single_restoration_and_upr_1.jpg -> item_23201.jpg
-item_23202__a_single_restoration_and_upr_1.jpg -> item_23202.jpg
-item_23203__a_single_restoration_and_upr_1.jpg -> item_23203.jpg
-item_23204__a_single_restoration_and_upr_1.jpg -> item_23204.jpg
-item_23205__a_single_restoration_and_upr_1.jpg -> item_23205.jpg
-item_23206__a_single_restoration_and_upr_1.jpg -> item_23206.jpg
-item_23207__a_single_restoration_and_upr_1.jpg -> item_23207.jpg
-item_23210__a_single_restoration_and_upr_1.jpg -> item_23210.jpg
-item_23211__a_single_restoration_and_upr_1.jpg -> item_23211.jpg
-item_23212__a_single_restoration_and_upr_1.jpg -> item_23212.jpg
-item_23213__a_single_restoration_and_upr_1.jpg -> item_23213.jpg
-item_23214__a_single_restoration_and_upr_1.jpg -> item_23214.jpg
-item_23215__a_single_restoration_and_upr_1.jpg -> item_23215.jpg
-item_23216__a_single_restoration_and_upr_1.jpg -> item_23216.jpg
-item_23217__a_single_restoration_and_upr_1.jpg -> item_23217.jpg
-item_23220__a_single_restoration_and_upr_1.jpg -> item_23220.jpg
-item_23221__a_single_restoration_and_upr_1.jpg -> item_23221.jpg
-item_23222__a_single_restoration_and_upr_1.jpg -> item_23222.jpg
-item_23223__a_single_restoration_and_upr_1.jpg -> item_23223.jpg
-item_23224__a_single_restoration_and_upr_1.jpg -> item_23224.jpg
-item_23225__a_single_restoration_and_upr_1.jpg -> item_23225.jpg
-item_23226__a_single_restoration_and_upr_1.jpg -> item_23226.jpg
-item_23227__a_single_restoration_and_upr_1.jpg -> item_23227.jpg
-item_23230__a_single_restoration_and_upr_1.jpg -> item_23230.jpg
-item_23231__a_single_restoration_and_upr_1.jpg -> item_23231.jpg
-item_23232__a_single_restoration_and_upr_1.jpg -> item_23232.jpg
-item_23233__a_single_restoration_and_upr_1.jpg -> item_23233.jpg
-item_23234__a_single_restoration_and_upr_1.jpg -> item_23234.jpg
-item_23235__a_single_restoration_and_upr_1.jpg -> item_23235.jpg
-item_23236__a_single_restoration_and_upr_1.jpg -> item_23236.jpg
-item_23237__a_single_restoration_and_upr_1.jpg -> item_23237.jpg
+c82_recluta_carta__camillo_benso_di_cavo_2.jpg -> alternativa non usata, archiviata in art-raw/c82
+c82_recluta_chibi__camillo_benso_di_cavo_2.jpg -> alternativa non usata, archiviata in art-raw/c82
+c82_recluta_v1_carta__camillo_benso_di_c_2.jpg -> alternativa non usata, archiviata in art-raw/c82
+c82_recluta_v1_chibi__camillo_benso_di_c_2.jpg -> alternativa non usata, archiviata in art-raw/c82
+c83_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c83
 item_23240__a_single_paris_barricades_of_1.jpg -> item_23240.jpg
 item_23241__a_single_paris_barricades_of_1.jpg -> item_23241.jpg
 item_23242__a_single_paris_barricades_of_1.jpg -> item_23242.jpg
@@ -74,26 +42,40 @@ item_23274__a_single_paris_barricades_of_1.jpg -> item_23274.jpg
 item_23275__a_single_paris_barricades_of_1.jpg -> item_23275.jpg
 item_23276__a_single_paris_barricades_of_1.jpg -> item_23276.jpg
 item_23277__a_single_paris_barricades_of_1.jpg -> item_23277.jpg
-c80_boss_carta__klemens_von_metternich___1.jpg -> capitolo 80 (boss_carta)
-c80_boss_sprite__klemens_von_metternich__1.jpg -> capitolo 80 (boss_sprite)
-c80_mob0_carta__austrian_police__fantasy_1.jpg -> capitolo 80 (mob0_carta)
-c80_mob1__carbonaro_rebel__super_deforme_1.jpg -> capitolo 80 (mob1)
-c80_mob1_carta__carbonaro_rebel__fantasy_1.jpg -> capitolo 80 (mob1_carta)
-c80_mob2__gendarme__super_deformed_chibi_1.jpg -> capitolo 80 (mob2)
-c80_mob2_carta__gendarme__fantasy_creatu_1.jpg -> capitolo 80 (mob2_carta)
-c80_mob3__conspirator__super_deformed_ch_1.jpg -> capitolo 80 (mob3)
-c80_mob3_carta__conspirator__fantasy_cre_1.jpg -> capitolo 80 (mob3_carta)
-c80_recluta_carta__cristina_di_belgiojos_1.jpg -> capitolo 80 (recluta_carta)
-c80_recluta_chibi__cristina_di_belgiojos_1.jpg -> capitolo 80 (recluta_chibi)
-c80_recluta_suprema__cristina_di_belgioj_1.jpg -> capitolo 80 (recluta_suprema)
-c80_recluta_v1_carta__cristina_di_belgio_1.jpg -> capitolo 80 (recluta_v1_carta)
-c80_recluta_v1_chibi__cristina_di_belgio_1.jpg -> capitolo 80 (recluta_v1_chibi)
-c81_bg__paris_barricades_of_les_mis_rabl_1.jpg -> capitolo 81 (bg)
+item_23280__a_single_italian_risorgiment_1.jpg -> item_23280.jpg
+item_23281__a_single_italian_risorgiment_1.jpg -> item_23281.jpg
+item_23282__a_single_italian_risorgiment_1.jpg -> item_23282.jpg
+item_23283__a_single_italian_risorgiment_1.jpg -> item_23283.jpg
+item_23284__a_single_italian_risorgiment_1.jpg -> item_23284.jpg
+item_23285__a_single_italian_risorgiment_1.jpg -> item_23285.jpg
+item_23286__a_single_italian_risorgiment_1.jpg -> item_23286.jpg
+item_23287__a_single_italian_risorgiment_1.jpg -> item_23287.jpg
+item_23290__a_single_italian_risorgiment_1.jpg -> item_23290.jpg
+item_23291__a_single_italian_risorgiment_1.jpg -> item_23291.jpg
+item_23292__a_single_italian_risorgiment_1.jpg -> item_23292.jpg
+item_23293__a_single_italian_risorgiment_1.jpg -> item_23293.jpg
+item_23294__a_single_italian_risorgiment_1.jpg -> item_23294.jpg
+item_23295__a_single_italian_risorgiment_1.jpg -> item_23295.jpg
+item_23296__a_single_italian_risorgiment_1.jpg -> item_23296.jpg
+item_23297__a_single_italian_risorgiment_1.jpg -> item_23297.jpg
+item_23300__a_single_italian_risorgiment_1.jpg -> item_23300.jpg
+item_23301__a_single_italian_risorgiment_1.jpg -> item_23301.jpg
+item_23302__a_single_italian_risorgiment_1.jpg -> item_23302.jpg
+item_23303__a_single_italian_risorgiment_1.jpg -> item_23303.jpg
+item_23304__a_single_italian_risorgiment_1.jpg -> item_23304.jpg
+item_23305__a_single_italian_risorgiment_1.jpg -> item_23305.jpg
+item_23306__a_single_italian_risorgiment_1.jpg -> item_23306.jpg
+item_23307__a_single_italian_risorgiment_1.jpg -> item_23307.jpg
+item_23310__a_single_italian_risorgiment_1.jpg -> item_23310.jpg
+item_23311__a_single_italian_risorgiment_1.jpg -> item_23311.jpg
+item_23312__a_single_italian_risorgiment_1.jpg -> item_23312.jpg
+item_23313__a_single_italian_risorgiment_1.jpg -> item_23313.jpg
+item_23314__a_single_italian_risorgiment_1.jpg -> item_23314.jpg
+item_23315__a_single_italian_risorgiment_1.jpg -> item_23315.jpg
+item_23316__a_single_italian_risorgiment_1.jpg -> item_23316.jpg
+item_23317__a_single_italian_risorgiment_1.jpg -> item_23317.jpg
 c81_boss_carta__javert__villain_of_this__1.jpg -> capitolo 81 (boss_carta)
 c81_boss_sprite__javert__boss__adult_man_1.jpg -> capitolo 81 (boss_sprite)
-c81_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 81 (map)
-c81_mob0__national_guard_soldier__super__1.jpg -> capitolo 81 (mob0)
-c81_mob0_carta__national_guard_soldier___1.jpg -> capitolo 81 (mob0_carta)
 c81_mob1__sewer_thief__super_deformed_ch_1.jpg -> capitolo 81 (mob1)
 c81_mob1_carta__sewer_thief__fantasy_cre_1.jpg -> capitolo 81 (mob1_carta)
 c81_mob2__police_inspector_agent__super__1.jpg -> capitolo 81 (mob2)
@@ -106,25 +88,30 @@ c81_recluta_suprema__jean_valjean__warri_1.jpg -> capitolo 81 (recluta_suprema)
 c81_recluta_v1_carta__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_carta)
 c81_recluta_v1_chibi__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_chibi)
 c82_bg__italian_risorgimento__garibaldi__1.jpg -> capitolo 82 (bg)
+c82_boss_carta__anita_garibaldi__villain_1.jpg -> capitolo 82 (boss_carta)
+c82_boss_sprite__anita_garibaldi__boss___1.jpg -> capitolo 82 (boss_sprite)
 c82_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 82 (map)
 c82_mob0__red_shirt_volunteer__super_def_1.jpg -> capitolo 82 (mob0)
 c82_mob0_carta__red_shirt_volunteer__fan_1.jpg -> capitolo 82 (mob0_carta)
 c82_mob1__bourbon_soldier__super_deforme_1.jpg -> capitolo 82 (mob1)
-c80_boss_carta__klemens_von_metternich___2.jpg -> variante ill_c80_b_v.jpg
-c80_boss_sprite__klemens_von_metternich__2.jpg -> variante spr_c80_b_v.webp
-c80_mob0_carta__austrian_police__fantasy_2.jpg -> variante ill_c80_0_v.jpg
-c80_mob1__carbonaro_rebel__super_deforme_2.jpg -> variante spr_c80_1_v.webp
-c80_mob1_carta__carbonaro_rebel__fantasy_2.jpg -> variante ill_c80_1_v.jpg
-c80_mob2__gendarme__super_deformed_chibi_2.jpg -> variante spr_c80_2_v.webp
-c80_mob2_carta__gendarme__fantasy_creatu_2.jpg -> variante ill_c80_2_v.jpg
-c80_mob3__conspirator__super_deformed_ch_2.jpg -> variante spr_c80_3_v.webp
-c80_mob3_carta__conspirator__fantasy_cre_2.jpg -> variante ill_c80_3_v.jpg
-c80_recluta_suprema__cristina_di_belgioj_2.jpg -> variante sup_cristinabelgiojoso_v.jpg
-c81_bg__paris_barricades_of_les_mis_rabl_2.jpg -> variante bg_c81_v.jpg
+c82_mob1_carta__bourbon_soldier__fantasy_1.jpg -> capitolo 82 (mob1_carta)
+c82_mob2__bersagliere__super_deformed_ch_1.jpg -> capitolo 82 (mob2)
+c82_mob2_carta__bersagliere__fantasy_cre_1.jpg -> capitolo 82 (mob2_carta)
+c82_mob3__southern_brigand__super_deform_1.jpg -> capitolo 82 (mob3)
+c82_mob3_carta__southern_brigand__fantas_1.jpg -> capitolo 82 (mob3_carta)
+c82_recluta_carta__camillo_benso_di_cavo_1.jpg -> capitolo 82 (recluta_carta)
+c82_recluta_chibi__camillo_benso_di_cavo_1.jpg -> capitolo 82 (recluta_chibi)
+c82_recluta_suprema__camillo_benso_di_ca_1.jpg -> capitolo 82 (recluta_suprema)
+c82_recluta_v1_carta__camillo_benso_di_c_1.jpg -> capitolo 82 (recluta_v1_carta)
+c82_recluta_v1_chibi__camillo_benso_di_c_1.jpg -> capitolo 82 (recluta_v1_chibi)
+c83_bg__aristocratic_decadence__sicilian_1.jpg -> capitolo 83 (bg)
+c83_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 83 (map)
+c83_mob0__loyal_footman__super_deformed__1.jpg -> capitolo 83 (mob0)
+c83_mob0_carta__loyal_footman__fantasy_c_1.jpg -> capitolo 83 (mob0_carta)
+c83_mob1__noble_duelist__super_deformed__1.jpg -> capitolo 83 (mob1)
+c83_mob1_carta__noble_duelist__fantasy_c_1.jpg -> capitolo 83 (mob1_carta)
 c81_boss_carta__javert__villain_of_this__2.jpg -> variante ill_c81_b_v.jpg
 c81_boss_sprite__javert__boss__adult_man_2.jpg -> variante spr_c81_b_v.webp
-c81_mob0__national_guard_soldier__super__2.jpg -> variante spr_c81_0_v.webp
-c81_mob0_carta__national_guard_soldier___2.jpg -> variante ill_c81_0_v.jpg
 c81_mob1__sewer_thief__super_deformed_ch_2.jpg -> variante spr_c81_1_v.webp
 c81_mob1_carta__sewer_thief__fantasy_cre_2.jpg -> variante ill_c81_1_v.jpg
 c81_mob2__police_inspector_agent__super__2.jpg -> variante spr_c81_2_v.webp
@@ -133,41 +120,22 @@ c81_mob3__sewer_rat__super_deformed_chib_2.jpg -> variante spr_c81_3_v.webp
 c81_mob3_carta__sewer_rat__fantasy_creat_2.jpg -> variante ill_c81_3_v.jpg
 c81_recluta_suprema__jean_valjean__warri_2.jpg -> variante sup_jeanvaljean_v.jpg
 c82_bg__italian_risorgimento__garibaldi__2.jpg -> variante bg_c82_v.jpg
+c82_boss_carta__anita_garibaldi__villain_2.jpg -> variante ill_c82_b_v.jpg
+c82_boss_sprite__anita_garibaldi__boss___2.jpg -> variante spr_c82_b_v.webp
 c82_mob0__red_shirt_volunteer__super_def_2.jpg -> variante spr_c82_0_v.webp
 c82_mob0_carta__red_shirt_volunteer__fan_2.jpg -> variante ill_c82_0_v.jpg
 c82_mob1__bourbon_soldier__super_deforme_2.jpg -> variante spr_c82_1_v.webp
-item_23200__a_single_restoration_and_upr_2.jpg -> variante item_23200_v.jpg
-item_23201__a_single_restoration_and_upr_2.jpg -> variante item_23201_v.jpg
-item_23202__a_single_restoration_and_upr_2.jpg -> variante item_23202_v.jpg
-item_23203__a_single_restoration_and_upr_2.jpg -> variante item_23203_v.jpg
-item_23204__a_single_restoration_and_upr_2.jpg -> variante item_23204_v.jpg
-item_23205__a_single_restoration_and_upr_2.jpg -> variante item_23205_v.jpg
-item_23206__a_single_restoration_and_upr_2.jpg -> variante item_23206_v.jpg
-item_23207__a_single_restoration_and_upr_2.jpg -> variante item_23207_v.jpg
-item_23210__a_single_restoration_and_upr_2.jpg -> variante item_23210_v.jpg
-item_23211__a_single_restoration_and_upr_2.jpg -> variante item_23211_v.jpg
-item_23212__a_single_restoration_and_upr_2.jpg -> variante item_23212_v.jpg
-item_23213__a_single_restoration_and_upr_2.jpg -> variante item_23213_v.jpg
-item_23214__a_single_restoration_and_upr_2.jpg -> variante item_23214_v.jpg
-item_23215__a_single_restoration_and_upr_2.jpg -> variante item_23215_v.jpg
-item_23216__a_single_restoration_and_upr_2.jpg -> variante item_23216_v.jpg
-item_23217__a_single_restoration_and_upr_2.jpg -> variante item_23217_v.jpg
-item_23220__a_single_restoration_and_upr_2.jpg -> variante item_23220_v.jpg
-item_23221__a_single_restoration_and_upr_2.jpg -> variante item_23221_v.jpg
-item_23222__a_single_restoration_and_upr_2.jpg -> variante item_23222_v.jpg
-item_23223__a_single_restoration_and_upr_2.jpg -> variante item_23223_v.jpg
-item_23224__a_single_restoration_and_upr_2.jpg -> variante item_23224_v.jpg
-item_23225__a_single_restoration_and_upr_2.jpg -> variante item_23225_v.jpg
-item_23226__a_single_restoration_and_upr_2.jpg -> variante item_23226_v.jpg
-item_23227__a_single_restoration_and_upr_2.jpg -> variante item_23227_v.jpg
-item_23230__a_single_restoration_and_upr_2.jpg -> variante item_23230_v.jpg
-item_23231__a_single_restoration_and_upr_2.jpg -> variante item_23231_v.jpg
-item_23232__a_single_restoration_and_upr_2.jpg -> variante item_23232_v.jpg
-item_23233__a_single_restoration_and_upr_2.jpg -> variante item_23233_v.jpg
-item_23234__a_single_restoration_and_upr_2.jpg -> variante item_23234_v.jpg
-item_23235__a_single_restoration_and_upr_2.jpg -> variante item_23235_v.jpg
-item_23236__a_single_restoration_and_upr_2.jpg -> variante item_23236_v.jpg
-item_23237__a_single_restoration_and_upr_2.jpg -> variante item_23237_v.jpg
+c82_mob1_carta__bourbon_soldier__fantasy_2.jpg -> variante ill_c82_1_v.jpg
+c82_mob2__bersagliere__super_deformed_ch_2.jpg -> variante spr_c82_2_v.webp
+c82_mob2_carta__bersagliere__fantasy_cre_2.jpg -> variante ill_c82_2_v.jpg
+c82_mob3__southern_brigand__super_deform_2.jpg -> variante spr_c82_3_v.webp
+c82_mob3_carta__southern_brigand__fantas_2.jpg -> variante ill_c82_3_v.jpg
+c82_recluta_suprema__camillo_benso_di_ca_2.jpg -> variante sup_cavour_v.jpg
+c83_bg__aristocratic_decadence__sicilian_2.jpg -> variante bg_c83_v.jpg
+c83_mob0__loyal_footman__super_deformed__2.jpg -> variante spr_c83_0_v.webp
+c83_mob0_carta__loyal_footman__fantasy_c_2.jpg -> variante ill_c83_0_v.jpg
+c83_mob1__noble_duelist__super_deformed__2.jpg -> variante spr_c83_1_v.webp
+c83_mob1_carta__noble_duelist__fantasy_c_2.jpg -> variante ill_c83_1_v.jpg
 item_23240__a_single_paris_barricades_of_2.jpg -> variante item_23240_v.jpg
 item_23241__a_single_paris_barricades_of_2.jpg -> variante item_23241_v.jpg
 item_23242__a_single_paris_barricades_of_2.jpg -> variante item_23242_v.jpg
@@ -200,3 +168,35 @@ item_23274__a_single_paris_barricades_of_2.jpg -> variante item_23274_v.jpg
 item_23275__a_single_paris_barricades_of_2.jpg -> variante item_23275_v.jpg
 item_23276__a_single_paris_barricades_of_2.jpg -> variante item_23276_v.jpg
 item_23277__a_single_paris_barricades_of_2.jpg -> variante item_23277_v.jpg
+item_23280__a_single_italian_risorgiment_2.jpg -> variante item_23280_v.jpg
+item_23281__a_single_italian_risorgiment_2.jpg -> variante item_23281_v.jpg
+item_23282__a_single_italian_risorgiment_2.jpg -> variante item_23282_v.jpg
+item_23283__a_single_italian_risorgiment_2.jpg -> variante item_23283_v.jpg
+item_23284__a_single_italian_risorgiment_2.jpg -> variante item_23284_v.jpg
+item_23285__a_single_italian_risorgiment_2.jpg -> variante item_23285_v.jpg
+item_23286__a_single_italian_risorgiment_2.jpg -> variante item_23286_v.jpg
+item_23287__a_single_italian_risorgiment_2.jpg -> variante item_23287_v.jpg
+item_23290__a_single_italian_risorgiment_2.jpg -> variante item_23290_v.jpg
+item_23291__a_single_italian_risorgiment_2.jpg -> variante item_23291_v.jpg
+item_23292__a_single_italian_risorgiment_2.jpg -> variante item_23292_v.jpg
+item_23293__a_single_italian_risorgiment_2.jpg -> variante item_23293_v.jpg
+item_23294__a_single_italian_risorgiment_2.jpg -> variante item_23294_v.jpg
+item_23295__a_single_italian_risorgiment_2.jpg -> variante item_23295_v.jpg
+item_23296__a_single_italian_risorgiment_2.jpg -> variante item_23296_v.jpg
+item_23297__a_single_italian_risorgiment_2.jpg -> variante item_23297_v.jpg
+item_23300__a_single_italian_risorgiment_2.jpg -> variante item_23300_v.jpg
+item_23301__a_single_italian_risorgiment_2.jpg -> variante item_23301_v.jpg
+item_23302__a_single_italian_risorgiment_2.jpg -> variante item_23302_v.jpg
+item_23303__a_single_italian_risorgiment_2.jpg -> variante item_23303_v.jpg
+item_23304__a_single_italian_risorgiment_2.jpg -> variante item_23304_v.jpg
+item_23305__a_single_italian_risorgiment_2.jpg -> variante item_23305_v.jpg
+item_23306__a_single_italian_risorgiment_2.jpg -> variante item_23306_v.jpg
+item_23307__a_single_italian_risorgiment_2.jpg -> variante item_23307_v.jpg
+item_23310__a_single_italian_risorgiment_2.jpg -> variante item_23310_v.jpg
+item_23311__a_single_italian_risorgiment_2.jpg -> variante item_23311_v.jpg
+item_23312__a_single_italian_risorgiment_2.jpg -> variante item_23312_v.jpg
+item_23313__a_single_italian_risorgiment_2.jpg -> variante item_23313_v.jpg
+item_23314__a_single_italian_risorgiment_2.jpg -> variante item_23314_v.jpg
+item_23315__a_single_italian_risorgiment_2.jpg -> variante item_23315_v.jpg
+item_23316__a_single_italian_risorgiment_2.jpg -> variante item_23316_v.jpg
+item_23317__a_single_italian_risorgiment_2.jpg -> variante item_23317_v.jpg
