@@ -1,48 +1,16 @@
 Ultimo import automatico
 
-c77_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c77
-c77_recluta_carta__ichabod_crane__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c77
-c77_recluta_chibi__ichabod_crane__rogue__2.jpg -> alternativa non usata, archiviata in art-raw/c77
-c77_recluta_v1_carta__ichabod_crane__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c77
-c77_recluta_v1_chibi__ichabod_crane__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c77
 c78_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c78
 c78_recluta_carta__olympe_de_gouges__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c78
 c78_recluta_chibi__olympe_de_gouges__rog_2.jpg -> alternativa non usata, archiviata in art-raw/c78
 c78_recluta_v1_carta__olympe_de_gouges___2.jpg -> alternativa non usata, archiviata in art-raw/c78
 c78_recluta_v1_chibi__olympe_de_gouges___2.jpg -> alternativa non usata, archiviata in art-raw/c78
 c79_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c79
-item_23080__a_single_colonial_folklore_w_1.jpg -> item_23080.jpg
-item_23081__a_single_colonial_folklore_w_1.jpg -> item_23081.jpg
-item_23082__a_single_colonial_folklore_w_1.jpg -> item_23082.jpg
-item_23083__a_single_colonial_folklore_w_1.jpg -> item_23083.jpg
-item_23084__a_single_colonial_folklore_w_1.jpg -> item_23084.jpg
-item_23085__a_single_colonial_folklore_w_1.jpg -> item_23085.jpg
-item_23086__a_single_colonial_folklore_w_1.jpg -> item_23086.jpg
-item_23087__a_single_colonial_folklore_w_1.jpg -> item_23087.jpg
-item_23090__a_single_colonial_folklore_m_1.jpg -> item_23090.jpg
-item_23091__a_single_colonial_folklore_m_1.jpg -> item_23091.jpg
-item_23092__a_single_colonial_folklore_m_1.jpg -> item_23092.jpg
-item_23093__a_single_colonial_folklore_m_1.jpg -> item_23093.jpg
-item_23094__a_single_colonial_folklore_m_1.jpg -> item_23094.jpg
-item_23095__a_single_colonial_folklore_m_1.jpg -> item_23095.jpg
-item_23096__a_single_colonial_folklore_m_1.jpg -> item_23096.jpg
-item_23097__a_single_colonial_folklore_m_1.jpg -> item_23097.jpg
-item_23100__a_single_colonial_folklore_a_1.jpg -> item_23100.jpg
-item_23101__a_single_colonial_folklore_a_1.jpg -> item_23101.jpg
-item_23102__a_single_colonial_folklore_a_1.jpg -> item_23102.jpg
-item_23103__a_single_colonial_folklore_a_1.jpg -> item_23103.jpg
-item_23104__a_single_colonial_folklore_a_1.jpg -> item_23104.jpg
-item_23105__a_single_colonial_folklore_a_1.jpg -> item_23105.jpg
-item_23106__a_single_colonial_folklore_a_1.jpg -> item_23106.jpg
-item_23107__a_single_colonial_folklore_a_1.jpg -> item_23107.jpg
-item_23110__a_single_colonial_folklore_r_1.jpg -> item_23110.jpg
-item_23111__a_single_colonial_folklore_r_1.jpg -> item_23111.jpg
-item_23112__a_single_colonial_folklore_r_1.jpg -> item_23112.jpg
-item_23113__a_single_colonial_folklore_r_1.jpg -> item_23113.jpg
-item_23114__a_single_colonial_folklore_r_1.jpg -> item_23114.jpg
-item_23115__a_single_colonial_folklore_r_1.jpg -> item_23115.jpg
-item_23116__a_single_colonial_folklore_r_1.jpg -> item_23116.jpg
-item_23117__a_single_colonial_folklore_r_1.jpg -> item_23117.jpg
+c79_recluta_carta__aurore_de_valmont__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c79
+c79_recluta_chibi__aurore_de_valmont__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c79
+c79_recluta_v1_carta__aurore_de_valmont__2.jpg -> alternativa non usata, archiviata in art-raw/c79
+c79_recluta_v1_chibi__aurore_de_valmont__2.jpg -> alternativa non usata, archiviata in art-raw/c79
+c80_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 item_23120__a_single_french_revolution_a_1.jpg -> item_23120.jpg
 item_23121__a_single_french_revolution_a_1.jpg -> item_23121.jpg
 item_23122__a_single_french_revolution_a_1.jpg -> item_23122.jpg
@@ -75,24 +43,38 @@ item_23154__a_single_french_revolution_a_1.jpg -> item_23154.jpg
 item_23155__a_single_french_revolution_a_1.jpg -> item_23155.jpg
 item_23156__a_single_french_revolution_a_1.jpg -> item_23156.jpg
 item_23157__a_single_french_revolution_a_1.jpg -> item_23157.jpg
-c77_bg__colonial_folklore__sleepy_hollow_1.jpg -> capitolo 77 (bg)
-c77_boss_carta__katrina_van_tassel__vill_1.jpg -> capitolo 77 (boss_carta)
-c77_boss_sprite__katrina_van_tassel__bos_1.jpg -> capitolo 77 (boss_sprite)
-c77_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 77 (map)
-c77_mob0__headless_horseman__super_defor_1.jpg -> capitolo 77 (mob0)
-c77_mob0_carta__headless_horseman__fanta_1.jpg -> capitolo 77 (mob0_carta)
-c77_mob1__haunted_jack_o_lantern__super__1.jpg -> capitolo 77 (mob1)
-c77_mob1_carta__haunted_jack_o_lantern___1.jpg -> capitolo 77 (mob1_carta)
-c77_mob2__forest_specter__super_deformed_1.jpg -> capitolo 77 (mob2)
-c77_mob2_carta__forest_specter__fantasy__1.jpg -> capitolo 77 (mob2_carta)
-c77_mob3__sleepy_hollow_crow__super_defo_1.jpg -> capitolo 77 (mob3)
-c77_mob3_carta__sleepy_hollow_crow__fant_1.jpg -> capitolo 77 (mob3_carta)
-c77_recluta_carta__ichabod_crane__rogue__1.jpg -> capitolo 77 (recluta_carta)
-c77_recluta_chibi__ichabod_crane__rogue__1.jpg -> capitolo 77 (recluta_chibi)
-c77_recluta_suprema__ichabod_crane__rogu_1.jpg -> capitolo 77 (recluta_suprema)
-c77_recluta_v1_carta__ichabod_crane__rog_1.jpg -> capitolo 77 (recluta_v1_carta)
-c77_recluta_v1_chibi__ichabod_crane__rog_1.jpg -> capitolo 77 (recluta_v1_chibi)
-c78_bg__french_revolution_and_napoleon___1.jpg -> capitolo 78 (bg)
+item_23160__a_single_napoleonic_fantasy__1.jpg -> item_23160.jpg
+item_23161__a_single_napoleonic_fantasy__1.jpg -> item_23161.jpg
+item_23162__a_single_napoleonic_fantasy__1.jpg -> item_23162.jpg
+item_23163__a_single_napoleonic_fantasy__1.jpg -> item_23163.jpg
+item_23164__a_single_napoleonic_fantasy__1.jpg -> item_23164.jpg
+item_23165__a_single_napoleonic_fantasy__1.jpg -> item_23165.jpg
+item_23166__a_single_napoleonic_fantasy__1.jpg -> item_23166.jpg
+item_23167__a_single_napoleonic_fantasy__1.jpg -> item_23167.jpg
+item_23170__a_single_napoleonic_fantasy__1.jpg -> item_23170.jpg
+item_23171__a_single_napoleonic_fantasy__1.jpg -> item_23171.jpg
+item_23172__a_single_napoleonic_fantasy__1.jpg -> item_23172.jpg
+item_23173__a_single_napoleonic_fantasy__1.jpg -> item_23173.jpg
+item_23174__a_single_napoleonic_fantasy__1.jpg -> item_23174.jpg
+item_23175__a_single_napoleonic_fantasy__1.jpg -> item_23175.jpg
+item_23176__a_single_napoleonic_fantasy__1.jpg -> item_23176.jpg
+item_23177__a_single_napoleonic_fantasy__1.jpg -> item_23177.jpg
+item_23180__a_single_napoleonic_fantasy__1.jpg -> item_23180.jpg
+item_23181__a_single_napoleonic_fantasy__1.jpg -> item_23181.jpg
+item_23182__a_single_napoleonic_fantasy__1.jpg -> item_23182.jpg
+item_23183__a_single_napoleonic_fantasy__1.jpg -> item_23183.jpg
+item_23184__a_single_napoleonic_fantasy__1.jpg -> item_23184.jpg
+item_23185__a_single_napoleonic_fantasy__1.jpg -> item_23185.jpg
+item_23186__a_single_napoleonic_fantasy__1.jpg -> item_23186.jpg
+item_23187__a_single_napoleonic_fantasy__1.jpg -> item_23187.jpg
+item_23190__a_single_napoleonic_fantasy__1.jpg -> item_23190.jpg
+item_23191__a_single_napoleonic_fantasy__1.jpg -> item_23191.jpg
+item_23192__a_single_napoleonic_fantasy__1.jpg -> item_23192.jpg
+item_23193__a_single_napoleonic_fantasy__1.jpg -> item_23193.jpg
+item_23194__a_single_napoleonic_fantasy__1.jpg -> item_23194.jpg
+item_23195__a_single_napoleonic_fantasy__1.jpg -> item_23195.jpg
+item_23196__a_single_napoleonic_fantasy__1.jpg -> item_23196.jpg
+item_23197__a_single_napoleonic_fantasy__1.jpg -> item_23197.jpg
 c78_boss_carta__napoleone_bonaparte__vil_1.jpg -> capitolo 78 (boss_carta)
 c78_boss_sprite__napoleone_bonaparte__bo_1.jpg -> capitolo 78 (boss_sprite)
 c78_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 78 (map)
@@ -110,20 +92,25 @@ c78_recluta_suprema__olympe_de_gouges__r_1.jpg -> capitolo 78 (recluta_suprema)
 c78_recluta_v1_carta__olympe_de_gouges___1.jpg -> capitolo 78 (recluta_v1_carta)
 c78_recluta_v1_chibi__olympe_de_gouges___1.jpg -> capitolo 78 (recluta_v1_chibi)
 c79_bg__napoleonic_fantasy__dragons_in_t_1.jpg -> capitolo 79 (bg)
+c79_boss_carta__edmond_dant_s__villain_o_1.jpg -> capitolo 79 (boss_carta)
+c79_boss_sprite__edmond_dant_s__boss__ad_1.jpg -> capitolo 79 (boss_sprite)
 c79_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 79 (map)
-c77_bg__colonial_folklore__sleepy_hollow_2.jpg -> variante bg_c77_v.jpg
-c77_boss_carta__katrina_van_tassel__vill_2.jpg -> variante ill_c77_b_v.jpg
-c77_boss_sprite__katrina_van_tassel__bos_2.jpg -> variante spr_c77_b_v.webp
-c77_mob0__headless_horseman__super_defor_2.jpg -> variante spr_c77_0_v.webp
-c77_mob0_carta__headless_horseman__fanta_2.jpg -> variante ill_c77_0_v.jpg
-c77_mob1__haunted_jack_o_lantern__super__2.jpg -> variante spr_c77_1_v.webp
-c77_mob1_carta__haunted_jack_o_lantern___2.jpg -> variante ill_c77_1_v.jpg
-c77_mob2__forest_specter__super_deformed_2.jpg -> variante spr_c77_2_v.webp
-c77_mob2_carta__forest_specter__fantasy__2.jpg -> variante ill_c77_2_v.jpg
-c77_mob3__sleepy_hollow_crow__super_defo_2.jpg -> variante spr_c77_3_v.webp
-c77_mob3_carta__sleepy_hollow_crow__fant_2.jpg -> variante ill_c77_3_v.jpg
-c77_recluta_suprema__ichabod_crane__rogu_2.jpg -> variante sup_ichabod_v.jpg
-c78_bg__french_revolution_and_napoleon___2.jpg -> variante bg_c78_v.jpg
+c79_mob0__dragon_cavalry__super_deformed_1.jpg -> capitolo 79 (mob0)
+c79_mob0_carta__dragon_cavalry__fantasy__1.jpg -> capitolo 79 (mob0_carta)
+c79_mob1__imperial_eagle__super_deformed_1.jpg -> capitolo 79 (mob1)
+c79_mob1_carta__imperial_eagle__fantasy__1.jpg -> capitolo 79 (mob1_carta)
+c79_mob2__enchanted_cuirassier__super_de_1.jpg -> capitolo 79 (mob2)
+c79_mob2_carta__enchanted_cuirassier__fa_1.jpg -> capitolo 79 (mob2_carta)
+c79_mob3__imperial_spy__super_deformed_c_1.jpg -> capitolo 79 (mob3)
+c79_mob3_carta__imperial_spy__fantasy_cr_1.jpg -> capitolo 79 (mob3_carta)
+c79_recluta_carta__aurore_de_valmont__ar_1.jpg -> capitolo 79 (recluta_carta)
+c79_recluta_chibi__aurore_de_valmont__ar_1.jpg -> capitolo 79 (recluta_chibi)
+c79_recluta_suprema__aurore_de_valmont___1.jpg -> capitolo 79 (recluta_suprema)
+c79_recluta_v1_carta__aurore_de_valmont__1.jpg -> capitolo 79 (recluta_v1_carta)
+c79_recluta_v1_chibi__aurore_de_valmont__1.jpg -> capitolo 79 (recluta_v1_chibi)
+c80_bg__restoration_and_uprisings__milan_1.jpg -> capitolo 80 (bg)
+c80_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 80 (map)
+c80_mob0__austrian_police__super_deforme_1.jpg -> capitolo 80 (mob0)
 c78_boss_carta__napoleone_bonaparte__vil_2.jpg -> variante ill_c78_b_v.jpg
 c78_boss_sprite__napoleone_bonaparte__bo_2.jpg -> variante spr_c78_b_v.webp
 c78_mob0__imperial_guard_grenadier__supe_2.jpg -> variante spr_c78_0_v.webp
@@ -136,38 +123,19 @@ c78_mob3__living_guillotine__super_defor_2.jpg -> variante spr_c78_3_v.webp
 c78_mob3_carta__living_guillotine__fanta_2.jpg -> variante ill_c78_3_v.jpg
 c78_recluta_suprema__olympe_de_gouges__r_2.jpg -> variante sup_olympe_v.jpg
 c79_bg__napoleonic_fantasy__dragons_in_t_2.jpg -> variante bg_c79_v.jpg
-item_23080__a_single_colonial_folklore_w_2.jpg -> variante item_23080_v.jpg
-item_23081__a_single_colonial_folklore_w_2.jpg -> variante item_23081_v.jpg
-item_23082__a_single_colonial_folklore_w_2.jpg -> variante item_23082_v.jpg
-item_23083__a_single_colonial_folklore_w_2.jpg -> variante item_23083_v.jpg
-item_23084__a_single_colonial_folklore_w_2.jpg -> variante item_23084_v.jpg
-item_23085__a_single_colonial_folklore_w_2.jpg -> variante item_23085_v.jpg
-item_23086__a_single_colonial_folklore_w_2.jpg -> variante item_23086_v.jpg
-item_23087__a_single_colonial_folklore_w_2.jpg -> variante item_23087_v.jpg
-item_23090__a_single_colonial_folklore_m_2.jpg -> variante item_23090_v.jpg
-item_23091__a_single_colonial_folklore_m_2.jpg -> variante item_23091_v.jpg
-item_23092__a_single_colonial_folklore_m_2.jpg -> variante item_23092_v.jpg
-item_23093__a_single_colonial_folklore_m_2.jpg -> variante item_23093_v.jpg
-item_23094__a_single_colonial_folklore_m_2.jpg -> variante item_23094_v.jpg
-item_23095__a_single_colonial_folklore_m_2.jpg -> variante item_23095_v.jpg
-item_23096__a_single_colonial_folklore_m_2.jpg -> variante item_23096_v.jpg
-item_23097__a_single_colonial_folklore_m_2.jpg -> variante item_23097_v.jpg
-item_23100__a_single_colonial_folklore_a_2.jpg -> variante item_23100_v.jpg
-item_23101__a_single_colonial_folklore_a_2.jpg -> variante item_23101_v.jpg
-item_23102__a_single_colonial_folklore_a_2.jpg -> variante item_23102_v.jpg
-item_23103__a_single_colonial_folklore_a_2.jpg -> variante item_23103_v.jpg
-item_23104__a_single_colonial_folklore_a_2.jpg -> variante item_23104_v.jpg
-item_23105__a_single_colonial_folklore_a_2.jpg -> variante item_23105_v.jpg
-item_23106__a_single_colonial_folklore_a_2.jpg -> variante item_23106_v.jpg
-item_23107__a_single_colonial_folklore_a_2.jpg -> variante item_23107_v.jpg
-item_23110__a_single_colonial_folklore_r_2.jpg -> variante item_23110_v.jpg
-item_23111__a_single_colonial_folklore_r_2.jpg -> variante item_23111_v.jpg
-item_23112__a_single_colonial_folklore_r_2.jpg -> variante item_23112_v.jpg
-item_23113__a_single_colonial_folklore_r_2.jpg -> variante item_23113_v.jpg
-item_23114__a_single_colonial_folklore_r_2.jpg -> variante item_23114_v.jpg
-item_23115__a_single_colonial_folklore_r_2.jpg -> variante item_23115_v.jpg
-item_23116__a_single_colonial_folklore_r_2.jpg -> variante item_23116_v.jpg
-item_23117__a_single_colonial_folklore_r_2.jpg -> variante item_23117_v.jpg
+c79_boss_carta__edmond_dant_s__villain_o_2.jpg -> variante ill_c79_b_v.jpg
+c79_boss_sprite__edmond_dant_s__boss__ad_2.jpg -> variante spr_c79_b_v.webp
+c79_mob0__dragon_cavalry__super_deformed_2.jpg -> variante spr_c79_0_v.webp
+c79_mob0_carta__dragon_cavalry__fantasy__2.jpg -> variante ill_c79_0_v.jpg
+c79_mob1__imperial_eagle__super_deformed_2.jpg -> variante spr_c79_1_v.webp
+c79_mob1_carta__imperial_eagle__fantasy__2.jpg -> variante ill_c79_1_v.jpg
+c79_mob2__enchanted_cuirassier__super_de_2.jpg -> variante spr_c79_2_v.webp
+c79_mob2_carta__enchanted_cuirassier__fa_2.jpg -> variante ill_c79_2_v.jpg
+c79_mob3__imperial_spy__super_deformed_c_2.jpg -> variante spr_c79_3_v.webp
+c79_mob3_carta__imperial_spy__fantasy_cr_2.jpg -> variante ill_c79_3_v.jpg
+c79_recluta_suprema__aurore_de_valmont___2.jpg -> variante sup_aurore_v.jpg
+c80_bg__restoration_and_uprisings__milan_2.jpg -> variante bg_c80_v.jpg
+c80_mob0__austrian_police__super_deforme_2.jpg -> variante spr_c80_0_v.webp
 item_23120__a_single_french_revolution_a_2.jpg -> variante item_23120_v.jpg
 item_23121__a_single_french_revolution_a_2.jpg -> variante item_23121_v.jpg
 item_23122__a_single_french_revolution_a_2.jpg -> variante item_23122_v.jpg
@@ -200,3 +168,35 @@ item_23154__a_single_french_revolution_a_2.jpg -> variante item_23154_v.jpg
 item_23155__a_single_french_revolution_a_2.jpg -> variante item_23155_v.jpg
 item_23156__a_single_french_revolution_a_2.jpg -> variante item_23156_v.jpg
 item_23157__a_single_french_revolution_a_2.jpg -> variante item_23157_v.jpg
+item_23160__a_single_napoleonic_fantasy__2.jpg -> variante item_23160_v.jpg
+item_23161__a_single_napoleonic_fantasy__2.jpg -> variante item_23161_v.jpg
+item_23162__a_single_napoleonic_fantasy__2.jpg -> variante item_23162_v.jpg
+item_23163__a_single_napoleonic_fantasy__2.jpg -> variante item_23163_v.jpg
+item_23164__a_single_napoleonic_fantasy__2.jpg -> variante item_23164_v.jpg
+item_23165__a_single_napoleonic_fantasy__2.jpg -> variante item_23165_v.jpg
+item_23166__a_single_napoleonic_fantasy__2.jpg -> variante item_23166_v.jpg
+item_23167__a_single_napoleonic_fantasy__2.jpg -> variante item_23167_v.jpg
+item_23170__a_single_napoleonic_fantasy__2.jpg -> variante item_23170_v.jpg
+item_23171__a_single_napoleonic_fantasy__2.jpg -> variante item_23171_v.jpg
+item_23172__a_single_napoleonic_fantasy__2.jpg -> variante item_23172_v.jpg
+item_23173__a_single_napoleonic_fantasy__2.jpg -> variante item_23173_v.jpg
+item_23174__a_single_napoleonic_fantasy__2.jpg -> variante item_23174_v.jpg
+item_23175__a_single_napoleonic_fantasy__2.jpg -> variante item_23175_v.jpg
+item_23176__a_single_napoleonic_fantasy__2.jpg -> variante item_23176_v.jpg
+item_23177__a_single_napoleonic_fantasy__2.jpg -> variante item_23177_v.jpg
+item_23180__a_single_napoleonic_fantasy__2.jpg -> variante item_23180_v.jpg
+item_23181__a_single_napoleonic_fantasy__2.jpg -> variante item_23181_v.jpg
+item_23182__a_single_napoleonic_fantasy__2.jpg -> variante item_23182_v.jpg
+item_23183__a_single_napoleonic_fantasy__2.jpg -> variante item_23183_v.jpg
+item_23184__a_single_napoleonic_fantasy__2.jpg -> variante item_23184_v.jpg
+item_23185__a_single_napoleonic_fantasy__2.jpg -> variante item_23185_v.jpg
+item_23186__a_single_napoleonic_fantasy__2.jpg -> variante item_23186_v.jpg
+item_23187__a_single_napoleonic_fantasy__2.jpg -> variante item_23187_v.jpg
+item_23190__a_single_napoleonic_fantasy__2.jpg -> variante item_23190_v.jpg
+item_23191__a_single_napoleonic_fantasy__2.jpg -> variante item_23191_v.jpg
+item_23192__a_single_napoleonic_fantasy__2.jpg -> variante item_23192_v.jpg
+item_23193__a_single_napoleonic_fantasy__2.jpg -> variante item_23193_v.jpg
+item_23194__a_single_napoleonic_fantasy__2.jpg -> variante item_23194_v.jpg
+item_23195__a_single_napoleonic_fantasy__2.jpg -> variante item_23195_v.jpg
+item_23196__a_single_napoleonic_fantasy__2.jpg -> variante item_23196_v.jpg
+item_23197__a_single_napoleonic_fantasy__2.jpg -> variante item_23197_v.jpg
