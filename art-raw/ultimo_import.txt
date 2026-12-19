@@ -1,47 +1,15 @@
 Ultimo import automatico
 
-c79_recluta_carta__aurore_de_valmont__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c79
-c79_recluta_chibi__aurore_de_valmont__ar_2.jpg -> alternativa non usata, archiviata in art-raw/c79
-c79_recluta_v1_carta__aurore_de_valmont__2.jpg -> alternativa non usata, archiviata in art-raw/c79
-c79_recluta_v1_chibi__aurore_de_valmont__2.jpg -> alternativa non usata, archiviata in art-raw/c79
-c80_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 c80_recluta_carta__cristina_di_belgiojos_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 c80_recluta_chibi__cristina_di_belgiojos_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 c80_recluta_v1_carta__cristina_di_belgio_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 c80_recluta_v1_chibi__cristina_di_belgio_2.jpg -> alternativa non usata, archiviata in art-raw/c80
 c81_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c81
-item_23160__a_single_napoleonic_fantasy__1.jpg -> item_23160.jpg
-item_23161__a_single_napoleonic_fantasy__1.jpg -> item_23161.jpg
-item_23162__a_single_napoleonic_fantasy__1.jpg -> item_23162.jpg
-item_23163__a_single_napoleonic_fantasy__1.jpg -> item_23163.jpg
-item_23164__a_single_napoleonic_fantasy__1.jpg -> item_23164.jpg
-item_23165__a_single_napoleonic_fantasy__1.jpg -> item_23165.jpg
-item_23166__a_single_napoleonic_fantasy__1.jpg -> item_23166.jpg
-item_23167__a_single_napoleonic_fantasy__1.jpg -> item_23167.jpg
-item_23170__a_single_napoleonic_fantasy__1.jpg -> item_23170.jpg
-item_23171__a_single_napoleonic_fantasy__1.jpg -> item_23171.jpg
-item_23172__a_single_napoleonic_fantasy__1.jpg -> item_23172.jpg
-item_23173__a_single_napoleonic_fantasy__1.jpg -> item_23173.jpg
-item_23174__a_single_napoleonic_fantasy__1.jpg -> item_23174.jpg
-item_23175__a_single_napoleonic_fantasy__1.jpg -> item_23175.jpg
-item_23176__a_single_napoleonic_fantasy__1.jpg -> item_23176.jpg
-item_23177__a_single_napoleonic_fantasy__1.jpg -> item_23177.jpg
-item_23180__a_single_napoleonic_fantasy__1.jpg -> item_23180.jpg
-item_23181__a_single_napoleonic_fantasy__1.jpg -> item_23181.jpg
-item_23182__a_single_napoleonic_fantasy__1.jpg -> item_23182.jpg
-item_23183__a_single_napoleonic_fantasy__1.jpg -> item_23183.jpg
-item_23184__a_single_napoleonic_fantasy__1.jpg -> item_23184.jpg
-item_23185__a_single_napoleonic_fantasy__1.jpg -> item_23185.jpg
-item_23186__a_single_napoleonic_fantasy__1.jpg -> item_23186.jpg
-item_23187__a_single_napoleonic_fantasy__1.jpg -> item_23187.jpg
-item_23190__a_single_napoleonic_fantasy__1.jpg -> item_23190.jpg
-item_23191__a_single_napoleonic_fantasy__1.jpg -> item_23191.jpg
-item_23192__a_single_napoleonic_fantasy__1.jpg -> item_23192.jpg
-item_23193__a_single_napoleonic_fantasy__1.jpg -> item_23193.jpg
-item_23194__a_single_napoleonic_fantasy__1.jpg -> item_23194.jpg
-item_23195__a_single_napoleonic_fantasy__1.jpg -> item_23195.jpg
-item_23196__a_single_napoleonic_fantasy__1.jpg -> item_23196.jpg
-item_23197__a_single_napoleonic_fantasy__1.jpg -> item_23197.jpg
+c81_recluta_carta__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
+c81_recluta_chibi__jean_valjean__warrior_2.jpg -> alternativa non usata, archiviata in art-raw/c81
+c81_recluta_v1_carta__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
+c81_recluta_v1_chibi__jean_valjean__warr_2.jpg -> alternativa non usata, archiviata in art-raw/c81
+c82_map__illustrated_fantasy_parchment_m_2.jpg -> alternativa non usata, archiviata in art-raw/c82
 item_23200__a_single_restoration_and_upr_1.jpg -> item_23200.jpg
 item_23201__a_single_restoration_and_upr_1.jpg -> item_23201.jpg
 item_23202__a_single_restoration_and_upr_1.jpg -> item_23202.jpg
@@ -74,26 +42,40 @@ item_23234__a_single_restoration_and_upr_1.jpg -> item_23234.jpg
 item_23235__a_single_restoration_and_upr_1.jpg -> item_23235.jpg
 item_23236__a_single_restoration_and_upr_1.jpg -> item_23236.jpg
 item_23237__a_single_restoration_and_upr_1.jpg -> item_23237.jpg
-c79_boss_carta__edmond_dant_s__villain_o_1.jpg -> capitolo 79 (boss_carta)
-c79_boss_sprite__edmond_dant_s__boss__ad_1.jpg -> capitolo 79 (boss_sprite)
-c79_mob0__dragon_cavalry__super_deformed_1.jpg -> capitolo 79 (mob0)
-c79_mob0_carta__dragon_cavalry__fantasy__1.jpg -> capitolo 79 (mob0_carta)
-c79_mob1__imperial_eagle__super_deformed_1.jpg -> capitolo 79 (mob1)
-c79_mob1_carta__imperial_eagle__fantasy__1.jpg -> capitolo 79 (mob1_carta)
-c79_mob2__enchanted_cuirassier__super_de_1.jpg -> capitolo 79 (mob2)
-c79_mob2_carta__enchanted_cuirassier__fa_1.jpg -> capitolo 79 (mob2_carta)
-c79_mob3__imperial_spy__super_deformed_c_1.jpg -> capitolo 79 (mob3)
-c79_mob3_carta__imperial_spy__fantasy_cr_1.jpg -> capitolo 79 (mob3_carta)
-c79_recluta_carta__aurore_de_valmont__ar_1.jpg -> capitolo 79 (recluta_carta)
-c79_recluta_chibi__aurore_de_valmont__ar_1.jpg -> capitolo 79 (recluta_chibi)
-c79_recluta_suprema__aurore_de_valmont___1.jpg -> capitolo 79 (recluta_suprema)
-c79_recluta_v1_carta__aurore_de_valmont__1.jpg -> capitolo 79 (recluta_v1_carta)
-c79_recluta_v1_chibi__aurore_de_valmont__1.jpg -> capitolo 79 (recluta_v1_chibi)
-c80_bg__restoration_and_uprisings__milan_1.jpg -> capitolo 80 (bg)
+item_23240__a_single_paris_barricades_of_1.jpg -> item_23240.jpg
+item_23241__a_single_paris_barricades_of_1.jpg -> item_23241.jpg
+item_23242__a_single_paris_barricades_of_1.jpg -> item_23242.jpg
+item_23243__a_single_paris_barricades_of_1.jpg -> item_23243.jpg
+item_23244__a_single_paris_barricades_of_1.jpg -> item_23244.jpg
+item_23245__a_single_paris_barricades_of_1.jpg -> item_23245.jpg
+item_23246__a_single_paris_barricades_of_1.jpg -> item_23246.jpg
+item_23247__a_single_paris_barricades_of_1.jpg -> item_23247.jpg
+item_23250__a_single_paris_barricades_of_1.jpg -> item_23250.jpg
+item_23251__a_single_paris_barricades_of_1.jpg -> item_23251.jpg
+item_23252__a_single_paris_barricades_of_1.jpg -> item_23252.jpg
+item_23253__a_single_paris_barricades_of_1.jpg -> item_23253.jpg
+item_23254__a_single_paris_barricades_of_1.jpg -> item_23254.jpg
+item_23255__a_single_paris_barricades_of_1.jpg -> item_23255.jpg
+item_23256__a_single_paris_barricades_of_1.jpg -> item_23256.jpg
+item_23257__a_single_paris_barricades_of_1.jpg -> item_23257.jpg
+item_23260__a_single_paris_barricades_of_1.jpg -> item_23260.jpg
+item_23261__a_single_paris_barricades_of_1.jpg -> item_23261.jpg
+item_23262__a_single_paris_barricades_of_1.jpg -> item_23262.jpg
+item_23263__a_single_paris_barricades_of_1.jpg -> item_23263.jpg
+item_23264__a_single_paris_barricades_of_1.jpg -> item_23264.jpg
+item_23265__a_single_paris_barricades_of_1.jpg -> item_23265.jpg
+item_23266__a_single_paris_barricades_of_1.jpg -> item_23266.jpg
+item_23267__a_single_paris_barricades_of_1.jpg -> item_23267.jpg
+item_23270__a_single_paris_barricades_of_1.jpg -> item_23270.jpg
+item_23271__a_single_paris_barricades_of_1.jpg -> item_23271.jpg
+item_23272__a_single_paris_barricades_of_1.jpg -> item_23272.jpg
+item_23273__a_single_paris_barricades_of_1.jpg -> item_23273.jpg
+item_23274__a_single_paris_barricades_of_1.jpg -> item_23274.jpg
+item_23275__a_single_paris_barricades_of_1.jpg -> item_23275.jpg
+item_23276__a_single_paris_barricades_of_1.jpg -> item_23276.jpg
+item_23277__a_single_paris_barricades_of_1.jpg -> item_23277.jpg
 c80_boss_carta__klemens_von_metternich___1.jpg -> capitolo 80 (boss_carta)
 c80_boss_sprite__klemens_von_metternich__1.jpg -> capitolo 80 (boss_sprite)
-c80_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 80 (map)
-c80_mob0__austrian_police__super_deforme_1.jpg -> capitolo 80 (mob0)
 c80_mob0_carta__austrian_police__fantasy_1.jpg -> capitolo 80 (mob0_carta)
 c80_mob1__carbonaro_rebel__super_deforme_1.jpg -> capitolo 80 (mob1)
 c80_mob1_carta__carbonaro_rebel__fantasy_1.jpg -> capitolo 80 (mob1_carta)
@@ -107,24 +89,29 @@ c80_recluta_suprema__cristina_di_belgioj_1.jpg -> capitolo 80 (recluta_suprema)
 c80_recluta_v1_carta__cristina_di_belgio_1.jpg -> capitolo 80 (recluta_v1_carta)
 c80_recluta_v1_chibi__cristina_di_belgio_1.jpg -> capitolo 80 (recluta_v1_chibi)
 c81_bg__paris_barricades_of_les_mis_rabl_1.jpg -> capitolo 81 (bg)
+c81_boss_carta__javert__villain_of_this__1.jpg -> capitolo 81 (boss_carta)
+c81_boss_sprite__javert__boss__adult_man_1.jpg -> capitolo 81 (boss_sprite)
 c81_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 81 (map)
 c81_mob0__national_guard_soldier__super__1.jpg -> capitolo 81 (mob0)
 c81_mob0_carta__national_guard_soldier___1.jpg -> capitolo 81 (mob0_carta)
-c79_boss_carta__edmond_dant_s__villain_o_2.jpg -> variante ill_c79_b_v.jpg
-c79_boss_sprite__edmond_dant_s__boss__ad_2.jpg -> variante spr_c79_b_v.webp
-c79_mob0__dragon_cavalry__super_deformed_2.jpg -> variante spr_c79_0_v.webp
-c79_mob0_carta__dragon_cavalry__fantasy__2.jpg -> variante ill_c79_0_v.jpg
-c79_mob1__imperial_eagle__super_deformed_2.jpg -> variante spr_c79_1_v.webp
-c79_mob1_carta__imperial_eagle__fantasy__2.jpg -> variante ill_c79_1_v.jpg
-c79_mob2__enchanted_cuirassier__super_de_2.jpg -> variante spr_c79_2_v.webp
-c79_mob2_carta__enchanted_cuirassier__fa_2.jpg -> variante ill_c79_2_v.jpg
-c79_mob3__imperial_spy__super_deformed_c_2.jpg -> variante spr_c79_3_v.webp
-c79_mob3_carta__imperial_spy__fantasy_cr_2.jpg -> variante ill_c79_3_v.jpg
-c79_recluta_suprema__aurore_de_valmont___2.jpg -> variante sup_aurore_v.jpg
-c80_bg__restoration_and_uprisings__milan_2.jpg -> variante bg_c80_v.jpg
+c81_mob1__sewer_thief__super_deformed_ch_1.jpg -> capitolo 81 (mob1)
+c81_mob1_carta__sewer_thief__fantasy_cre_1.jpg -> capitolo 81 (mob1_carta)
+c81_mob2__police_inspector_agent__super__1.jpg -> capitolo 81 (mob2)
+c81_mob2_carta__police_inspector_agent___1.jpg -> capitolo 81 (mob2_carta)
+c81_mob3__sewer_rat__super_deformed_chib_1.jpg -> capitolo 81 (mob3)
+c81_mob3_carta__sewer_rat__fantasy_creat_1.jpg -> capitolo 81 (mob3_carta)
+c81_recluta_carta__jean_valjean__warrior_1.jpg -> capitolo 81 (recluta_carta)
+c81_recluta_chibi__jean_valjean__warrior_1.jpg -> capitolo 81 (recluta_chibi)
+c81_recluta_suprema__jean_valjean__warri_1.jpg -> capitolo 81 (recluta_suprema)
+c81_recluta_v1_carta__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_carta)
+c81_recluta_v1_chibi__jean_valjean__warr_1.jpg -> capitolo 81 (recluta_v1_chibi)
+c82_bg__italian_risorgimento__garibaldi__1.jpg -> capitolo 82 (bg)
+c82_map__illustrated_fantasy_parchment_m_1.jpg -> capitolo 82 (map)
+c82_mob0__red_shirt_volunteer__super_def_1.jpg -> capitolo 82 (mob0)
+c82_mob0_carta__red_shirt_volunteer__fan_1.jpg -> capitolo 82 (mob0_carta)
+c82_mob1__bourbon_soldier__super_deforme_1.jpg -> capitolo 82 (mob1)
 c80_boss_carta__klemens_von_metternich___2.jpg -> variante ill_c80_b_v.jpg
 c80_boss_sprite__klemens_von_metternich__2.jpg -> variante spr_c80_b_v.webp
-c80_mob0__austrian_police__super_deforme_2.jpg -> variante spr_c80_0_v.webp
 c80_mob0_carta__austrian_police__fantasy_2.jpg -> variante ill_c80_0_v.jpg
 c80_mob1__carbonaro_rebel__super_deforme_2.jpg -> variante spr_c80_1_v.webp
 c80_mob1_carta__carbonaro_rebel__fantasy_2.jpg -> variante ill_c80_1_v.jpg
@@ -134,40 +121,21 @@ c80_mob3__conspirator__super_deformed_ch_2.jpg -> variante spr_c80_3_v.webp
 c80_mob3_carta__conspirator__fantasy_cre_2.jpg -> variante ill_c80_3_v.jpg
 c80_recluta_suprema__cristina_di_belgioj_2.jpg -> variante sup_cristinabelgiojoso_v.jpg
 c81_bg__paris_barricades_of_les_mis_rabl_2.jpg -> variante bg_c81_v.jpg
+c81_boss_carta__javert__villain_of_this__2.jpg -> variante ill_c81_b_v.jpg
+c81_boss_sprite__javert__boss__adult_man_2.jpg -> variante spr_c81_b_v.webp
 c81_mob0__national_guard_soldier__super__2.jpg -> variante spr_c81_0_v.webp
 c81_mob0_carta__national_guard_soldier___2.jpg -> variante ill_c81_0_v.jpg
-item_23160__a_single_napoleonic_fantasy__2.jpg -> variante item_23160_v.jpg
-item_23161__a_single_napoleonic_fantasy__2.jpg -> variante item_23161_v.jpg
-item_23162__a_single_napoleonic_fantasy__2.jpg -> variante item_23162_v.jpg
-item_23163__a_single_napoleonic_fantasy__2.jpg -> variante item_23163_v.jpg
-item_23164__a_single_napoleonic_fantasy__2.jpg -> variante item_23164_v.jpg
-item_23165__a_single_napoleonic_fantasy__2.jpg -> variante item_23165_v.jpg
-item_23166__a_single_napoleonic_fantasy__2.jpg -> variante item_23166_v.jpg
-item_23167__a_single_napoleonic_fantasy__2.jpg -> variante item_23167_v.jpg
-item_23170__a_single_napoleonic_fantasy__2.jpg -> variante item_23170_v.jpg
-item_23171__a_single_napoleonic_fantasy__2.jpg -> variante item_23171_v.jpg
-item_23172__a_single_napoleonic_fantasy__2.jpg -> variante item_23172_v.jpg
-item_23173__a_single_napoleonic_fantasy__2.jpg -> variante item_23173_v.jpg
-item_23174__a_single_napoleonic_fantasy__2.jpg -> variante item_23174_v.jpg
-item_23175__a_single_napoleonic_fantasy__2.jpg -> variante item_23175_v.jpg
-item_23176__a_single_napoleonic_fantasy__2.jpg -> variante item_23176_v.jpg
-item_23177__a_single_napoleonic_fantasy__2.jpg -> variante item_23177_v.jpg
-item_23180__a_single_napoleonic_fantasy__2.jpg -> variante item_23180_v.jpg
-item_23181__a_single_napoleonic_fantasy__2.jpg -> variante item_23181_v.jpg
-item_23182__a_single_napoleonic_fantasy__2.jpg -> variante item_23182_v.jpg
-item_23183__a_single_napoleonic_fantasy__2.jpg -> variante item_23183_v.jpg
-item_23184__a_single_napoleonic_fantasy__2.jpg -> variante item_23184_v.jpg
-item_23185__a_single_napoleonic_fantasy__2.jpg -> variante item_23185_v.jpg
-item_23186__a_single_napoleonic_fantasy__2.jpg -> variante item_23186_v.jpg
-item_23187__a_single_napoleonic_fantasy__2.jpg -> variante item_23187_v.jpg
-item_23190__a_single_napoleonic_fantasy__2.jpg -> variante item_23190_v.jpg
-item_23191__a_single_napoleonic_fantasy__2.jpg -> variante item_23191_v.jpg
-item_23192__a_single_napoleonic_fantasy__2.jpg -> variante item_23192_v.jpg
-item_23193__a_single_napoleonic_fantasy__2.jpg -> variante item_23193_v.jpg
-item_23194__a_single_napoleonic_fantasy__2.jpg -> variante item_23194_v.jpg
-item_23195__a_single_napoleonic_fantasy__2.jpg -> variante item_23195_v.jpg
-item_23196__a_single_napoleonic_fantasy__2.jpg -> variante item_23196_v.jpg
-item_23197__a_single_napoleonic_fantasy__2.jpg -> variante item_23197_v.jpg
+c81_mob1__sewer_thief__super_deformed_ch_2.jpg -> variante spr_c81_1_v.webp
+c81_mob1_carta__sewer_thief__fantasy_cre_2.jpg -> variante ill_c81_1_v.jpg
+c81_mob2__police_inspector_agent__super__2.jpg -> variante spr_c81_2_v.webp
+c81_mob2_carta__police_inspector_agent___2.jpg -> variante ill_c81_2_v.jpg
+c81_mob3__sewer_rat__super_deformed_chib_2.jpg -> variante spr_c81_3_v.webp
+c81_mob3_carta__sewer_rat__fantasy_creat_2.jpg -> variante ill_c81_3_v.jpg
+c81_recluta_suprema__jean_valjean__warri_2.jpg -> variante sup_jeanvaljean_v.jpg
+c82_bg__italian_risorgimento__garibaldi__2.jpg -> variante bg_c82_v.jpg
+c82_mob0__red_shirt_volunteer__super_def_2.jpg -> variante spr_c82_0_v.webp
+c82_mob0_carta__red_shirt_volunteer__fan_2.jpg -> variante ill_c82_0_v.jpg
+c82_mob1__bourbon_soldier__super_deforme_2.jpg -> variante spr_c82_1_v.webp
 item_23200__a_single_restoration_and_upr_2.jpg -> variante item_23200_v.jpg
 item_23201__a_single_restoration_and_upr_2.jpg -> variante item_23201_v.jpg
 item_23202__a_single_restoration_and_upr_2.jpg -> variante item_23202_v.jpg
@@ -200,3 +168,35 @@ item_23234__a_single_restoration_and_upr_2.jpg -> variante item_23234_v.jpg
 item_23235__a_single_restoration_and_upr_2.jpg -> variante item_23235_v.jpg
 item_23236__a_single_restoration_and_upr_2.jpg -> variante item_23236_v.jpg
 item_23237__a_single_restoration_and_upr_2.jpg -> variante item_23237_v.jpg
+item_23240__a_single_paris_barricades_of_2.jpg -> variante item_23240_v.jpg
+item_23241__a_single_paris_barricades_of_2.jpg -> variante item_23241_v.jpg
+item_23242__a_single_paris_barricades_of_2.jpg -> variante item_23242_v.jpg
+item_23243__a_single_paris_barricades_of_2.jpg -> variante item_23243_v.jpg
+item_23244__a_single_paris_barricades_of_2.jpg -> variante item_23244_v.jpg
+item_23245__a_single_paris_barricades_of_2.jpg -> variante item_23245_v.jpg
+item_23246__a_single_paris_barricades_of_2.jpg -> variante item_23246_v.jpg
+item_23247__a_single_paris_barricades_of_2.jpg -> variante item_23247_v.jpg
+item_23250__a_single_paris_barricades_of_2.jpg -> variante item_23250_v.jpg
+item_23251__a_single_paris_barricades_of_2.jpg -> variante item_23251_v.jpg
+item_23252__a_single_paris_barricades_of_2.jpg -> variante item_23252_v.jpg
+item_23253__a_single_paris_barricades_of_2.jpg -> variante item_23253_v.jpg
+item_23254__a_single_paris_barricades_of_2.jpg -> variante item_23254_v.jpg
+item_23255__a_single_paris_barricades_of_2.jpg -> variante item_23255_v.jpg
+item_23256__a_single_paris_barricades_of_2.jpg -> variante item_23256_v.jpg
+item_23257__a_single_paris_barricades_of_2.jpg -> variante item_23257_v.jpg
+item_23260__a_single_paris_barricades_of_2.jpg -> variante item_23260_v.jpg
+item_23261__a_single_paris_barricades_of_2.jpg -> variante item_23261_v.jpg
+item_23262__a_single_paris_barricades_of_2.jpg -> variante item_23262_v.jpg
+item_23263__a_single_paris_barricades_of_2.jpg -> variante item_23263_v.jpg
+item_23264__a_single_paris_barricades_of_2.jpg -> variante item_23264_v.jpg
+item_23265__a_single_paris_barricades_of_2.jpg -> variante item_23265_v.jpg
+item_23266__a_single_paris_barricades_of_2.jpg -> variante item_23266_v.jpg
+item_23267__a_single_paris_barricades_of_2.jpg -> variante item_23267_v.jpg
+item_23270__a_single_paris_barricades_of_2.jpg -> variante item_23270_v.jpg
+item_23271__a_single_paris_barricades_of_2.jpg -> variante item_23271_v.jpg
+item_23272__a_single_paris_barricades_of_2.jpg -> variante item_23272_v.jpg
+item_23273__a_single_paris_barricades_of_2.jpg -> variante item_23273_v.jpg
+item_23274__a_single_paris_barricades_of_2.jpg -> variante item_23274_v.jpg
+item_23275__a_single_paris_barricades_of_2.jpg -> variante item_23275_v.jpg
+item_23276__a_single_paris_barricades_of_2.jpg -> variante item_23276_v.jpg
+item_23277__a_single_paris_barricades_of_2.jpg -> variante item_23277_v.jpg
