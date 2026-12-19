@@ -34,8 +34,7 @@ HEROES.forEach(h=>{h.start=1});
 const HSZ={};
 /* proporzioni dei chibi in battaglia: fattore per file, così le teste hanno più o meno la stessa grandezza (riferimento: reclute standard).
    Misurato a occhio sul confronto affiancato del 19/12; i chibi delle reclute sono già uniformi */
-const CHIBI_SC={'hero_bramanteChibi.png':.8,'hero_cesareChibi.png':.85,'hero_elenaChibi.png':.95,'hero_grifoChibi.png':.9,'hero_ix9Chibi.png':.85,'hero_mageChibi.png':.9,'hero_rancoreChibi.png':.85,'hero_tomoeChibi.png':1.15,'hero_vipraChibi.png':1.05,
- 'v1_aureaChibi.png':1,'v1_braceChibi.png':1,'v1_bramanteChibi.png':1.25,'v1_cesareChibi.png':.85,'v1_cleopatraChibi.png':1.2,'v1_elenaChibi.png':1.1,'v1_ix9Chibi.png':1.2,'v1_kaoriChibi.png':1.25,'v1_nereaChibi.png':1.05,'v1_rancoreChibi.png':1.15,'v1_silvanaChibi.png':1,'v1_tomoeChibi.png':1.15,'v1_vipraChibi.png':1.15,
+const CHIBI_SC={'hero_archerChibi.png':1.1,'hero_bramanteChibi.png':1.05,'hero_cesareChibi.png':.9,'hero_cleopatraChibi.png':1.2,'hero_elenaChibi.png':.9,'hero_grifoChibi.png':.8,'hero_ix9Chibi.png':.7,'hero_kaoriChibi.png':.7,'hero_mageChibi.png':.8,'hero_rancoreChibi.png':.75,'hero_rogueChibi.png':.95,'hero_tomoeChibi.png':1.1,'hero_vipraChibi.png':1.25,'hero_warriorChibi.png':.9,'v1_braceChibi.png':1.1,'v1_bramanteChibi.png':1.5,'v1_cesareChibi.png':.7,'v1_cleopatraChibi.png':1.3,'v1_elenaChibi.png':1.25,'v1_ix9Chibi.png':1.25,'v1_kaoriChibi.png':1.3,'v1_nereaChibi.png':1.25,'v1_rancoreChibi.png':1.1,'v1_tomoeChibi.png':1.15,'v1_vipraChibi.png':1.1,
  'spr_xm_brace.webp':.85,'spr_xm_silvana.webp':.9};
 const chibiSc=im=>{const f=((im&&im.src)||'').split('/').pop().split('?')[0];return CHIBI_SC[f]||1};
 HEROES.push(
