@@ -1352,13 +1352,30 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .hclvb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.hclvb .btn2{min-height:52px;padding:6px 8px;font-size:14px;line-height:1.2}.hclvb .btn2:only-child{grid-column:span 2}
 .hcbio{margin-top:12px}
 
+/* Squadra › Abilità */
+.abgrid{display:grid;gap:12px;margin:8px 0 14px}
+.abc{position:relative;border-radius:18px;padding:10px 12px 12px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#1a1230),#120c22 70%);border:2px solid color-mix(in srgb,var(--c) 70%,#fff0);box-shadow:0 4px 14px #0008,inset 0 1px 0 #fff2;overflow:hidden}
+.abc::before{content:'';position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.abh{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.abav{flex:none;width:58px;height:58px;border-radius:50%;background:#0006 center 18%/175% no-repeat;border:3px solid var(--c);box-shadow:0 0 0 2px #0008,0 0 12px color-mix(in srgb,var(--c) 60%,#0000)}
+.abpos{position:absolute;left:52px;top:50px;min-width:24px;height:24px;border-radius:12px;background:var(--c);color:#14081e;font:900 12px/24px Nunito;text-align:center;border:2px solid #fff}
+.abn{display:flex;flex-direction:column;min-width:0}.abn b{font:900 18px/1.1 Nunito;color:#fff}.abn small{font:700 12px Nunito;color:#e8dcff;opacity:.8}
+.abs{position:relative;margin-top:7px;padding:8px 10px 9px;border-radius:12px;background:#0007;border:1px solid #fff1}
+.abs .abt{display:block;font:800 10.5px Nunito;letter-spacing:.06em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+.abs b{display:block;font:900 15.5px/1.2 Nunito;color:#fff}.abs p{margin:3px 0 0;font:600 13px/1.35 Nunito;color:#e6def5}
+.abs.act{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 26%,#0000),#0007);border-color:color-mix(in srgb,var(--c) 45%,#0000)}
+.abcd{display:inline-block;margin-top:6px;padding:2px 9px;border-radius:10px;background:#fff1;font:800 11.5px Nunito;color:#fff}
+.abs.sup{background:linear-gradient(90deg,#5a2a7a99,#0007);border-color:#f2c46a66}.abs.sup .abt{color:#ffd98a}.abs.sup b{color:#ffe7a8}
+.abs.sup.lk{filter:grayscale(.6);opacity:.7}
+.abbon{margin-top:4px}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.703 · aggiornato il 19/12/2026 13:24</div>
+<div id="verTag">v2.705 · aggiornato il 19/12/2026 15:13</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261219132431';if(location.protocol==='file:')return;
+(function(){var B='20261219151338';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1439,7 +1456,13 @@ const HEROES=[
    join = livello boss del capitolo; need = stelle minime nei livelli 1-5 del capitolo (più alta per i più rari) */
 HEROES.forEach(h=>{h.start=1});
 /* correzione di scala delle chibi in battaglia, perché abbiano tutte un'altezza simile */
-const HSZ={elena:1.1,tomoe:1.04,kaori:1.04,vipra:1.03};
+const HSZ={};
+/* proporzioni dei chibi in battaglia: fattore per file, così le teste hanno più o meno la stessa grandezza (riferimento: reclute standard).
+   Misurato a occhio sul confronto affiancato del 19/12; i chibi delle reclute sono già uniformi */
+const CHIBI_SC={'hero_bramanteChibi.png':.8,'hero_cesareChibi.png':.85,'hero_elenaChibi.png':.95,'hero_grifoChibi.png':.9,'hero_ix9Chibi.png':.85,'hero_mageChibi.png':.9,'hero_rancoreChibi.png':.85,'hero_tomoeChibi.png':1.15,'hero_vipraChibi.png':1.05,
+ 'v1_aureaChibi.png':1.05,'v1_braceChibi.png':1.25,'v1_bramanteChibi.png':1.25,'v1_cesareChibi.png':.85,'v1_cleopatraChibi.png':1.2,'v1_elenaChibi.png':1.1,'v1_ix9Chibi.png':1.2,'v1_kaoriChibi.png':1.25,'v1_nereaChibi.png':1.15,'v1_rancoreChibi.png':1.15,'v1_silvanaChibi.png':1.25,'v1_tomoeChibi.png':1.15,'v1_vipraChibi.png':1.15,
+ 'spr_xm_brace.webp':.85,'spr_xm_silvana.webp':.9};
+const chibiSc=im=>{const f=((im&&im.src)||'').split('/').pop().split('?')[0];return CHIBI_SC[f]||1};
 HEROES.push(
  {id:'bramante',name:'Sir Bramante',el:'fire',cls:1,key:1,r:1,chibi:'bramanteChibi',card:'bramanteCard',ch:1,need:8,
   sk:{id:'guard',n:'Scudo d\'onore',d:'Per i prossimi 2 attacchi nemici la squadra subisce metà danni.',cd:4},
@@ -3258,7 +3281,7 @@ function bindAlb(){$('team').querySelectorAll('[data-a]').forEach(b=>b.onclick=(
 let sqHero='brace',sqSlot=null;
 /* riepilogo della squadra: attacco e vita totali, attacco per colore, abilità e bonus attivi */
 const PSN={atkbuf:'Comando',def:'Scudo',bias:'Richiamo delle gemme',clean:'Purificazione',firstcrit:'Primo colpo',lowhp:'Furia',multi:'Colpo multiplo',regen:'Rigenerazione',stun:'Stordimento'};
-function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),cs=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf'),ds=us.filter(u=>u.h.ps&&u.h.ps.id==='def'),nC=cs.length,nD=ds.length,ab=1+.1*nC;
+function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stats(h)}}),cs=us.filter(u=>u.h.ps&&u.h.ps.id==='atkbuf'),ds=us.filter(u=>u.h.ps&&u.h.ps.id==='def'),nC=cs.length,nD=ds.length,ab=1+.1*nC;
  const ua=us.map(u=>Math.round(u.s.atk*ab)),atk=ua.reduce((a,b)=>a+b,0),hp=us.reduce((a,u)=>a+u.s.hp,0),num=v=>v.toLocaleString('it-IT');
  /* grafico a barre: una barra per titolare, del colore della sua classe */
  const chart=(tit,tot,vals)=>{const mx=Math.max(1,...vals);return`<div class="tch"><div class="tch-h"><span>${tit}</span><b>${num(tot)}</b></div><div class="tch-st">${us.map((u,i)=>`<em style="--c:${EL[u.h.el].c};flex:${vals[i]||0}"></em>`).join('')}</div>${us.map((u,i)=>`<div class="tel" style="--c:${EL[u.h.el].c}"><span>${esc(u.h.name)}</span><i><em style="width:${Math.max(3,vals[i]/mx*100)}%"></em></i><b>${num(vals[i])}</b></div>`).join('')}</div>`};
@@ -3266,9 +3289,18 @@ function teamSummary(){const us=S.team.map(id=>{const h=HERO[id];return{h,s:stat
  const bon=[];if(nC)bon.push({who:cs.map(u=>u.h),t:'Comando',d:`ATK di tutta la squadra +${10*nC}%`});if(nD)bon.push({who:ds.map(u=>u.h),t:'Scudo',d:`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}%`});
  us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,'')})}
   if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(typeof cosM==='function'&&cosM(u.h)>1)bon.push({who:[u.h],t:'Costume '+cosName(u.h),d:`+${Math.round((cosM(u.h)-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
- return`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}
- <div class="tsum-sk"><b>Abilità attive</b>${us.map((u,i)=>`<div class="tsk" style="--c:${EL[u.h.el].c}"><span class="n">${i+1}</span><span><b>${esc(u.h.name)} · ${esc(u.h.sk.n)}</b><small>${esc(u.h.sk.d)} Ricarica ${u.h.sk.cd} turni.</small></span></div>`).join('')}</div>
- <div class="tsum-sk"><b>Poteri e bonus</b>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div></div>`}
+ return mode==='abil'?{us,bon,dots,nm}:`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}</div>`}
+/* scheda Squadra › Abilità: abilità attive, passive, mosse supreme e bonus della squadra in campo */
+function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
+ const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supOk(h);
+  return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
+   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>
+   <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
+   ${ps?`<div class="abs pas"><span class="abt">Passiva</span><b>${esc(PSN[ps.id]||'Passiva')}</b><p>${esc(ps.d.replace(/^Passiva[^:]*: /,''))}</p></div>`:''}
+   ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}</div>`};
+ return`<p class="note">In battaglia tocca il personaggio quando la sua abilità è pronta. La mossa suprema si carica come indicato e si attiva da sola.</p>
+ <div class="abgrid">${us.map(card).join('')}</div>
+ <div class="abbon"><h3 class="sub">Poteri e bonus della squadra</h3>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div>`}
 /* inventario raggruppato: esemplari uguali e liberi in una riga con il numero di copie */
 function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u),by=equippedBy(x.u);if(by){out.push({...it,cnt:1});return}const key=x.id+'.'+(x.s||0);if(seen[key]){seen[key].cnt++;return}seen[key]={...it,cnt:1};out.push(seen[key])});return out}
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
@@ -3836,7 +3868,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   <div class="gstats"><div class="gs atk"><i>⚔</i><span>Attacco</span><b>${fmt(s.atk)}</b>${s.ea?`<em>+${fmt(s.ea)}</em>`:''}</div><div class="gs hp"><i>❤</i><span>Vita</span><b>${fmt(s.hp)}</b>${s.eh?`<em>+${fmt(s.eh)}</em>`:''}</div></div>
   ${secChips(g)?`<div class="gchips">${secChips(g)}</div>`:''}
   <details class="gabl"><summary><span class="gab2 sk">⚡ ${esc(h.sk.n)}</span>${h.ps?'<span class="gab2 p">◆ Passiva</span>':''}${g.ab.map(a=>`<span class="gab2 ${a.t}">${a.t==='a'?'⚡':'◆'} ${esc(a.n)}</span>`).join('')}<em>dettagli ▾</em></summary>${abl}</details></div>`;
- const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
+ const tabs=`<div class="gtabs">${[['form','Formazione'],['zaino','Zaino'],['abil','Abilità'],['pers','Personaggi']].map(([k,n])=>`<button type="button" data-act="tab" data-t="${k}" aria-pressed="${gTab===k}"><i>${UIC[k]}</i>${n}</button>`).join('')}</div>`;
  let body='';
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>(b.s||0)-(a.s||0)||b.g-a.g||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
@@ -3855,6 +3887,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   body=`<p class="note">Tocca una posizione e poi un personaggio. Attacca per primo chi è in alto a sinistra, poi in alto a destra, in basso a sinistra e in basso a destra. I colori senza personaggi non fanno danni.</p><div class="form">${[0,1,2,3].map(slot).join('')}</div>
   ${sqSlot!==null?`<p class="note hint2">Scegli chi mettere in <b>${TEAM_POS[sqSlot]}</b> <button type="button" class="btn2 sm" data-act="cancel">Annulla</button></p>${rosterHTML()}`:''}
   ${miss.length?`<p class="note warn">Nessun personaggio di ${miss.map(e=>EL[e].n).join(', ')}: le gemme di quel colore non fanno danni.</p>`:''}${teamSummary()}`}
+ else if(gTab==='abil')body=abilHTML();
  else body=`<p class="note">Tocca un personaggio per vederlo in alto con il suo equipaggiamento.</p>${rosterHTML()}`;
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
@@ -5537,7 +5570,7 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
    if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const a=Math.PI/3*q;ctx.lineTo(Math.min(W-9,f.x+bw/2+12)+7*Math.cos(a),top-9+7*Math.sin(a))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}}});
  TEAM.map((h,i)=>i).sort((a,b)=>TEAM[a].pos[1]-TEAM[b].pos[1]).forEach(i=>{const h=TEAM[i],[x,y]=h.pos;h.lunge=Math.max(0,h.lunge-.06);h.hit=Math.max(0,h.hit-.05);const L=Math.sin(h.lunge*Math.PI);
   ctx.fillStyle='#0007';ctx.beginPath();ctx.ellipse(x+L*60,y+2,30,7,0,0,7);ctx.fill();supRing(h,x+L*60,y);
-  if(h.img.complete&&h.img.naturalWidth){const s=Math.min(100/h.img.naturalHeight,150/h.img.naturalWidth)*(HSZ[h.id]||1),br=1+Math.sin(t/14+i)*.02;ctx.save();ctx.translate(x+L*60+(h.hit?Math.sin(t)*4:0),y);ctx.scale(s*(1/br),s*br);ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight);if(h.hit>0){ctx.globalAlpha=Math.min(.8,h.hit);ctx.globalCompositeOperation='lighter';ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight)}ctx.restore()}
+  if(h.img.complete&&h.img.naturalWidth){const s=Math.min(100/h.img.naturalHeight,150/h.img.naturalWidth)*(HSZ[h.id]||1)*chibiSc(h.img),br=1+Math.sin(t/14+i)*.02;ctx.save();ctx.translate(x+L*60+(h.hit?Math.sin(t)*4:0),y);ctx.scale(s*(1/br),s*br);ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight);if(h.hit>0){ctx.globalAlpha=Math.min(.8,h.hit);ctx.globalCompositeOperation='lighter';ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight)}ctx.restore()}
   if(h.ab&&h.ab.length){const q=h.ab.reduce((m,v)=>v.c<m.c?v:m),rd=q.c<=1;ctx.save();ctx.beginPath();ctx.arc(x-30,y-98,10,0,7);ctx.fillStyle=rd?'#ffe27a':'#000b';ctx.fill();ctx.strokeStyle='#ffe27a';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle=rd?'#2a1a05':'#ffe27a';ctx.font='900 11px Nunito';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(rd?'⚡':q.c,x-30,y-97);ctx.restore()}
   const bx=x+30,by=y-98,ready=h.cd===0;ctx.beginPath();ctx.arc(bx,by,12,0,7);ctx.fillStyle=ready?`hsl(45 100% ${60+10*Math.sin(t/6)}%)`:'#000b';ctx.fill();ctx.strokeStyle=ready?'#fff':EL[h.el].c;ctx.lineWidth=2;ctx.stroke();
   ctx.fillStyle=ready?'#3a2400':'#fff';ctx.font='900 13px Nunito';ctx.textAlign='center';ctx.fillText(ready?'!':h.cd,bx,by+5);
@@ -6165,6 +6198,10 @@ if(EMO_RE&&typeof MutationObserver!=='undefined'){let q=new Set(),sch=false;
  new MutationObserver(ms=>{ms.forEach(m=>{if(m.type==='characterData')q.add(m.target);else m.addedNodes.forEach(n=>{if(n.nodeType===1||n.nodeType===3)q.add(n)})});
   if(q.size&&!sch){sch=true;requestAnimationFrame(run)}}).observe(document.body,{childList:true,subtree:true,characterData:true});
  emoSwap(document.body)}
+/* icone dell'interfaccia (UIC): clessidre d'oro e d'argento disegnate; icona della scheda Squadra › Abilità */
+if(ARTF.has('nt_ico_clessidra_oro.webp'))UIC.hgG='<img class="emo" src="img/nt_ico_clessidra_oro.webp" alt="">';
+if(ARTF.has('nt_ico_clessidra.webp'))UIC.hgS='<img class="emo" src="img/nt_ico_clessidra.webp" alt="">';
+UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.6 6.2 6.6.5-5 4.3 1.6 6.5L12 16.5 6.2 20l1.6-6.5-5-4.3 6.6-.5z"/><path d="M12 8.5v4M10 10.5h4"/></svg>';
 
 show('home');
 }
