@@ -258,11 +258,32 @@ let xmFromBattle=false;
 {const pc=pickCurrent;pickCurrent=function(){if(!mapKeep&&xmFromBattle&&stage&&stage.xm){selCh=stage.ch;const f=STAGES.findIndex((s,i)=>s.ch===selCh&&unlocked(i)&&!S.stars[s.id]);selStage=f>=0?f:STAGES.indexOf(stage);return}return pc()}}
 
 /* ---- lobby: neve, luci, novità ---- */
+/* lobby natalizia: neve disegnata su canvas (le animazioni CSS con variabili nei keyframes su iOS restavano ferme)
+   e un livello di decorazioni sopra la lobby: ghirlanda con luci, agrifoglio negli angoli, palline appese, stelle, cumuli di neve.
+   Tutto pointer-events:none, quindi non copre i pulsanti. Con «Riduci movimento» la neve cade più lenta e più rada. */
+const XM_RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function xmDecoSVG(){const bulbs=Array.from({length:15},(_,i)=>{const x=10+i*27.5,y=7+Math.sin(i/14*Math.PI)*9;return`<g class="xb" style="--d:${(i%4)*.45}s"><path d="M${x} ${y}v3" stroke="#2a4a1a" stroke-width="1.6"/><ellipse cx="${x}" cy="${y+7}" rx="3.2" ry="4.8" fill="${['#ff3a3a','#ffd23a','#3aff7a','#3ac8ff'][i%4]}"/></g>`}).join('');
+ const garl=`<path d="M0 3 Q100 22 200 12 T400 3" fill="none" stroke="#1f5a2a" stroke-width="7" stroke-linecap="round"/><path d="M0 3 Q100 22 200 12 T400 3" fill="none" stroke="#3a8a44" stroke-width="3.5" stroke-dasharray="2 4" stroke-linecap="round"/><path d="M0 1 Q100 19 200 9 T400 1" fill="none" stroke="#d8202a" stroke-width="1.6" stroke-dasharray="7 6"/>`;
+ const holly=(x,f)=>`<g transform="translate(${x} 2) scale(${f*.7} .7)"><path d="M0 0c10-6 22 2 30-6-2 10 6 16 0 24-8-6-20 0-30-6z" fill="#1f6a2a" stroke="#0e3a14" stroke-width="1.5"/><path d="M4 6c12 6 22 0 32 10-10 2-12 12-22 10 0-10-10-12-10-20z" fill="#2a8a38" stroke="#0e3a14" stroke-width="1.5"/><circle cx="8" cy="20" r="5" fill="#e0202a"/><circle cx="16" cy="24" r="5" fill="#ff3a3a"/><circle cx="4" cy="28" r="4.5" fill="#c81822"/></g>`;
+ const ball=(x,len,c,r)=>`<g class="xsw" style="transform-origin:${x}px 0px"><path d="M${x} 0v${len}" stroke="#e8c070" stroke-width="1.2"/><rect x="${x-3}" y="${len-1}" width="6" height="4" rx="1" fill="#e8c070"/><circle cx="${x}" cy="${len+3+r}" r="${r}" fill="${c}"/><circle cx="${x-r*.35}" cy="${len+3+r*.6}" r="${r*.32}" fill="#fff9"/></g>`;
+ const star=(x,y,r,d)=>`<path class="xst" style="animation-delay:${d}s" d="M${x} ${y-r}l${r*.3} ${r*.7} ${r*.75} .05-${r*.6} ${r*.45} ${r*.25} ${r*.75}-${r*.7}-${r*.45}-${r*.7} ${r*.45} ${r*.25}-${r*.75}-${r*.6}-${r*.45} ${r*.75}-.05z" fill="#ffe9a0"/>`;
+ return`<svg class="xtop" viewBox="0 0 400 34" preserveAspectRatio="none">${garl}${bulbs}</svg>
+ <svg class="xhol l" viewBox="0 0 30 26">${holly(0,1)}</svg><svg class="xhol r" viewBox="0 0 30 26">${holly(0,1)}</svg>
+ <svg class="xhang" viewBox="0 0 220 150">${ball(22,40,'#e0202a',10)}${ball(68,78,'#ffd23a',8)}${ball(112,30,'#3ac8ff',9)}${ball(160,64,'#3aff7a',8)}${ball(204,22,'#e0202a',7)}${star(40,118,7,0)}${star(140,128,5,.6)}${star(190,110,6,1.1)}</svg>
+ <svg class="xbot" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 40V22c30-14 60-12 90 0s60 8 90-2 70-14 110 0 70 10 110-6V40z" fill="#f4f8ff"/><path d="M0 40V30c40-8 80 0 120-4s90-12 140-2 90 6 140-6V40z" fill="#dfe9fb"/></svg>`}
+/* le palline pendono dal bordo inferiore della barra «Novità», sul lato sinistro (zona di cielo libera) */
+function xmPlace(sn){const nw=document.querySelector('#v-lobby .news'),lob=sn.parentNode;if(!nw||!lob)return;const a=nw.getBoundingClientRect(),b=lob.getBoundingClientRect();const h=sn.querySelector('.xhang');if(h&&a.height)h.style.top=(a.bottom-b.top-2)+'px'}
+function xmSnowCanvas(host){const cv=document.createElement('canvas');cv.className='xsnowc';host.appendChild(cv);const c=cv.getContext('2d');let W=0,H=0,dpr=1;
+ const N=XM_RM?22:60,sp=XM_RM?.4:1,F=Array.from({length:N},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2.6,v:.25+Math.random()*.6,w:Math.random()*6.28,a:.45+Math.random()*.5}));
+ const size=()=>{const b=host.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=b.width;H=b.height;cv.width=Math.max(1,W*dpr);cv.height=Math.max(1,H*dpr);c.setTransform(dpr,0,0,dpr,0,0)};
+ let last=0;const tick=ts=>{if(!cv.isConnected)return;requestAnimationFrame(tick);if(document.hidden||!host.offsetParent)return;
+  if(!W||Math.abs(host.getBoundingClientRect().width-W)>2)size();const dt=Math.min(50,ts-(last||ts));last=ts;c.clearRect(0,0,W,H);
+  for(const f of F){f.y+=f.v*sp*dt/1000*60/H*1.6;f.w+=dt/1000*sp;if(f.y>1.03){f.y=-.03;f.x=Math.random()}const x=f.x*W+Math.sin(f.w)*10,y=f.y*H;
+   c.globalAlpha=f.a;c.fillStyle='#fff';c.beginPath();c.arc(x,y,f.r,0,6.283);c.fill()}c.globalAlpha=1};
+ requestAnimationFrame(tick)}
 function xmLobby(){const lob=document.querySelector('#v-lobby .lob');if(!lob)return;let sn=lob.querySelector('.xsnow');
  if(!xmActive()){if(sn)sn.remove();return}
- if(!sn){sn=document.createElement('div');sn.className='xsnow';sn.setAttribute('aria-hidden','true');let h='<div class="xlights">'+Array.from({length:14},(_,i)=>`<i style="--d:${(i%4)*.4}s;--c:${['#ff3a3a','#ffd23a','#3aff7a','#3ac8ff'][i%4]}"></i>`).join('')+'</div>';
-  for(let i=0;i<38;i++){const s=2+Math.random()*5;h+=`<i class="fl" style="left:${Math.random()*100}%;width:${s}px;height:${s}px;--t:${6+Math.random()*8}s;--dl:-${Math.random()*14}s;--dx:${Math.random()*40-20}px;opacity:${.45+Math.random()*.5}"></i>`}
-  sn.innerHTML=h;lob.appendChild(sn)}}
+ if(!sn){sn=document.createElement('div');sn.className='xsnow';sn.setAttribute('aria-hidden','true');sn.innerHTML=xmDecoSVG();lob.appendChild(sn);xmSnowCanvas(sn)}xmPlace(sn);setTimeout(()=>xmPlace(sn),300)}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{xmLobby()}catch(e){}return r}}
 {const nn=newsNow;newsNow=function(){const l=nn();if(xmActive())l.unshift('🎄 Evento di Natale al Polo Nord: Babbo Natale, la Befana e premi a tema · '+xmEndTxt());return l}}
 
