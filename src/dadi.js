@@ -131,18 +131,22 @@ const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio,
 const NT_COST={w:600,p:250,copy:300,v1:900,v2:900};
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
- NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:CLS[4]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
+ NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:(it.atk?'ATK +'+it.atk:'HP +'+it.hp)+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
  const ca=ensureC().cards,img=u=>`<span class="ntsart" style="background-image:url(${u})"></span>`;
- L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
- if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
- if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
+ L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',img:A.rubinaCard,art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
+ if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
+ if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
  return L}
-function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),row=o=>`<button type="button" class="ntsit" data-o="${o.id}"${o.done||(N.fi||0)<o.c?' disabled':''}>${o.art}<b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><em>${o.done?'':ntI('fic')+' '+o.c}</em></button>`;
- ov.innerHTML=`<div class="pkbox gsf ntrw ntshop"><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><p class="ntfi">${ntI('fic')} <b>${N.fi||0}</b> fiches</p>
- <h3>Set della Dama dei Dadi <small>Ladro · Leggendario · bonus set: Il banco vince sempre</small></h3><div class="ntsg">${L.filter(o=>o.id[0]==='i').map(row).join('')}</div>
- <h3>Carte di Rubina</h3><div class="ntsg">${L.filter(o=>o.id[0]!=='i').map(row).join('')}</div>
- <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
- ov.classList.add('on');$('ntBack').onclick=()=>ntDraw();
+function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),fi=N.fi||0;
+ const card=o=>{const it=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null,col=it?'#ff9a1a':'#ff3d6e',bg=it?(ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:''):o.img;
+  return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop"><span class="rkb" style="--c:${col}">${it?'LEG':'★'}</span>${clsHex(4,'cxh sm')}</span>
+  <div class="shbot"><b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><button type="button" class="btn2 ntpay" data-o="${o.id}"${o.done||fi<o.c?' disabled':''}>${o.done?'Posseduta':ntI('fic')+' '+o.c}</button></div></div>`};
+ ov.innerHTML=`<div class="ntcas${ntArt('nt_casino.jpg')?' art':''}"><div class="ntch2"><button type="button" class="ntclose" id="ntBack" aria-label="Torna al tavolo">‹</button><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><div class="ntfi">${ntI('fic')}<b>${fi}</b></div></div>
+ <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. I pezzi del set si comprano più volte; le Varianti una sola.</p>
+ <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · Leggendario · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
+ <div class="items">${L.filter(o=>o.id[0]==='i').map(card).join('')}</div>
+ <h3 class="shh2">Carte di Rubina</h3><div class="items">${L.filter(o=>o.id[0]!=='i').map(card).join('')}</div></div>`;
+ ov.classList.add('on');ov.scrollTop=0;$('ntBack').onclick=()=>ntDraw();
  ov.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{const o=ntShopList().find(q=>q.id===b.dataset.o);if(!o||o.done||(N.fi||0)<o.c)return;
   N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()})}
@@ -200,10 +204,10 @@ function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
   <p class="ntmsg" id="ntMsg">${esc(ntMsg||'Scegli un dado o la somma, poi tocca una pedina che brilla')}</p>`
   :`<button type="button" class="ntbig gold ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}><i>${ntI('roll')}</i><span><b>${g.free?'Lancio gratis!':'Lancia i dadi'}</b><small>${g.free?'doppio 6: ritira':N.l<1?'nessun lancio: '+esc(ntNext()):'usa 1 lancio'}</small></span></button><p class="ntmsg" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
  <div class="ntfoot">
-  <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎 · ${bn}/${NT_BUYN} oggi`:'si riparte domani'}</small></span></button>
+  <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎`:'domani'}</small></span></button>
+  <button type="button" class="ntbig gold" id="ntShop"><i>${ntI('fic')}</i><span><b>Negozio</b><small>${N.fi||0} fiches</small></span></button>
   <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
-  <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>
- <button type="button" class="ntbig gold wide ntshopb" id="ntShop"><i>${ntI('fic')}</i><span><b>Negozio del Casinò</b><small>hai ${N.fi||0} fiches · set e carte di Rubina</small></span></button></div>`}
+  <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
 let ntSel=null,ntMsg='';
 function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=ntHTML();if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
