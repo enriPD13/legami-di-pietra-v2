@@ -1,13 +1,13 @@
 /* ================= COSTUMI (dal 19/12) =================
    Ogni personaggio ha UNA sola carta (linea di rarità 'h'). Le varianti sono costumi:
    - v  Variante 1      (carta 'v:id', album «Variante 1», arte v1_<id>Card.jpg / chibi)
-   - a  Costume         (carta 'a:id', album «Costumi», arte alt_<id>Card.jpg / spr_alt_<id>.webp; si sblocca alla carta base Super rara)
+   - a  Variante 2      (carta 'a:id', album «Variante 2», arte alt_<id>Card.jpg / spr_alt_<id>.webp; si sblocca alla carta base Super rara)
    - x  Natalizia       (carta 'n:id', album «Natalizia», si compra nel negozio dell'evento di Natale)
    Ogni carta costume che arriva (busta, premio, acquisto, sblocco) vale 1 copia Comune della carta base: si fonde con e come una carta normale.
    Il costume si indossa dalla scheda del personaggio (S.heroes[id].cos = '' | 'v' | 'a' | 'x'): cambia illustrazione e chibi e dà un bonus
    alle statistiche = base del tipo × fascino del personaggio (massimo +18%).
    Migrazione (S.cosmig): le copie e le rarità della vecchia linea Variante si sommano alla carta base; Variante/costume indossati restano indossati. */
-const COS={v:{n:'Variante 1',ic:'✦',b:.12,card:id=>'v:'+id},a:{n:'Costume',ic:'🎭',b:.08,card:id=>'a:'+id},x:{n:'Natalizia',ic:'🎄',b:.06,card:id=>'n:'+id}};
+const COS={v:{n:'Variante 1',ic:'✦',b:.12,card:id=>'v:'+id},a:{n:'Variante 2',ic:'🎭',b:.08,card:id=>'a:'+id},x:{n:'Natalizia',ic:'🎄',b:.06,card:id=>'n:'+id}};
 const COS_ORD=['v','a','x'];
 /* fascino: ×1,5 protagoniste e reclute leggendarie (r 4), ×1,25 reclute r 3, ×1 le altre. Correzioni a mano in COS_FASC */
 const COS_FASC={brace:1.5,nerea:1.5,silvana:1.5,aurea:1.5,rubina:1.5,befana:1.25};
@@ -24,9 +24,9 @@ const cosArt=(h,k)=>k==='v'?v1Card(h):k==='a'?'img/alt_'+h.id+'Card.jpg':k==='x'
 /* immagine standard (l'album mostra sempre questa) */
 function baseArt(h){const st=S.heroes[h.id];if(!st)return heroArt(h);const c=st.cos;st.cos='';const a=heroArt(h);st.cos=c;return a}
 /* carte album dei costumi natalizi e alternativi */
-ACAT.splice(ACAT.findIndex(a=>a[0]==='v1')+1,0,['cos','Costumi'],['xmas','Natalizia']);
+ACAT.splice(ACAT.findIndex(a=>a[0]==='v1')+1,0,['cos','Variante 2'],['xmas','Natalizia']);
 if(typeof XM_SKIN!=='undefined')XM_SKIN.forEach(([id])=>{const h=HERO[id];if(h)addCard({id:'n:'+id,t:'hero',r:7,n:h.name+' · Natalizia',hero:id,img:(typeof skinCard==='function'&&skinCard(id))||A[h.card],pack:[],cat:'xmas',fx:'holo'})});
-HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Costume',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
+HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Variante 2',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
 /* arriva una carta costume: segna il costume come posseduto e aggiunge 1 copia Comune alla carta base */
 function cosGrant(cid){const x=CARD[cid],c=ensureC();if(!x)return{card:x,isNew:false};const isNew=!(c.cards[cid]>0);c.cards[cid]=1;c.cards['h:'+x.hero]=(c.cards['h:'+x.hero]||0)+1;save();return{card:x,isNew}}
 {const g0=grant;grant=function(x){if(x&&x.t==='hero'&&/^[van]:/.test(x.id))return cosGrant(x.id);return g0.apply(this,arguments)}}
