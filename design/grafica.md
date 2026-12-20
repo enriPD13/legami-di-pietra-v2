@@ -194,3 +194,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 19/12: nuovo chibi Variante 1 di Aurea (mantello dorato con cappuccio, pugnale d'oro, monete), originale in art-raw/v1/; scala chibi a 1.
 - 19/12: CHIBI_SC ricalibrato su tutti i chibi eroi (standard e V1) misurando la testa resa in battaglia: teste/occhi ora di dimensione uniforme (~28px).
 - 20/12: immagini del set della Dama dei Dadi (item_90101-90107) e icona Fiche (nt_ico_fiche.webp, sfondo tolto); originali in art-raw/items e art-raw/nt.
+- 20/12: sfondo definitivo del Negozio del Casinò (nt_casino.jpg dall'immagine di Enrico, originale in art-raw/nt), visibile in alto come nella Bottega.

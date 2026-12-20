@@ -1,10 +1,3 @@
 Ultimo import automatico
 
-item_90101.jpg -> item_90101.jpg
-item_90102.jpg -> item_90102.jpg
-item_90103.jpg -> item_90103.jpg
-item_90104.jpg -> item_90104.jpg
-item_90105.jpg -> item_90105.jpg
-item_90106.png -> item_90106.jpg
-item_90107.png -> item_90107.jpg
-nt_ico_fiche.png -> Non t'arrabbiare (ico_fiche)
+nt_casino.png -> Non t'arrabbiare (casino)
