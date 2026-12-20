@@ -1387,28 +1387,28 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntfoot .ntbig span{align-items:center}.ntfoot .ntbig b{font-size:13px;white-space:nowrap}.ntfoot .ntbig small{font-size:10px;white-space:nowrap}
 .ntfoot .ntbig i .nti{width:26px;height:26px}.ntfoot .nttime .nti{width:22px;height:22px}
 /* Negozio del Casinò: come la Bottega, con il casinò di sfondo */
-.pkov:has(.ntcas){display:block;padding:0;overflow-y:auto;touch-action:pan-y;background:radial-gradient(120% 80% at 50% 0%,#5a1a2a,#1a0d16 60%,#0b0608)}
+.pkov:has(.ntcas){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 80% at 50% 0%,#5a1a2a,#1a0d16 60%,#0b0608)}
 .pkov:has(.ntcas.casart){background:linear-gradient(180deg,#0b060822 0,#0b060800 40%,#0b060866 100%),url(img/nt_casino.jpg) center/cover}
-.ntcas{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 20px)}
+.ntcas{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 20px)}
 .ntch2{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 12px;background:linear-gradient(#0b0608aa,#0b060800)}
 .ntch2 .ntttl{margin:0}
 .ntfi{display:flex;align-items:center;gap:4px;padding:4px 10px 4px 4px;border-radius:999px;background:#0009;border:2px solid #f2c46a88;color:#fff;font:900 15px Nunito}.ntfi .nti{width:26px;height:26px}
 .ntcas .shn{margin:4px 16px 8px;background:#120b22a8;border-radius:10px;padding:6px 10px}
 .shh2{margin:12px 16px 8px;font:900 17px Cinzel,serif;color:#ffe08a;text-shadow:0 2px 4px #000}.shh2 small{display:block;font:700 11.5px Nunito;color:#f1e4ff;opacity:.85;text-shadow:0 1px 2px #000}
 .ntcas .items{gap:14px 12px;padding:0 16px}
-.ntcas .shi .rkb{display:inline-block;padding:1px 6px;border-radius:6px;background:var(--c);color:#1a0d00;font:900 11px Nunito}
 .ntpay{display:flex;align-items:center;justify-content:center;gap:4px}.ntpay .nti{width:18px;height:18px}
 .ntb{width:min(100%,calc(100dvh - 362px - env(safe-area-inset-top) - env(safe-area-inset-bottom)))}
 .ntbar{min-height:96px}
 .ntcas .shn{margin-top:150px}
+.ntcas{padding-left:max(0px,calc((100% - 560px)/2));padding-right:max(0px,calc((100% - 560px)/2))}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.785 · aggiornato il 20/12/2026 22:51</div>
+<div id="verTag">v2.786 · aggiornato il 20/12/2026 22:54</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261220225147';if(location.protocol==='file:')return;
+(function(){var B='20261220225456';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6062,15 +6062,15 @@ function ntShopList(){const L=[];
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
  return L}
 function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),fi=N.fi||0;
- const card=o=>{const it=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null,col=it?'#ff9a1a':'#ff3d6e',bg=it?(ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:''):o.img;
-  return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop"><span class="rkb" style="--c:${col}">${it?'LEG':'★'}</span>${clsHex(4,'cxh sm')}</span>
+ const card=o=>{const it=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null,col=o.id==='v1'||o.id==='v2'?'#ff3d6e':RK[0].c,bg=it?(ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:''):o.img;
+  return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop">${o.id==='v1'||o.id==='v2'?'<span></span>':rkLabel(0)}${clsHex(4,'cxh sm')}</span>
   <div class="shbot"><b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><button type="button" class="btn2 ntpay" data-o="${o.id}"${o.done||fi<o.c?' disabled':''}>${o.done?'Posseduta':ntI('fic')+' '+o.c}</button></div></div>`};
  ov.innerHTML=`<div class="ntcas${ntArt('nt_casino.jpg')?' casart':''}"><div class="ntch2"><button type="button" class="ntclose" id="ntBack" aria-label="Torna al tavolo">‹</button><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><div class="ntfi">${ntI('fic')}<b>${fi}</b></div></div>
- <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. I pezzi del set si comprano più volte; le Varianti una sola.</p>
- <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · Leggendario · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
+ <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Vincendo al tavolo i Dadi della Dama arrivano Super rari, Ultra rari o Mitici.</p>
+ <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
  <div class="items">${L.filter(o=>o.id[0]==='i').map(card).join('')}</div>
  <h3 class="shh2">Carte di Rubina</h3><div class="items">${L.filter(o=>o.id[0]!=='i').map(card).join('')}</div></div>`;
- ov.classList.add('on');ov.scrollTop=0;$('ntBack').onclick=()=>ntDraw();
+ ov.classList.add('on');$('ntBack').onclick=()=>ntDraw();
  ov.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{const o=ntShopList().find(q=>q.id===b.dataset.o);if(!o||o.done||(N.fi||0)<o.c)return;
   N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()})}
@@ -6087,7 +6087,7 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
  if(win){N.wins++;const w=N.wins;let big=null;
   if(!N.got.hero||!N.got.item){big=!N.got.hero&&!N.got.item?(Math.random()<.5?'hero':'item'):(N.got.hero?'item':'hero');N.got[big]=1}
   if(big==='hero'){lines.push(ntJoin().replace(/^🃏 /,''));cards.push({card:CARD['h:rubina'],isNew:true})}
-  if(big==='item'){const gr=grant(CARD['i:'+NT_ITEM.id]);lines.push(NT_ITEM.n+' (Leggendario)');cards.push({card:CARD['i:'+NT_ITEM.id],isNew:gr.isNew})}
+  if(big==='item'){const gr=grant(CARD['i:'+NT_ITEM.id]),sr=3+(Math.random()*3|0),x=S.inv[S.inv.length-1];if(x&&x.id===NT_ITEM.id)x.s=sr;lines.push(NT_ITEM.n+' '+RK[sr].k);cards.push({card:CARD['i:'+NT_ITEM.id],isNew:gr.isNew})}
   const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=2?NT_FIC.win:NT_FIC.win3},{k:'dia',v:Math.round(200*k)})}
  else{const h=ntHome(g,0);if(h)rws.push({k:'fic',v:NT_FIC.home*h},{k:'dia',v:20*h});else rws.push({k:'fic',v:NT_FIC.lose})}
  N.g=null;save();return{lines,cards,rws}}
@@ -6203,7 +6203,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più ${NT_FIC.win} fiches e diamanti; 2ª vittoria l'altro premio, più fiches e diamanti; dalla 3ª ${NT_FIC.win3} fiches e più diamanti. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale, in versione SR, UR o Mitica a caso), estratti a caso, più ${NT_FIC.win} fiches e diamanti; 2ª vittoria l'altro premio, più fiches e diamanti; dalla 3ª ${NT_FIC.win3} fiches e più diamanti. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
  <li><b>Negozio del Casinò:</b> con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
