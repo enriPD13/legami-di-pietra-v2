@@ -10,8 +10,10 @@
    Lanci (nessun limite giornaliero): 1 ogni 2 ore (la ricarica si ferma a 40), +1 da ogni forziere delle missioni, 5 per 50 💎
    (poi 100 💎, massimo 2 acquisti al giorno). In 3 giorni: ~36 lanci solo con la ricarica (vittoria ~30%), ~51 con le missioni (~70%),
    ~81 comprando anche i lanci (~95%); i lanci bonus e il doppio 6 aiutano ancora un po'.
-   Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + oro e
-   diamanti; 2ª vittoria l'altro premio + oro e diamanti; dalla 3ª più oro e più diamanti. Sconfitta o tempo scaduto: premio di
+   Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + fiches e
+   diamanti; 2ª vittoria l'altro premio + fiches e diamanti; dalla 3ª più fiches e più diamanti.
+   Fiches (S.nt.fi, niente oro nel gioco dei dadi): caselle premio, vittorie, pedine a casa. Si spendono nel Negozio del Casinò
+   (ntShop): set della Dama dei Dadi (Ladro, i Dadi della Dama + 7 pezzi 90101-90107) e carte di Rubina (copie, Variante 1 e 2). Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
 
 const NT_MAX=40,NT_TOP=99,NT_MS=2*36e5,NT_DAYS=3,NT_BUY=[5,50],NT_BUYN=2;/* 5 lanci a 50 💎, poi 100 💎; al massimo 2 acquisti al giorno */
@@ -31,17 +33,17 @@ const ntAbs=(pl,p)=>(pl*10+p)%40;
 const ntXY=(pl,p,i)=>p<0?NT_YARD[pl][i]:p>=40?NT_LANE[pl][p-40]:NT_PATH[ntAbs(pl,p)];
 
 /* ---- caselle premio e speciali (diverse a ogni partita) ---- */
-const NT_PRZ=[['gold',3],['dia',2],['en',1],['hg',1],['item',1],['card',1],['roll',2]];
+const NT_PRZ=[['fic',3],['dia',2],['en',1],['hg',1],['item',1],['card',1],['roll',2]];
 const NT_SPC=[['av',2],['in',2],['sc',1]];
 const NT_SPT={av:'Avanti di 4',in:'Indietro di 3',sc:'Scambio di posto con l\'avversario più vicino davanti'};
-const NT_ICO={gold:'🪙',dia:'💎',en:'⚡',hg:'⌛',item:'🗡',card:'🃏',roll:'🎲',av:'⏩',in:'⏪',sc:'🔀'};
+const NT_ICO={fic:'🪙',gold:'🪙',dia:'💎',en:'⚡',hg:'⌛',item:'🗡',card:'🃏',roll:'🎲',av:'⏩',in:'⏪',sc:'🔀'};
 /* icone disegnate (docs/img/nt_ico_<nome>.webp, da art-raw/nt_ico_<nome>): se ci sono sostituiscono le emoji */
-const NT_IF={gold:'oro',dia:'diamanti',en:'energia',hg:'clessidra',item:'oggetto',card:'carta',roll:'lanci',av:'avanti',in:'indietro',sc:'scambio',time:'tempo',rules:'regole',shield:'scudo',home:'casa'};
+const NT_IF={fic:'fiche',gold:'oro',dia:'diamanti',en:'energia',hg:'clessidra',item:'oggetto',card:'carta',roll:'lanci',av:'avanti',in:'indietro',sc:'scambio',time:'tempo',rules:'regole',shield:'scudo',home:'casa'};
 const NT_IE={time:'⏳',rules:'📜',shield:'🛡',home:'🏠'};
 const ntI=k=>{const f='nt_ico_'+(NT_IF[k]||k)+'.webp';return ARTF.has(f)?`<img class="nti" src="img/${f}" alt="">`:(NT_ICO[k]||NT_IE[k]||'')};
 function ntLayout(){const free=[...Array(40).keys()].filter(i=>i%10!==0&&i%10!==9),pick=()=>free.splice(Math.random()*free.length|0,1)[0],prize={},spec={};
  NT_PRZ.forEach(([k,n])=>{for(let j=0;j<n;j++)prize[pick()]=k});NT_SPC.forEach(([k,n])=>{for(let j=0;j<n;j++)spec[pick()]=k});return{prize,spec}}
-function ntPrizeRw(k){const m=1;if(k==='gold')return{k:'gold',v:Math.max(100,Math.round(goldRw(.5)/50)*50)};if(k==='dia')return{k:'dia',v:15};if(k==='en')return{k:'en',v:15};
+function ntPrizeRw(k){if(k==='fic'||k==='gold')return{k:'fic',v:NT_FIC.sq};if(k==='dia')return{k:'dia',v:15};if(k==='en')return{k:'en',v:15};
  if(k==='hg')return{k:'hg',v:1};if(k==='item')return{k:'item',v:3};if(k==='card')return{k:'card',v:[5,5]};return{k:'roll',v:1}}
 
 /* ---- stato ---- */
@@ -115,10 +117,40 @@ const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,
  ABIL[id]={n:'Doppio sei',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'};
  addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
 
+/* ---- Set della Dama dei Dadi (Ladro, Leggendario): i Dadi della Dama + 7 pezzi 90101-90107, si comprano con le fiches ---- */
+const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
+{const c=NT_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=1.95*1.12,n='della Dama dei Dadi';
+ SETS[NT_SETK]={key:NT_SETK,c,cls:4,t:3,n,wn:NT_ITEM.n,wk:'dagger',ev:1,sab:{n:'Il banco vince sempre',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
+ NT_ITEM.set=NT_SETK;
+ GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90101+i,it={id,g:5,cls:4,ev:'dadi',rare:0,set:NT_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,
+  price:Math.round(pwGold(c)*12/100)*100,n:SET_PIECES[4][i]+' '+n};ITEM[id]=it;NT_SET_ITEMS.push(it);
+  addCard({id:'i:'+id,t:'item',r:4,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'})})}
+
+/* ---- Fiches e Negozio del Casinò ---- */
+const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
+const NT_COST={w:600,p:250,copy:300,v1:900,v2:900};
+function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
+function ntShopList(){const L=[];
+ NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:CLS[4]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
+ const ca=ensureC().cards,img=u=>`<span class="ntsart" style="background-image:url(${u})"></span>`;
+ L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
+ if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
+ if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
+ return L}
+function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),row=o=>`<button type="button" class="ntsit" data-o="${o.id}"${o.done||(N.fi||0)<o.c?' disabled':''}>${o.art}<b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><em>${o.done?'':ntI('fic')+' '+o.c}</em></button>`;
+ ov.innerHTML=`<div class="pkbox gsf ntrw ntshop"><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><p class="ntfi">${ntI('fic')} <b>${N.fi||0}</b> fiches</p>
+ <h3>Set della Dama dei Dadi <small>Ladro · Leggendario · bonus set: Il banco vince sempre</small></h3><div class="ntsg">${L.filter(o=>o.id[0]==='i').map(row).join('')}</div>
+ <h3>Carte di Rubina</h3><div class="ntsg">${L.filter(o=>o.id[0]!=='i').map(row).join('')}</div>
+ <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
+ ov.classList.add('on');$('ntBack').onclick=()=>ntDraw();
+ ov.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{const o=ntShopList().find(q=>q.id===b.dataset.o);if(!o||o.done||(N.fi||0)<o.c)return;
+  N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
+  if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()})}
+
 /* ---- premi della partita ---- */
-async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}return giveRw(rw)}
-const ntRwT=rw=>rw.k==='roll'?(rw.v>1?rw.v+' lanci bonus':'1 lancio bonus'):qRw(rw).t;
-function ntRwShow(rw){return rw.k==='roll'?{...rw,t:ntRwT(rw),ic:'dado'}:qRw(rw)}
+async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}
+const ntRwT=rw=>rw.k==='roll'?(rw.v>1?rw.v+' lanci bonus':'1 lancio bonus'):rw.k==='fic'?rw.v+' Fiches':qRw(rw).t;
+function ntRwShow(rw){return rw.k==='roll'?{...rw,t:ntRwT(rw),ic:'dado'}:qRw(rw)}/* qRw conosce anche le fiches (sotto) */
 function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'Rubina: +1 copia'}
  st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
@@ -128,8 +160,8 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
   if(!N.got.hero||!N.got.item){big=!N.got.hero&&!N.got.item?(Math.random()<.5?'hero':'item'):(N.got.hero?'item':'hero');N.got[big]=1}
   if(big==='hero'){lines.push(ntJoin().replace(/^🃏 /,''));cards.push({card:CARD['h:rubina'],isNew:true})}
   if(big==='item'){const gr=grant(CARD['i:'+NT_ITEM.id]);lines.push(NT_ITEM.n+' (Leggendario)');cards.push({card:CARD['i:'+NT_ITEM.id],isNew:gr.isNew})}
-  const k=w<=2?1:1.8;rws.push({k:'gold',v:Math.round(goldRw(3*k)/50)*50},{k:'dia',v:Math.round(200*k)})}
- else{const h=ntHome(g,0);if(h)rws.push({k:'gold',v:Math.max(100,Math.round(goldRw(.4*h)/50)*50)},{k:'dia',v:20*h});else rws.push({k:'gold',v:Math.max(100,Math.round(goldRw(.2)/50)*50)})}
+  const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=2?NT_FIC.win:NT_FIC.win3},{k:'dia',v:Math.round(200*k)})}
+ else{const h=ntHome(g,0);if(h)rws.push({k:'fic',v:NT_FIC.home*h},{k:'dia',v:20*h});else rws.push({k:'fic',v:NT_FIC.lose})}
  N.g=null;save();return{lines,cards,rws}}
 
 /* ---- Rubina commenta: fumetto sopra il tabellone (doppi, pedine mangiate, caselle premio) ---- */
@@ -170,14 +202,15 @@ function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
  <div class="ntfoot">
   <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎 · ${bn}/${NT_BUYN} oggi`:'si riparte domani'}</small></span></button>
   <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
-  <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
+  <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>
+ <button type="button" class="ntbig gold wide ntshopb" id="ntShop"><i>${ntI('fic')}</i><span><b>Negozio del Casinò</b><small>hai ${N.fi||0} fiches · set e carte di Rubina</small></span></button></div>`}
 let ntSel=null,ntMsg='';
 function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=ntHTML();if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
  document.querySelectorAll('.ntp.me').forEach(b=>b.classList.toggle('can',ms.some(m=>m.i===+b.dataset.i)))}
 function ntBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('ntX').onclick=()=>{if(ntBusy)return;ov.classList.remove('on');ov.innerHTML='';ntBadge()};
- if($('ntRoll'))$('ntRoll').onclick=ntRoll;if($('ntSkip'))$('ntSkip').onclick=()=>{if(!ntBusy)ntEndTurn()};
+ if($('ntShop'))$('ntShop').onclick=()=>{if(!ntBusy)ntShop()};if($('ntRoll'))$('ntRoll').onclick=ntRoll;if($('ntSkip'))$('ntSkip').onclick=()=>{if(!ntBusy)ntEndTurn()};
  ov.querySelectorAll('[data-die]').forEach(b=>b.onclick=()=>{if(ntBusy||b.disabled)return;const k=b.dataset.die,d=ntS().g.dice;if((k==='a'&&d.ua)||(k==='b'&&d.ub))return;ntSel=ntSel===k?null:k;ntMsg='';ntDraw()});
  ov.querySelectorAll('.ntp.me').forEach(b=>b.onclick=()=>ntTap(+b.dataset.i));
  $('ntBuy').onclick=ntBuy;$('ntRules').onclick=ntRules}
@@ -239,10 +272,11 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Per uscire dalla base serve un <b>6</b> su un dado; l'altro dado puoi usarlo subito.</li>
  <li>Se arrivi su una pedina avversaria la mangi e torna alla sua base. Non puoi fermarti su una tua pedina.</li>
  <li>Dopo ogni tuo lancio gli avversari tirano un dado ciascuno (il 6 fa ritirare). Se stanno per mangiarti una pedina puoi spendere <b>1 lancio come scudo</b>.</li>
- <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
+ <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più oro e diamanti; 2ª vittoria l'altro premio, più oro e diamanti; dalla 3ª più oro e diamanti. Se perdi o scade il tempo ricevi un premio per ogni pedina arrivata.</li></ul>
+ <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale leggendario), estratti a caso, più ${NT_FIC.win} fiches e diamanti; 2ª vittoria l'altro premio, più fiches e diamanti; dalla 3ª ${NT_FIC.win3} fiches e più diamanti. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Negozio del Casinò:</b> con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
 async function openDadi(){const N=ntS(),ov=$('pkov');
@@ -254,8 +288,8 @@ async function openDadi(){const N=ntS(),ov=$('pkov');
 
 /* ---- lanci dalle missioni: +2 da ogni forziere ---- */
 QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:1}])});
-{const q=qRw;qRw=function(r){if(r.k==='dado')return{...r,t:r.v===1?'1 Lancio di dadi':r.v+' Lanci di dadi',ic:'dado'};if(r.k==='roll')return{...r,t:ntRwT(r),ic:'dado'};return q(r)}}
-{const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}return gr(rw)}}
+{const q=qRw;qRw=function(r){if(r.k==='dado')return{...r,t:r.v===1?'1 Lancio di dadi':r.v+' Lanci di dadi',ic:'dado'};if(r.k==='roll')return{...r,t:ntRwT(r),ic:'dado'};if(r.k==='fic')return{...r,t:r.v+' Fiches',ic:'fic'};return q(r)}}
+{const gr=giveRw;giveRw=async function(rw){if(rw.k==='dado'){ntEarn(rw.v);return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return gr(rw)}}
 
 /* ---- pulsante in lobby ---- */
 function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l>0?N.l:''}/* senza lanci niente pallino rosso */

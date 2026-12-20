@@ -31,7 +31,7 @@ KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
 CKEYS = ['recluta_alt_carta', 'recluta_alt_chibi']   # costume alternativo della recluta del capitolo
 XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
-NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone', 'titolo'] + ['ico_' + k for k in ('oro','diamanti','energia','clessidra','oggetto','carta','lanci','avanti','indietro','scambio','tempo','regole','scudo','casa')]   # minigioco Non t'arrabbiare (src/dadi.js)
+NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone', 'titolo'] + ['ico_' + k for k in ('oro','diamanti','energia','clessidra','oggetto','carta','lanci','avanti','indietro','scambio','tempo','regole','scudo','casa','fiche')]   # minigioco Non t'arrabbiare (src/dadi.js)
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
 

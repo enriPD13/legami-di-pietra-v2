@@ -30,7 +30,7 @@ async function giveRw(rw){const cs=ensureC();
  else if(rw.k==='copy'){const got=cpGive(rw.v);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
-const rwIc=rw=>rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
+const rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
 /* schermata di festa per i premi in valuta, poi rivelazione delle carte */
 function rwPop(list,title){return new Promise(res=>{const ov=$('pkov'),pop=document.createElement('div');pop.className='dpop';
  pop.innerHTML=`<div class="dpin"><h3 class="dpt">${esc(title)}</h3><div class="dpl">${list.map((rw,k)=>`<div class="dpi" style="animation-delay:${.25+k*.18}s">${rwIc(rw)}<b>+${esc(rw.t)}</b></div>`).join('')}</div><button type="button" class="btn" id="dpok">Ottimo!</button></div>`;

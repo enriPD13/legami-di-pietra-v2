@@ -1363,3 +1363,15 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 @keyframes xswing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
 .xsnow .xst{animation:xtw 1.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:reduce){.xsnow .xsw,.xsnow .xst{animation:none}}
+/* Negozio del Casinò (Non t'arrabbiare) */
+.ntshopb{margin-top:6px}
+.ntshop{max-height:88vh;overflow:auto}
+.ntshop h3{margin:10px 0 6px;font:900 15px Nunito;color:#ffe08a}.ntshop h3 small{display:block;font:700 11px Nunito;color:#e8d6ff;opacity:.8}
+.ntfi{text-align:center;margin:2px 0 4px;font:800 15px Nunito;color:#fff}.ntfi .nti{width:24px;height:24px;vertical-align:middle}
+.ntsg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.ntsit{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;border-radius:14px;background:#0006;border:2px solid #f2c46a77;color:#fff;font:inherit;text-align:center;min-height:44px}
+.ntsit:disabled{opacity:.55}.ntsit:not(:disabled):active{transform:scale(.96)}
+.ntsit>span,.ntsit .ntsart{display:block;width:72px;height:72px;border-radius:10px;background:#2a1838 center/cover}
+.ntsit b{font:900 11.5px Nunito;line-height:1.1}.ntsit small{font:700 10px Nunito;opacity:.75;line-height:1.1}
+.ntsit em{font:900 13px Nunito;font-style:normal;color:#ffd36b;display:flex;align-items:center;gap:3px}.ntsit em .nti{width:18px;height:18px}
+.ntsit>.iart,.ntsit>svg{width:72px;height:72px;border-radius:10px;object-fit:cover;background:#2a1838}

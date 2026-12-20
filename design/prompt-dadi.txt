@@ -35,3 +35,21 @@ nt_ico_regole, game UI icon of a rolled parchment scroll with a red wax seal and
 nt_ico_scudo, game UI icon of a round golden shield with a red and black harlequin diamond pattern and a small die emblem in the center, fantasy casino theme, glossy mobile game icon, thick dark outline, centered single object, isolated on pure plain white background, no text, no shadow
 
 nt_ico_casa, game UI icon of a small cozy fantasy cottage with a red roof and warm glowing window, fantasy casino theme, glossy mobile game icon, thick dark outline, centered single object, isolated on pure plain white background, no text, no shadow
+
+# Set della Dama dei Dadi (Negozio del Casinò, dadi.js): 7 pezzi del Ladro, arma = item_90100
+
+item_90101, a jester rogue hood in red and black harlequin diamonds with small golden bells and a ruby dice pin, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90102, a fitted rogue leather jacket in red and black harlequin pattern with gold trims and dice-shaped buttons, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90103, a pair of black leather rogue gloves with red harlequin cuffs and tiny golden dice charms, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90104, a small round buckler shield painted like a roulette wheel in red, black and gold with a golden die at the center, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90105, a golden pendant necklace shaped like a playing card heart with a ruby and two tiny dice, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90106, a golden ring set with a ruby carved like a six-sided die with white pips, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90107, a pair of black thigh-high rogue boots with red harlequin diamonds, golden buckles and little bells, part of the Lady of Dice set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a fantasy royal court casino at night, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+nt_ico_fiche, game UI icon of a single shiny casino chip in red and gold with a golden die emblem in the center and white edge stripes, fantasy casino theme, glossy mobile game icon, thick dark outline, centered single object, isolated on pure plain white background, no text, no shadow
