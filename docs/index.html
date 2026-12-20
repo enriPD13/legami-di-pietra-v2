@@ -1405,10 +1405,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.789 · aggiornato il 20/12/2026 23:01</div>
+<div id="verTag">v2.790 · aggiornato il 20/12/2026 23:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261220230121';if(location.protocol==='file:')return;
+(function(){var B='20261220230438';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5934,8 +5934,8 @@ const altOn=h=>altHas(h)&&!!S.heroes[h.id]&&S.heroes[h.id].cos==='a';/* costume 
    Lanci (nessun limite giornaliero): 1 ogni 2 ore (la ricarica si ferma a 40), +1 da ogni forziere delle missioni, 5 per 50 💎
    (poi 100 💎, massimo 2 acquisti al giorno). In 3 giorni: ~36 lanci solo con la ricarica (vittoria ~30%), ~51 con le missioni (~70%),
    ~81 comprando anche i lanci (~95%); i lanci bonus e il doppio 6 aiutano ancora un po'.
-   Premi finali: 1ª vittoria Rubina (recluta leggendaria) o i Dadi della Dama (pugnale leggendario), estratti a caso, + fiches e
-   diamanti; 2ª vittoria l'altro premio + fiches e diamanti; dalla 3ª più fiches e più diamanti.
+   Premi finali: a ogni vittoria un premio a caso (ntPrizePool) tra gli 8 oggetti del set SR-UR-Mitici e le carte di Rubina,
+   + fiches e diamanti (dalla 3ª vittoria di più).
    Fiches (S.nt.fi, niente oro nel gioco dei dadi): caselle premio, vittorie, pedine a casa. Si spendono nel Negozio del Casinò
    (ntShop): set della Dama dei Dadi (Ladro, i Dadi della Dama + 7 pezzi 90101-90107) e carte di Rubina (copie, Variante 1 e 2). Sconfitta o tempo scaduto: premio di
    consolazione in base alle pedine arrivate. Immagini: prefisso nt_ (vedi design/prompt-dadi.txt). */
@@ -6066,7 +6066,7 @@ function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),fi=N.fi||0;
   return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop">${o.id==='v1'||o.id==='v2'?'<span></span>':rkLabel(0)}${clsHex(4,'cxh sm')}</span>
   <div class="shbot"><b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><button type="button" class="btn2 ntpay" data-o="${o.id}"${o.done||fi<o.c?' disabled':''}>${o.done?'Posseduta':ntI('fic')+' '+o.c}</button></div></div>`};
  ov.innerHTML=`<div class="ntcas${ntArt('nt_casino.jpg')?' casart':''}"><div class="ntch2"><button type="button" class="ntclose" id="ntBack" aria-label="Torna al tavolo">‹</button><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><div class="ntfi">${ntI('fic')}<b>${fi}</b></div></div>
- <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Vincendo al tavolo ricevi i pezzi del set (e i Dadi della Dama) in versione Super rara, Ultra rara o Mitica.</p>
+ <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.</p>
  <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
  <div class="items">${L.filter(o=>o.id[0]==='i').map(card).join('')}</div>
  <h3 class="shh2">Carte di Rubina</h3><div class="items">${L.filter(o=>o.id[0]!=='i').map(card).join('')}</div></div>`;
@@ -6084,15 +6084,19 @@ function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
 /* premio finale; restituisce righe e carte da mostrare */
 function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
- if(win){N.wins++;const w=N.wins;let big=null;
-  if(!N.got.hero||!N.got.item){big=!N.got.hero&&!N.got.item?(Math.random()<.5?'hero':'item'):(N.got.hero?'item':'hero');N.got[big]=1}
-  if(big==='hero'){lines.push(ntJoin().replace(/^🃏 /,''));cards.push({card:CARD['h:rubina'],isNew:true})}
-  if(big==='item'){const gr=grant(CARD['i:'+NT_ITEM.id]),sr=3+(Math.random()*3|0),x=S.inv[S.inv.length-1];if(x&&x.id===NT_ITEM.id)x.s=sr;lines.push(NT_ITEM.n+' '+RK[sr].k);cards.push({card:CARD['i:'+NT_ITEM.id],isNew:gr.isNew})}
-  {const pcs=NT_SET_ITEMS.slice(1),miss=pcs.filter(it=>!S.inv.some(x=>x.id===it.id)),pool=miss.length?miss:pcs,it=pool[Math.random()*pool.length|0],sr=3+(Math.random()*3|0);
-   const gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=sr;lines.push(it.n+' '+RK[sr].k);cards.push({card:CARD['i:'+it.id],isNew:gr.isNew})}
+ if(win){N.wins++;const w=N.wins,P=ntPrizePool(),o=P[Math.random()*P.length|0],r=o.go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew});
   const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=2?NT_FIC.win:NT_FIC.win3},{k:'dia',v:Math.round(200*k)})}
  else{const h=ntHome(g,0);if(h)rws.push({k:'fic',v:NT_FIC.home*h},{k:'dia',v:20*h});else rws.push({k:'fic',v:NT_FIC.lose})}
  N.g=null;save();return{lines,cards,rws}}
+
+/* premio di ogni vittoria: uno a caso tra gli 8 oggetti del set (SR, UR o Mitico) e le carte di Rubina
+   (se manca si unisce alla squadra, poi copia SR-UR-Mitica; Variante 1 e 2 finché non le hai) */
+function ntPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().cards;
+ NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
+ L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
+ if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});
+ if(CARD['a:rubina']&&!(ca['a:rubina']>0))L.push({go:()=>{const g=cosGrant('a:rubina');return{t:'Rubina · Variante 2',card:CARD['a:rubina'],isNew:g.isNew}}});
+ return L}
 
 /* ---- Rubina commenta: fumetto sopra il tabellone (doppi, pedine mangiate, caselle premio) ---- */
 const NT_SAY={dbl:['Doppio sei? Fortuna sfacciata… o mi hai rubato i dadi truccati?','Ritira pure. Tanto il banco vince sempre.','Due sei, come le mie carte migliori.','Che mani fortunate. Quasi quasi le voglio al mio tavolo.'],
@@ -6205,7 +6209,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> 1ª vittoria Rubina (recluta leggendaria) oppure i Dadi della Dama (pugnale, in versione SR, UR o Mitica a caso), estratti a caso, più ${NT_FIC.win} fiches e diamanti; 2ª vittoria l'altro premio, più fiches e diamanti; a ogni vittoria anche un pezzo del set della Dama dei Dadi in versione SR, UR o Mitica (prima quelli che non hai); dalla 3ª ${NT_FIC.win3} fiches e più diamanti. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Variante 2), più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
  <li><b>Negozio del Casinò:</b> con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
