@@ -84,11 +84,11 @@ async function multiOpen(ids,title){const ov=$('pkov'),c=ensureC(),packs=ids.map
  moResults(got,title)}
 function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=>g.isNew).length,best=all.filter(g=>g.card.r>=4||g.isNew).sort((a,b)=>b.card.r-a.card.r||b.isNew-a.isNew).slice(0,12);
  const P=k=>got.length>1?`<h3 class="mobh">Busta ${k+1}</h3>`:'';
- ov.innerHTML=`<div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
+ ov.innerHTML=`<div class="moscroll"><div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
   ${best.length?`<div class="mobest">${best.map((g,k)=>`<div class="deal r${g.card.r}" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div>`:''}
   ${got.map((L,k)=>`${P(k)}<div class="mogrid">${L.map((g,j)=>`<div class="deal${g.card.r>=4?' hi':''}" style="--k:${Math.min(j,9)}">${cardFace(g.card,{isNew:g.isNew,small:1})}</div>`).join('')}</div>`).join('')}
-  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
- ov.classList.add('on');ov.scrollTop=0;
+  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p></div></div><div class="mofoot"><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
+ ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw&&typeof clReady==='function'&&clReady())openCL()}}
 /* apri una busta singola con un pagamento diverso dal timer */
 function busOpen(id,pay){const i=PACKS.findIndex(p=>p.id===id);if(i<0)return;pkPay=pay;openPack(i)}

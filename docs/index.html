@@ -1513,14 +1513,19 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .bagi b{display:block;font:900 15px Nunito;color:#ffe08a}.bagi small{color:#cfc4ee;font:700 12px Nunito}.bagbt{display:flex;gap:6px;margin-top:8px}.bagbt button{min-height:40px;flex:1}
 .bagempty{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:28px 10px;color:#e8dcff}.bagempty span{font-size:46px}.bagempty b{font:900 17px Nunito;color:#ffe08a}.bagempty small{font:700 13px Nunito;opacity:.85}
 .dic.dibus{background:none;display:grid;place-items:center}.dic.dibus img{width:100%;height:100%;object-fit:contain;border-radius:6px;background:#3a1250}
+.pkov:has(.moscroll){display:block;padding:0;overflow:hidden;touch-action:auto}
+.moscroll{position:absolute;inset:0;bottom:calc(76px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 10px) 12px 16px}
+.moscroll .mores{margin:0 auto}
+.mofoot{position:absolute;left:0;right:0;bottom:0;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(#08040f00,#08040fee 35%);display:grid}
+.mofoot .btn{width:min(480px,100%);margin:0 auto;min-height:50px}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.849 · aggiornato il 21/12/2026 20:48</div>
+<div id="verTag">v2.850 · aggiornato il 21/12/2026 20:49</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221204824';if(location.protocol==='file:')return;
+(function(){var B='20261221204910';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6657,11 +6662,11 @@ async function multiOpen(ids,title){const ov=$('pkov'),c=ensureC(),packs=ids.map
  moResults(got,title)}
 function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=>g.isNew).length,best=all.filter(g=>g.card.r>=4||g.isNew).sort((a,b)=>b.card.r-a.card.r||b.isNew-a.isNew).slice(0,12);
  const P=k=>got.length>1?`<h3 class="mobh">Busta ${k+1}</h3>`:'';
- ov.innerHTML=`<div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
+ ov.innerHTML=`<div class="moscroll"><div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
   ${best.length?`<div class="mobest">${best.map((g,k)=>`<div class="deal r${g.card.r}" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div>`:''}
   ${got.map((L,k)=>`${P(k)}<div class="mogrid">${L.map((g,j)=>`<div class="deal${g.card.r>=4?' hi':''}" style="--k:${Math.min(j,9)}">${cardFace(g.card,{isNew:g.isNew,small:1})}</div>`).join('')}</div>`).join('')}
-  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
- ov.classList.add('on');ov.scrollTop=0;
+  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p></div></div><div class="mofoot"><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
+ ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw&&typeof clReady==='function'&&clReady())openCL()}}
 /* apri una busta singola con un pagamento diverso dal timer */
 function busOpen(id,pay){const i=PACKS.findIndex(p=>p.id===id);if(i<0)return;pkPay=pay;openPack(i)}
