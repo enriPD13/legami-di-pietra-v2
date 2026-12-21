@@ -52,7 +52,7 @@ tg_m07, a heroine with snorkel mask and swim ring at the beach, wearing a modest
 
 tg_m08, a heroine sipping a fruit drink with a straw, wearing sunglasses and a straw hat, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
 
-tg_m09, a heroine with a backpack and a stack of books, back to school, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+tg_m09, an adult scholar heroine with a leather satchel and a stack of spellbooks, start of the magic academy year, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
 
 tg_m10, a heroine in a witch hat holding a jack-o-lantern pumpkin, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
 
