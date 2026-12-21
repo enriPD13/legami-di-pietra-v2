@@ -1,0 +1,61 @@
+# Traguardi (src/traguardi.js): una immagine per traguardo (tg_<id>) e una per mese (tg_m01…tg_m12). Tutte le eroine adulte, vestite, non sessualizzate.
+
+tg_win, a proud young warrior heroine in red armor raising a sword in victory, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_kill, a fierce huntress with a crossbow standing over a defeated cartoon slime monster, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_boss, a heroine wearing a big golden crown she just won, holding a broken horned helmet of a monster king, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_win3, a cheerful mage girl juggling three shining golden stars, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_skill, a sorceress casting a glowing blue spell from her open hand, sparkles around, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_weak, a focused archer girl with one eye closed aiming an arrow at a red bullseye target, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_chain6, a rogue girl holding a chain of six linked colorful hexagonal gems, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_sup, a heroine unleashing a huge radiant golden energy blast, hair flowing, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_open, an excited girl tearing open a glowing magic card pack with cards flying out, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_fuse, an alchemist girl with goggles pouring two bubbling potions together into a glowing flask, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_spend, a rich merchant lady throwing gold coins in the air, smiling, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_energy, a sporty heroine with a headband running fast, lightning bolt behind her, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_mis, a diligent girl ticking a checklist on a parchment scroll with a quill, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_hell, a brave heroine with a lantern descending stone stairs surrounded by red flames, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_plv, a veteran knight girl with scars and medals, thumbs up, confident grin, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_album, a collector girl hugging a big open album full of colorful cards, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_team, four tiny heroines hugging together as a team, red yellow blue green outfits, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_rare, a jeweler girl holding up a huge sparkling rainbow diamond with a magnifying glass, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, upper body bursting out of the frame, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m01, a heroine wrapped in a fluffy winter scarf and earmuffs, snowflakes, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m02, a heroine in a carnival mask with confetti and streamers, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m03, a heroine with a crown of yellow spring flowers, laughing, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m04, a heroine holding a small umbrella under light April rain drops, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m05, a heroine smelling a bouquet of roses, butterflies, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m06, a heroine eating a big ice cream cone under the summer sun, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m07, a heroine with snorkel mask and swim ring at the beach, wearing a modest one-piece sporty swimsuit with a t-shirt over it, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m08, a heroine sipping a fruit drink with a straw, wearing sunglasses and a straw hat, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m09, a heroine with a backpack and a stack of books, back to school, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m10, a heroine in a witch hat holding a jack-o-lantern pumpkin, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m11, a heroine holding a warm cup of tea with steam, cozy knitted sweater, autumn leaves, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
+
+tg_m12, a heroine in a red winter coat holding a wrapped gift box, snow and fairy lights, cute chibi fantasy character, bold flat cartoon illustration with thick clean outlines, vibrant colors, expressive face, head and shoulders portrait, mobile game achievement badge icon, centered, isolated on pure plain white background, no text, no numbers, no frame
