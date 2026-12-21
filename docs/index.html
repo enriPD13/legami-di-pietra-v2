@@ -1439,14 +1439,28 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .tgg1{margin-top:6px}
 .ntfi .xmfi{font-size:20px;color:#bfe9ff;text-shadow:0 0 6px #7fd4ff}.ntpay .xmfi{font-size:15px;color:#bfe9ff}
 .shi .evic .evemo{font-size:54px;line-height:1}
+/* Speciali: frammenti, galleria, cornici */
+.spxtop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 6px;padding:8px 10px;border-radius:12px;background:#0007;border:1.5px solid #e8b85a77;color:#fff;font:800 14px Nunito}
+.spxtop b{color:#ffe08a;font-size:17px}.spxtop .btn2{min-height:40px}
+.spxi{width:30px;display:grid;place-items:center;font-size:20px;flex:none}
+.spxgal{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 10px) 12px calc(env(safe-area-inset-bottom) + 12px);background:#000e}
+.spxgal img{max-width:100%;max-height:68vh;border-radius:14px;box-shadow:0 8px 30px #000}
+.spxcap{width:min(480px,100%);text-align:center;color:#fff}.spxcap b{display:block;font:900 19px Cinzel,serif;color:#ffe08a}.spxcap small{display:block;font:700 13px Nunito;color:#d8ccf5;margin-top:2px}
+.spxbt{display:flex;gap:8px;justify-content:center;margin-top:10px}.spxbt button{min-height:44px;padding:0 14px}
+.plb.fr-oro{border:2px solid #ffd36b;box-shadow:0 0 10px #ffd36b88}.plb.fr-brace{border:2px solid #ff5a2a;box-shadow:0 0 10px #ff5a2a99}
+.plb.fr-gelo{border:2px solid #7fd4ff;box-shadow:0 0 10px #7fd4ff99}.plb.fr-bosco{border:2px solid #3bd46a;box-shadow:0 0 10px #3bd46a99}
+.plb.fr-arc{border:2px solid #fff;box-shadow:0 0 10px #fff8;animation:rkhue 3s linear infinite}
+.shi.spxf{aspect-ratio:3/3.4}.spxfr{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),var(--nc)!important;border-radius:50%;inset:14% 20% 44%!important}
+.spxfr.fr-arc{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)!important}
+#v-shop .shh.spxh{display:block}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.806 · aggiornato il 21/12/2026 10:55</div>
+<div id="verTag">v2.807 · aggiornato il 21/12/2026 11:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221105516';if(location.protocol==='file:')return;
+(function(){var B='20261221110449';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3500,7 +3514,7 @@ function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof 
 /* ---- disegno carta ---- */
 function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
  const isVar=/^[van]:/.test(card.id),rkx=isVar?-1:card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
- return`<div class="cc r${card.r}${card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
+ return`<div class="cc r${isVar?7:card.r}${isVar?' fx-holo':card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
 function renderBuste(){const pr=$('buste').querySelector('.pkrow'),psl=pr?pr.scrollLeft:null;if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
@@ -6372,6 +6386,83 @@ if(EMO_RE&&typeof MutationObserver!=='undefined'){let q=new Set(),sch=false;
 if(ARTF.has('nt_ico_clessidra_oro.webp'))UIC.hgG='<img class="emo" src="img/nt_ico_clessidra_oro.webp" alt="">';
 if(ARTF.has('nt_ico_clessidra.webp'))UIC.hgS='<img class="emo" src="img/nt_ico_clessidra.webp" alt="">';
 UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.6 6.2 6.6.5-5 4.3 1.6 6.5L12 16.5 6.2 20l1.6-6.5-5-4.3 6.6-.5z"/><path d="M12 8.5v4M10 10.5h4"/></svg>';
+
+/* ================= SPECIALI: illustrazioni da collezionare, Frammenti di ricordo, Galleria =================
+   Carte (album «Speciali», cat 'spec', gruppo grp):
+     old  Lumen, Collezionista, Gnocco, Splendore (dalle buste)
+     sb:<boss>  Boss furiosi      ill_<boss>_v.jpg  → la prima vittoria in cui il boss entra in seconda fase (poi 25% a ogni ripetizione)
+     ss:<eroe>  Suprema alternativa sup_<eroe>_v.jpg → la prima volta che l'eroina usa la Suprema (poi 10%)
+     sp:<cap>   Paesaggi notturni  bg_<cap>_v.jpg   → finendo un livello notturno del capitolo, livelli 4-7 (poi 25%)
+   Ogni copia doppia diventa 3 Frammenti di ricordo (S.spx.fr): Bottega › Ricordi vende le Speciali mancanti già raggiungibili
+   e le cornici del badge giocatore. Galleria: la carta a tutto schermo con didascalia; «Usa come sfondo» cambia la home.
+   Bonus di collezione (scheda Abilità della squadra): ogni 10 Boss furiosi +1% danni ai boss; ogni 10 Paesaggi +1% oro dai
+   livelli; Suprema alternativa di un'eroina: la sua Suprema si carica il 5% più in fretta. */
+const SPX_DUP=3,SPX_COST=30,SPX_FR=[['oro',"Cornice d'oro",40,'#ffd36b'],['brace','Cornice di brace',60,'#ff5a2a'],['gelo','Cornice di gelo',60,'#7fd4ff'],['bosco','Cornice del bosco',60,'#3bd46a'],['arc','Cornice arcobaleno',150,'']];
+const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi notturni']];
+function spxS(){if(!S.spx){S.spx={fr:0,cf:'',own:{},bg:''};
+  const c=ensureC().cards;CARDS.filter(x=>x.cat==='spec').forEach(x=>{const n=c[x.id]||0;if(n>1){S.spx.fr+=(n-1)*SPX_DUP;c[x.id]=1}})}return S.spx}
+const spxChN=b=>{const m=/^c(\d+)/.exec(b);if(!m)return 'Evento di Natale';const C=CHAPTERS[+m[1]];return C?C.n:'Capitolo '+(+m[1])};
+const spxCh=b=>{const m=/^c(\d+)/.exec(b);return m?+m[1]:0};
+CARDS.filter(x=>x.cat==='spec').forEach(x=>x.grp='old');
+ARTF.forEach(f=>{let m;
+ if((m=/^ill_((?:c\d+|xm)_[bm])_v\.jpg$/.exec(f))){const b=m[1],e=EN[b]||Object.values(EN).find(q=>q.boss&&q.img===b);addCard({id:'sb:'+b,t:'npc',r:6,n:(e?e.n:'Boss')+' furioso',img:'img/'+f,pack:[],cat:'spec',grp:'sb',cap:spxChN(b),ch:spxCh(b)})}
+ else if((m=/^bg_((?:c\d+)|xm)_v\.jpg$/.exec(f))){const b=m[1];addCard({id:'sp:'+b,t:'npc',r:6,n:spxChN(b).replace(/^.*· /,'')+' di notte',img:'img/'+f,pack:[],cat:'spec',grp:'sp',cap:spxChN(b),ch:spxCh(b)})}
+ else if((m=/^sup_(\w+)_v\.jpg$/.exec(f))&&HERO[m[1]]){const h=HERO[m[1]];addCard({id:'ss:'+h.id,t:'npc',r:6,n:SUP[h.id]?SUP[h.id].n:'Suprema di '+h.name,img:'img/'+f,pack:[],cat:'spec',grp:'ss',cap:'Suprema alternativa di '+h.name,hero:h.id})}});
+/* doppioni → frammenti */
+{const g=grant;grant=function(card){const own=card&&card.cat==='spec'&&(ensureC().cards[card.id]||0)>0,r=g.apply(this,arguments);
+  if(own){ensureC().cards[card.id]=1;spxS().fr+=SPX_DUP;return{...r,note:`doppione: +${SPX_DUP} Frammenti di ricordo`}}return r}}
+function spxGet(id,p){const c=CARD[id];if(!c)return;const had=hasCard(c);if(had&&Math.random()>p)return;grant(c);save();
+ toast(had?`🧩 ${c.n}: doppione, +${SPX_DUP} Frammenti di ricordo`:`✨ Nuova Speciale: ${c.n}`)}
+/* sblocchi in battaglia */
+let spxBoss=new Set();
+{const ss=startStage;startStage=function(){spxBoss=new Set();return ss.apply(this,arguments)}}
+{const hf=hitFoe;hitFoe=function(f,dmg,el,big){if(f&&f.boss)dmg=Math.round(dmg*(1+spxBon().boss));const r=hf.call(this,f,dmg,el,big);if(f&&f.boss&&f.ph2)spxBoss.add(String(f.img).replace(/_v$/,''));return r}}
+{const fs=finishShow;finishShow=function(win,retired,rc){const st=stage,r=fs.apply(this,arguments);try{if(win&&st&&!retired){
+  const g=Math.round((st.gold||0)*spxBon().gold);if(g>0){S.gold+=g;setGold()}
+  spxBoss.forEach(b=>spxGet('sb:'+b,.25));if(st.bgv)spxGet('sp:'+st.bgv.replace(/_v$/,''),.25);spxBoss=new Set()}}catch(e){}return r}}
+{const sd=supDo;supDo=async function(u){try{if(u&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
+{const sa=supAdd;supAdd=function(u,v){return sa(u,u&&hasCard(CARD['ss:'+u.id]||{})?v*1.05:v)}}
+/* bonus di collezione */
+function spxBon(){const n=g=>CARDS.filter(x=>x.grp===g&&hasCard(x)).length,nb=n('sb'),np=n('sp');return{nb,np,boss:Math.floor(nb/10)/100,gold:Math.floor(np/10)/100,ss:CARDS.filter(x=>x.grp==='ss'&&hasCard(x)).map(x=>HERO[x.hero])}}
+function spxBonHTML(){const B=spxBon(),tb=CARDS.filter(x=>x.grp==='sb').length,tp=CARDS.filter(x=>x.grp==='sp').length;
+ return`<div class="abbon"><h3 class="sub">Bonus della collezione <small>dalle carte Speciali dell'album</small></h3>
+ <div class="tsk"><span class="spxi">👹</span><span><b>Boss furiosi · +${Math.round(B.boss*100)}% danni ai boss</b><small>${B.nb}/${tb} carte · +1% ogni 10</small></span></div>
+ <div class="tsk"><span class="spxi">🌙</span><span><b>Paesaggi notturni · +${Math.round(B.gold*100)}% oro dai livelli</b><small>${B.np}/${tp} carte · +1% ogni 10</small></span></div>
+ <div class="tsk"><span class="spxi">✦</span><span><b>Suprema alternativa · carica +5% più veloce</b><small>${B.ss.length?B.ss.map(h=>esc(h.name)).join(', '):'nessuna eroina ancora'}</small></span></div></div>`}
+{const ah=abilHTML;abilHTML=function(){return ah.apply(this,arguments)+spxBonHTML()}}
+/* album: sezione Speciali divisa in gruppi, con i frammenti in cima */
+{const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='spec')return ra.apply(this,arguments);const X=spxS();
+ const miss='<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span></div></div>';
+ return`<div class="spxtop"><span>🧩 <b>${X.fr}</b> Frammenti di ricordo</span><button type="button" class="btn2" id="spxShop">Bottega › Ricordi</button></div>
+ <p class="note">Le Speciali si sbloccano giocando: seconda fase dei boss, Mosse Supreme, livelli notturni (4-7). I doppioni diventano Frammenti di ricordo.</p>`+
+ SPX_G.map(([g,n])=>{const l=CARDS.filter(x=>x.grp===g);if(!l.length)return'';
+  return`<div class="alb"><h3><i style="background:#e8b85a"></i>${esc(n)}<span>${l.filter(hasCard).length} / ${l.length}</span></h3><div class="albgrid cgrid">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1})}</button>`:miss).join('')}</div></div>`}).join('')}}
+{const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('spxShop');if(b)b.onclick=()=>{shopTab='ric';show('shop')}}}
+/* Galleria */
+{const oc=openCard;openCard=function(id){const x=CARD[id];if(!x||x.cat!=='spec'||x.grp==='old')return oc.apply(this,arguments);const X=spxS(),f=$('fs');
+ f.innerHTML=`<div class="spxgal"><img src="${x.img}" alt=""><div class="spxcap"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small>
+  <div class="spxbt"><button type="button" class="btn2" id="spxBg">${X.bg===x.img?'Sfondo attuale ✔':'Usa come sfondo della home'}</button><button type="button" class="btn" id="spxX">Chiudi</button></div></div></div>`;
+ f.classList.add('on');f.onclick=null;
+ $('spxBg').onclick=ev=>{ev.stopPropagation();X.bg=X.bg===x.img?'':x.img;save();spxHome();openCard(id)};
+ $('spxX').onclick=ev=>{ev.stopPropagation();f.classList.remove('on');f.innerHTML='';f.onclick=()=>f.classList.remove('on')}}}
+function spxHome(){const h=document.getElementById('v-home');if(h)h.style.backgroundImage=S.spx&&S.spx.bg?`url(${S.spx.bg})`:''}
+/* cornice del badge giocatore */
+function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_FR.forEach(([k])=>b.classList.remove('fr-'+k));if(S.spx&&S.spx.cf)b.classList.add('fr-'+S.spx.cf)}
+{const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);spxFrame();return r}}
+{const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{spxS();spxHome();spxFrame()}catch(e){}return r}}
+/* Bottega › Ricordi */
+function spxReach(x){if(x.grp==='ss')return owned(HERO[x.hero]);if(x.grp==='sb')return x.ch?doneCh(x.ch):!!(S.ev&&S.ev.natale);if(x.grp==='sp')return x.ch?(x.ch<=4||doneCh(x.ch-1)):!!(S.ev&&S.ev.natale);return false}
+function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!=='old'&&!hasCard(x)&&spxReach(x));
+ const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):'🧩 '+p}</button></div></div>`};
+ return`<p class="note shn">🧩 <b>${X.fr}</b> Frammenti di ricordo · arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
+ <h3 class="shh spxh">Cornici</h3>${SPX_FR.map(fr).join('')}
+ <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>🧩 ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
+{const rs=renderShop;renderShop=function(){if(shopTab!=='ric')return rs.apply(this,arguments);const X=spxS();$('shop').innerHTML=spxShopHTML();
+ $('shop').querySelectorAll('[data-sps]').forEach(b=>b.onclick=()=>{const x=CARD[b.dataset.sps];if(!x||hasCard(x)||X.fr<SPX_COST)return;X.fr-=SPX_COST;grant(x);save();toast(x.n+' nell\'album');renderShop()});
+ $('shop').querySelectorAll('[data-spf]').forEach(b=>b.onclick=()=>{const F=SPX_FR.find(q=>q[0]===b.dataset.spf);if(!X.own[F[0]]){if(X.fr<F[2])return;X.fr-=F[2];X.own[F[0]]=1;X.cf=F[0]}else X.cf=X.cf===F[0]?'':F[0];save();spxFrame();renderShop()})}}
+{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=ric]')){const b=document.createElement('button');b.type='button';b.dataset.t='ric';b.setAttribute('aria-pressed','false');b.innerHTML='<i>🧩</i>Ricordi';
+ const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='ric';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
+{const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='shop'){const tb=document.querySelector('.shtabs');if(tb)tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===shopTab))}return r}}
 
 show('home');
 }

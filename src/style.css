@@ -1421,3 +1421,17 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .tgg1{margin-top:6px}
 .ntfi .xmfi{font-size:20px;color:#bfe9ff;text-shadow:0 0 6px #7fd4ff}.ntpay .xmfi{font-size:15px;color:#bfe9ff}
 .shi .evic .evemo{font-size:54px;line-height:1}
+/* Speciali: frammenti, galleria, cornici */
+.spxtop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 6px;padding:8px 10px;border-radius:12px;background:#0007;border:1.5px solid #e8b85a77;color:#fff;font:800 14px Nunito}
+.spxtop b{color:#ffe08a;font-size:17px}.spxtop .btn2{min-height:40px}
+.spxi{width:30px;display:grid;place-items:center;font-size:20px;flex:none}
+.spxgal{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 10px) 12px calc(env(safe-area-inset-bottom) + 12px);background:#000e}
+.spxgal img{max-width:100%;max-height:68vh;border-radius:14px;box-shadow:0 8px 30px #000}
+.spxcap{width:min(480px,100%);text-align:center;color:#fff}.spxcap b{display:block;font:900 19px Cinzel,serif;color:#ffe08a}.spxcap small{display:block;font:700 13px Nunito;color:#d8ccf5;margin-top:2px}
+.spxbt{display:flex;gap:8px;justify-content:center;margin-top:10px}.spxbt button{min-height:44px;padding:0 14px}
+.plb.fr-oro{border:2px solid #ffd36b;box-shadow:0 0 10px #ffd36b88}.plb.fr-brace{border:2px solid #ff5a2a;box-shadow:0 0 10px #ff5a2a99}
+.plb.fr-gelo{border:2px solid #7fd4ff;box-shadow:0 0 10px #7fd4ff99}.plb.fr-bosco{border:2px solid #3bd46a;box-shadow:0 0 10px #3bd46a99}
+.plb.fr-arc{border:2px solid #fff;box-shadow:0 0 10px #fff8;animation:rkhue 3s linear infinite}
+.shi.spxf{aspect-ratio:3/3.4}.spxfr{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),var(--nc)!important;border-radius:50%;inset:14% 20% 44%!important}
+.spxfr.fr-arc{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)!important}
+#v-shop .shh.spxh{display:block}
