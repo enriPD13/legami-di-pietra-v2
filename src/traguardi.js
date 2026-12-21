@@ -47,6 +47,7 @@ function tgDraw(){const top=document.getElementById('topbar');if(!top)return;let
  {const row=document.getElementById('plrow');if(row&&b.parentElement!==row)row.appendChild(b)}const tot=TG.reduce((x,a)=>x+tgTier(a),0);b.innerHTML=`<span class="tgi">🏆</span><b>${tot}/${TG.length*8}</b>`;b.classList.toggle('dot',tgReady());b.setAttribute('aria-label',`Traguardi: ${tot} gradi su ${TG.length*8}`)}
 /* ---- pagina Traguardi in stile «Achievements»: Sfida del mese, Premi (griglia di badge illustrati), Badge mensili ---- */
 const TG_MESI=['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+let tgTab='p';/* pagina aperta: p = Premi, m = Badge mensili */
 const TGM_GOAL=300;/* missioni giornaliere da completare nel mese per il badge mensile */
 const tgMk=()=>{const d=new Date(dToday()*864e5);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')};
 function tgMo(){const t=tgS();if(!t.mo)t.mo={};if(!t.mb)t.mb={};return t}
@@ -61,13 +62,15 @@ function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=T
  const years=[...new Set([yr,...Object.keys(T.mb).map(k=>+k.slice(0,4))])].sort((a,b)=>b-a);
  const cell=a=>{const g=tgTier(a);return`<button type="button" class="tga${tgGot(a)<g?' rdy':''}" data-tgo="${a.id}">${tgFig(a)}<b>${esc(a.n)}</b><small>${g} di 8</small></button>`};
  const mcell=(y,m)=>{const k=y+'-'+String(m+1).padStart(2,'0'),own=!!T.mb[k],cur=k===mk;return`<div class="tgm${cur?' cur':''}">${tgMFig(k,own?'on':'tgoff')}<b>${TG_MESI[m]}</b></div>`};
+ const mrdy=mok&&!T.mb[mk],prdy=TG.some(a=>tgTier(a)>tgGot(a));
  return`<div class="tgpage"><div class="tgh"><button type="button" class="ntclose" id="tgx" aria-label="Chiudi">‹</button><h2>Traguardi</h2><span class="tgtot">🏆 ${tot}/${TG.length*8}</span></div>
- <section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere entro fine mese per il badge del mese e un premio.</small>
+ <div class="tgtabs" role="tablist">${[['p','Premi',prdy],['m','Badge mensili',mrdy]].map(([k,n,d])=>`<button type="button" role="tab" aria-selected="${tgTab===k}" class="${tgTab===k?'on':''}${d?' dot':''}" data-tgt="${k}">${n}</button>`).join('')}</div>
+ ${tgTab==='m'?`<section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere entro fine mese per il badge del mese e un premio.</small>
   <div class="qbar"><i style="width:${Math.min(100,mv/TGM_GOAL*100)}%"></i><span>${Math.min(mv,TGM_GOAL)} / ${TGM_GOAL}</span></div>
-  ${mok&&!T.mb[mk]?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔</span>':''}</div></section>
- ${tgReady()?'<button type="button" class="btn wide tgallb" id="tgall">Ritira tutti i premi</button>':''}
- <h3 class="tgsh">Premi</h3><div class="tgg">${TG.map(cell).join('')}</div>
- ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>mcell(y,m)).join('')}</div>`).join('')}</div>`}
+  ${mrdy?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔</span>':''}</div></section>
+ ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>mcell(y,m)).join('')}</div>`).join('')}`
+ :`${prdy?'<button type="button" class="btn wide tgallb" id="tgall">Ritira tutti i premi</button>':''}
+ <div class="tgg tgg1">${TG.map(cell).join('')}</div>`}</div>`}
 /* scheda di un traguardo */
 function tgDet(a){const g=tgTier(a),got=tgGot(a),v=tgVal(a),nx=g<8?a.t[g]:a.t[7],prev=g?a.t[g-1]:0,pc=g>=8?100:Math.round((v-prev)/(nx-prev)*100);
  return`<div class="tgdet"><div class="tgdbox">${tgFig(a)}<h3>${esc(a.n)}</h3><p>${esc(a.d)}</p><small>Grado ${g} di 8${g?' · '+RK[g-1].n:''}</small>
@@ -83,6 +86,7 @@ function tgOpen(){const ov=$('pkov');let sc=0;const draw=(det)=>{const pg=ov.que
   $('tgx').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';tgDraw()};
   if($('tgall'))$('tgall').onclick=async()=>{await tgClaim(TG.filter(a=>tgGot(a)<tgTier(a)).map(a=>a.id));draw()};
   if($('tgmgo'))$('tgmgo').onclick=async()=>{const T=tgMo(),k=tgMk();if(T.mb[k]||(T.mo[k]||0)<TGM_GOAL)return;T.mb[k]=1;save();const L=tgMRw(),cards=[];for(const r of L){const c=await giveRw(r);if(c)cards.push(c)}save();setGold();await rwPop(L,'Badge di '+TG_MESI[+k.slice(5)-1]+'!');if(cards.length)await cardReveal(cards,{title:'Premio del mese',chest:1});draw()};
+  ov.querySelectorAll('[data-tgt]').forEach(b=>b.onclick=()=>{tgTab=b.dataset.tgt;sc=0;const pg=ov.querySelector('.tgpage');if(pg)pg.scrollTop=0;draw()});
   ov.querySelectorAll('[data-tgo]').forEach(b=>b.onclick=()=>draw(b.dataset.tgo));
   if($('tgdx'))$('tgdx').onclick=()=>draw();
   ov.querySelectorAll('[data-tg]').forEach(b=>b.onclick=async()=>{await tgClaim([b.dataset.tg]);draw(b.dataset.tg)})};draw()}
