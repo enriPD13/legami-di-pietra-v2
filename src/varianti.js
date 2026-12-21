@@ -10,8 +10,8 @@
 const bossV=f=>f&&f.boss&&!f.ph2&&ARTF.has('spr_'+f.img+'_v.webp');
 Object.values(EN).forEach(f=>{if(f.boss&&ARTF.has('spr_'+f.img+'_v.webp')&&!IMG[f.img+'_v']){IMG[f.img+'_v']=new Image();IMG[f.img+'_v'].dataset.src='img/spr_'+f.img+'_v.webp'}});
 {const hf=hitFoe;hitFoe=function(f,dmg,el,big){hf(f,dmg,el,big);
- if(bossV(f)&&!f.dead&&f.hp>0&&f.hp<=f.max/2){f.ph2=1;f.img=f.img+'_v';f.atk=Math.round(f.atk*1.15);
-  if(f.ill&&ARTF.has('ill_'+f.ill+'_v.jpg')){f.ill=f.ill+'_v';const sp=$('splash');sp.innerHTML=`<div><img src="img/ill_${f.ill}.jpg" alt=""><b>${esc(f.n)}</b><div class="note">Seconda fase · attacco +15%</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),1600)}
+ if(bossV(f)&&!f.dead&&f.hp>0&&f.hp<=f.max/2){f.ph2=1;f.img=f.img+'_v';f.atk=Math.round(f.atk*1.15);if(f.weak){const o=ELS.filter(e=>e!==f.weak);f.weak=o[Math.random()*o.length|0];setTimeout(()=>{if(!f.dead)float(f.x,f.y-f.h-34,'Nuova debolezza: '+EL[f.weak].n,EL[f.weak].c,1)},900)}/* seconda fase: la debolezza cambia elemento */
+  if(f.ill&&ARTF.has('ill_'+f.ill+'_v.jpg')){f.ill=f.ill+'_v';const sp=$('splash');sp.innerHTML=`<div><img src="img/ill_${f.ill}.jpg" alt=""><b>${esc(f.n)}</b><div class="note">Seconda fase · attacco +15% · debolezza: ${f.weak?EL[f.weak].n:'—'}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),1600)}
   burst(f.x,f.y-f.h*.5,'#ffffff',46,10);burst(f.x,f.y-f.h*.5,f.col||'#ff8a5a',36,8);float(f.x,f.y-f.h-10,'Seconda fase!','#ffd23a',1);shake=Math.max(shake,18);flash=.6}}}
 
 /* ---- costumi alternativi delle reclute: carta e chibi con lo stesso costume (alt_<id>Card.jpg, spr_alt_<id>.webp) ----
