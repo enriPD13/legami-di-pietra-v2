@@ -56,7 +56,7 @@ const tgArt=f=>typeof ARTF!=='undefined'&&ARTF.has(f)?'img/'+f:null;
 /* figura del badge: illustrazione tg_<id>.webp in una cornice del colore del grado; senza immagine, il simbolo */
 function tgFig(a){const g=tgTier(a),c=g===8?'#ff2a6a':g?RK[g-1].c:'#6a6580',im=tgArt('tg_'+a.id+'.webp'),nx=g<8?a.t[g]:a.t[7];
  return`<span class="tgf${g?'':' tgoff'}${g===8?' rb':''}" style="--tc:${c}"><span class="tgfr"></span>${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${a.ic}</i>`}<em>${(g?a.t[g-1]:nx).toLocaleString('it-IT')}</em></span>`}
-function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');
+function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+k.replace('-','')+'.webp')||tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');/* tg_m202612 = dicembre 2026, poi tg_m12 generico */
  return`<span class="tgmf ${st}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${TG_MESI[m].slice(0,3)}</i>`}</span>`}
 function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=TG.reduce((x,a)=>x+tgTier(a),0),yr=+mk.slice(0,4);
  const years=[...new Set([yr,...Object.keys(T.mb).map(k=>+k.slice(0,4))])].sort((a,b)=>b-a);

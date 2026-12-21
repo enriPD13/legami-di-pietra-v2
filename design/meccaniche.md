@@ -184,3 +184,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 21/12: carte Speciali nell'album: stessa finestra delle altre carte (carta grande da toccare per ingrandire, nome, tipo e copie possedute, dove si trova); tolte le stelline (★ di rarità e stelle di rango) da tutte le carte; «Paesaggi notturni» → «Paesaggi». Tolto il tasto «Usa come sfondo della home» (la scelta già fatta resta).
 - 21/12: scheda delle Speciali: tornato il pulsante «Usa come sfondo della home» / «Rimuovi dallo sfondo» (solo per le carte possedute).
 - 21/12: sfondo della home dalle Speciali: ora cambia davvero la schermata principale (lobby) e lo sfondo della pagina tramite la variabile --homebg; prima cambiava solo la schermata del titolo.
+- 21/12: badge mensili per anno: tg_m<aaaamm>.webp (es. tg_m202612), con ripiego su tg_m<mm>; prompt definitivi in prompt-traguardi.txt.

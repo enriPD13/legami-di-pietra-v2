@@ -1473,10 +1473,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.840 · aggiornato il 21/12/2026 14:59</div>
+<div id="verTag">v2.841 · aggiornato il 21/12/2026 17:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221145941';if(location.protocol==='file:')return;
+(function(){var B='20261221171553';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5961,7 +5961,7 @@ const tgArt=f=>typeof ARTF!=='undefined'&&ARTF.has(f)?'img/'+f:null;
 /* figura del badge: illustrazione tg_<id>.webp in una cornice del colore del grado; senza immagine, il simbolo */
 function tgFig(a){const g=tgTier(a),c=g===8?'#ff2a6a':g?RK[g-1].c:'#6a6580',im=tgArt('tg_'+a.id+'.webp'),nx=g<8?a.t[g]:a.t[7];
  return`<span class="tgf${g?'':' tgoff'}${g===8?' rb':''}" style="--tc:${c}"><span class="tgfr"></span>${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${a.ic}</i>`}<em>${(g?a.t[g-1]:nx).toLocaleString('it-IT')}</em></span>`}
-function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');
+function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+k.replace('-','')+'.webp')||tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');/* tg_m202612 = dicembre 2026, poi tg_m12 generico */
  return`<span class="tgmf ${st}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${TG_MESI[m].slice(0,3)}</i>`}</span>`}
 function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=TG.reduce((x,a)=>x+tgTier(a),0),yr=+mk.slice(0,4);
  const years=[...new Set([yr,...Object.keys(T.mb).map(k=>+k.slice(0,4))])].sort((a,b)=>b-a);
