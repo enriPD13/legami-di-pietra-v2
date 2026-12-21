@@ -101,7 +101,7 @@ function busOpen(id,pay){const i=PACKS.findIndex(p=>p.id===id);if(i<0)return;pkP
  row&&row.insertAdjacentHTML('afterend',`<div class="row2 x10row"><button type="button" class="btn x10b" id="x10"${c.hg<cost?' disabled':''}><span>Sbusto ×10</span><small>${UIC.hgG} ${cost}</small></button>${n?`<button type="button" class="btn2 bagb" id="bagGo">Borsa premi <b>${n}</b></button>`:''}</div>`);
  $('x10').onclick=()=>{const c2=ensureC();if(c2.hg<cost)return;c2.hg-=cost;save();multiOpen(Array(10).fill(P.id),'Sbusto ×10 · '+busName(P.id))};
  if($('bagGo'))$('bagGo').onclick=()=>openDaily('bag');
- const jb=box.querySelector('.pk[data-i="'+PACKS.findIndex(p=>p.jolly)+'"]'),rw=box.querySelector('.pkrow');if(jb){const a=jb.querySelector('.pkart');if(a)a.style.background=`#3a1250 url("${BUS_JOLLY_ART}") center/contain no-repeat`;if(rw&&rw.firstChild!==jb){const sl=rw.scrollLeft;rw.insertBefore(jb,rw.firstChild);rw.scrollLeft=sl}}
+ const jb=box.querySelector('.pk[data-i="'+PACKS.findIndex(p=>p.jolly)+'"]'),rw=box.querySelector('.pkrow');if(jb){const a=jb.querySelector('.pkart');if(a)a.style.background=`#3a1250 url("${BUS_JOLLY_ART}") center/${ARTF.has("pk_jolly.jpg")?"cover":"contain"} no-repeat`;if(rw&&rw.firstChild!==jb){const sl=rw.scrollLeft;rw.insertBefore(jb,rw.firstChild);rw.scrollLeft=sl}}
  const pkd=box.querySelector('.pkd');if(pkd)pkd.textContent=P.d+' · 10 carte per busta, anche equipaggiamenti ed eroine.'}}
 /* fx.js: l'apertura singola paga con pkPay e usa la busta da 10 */
 /* ---- Premi: schede «Borsa premi» e «Premi di accesso» ---- */

@@ -199,3 +199,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 21/12: immagini Variante Veneziana di Brace, Nerea, Silvana e Aurea (alt_<id>Card.jpg, spr_alt_<id>.webp; originali in art-raw/nt).
 - 21/12: Lucy (boss Epoca 1) resa coerente con lo sprite (capelli chiari): nuove ill_c04_b.jpg, ill_c04_b_v.jpg e seconda fase spr_c04_b_v.webp; IMGV 11.
 - 21/12: immagini dei Traguardi: 18 icone dei premi (tagliate da art-raw/tg/sheet_icone.png) e badge mensili tg_m202612 (Babbo Natale malvagio) e tg_m202701-12 (da sheet_badge2027.png); grigio scuro finché non conquistati; badge mostrati da dicembre 2026 (TGM_FROM).
+- 21/12: copertina della Busta Jolly (docs/img/pk_jolly.jpg, originale in art-raw/buste).
