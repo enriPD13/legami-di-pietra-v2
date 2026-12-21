@@ -524,7 +524,7 @@ function evShop(o){const ov=$('pkov'),pg=ov.querySelector('.ntcas'),sc=pg?pg.scr
  const card=it=>`<div class="shi${it.done?' sold':''}" style="--nc:${it.col||RK[0].c}${it.img?`;--sbg:url(${it.img})`:''}"><span class="shbg"></span>${!it.img&&it.ic?`<span class="shic evic">${it.ic}</span>`:''}<span class="shtop">${it.tag??'<span></span>'}${it.cls!=null?clsHex(it.cls,'cxh sm'):''}</span>
   <div class="shbot"><b>${esc(it.n)}</b><small>${it.done?'Già tuo ✔':esc(it.sub||'')}</small><button type="button" class="btn2 ntpay" data-ev="${it.id}"${it.done||it.dis||o.n<it.price?' disabled':''}>${it.done?'Posseduto':o.cur+' '+it.price}</button></div></div>`;
  ov.innerHTML=`<div class="ntcas${o.bg?' casart':''}"${o.bg?` style="--evbg:url(${o.bg})"`:''}><div class="ntch2"><button type="button" class="ntclose" id="evBack" aria-label="Indietro">‹</button><h2 class="ntttl sm"><span>${esc(o.title)}</span></h2><div class="ntfi">${o.cur}<b>${o.n}</b></div></div>
- ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
+ ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.filter(S_=>S_.items.length).map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.ntcas').scrollTop=sc;$('evBack').onclick=o.back;
  ov.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>o.buy(b.dataset.ev))}
 $('play').onclick=()=>show('lobby');

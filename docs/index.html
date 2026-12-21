@@ -1461,10 +1461,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.814 · aggiornato il 21/12/2026 11:28</div>
+<div id="verTag">v2.815 · aggiornato il 21/12/2026 11:41</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221112848';if(location.protocol==='file:')return;
+(function(){var B='20261221114117';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3401,7 +3401,7 @@ function evShop(o){const ov=$('pkov'),pg=ov.querySelector('.ntcas'),sc=pg?pg.scr
  const card=it=>`<div class="shi${it.done?' sold':''}" style="--nc:${it.col||RK[0].c}${it.img?`;--sbg:url(${it.img})`:''}"><span class="shbg"></span>${!it.img&&it.ic?`<span class="shic evic">${it.ic}</span>`:''}<span class="shtop">${it.tag??'<span></span>'}${it.cls!=null?clsHex(it.cls,'cxh sm'):''}</span>
   <div class="shbot"><b>${esc(it.n)}</b><small>${it.done?'Già tuo ✔':esc(it.sub||'')}</small><button type="button" class="btn2 ntpay" data-ev="${it.id}"${it.done||it.dis||o.n<it.price?' disabled':''}>${it.done?'Posseduto':o.cur+' '+it.price}</button></div></div>`;
  ov.innerHTML=`<div class="ntcas${o.bg?' casart':''}"${o.bg?` style="--evbg:url(${o.bg})"`:''}><div class="ntch2"><button type="button" class="ntclose" id="evBack" aria-label="Indietro">‹</button><h2 class="ntttl sm"><span>${esc(o.title)}</span></h2><div class="ntfi">${o.cur}<b>${o.n}</b></div></div>
- ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
+ ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.filter(S_=>S_.items.length).map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.ntcas').scrollTop=sc;$('evBack').onclick=o.back;
  ov.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>o.buy(b.dataset.ev))}
 $('play').onclick=()=>show('lobby');
@@ -6147,23 +6147,25 @@ const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
 
 /* ---- Fiches e Negozio del Casinò ---- */
 const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
-const NT_COST={w:600,p:250,copy:300,v1:900,v2:900};
+const NT_COST={w:600,p:250,copy:300,v1:900,v2:900,ven:700};
+const NT_VEN=new Set(['rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
  NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:(it.atk?'ATK +'+it.atk:'HP +'+it.hp)+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
  const ca=ensureC().cards,img=u=>`<span class="ntsart" style="background-image:url(${u})"></span>`;
  L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',img:A.rubinaCard,art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
  if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
- if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
+ if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Veneziana',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
+ NT_VEN4.forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2',
- it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:4,price:o.c,done:o.done}};
+ it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:4,price:o.c,done:o.done}};
  evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>ntDraw(),
   note:'Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.',
-  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i').map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i').map(it)}],
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i').map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.id.startsWith('ven:')).map(it)},{h:'Variante Veneziana',sub:'costumi del Carnevale per le eroine della Valle',items:L.filter(o=>o.id.startsWith('ven:')).map(it)}],
   buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
    N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
-   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
+   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':o.id.startsWith('ven:')?'a:'+o.id.slice(4):'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
 
 /* ---- premi della partita ---- */
 async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}
@@ -6185,7 +6187,8 @@ function ntPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().card
  NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
  if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});
- if(CARD['a:rubina']&&!(ca['a:rubina']>0))L.push({go:()=>{const g=cosGrant('a:rubina');return{t:'Rubina · Variante 2',card:CARD['a:rubina'],isNew:g.isNew}}});
+ if(CARD['a:rubina']&&!(ca['a:rubina']>0))L.push({go:()=>{const g=cosGrant('a:rubina');return{t:'Rubina · Veneziana',card:CARD['a:rubina'],isNew:g.isNew}}});
+ NT_VEN4.forEach(id=>{if(CARD['a:'+id]&&!(ca['a:'+id]>0))L.push({go:()=>{const g=cosGrant('a:'+id);return{t:HERO[id].name+' · Veneziana',card:CARD['a:'+id],isNew:g.isNew}}})});
  return L}
 
 /* ---- Rubina commenta: fumetto sopra il tabellone (doppi, pedine mangiate, caselle premio) ---- */
@@ -6299,7 +6302,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Variante 2), più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Veneziana) e le Veneziane di Brace, Nerea, Silvana e Aurea, più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
  <li><b>Negozio del Casinò:</b> con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
@@ -6326,13 +6329,13 @@ function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)
 /* ================= COSTUMI (dal 19/12) =================
    Ogni personaggio ha UNA sola carta (linea di rarità 'h'). Le varianti sono costumi:
    - v  Variante 1      (carta 'v:id', album «Variante 1», arte v1_<id>Card.jpg / chibi)
-   - a  Variante 2      (carta 'a:id', album «Variante 2», arte alt_<id>Card.jpg / spr_alt_<id>.webp; si sblocca alla carta base Super rara)
+   - a  Variante 2      (carta 'a:id', album «Variante Veneziana», arte alt_<id>Card.jpg / spr_alt_<id>.webp; si sblocca alla carta base Super rara)
    - x  Natalizia       (carta 'n:id', album «Natalizia», si compra nel negozio dell'evento di Natale)
    Ogni carta costume che arriva (busta, premio, acquisto, sblocco) vale 1 copia Comune della carta base: si fonde con e come una carta normale.
    Il costume si indossa dalla scheda del personaggio (S.heroes[id].cos = '' | 'v' | 'a' | 'x'): cambia illustrazione e chibi e dà un bonus
    alle statistiche = base del tipo × fascino del personaggio (massimo +18%).
    Migrazione (S.cosmig): le copie e le rarità della vecchia linea Variante si sommano alla carta base; Variante/costume indossati restano indossati. */
-const COS={v:{n:'Variante 1',ic:'✦',b:.12,card:id=>'v:'+id},a:{n:'Variante 2',ic:'🎭',b:.08,card:id=>'a:'+id},x:{n:'Natalizia',ic:'🎄',b:.06,card:id=>'n:'+id}};
+const COS={v:{n:'Variante 1',ic:'✦',b:.12,card:id=>'v:'+id},a:{n:'Veneziana',ic:'🎭',b:.08,card:id=>'a:'+id},x:{n:'Natalizia',ic:'🎄',b:.06,card:id=>'n:'+id}};
 const COS_ORD=['v','a','x'];
 /* fascino: ×1,5 protagoniste e reclute leggendarie (r 4), ×1,25 reclute r 3, ×1 le altre. Correzioni a mano in COS_FASC */
 const COS_FASC={brace:1.5,nerea:1.5,silvana:1.5,aurea:1.5,rubina:1.5,befana:1.25};
@@ -6349,14 +6352,14 @@ const cosArt=(h,k)=>k==='v'?v1Card(h):k==='a'?'img/alt_'+h.id+'Card.jpg':k==='x'
 /* immagine standard (l'album mostra sempre questa) */
 function baseArt(h){const st=S.heroes[h.id];if(!st)return heroArt(h);const c=st.cos;st.cos='';const a=heroArt(h);st.cos=c;return a}
 /* carte album dei costumi natalizi e alternativi */
-ACAT.splice(ACAT.findIndex(a=>a[0]==='v1')+1,0,['cos','Variante 2'],['xmas','Natalizia']);
+ACAT.splice(ACAT.findIndex(a=>a[0]==='v1')+1,0,['cos','Variante Veneziana'],['xmas','Natalizia']);
 if(typeof XM_SKIN!=='undefined')XM_SKIN.forEach(([id])=>{const h=HERO[id];if(h)addCard({id:'n:'+id,t:'hero',r:7,n:h.name+' · Natalizia',hero:id,img:(typeof skinCard==='function'&&skinCard(id))||A[h.card],pack:[],cat:'xmas',fx:'holo'})});
-HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Variante 2',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
+HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Veneziana',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
 /* arriva una carta costume: segna il costume come posseduto e aggiunge 1 copia Comune alla carta base */
 function cosGrant(cid){const x=CARD[cid],c=ensureC();if(!x)return{card:x,isNew:false};const isNew=!(c.cards[cid]>0);c.cards[cid]=1;c.cards['h:'+x.hero]=(c.cards['h:'+x.hero]||0)+1;save();return{card:x,isNew}}
 {const g0=grant;grant=function(x){if(x&&x.t==='hero'&&/^[van]:/.test(x.id))return cosGrant(x.id);return g0.apply(this,arguments)}}
 /* il costume alternativo si sblocca quando la carta base arriva a Super rara: la carta entra nell'album */
-function cosSync(){let ch=0;HEROES.forEach(h=>{if(owned(h)&&typeof altOpen==='function'&&altOpen(h)&&CARD['a:'+h.id]&&!(ensureC().cards['a:'+h.id]>0)){cosGrant('a:'+h.id);ch=1}});if(ch)save()}
+function cosSync(){let ch=0;HEROES.forEach(h=>{if(owned(h)&&typeof altOpen==='function'&&altOpen(h)&&!(typeof NT_VEN!=='undefined'&&NT_VEN.has(h.id))&&CARD['a:'+h.id]&&!(ensureC().cards['a:'+h.id]>0)){cosGrant('a:'+h.id);ch=1}});if(ch)save()}
 /* migrazione dei salvataggi */
 (function(){if(!S||S.cosmig)return;const c=ensureC(),X=S.ev&&S.ev.natale;
  HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st)return;

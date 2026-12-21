@@ -31,7 +31,7 @@ KEYS = ['bg', 'map', 'mob0', 'mob1', 'mob2', 'mob3', 'mob0_carta', 'mob1_carta',
         'recluta_carta', 'recluta_chibi', 'recluta_suprema', 'recluta_v1_carta', 'recluta_v1_chibi']
 CKEYS = ['recluta_alt_carta', 'recluta_alt_chibi']   # costume alternativo della recluta del capitolo
 XKEYS = ['reboss_sprite', 'reboss_carta', 'babbo_vero', 'krampus', 'pinolo'] + [f'costume_{h}_{t}' for h in ('brace', 'nerea', 'silvana', 'aurea') for t in ('carta', 'chibi')]
-NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone', 'titolo', 'casino'] + ['ico_' + k for k in ('oro','diamanti','energia','clessidra','oggetto','carta','lanci','avanti','indietro','scambio','tempo','regole','scudo','casa','fiche')]   # minigioco Non t'arrabbiare (src/dadi.js)
+NKEYS = ['rubina_carta', 'rubina_chibi', 'rubina_suprema', 'rubina_v1_carta', 'rubina_v1_chibi', 'rubina_alt_carta', 'rubina_alt_chibi', 'tabellone', 'titolo', 'casino'] + [f'veneziana_{h}_{t}' for h in ('brace','nerea','silvana','aurea') for t in ('carta','chibi')] + ['ico_' + k for k in ('oro','diamanti','energia','clessidra','oggetto','carta','lanci','avanti','indietro','scambio','tempo','regole','scudo','casa','fiche')]   # minigioco Non t'arrabbiare (src/dadi.js)
 CAP = json.load(open(os.path.join(ROOT, 'tools', 'grafica', 'capitoli.json')))
 EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
@@ -86,6 +86,12 @@ def dadi_extra(key, path, flip):
     elif key == 'rubina_v1_carta': IMP.fit(im, 400, 600, D + 'v1_rubinaCard.jpg', top=True)
     elif key == 'rubina_alt_carta': IMP.fit(im, 400, 600, D + 'alt_rubinaCard.jpg', top=True)
     elif key == 'tabellone': IMP.fit(im, 720, 720, D + 'nt_board.jpg')
+    elif key.startswith('veneziana_'):
+        h, t = key.split('_')[1:3]
+        if t == 'carta': IMP.fit(im, 400, 600, D + f'alt_{h}Card.jpg', top=True)
+        else:
+            im.save(os.path.join(ROOT, 'art-raw', 'sprites', f'spr_alt_{h}.png'))
+            subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'cut_sprite.py'), f'alt_{h}'], check=True)
     elif key == 'casino': IMP.fit(im, 900, 1600, D + 'nt_casino.jpg')
     elif key == 'titolo' or key.startswith('ico_'):
         nt_trasparente(path, flip, D + 'nt_' + key + '.webp', 720 if key == 'titolo' else 160)
