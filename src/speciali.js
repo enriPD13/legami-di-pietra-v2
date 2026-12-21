@@ -64,7 +64,8 @@ const SPX_SRC={old:x=>(x.pack||[]).map(p=>(PACKS.find(q=>q.id===p)||{}).n).filte
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  if($('spxBg'))$('spxBg').onclick=()=>{const X=spxS();X.bg=X.bg===x.img?'':x.img;save();spxHome();toast(X.bg?'Sfondo della home cambiato':'Sfondo originale ripristinato');openCard(id)};
  $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}}
-function spxHome(){const h=document.getElementById('v-home');if(h)h.style.backgroundImage=S.spx&&S.spx.bg?`url(${S.spx.bg})`:''}
+function spxHome(){const r=document.documentElement.style;if(S.spx&&S.spx.bg)r.setProperty('--homebg',`url("${S.spx.bg}")`);else r.removeProperty('--homebg')}/* sfondo di lobby, schermata iniziale e pagina */
+try{spxS();spxHome()}catch(e){}
 /* cornice del badge giocatore */
 function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_FR.forEach(([k])=>b.classList.remove('fr-'+k));if(S.spx&&S.spx.cf)b.classList.add('fr-'+S.spx.cf)}
 {const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);spxFrame();return r}}

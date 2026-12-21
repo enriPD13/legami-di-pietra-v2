@@ -183,3 +183,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 21/12: seconda fase dei boss: oltre a +15% attacco la debolezza cambia in un altro elemento a caso (scritta «Nuova debolezza: …» e nello splash della seconda fase).
 - 21/12: carte Speciali nell'album: stessa finestra delle altre carte (carta grande da toccare per ingrandire, nome, tipo e copie possedute, dove si trova); tolte le stelline (★ di rarità e stelle di rango) da tutte le carte; «Paesaggi notturni» → «Paesaggi». Tolto il tasto «Usa come sfondo della home» (la scelta già fatta resta).
 - 21/12: scheda delle Speciali: tornato il pulsante «Usa come sfondo della home» / «Rimuovi dallo sfondo» (solo per le carte possedute).
+- 21/12: sfondo della home dalle Speciali: ora cambia davvero la schermata principale (lobby) e lo sfondo della pagina tramite la variabile --homebg; prima cambiava solo la schermata del titolo.

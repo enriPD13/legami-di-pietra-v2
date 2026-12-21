@@ -47,7 +47,7 @@ section{display:none;padding:0 12px 16px}section.on{display:block}
 #v-team{background-image:linear-gradient(#120b2200 0,#120b2255 120px,#120b22e8 330px,#120b22f5),url(img/bg_team.jpg);background-size:100% auto;background-repeat:no-repeat;background-color:#120b22}
 #v-shop{background-image:linear-gradient(#120b2200 0,#120b2244 120px,#120b22e8 330px,#120b22f5),url(img/bg_shop.jpg);background-size:100% auto;background-repeat:no-repeat;background-color:#120b22}
 .banner{min-height:150px;display:flex;align-items:flex-end;padding:0 6px 12px}.banner h2{font-size:28px;text-shadow:0 3px 0 #000,0 0 18px #000}
-#v-home{position:relative;min-height:calc(100vh - 70px);margin:0 8px 8px;border-radius:18px;overflow:hidden;background:#1b1347 url(img/bg_menu.jpg) center/cover;display:none;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:24px 20px 40px}
+#v-home{position:relative;min-height:calc(100vh - 70px);margin:0 8px 8px;border-radius:18px;overflow:hidden;background:#1b1347 var(--homebg,url(img/bg_menu.jpg)) center/cover;display:none;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:24px 20px 40px}
 #v-home.on{display:flex}
 #v-home::before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 45%,#120b22d0 80%,#120b22)}
 #v-home>*{position:relative}
@@ -146,7 +146,7 @@ section{display:none;padding:0 12px 16px}section.on{display:block}
 
 /* menu principale ricostruito dalla struttura originale (mainpage/main.plist): risorse in alto, barra novità, sfere principali, colonna laterale, barra inferiore */
 #v-lobby{padding:0 8px 8px}
-.lob{position:relative;min-height:calc(100vh - 150px);border-radius:18px;overflow:hidden;border:2px solid #e8b85a88;background:#1b1347 url(img/bg_menu.jpg) center 20%/cover;box-shadow:0 0 0 4px #00000066}
+.lob{position:relative;min-height:calc(100vh - 150px);border-radius:18px;overflow:hidden;border:2px solid #e8b85a88;background:#1b1347 var(--homebg,url(img/bg_menu.jpg)) center 20%/cover;box-shadow:0 0 0 4px #00000066}
 .lob::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a061400 40%,#0a0614b0 78%,#0a0614e0);pointer-events:none}
 .lob>*{position:absolute;z-index:1}
 .top{top:10px;left:10px;right:10px;display:flex;flex-direction:column;gap:8px}
@@ -836,7 +836,7 @@ nav{z-index:40!important}
 body.full header{display:none!important}
 body.full .app{overflow:hidden!important;padding:0!important;width:100%!important;max-width:none!important}
 body.full #v-home.on{position:fixed;inset:0;margin:0;border-radius:0;min-height:0;height:100%;padding:calc(20px + env(safe-area-inset-top)) 20px calc(30px + env(safe-area-inset-bottom));box-sizing:border-box;background-position:center}
-body.full #v-lobby.on{position:fixed;inset:0;margin:0;height:100%;min-height:0;background:#1b1347 url(img/bg_menu.jpg) center 20%/cover;display:flex;flex-direction:column}
+body.full #v-lobby.on{position:fixed;inset:0;margin:0;height:100%;min-height:0;background:#1b1347 var(--homebg,url(img/bg_menu.jpg)) center 20%/cover;display:flex;flex-direction:column}
 body.full #v-lobby.on .lob{flex:none;height:calc(100% - 52px - var(--sb));border:none;border-radius:0;box-shadow:none;background:none}
 body.full .lob .top{top:calc(10px + env(safe-area-inset-top))}
 body.full nav{background:linear-gradient(#120b2200,#120b2299 45%)!important;border-top:none;-webkit-backdrop-filter:none;backdrop-filter:none}
@@ -889,7 +889,7 @@ body.full nav{background:linear-gradient(#120b2200,#120b2299 45%)!important;bord
 .dsc{color:#ffd36b}.dsc.got{color:#7dff9a}
 .iset{display:block;font-size:11px;color:#ffd36b;margin-top:2px}
 .gak.set i{background:#3a2a10;color:#ffd36b}
-html:has(body.full),body.full{background:#120b22 url(img/bg_menu.jpg) center/cover no-repeat}
+html:has(body.full),body.full{background:#120b22 var(--homebg,url(img/bg_menu.jpg)) center/cover no-repeat}
 #verTag{position:fixed;left:0;right:0;bottom:calc(4px + env(safe-area-inset-bottom));text-align:center;font:10px/1.2 Nunito,system-ui,sans-serif;color:#fff8;letter-spacing:.3px;pointer-events:none;z-index:5;display:none;text-shadow:0 1px 2px #000a}
 body.full #verTag{display:block}
 body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left;left:10px}
@@ -1473,10 +1473,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.838 · aggiornato il 21/12/2026 14:50</div>
+<div id="verTag">v2.839 · aggiornato il 21/12/2026 14:57</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221145058';if(location.protocol==='file:')return;
+(function(){var B='20261221145705';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6473,7 +6473,8 @@ const SPX_SRC={old:x=>(x.pack||[]).map(p=>(PACKS.find(q=>q.id===p)||{}).n).filte
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  if($('spxBg'))$('spxBg').onclick=()=>{const X=spxS();X.bg=X.bg===x.img?'':x.img;save();spxHome();toast(X.bg?'Sfondo della home cambiato':'Sfondo originale ripristinato');openCard(id)};
  $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}}
-function spxHome(){const h=document.getElementById('v-home');if(h)h.style.backgroundImage=S.spx&&S.spx.bg?`url(${S.spx.bg})`:''}
+function spxHome(){const r=document.documentElement.style;if(S.spx&&S.spx.bg)r.setProperty('--homebg',`url("${S.spx.bg}")`);else r.removeProperty('--homebg')}/* sfondo di lobby, schermata iniziale e pagina */
+try{spxS();spxHome()}catch(e){}
 /* cornice del badge giocatore */
 function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_FR.forEach(([k])=>b.classList.remove('fr-'+k));if(S.spx&&S.spx.cf)b.classList.add('fr-'+S.spx.cf)}
 {const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);spxFrame();return r}}
