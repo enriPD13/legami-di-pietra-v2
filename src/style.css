@@ -1450,3 +1450,4 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .vdone{position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);padding:2px 12px;border-radius:999px;background:linear-gradient(#ffd36b,#e8a73a);color:#2a1600;font:900 12px Nunito;white-space:nowrap}
 .vbody{padding:14px 10px 12px}
 .vtit.sm{font-size:15px;line-height:1.2}
+.cc .rst,.card.nk .rst,.itl.nk .rst{display:none}

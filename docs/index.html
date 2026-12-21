@@ -1468,14 +1468,15 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .vdone{position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);padding:2px 12px;border-radius:999px;background:linear-gradient(#ffd36b,#e8a73a);color:#2a1600;font:900 12px Nunito;white-space:nowrap}
 .vbody{padding:14px 10px 12px}
 .vtit.sm{font-size:15px;line-height:1.2}
+.cc .rst,.card.nk .rst,.itl.nk .rst{display:none}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.834 · aggiornato il 21/12/2026 14:02</div>
+<div id="verTag">v2.835 · aggiornato il 21/12/2026 14:37</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221140210';if(location.protocol==='file:')return;
+(function(){var B='20261221143702';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3530,7 +3531,7 @@ function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof 
 /* ---- disegno carta ---- */
 function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
  const isVar=/^[van]:/.test(card.id),rkx=isVar?-1:card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
- return`<div class="cc r${isVar?7:card.r}${isVar?' fx-holo':card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
+ return`<div class="cc r${isVar?7:card.r}${isVar?' fx-holo':card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar||(card.r>=5&&card.r<=7)?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
 function renderBuste(){const pr=$('buste').querySelector('.pkrow'),psl=pr?pr.scrollLeft:null;if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
@@ -6420,7 +6421,7 @@ UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="cur
 const SPX_DUP=3,SPX_COST=30,SPX_FR=[['oro',"Cornice d'oro",40,'#ffd36b'],['brace','Cornice di brace',60,'#ff5a2a'],['gelo','Cornice di gelo',60,'#7fd4ff'],['bosco','Cornice del bosco',60,'#3bd46a'],['arc','Cornice arcobaleno',150,'']];
 const SPX_SUPN={"agnese": "Sabba di Benevento", "albane": "Pioggia di sassi di Roche", "alessandro": "Falange di Gaugamela", "antarah": "Il canto del cavaliere nero", "arendt": "Banalità infranta", "artu": "Excalibur risorta", "augusto": "Pax Augusta", "aurore": "Colpo della dama di Valmont", "bradamante": "Carica dell'ippogrifo", "caterina": "Fiamma di Siena", "cavour": "L'Italia è fatta", "cerulario": "Scisma dei cieli", "clelia": "Il ponte crolla", "cole": "Mezzogiorno di fuoco", "colombo": "Rotta delle tre caravelle", "crisanto": "Tessera d'oceano", "cristinabelgiojoso": "Barricate di Milano", "curie": "Luce del radio", "dartagnan": "Tutti per uno", "dhuoda": "Lezione della madre", "dihya": "Fuoco dell'Aurès", "elenaflavia": "La Vera Croce", "elizabethfry": "Le porte di Newgate", "elizabethlavenza": "Tempesta sul Lemano", "eracle": "Tredicesima fatica", "fioccogiada": "Bufera di giada", "galileo": "Il cannocchiale di Giove", "gandhi": "La forza della verità", "giustiniani": "Difesa del Bosforo", "gorbaciov": "Caduta del muro", "guanyu": "Il dio della guerra", "gulliver": "Il gigante si sveglia", "harriet": "La ferrovia sotterranea", "ichabod": "Il cavaliere senza testa", "ida": "Notte in trincea", "ilse": "Fuga sui tetti", "ipazia": "Geometria delle stelle", "jackcalloway": "Il tempio perduto", "jeanvaljean": "I candelabri del vescovo", "katharina": "La porta di Wittenberg", "kennedy": "Siamo andati sulla Luna", "khwarizmi": "L'equazione perfetta", "kollontaj": "Ottobre rosso", "lagertha": "Lo scudo di Kattegat", "leif": "Terra oltre il mare", "leonardo": "La macchina volante", "linchong": "Rivolta di Liangshan", "liqingzhao": "Ci dei fiori caduti", "luigixiv": "Il Re Sole", "maitreyi": "L'immortalità di Yajnavalkya", "malika": "Inchiostro del deserto", "malinche": "Il ponte delle lingue", "mara": "La sultana di pace", "margot": "Doppio gioco", "matilde": "Il perdono di Canossa", "munchhausen": "Sulla palla di cannone", "nancywake": "Il volo del Topo bianco", "nayeli": "Sole di mezzogiorno", "nemo": "Ventimila leghe", "nia": "Sciame dorato", "odoacre": "Ultimo imperatore", "okuni": "Il palcoscenico del fiume", "olympe": "Dichiarazione delle donne", "pericle": "L'età d'oro di Atene", "ramiro": "La grande truffa", "rashid": "Lama del silenzio", "rexvalentine": "Missione atomica", "richelieu": "L'eminenza rossa", "rosalia": "Il valzer del ventaglio", "saladino": "La riconquista di Gerusalemme", "sherazade": "Mille e una notte", "simplicius": "La ruota della fortuna", "sofonisba": "Il calice di Cirta", "sohayato": "Kamikaze", "sorghaghtani": "La madre dei khan", "talestri": "Regina delle Amazzoni", "tancredi": "Raffica della balestra", "teodolinda": "La corona di ferro", "teodora": "La porpora è il miglior sudario", "teofano": "Il codice purpureo", "titocallido": "Pollice verso", "vedovaqing": "La flotta di cinabro", "vera": "Il treno della neve", "voltaire": "Il migliore dei mondi possibili", "washington": "Il Delaware ghiacciato", "wilson": "La Società delle Nazioni", "wukong": "Il bastone del mare", "zero": "Sistema violato", "zhangqian": "Oltre le montagne celesti"};/* nomi della seconda Suprema per chi non ha una Mossa Suprema */
 const accOpen={best:new Set(),item:new Set(),spec:new Set()};
-const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi notturni']];
+const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi']];
 function spxS(){if(!S.spx){S.spx={fr:0,cf:'',own:{},bg:''};
   const c=ensureC().cards;CARDS.filter(x=>x.cat==='spec').forEach(x=>{const n=c[x.id]||0;if(n>1){S.spx.fr+=(n-1)*SPX_DUP;c[x.id]=1}})}return S.spx}
 const spxChN=b=>{const m=/^c(\d+)/.exec(b);if(!m)return 'Evento di Natale';const C=CHAPTERS[+m[1]];return C?C.n:'Capitolo '+(+m[1])};
@@ -6451,7 +6452,7 @@ function spxBon(){const n=g=>CARDS.filter(x=>x.grp===g&&hasCard(x)).length,nb=n(
 function spxBonHTML(){const B=spxBon(),tb=CARDS.filter(x=>x.grp==='sb').length,tp=CARDS.filter(x=>x.grp==='sp').length;
  return`<div class="abbon"><h3 class="sub">Bonus della collezione <small>dalle carte Speciali dell'album</small></h3>
  <div class="tsk"><span class="spxi">👹</span><span><b>Boss furiosi · +${Math.round(B.boss*100)}% danni ai boss</b><small>${B.nb}/${tb} carte · +1% ogni 10</small></span></div>
- <div class="tsk"><span class="spxi">🌙</span><span><b>Paesaggi notturni · +${Math.round(B.gold*100)}% oro dai livelli</b><small>${B.np}/${tp} carte · +1% ogni 10</small></span></div>
+ <div class="tsk"><span class="spxi">🌙</span><span><b>Paesaggi · +${Math.round(B.gold*100)}% oro dai livelli</b><small>${B.np}/${tp} carte · +1% ogni 10</small></span></div>
  <div class="tsk"><span class="spxi">✦</span><span><b>Suprema alternativa · carica +5% più veloce</b><small>${B.ss.length?B.ss.map(h=>esc(h.name)).join(', '):'nessuna eroina ancora'}</small></span></div></div>`}
 {const ah=abilHTML;abilHTML=function(){return ah.apply(this,arguments)+spxBonHTML()}}
 /* album: sezione Speciali divisa in gruppi, con i frammenti in cima */
@@ -6465,13 +6466,12 @@ function spxBonHTML(){const B=spxBon(),tb=CARDS.filter(x=>x.grp==='sb').length,t
    <span class="vcnt"><b>${own}</b>/${l.length}</span><span class="vchev" aria-hidden="true">⌄</span>${done?'<span class="vdone">Completata!</span>':''}</button>
    ${op?`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1})}</button>`:miss).join('')}</div>`:''}</div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('spxShop');if(b)b.onclick=()=>{shopTab='ric';show('shop')}}}
-/* Galleria */
-{const oc=openCard;openCard=function(id){const x=CARD[id];if(!x||x.cat!=='spec'||x.grp==='old')return oc.apply(this,arguments);const X=spxS(),f=$('fs');
- f.innerHTML=`<div class="spxgal"><img src="${x.img}" alt=""><div class="spxcap"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small>
-  <div class="spxbt"><button type="button" class="btn2" id="spxBg">${X.bg===x.img?'Sfondo attuale ✔':'Usa come sfondo della home'}</button><button type="button" class="btn" id="spxX">Chiudi</button></div></div></div>`;
- f.classList.add('on');f.onclick=null;
- $('spxBg').onclick=ev=>{ev.stopPropagation();X.bg=X.bg===x.img?'':x.img;save();spxHome();openCard(id)};
- $('spxX').onclick=ev=>{ev.stopPropagation();f.classList.remove('on');f.innerHTML='';f.onclick=()=>f.classList.remove('on')}}}
+/* scheda della carta Speciale: stessa finestra delle altre carte dell'album (carta grande, nome, possedute, dove si trova; tocca per ingrandire) */
+const SPX_SRC={old:x=>(x.pack||[]).map(p=>(PACKS.find(q=>q.id===p)||{}).n).filter(Boolean).join(', ')||'buste',sb:x=>'seconda fase del boss · '+(x.cap||''),ss:x=>'Mossa Suprema o abilità di '+(HERO[x.hero]?HERO[x.hero].name:''),sp:x=>'livelli notturni (4-7) · '+(x.cap||'')};
+{const oc=openCard;openCard=function(id){const x=CARD[id];if(!x||x.cat!=='spec')return oc.apply(this,arguments);const c=ensureC(),g=SPX_G.find(q=>q[0]===x.grp);
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardFace(x)}</div><h2 style="margin:10px 0 0">${esc(x.n)}</h2><p class="note">Speciale · ${esc(g?g[1]:'')} · possedute: ${c.cards[id]||0}</p><p class="note">Si trova in: ${esc(SPX_SRC[x.grp]?SPX_SRC[x.grp](x):'')}</p>`;
+ $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+ $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}}
 function spxHome(){const h=document.getElementById('v-home');if(h)h.style.backgroundImage=S.spx&&S.spx.bg?`url(${S.spx.bg})`:''}
 /* cornice del badge giocatore */
 function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_FR.forEach(([k])=>b.classList.remove('fr-'+k));if(S.spx&&S.spx.cf)b.classList.add('fr-'+S.spx.cf)}
