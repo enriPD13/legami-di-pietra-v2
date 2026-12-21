@@ -80,7 +80,8 @@ async function multiOpen(ids,title){const ov=$('pkov'),c=ensureC(),packs=ids.map
  await new Promise(r=>{let go=false;const fire=()=>{if(go)return;go=true;r()};ov.querySelector('.mow').onclick=fire;let sx=null;ov.onpointerdown=e=>sx=e.clientX;ov.onpointerup=e=>{if(sx!=null&&Math.abs(e.clientX-sx)>30)fire();sx=null}});
  ov.onpointerdown=ov.onpointerup=null;const els=[...ov.querySelectorAll('.mopk')];ov.querySelector('.moh').textContent='';
  for(let k=0;k<els.length;k++){setTimeout(()=>{const el=els[k];el.classList.add('cut');burstFx(ov,el.getBoundingClientRect(),res[k].rare||got[k].some(g=>g.card.r>=5)?'#ffe27a':'#ffffff',12,.15);setTimeout(()=>el.classList.add('fly'),260)},k*Math.max(90,600/n))}
- await new Promise(r=>setTimeout(r,els.length*Math.max(90,600/n)+700));
+ const pre=Promise.all([...new Set(got.flat().map(g=>g.card.img).filter(Boolean))].map(u=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=u})));/* immagini scaricate durante l'animazione, così i risultati non restano vuoti */
+ await Promise.all([new Promise(r=>setTimeout(r,els.length*Math.max(90,600/n)+700)),Promise.race([pre,new Promise(r=>setTimeout(r,6000))])]);
  moResults(got,title)}
 function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=>g.isNew).length,best=all.filter(g=>g.card.r>=4||g.isNew).sort((a,b)=>b.card.r-a.card.r||b.isNew-a.isNew).slice(0,12);
  const P=k=>got.length>1?`<h3 class="mobh">Busta ${k+1}</h3>`:'';
