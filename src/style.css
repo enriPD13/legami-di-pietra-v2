@@ -1436,3 +1436,6 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .spxfr.fr-arc{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)!important}
 #v-shop .shh.spxh{display:block}
 .spxtop .uic,.shn .uic,.shi .btn2 .uic{width:18px;height:18px;vertical-align:-3px;color:#ffd36b}
+.spxban{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:14px;margin:4px 0 2px;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,#3a2470,#1a1030);border:2px solid #ffd36b;box-shadow:0 0 14px #ffd36b55,inset 0 1px 0 #ffffff22;color:#ffd36b}
+.spxban .uic{width:44px;height:44px}.spxban span{display:flex;flex-direction:column;line-height:1}
+.spxban b{font:900 40px Nunito;color:#fff;text-shadow:0 2px 0 #7a4a00,0 0 10px #ffd36b88}.spxban small{font:800 13px Nunito;color:#ffe9a8;margin-top:4px;letter-spacing:.03em;text-transform:uppercase}

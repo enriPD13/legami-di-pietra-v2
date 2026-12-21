@@ -1454,14 +1454,17 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .spxfr.fr-arc{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)!important}
 #v-shop .shh.spxh{display:block}
 .spxtop .uic,.shn .uic,.shi .btn2 .uic{width:18px;height:18px;vertical-align:-3px;color:#ffd36b}
+.spxban{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:14px;margin:4px 0 2px;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,#3a2470,#1a1030);border:2px solid #ffd36b;box-shadow:0 0 14px #ffd36b55,inset 0 1px 0 #ffffff22;color:#ffd36b}
+.spxban .uic{width:44px;height:44px}.spxban span{display:flex;flex-direction:column;line-height:1}
+.spxban b{font:900 40px Nunito;color:#fff;text-shadow:0 2px 0 #7a4a00,0 0 10px #ffd36b88}.spxban small{font:800 13px Nunito;color:#ffe9a8;margin-top:4px;letter-spacing:.03em;text-transform:uppercase}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.810 · aggiornato il 21/12/2026 11:19</div>
+<div id="verTag">v2.811 · aggiornato il 21/12/2026 11:23</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221111927';if(location.protocol==='file:')return;
+(function(){var B='20261221112310';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6423,6 +6426,7 @@ let spxBoss=new Set();
 {const hf=hitFoe;hitFoe=function(f,dmg,el,big){if(f&&f.boss)dmg=Math.round(dmg*(1+spxBon().boss));const r=hf.call(this,f,dmg,el,big);if(f&&f.boss&&f.ph2)spxBoss.add(String(f.img).replace(/_v$/,''));return r}}
 {const fs=finishShow;finishShow=function(win,retired,rc){const st=stage,r=fs.apply(this,arguments);try{if(win&&st&&!retired){
   const g=Math.round((st.gold||0)*spxBon().gold);if(g>0){S.gold+=g;setGold()}
+  st.waves.flat().forEach(f=>{const d=EN[f.k];if(d&&d.boss&&!ARTF.has('spr_'+d.img+'_v.webp'))spxBoss.add(d.img)});/* boss senza seconda fase: basta batterlo */
   spxBoss.forEach(b=>spxGet('sb:'+b,.25));if(st.bgv)spxGet('sp:'+st.bgv.replace(/_v$/,''),.25);spxBoss=new Set()}}catch(e){}return r}}
 {const sd=supDo;supDo=async function(u){try{if(u&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
 {const us=useSkill;useSkill=async function(h){try{if(h&&!SUP[h.id]&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
@@ -6459,7 +6463,8 @@ function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_
 function spxReach(x){if(x.grp==='ss')return owned(HERO[x.hero]);if(x.grp==='sb')return x.ch?doneCh(x.ch):!!(S.ev&&S.ev.natale);if(x.grp==='sp')return x.ch?(x.ch<=4||doneCh(x.ch-1)):!!(S.ev&&S.ev.natale);return false}
 function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!=='old'&&!hasCard(x)&&spxReach(x));
  const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):UIC.ric+' '+p}</button></div></div>`};
- return`<p class="note shn">${UIC.ric} <b>${X.fr}</b> Frammenti di ricordo · arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
+ return`<p class="note shn">I Frammenti di ricordo arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
+ <div class="spxban">${UIC.ric}<span><b>${X.fr}</b><small>Frammenti di ricordo</small></span></div>
  <h3 class="shh spxh">Cornici</h3>${SPX_FR.map(fr).join('')}
  <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>${UIC.ric} ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
 {const rs=renderShop;renderShop=function(){if(shopTab!=='ric')return rs.apply(this,arguments);const X=spxS();$('shop').innerHTML=spxShopHTML();
