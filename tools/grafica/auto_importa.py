@@ -119,6 +119,8 @@ def main():
         if m: gruppi.setdefault(('item', m.group(1)), []).append(path); continue
         m = re.search(r'(?<![a-z0-9])xm_(' + '|'.join(sorted(KEYS + XKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if m: gruppi.setdefault(('xm', m.group(1)), []).append(path); continue
+        m = re.search(r'(?<![a-z0-9])tg_([a-z0-9]+)(?=[^a-z0-9]|$)', low)
+        if m: gruppi.setdefault(('tg', m.group(1)), []).append(path); continue
         m = re.search(r'(?<![a-z0-9])nt_(' + '|'.join(sorted(NKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
         if m: gruppi.setdefault(('nt', m.group(1)), []).append(path); continue
         m = re.search(r'(c\d{2,3})_(' + '|'.join(sorted(KEYS + CKEYS, key=len, reverse=True)) + r')(?=[^a-z0-9]|$)', low)
@@ -139,6 +141,8 @@ def main():
             archivia(path, sub)
         elif key in CKEYS:
             ok2 = alt_extra(pre, key, path, flip); report.append(f'{os.path.basename(path)} -> ' + ('costume alternativo della recluta' if ok2 else 'NESSUNA RECLUTA in questo capitolo')); archivia(path, sub)
+        elif pre == 'tg':
+            nt_trasparente(path, flip, os.path.join(ROOT, 'docs', 'img', f'tg_{key}.webp'), 256); report.append(f'{os.path.basename(path)} -> traguardo tg_{key}.webp'); archivia(path, 'tg')
         elif pre == 'nt':
             dadi_extra(key, path, flip); report.append(f'{os.path.basename(path)} -> Non t\'arrabbiare ({key})'); archivia(path, 'nt')
         elif pre == 'xm' and key in XKEYS:

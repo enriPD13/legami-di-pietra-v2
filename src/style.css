@@ -1383,3 +1383,34 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntbar{min-height:96px}
 .ntcas .shn{margin-top:150px}
 .ntcas{padding-left:max(0px,calc((100% - 560px)/2));padding-right:max(0px,calc((100% - 560px)/2))}
+/* Traguardi in stile «Achievements» */
+.pkov:has(.tgpage){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 70% at 50% 0%,#3a2a6b,#120b22 60%,#08040f)}
+.tgpage{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 6px) max(12px,calc((100% - 560px)/2)) calc(env(safe-area-inset-bottom) + 24px)}
+.tgh{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 0 10px;background:linear-gradient(#1a1030f2 70%,#1a103000)}
+.tgh h2{margin:0;text-align:center;font:900 22px Cinzel,serif;color:#ffe08a;text-shadow:0 2px 4px #000}
+.tgtot{font:900 14px Nunito;color:#ffe9a8;padding:4px 10px;border-radius:999px;background:#0007;border:1.5px solid #ffd36b77}
+.tgsh{margin:18px 4px 10px;font:900 20px Nunito;color:#fff}
+.tgmc{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:12px;border-radius:18px;background:#ffffff12;border:1.5px solid #ffd36b55}
+.tgmc .tgmf{width:96px;height:96px}.tgmct b{display:block;font:900 17px Nunito;color:#ffe08a}.tgmct small{display:block;font:700 12px Nunito;color:#e8dcff;margin:2px 0 6px}
+.tgok{font:800 13px Nunito;color:#7dff9c}.tgallb{margin-top:12px}
+.tgg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 8px}
+.tga,.tgm{display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;padding:0;color:#fff;font:inherit;text-align:center;position:relative;cursor:pointer;min-height:44px}
+.tga b,.tgm b{font:900 14px Nunito;line-height:1.15;margin-top:4px}.tga small{font:800 13px Nunito;color:#a99fc8}
+.tga.rdy::after{content:'';position:absolute;top:2px;right:12%;width:14px;height:14px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
+.tgf{position:relative;display:block;width:100px;height:100px;--tc:#888}
+.tgfr{position:absolute;inset:6px;transform:rotate(45deg);border-radius:22px;background:color-mix(in srgb,var(--tc) 45%,#1a1030);border:4px solid var(--tc);box-shadow:0 0 12px color-mix(in srgb,var(--tc) 50%,transparent)}
+.tgf img{position:absolute;left:50%;bottom:16px;width:96px;height:96px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 3px 4px #0009)}
+.tgf i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:40px;color:#fff;text-shadow:0 2px 4px #000}
+.tgf em{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);font:900 22px Nunito;font-style:normal;color:#fff;letter-spacing:-.5px;white-space:nowrap;-webkit-text-stroke:5px var(--tc);paint-order:stroke fill;text-shadow:0 3px 0 #0006}
+.tgf.tgoff img{filter:grayscale(1) brightness(.75)}.tgf.tgoff em{-webkit-text-stroke-color:#6a6580}
+.tgf.rb .tgfr{animation:rkhue 3s linear infinite}
+.tgmf{position:relative;display:block;width:92px;height:92px;border-radius:50%;overflow:hidden;background:#2a1d4a;border:4px solid #ffd36b;box-shadow:0 0 0 3px #0006}
+.tgmf img{width:100%;height:100%;object-fit:cover}.tgmf i{position:absolute;inset:0;display:grid;place-items:center;font:900 20px Nunito;font-style:normal;color:#fff}
+.tgmf.tgoff{border-color:#6a6580}.tgmf.tgoff img{filter:grayscale(1) brightness(.7)}.tgmf.tgoff i{color:#8a85a0}
+.tgm.cur .tgmf.tgoff{border-color:#ffd36b;border-style:dashed}.tgm:has(.tgoff) b{color:#8a85a0}
+.tgdet{position:fixed;inset:0;z-index:3;display:grid;place-items:center;background:#000b;padding:20px}
+.tgdbox{width:min(360px,100%);padding:18px 16px;border-radius:20px;background:#1a1030;border:2px solid #ffd36b88;text-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;gap:6px}
+.tgdbox .tgf{width:130px;height:130px;margin-bottom:8px}.tgdbox .tgf img{width:124px;height:124px}
+.tgdbox h3{margin:6px 0 0;font:900 20px Nunito;color:#ffe08a}.tgdbox p{margin:0;font:700 14px Nunito}.tgdbox small{color:#a99fc8;font:800 12px Nunito}.tgdbox .qbar{width:100%}
+.tgsteps{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:0;margin:4px 0;list-style:none}
+.tgsteps li{font:800 11px Nunito;padding:2px 6px;border-radius:8px;border:1.5px solid var(--c);color:#bbb}.tgsteps li.ok{background:var(--c);color:#1a0d00}
