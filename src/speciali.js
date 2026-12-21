@@ -109,3 +109,9 @@ function albGroups(cat){const list=CARDS.filter(x=>x.cat===cat);
    <span class="vcnt"><b>${own}</b>/${l.length}</span><span class="vchev" aria-hidden="true">⌄</span>${done?'<span class="vdone">Completata!</span>':''}</button>
    ${op?(cat==='item'?`<div class="vbody">${itemAlbum(l)}</div>`:`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}</button>`:miss(x)).join('')}</div>`):''}</div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);$('team').querySelectorAll('[data-acc]').forEach(b=>b.onclick=()=>{const [c,k]=b.dataset.acc.split(':'),s=accOpen[c];s.has(k)?s.delete(k):s.add(k);renderTeam()})}}
+/* bestiario: i nemici dei vecchi capitoli 4-11 della v1 (Roma, Egitto, Grecia, Sengoku…) ora vivono nei mondi bonus B4-B11:
+   la carta va nel gruppo del mondo dove il nemico compare davvero, non nell'epoca con lo stesso numero */
+CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.test(x.img)).forEach(x=>{const k=x.id.slice(2),s=STAGES.find(s=>s.waves.flat().some(f=>f.k===k));if(s&&s.ch!==x.ch)x.ch=s.ch});
+{const ag=albGroups;albGroups=function(cat){const G=ag.apply(this,arguments);if(cat!=='best')return G;const list=CARDS.filter(x=>x.cat==='best'),used=new Set();G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
+ const rest={};list.filter(x=>!used.has(x.id)).forEach(x=>{(rest[x.ch]=rest[x.ch]||[]).push(x)});
+ return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:'Altro · '+c),l]))}}
