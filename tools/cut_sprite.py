@@ -15,6 +15,7 @@ def finish(name,rgba):
     if name in flip: rgba=rgba.transpose(Image.FLIP_LEFT_RIGHT)
     s=420/max(rgba.size);rgba=rgba.resize((max(1,int(rgba.width*s)),max(1,int(rgba.height*s))),Image.LANCZOS)
     rgba.save(os.path.join(ROOT,'docs','img',f'spr_{name}.webp'),quality=90)
+    with open(os.path.join(ROOT,'art-raw','sprites','_direzione.txt'),'a') as q: q.write(f'spr_{name}.webp\n')  # da verificare con tools/grafica/rev_direzione.py
     return rgba.size
 def cut(name):
     src=Image.open(os.path.join(ROOT,'art-raw','sprites',f'spr_{name}.png'))

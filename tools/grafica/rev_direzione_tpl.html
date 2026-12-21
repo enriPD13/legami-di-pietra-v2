@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisione direzione sprite</title>
+<style>
+body{margin:0;font:15px/1.4 -apple-system,system-ui,sans-serif;background:#16112a;color:#eee}
+header{position:sticky;top:0;z-index:5;background:#16112af2;padding:10px 12px;border-bottom:1px solid #fff2}
+h1{margin:0 0 4px;font-size:18px}p{margin:4px 0;color:#cfc6ea;font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.tabs button{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #fff3;background:#241b45;color:#eee;font-weight:700}
+.tabs button.on{background:#ffd36b;color:#2a1600}
+#cnt{font-weight:700;color:#ffd36b}
+h2{margin:16px 12px 6px;font-size:16px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;padding:0 10px}
+.c{position:relative;background:#eef;border-radius:10px;padding:16px 4px 4px;text-align:center;border:3px solid transparent;min-height:110px}
+.c img{width:80px;height:92px;object-fit:contain;transition:transform .15s}
+.c.fl img{transform:scaleX(-1)}
+.c.ch{border-color:#ff4d6d}.c.dub{background:#fff3c4}
+.c small{position:absolute;left:4px;top:1px;font-size:10px;color:#555;font-weight:700}
+.c b{position:absolute;right:4px;top:0;font-size:14px;color:#1d7a3a}
+.c.L b{color:#b0263c}
+.bar{position:sticky;bottom:0;background:#16112af2;padding:10px 12px;border-top:1px solid #fff2;display:flex;gap:8px}
+.bar button{flex:1;min-height:46px;border-radius:12px;border:0;background:#ffd36b;color:#2a1600;font-weight:800;font-size:15px}
+textarea{width:100%;height:90px;margin-top:6px;font-size:12px;display:none}
+</style></head><body>
+<header><h1>Direzione degli sprite</h1>
+<p>Ogni immagine è mostrata <b>come sarà nel gioco</b>. Nemici e boss devono guardare a <b style="color:#ff8fa3">sinistra ←</b>, eroine e reclute a <b style="color:#8fffb0">destra →</b> (la freccia in alto a destra di ogni riquadro). Se una guarda dal lato sbagliato, <b>toccala</b> per girarla. Bordo rosso = verrà girata. Sfondo giallo = caso dubbio.</p>
+<div class="tabs"><button data-f="all" class="on">Tutti</button><button data-f="ch">Da girare</button><button data-f="dub">Dubbi</button><button data-f="L">Nemici ←</button><button data-f="R">Eroine →</button></div>
+<p>Da girare: <span id="cnt"></span></p></header>
+<div id="list"></div>
+<div class="bar"><button id="copy">Copia le correzioni e incollale in chat</button></div>
+<textarea id="out" readonly></textarea>
+<script>
+const D=__DATA__;const st={};let F='all';
+function save(){try{localStorage.setItem('flipst',JSON.stringify(st))}catch(e){}}
+try{Object.assign(st,JSON.parse(localStorage.getItem('flipst')||'{}'))}catch(e){}
+const fl=it=>it[0] in st?st[it[0]]:!!it[3];
+function draw(){const L=document.getElementById('list');const sel=D.filter(it=>F==='all'||(F==='ch'&&fl(it))||(F==='dub'&&it[4])||it[2]===F);
+ L.innerHTML='<div class="g">'+sel.map(it=>`<div class="c ${it[2]}${fl(it)?' ch fl':''}${it[4]?' dub':''}" data-i="${it[0]}"><small>${it[0]}</small><b>${it[2]==='L'?'←':'→'}</b><img src="data:image/webp;base64,${it[5]}" alt=""></div>`).join('')+'</div>';
+ document.getElementById('cnt').textContent=D.filter(fl).length+' su '+D.length}
+document.getElementById('list').onclick=e=>{const c=e.target.closest('.c');if(!c)return;const it=D[+c.dataset.i];st[it[0]]=!fl(it);save();c.classList.toggle('ch',fl(it));c.classList.toggle('fl',fl(it));document.getElementById('cnt').textContent=D.filter(fl).length+' su '+D.length};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{F=b.dataset.f;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw();scrollTo(0,0)});
+document.getElementById('copy').onclick=async()=>{const add=D.filter(it=>fl(it)&&!it[3]).map(it=>it[0]),rem=D.filter(it=>!fl(it)&&it[3]).map(it=>it[0]);
+ const t='SPRITE: gira anche '+(add.join(' ')||'-')+' | non girare '+(rem.join(' ')||'-');const o=document.getElementById('out');o.value=t;o.style.display='block';
+ try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='Copiato! Incollalo in chat'}catch(e){o.select()}};
+draw();
+</script></body></html>

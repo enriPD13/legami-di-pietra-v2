@@ -169,6 +169,8 @@ def main():
         if out: report.append(f'{os.path.basename(p)} -> variante {out}')
         elif out is None and pre != 'item': report.append(f'{os.path.basename(p)} -> alternativa archiviata')
     if os.path.exists(AVV): report += ['ATTENZIONE ' + l.strip() for l in open(AVV)]; os.remove(AVV)
+    QD = os.path.join(ROOT, 'art-raw', 'sprites', '_direzione.txt')
+    if os.path.exists(QD): report.append(f'DIREZIONE: {len(set(open(QD).read().split()))} sprite nuovi da verificare (python3 tools/grafica/rev_direzione.py)')
     with open(os.path.join(ROOT, 'art-raw', 'ultimo_import.txt'), 'w', encoding='utf-8') as o:
         o.write('Ultimo import automatico\n\n' + ('\n'.join(report) if report else 'Nessun file da importare.') + '\n')
     print('\n'.join(report) or 'niente da importare')
