@@ -182,3 +182,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 21/12: bestiario: i 40 nemici dei vecchi capitoli 4-11 (Roma, Egitto, Grecia, Sengoku, Hoshizora, Eroi, Neon, Orbitale) erano finiti nelle Epoche 1-8 (stesso numero di capitolo): ora stanno nei gruppi «Mondo bonus · …» dove compaiono davvero.
 - 21/12: seconda fase dei boss: oltre a +15% attacco la debolezza cambia in un altro elemento a caso (scritta «Nuova debolezza: …» e nello splash della seconda fase).
 - 21/12: carte Speciali nell'album: stessa finestra delle altre carte (carta grande da toccare per ingrandire, nome, tipo e copie possedute, dove si trova); tolte le stelline (★ di rarità e stelle di rango) da tutte le carte; «Paesaggi notturni» → «Paesaggi». Tolto il tasto «Usa come sfondo della home» (la scelta già fatta resta).
+- 21/12: scheda delle Speciali: tornato il pulsante «Usa come sfondo della home» / «Rimuovi dallo sfondo» (solo per le carte possedute).

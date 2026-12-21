@@ -60,8 +60,9 @@ function spxBonHTML(){const B=spxBon(),tb=CARDS.filter(x=>x.grp==='sb').length,t
 /* scheda della carta Speciale: stessa finestra delle altre carte dell'album (carta grande, nome, possedute, dove si trova; tocca per ingrandire) */
 const SPX_SRC={old:x=>(x.pack||[]).map(p=>(PACKS.find(q=>q.id===p)||{}).n).filter(Boolean).join(', ')||'buste',sb:x=>'seconda fase del boss · '+(x.cap||''),ss:x=>'Mossa Suprema o abilità di '+(HERO[x.hero]?HERO[x.hero].name:''),sp:x=>'livelli notturni (4-7) · '+(x.cap||'')};
 {const oc=openCard;openCard=function(id){const x=CARD[id];if(!x||x.cat!=='spec')return oc.apply(this,arguments);const c=ensureC(),g=SPX_G.find(q=>q[0]===x.grp);
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardFace(x)}</div><h2 style="margin:10px 0 0">${esc(x.n)}</h2><p class="note">Speciale · ${esc(g?g[1]:'')} · possedute: ${c.cards[id]||0}</p><p class="note">Si trova in: ${esc(SPX_SRC[x.grp]?SPX_SRC[x.grp](x):'')}</p>`;
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardFace(x)}</div><h2 style="margin:10px 0 0">${esc(x.n)}</h2><p class="note">Speciale · ${esc(g?g[1]:'')} · possedute: ${c.cards[id]||0}</p><p class="note">Si trova in: ${esc(SPX_SRC[x.grp]?SPX_SRC[x.grp](x):'')}</p>${hasCard(x)?`<div class="row2"><button type="button" class="${spxS().bg===x.img?'btn2':'btn'}" id="spxBg">${spxS().bg===x.img?'Rimuovi dallo sfondo':'Usa come sfondo della home'}</button></div>`:''}`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+ if($('spxBg'))$('spxBg').onclick=()=>{const X=spxS();X.bg=X.bg===x.img?'':x.img;save();spxHome();toast(X.bg?'Sfondo della home cambiato':'Sfondo originale ripristinato');openCard(id)};
  $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}}
 function spxHome(){const h=document.getElementById('v-home');if(h)h.style.backgroundImage=S.spx&&S.spx.bg?`url(${S.spx.bg})`:''}
 /* cornice del badge giocatore */
