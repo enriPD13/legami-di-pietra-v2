@@ -48,7 +48,7 @@ function tgDraw(){const top=document.getElementById('topbar');if(!top)return;let
 /* ---- pagina Traguardi in stile «Achievements»: Sfida del mese, Premi (griglia di badge illustrati), Badge mensili ---- */
 const TG_MESI=['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
 let tgTab='p';/* pagina aperta: p = Premi, m = Badge mensili */
-const TGM_GOAL=300;/* missioni giornaliere da completare nel mese per il badge mensile */
+const TGM_GOAL=300,TGM_FROM='2026-12';/* primo badge mensile *//* missioni giornaliere da completare nel mese per il badge mensile */
 const tgMk=()=>{const d=new Date(dToday()*864e5);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')};
 function tgMo(){const t=tgS();if(!t.mo)t.mo={};if(!t.mb)t.mb={};return t}
 const tgMRw=()=>[{k:'dia',v:150},{k:'card',v:[5,5]},{k:'item',v:4}].map(qRw);
@@ -57,7 +57,7 @@ const tgArt=f=>typeof ARTF!=='undefined'&&ARTF.has(f)?'img/'+f:null;
 function tgFig(a){const g=tgTier(a),c=g===8?'#ff2a6a':g?RK[g-1].c:'#6a6580',im=tgArt('tg_'+a.id+'.webp'),nx=g<8?a.t[g]:a.t[7];
  return`<span class="tgf${g?'':' tgoff'}${g===8?' rb':''}" style="--tc:${c}"><span class="tgfr"></span>${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${a.ic}</i>`}<em>${(g?a.t[g-1]:nx).toLocaleString('it-IT')}</em></span>`}
 function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+k.replace('-','')+'.webp')||tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');/* tg_m202612 = dicembre 2026, poi tg_m12 generico */
- return`<span class="tgmf ${st}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${TG_MESI[m].slice(0,3)}</i>`}</span>`}
+ return`<span class="tgmf ${st}${im?' hasimg':''}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${TG_MESI[m].slice(0,3)}</i>`}</span>`}
 function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=TG.reduce((x,a)=>x+tgTier(a),0),yr=+mk.slice(0,4);
  const years=[...new Set([yr,...Object.keys(T.mb).map(k=>+k.slice(0,4))])].sort((a,b)=>b-a);
  const cell=a=>{const g=tgTier(a);return`<button type="button" class="tga${tgGot(a)<g?' rdy':''}" data-tgo="${a.id}">${tgFig(a)}<b>${esc(a.n)}</b><small>${g} di 8</small></button>`};
@@ -68,7 +68,7 @@ function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=T
  ${tgTab==='m'?`<section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere entro fine mese per il badge del mese e un premio.</small>
   <div class="qbar"><i style="width:${Math.min(100,mv/TGM_GOAL*100)}%"></i><span>${Math.min(mv,TGM_GOAL)} / ${TGM_GOAL}</span></div>
   ${mrdy?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔</span>':''}</div></section>
- ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>mcell(y,m)).join('')}</div>`).join('')}`
+ ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>y+'-'+String(m+1).padStart(2,'0')>=TGM_FROM?mcell(y,m):'').join('')}</div>`).join('')}`
  :`${prdy?'<button type="button" class="btn wide tgallb" id="tgall">Ritira tutti i premi</button>':''}
  <div class="tgg tgg1">${TG.map(cell).join('')}</div>`}</div>`}
 /* scheda di un traguardo */

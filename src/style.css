@@ -1451,3 +1451,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .vbody{padding:14px 10px 12px}
 .vtit.sm{font-size:15px;line-height:1.2}
 .cc .rst,.card.nk .rst,.itl.nk .rst{display:none}
+.tgf.tgoff img{filter:grayscale(1) brightness(.42) contrast(.9)}
+.tgmf.hasimg{border:0;background:none;box-shadow:none;overflow:visible;border-radius:0}.tgmf.hasimg img{object-fit:contain;filter:drop-shadow(0 3px 4px #0009)}
+.tgmf.hasimg.tgoff img{filter:grayscale(1) brightness(.42) contrast(.9)}
+.tgm.cur .tgmf.hasimg.tgoff{border:0}
