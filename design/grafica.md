@@ -201,3 +201,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 21/12: immagini dei Traguardi: 18 icone dei premi (tagliate da art-raw/tg/sheet_icone.png) e badge mensili tg_m202612 (Babbo Natale malvagio) e tg_m202701-12 (da sheet_badge2027.png); grigio scuro finché non conquistati; badge mostrati da dicembre 2026 (TGM_FROM).
 - 21/12: copertina della Busta Jolly (docs/img/pk_jolly.jpg, originale in art-raw/buste).
 - 21/12: Sbusto ×10: le immagini delle carte vengono scaricate durante l'animazione (max 6 s) così la griglia dei risultati non mostra riquadri vuoti. Carte senza immagine nelle buste: solo 4 oggetti (2156, 2157, 2159, 23577), che mostrano l'icona.
+- 21/12: immagini mancanti degli oggetti 2156 Guanti di Aurora, 2157 Scudo di Aurora, 2159 Anello di Aurora, 23577 Calzari dello Zeppelin: ora tutte le carte delle buste hanno un'immagine.
