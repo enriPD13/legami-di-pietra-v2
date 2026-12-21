@@ -1500,3 +1500,5 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .moscroll .mores{margin:0 auto}
 .mofoot{position:absolute;left:0;right:0;bottom:0;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(#08040f00,#08040fee 35%);display:grid}
 .mofoot .btn{width:min(480px,100%);margin:0 auto;min-height:50px}
+.moscroll .sumg{grid-template-columns:repeat(5,1fr)}.moscroll .sumg .deal{grid-column:auto!important}
+.pkov:has(.crv){touch-action:manipulation}
