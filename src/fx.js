@@ -7,7 +7,7 @@ function packArts(P){const l=CARDS.filter(c=>c.pack.includes(P.id)&&c.img&&(c.t=
  const out=[];l.forEach(c=>{if(out.length<3&&!out.includes(c.img))out.push(c.img)});if(!out.length)out.push('img/'+P.img);return out}
 function bpk(P,art,o={}){return`<div class="bpk${o.cls?' '+o.cls:''}" style="--c1:${P.c1};--c2:${P.c2}"${o.attr||''}><div class="bpk-top"><span></span></div><div class="bpk-body"><span class="bpk-logo">Legami di Pietra</span><span class="bpk-art" style="background-image:url(${art})"></span><b class="bpk-n">${esc(P.n.replace(/^Busta (della |dei |degli |delle )?/,''))}</b><span class="bpk-sheen"></span></div><div class="bpk-bot"></div></div>`}
 let carRAF=0;
-function openPack(i){const c=ensureC();if(c.pst<H12)return;const P=PACKS[i],arts=packArts(P),ov=$('pkov');
+function openPack(i){const c=ensureC();if(!busPayOk())return;const P=PACKS[i],arts=packArts(P),ov=$('pkov');
  ov.innerHTML=`<div class="carw"><p class="carh">Scegli una di queste buste</p><div class="car3d"><div class="ring">${Array.from({length:PKN},(_,k)=>bpk(P,arts[k%arts.length],{attr:` data-k="${k}"`})).join('')}</div></div><p class="hint">Trascina per far girare le buste · tocca quella che vuoi</p><button type="button" class="btn2 pkx" id="pkx">Annulla</button></div>`;
  ov.classList.add('on');ov.onclick=null;
  const ring=ov.querySelector('.ring'),items=[...ring.children],step=360/PKN,R=Math.round(150/(2*Math.tan(Math.PI/PKN))+46);
@@ -26,7 +26,7 @@ function openPack(i){const c=ensureC();if(c.pst<H12)return;const P=PACKS[i],arts
   const k=+pk.dataset.k;let d=((k*step-ang)%360+540)%360-180;target=ang+d;sel=k});
  let sel=0;
  const choose=()=>{if(target===null)return;target=null;cancelAnimationFrame(carRAF);pickPack(i,arts[sel%arts.length])};
- $('pkx').onclick=e=>{e.stopPropagation();cancelAnimationFrame(carRAF);ov.classList.remove('on');ov.innerHTML=''}}
+ $('pkx').onclick=e=>{e.stopPropagation();cancelAnimationFrame(carRAF);pkPay=null;ov.classList.remove('on');ov.innerHTML=''}}
 function pickPack(i,art){const P=PACKS[i],ov=$('pkov');
  ov.innerHTML=`<div class="cutw">${bpk(P,art,{cls:'big in'})}<p class="hint cuth">Scorri lungo la linea luminosa per aprire la busta</p><div class="row2"><button type="button" class="btn2" id="pkback">↩ Cambia busta</button></div></div>`;
  const pk=ov.querySelector('.bpk'),top=pk.querySelector('.bpk-top'),line=top.querySelector('span');
@@ -34,7 +34,7 @@ function pickPack(i,art){const P=PACKS[i],ov=$('pkov');
  let st=null,done=false;
  const cut=()=>{if(done)return;done=true;line.style.setProperty('--p',1);
   /* solo ora la busta viene consumata e le carte estratte */
-  const c=ensureC();if(c.pst<H12){ov.classList.remove('on');return}c.pst-=H12;c.pts+=5;c.opened++;const res=rollPack(P.id);
+  const c=ensureC();if(!busPayOk()){pkPay=null;ov.classList.remove('on');return}busPayTake();pkPay=null;c.pts+=5;c.opened++;const res=rollPack10(P.id);
   if(c.firstFree){c.firstFree=0;res.cards[4]=CARDS.find(x=>x.id==='p:lumen')}
   const got=res.cards.map(card=>({card,...grant(card)}));c.dm.opened=(c.dm.opened||0)+1;mission('open1');if(c.dm.opened>=2)mission('open2');save();
   pk.classList.add('cut');ov.querySelector('.cuth').textContent=res.rare?'✦ Busta rara! ✦':'';ov.querySelector('.row2').remove();
@@ -62,7 +62,7 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
  ov.onclick=e=>{if(e.target.closest('button'))return;next()};show()})}
 function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=null;const offs=offersFor(got.map(g=>g.card)),evs=[...new Set(got.filter(g=>g.card.t==='hero').map(g=>g.card.hero))].filter(id=>canEvolve(HERO[id]));
  ov.innerHTML=`<div class="sum"><h2>Risultati apertura</h2><div class="sumg">${got.map((g,k)=>`<div class="deal" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div><p class="note">+5 Punti Busta · totale ${ensureC().pts}${got.filter(g=>g.isNew).length?` · +${got.filter(g=>g.isNew).length} Livello Collezione`:''}</p>${offersHTML(offs,'p')}${evs.length?`<p class="note evnote">Puoi evolvere: ${evs.map(id=>esc(HERO[id].name)).join(', ')} (Carte → tocca la carta → Evolvi)</p>`:''}<button type="button" class="btn" id="pkok">OK</button></div>`;
- ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';renderBuste()}}
+ ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste()}}
 /* ---- evoluzione in stile Marvel Snap: carta inclinata, fascia obliqua con il nome del grado, fulmini,
    lampo bianco, carta nuova con bordo al neon, distintivo «Grado aumentato» e pulsante «Ottimo!» ---- */
 const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'];

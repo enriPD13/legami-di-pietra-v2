@@ -17,7 +17,7 @@ async def m():
         for i in range(5,11):await pg.mouse.move(bx[0]+bx[2]*i/10,y);await pg.wait_for_timeout(20)
         await pg.mouse.up();await pg.wait_for_timeout(700);await pg.screenshot(path='/tmp/f4.png')
         await pg.wait_for_timeout(1400);await pg.screenshot(path='/tmp/f5.png')
-        for k in range(7):
+        for k in range(12):
             await pg.wait_for_timeout(1400);await pg.mouse.click(195,500)
         await pg.wait_for_timeout(1500);await pg.screenshot(path='/tmp/f6.png')
         await pg.wait_for_selector('#pkok');await pg.evaluate("document.getElementById('pkok').click()")

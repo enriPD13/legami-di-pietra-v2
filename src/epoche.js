@@ -311,7 +311,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
 PACKS.push(...EXP_PACKS);
 /* le tre buste base con la stessa copertina a 3 triangoli: Valle = Silvana, Treant, goblin; Portali Antichi = Cleopatra, Cesare, Tomoe; Portali Futuri = Kaori, Ix-9, Vipra */
 [['valle',[A.archerCard,'img/ill_treant.jpg','img/ill_goblin.jpg']],['antichi',[A.cleopatraCard,A.cesareCard,A.tomoeCard]],['futuri',[A.kaoriCard,A.ix9Card,A.vipraCard]]].forEach(([id,t])=>{const P=PACKS.find(p=>p.id===id);if(P&&t.every(Boolean))P.tri=t});
-const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
+let packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 
 function bonusOk(k){try{return chDone(bonusNeed(k))}catch(e){return true}}

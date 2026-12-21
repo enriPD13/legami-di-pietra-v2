@@ -1473,14 +1473,54 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .tgmf.hasimg{border:0;background:none;box-shadow:none;overflow:visible;border-radius:0}.tgmf.hasimg img{object-fit:contain;filter:drop-shadow(0 3px 4px #0009)}
 .tgmf.hasimg.tgoff img{filter:grayscale(1) brightness(.42) contrast(.9)}
 .tgm.cur .tgmf.hasimg.tgoff{border:0}
+/* ===== Buste 2: Sbusto ×10, Jolly, Borsa premi ===== */
+.x10row{margin-top:6px}
+.x10b{display:flex;flex-direction:column;align-items:center;line-height:1.05;background:linear-gradient(135deg,#ffcf3a,#ff8a1a 55%,#ff3d6e);box-shadow:0 0 0 2px #fff6,0 4px 16px #ff8a1a88;animation:x10p 2.4s ease-in-out infinite}
+.x10b span{font:900 17px Nunito;letter-spacing:.02em}.x10b small{font:800 12px Nunito;display:flex;align-items:center;gap:3px}.x10b .uic{width:15px;height:15px}
+.x10b:disabled{animation:none;filter:grayscale(.6) brightness(.8)}@keyframes x10p{50%{box-shadow:0 0 0 2px #fff9,0 4px 26px #ffcf3acc}}
+.bagb b{display:inline-block;min-width:22px;padding:0 6px;margin-left:4px;border-radius:999px;background:#ff3b3b;color:#fff;font:900 12px/20px Nunito}
+.mow{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;
+ background:radial-gradient(60% 45% at 50% 52%,#ffe9a855,#0000 70%)}
+.mot{margin:0;font:900 22px Cinzel,serif;color:#ffe08a;text-shadow:0 2px 6px #000;text-align:center;padding:0 12px}
+.mofan{position:relative;width:min(360px,92vw);height:270px}
+.mopk.bpk{--w:118px;width:var(--w);height:calc(var(--w)*1.48);margin:calc(var(--w)*-.74) 0 0 calc(var(--w)*-.5);
+ transform:translateX(calc((var(--k) - (var(--n) - 1)/2)*min(26px,190px/var(--n)))) rotate(calc((var(--k) - (var(--n) - 1)/2)*3deg)) translateY(calc(var(--k)*-1px));
+ animation:mofall .5s calc(var(--k)*.07s) cubic-bezier(.2,1.3,.4,1) both;transition:transform .45s cubic-bezier(.5,0,.6,1),opacity .45s}
+.mopk .bpk-n{font-size:12px}.mopk .bpk-logo{font-size:8px}
+@keyframes mofall{from{transform:translateY(-70vh) rotate(-20deg);opacity:0}}
+.mopk.fly{transform:translateY(-75vh) rotate(calc(var(--k)*9deg - 40deg)) scale(.7);opacity:0}
+.mocnt{font:900 44px Nunito;color:#fff;text-shadow:0 3px 0 #b05a00,0 0 18px #ffcf3a}
+.moh{animation:pulse 1.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
+.mores{width:min(560px,100%)}.mosub{margin:0 0 8px;color:#e8dcff;font:700 14px Nunito}.mosub b{color:#ff8fb0}
+.mobest{display:flex;gap:8px;overflow-x:auto;padding:8px 4px 12px;margin:0 -4px;scroll-snap-type:x mandatory}
+.mobest .deal{flex:none;width:96px;scroll-snap-align:start;border-radius:10px}
+.mobest .deal.r5,.mobest .deal.r6{box-shadow:0 0 14px #ffd36baa}.mobest .deal.r7,.mobest .deal.r8{box-shadow:0 0 18px #ff8cf0cc}
+.mobh{margin:12px 2px 4px;text-align:left;font:900 13px Nunito;color:#cfc4ee;letter-spacing:.04em;text-transform:uppercase}
+.mogrid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.mogrid .deal.hi{filter:drop-shadow(0 0 6px #ffd36b)}
+.cc .cnew{z-index:3;top:auto;bottom:22%;right:-3px;left:auto;transform:rotate(-8deg);padding:2px 7px;border-radius:5px;background:linear-gradient(#ff5a86,#e0154a);box-shadow:0 2px 6px #0008,0 0 0 1.5px #fff;font:900 10px Nunito;letter-spacing:.04em;animation:cnewp 1.6s ease-in-out infinite}
+@keyframes cnewp{50%{transform:rotate(-8deg) scale(1.08)}}.cc.sm .cnew{font-size:8px;padding:1px 4px}
+/* rivelazione singola più ricca: alone e raggi del colore della rarità */
+.crv{position:relative}.crv::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(55% 40% at 50% 45%,#8a6aff33,#0000 70%)}
+.crv.hi::before{background:radial-gradient(55% 42% at 50% 45%,#c89bff66,#0000 72%)}.crv.top::before{background:radial-gradient(60% 45% at 50% 45%,#ffd36b88,#0000 72%)}
+/* Borsa premi */
+.dtabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:0 12px 8px;padding:4px;border-radius:14px;background:#0b0618cc;border:1.5px solid #ffd36b44}
+.dtabs button{position:relative;min-height:42px;border:0;border-radius:10px;background:none;color:#cfc4ee;font:900 14px Nunito;cursor:pointer}
+.dtabs button.on{background:linear-gradient(#ffd36b,#e8a73a);color:#2a1600}.dtabs i{font-style:normal;display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:999px;background:#ff3b3b;color:#fff;font:900 11px/18px Nunito}
+.bagall{margin:6px 0 12px}
+.bagl{display:grid;gap:10px}.bagr{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:10px;border-radius:16px;background:#ffffff10;border:1.5px solid #ffd36b44}
+.bagpk{position:relative;height:118px}.bagpk em{position:absolute;right:-6px;bottom:-4px;z-index:3;font:900 18px Nunito;font-style:normal;color:#fff;background:#ff3b3b;border:2px solid #fff;border-radius:999px;padding:0 7px}
+.bpk.mini{position:absolute;left:0;top:0;margin:0;width:80px;height:118px;cursor:default}.bpk.mini .bpk-top,.bpk.mini .bpk-bot{height:10px}.bpk.mini .bpk-n{font-size:9px;bottom:5px}.bpk.mini .bpk-logo{font-size:6px;padding:1px 4px}
+.bagi b{display:block;font:900 15px Nunito;color:#ffe08a}.bagi small{color:#cfc4ee;font:700 12px Nunito}.bagbt{display:flex;gap:6px;margin-top:8px}.bagbt button{min-height:40px;flex:1}
+.bagempty{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:28px 10px;color:#e8dcff}.bagempty span{font-size:46px}.bagempty b{font:900 17px Nunito;color:#ffe08a}.bagempty small{font:700 13px Nunito;opacity:.85}
+.dic.dibus{background:none;display:grid;place-items:center}.dic.dibus img{width:100%;height:100%;object-fit:contain;border-radius:6px;background:#3a1250}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.845 · aggiornato il 21/12/2026 17:33</div>
+<div id="verTag">v2.846 · aggiornato il 21/12/2026 20:17</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221173321';if(location.protocol==='file:')return;
+(function(){var B='20261221201723';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4173,7 +4213,7 @@ function packArts(P){const l=CARDS.filter(c=>c.pack.includes(P.id)&&c.img&&(c.t=
  const out=[];l.forEach(c=>{if(out.length<3&&!out.includes(c.img))out.push(c.img)});if(!out.length)out.push('img/'+P.img);return out}
 function bpk(P,art,o={}){return`<div class="bpk${o.cls?' '+o.cls:''}" style="--c1:${P.c1};--c2:${P.c2}"${o.attr||''}><div class="bpk-top"><span></span></div><div class="bpk-body"><span class="bpk-logo">Legami di Pietra</span><span class="bpk-art" style="background-image:url(${art})"></span><b class="bpk-n">${esc(P.n.replace(/^Busta (della |dei |degli |delle )?/,''))}</b><span class="bpk-sheen"></span></div><div class="bpk-bot"></div></div>`}
 let carRAF=0;
-function openPack(i){const c=ensureC();if(c.pst<H12)return;const P=PACKS[i],arts=packArts(P),ov=$('pkov');
+function openPack(i){const c=ensureC();if(!busPayOk())return;const P=PACKS[i],arts=packArts(P),ov=$('pkov');
  ov.innerHTML=`<div class="carw"><p class="carh">Scegli una di queste buste</p><div class="car3d"><div class="ring">${Array.from({length:PKN},(_,k)=>bpk(P,arts[k%arts.length],{attr:` data-k="${k}"`})).join('')}</div></div><p class="hint">Trascina per far girare le buste · tocca quella che vuoi</p><button type="button" class="btn2 pkx" id="pkx">Annulla</button></div>`;
  ov.classList.add('on');ov.onclick=null;
  const ring=ov.querySelector('.ring'),items=[...ring.children],step=360/PKN,R=Math.round(150/(2*Math.tan(Math.PI/PKN))+46);
@@ -4192,7 +4232,7 @@ function openPack(i){const c=ensureC();if(c.pst<H12)return;const P=PACKS[i],arts
   const k=+pk.dataset.k;let d=((k*step-ang)%360+540)%360-180;target=ang+d;sel=k});
  let sel=0;
  const choose=()=>{if(target===null)return;target=null;cancelAnimationFrame(carRAF);pickPack(i,arts[sel%arts.length])};
- $('pkx').onclick=e=>{e.stopPropagation();cancelAnimationFrame(carRAF);ov.classList.remove('on');ov.innerHTML=''}}
+ $('pkx').onclick=e=>{e.stopPropagation();cancelAnimationFrame(carRAF);pkPay=null;ov.classList.remove('on');ov.innerHTML=''}}
 function pickPack(i,art){const P=PACKS[i],ov=$('pkov');
  ov.innerHTML=`<div class="cutw">${bpk(P,art,{cls:'big in'})}<p class="hint cuth">Scorri lungo la linea luminosa per aprire la busta</p><div class="row2"><button type="button" class="btn2" id="pkback">↩ Cambia busta</button></div></div>`;
  const pk=ov.querySelector('.bpk'),top=pk.querySelector('.bpk-top'),line=top.querySelector('span');
@@ -4200,7 +4240,7 @@ function pickPack(i,art){const P=PACKS[i],ov=$('pkov');
  let st=null,done=false;
  const cut=()=>{if(done)return;done=true;line.style.setProperty('--p',1);
   /* solo ora la busta viene consumata e le carte estratte */
-  const c=ensureC();if(c.pst<H12){ov.classList.remove('on');return}c.pst-=H12;c.pts+=5;c.opened++;const res=rollPack(P.id);
+  const c=ensureC();if(!busPayOk()){pkPay=null;ov.classList.remove('on');return}busPayTake();pkPay=null;c.pts+=5;c.opened++;const res=rollPack10(P.id);
   if(c.firstFree){c.firstFree=0;res.cards[4]=CARDS.find(x=>x.id==='p:lumen')}
   const got=res.cards.map(card=>({card,...grant(card)}));c.dm.opened=(c.dm.opened||0)+1;mission('open1');if(c.dm.opened>=2)mission('open2');save();
   pk.classList.add('cut');ov.querySelector('.cuth').textContent=res.rare?'✦ Busta rara! ✦':'';ov.querySelector('.row2').remove();
@@ -4228,7 +4268,7 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
  ov.onclick=e=>{if(e.target.closest('button'))return;next()};show()})}
 function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=null;const offs=offersFor(got.map(g=>g.card)),evs=[...new Set(got.filter(g=>g.card.t==='hero').map(g=>g.card.hero))].filter(id=>canEvolve(HERO[id]));
  ov.innerHTML=`<div class="sum"><h2>Risultati apertura</h2><div class="sumg">${got.map((g,k)=>`<div class="deal" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div><p class="note">+5 Punti Busta · totale ${ensureC().pts}${got.filter(g=>g.isNew).length?` · +${got.filter(g=>g.isNew).length} Livello Collezione`:''}</p>${offersHTML(offs,'p')}${evs.length?`<p class="note evnote">Puoi evolvere: ${evs.map(id=>esc(HERO[id].name)).join(', ')} (Carte → tocca la carta → Evolvi)</p>`:''}<button type="button" class="btn" id="pkok">OK</button></div>`;
- ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';renderBuste()}}
+ ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste()}}
 /* ---- evoluzione in stile Marvel Snap: carta inclinata, fascia obliqua con il nome del grado, fulmini,
    lampo bianco, carta nuova con bordo al neon, distintivo «Grado aumentato» e pulsante «Ottimo!» ---- */
 const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'];
@@ -4311,7 +4351,7 @@ async function giveRw(rw){const cs=ensureC();
  else if(rw.k==='copy'){const got=cpGive(rw.v);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
-const rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
+let rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
 /* schermata di festa per i premi in valuta, poi rivelazione delle carte */
 function rwPop(list,title){return new Promise(res=>{const ov=$('pkov'),pop=document.createElement('div');pop.className='dpop';
  pop.innerHTML=`<div class="dpin"><h3 class="dpt">${esc(title)}</h3><div class="dpl">${list.map((rw,k)=>`<div class="dpi" style="animation-delay:${.25+k*.18}s">${rwIc(rw)}<b>+${esc(rw.t)}</b></div>`).join('')}</div><button type="button" class="btn" id="dpok">Ottimo!</button></div>`;
@@ -5112,7 +5152,7 @@ EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,id='c'+c,C=CHAPT
 PACKS.push(...EXP_PACKS);
 /* le tre buste base con la stessa copertina a 3 triangoli: Valle = Silvana, Treant, goblin; Portali Antichi = Cleopatra, Cesare, Tomoe; Portali Futuri = Kaori, Ix-9, Vipra */
 [['valle',[A.archerCard,'img/ill_treant.jpg','img/ill_goblin.jpg']],['antichi',[A.cleopatraCard,A.cesareCard,A.tomoeCard]],['futuri',[A.kaoriCard,A.ix9Card,A.vipraCard]]].forEach(([id,t])=>{const P=PACKS.find(p=>p.id===id);if(P&&t.every(Boolean))P.tri=t});
-const packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
+let packOpenOk=P=>!P.exp||(P.c===4?chDone(3):chDone(P.c-1));
 {const pa=packArts;packArts=function(P){return P.arts?P.arts.slice():pa(P)}}
 
 function bonusOk(k){try{return chDone(bonusNeed(k))}catch(e){return true}}
@@ -6530,6 +6570,135 @@ CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.te
 {const ag=albGroups;albGroups=function(cat){const G=ag.apply(this,arguments);if(cat!=='best')return G;const list=CARDS.filter(x=>x.cat==='best'),used=new Set();G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
  const rest={};list.filter(x=>!used.has(x.id)).forEach(x=>{(rest[x.ch]=rest[x.ch]||[]).push(x)});
  return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:'Altro · '+c),l]))}}
+
+/* ================= BUSTE 2 (dic 2026) =================
+   - 10 carte per busta (due estrazioni da 5: comuni prima, rare in fondo); probabilità delle carte rare +50% nelle carte 4-5.
+   - Un'espansione per ogni mondo: Valle, Vulcano, Isole del Cielo e i mondi bonus B4-B11 sostituiscono le 3 buste base
+     (Epoche e Filler hanno già la loro). Le carte delle vecchie buste base passano all'espansione del loro mondo.
+   - Busta Jolly: carte di tutte le espansioni (mai eroine non ancora reclutate), 8 Clessidre d'oro.
+   - Sbusto ×10: 120 Clessidre d'oro (Jolly 80); garantisce almeno un'eroina o una carta speciale.
+   - Borsa premi (scheda nei Premi): buste vinte da forzieri, capitoli, scrigni, traguardi e Non t'arrabbiare,
+     da aprire una alla volta o tutte insieme. Premio {k:'bus',v:n,p:id|'jolly'|'cur'} ('cur' = ultima espansione sbloccata).
+   - Prima vittoria del boss di un capitolo: una busta di quel capitolo nella Borsa. */
+const BUS_X10=120,BUS_JOLLY=8,BUS_JOLLY10=80;
+/* +50% alle carte rare (◆◆◆ e oltre) nelle carte 4 e 5, togliendo alla ◆◆ */
+[SLOT4,SLOT5].forEach(T=>{let add=0;Object.keys(T).forEach(r=>{if(+r>=3){add+=T[r]*.5;T[r]=+(T[r]*1.5).toFixed(3)}});T[2]=+(T[2]-add).toFixed(3)});
+/* ---- espansioni dei mondi ---- */
+const BUS_W=[];
+{const hsl=(h,s,l)=>`hsl(${h},${s}%,${l}%)`;
+ const W=[['w1',1,'Valle delle Lucciole',140],['w2',2,'Vulcano di Brace',12],['w3',3,'Isole del Cielo',200],
+  ...['B4','B5','B6','B7','B8','B9','B10','B11'].filter(k=>typeof BCH!=='undefined'&&BCH[k]).map((k,i)=>[k,k,BCH[k].n,[38,48,210,0,320,265,290,185][i]])];
+ const HSTART={brace:'w2',silvana:'w1',aurea:'w3',nerea:'w3',bramante:'w1'},SP={valle:'w1',antichi:'B4',futuri:'B8'};
+ const old=new Set(['valle','antichi','futuri']);
+ W.forEach(([id,ch,n,hu])=>BUS_W.push({id,wch:ch,n:'Espansione · '+n,d:n,c1:hsl(hu,62,34),c2:hsl((hu+38)%360,92,62),exp:1,world:1,img:'bg_map.jpg'}));
+ const wOf=ch=>ch===1||ch===2||ch===3?'w'+ch:typeof ch==='string'&&/^B\d+$/.test(ch)?ch:null;
+ CARDS.forEach(x=>{if(!x.pack||!x.pack.some(p=>old.has(p)))return;let to=null;
+  if(x.cat==='best')to=wOf(x.ch);
+  else if(x.t==='item'){const it=ITEM[x.item];to=it&&it.w?(it.w<=3?'w'+it.w:'B'+it.w):null}
+  else if(x.t==='hero'){const h=HERO[x.hero];to=HSTART[x.hero]||(h&&h.ch?wOf(h.ch):null)}
+  else if(x.cat==='spec')to=SP[x.pack[0]];
+  x.pack=x.pack.filter(p=>!old.has(p));if(to&&BUS_W.some(w=>w.id===to)&&!x.pack.includes(to))x.pack.push(to)});
+ BUS_W.forEach(P=>{const l=CARDS.filter(c=>c.pack.includes(P.id)&&c.img),pick=f=>l.filter(f).sort((a,b)=>b.r-a.r).map(c=>c.img),
+   ill=c=>{const m=/spr_(\w+)\.webp/.exec(c.img||'');return m&&ARTF.has('ill_'+m[1]+'.jpg')?'img/ill_'+m[1]+'.jpg':c.img};
+  const hero=pick(c=>c.t==='hero')[0],boss=l.filter(c=>c.t==='boss').map(ill)[0],mobs=l.filter(c=>c.cat==='best'&&c.t!=='boss').map(ill);
+  const t=[hero||mobs[0],boss||mobs[1]||mobs[0],mobs[1]||mobs[0]].filter(Boolean);if(t.length===3){P.tri=t;P.trs=!hero&&!/ill_/.test(t[0]);P.arts=[t[1],t[0],t[2]]}});
+ const i0=PACKS.findIndex(p=>p.id==='valle');for(let k=PACKS.length-1;k>=0;k--)if(old.has(PACKS[k].id))PACKS.splice(k,1);PACKS.splice(Math.max(0,i0),0,...BUS_W);
+ PACKS.push({id:'jolly',n:'Busta Jolly',d:'Carte di tutte le espansioni (solo eroine già reclutate)',c1:'#5a1a6a',c2:'#ffcf3a',jolly:1,img:'bg_map.jpg',arts:[BUS_JOLLY_ART]})}
+var BUS_JOLLY_ART;/* copertina Jolly: immagine pk_jolly.jpg se c'è, altrimenti un jolly disegnato */
+function busJollyArt(){return ARTF.has('pk_jolly.jpg')?'img/pk_jolly.jpg':'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160"><defs><radialGradient id="g" cx=".5" cy=".4"><stop offset="0" stop-color="#ffcf3a" stop-opacity=".55"/><stop offset="1" stop-color="#2a0c3a" stop-opacity="0"/></radialGradient></defs><rect width="120" height="160" fill="url(#g)"/><path d="M60 92 C40 70 22 56 14 30 C34 40 44 52 60 64 C76 52 86 40 106 30 C98 56 80 70 60 92Z" fill="#c8202e" stroke="#1a0a10" stroke-width="3"/><path d="M60 64 C54 46 52 30 60 14 C68 30 66 46 60 64Z" fill="#1d1d2a" stroke="#1a0a10" stroke-width="3"/><circle cx="14" cy="30" r="6" fill="#ffcf3a" stroke="#1a0a10" stroke-width="2.5"/><circle cx="106" cy="30" r="6" fill="#ffcf3a" stroke="#1a0a10" stroke-width="2.5"/><circle cx="60" cy="14" r="6" fill="#ffcf3a" stroke="#1a0a10" stroke-width="2.5"/><ellipse cx="60" cy="112" rx="24" ry="22" fill="#fff3dc" stroke="#1a0a10" stroke-width="3"/><path d="M48 106q4-5 8 0M64 106q4-5 8 0M50 120q10 9 20 0" fill="none" stroke="#1a0a10" stroke-width="3" stroke-linecap="round"/><path d="M36 136 L60 128 L84 136 L72 150 L60 142 L48 150Z" fill="#ffcf3a" stroke="#1a0a10" stroke-width="3"/></svg>`).replace(/\(/g,'%28').replace(/\)/g,'%29')}
+BUS_JOLLY_ART=busJollyArt();{const J=PACKS.find(p=>p.id==='jolly');J.arts=[BUS_JOLLY_ART];J.tri=null}
+{const po=packOpenOk;packOpenOk=function(P){if(P.jolly)return true;if(P.world)return P.wch===1?true:typeof P.wch==='number'?chDone(P.wch-1):bonusOk(P.wch);return po(P)}}
+{const pa=packArts;packArts=function(P){return P.jolly?[BUS_JOLLY_ART]:pa(P)}}
+/* Jolly: pesca tra le carte di tutte le espansioni */
+{const pc=pickCard;pickCard=function(pack,r,rng=Math.random){if(pack!=='jolly')return pc(pack,r,rng);let pool=CARDS.filter(c=>c.r===r&&c.pack.length&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&c.pack.length&&cardOk(c));if(!pool.length)return pc(PACKS[0].id,r,rng);return pool[Math.floor(rng()*pool.length)]}}
+/* busta da 10 carte: comuni prima, le carte migliori in fondo */
+function rollPack10(pack){const a=rollPack(pack),b=rollPack(pack);return{rare:a.rare||b.rare,v1:a.v1||b.v1,cards:[...a.cards.slice(0,3),...b.cards.slice(0,3),a.cards[3],b.cards[3],a.cards[4],b.cards[4]]}}
+/* «Nuova» solo se la carta non era davvero già in collezione (eroine reclutate, oggetti nello zaino) */
+{const g=grant;grant=function(card){const was=hasCard(card),r=g.apply(this,arguments);return{...r,isNew:!was}}}
+/* ---- pagamento dell'apertura singola: timer (default), clessidre (Jolly) o Borsa premi ---- */
+let pkPay=null;
+function busPayOk(){const c=ensureC();return pkPay?pkPay.ok():c.pst>=H12}
+function busPayTake(){const c=ensureC();if(pkPay)pkPay.take();else c.pst-=H12}
+/* ---- Borsa premi ---- */
+const bagS=()=>{if(!S.bag)S.bag={};return S.bag};
+const bagN=()=>Object.values(bagS()).reduce((a,b)=>a+b,0);
+function busCur(){const L=PACKS.filter(p=>!p.jolly&&packOpenOk(p));let best=L[0];L.forEach(p=>{const v=p.c||(typeof p.wch==='number'?p.wch:3.5);const bv=best.c||(typeof best.wch==='number'?best.wch:3.5);if(v>bv)best=p});return best?best.id:'jolly'}
+function bagAdd(id,n=1){if(id==='cur')id=busCur();if(!PACKS.some(p=>p.id===id))id='jolly';const B=bagS();B[id]=(B[id]||0)+n;save();if(typeof dBadge==='function')dBadge();return id}
+const busName=id=>{const P=PACKS.find(p=>p.id===id);return P?P.n.replace(/^Espansione · /,''):'Busta'};
+/* premio «busta» nei formati di giveRw / qRw / rwIc */
+{const gr=giveRw;giveRw=async function(rw){if(rw&&rw.k==='bus'){bagAdd(rw.p||'jolly',rw.v||1);return null}return gr(rw)}}
+{const q=qRw;qRw=function(r){if(r&&r.k==='bus'){const n=r.v||1;return{...r,t:`${n} ${n>1?'buste':'busta'} ${r.p==='jolly'||!r.p?'Jolly':r.p==='cur'?'del capitolo':busName(r.p)}`,ic:'bus'}}return q(r)}}
+{const ri=rwIc;rwIc=function(rw){return rw&&rw.ic==='bus'?`<span class="dic dibus"><img src="${rw.p==='jolly'||!rw.p?BUS_JOLLY_ART:'img/rw_card.jpg'}" alt=""></span>`:ri(rw)}}
+/* ---- fonti di buste ---- */
+QCHEST[0].rw=(f=>()=>[...f(),{k:'bus',v:1,p:'cur'}])(QCHEST[0].rw);
+QCHEST[2].rw=(f=>()=>[...f(),{k:'bus',v:1,p:'jolly'}])(QCHEST[2].rw);
+QCHEST[4].rw=(f=>()=>[...f(),{k:'bus',v:2,p:'jolly'},{k:'bus',v:1,p:'cur'}])(QCHEST[4].rw);
+{const wr=weekRw;weekRw=function(w){return[...wr(w),{k:'bus',v:2+Math.min(w,3),p:'jolly',t:`${2+Math.min(w,3)} buste Jolly`,ic:'bus'}]}}
+{const tr=tgRw;tgRw=function(g){return[...tr(g),...(g>=3?[{k:'bus',v:1,p:'jolly'}]:[])]}}
+/* fine capitolo: la prima vittoria sul boss dà una busta del capitolo */
+{const fs=finishShow;finishShow=function(win,retired,rc){const st=stage,r=fs.apply(this,arguments);try{if(win&&!retired&&st&&st.boss){S.bus1=S.bus1||{};const ch=st.ch;
+  if(!S.bus1[ch]){S.bus1[ch]=1;const P=PACKS.find(p=>p.c===ch||p.wch===ch);if(P){bagAdd(P.id);toast(`🎁 ${busName(P.id)}: busta nella Borsa premi`)}}}}catch(e){}return r}}
+/* Non t'arrabbiare: anche buste Jolly tra i premi di vittoria */
+if(typeof ntPrizePool==='function'){const np=ntPrizePool;ntPrizePool=function(){const L=np();L.push({go:()=>{bagAdd('jolly',3);return{t:'3 buste Jolly (Borsa premi)',card:CARDS.find(x=>x.id==='p:lumen'),isNew:false}}});return L}}
+/* ---- apertura multipla (×10 e «apri tutte»): buste in fila che si aprono a cascata, poi la griglia di tutte le carte ---- */
+async function multiOpen(ids,title){const ov=$('pkov'),c=ensureC(),packs=ids.map(id=>PACKS.find(p=>p.id===id)).filter(Boolean);if(!packs.length)return;
+ const res=packs.map(P=>rollPack10(P.id));
+ if(packs.length>=10&&!res.some(r=>r.cards.some(x=>x.r>=5))){const k=Math.random()*res.length|0,P=packs[k];res[k].cards[9]=pickCard(P.id,5)||res[k].cards[9]}
+ const got=res.map((r,k)=>r.cards.map(card=>({card,pk:k,...grant(card)})));c.pts+=5*packs.length;c.opened+=packs.length;c.dm.opened=(c.dm.opened||0)+packs.length;mission('open1');if(c.dm.opened>=2)mission('open2');
+ if(packs.length>1&&typeof qEv==='function')qEv('open',packs.length-1);save();
+ const n=packs.length,arts=packs.map(P=>packArts(P)[0]);
+ ov.innerHTML=`<div class="mow"><h2 class="mot">${esc(title)}</h2><div class="mofan">${packs.map((P,k)=>bpk(P,arts[k],{cls:'mopk',attr:` style="--k:${k};--n:${n};--c1:${P.c1};--c2:${P.c2}"`})).join('')}</div>
+  <p class="hint moh">Tocca o scorri per aprire ${n>1?'tutte le '+n+' buste':'la busta'}</p><div class="mocnt">×${n}</div></div>`;
+ ov.classList.add('on');ov.onclick=null;ov.onpointerdown=ov.onpointerup=null;
+ await new Promise(r=>{let go=false;const fire=()=>{if(go)return;go=true;r()};ov.querySelector('.mow').onclick=fire;let sx=null;ov.onpointerdown=e=>sx=e.clientX;ov.onpointerup=e=>{if(sx!=null&&Math.abs(e.clientX-sx)>30)fire();sx=null}});
+ ov.onpointerdown=ov.onpointerup=null;const els=[...ov.querySelectorAll('.mopk')];ov.querySelector('.moh').textContent='';
+ for(let k=0;k<els.length;k++){setTimeout(()=>{const el=els[k];el.classList.add('cut');burstFx(ov,el.getBoundingClientRect(),res[k].rare||got[k].some(g=>g.card.r>=5)?'#ffe27a':'#ffffff',12,.15);setTimeout(()=>el.classList.add('fly'),260)},k*Math.max(90,600/n))}
+ await new Promise(r=>setTimeout(r,els.length*Math.max(90,600/n)+700));
+ moResults(got,title)}
+function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=>g.isNew).length,best=all.filter(g=>g.card.r>=4||g.isNew).sort((a,b)=>b.card.r-a.card.r||b.isNew-a.isNew).slice(0,12);
+ const P=k=>got.length>1?`<h3 class="mobh">Busta ${k+1}</h3>`:'';
+ ov.innerHTML=`<div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
+  ${best.length?`<div class="mobest">${best.map((g,k)=>`<div class="deal r${g.card.r}" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div>`:''}
+  ${got.map((L,k)=>`${P(k)}<div class="mogrid">${L.map((g,j)=>`<div class="deal${g.card.r>=4?' hi':''}" style="--k:${Math.min(j,9)}">${cardFace(g.card,{isNew:g.isNew,small:1})}</div>`).join('')}</div>`).join('')}
+  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
+ ov.classList.add('on');ov.scrollTop=0;
+ $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw&&typeof clReady==='function'&&clReady())openCL()}}
+/* apri una busta singola con un pagamento diverso dal timer */
+function busOpen(id,pay){const i=PACKS.findIndex(p=>p.id===id);if(i<0)return;pkPay=pay;openPack(i)}
+/* ---- pagina Buste: Jolly, ×10, Borsa ---- */
+{const rb=renderBuste;renderBuste=function(){rb.apply(this,arguments);const c=ensureC(),P=PACKS[packSel],box=$('buste');if(!P)return;const op=$('openPk');
+ const n=bagN(),row=op&&op.parentElement;
+ if(P.jolly&&op){op.disabled=c.hg<BUS_JOLLY;op.innerHTML=`Apri Busta Jolly · ${UIC.hgG} ${BUS_JOLLY}`;op.onclick=()=>{if(c.hg<BUS_JOLLY)return;busOpen('jolly',{ok:()=>ensureC().hg>=BUS_JOLLY,take:()=>{ensureC().hg-=BUS_JOLLY}})};const u=$('useHg');if(u)u.remove();
+  const st=box.querySelector('.stam');if(st)st.innerHTML=`<div class="stxt">La Busta Jolly non usa il timer: si apre con ${BUS_JOLLY} Clessidre d'oro (ne hai ${c.hg}).</div>`}
+ const cost=P.jolly?BUS_JOLLY10:BUS_X10;
+ row&&row.insertAdjacentHTML('afterend',`<div class="row2 x10row"><button type="button" class="btn x10b" id="x10"${c.hg<cost?' disabled':''}><span>Sbusto ×10</span><small>${UIC.hgG} ${cost}</small></button>${n?`<button type="button" class="btn2 bagb" id="bagGo">Borsa premi <b>${n}</b></button>`:''}</div>`);
+ $('x10').onclick=()=>{const c2=ensureC();if(c2.hg<cost)return;c2.hg-=cost;save();multiOpen(Array(10).fill(P.id),'Sbusto ×10 · '+busName(P.id))};
+ if($('bagGo'))$('bagGo').onclick=()=>openDaily('bag');
+ const jb=box.querySelector('.pk[data-i="'+PACKS.findIndex(p=>p.jolly)+'"]'),rw=box.querySelector('.pkrow');if(jb){const a=jb.querySelector('.pkart');if(a)a.style.background=`#3a1250 url("${BUS_JOLLY_ART}") center/contain no-repeat`;if(rw&&rw.firstChild!==jb){const sl=rw.scrollLeft;rw.insertBefore(jb,rw.firstChild);rw.scrollLeft=sl}}
+ const pkd=box.querySelector('.pkd');if(pkd)pkd.textContent=P.d+' · 10 carte per busta, anche equipaggiamenti ed eroine.'}}
+/* fx.js: l'apertura singola paga con pkPay e usa la busta da 10 */
+/* ---- Premi: schede «Borsa premi» e «Premi di accesso» ---- */
+let dTabSel=null;
+function bagHTML(){const B=bagS(),L=Object.entries(B).filter(([,n])=>n>0).map(([id,n])=>[PACKS.find(p=>p.id===id),n]).filter(([P])=>P),tot=bagN();
+ return`<div class="bagw">${tot?`<p class="dnote">Le buste vinte con missioni, capitoli, scrigni e traguardi finiscono qui: aprile quando vuoi, senza timer.</p>
+  <button type="button" class="btn wide bagall" id="bagAll">Apri tutte le buste (${tot})</button>
+  <div class="bagl">${L.map(([P,n])=>`<div class="bagr"><div class="bagpk">${bpk(P,packArts(P)[0],{cls:'mini'})}<em>×${n}</em></div><div class="bagi"><b>${esc(P.n.replace(/^Espansione · /,''))}</b><small>${n} ${n>1?'buste':'busta'}</small>
+   <div class="bagbt"><button type="button" class="btn2" data-b1="${P.id}">Apri 1</button>${n>1?`<button type="button" class="btn" data-ba="${P.id}">Apri ${n}</button>`:''}</div></div></div>`).join('')}</div>`
+  :`<div class="bagempty"><span>🎁</span><b>La Borsa premi è vuota</b><small>Le buste arrivano dai forzieri delle missioni, dai boss dei capitoli (la prima volta), dagli scrigni settimanali, dai traguardi e da Non t'arrabbiare.</small></div>`}</div>`}
+{const dh=dailyHTML;dailyHTML=function(){const n=bagN();return dh().replace('<b>Premi di accesso</b>','<b>Premi</b>').replace('</div>\n <div class="dlbody">',`</div><div class="dtabs"><button type="button" data-dt="bag" class="${dTabSel==='bag'?'on':''}">Borsa premi${n?` <i>${n}</i>`:''}</button><button type="button" data-dt="login" class="${dTabSel!=='bag'?'on':''}">Premi di accesso${dState().done?'':' <i>!</i>'}</button></div>\n <div class="dlbody">`)}}
+{const od=openDaily;openDaily=function(tab){dTabSel=tab||(dState().done&&bagN()?'bag':'login');const p=od.apply(this,arguments);busBag();return p}}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-dt]');if(!b)return;dTabSel=b.dataset.dt;const ov=$('pkov'),w=ov.querySelector('.dlw');if(!w)return;
+ const keep=ov.querySelector('#dlx').onclick;ov.innerHTML=dailyHTML();$('dlx').onclick=keep;
+ if(dTabSel!=='bag'){const g=$('dgo');if(g)g.onclick=()=>{keep&&keep();openDaily('login')};if($('dmgo'))$('dmgo').onclick=()=>{keep&&keep();openQuests()};if($('clgo'))$('clgo').onclick=()=>openCL().then(()=>openDaily('login'))}busBag()});
+function busBag(){const ov=$('pkov'),w=ov.querySelector('.dlw');if(!w||dTabSel!=='bag')return;
+ w.querySelector('.dlbody').innerHTML=bagHTML();const f=w.querySelector('.dfoot');if(f)f.style.display='none';
+ const B=bagS(),take=id=>({ok:()=>(bagS()[id]||0)>0,take:()=>{bagS()[id]--;if(!bagS()[id])delete bagS()[id];save()}});
+ w.querySelectorAll('[data-b1]').forEach(b=>b.onclick=()=>busOpen(b.dataset.b1,take(b.dataset.b1)));
+ const many=async ids=>{ids.forEach(id=>{B[id]--;if(!B[id])delete B[id]});save();if(typeof dBadge==='function')dBadge();await multiOpen(ids,ids.length>1?`Apri ${ids.length} buste`:'Busta')};
+ w.querySelectorAll('[data-ba]').forEach(b=>b.onclick=()=>many(Array(B[b.dataset.ba]).fill(b.dataset.ba)));
+ if($('bagAll'))$('bagAll').onclick=()=>many(Object.entries(B).flatMap(([id,n])=>Array(n).fill(id)))}
+{const db=dBadge;dBadge=function(){db();const b=document.querySelector('[data-side=login]');if(b&&bagN())b.classList.add('dot')}}
+{const sr=showRates;showRates=function(){sr();const n=$('modalBox').querySelector('.note');if(n)n.innerHTML=`Ogni busta ha <b>10 carte</b>: 6 comuni ◆, poi due volte le tabelle «Carta 4» e «Carta 5» qui sotto (rarità già aumentate del 50%). Busta rara (0,05% per metà busta): tutte ★ o superiori. Variante 1 occasionale. <b>Sbusto ×10</b> (${BUS_X10} Clessidre d'oro, Jolly ${BUS_JOLLY10}): almeno un'eroina garantita. <b>Busta Jolly</b> (${BUS_JOLLY} Clessidre d'oro): carte di tutte le espansioni, mai eroine non ancora reclutate.`}}
 
 show('home');
 }
