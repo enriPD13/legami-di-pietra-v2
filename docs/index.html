@@ -1453,14 +1453,15 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .shi.spxf{aspect-ratio:3/3.4}.spxfr{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),var(--nc)!important;border-radius:50%;inset:14% 20% 44%!important}
 .spxfr.fr-arc{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)!important}
 #v-shop .shh.spxh{display:block}
+.spxtop .uic,.shn .uic,.shi .btn2 .uic{width:18px;height:18px;vertical-align:-3px;color:#ffd36b}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.808 · aggiornato il 21/12/2026 11:04</div>
+<div id="verTag">v2.809 · aggiornato il 21/12/2026 11:16</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221110454';if(location.protocol==='file:')return;
+(function(){var B='20261221111651';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1514,6 +1515,7 @@ const ELS=Object.keys(EL);
 /* icone minimal dei menu (Squadra e Bottega): tratto oro sottile, piccole campiture */
 const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return(x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}"/>`,sv=b=>`<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`,F='fill="currentColor" fill-opacity=".28"';
  return{form:sv(`<g ${F}>${hx(12,5.2,3.6)}${hx(5.6,12,3.6)}${hx(18.4,12,3.6)}${hx(12,18.8,3.6)}</g>`),
+  ric:sv(`<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 15.5l4.6-4.4 3.4 3.2 2.6-2.4 6.4 5.6" ${F}/><circle cx="15.8" cy="9.2" r="1.6" ${F}/>`),
   zaino:sv(`<path d="M8.5 7V5.8a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4.5"/><path d="M8 13.5h8v4H8z" ${F}/><path d="M12 13.5v1.6"/>`),
   eroe:sv(`<path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" ${F}/>`),
   pers:sv(`<circle cx="9" cy="8.3" r="3.3" ${F}/><path d="M3.3 19.5c.6-3.7 2.9-5.7 5.7-5.7s5.1 2 5.7 5.7"/><circle cx="16.8" cy="9.3" r="2.6"/><path d="M15.6 13.9c2.7-.3 4.6 1.5 5.1 4.6"/>`),
@@ -6393,11 +6395,13 @@ UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="cur
      sb:<boss>  Boss furiosi      ill_<boss>_v.jpg  → la prima vittoria in cui il boss entra in seconda fase (poi 25% a ogni ripetizione)
      ss:<eroe>  Suprema alternativa sup_<eroe>_v.jpg → la prima volta che l'eroina usa la Suprema (poi 10%)
      sp:<cap>   Paesaggi notturni  bg_<cap>_v.jpg   → finendo un livello notturno del capitolo, livelli 4-7 (poi 25%)
+   (reclute senza Mossa Suprema: la carta arriva al primo uso dell'abilità attiva; nome della mossa in SPX_SUPN)
    Ogni copia doppia diventa 3 Frammenti di ricordo (S.spx.fr): Bottega › Ricordi vende le Speciali mancanti già raggiungibili
    e le cornici del badge giocatore. Galleria: la carta a tutto schermo con didascalia; «Usa come sfondo» cambia la home.
    Bonus di collezione (scheda Abilità della squadra): ogni 10 Boss furiosi +1% danni ai boss; ogni 10 Paesaggi +1% oro dai
    livelli; Suprema alternativa di un'eroina: la sua Suprema si carica il 5% più in fretta. */
 const SPX_DUP=3,SPX_COST=30,SPX_FR=[['oro',"Cornice d'oro",40,'#ffd36b'],['brace','Cornice di brace',60,'#ff5a2a'],['gelo','Cornice di gelo',60,'#7fd4ff'],['bosco','Cornice del bosco',60,'#3bd46a'],['arc','Cornice arcobaleno',150,'']];
+const SPX_SUPN={"agnese": "Sabba di Benevento", "albane": "Pioggia di sassi di Roche", "alessandro": "Falange di Gaugamela", "antarah": "Il canto del cavaliere nero", "arendt": "Banalità infranta", "artu": "Excalibur risorta", "augusto": "Pax Augusta", "aurore": "Colpo della dama di Valmont", "bradamante": "Carica dell'ippogrifo", "caterina": "Fiamma di Siena", "cavour": "L'Italia è fatta", "cerulario": "Scisma dei cieli", "clelia": "Il ponte crolla", "cole": "Mezzogiorno di fuoco", "colombo": "Rotta delle tre caravelle", "crisanto": "Tessera d'oceano", "cristinabelgiojoso": "Barricate di Milano", "curie": "Luce del radio", "dartagnan": "Tutti per uno", "dhuoda": "Lezione della madre", "dihya": "Fuoco dell'Aurès", "elenaflavia": "La Vera Croce", "elizabethfry": "Le porte di Newgate", "elizabethlavenza": "Tempesta sul Lemano", "eracle": "Tredicesima fatica", "fioccogiada": "Bufera di giada", "galileo": "Il cannocchiale di Giove", "gandhi": "La forza della verità", "giustiniani": "Difesa del Bosforo", "gorbaciov": "Caduta del muro", "guanyu": "Il dio della guerra", "gulliver": "Il gigante si sveglia", "harriet": "La ferrovia sotterranea", "ichabod": "Il cavaliere senza testa", "ida": "Notte in trincea", "ilse": "Fuga sui tetti", "ipazia": "Geometria delle stelle", "jackcalloway": "Il tempio perduto", "jeanvaljean": "I candelabri del vescovo", "katharina": "La porta di Wittenberg", "kennedy": "Siamo andati sulla Luna", "khwarizmi": "L'equazione perfetta", "kollontaj": "Ottobre rosso", "lagertha": "Lo scudo di Kattegat", "leif": "Terra oltre il mare", "leonardo": "La macchina volante", "linchong": "Rivolta di Liangshan", "liqingzhao": "Ci dei fiori caduti", "luigixiv": "Il Re Sole", "maitreyi": "L'immortalità di Yajnavalkya", "malika": "Inchiostro del deserto", "malinche": "Il ponte delle lingue", "mara": "La sultana di pace", "margot": "Doppio gioco", "matilde": "Il perdono di Canossa", "munchhausen": "Sulla palla di cannone", "nancywake": "Il volo del Topo bianco", "nayeli": "Sole di mezzogiorno", "nemo": "Ventimila leghe", "nia": "Sciame dorato", "odoacre": "Ultimo imperatore", "okuni": "Il palcoscenico del fiume", "olympe": "Dichiarazione delle donne", "pericle": "L'età d'oro di Atene", "ramiro": "La grande truffa", "rashid": "Lama del silenzio", "rexvalentine": "Missione atomica", "richelieu": "L'eminenza rossa", "rosalia": "Il valzer del ventaglio", "saladino": "La riconquista di Gerusalemme", "sherazade": "Mille e una notte", "simplicius": "La ruota della fortuna", "sofonisba": "Il calice di Cirta", "sohayato": "Kamikaze", "sorghaghtani": "La madre dei khan", "talestri": "Regina delle Amazzoni", "tancredi": "Raffica della balestra", "teodolinda": "La corona di ferro", "teodora": "La porpora è il miglior sudario", "teofano": "Il codice purpureo", "titocallido": "Pollice verso", "vedovaqing": "La flotta di cinabro", "vera": "Il treno della neve", "voltaire": "Il migliore dei mondi possibili", "washington": "Il Delaware ghiacciato", "wilson": "La Società delle Nazioni", "wukong": "Il bastone del mare", "zero": "Sistema violato", "zhangqian": "Oltre le montagne celesti"};/* nomi della seconda Suprema per chi non ha una Mossa Suprema */
 const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi notturni']];
 function spxS(){if(!S.spx){S.spx={fr:0,cf:'',own:{},bg:''};
   const c=ensureC().cards;CARDS.filter(x=>x.cat==='spec').forEach(x=>{const n=c[x.id]||0;if(n>1){S.spx.fr+=(n-1)*SPX_DUP;c[x.id]=1}})}return S.spx}
@@ -6405,14 +6409,14 @@ const spxChN=b=>{const m=/^c(\d+)/.exec(b);if(!m)return 'Evento di Natale';const
 const spxCh=b=>{const m=/^c(\d+)/.exec(b);return m?+m[1]:0};
 CARDS.filter(x=>x.cat==='spec').forEach(x=>x.grp='old');
 ARTF.forEach(f=>{let m;
- if((m=/^ill_((?:c\d+|xm)_[bm])_v\.jpg$/.exec(f))){const b=m[1],e=EN[b]||Object.values(EN).find(q=>q.boss&&q.img===b);addCard({id:'sb:'+b,t:'npc',r:6,n:(e?e.n:'Boss')+' furioso',img:'img/'+f,pack:[],cat:'spec',grp:'sb',cap:spxChN(b),ch:spxCh(b)})}
- else if((m=/^bg_((?:c\d+)|xm)_v\.jpg$/.exec(f))){const b=m[1];addCard({id:'sp:'+b,t:'npc',r:6,n:spxChN(b).replace(/^.*· /,'')+' di notte',img:'img/'+f,pack:[],cat:'spec',grp:'sp',cap:spxChN(b),ch:spxCh(b)})}
- else if((m=/^sup_(\w+)_v\.jpg$/.exec(f))&&HERO[m[1]]){const h=HERO[m[1]];addCard({id:'ss:'+h.id,t:'npc',r:6,n:SUP[h.id]?SUP[h.id].n:'Suprema di '+h.name,img:'img/'+f,pack:[],cat:'spec',grp:'ss',cap:'Suprema alternativa di '+h.name,hero:h.id})}});
+ if((m=/^ill_((?:c\d+|xm)_[bm])_v\.jpg$/.exec(f))){const b=m[1],e=EN[b]||Object.values(EN).find(q=>q.boss&&q.img===b);addCard({id:'sb:'+b,t:'npc',r:6,n:e?e.n:'Boss',img:'img/'+f,pack:[],cat:'spec',grp:'sb',cap:spxChN(b),ch:spxCh(b)})}
+ else if((m=/^bg_((?:c\d+)|xm)_v\.jpg$/.exec(f))){const b=m[1];addCard({id:'sp:'+b,t:'npc',r:6,n:spxChN(b).replace(/^.*· /,''),img:'img/'+f,pack:[],cat:'spec',grp:'sp',cap:spxChN(b),ch:spxCh(b)})}
+ else if((m=/^sup_(\w+)_v\.jpg$/.exec(f))&&HERO[m[1]]){const h=HERO[m[1]];addCard({id:'ss:'+h.id,t:'npc',r:6,n:SUP[h.id]?SUP[h.id].n:(SPX_SUPN[h.id]||h.sk&&h.sk.n||h.name),img:'img/'+f,pack:[],cat:'spec',grp:'ss',cap:'Suprema alternativa di '+h.name,hero:h.id})}});
 /* doppioni → frammenti */
 {const g=grant;grant=function(card){const own=card&&card.cat==='spec'&&(ensureC().cards[card.id]||0)>0,r=g.apply(this,arguments);
   if(own){ensureC().cards[card.id]=1;spxS().fr+=SPX_DUP;return{...r,note:`doppione: +${SPX_DUP} Frammenti di ricordo`}}return r}}
 function spxGet(id,p){const c=CARD[id];if(!c)return;const had=hasCard(c);if(had&&Math.random()>p)return;grant(c);save();
- toast(had?`🧩 ${c.n}: doppione, +${SPX_DUP} Frammenti di ricordo`:`✨ Nuova Speciale: ${c.n}`)}
+ toast(had?`${c.n}: doppione, +${SPX_DUP} Frammenti di ricordo`:`✨ Nuova Speciale: ${c.n}`)}
 /* sblocchi in battaglia */
 let spxBoss=new Set();
 {const ss=startStage;startStage=function(){spxBoss=new Set();return ss.apply(this,arguments)}}
@@ -6421,6 +6425,7 @@ let spxBoss=new Set();
   const g=Math.round((st.gold||0)*spxBon().gold);if(g>0){S.gold+=g;setGold()}
   spxBoss.forEach(b=>spxGet('sb:'+b,.25));if(st.bgv)spxGet('sp:'+st.bgv.replace(/_v$/,''),.25);spxBoss=new Set()}}catch(e){}return r}}
 {const sd=supDo;supDo=async function(u){try{if(u&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
+{const us=useSkill;useSkill=async function(h){try{if(h&&!SUP[h.id]&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
 {const sa=supAdd;supAdd=function(u,v){return sa(u,u&&hasCard(CARD['ss:'+u.id]||{})?v*1.05:v)}}
 /* bonus di collezione */
 function spxBon(){const n=g=>CARDS.filter(x=>x.grp===g&&hasCard(x)).length,nb=n('sb'),np=n('sp');return{nb,np,boss:Math.floor(nb/10)/100,gold:Math.floor(np/10)/100,ss:CARDS.filter(x=>x.grp==='ss'&&hasCard(x)).map(x=>HERO[x.hero])}}
@@ -6433,8 +6438,8 @@ function spxBonHTML(){const B=spxBon(),tb=CARDS.filter(x=>x.grp==='sb').length,t
 /* album: sezione Speciali divisa in gruppi, con i frammenti in cima */
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='spec')return ra.apply(this,arguments);const X=spxS();
  const miss='<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span></div></div>';
- return`<div class="spxtop"><span>🧩 <b>${X.fr}</b> Frammenti di ricordo</span><button type="button" class="btn2" id="spxShop">Bottega › Ricordi</button></div>
- <p class="note">Le Speciali si sbloccano giocando: seconda fase dei boss, Mosse Supreme, livelli notturni (4-7). I doppioni diventano Frammenti di ricordo.</p>`+
+ return`<div class="spxtop"><span>${UIC.ric} <b>${X.fr}</b> Frammenti di ricordo</span><button type="button" class="btn2" id="spxShop">Bottega › Ricordi</button></div>
+ <p class="note">Le Speciali si sbloccano giocando: seconda fase dei boss, Mosse Supreme (o abilità delle reclute), livelli notturni (4-7). I doppioni diventano Frammenti di ricordo.</p>`+
  SPX_G.map(([g,n])=>{const l=CARDS.filter(x=>x.grp===g);if(!l.length)return'';
   return`<div class="alb"><h3><i style="background:#e8b85a"></i>${esc(n)}<span>${l.filter(hasCard).length} / ${l.length}</span></h3><div class="albgrid cgrid">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1})}</button>`:miss).join('')}</div></div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('spxShop');if(b)b.onclick=()=>{shopTab='ric';show('shop')}}}
@@ -6453,14 +6458,14 @@ function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_
 /* Bottega › Ricordi */
 function spxReach(x){if(x.grp==='ss')return owned(HERO[x.hero]);if(x.grp==='sb')return x.ch?doneCh(x.ch):!!(S.ev&&S.ev.natale);if(x.grp==='sp')return x.ch?(x.ch<=4||doneCh(x.ch-1)):!!(S.ev&&S.ev.natale);return false}
 function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!=='old'&&!hasCard(x)&&spxReach(x));
- const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):'🧩 '+p}</button></div></div>`};
- return`<p class="note shn">🧩 <b>${X.fr}</b> Frammenti di ricordo · arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
+ const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):UIC.ric+' '+p}</button></div></div>`};
+ return`<p class="note shn">${UIC.ric} <b>${X.fr}</b> Frammenti di ricordo · arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
  <h3 class="shh spxh">Cornici</h3>${SPX_FR.map(fr).join('')}
- <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>🧩 ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
+ <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>${UIC.ric} ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
 {const rs=renderShop;renderShop=function(){if(shopTab!=='ric')return rs.apply(this,arguments);const X=spxS();$('shop').innerHTML=spxShopHTML();
  $('shop').querySelectorAll('[data-sps]').forEach(b=>b.onclick=()=>{const x=CARD[b.dataset.sps];if(!x||hasCard(x)||X.fr<SPX_COST)return;X.fr-=SPX_COST;grant(x);save();toast(x.n+' nell\'album');renderShop()});
  $('shop').querySelectorAll('[data-spf]').forEach(b=>b.onclick=()=>{const F=SPX_FR.find(q=>q[0]===b.dataset.spf);if(!X.own[F[0]]){if(X.fr<F[2])return;X.fr-=F[2];X.own[F[0]]=1;X.cf=F[0]}else X.cf=X.cf===F[0]?'':F[0];save();spxFrame();renderShop()})}}
-{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=ric]')){const b=document.createElement('button');b.type='button';b.dataset.t='ric';b.setAttribute('aria-pressed','false');b.innerHTML='<i>🧩</i>Ricordi';
+{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=ric]')){const b=document.createElement('button');b.type='button';b.dataset.t='ric';b.setAttribute('aria-pressed','false');b.innerHTML='<i>'+UIC.ric+'</i>Ricordi';
  const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='ric';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
 {const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='shop'){const tb=document.querySelector('.shtabs');if(tb)tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===shopTab))}return r}}
 

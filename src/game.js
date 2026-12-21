@@ -4,6 +4,7 @@ const ELS=Object.keys(EL);
 /* icone minimal dei menu (Squadra e Bottega): tratto oro sottile, piccole campiture */
 const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return(x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}"/>`,sv=b=>`<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`,F='fill="currentColor" fill-opacity=".28"';
  return{form:sv(`<g ${F}>${hx(12,5.2,3.6)}${hx(5.6,12,3.6)}${hx(18.4,12,3.6)}${hx(12,18.8,3.6)}</g>`),
+  ric:sv(`<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 15.5l4.6-4.4 3.4 3.2 2.6-2.4 6.4 5.6" ${F}/><circle cx="15.8" cy="9.2" r="1.6" ${F}/>`),
   zaino:sv(`<path d="M8.5 7V5.8a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4.5"/><path d="M8 13.5h8v4H8z" ${F}/><path d="M12 13.5v1.6"/>`),
   eroe:sv(`<path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" ${F}/>`),
   pers:sv(`<circle cx="9" cy="8.3" r="3.3" ${F}/><path d="M3.3 19.5c.6-3.7 2.9-5.7 5.7-5.7s5.1 2 5.7 5.7"/><circle cx="16.8" cy="9.3" r="2.6"/><path d="M15.6 13.9c2.7-.3 4.6 1.5 5.1 4.6"/>`),
