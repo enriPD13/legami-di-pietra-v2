@@ -196,15 +196,16 @@ const XM_SHOP=[{id:'pk',n:'Busta natalizia',p:XM_PK_COST,lim:10,go:()=>{xmS().tk
  {id:'en',n:'20 ⚡ Energia',p:30,lim:5,go:()=>enAdd(20)},{id:'hg',n:'3 clessidre d\'oro',p:40,lim:5,go:()=>{ensureC().hg+=3}}];
 const XM_SKIN_COST=400,XM_PIECE_COST=[180,120];
 function xmBuy(cost,go){const X=xmS();if(X.fio<cost){toast('Fiocchi di neve insufficienti');return false}X.fio-=cost;go();save();setGold();return true}
-function xmShop(){$('pkov').classList.remove('on');const X=xmS();
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Negozio natalizio</h2><p class="note">Hai <b>❄ ${X.fio}</b> Fiocchi di neve · i limiti ripartono a ogni Natale</p>
- <h3 class="sub">Costumi natalizi <small>bonus del costume mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
- <h3 class="sub">Set natalizio <small>Leggendario, cresce con la storia</small></h3><div class="xmshop">${XM_ITEMS.map(it=>{const c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];return`<button type="button" class="xmit" data-it="${it.id}"><span class="xmart">${itemArt(it)}</span><b>${esc(it.n)}</b><small>${CLS[it.cls]} · ❄ ${c}${itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''}</small></button>`}).join('')}</div>
- <h3 class="sub">Altro</h3><div class="xmshop">${XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return`<button type="button" class="xmit" data-o="${o.id}"${n>=o.lim?' disabled':''}><span class="xmart">${o.id==='pk'?'🎁':o.id==='dia'?'💎':o.id==='en'?'⚡':'⌛'}</span><b>${esc(o.n)}</b><small>❄ ${o.p} · ${n}/${o.lim}</small></button>`}).join('')}</div>`;
- $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;S.heroes[id].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+id)})){toast('Costume sbloccato e indossato');xmShop()}});
- $('modalBox').querySelectorAll('[data-it]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.it],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}});
- $('modalBox').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=XM_SHOP.find(q=>q.id===b.dataset.o);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}})}
+function xmShop(){closeModal();const X=xmS(),SN='<b class="xmfi">❄</b>',OIC={pk:'🎁',dia:'💎',en:'⚡',hg:'⌛'};
+ evShop({title:'Negozio natalizio',cur:SN,n:X.fio,bg:xmArt('bg_xm.jpg')?'img/bg_xm.jpg':'',back:()=>{$('pkov').classList.remove('on');$('pkov').innerHTML='';openXmas()},
+  note:'Spendi i Fiocchi di neve dell\'evento. I limiti ripartono a ogni Natale; costumi e oggetti restano tuoi anche dopo.',
+  sections:[{h:'Costumi natalizi',sub:'bonus del costume mentre li indossano',items:XM_SKIN.map(([id,n])=>({id:'s:'+id,n,sub:HERO[id]?HERO[id].name:'',img:skinCard(id)||'',ic:'🎄',col:'#ff3d6e',cls:HERO[id]?HERO[id].cls:null,price:XM_SKIN_COST,done:!!X.skin[id]}))},
+   {h:'Set natalizio',sub:'Leggendario, cresce con la storia',items:XM_ITEMS.map(it=>({id:'i:'+it.id,n:it.n,sub:CLS[it.cls]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),img:ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:'',ic:icon(it.k),col:RK[0].c,tag:rkLabel(0),cls:it.cls,price:it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1]}))},
+   {h:'Altro',items:XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return{id:'o:'+o.id,n:o.n,sub:n+'/'+o.lim+' acquistati',ic:`<b class="evemo">${OIC[o.id]||'🎁'}</b>`,col:'#7fd4ff',price:o.p,dis:n>=o.lim}})}],
+  buy:id=>{const [k,v]=[id.slice(0,1),id.slice(2)];
+   if(k==='s'){if(X.skin[v])return;if(xmBuy(XM_SKIN_COST,()=>{X.skin[v]=1;S.heroes[v].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+v)})){toast('Costume sbloccato e indossato');xmShop()}}
+   else if(k==='i'){const it=ITEM[+v],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}}
+   else{const o=XM_SHOP.find(q=>q.id===v);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}}}})}
 
 /* ---- Costumi: indossa / togli ---- */
 function xmSkins(){$('pkov').classList.remove('on');const X=xmS();

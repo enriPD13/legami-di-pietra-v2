@@ -1388,7 +1388,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntfoot .ntbig i .nti{width:26px;height:26px}.ntfoot .nttime .nti{width:22px;height:22px}
 /* Negozio del Casinò: come la Bottega, con il casinò di sfondo */
 .pkov:has(.ntcas){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 80% at 50% 0%,#5a1a2a,#1a0d16 60%,#0b0608)}
-.pkov:has(.ntcas.casart){background:linear-gradient(180deg,#0b060822 0,#0b060800 40%,#0b060866 100%),url(img/nt_casino.jpg) center/cover}
+.ntcas.casart{background:linear-gradient(180deg,#0b060822 0,#0b060800 40%,#0b060866 100%),var(--evbg) center top/cover no-repeat}
 .ntcas{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 20px)}
 .ntch2{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 12px;background:linear-gradient(#0b0608aa,#0b060800)}
 .ntch2 .ntttl{margin:0}
@@ -1437,14 +1437,16 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .tgtabs button.on{background:linear-gradient(#ffd36b,#e8a73a);color:#2a1600;box-shadow:0 2px 6px #0008}
 .tgtabs button.dot::after{content:'';position:absolute;top:6px;right:10px;width:10px;height:10px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
 .tgg1{margin-top:6px}
+.ntfi .xmfi{font-size:20px;color:#bfe9ff;text-shadow:0 0 6px #7fd4ff}.ntpay .xmfi{font-size:15px;color:#bfe9ff}
+.shi .evic .evemo{font-size:54px;line-height:1}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.801 · aggiornato il 21/12/2026 10:33</div>
+<div id="verTag">v2.802 · aggiornato il 21/12/2026 10:38</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261221103334';if(location.protocol==='file:')return;
+(function(){var B='20261221103823';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3374,6 +3376,15 @@ function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
 /* inventario raggruppato: esemplari uguali e liberi in una riga con il numero di copie */
 function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u),by=equippedBy(x.u);if(by){out.push({...it,cnt:1});return}const key=x.id+'.'+(x.s||0);if(seen[key]){seen[key].cnt++;return}seen[key]={...it,cnt:1};out.push(seen[key])});return out}
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
+/* ---- formato comune dei negozi degli eventi (Casinò, Natale…): pagina a tutto schermo con sfondo, carte come la Bottega ----
+   o={title,cur:html icona valuta,n:valuta posseduta,bg:url sfondo,note,sections:[{h,sub,items:[{id,n,sub,img|ic,col,tag,cls,price,dis,done}]}],back(),buy(id)} */
+function evShop(o){const ov=$('pkov'),pg=ov.querySelector('.ntcas'),sc=pg?pg.scrollTop:0;
+ const card=it=>`<div class="shi${it.done?' sold':''}" style="--nc:${it.col||RK[0].c}${it.img?`;--sbg:url(${it.img})`:''}"><span class="shbg"></span>${!it.img&&it.ic?`<span class="shic evic">${it.ic}</span>`:''}<span class="shtop">${it.tag??'<span></span>'}${it.cls!=null?clsHex(it.cls,'cxh sm'):''}</span>
+  <div class="shbot"><b>${esc(it.n)}</b><small>${it.done?'Già tuo ✔':esc(it.sub||'')}</small><button type="button" class="btn2 ntpay" data-ev="${it.id}"${it.done||it.dis||o.n<it.price?' disabled':''}>${it.done?'Posseduto':o.cur+' '+it.price}</button></div></div>`;
+ ov.innerHTML=`<div class="ntcas${o.bg?' casart':''}"${o.bg?` style="--evbg:url(${o.bg})"`:''}><div class="ntch2"><button type="button" class="ntclose" id="evBack" aria-label="Indietro">‹</button><h2 class="ntttl sm"><span>${esc(o.title)}</span></h2><div class="ntfi">${o.cur}<b>${o.n}</b></div></div>
+ ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
+ ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.ntcas').scrollTop=sc;$('evBack').onclick=o.back;
+ ov.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>o.buy(b.dataset.ev))}
 $('play').onclick=()=>show('lobby');
 ['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
 /* dialoghi */
@@ -5284,15 +5295,16 @@ const XM_SHOP=[{id:'pk',n:'Busta natalizia',p:XM_PK_COST,lim:10,go:()=>{xmS().tk
  {id:'en',n:'20 ⚡ Energia',p:30,lim:5,go:()=>enAdd(20)},{id:'hg',n:'3 clessidre d\'oro',p:40,lim:5,go:()=>{ensureC().hg+=3}}];
 const XM_SKIN_COST=400,XM_PIECE_COST=[180,120];
 function xmBuy(cost,go){const X=xmS();if(X.fio<cost){toast('Fiocchi di neve insufficienti');return false}X.fio-=cost;go();save();setGold();return true}
-function xmShop(){$('pkov').classList.remove('on');const X=xmS();
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Negozio natalizio</h2><p class="note">Hai <b>❄ ${X.fio}</b> Fiocchi di neve · i limiti ripartono a ogni Natale</p>
- <h3 class="sub">Costumi natalizi <small>bonus del costume mentre li indossano</small></h3><div class="xmshop">${XM_SKIN.map(([id,n])=>{const h=HERO[id],have=X.skin[id];return`<button type="button" class="xmit" data-skin="${id}"${have?' disabled':''}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${have?'Già tuo ✔':'❄ '+XM_SKIN_COST}</small></button>`}).join('')}</div>
- <h3 class="sub">Set natalizio <small>Leggendario, cresce con la storia</small></h3><div class="xmshop">${XM_ITEMS.map(it=>{const c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];return`<button type="button" class="xmit" data-it="${it.id}"><span class="xmart">${itemArt(it)}</span><b>${esc(it.n)}</b><small>${CLS[it.cls]} · ❄ ${c}${itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''}</small></button>`}).join('')}</div>
- <h3 class="sub">Altro</h3><div class="xmshop">${XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return`<button type="button" class="xmit" data-o="${o.id}"${n>=o.lim?' disabled':''}><span class="xmart">${o.id==='pk'?'🎁':o.id==='dia'?'💎':o.id==='en'?'⚡':'⌛'}</span><b>${esc(o.n)}</b><small>❄ ${o.p} · ${n}/${o.lim}</small></button>`}).join('')}</div>`;
- $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
- $('modalBox').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{const id=b.dataset.skin;if(xmBuy(XM_SKIN_COST,()=>{X.skin[id]=1;S.heroes[id].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+id)})){toast('Costume sbloccato e indossato');xmShop()}});
- $('modalBox').querySelectorAll('[data-it]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.it],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}});
- $('modalBox').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=XM_SHOP.find(q=>q.id===b.dataset.o);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}})}
+function xmShop(){closeModal();const X=xmS(),SN='<b class="xmfi">❄</b>',OIC={pk:'🎁',dia:'💎',en:'⚡',hg:'⌛'};
+ evShop({title:'Negozio natalizio',cur:SN,n:X.fio,bg:xmArt('bg_xm.jpg')?'img/bg_xm.jpg':'',back:()=>{$('pkov').classList.remove('on');$('pkov').innerHTML='';openXmas()},
+  note:'Spendi i Fiocchi di neve dell\'evento. I limiti ripartono a ogni Natale; costumi e oggetti restano tuoi anche dopo.',
+  sections:[{h:'Costumi natalizi',sub:'bonus del costume mentre li indossano',items:XM_SKIN.map(([id,n])=>({id:'s:'+id,n,sub:HERO[id]?HERO[id].name:'',img:skinCard(id)||'',ic:'🎄',col:'#ff3d6e',cls:HERO[id]?HERO[id].cls:null,price:XM_SKIN_COST,done:!!X.skin[id]}))},
+   {h:'Set natalizio',sub:'Leggendario, cresce con la storia',items:XM_ITEMS.map(it=>({id:'i:'+it.id,n:it.n,sub:CLS[it.cls]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),img:ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:'',ic:icon(it.k),col:RK[0].c,tag:rkLabel(0),cls:it.cls,price:it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1]}))},
+   {h:'Altro',items:XM_SHOP.map(o=>{const n=X.shop[o.id]||0;return{id:'o:'+o.id,n:o.n,sub:n+'/'+o.lim+' acquistati',ic:`<b class="evemo">${OIC[o.id]||'🎁'}</b>`,col:'#7fd4ff',price:o.p,dis:n>=o.lim}})}],
+  buy:id=>{const [k,v]=[id.slice(0,1),id.slice(2)];
+   if(k==='s'){if(X.skin[v])return;if(xmBuy(XM_SKIN_COST,()=>{X.skin[v]=1;S.heroes[v].cos='x';if(typeof cosGrant==='function')cosGrant('n:'+v)})){toast('Costume sbloccato e indossato');xmShop()}}
+   else if(k==='i'){const it=ITEM[+v],c=it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1];if(xmBuy(c,()=>grant(CARD['i:'+it.id]))){toast(it.n+' nello zaino');xmShop()}}
+   else{const o=XM_SHOP.find(q=>q.id===v);if((X.shop[o.id]||0)>=o.lim)return;if(xmBuy(o.p,()=>{o.go();X.shop[o.id]=(X.shop[o.id]||0)+1})){toast(o.n);xmShop()}}}})}
 
 /* ---- Costumi: indossa / togli ---- */
 function xmSkins(){$('pkov').classList.remove('on');const X=xmS();
@@ -6125,19 +6137,14 @@ function ntShopList(){const L=[];
  if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
  return L}
-function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),fi=N.fi||0;
- const card=o=>{const it=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null,col=o.id==='v1'||o.id==='v2'?'#ff3d6e':RK[0].c,bg=it?(ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:''):o.img;
-  return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop">${o.id==='v1'||o.id==='v2'?'<span></span>':rkLabel(0)}${clsHex(4,'cxh sm')}</span>
-  <div class="shbot"><b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><button type="button" class="btn2 ntpay" data-o="${o.id}"${o.done||fi<o.c?' disabled':''}>${o.done?'Posseduta':ntI('fic')+' '+o.c}</button></div></div>`};
- ov.innerHTML=`<div class="ntcas${ntArt('nt_casino.jpg')?' casart':''}"><div class="ntch2"><button type="button" class="ntclose" id="ntBack" aria-label="Torna al tavolo">‹</button><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><div class="ntfi">${ntI('fic')}<b>${fi}</b></div></div>
- <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.</p>
- <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
- <div class="items">${L.filter(o=>o.id[0]==='i').map(card).join('')}</div>
- <h3 class="shh2">Carte di Rubina</h3><div class="items">${L.filter(o=>o.id[0]!=='i').map(card).join('')}</div></div>`;
- ov.classList.add('on');$('ntBack').onclick=()=>ntDraw();
- ov.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{const o=ntShopList().find(q=>q.id===b.dataset.o);if(!o||o.done||(N.fi||0)<o.c)return;
-  N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
-  if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()})}
+function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2',
+ it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:4,price:o.c,done:o.done}};
+ evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>ntDraw(),
+  note:'Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.',
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i').map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i').map(it)}],
+  buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
+   N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
+   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
 
 /* ---- premi della partita ---- */
 async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}

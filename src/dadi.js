@@ -137,19 +137,14 @@ function ntShopList(){const L=[];
  if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Variante 2',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
  return L}
-function ntShop(){const N=ntS(),ov=$('pkov'),L=ntShopList(),fi=N.fi||0;
- const card=o=>{const it=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null,col=o.id==='v1'||o.id==='v2'?'#ff3d6e':RK[0].c,bg=it?(ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:''):o.img;
-  return`<div class="shi${o.done?' sold':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${it&&!bg?`<span class="shic">${icon(it.k)}</span>`:''}<span class="shtop">${o.id==='v1'||o.id==='v2'?'<span></span>':rkLabel(0)}${clsHex(4,'cxh sm')}</span>
-  <div class="shbot"><b>${esc(o.n)}</b><small>${o.done?'Già tua ✔':esc(o.sub)}</small><button type="button" class="btn2 ntpay" data-o="${o.id}"${o.done||fi<o.c?' disabled':''}>${o.done?'Posseduta':ntI('fic')+' '+o.c}</button></div></div>`};
- ov.innerHTML=`<div class="ntcas${ntArt('nt_casino.jpg')?' casart':''}"><div class="ntch2"><button type="button" class="ntclose" id="ntBack" aria-label="Torna al tavolo">‹</button><h2 class="ntttl sm"><span>Negozio del Casinò</span></h2><div class="ntfi">${ntI('fic')}<b>${fi}</b></div></div>
- <p class="note shn">Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.</p>
- <h3 class="shh2">Set della Dama dei Dadi <small>Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)</small></h3>
- <div class="items">${L.filter(o=>o.id[0]==='i').map(card).join('')}</div>
- <h3 class="shh2">Carte di Rubina</h3><div class="items">${L.filter(o=>o.id[0]!=='i').map(card).join('')}</div></div>`;
- ov.classList.add('on');$('ntBack').onclick=()=>ntDraw();
- ov.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{const o=ntShopList().find(q=>q.id===b.dataset.o);if(!o||o.done||(N.fi||0)<o.c)return;
-  N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
-  if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()})}
+function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2',
+ it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:4,price:o.c,done:o.done}};
+ evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>ntDraw(),
+  note:'Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.',
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i').map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i').map(it)}],
+  buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
+   N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
+   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
 
 /* ---- premi della partita ---- */
 async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}

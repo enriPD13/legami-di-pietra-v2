@@ -1370,7 +1370,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntfoot .ntbig i .nti{width:26px;height:26px}.ntfoot .nttime .nti{width:22px;height:22px}
 /* Negozio del Casinò: come la Bottega, con il casinò di sfondo */
 .pkov:has(.ntcas){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 80% at 50% 0%,#5a1a2a,#1a0d16 60%,#0b0608)}
-.pkov:has(.ntcas.casart){background:linear-gradient(180deg,#0b060822 0,#0b060800 40%,#0b060866 100%),url(img/nt_casino.jpg) center/cover}
+.ntcas.casart{background:linear-gradient(180deg,#0b060822 0,#0b060800 40%,#0b060866 100%),var(--evbg) center top/cover no-repeat}
 .ntcas{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 20px)}
 .ntch2{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 12px;background:linear-gradient(#0b0608aa,#0b060800)}
 .ntch2 .ntttl{margin:0}
@@ -1419,3 +1419,5 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .tgtabs button.on{background:linear-gradient(#ffd36b,#e8a73a);color:#2a1600;box-shadow:0 2px 6px #0008}
 .tgtabs button.dot::after{content:'';position:absolute;top:6px;right:10px;width:10px;height:10px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
 .tgg1{margin-top:6px}
+.ntfi .xmfi{font-size:20px;color:#bfe9ff;text-shadow:0 0 6px #7fd4ff}.ntpay .xmfi{font-size:15px;color:#bfe9ff}
+.shi .evic .evemo{font-size:54px;line-height:1}
