@@ -214,3 +214,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: LMAX bordo arcobaleno anche in Squadra (riquadro grande gstage e lista Personaggi); «Evolvi!» ora indica solo fusioni davvero possibili (canEvolve su canFuse), via il falso avviso del vecchio sistema a gradi.
 - 22/12: LMAX bordo arcobaleno anche nei riquadri della Formazione (classe .rbx con anello in maschera).
 - 22/12: bordo arcobaleno LMAX solo sul riquadro grande della Squadra (gstage) e sulla carta dell'album; tolto da lista Personaggi e riquadri piccoli della Formazione (tornano al colore della classe).
+- 22/12: Budai: aggancio pronto in speciali.js (carta speciale p:budai nella busta c14 + ritaglio dialoghi dlg_budai.png), si attiva quando arriva pt_budai.jpg; prompt dati a Enrico.

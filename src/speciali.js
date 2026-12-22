@@ -130,3 +130,7 @@ function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.for
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('bestSell');if(b)b.onclick=()=>{const D=bestDup();if(!D.n)return;
  $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni nemico resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
  $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
+/* Budai, il Monaco Ridente (guida dell'Età Assiale, cap. 14): carta speciale come Lumen, Collezionista, Gnocco e Splendore,
+   e ritaglio per i dialoghi. Si attiva da solo quando ci sono pt_budai.jpg (carta 400×600) e dlg_budai.png. */
+if(ARTF.has('pt_budai.jpg')){SPK.budai={n:'Budai, il Monaco Ridente',img:'dlg_budai',cut:1,side:'r'};
+ if(!CARD['p:budai']){addCard({id:'p:budai',t:'npc',r:6,n:'Budai, il Monaco Ridente',img:'img/pt_budai.jpg',pack:['c14'],cat:'spec'});CARD['p:budai'].grp='old'}}

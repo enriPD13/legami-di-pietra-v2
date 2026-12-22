@@ -1553,10 +1553,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.892 · aggiornato il 22/12/2026 15:11</div>
+<div id="verTag">v2.893 · aggiornato il 22/12/2026 15:18</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222151109';if(location.protocol==='file:')return;
+(function(){var B='20261222151851';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6631,6 +6631,10 @@ function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.for
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('bestSell');if(b)b.onclick=()=>{const D=bestDup();if(!D.n)return;
  $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni nemico resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
  $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
+/* Budai, il Monaco Ridente (guida dell'Età Assiale, cap. 14): carta speciale come Lumen, Collezionista, Gnocco e Splendore,
+   e ritaglio per i dialoghi. Si attiva da solo quando ci sono pt_budai.jpg (carta 400×600) e dlg_budai.png. */
+if(ARTF.has('pt_budai.jpg')){SPK.budai={n:'Budai, il Monaco Ridente',img:'dlg_budai',cut:1,side:'r'};
+ if(!CARD['p:budai']){addCard({id:'p:budai',t:'npc',r:6,n:'Budai, il Monaco Ridente',img:'img/pt_budai.jpg',pack:['c14'],cat:'spec'});CARD['p:budai'].grp='old'}}
 
 /* ================= BUSTE 2 (dic 2026) =================
    - 10 carte per busta (due estrazioni da 5: comuni prima, rare in fondo); probabilità delle carte rare +50% nelle carte 4-5.
