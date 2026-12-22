@@ -38,6 +38,9 @@ function drawAtkFx(){if(!AFX.length)return;const rm=afxRM();if(AFX_SLOW>0)AFX_SL
    case'stab':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*2-i*.35));if(q<=0||q>=1)continue;const g=a.r+i*2.1,dx=Math.cos(g)*44*S,dy=Math.sin(g)*44*S;ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=(6-5*q)*S;ctx.beginPath();ctx.moveTo(tx-dx*(1-q),ty-dy*(1-q));ctx.lineTo(tx+dx*q*.4,ty+dy*q*.4);ctx.stroke()}break}
    case'shuriken':{proj((x,y)=>{ctx.translate(x,y);ctx.rotate(a.t*.6);ctx.fillStyle=a.l;ctx.beginPath();for(let i=0;i<8;i++){const g=i*Math.PI/4,rr=i%2?4*S:14*S;ctx.lineTo(Math.cos(g)*rr,Math.sin(g)*rr)}ctx.fill();ctx.fillStyle=a.d;ctx.beginPath();ctx.arc(0,0,2.5*S,0,7);ctx.fill();});if(fly>=1)impact(30,3);break}
    case'ninja':{if(p<.5){ctx.fillStyle='#000';ctx.globalAlpha=al*.45*(1-p*2);ctx.beginPath();ctx.ellipse(tx,ty+36*S,40*S,10*S,0,0,7);ctx.fill();ctx.globalAlpha=al}const q=ease(Math.max(0,(p-.25)/.5));if(q>0&&q<1){ctx.strokeStyle=a.l;ctx.lineWidth=7*S*(1-q);ctx.beginPath();ctx.moveTo(tx+60*S,ty-50*S);ctx.lineTo(tx+60*S-120*S*q,ty-50*S+100*S*q);ctx.stroke();ctx.strokeStyle=a.c;ctx.lineWidth=3*S*(1-q);ctx.stroke()}if(p>.5)impact(36,3);break}
+   case'aura':{const q=Math.sin(p*Math.PI);ctx.fillStyle=a.c;ctx.globalAlpha=al*.35*q;ctx.beginPath();ctx.ellipse(tx,ty,48*S,70*S,0,0,7);ctx.fill();ctx.strokeStyle=a.l;ctx.lineWidth=4*S;ctx.globalAlpha=al*q;ctx.beginPath();ctx.ellipse(tx,ty,(48+10*p)*S,(70+14*p)*S,0,0,7);ctx.stroke();for(let i=0;i<6;i++){const g=a.r+i*1.05,yy=ty+40*S-90*S*((p+i/6)%1);ctx.fillStyle=a.l;ctx.fillRect(tx+Math.cos(g)*38*S,yy,4*S,10*S)}break}
+   case'heal':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*1.5-i*.2));ctx.strokeStyle=i%2?'#8dffb0':'#d4ffd0';ctx.lineWidth=4*S*(1-q);ctx.globalAlpha=al*(1-q);ctx.save();ctx.translate(tx,ty+40*S-90*S*q);ctx.scale(1,.35);ctx.beginPath();ctx.arc(0,0,40*S,0,7);ctx.stroke();ctx.restore()}ctx.globalAlpha=al;ctx.fillStyle='#8dffb0';ctx.font=`900 ${22*S|0}px Nunito`;ctx.fillText('+',tx+20*S,ty-30*S-40*S*p);break}
+   case'dome':{const q=ease(Math.min(1,p/.4));ctx.strokeStyle=a.l;ctx.lineWidth=6*S*(1-p*.6);ctx.fillStyle=a.c;ctx.globalAlpha=al*.18;ctx.beginPath();ctx.ellipse(tx,ty+40,170*S*q,130*S*q,0,Math.PI,0);ctx.fill();ctx.globalAlpha=al;ctx.beginPath();ctx.ellipse(tx,ty+40,170*S*q,130*S*q,0,Math.PI,0);ctx.stroke();break}
    case'beam':{const q=ease(Math.min(1,p/.35)),x0=sx,len=(tx-sx+260)*q;ctx.save();ctx.translate(x0,ty);ctx.rotate(a.ang);ctx.fillStyle=a.c;ctx.globalAlpha=al*.55;ctx.fillRect(0,-22*S*(1-p*.5),len,44*S*(1-p*.5));ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(0,-8*S*(1-p*.5),len,16*S*(1-p*.5));ctx.restore();break}
    case'pillar':{const q=ease(Math.min(1,p/.3)),w=34*S*(1-p*.6);ctx.fillStyle=a.c;ctx.globalAlpha=al*.6;ctx.fillRect(tx-w,ty+50*S-320*S*q,w*2,320*S*q);ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(tx-w*.35,ty+50*S-320*S*q,w*.7,320*S*q);break}
    case'meteor':{if(fly<1){const x=tx+140*S*(1-ease(fly)),y=ty-300*S*(1-ease(fly));ctx.fillStyle=a.c;ctx.globalAlpha=al*.5;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+90*S,y-160*S);ctx.lineTo(x+60*S,y-170*S);ctx.fill();ctx.globalAlpha=al;ctx.fillStyle=a.l;ctx.beginPath();ctx.arc(x,y,16*S,0,7);ctx.fill()}else impact(80,8);break}
@@ -68,3 +71,21 @@ function supFx(u){const L=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R=L[Math.random()*L
  return new Promise(r=>setTimeout(r,820))}
 let afxWhite=0;
 {const d=drawAtkFx;drawAtkFx=function(){d();if(afxWhite>0){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=`rgba(255,255,255,${afxWhite*.55})`;ctx.fillRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();afxWhite-=.2}}}
+/* ---- Mosse speciali (tocco sull'eroina): effetto a metà tra attacco e Suprema, scelto dal tipo di mossa ----
+   tipo dedotto dalla descrizione: tutti i nemici → onda + anelli; bersaglio → meteora o raggio; cura → anelli verdi sulle eroine;
+   scudo → cupola; gemme/board → cerchio runico; rallenta → vortici sui nemici. Sempre: bagliore sull'eroina e scossa leggera. */
+function skType(sk){const d=((sk&&(sk.d||sk.t))||'').toLowerCase();
+ if(/ripulisce|gemm|blocch|board/.test(d))return'board';if(/metà danni|dimezz|scudo|barriera|protegg/.test(d))return'shield';
+ if(/ritard|turni|congel|stord/.test(d))return'slow';if(/tutti i nemici|raffich|a caso/.test(d))return/recuper|ripristin/.test(d)?'aoeheal':'aoe';
+ if(/ripristina|recupera|cura|hp massimi/.test(d)&&!/atk/.test(d))return'heal';return'single'}
+function skFx(h){const ty=skType(h.sk),el=h.el,al=alive(),f=curTarget()||al[0],sx=h.pos[0]+30,sy=h.pos[1]-55,o=(w,S)=>({w,S,T:1.1});
+ afxAdd('aura',h.pos[0],h.pos[1]-50,h.pos[0],h.pos[1]-50,el,0,{S:.75,T:2});if(typeof shake!=='undefined')shake=Math.max(shake||0,8);
+ const onAll=(k,w,S)=>al.forEach(q=>afxAdd(k,sx,sy,q.x,q.y-q.h*.5,el,0,o(w,S)));
+ if(ty==='aoe'||ty==='aoeheal'){afxAdd('wave',sx,sy,(f||{x:340}).x,(f?f.y-f.h*.5:300),el,0,o(2,1.4));onAll('ring',8,1.1);if(ty==='aoeheal')TEAM.forEach(u=>afxAdd('heal',u.pos[0],u.pos[1]-50,u.pos[0],u.pos[1]-50,'earth',0,o(10,1)))}
+ else if(ty==='single'&&f){Math.random()<.5?afxAdd('meteor',sx,sy,f.x,f.y-f.h*.5,el,0,o(2,1.7)):afxAdd('beam',sx,sy,f.x,f.y-f.h*.5,el,0,o(2,1.5));afxAdd('ring',sx,sy,f.x,f.y-f.h*.5,el,0,o(10,1.2))}
+ else if(ty==='heal')TEAM.forEach((u,i)=>afxAdd('heal',u.pos[0],u.pos[1]-50,u.pos[0],u.pos[1]-50,'earth',0,o(i*3,1.2)));
+ else if(ty==='shield')afxAdd('dome',150,330,150,330,'light',0,o(2,1.3));
+ else if(ty==='slow')onAll('spin',2,1.3);
+ else afxAdd('rune',sx,sy,h.pos[0]+10,h.pos[1]-60,el,0,o(0,1.4))}
+{const us=useSkill;useSkill=async function(h){try{if(h&&h.sk)skFx(h)}catch(e){}return us.apply(this,arguments)}}
+{const d=drawAtkFx;drawAtkFx=function(){AFX.forEach(a=>{if(a.k==='aura'||a.k==='heal'||a.k==='dome')a.cust=1});d()}}
