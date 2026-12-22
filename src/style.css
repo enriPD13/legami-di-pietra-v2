@@ -1531,3 +1531,6 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ngr{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #ffffff14}.ngi{flex:none;width:32px;height:32px;border-radius:9px;background:#0006;display:grid;place-items:center;font-size:18px}
 .ngr b{font-size:14px}.ngr p{margin:2px 0 0;font-size:13px;line-height:1.35;color:#ddd3f0}.ngr em{color:#ffcf7a;font-style:normal}
 .abs.own{border-color:#e8b85a66;background:#e8b85a12}.abs.own p{margin:3px 0 0}.abs.own p b{color:#ffe08a}
+.ngtabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:4px 0 6px;scrollbar-width:none;position:sticky;top:-2px;z-index:2;background:inherit}
+.ngtabs::-webkit-scrollbar{display:none}.ngtabs button{flex:none;display:flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;border:1.5px solid #e8b85a55;background:#0006;color:#f3e6c8;font:800 12.5px Nunito;white-space:nowrap}
+.ngtabs button[aria-selected=true]{background:linear-gradient(#ffe08a,#e8b85a);color:#2a1a05;border-color:#ffe08a}.ngtabs i{font-style:normal}

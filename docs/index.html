@@ -1549,14 +1549,17 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ngr{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #ffffff14}.ngi{flex:none;width:32px;height:32px;border-radius:9px;background:#0006;display:grid;place-items:center;font-size:18px}
 .ngr b{font-size:14px}.ngr p{margin:2px 0 0;font-size:13px;line-height:1.35;color:#ddd3f0}.ngr em{color:#ffcf7a;font-style:normal}
 .abs.own{border-color:#e8b85a66;background:#e8b85a12}.abs.own p{margin:3px 0 0}.abs.own p b{color:#ffe08a}
+.ngtabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:4px 0 6px;scrollbar-width:none;position:sticky;top:-2px;z-index:2;background:inherit}
+.ngtabs::-webkit-scrollbar{display:none}.ngtabs button{flex:none;display:flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;border:1.5px solid #e8b85a55;background:#0006;color:#f3e6c8;font:800 12.5px Nunito;white-space:nowrap}
+.ngtabs button[aria-selected=true]{background:linear-gradient(#ffe08a,#e8b85a);color:#2a1a05;border-color:#ffe08a}.ngtabs i{font-style:normal}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.898 · aggiornato il 22/12/2026 15:56</div>
+<div id="verTag">v2.899 · aggiornato il 22/12/2026 16:36</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222155656';if(location.protocol==='file:')return;
+(function(){var B='20261222163616';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3616,7 +3619,7 @@ function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(en
 let packSel=0,bTimer=null;
 function renderBuste(){const pr=$('buste').querySelector('.pkrow'),psl=pr?pr.scrollLeft:null;if(PACKS[packSel]&&typeof packOpenOk==='function'&&!packOpenOk(PACKS[packSel]))packSel=0;const c=ensureC(),n=Date.now(),avail=Math.floor(c.pst/H12),next=avail>=2?0:H12-(c.pst%H12),wh=Math.floor(c.wst/H12),wnext=wh>=5?0:H12-(c.wst%H12),P=PACKS[packSel];
  const done=MISS.filter(([k])=>c.dm.done[k]).length;
- $('buste').innerHTML=`<div class="bres"><span title="Clessidre d'oro: buste">${UIC.hgG} ${c.hg}</span><span title="Clessidre d'argento: Scelta del Destino">${UIC.hgS} ${c.whg}</span><span title="Punti Busta">◈ ${c.pts} punti</span></div>
+ $('buste').innerHTML=`<div class="bres"><span title="Clessidre d'oro: buste">${UIC.hgG} ${c.hg}</span><span title="Clessidre d'argento: Scelta del Destino">${UIC.hgS} ${c.whg}</span><span title="Frammenti di ricordo">${UIC.ric} ${typeof spxS==='function'?spxS().fr:0}</span></div>
  <div class="pkrow">${PACKS.map((p,i)=>[p,i]).filter(([p])=>typeof packOpenOk!=='function'||packOpenOk(p)).sort((x,y)=>(y[0].c||0)-(x[0].c||0)||x[1]-y[1]).map(([p,i])=>`<button type="button" class="pk${i===packSel?' sel':''}${p.tri?' pkx':''}" data-i="${i}" style="--c1:${p.c1};--c2:${p.c2};--img:url(img/${p.img})">${p.tri?`<span class="pkart${p.trs?' trs':''}">${p.tri.map((u,k)=>`<i class="tri t${k}"><u style="background-image:url(${u})"></u></i>`).join('')}<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0L50 56L100 0M50 56L50 100"/></svg></span>`:'<span class="pkart"></span>'}<b>${esc(p.n)}</b></button>`).join('')}</div>
  <p class="note pkd">${esc(P.d)} · si possono trovare anche equipaggiamenti ed eroine.</p>
  <div class="stam"><div class="sbar"><i style="width:${Math.min(100,c.pst/(2*H12)*100)}%"></i><span class="tick"></span></div><div class="stxt"><b>${avail} / 2</b> buste pronte${next?` · prossima tra <b id="bt1">${fmtT(next)}</b>`:''}</div></div>
@@ -7110,21 +7113,101 @@ function nfxDraw(g){const f=g.fx;
 cv.addEventListener('pointerdown',ev=>{if(typeof foes==='undefined')return;const[x,y]=pos(ev);if(y>=400)return;const f=foes.find(f=>!f.dead&&f.nx&&Math.abs(x-f.x)<f.h*.35&&y>f.y-f.h&&y<f.y+10);
  if(f){const E=NFX[f.nx];float(240,215,E.ic+' Prossimo attacco · '+E.n,'#ffcf7a',1);float(240,240,E.d,'#fff',0)}});
 
-/* ---- Guida del tabellone: pulsante nella pagina principale ---- */
-function nfxGuide(){const seen=S.nfxSeen||{},row=(ic,n,d,t)=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
- const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys');
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida del tabellone</h2>
- <h3 class="sub">Catene e blocchi</h3>
- ${row('🔗','Catena','Collega almeno 3 gemme dello stesso colore. Ogni eroina attacca con le gemme del suo colore.')}
- ${row('🌈','Gemma arcobaleno','Si collega a qualsiasi colore e permette di cambiare colore a metà catena.')}
- ${row('⭕','Anello chiuso','Una catena di 8 o più gemme che torna a toccare la prima: le eroine dei colori usati attaccano insieme. ×1,5 da 8 gemme, ×2 da 12, ×3 da 16. Pulisce anche gli effetti vicini.')}
- ${row('⚔️','Spada','Colpisce una diagonale di gemme (Super: due diagonali).')}${row('💣','Bomba','Esplode sulle gemme intorno (Super: tre colonne).')}${row('🏹','Freccia','Colpisce 6 gemme a caso (Super: 12).')}${row('🧪','Pozione','Cura la squadra del 20% (Super: 40%).')}
- ${row('✨','Combo e blocchi Super','Le gemme che cadono possono attivare altri blocchi: ogni ondata è una combo. Da Combo 3 compare un blocco Super.')}
- <h3 class="sub">Effetti leggeri dei nemici élite</h3>${L.map(k=>row(NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k])).join('')}
- <h3 class="sub">Effetti forti dei boss</h3>${H.map(k=>row(NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k])).join('')}
- ${row(NFX.crys.ic,NFX.crys.n+' · ti aiuta',NFX.crys.d,'Compare nella seconda fase dei boss.')}
- <p class="note">Sopra ogni élite e boss un'icona annuncia l'effetto del suo prossimo attacco: toccalo in battaglia per leggerlo. I nemici che usano effetti fanno un po' meno danno.</p>`;
- $('modal').classList.add('on','big');$('cls').onclick=closeModal}
+/* ---- GUIDA DEL GIOCO: pulsante «Guida» nella pagina principale, divisa per categoria ----
+   Ogni voce: [icona, titolo, testo]. Tenere allineata con le regole vere quando si cambia una meccanica. */
+const GUIDE=[
+ {k:'tab',n:'Tabellone',ic:'⬡',rows:[
+  ['🔗','Catena','Trascina il dito su almeno 3 gemme vicine dello stesso colore. Ogni eroina attacca con le gemme del suo colore: più gemme, più danno. I colori senza un\'eroina in squadra non fanno danni.'],
+  ['🌈','Gemma arcobaleno','Si collega a qualsiasi colore e permette di cambiare colore a metà catena: così una catena può far attaccare più eroine.'],
+  ['⭕','Anello chiuso','Una catena di 8 o più gemme la cui ultima gemma tocca la prima. Mentre trascini l\'anello si illumina. Le eroine dei colori usati attaccano insieme: ×1,5 da 8 gemme, ×2 da 12, ×3 da 16, sul danno finale. Pulisce anche tutti gli effetti dei nemici sulle gemme vicine.'],
+  ['⚔️','Blocco Spada','Collegalo in una catena: distrugge una diagonale di gemme. Super: due diagonali.'],
+  ['💣','Blocco Bomba','Distrugge le gemme intorno. Super: tre colonne intere.'],
+  ['🏹','Blocco Freccia','Colpisce 6 gemme a caso. Super: 12.'],
+  ['🧪','Blocco Pozione','Cura la squadra del 20%. Super: 40%.'],
+  ['✨','Combo','Le gemme che cadono possono attivare altri blocchi: ogni ondata conta come combo e aggiunge danno (+10% alla prima, fino a +48% alla decima). Da Combo 3 compare un blocco Super, da Combo 5 due.'],
+  ['🔒','Ostacoli dei capitoli','Sigilli (gemme bloccate per qualche turno), bombe a tempo (se arrivano a zero feriscono la squadra) e muri di pietra (servono 2 catene vicine). Una catena pulisce i sigilli accanto.'],
+  ['🔀','Rimescolamento','Se non resta nessuna mossa possibile il tabellone si rimescola da solo.']]},
+ {k:'bat',n:'Battaglia',ic:'⚔️',rows:[
+  ['❤️','Vita della squadra','Le quattro eroine condividono una sola barra di vita. Se arriva a zero la battaglia è persa.'],
+  ['🎯','Bersaglio','Tocca un nemico per scegliere chi colpire. Gli attacchi normali vanno sul bersaglio.'],
+  ['🧭','Ordine d\'attacco','Attaccano in ordine di formazione: in alto a sinistra, in alto a destra, in basso a sinistra, in basso a destra. Si cambia in Squadra › Formazione.'],
+  ['⏱️','Turni dei nemici','Il numero accanto a ogni nemico è il conto alla rovescia: scende a ogni tua mossa e a zero il nemico attacca.'],
+  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica.'],
+  ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
+  ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
+  ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
+  ['✦','Mossa Suprema','Si sblocca quando la carta dell\'eroina arriva a Super rara (SR). L\'anello ai suoi piedi si riempie con una condizione sua (gemme di un colore, abilità usate, colpi subiti…); quando è pieno parte da sola a fine mossa.'],
+  ['⭐','Stelle','1 stella per la vittoria, 1 se vinci entro il numero di mosse indicato, 1 se completi l\'obiettivo del livello (vita, catena, combo, abilità o debolezze). Contro i boss l\'obiettivo è finire con abbastanza vita.'],
+  ['🏳️','Sconfitta e ritirata','Se perdi consumi solo 1 energia, il resto torna indietro. Se ti ritiri prima della prima mossa riavrai tutta l\'energia.']]},
+ {k:'nem',n:'Nemici',ic:'👹',rows:[
+  ['👤','Nemici comuni','Attaccano a turni e basta.'],
+  ['🛡️','Élite','Più forti e più grandi. Dal capitolo 2 usano un effetto leggero sul tabellone quando attaccano.'],
+  ['👑','Boss','L\'ultimo livello di ogni capitolo. Usano due effetti forti. La prima vittoria su un boss dà una busta del capitolo nella Borsa premi.'],
+  ['🔥','Seconda fase dei boss','Sotto metà vita molti boss cambiano aspetto, si infuriano (+15% attacco), cambiano debolezza e aggiungono un terzo effetto. In questa fase spargono anche i Cristalli del boss, che ti aiutano.'],
+  ['α','Forme alfa','Nei livelli 4-7 di ogni capitolo compaiono versioni più forti dei nemici (+8%), con una carta a parte nel Bestiario.'],
+  ['🔔','Annunci','Sopra ogni élite e boss un\'icona mostra l\'effetto del prossimo attacco: toccalo per leggerlo. Chi usa effetti fa un po\' meno danno (−15%). La prima volta che un effetto compare, un\'eroina lo spiega.']]},
+ {k:'fx',n:'Effetti dei nemici',ic:'🕸️',fx:1},
+ {k:'ero',n:'Eroine',ic:'🃏',rows:[
+  ['🎨','Classi e colori','Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore della classe decide quali gemme fanno attaccare l\'eroina.'],
+  ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando vinci il boss del suo capitolo. Alcuni ospiti si sfidano nei Mondi bonus.'],
+  ['⬆️','Rarità','8 rarità: C, NC, R, SR, UR, M, L, LMAX. Ogni rarità alza le statistiche (da ×1 fino a ×3,2) e il livello massimo (da 30 a 70).'],
+  ['🔁','Fusione','Due copie uguali della stessa rarità più un po\' d\'oro diventano una copia della rarità successiva. Le copie arrivano da buste, premi e Bottega. «Evolvi!» indica che una fusione è pronta.'],
+  ['📈','Livello','Si allena con l\'oro dalla scheda dell\'eroina. Il tetto è il più basso tra quello della rarità e il tuo livello giocatore.'],
+  ['👗','Costumi','Variante 1, Variante Veneziana e Natalizia: cambiano illustrazione e chibi e danno un bonus alle statistiche (fino a +18%, secondo il fascino dell\'eroina). Si indossano dalla scheda del personaggio. Ogni carta costume vale anche come copia per la fusione.'],
+  ['📋','Squadra','4 titolari in formazione. In Squadra › Abilità trovi abilità, passive e Suprema di ognuna, con i bonus di costume, armi ed evoluzione; sotto, i bonus comuni della squadra e della collezione.']]},
+ {k:'eq',n:'Equipaggiamento',ic:'🛡️',rows:[
+  ['🎒','8 posti','Arma, Elmo, Armatura, Guanti, Scudo, Collana, Anello, Stivali.'],
+  ['🗡️','Arma','Dà Attacco, pieno se è della classe dell\'eroina. Pugnali e archi aggiungono critico, bastoni e tomi aggiungono cure.'],
+  ['🧱','Difesa','Elmo, Armatura e Scudo danno Vita e Difesa. Collana: Vita e cure. Anello: Vita e critico. Guanti: critico. Stivali: Vita e schivata; dal grado Raro accorciano la prima ricarica dell\'abilità.'],
+  ['⚠️','Altra classe','Un pezzo di un\'altra classe vale la metà e non attiva poteri né bonus del set.'],
+  ['🧩','Set','Ogni capitolo ha 4 set, uno per classe e uno per rarità. Pezzi dello stesso set: 3 = Difesa +3%, 5 = Critico +6%, 8 = abilità del set.'],
+  ['⚡','Poteri degli oggetti','Gli oggetti speciali, Leggendari e Mitici hanno un\'abilità: passiva (sempre attiva) o attiva (scatta da sola ogni tot turni).'],
+  ['🔁','Fusione degli oggetti','Due esemplari uguali della stessa rarità si fondono nella rarità successiva, con l\'oro. Se uno era indossato, il risultato resta addosso alla stessa eroina.']]},
+ {k:'car',n:'Carte e buste',ic:'📦',rows:[
+  ['🎁','Buste gratis','Una busta ogni 12 ore, se ne accumulano al massimo 2. Ogni Clessidra d\'oro toglie 1 ora di attesa.'],
+  ['📦','Espansioni','Ogni mondo e ogni capitolo ha la sua busta da 10 carte: personaggi, nemici, equipaggiamento e carte speciali. Le probabilità sono nel pulsante «Probabilità».'],
+  ['🃏','Busta Jolly','Pesca da tutte le espansioni (solo eroine già reclutate). Costa 8 Clessidre d\'oro e arriva anche da forzieri, scrigni e traguardi.'],
+  ['🔟','Sbusto ×10','10 buste insieme per 120 Clessidre d\'oro (Jolly: 80): almeno un\'eroina o una carta speciale garantita.'],
+  ['👜','Borsa premi','In Premi trovi le buste vinte (forzieri, capitoli, scrigni, traguardi, Dadi): aprile una alla volta o tutte insieme.'],
+  ['💫','Scelta del Destino','Buste aperte da altri collezionisti: le carte si coprono e ne scegli una. Costa cuori (fino a 5, uno ogni 12 ore); ogni Clessidra d\'argento toglie 3 ore.'],
+  ['🧩','Frammenti di ricordo','5 a ogni busta aperta, 3 da ogni Speciale doppia, e dai doppioni del Bestiario venduti (comune 2, variante 4, boss 10). Servono per «Scambia carte» (nemici e boss mancanti) e per Bottega › Ricordi (Speciali mancanti e cornici).'],
+  ['📚','Album','Eroine, Speciali, Varianti, Bestiario ed Equipaggiamento, divisi per mondo e capitolo. Ogni carta nuova fa salire il Livello Collezione, che dà premi.'],
+  ['✨','Carte speciali','Seconda fase dei boss (vincendola), Suprema alternativa (usando la Suprema o l\'abilità della recluta), Paesaggi (livelli 4-7) e personaggi come Splendore e Budai. Ogni 10 Boss furiosi: +1% danni ai boss; ogni 10 Paesaggi: +1% oro; ogni Suprema alternativa: carica +5% più veloce per quell\'eroina.'],
+  ['💰','Vendi doppioni','In Album › Bestiario vendi le copie in più dei nemici per Frammenti: di ognuno resta sempre una copia.']]},
+ {k:'val',n:'Valute',ic:'💰',rows:[
+  ['⚡','Energia','Serve per giocare: 5 per un livello nuovo, 3 per uno già superato (capitolo 1 gratis). Massimo 150, 1 ogni 5 minuti; quella sopra 150 dura 1 ora.'],
+  ['🪙','Oro','Da ogni vittoria: allena le eroine, fonde carte e oggetti, compra in Bottega.'],
+  ['💎','Diamanti','La valuta rara, solo giocando (missioni, traguardi, Inferi, livelli giocatore): energia, clessidre, forziere mitico e offerte speciali.'],
+  ['⏳','Clessidre d\'oro','Accorciano l\'attesa delle buste e pagano Jolly e Sbusto ×10. La prima vittoria di ogni livello ne dà una.'],
+  ['⌛','Clessidre d\'argento','Ricaricano i cuori della Scelta del Destino.'],
+  ['🧩','Frammenti di ricordo','Per scambiare carte e comprare Speciali e cornici.'],
+  ['🎲','Fiches e Fiocchi di neve','Valute degli eventi: le fiches del Casinò di Rubina (Non t\'arrabbiare) e i fiocchi di neve di Natale, da spendere nei loro negozi.'],
+  ['🏅','Esperienza giocatore','Arriva da quasi tutto (nemici, livelli, buste, missioni, fusioni) e fa salire il livello giocatore.']]},
+ {k:'mod',n:'Modalità',ic:'🗺️',rows:[
+  ['📖','Storia','104 capitoli: il prologo (1-3), poi epoche storiche e capitoli fantastici alternati, ognuno di 7 livelli con il boss alla fine. Alcuni dialoghi chiedono una scelta che cambia la storia; nel menu Trama rivedi capitoli e ricordi.'],
+  ['♻️','Nuovo ciclo','Finita la storia si può ricominciare: nemici +15% a ogni ciclo, oro ed esperienza +25%.'],
+  ['🌍','Mondi bonus','In Battaglia: i mondi del primo gioco, gli ospiti da sfidare e i capitoli «fai da te».'],
+  ['🔥','Porta degli Inferi','Torre settimanale di 10 piani in 3 difficoltà, 6 energia per corsa. La vita resta tra un piano e l\'altro (+10% di cura); se perdi ricominci dal piano 1. Oro a ogni piano, premi del record ai piani 3, 5, 7 e 9, e una ricompensa speciale in cima. Cambia ogni lunedì.'],
+  ['🐉','Il drago Splendore','Fai 3 stelle in tutti i 7 livelli di un capitolo (le sette stelle del dragone): Splendore appare e ti fa scegliere una carta tra tre coperte.'],
+  ['🎲','Non t\'arrabbiare','Il tavolo di Rubina, la Dama dei Dadi (pulsante «Dadi»): porta le 4 pedine all\'arrivo prima dei suoi 3 avversari. Lanci: 1 ogni 2 ore e dai forzieri delle missioni. Ogni vittoria dà un premio a caso; le fiches si spendono nel suo negozio.'],
+  ['🎄','Eventi','Eventi a tempo dal pulsante «Eventi», come Natale al Polo Nord (dicembre-gennaio): livelli propri, valuta, negozio e premi esclusivi.']]},
+ {k:'pre',n:'Premi e progressi',ic:'🏆',rows:[
+  ['📅','Premi di accesso','Calendario di 7 giorni: ogni settimana completata alza i premi (fino alla 4ª). Saltare un giorno fa ricominciare dal Giorno 1.'],
+  ['📝','Missioni giornaliere','30 missioni al giorno (una si può cambiare). Ogni missione dà un piccolo premio; i forzieri si aprono a 6, 9, 15, 18 e 24 missioni. A mezzanotte tutto si rinnova.'],
+  ['🏅','Livello giocatore','Sale con l\'esperienza; ogni livello dà premi e alza il tetto di allenamento delle eroine. Ogni 10 livelli, un premio grande.'],
+  ['🏆','Traguardi','18 traguardi con 8 gradi colorati come le rarità: ogni grado dà un premio. La Sfida del mese, fatta di missioni giornaliere, regala il badge del mese.'],
+  ['🏪','Bottega','Carte eroe e oggetti in vendita con l\'oro, Zaino, offerte in diamanti (energia, clessidre, forziere mitico) e il negozio dei Ricordi.']]}];
+function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+ const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
+ if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
+  body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([NFX.crys.ic,NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
+ else body=C.rows.map(row).join('');
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida</h2>
+ <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${g.ic}</i>${esc(g.n)}</button>`).join('')}</div>
+ <div class="ngbody">${body}</div>`;
+ $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+ $('modalBox').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{nfxGuide(b.dataset.g);const bx=$('modalBox');bx.scrollTop=0});
+ const sel=$('modalBox').querySelector('[aria-selected=true]');if(sel)sel.scrollIntoView({inline:'center',block:'nearest'})}
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=guida]')){const b=document.createElement('button');b.type='button';b.dataset.side='guida';
  b.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><path d="M12 8v5M12 16v.5" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/></svg><span>Guida</span>';
  b.onclick=()=>nfxGuide();side.appendChild(b)}}
