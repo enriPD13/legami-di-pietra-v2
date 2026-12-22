@@ -96,3 +96,10 @@ function skFx(h){const ty=skType(h.sk),el=h.el,al=alive(),f=curTarget()||al[0],s
  else afxAdd('rune',sx,sy,h.pos[0]+10,h.pos[1]-60,el,0,o(0,1.4))}
 {const us=useSkill;useSkill=async function(h){try{if(h&&h.sk)skFx(h)}catch(e){}return us.apply(this,arguments)}}
 {const d=drawAtkFx;drawAtkFx=function(){AFX.forEach(a=>{if(a.k==='aura'||a.k==='heal'||a.k==='dome')a.cust=1});d()}}
+/* abilità dell'equipaggiamento: effetto coerente con ciò che fanno */
+function afxAb(u,fx,f){const al=alive(),sk=(k,x,y,o)=>afxAdd(k,x,y,x,y,k==='heal'?'earth':u.el,0,o||{S:1.2});
+ if(fx==='volley')al.forEach(q=>afxHero(u,q));else if(fx==='nova'){if(f)afxHero(u,f)}
+ else if(fx==='slow')al.forEach(q=>afxAdd('spin',u.pos[0],u.pos[1],q.x,q.y-q.h*.5,u.el,0,{S:1}));
+ else if(fx==='heal')TEAM.forEach((t,i)=>sk('heal',t.pos[0],t.pos[1]-50,{w:i*3,S:1.1}));
+ else if(fx==='ward')afxAdd('dome',150,330,150,330,'light',0,{S:1.1});
+ else sk('aura',u.pos[0],u.pos[1]-50,{S:.7,T:2})}

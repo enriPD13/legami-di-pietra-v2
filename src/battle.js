@@ -160,7 +160,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
    shake=Math.max(shake,n>5?12:6);await sleep(170)}}
  if(heal){heal=Math.round(heal*(1+GT.cure/100));team.hp=Math.min(team.max,team.hp+heal);float(150,360,'+'+heal,'#8dffb0',1)}
  TEAM.forEach(h=>{if(h.cd>0)h.cd--});
- for(const u of TEAM)for(const a of u.ab){if(--a.c>0)continue;a.c=a.cd;const f=curTarget();if(!f&&['volley','nova','slow'].includes(a.fx))continue;float(u.pos[0],u.pos[1]-125,a.n,'#ffe27a',1);u.lunge=1;if(f&&typeof afxHero==='function')afxHero(u,f);await sleep(260);
+ for(const u of TEAM)for(const a of u.ab){if(--a.c>0)continue;a.c=a.cd;const f=curTarget();if(!f&&['volley','nova','slow'].includes(a.fx))continue;float(u.pos[0],u.pos[1]-125,a.n,'#ffe27a',1);u.lunge=1;if(typeof afxAb==='function')afxAb(u,a.fx,f);await sleep(260);
   if(a.fx==='volley')alive().forEach(q=>hitFoe(q,dmgVs(q,u.atk*a.v,u.el),u.el));
   else if(a.fx==='nova')hitFoe(f,dmgVs(f,u.atk*a.v,u.el),u.el,1);
   else if(a.fx==='slow')alive().forEach(q=>{q.turns++;float(q.x,q.y-q.h-30,'Rallentato','#ffd0f6')});
