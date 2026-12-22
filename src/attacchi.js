@@ -109,3 +109,7 @@ function afxAb(u,fx,f){const al=alive(),sk=(k,x,y,o)=>afxAdd(k,x,y,x,y,k==='heal
  else if(fx==='heal')TEAM.forEach((t,i)=>sk('heal',t.pos[0],t.pos[1]-50,{w:i*3,S:1.1}));
  else if(fx==='ward')afxAdd('dome',150,330,150,330,'light',0,{S:1.1});
  else sk('aura',u.pos[0],u.pos[1]-50,{S:.7,T:2})}
+/* anello chiuso: onda che unisce le eroine partecipanti al bersaglio */
+function afxRing(P,f,R){const tx=f.x,ty=f.y-f.h*.5;afxAdd('ring',tx,ty,tx,ty,P[0].el,0,{S:1+R.lv*.35,T:1.4});
+ P.forEach((u,i)=>afxAdd('aura',u.pos[0],u.pos[1]-50,u.pos[0],u.pos[1]-50,u.el,0,{w:i*2,S:.9,T:1.4}));
+ if(R.lv>=2&&!afxRM())setTimeout(()=>{afxWhite=Math.max(afxWhite,.35+R.lv*.1)},300)}

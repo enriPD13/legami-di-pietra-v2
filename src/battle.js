@@ -118,8 +118,12 @@ async function useSkill(h){busy=true;h.cd=h.sk.cd;BS.skill++;supEv('skill');h.lu
  if(h.sk.id==='barrage'){for(let k=0;k<3;k++){for(const f of alive())hitFoe(f,dmgVs(f,h.atk*2,h.el),h.el);shake=8;await sleep(220)}}
  if(Math.random()<.5)say(h,h.sk.n+'!');
  await sleep(500);await supAfterMove();checkWave()}
+/* anello chiuso: catena di 8+ gemme la cui ultima tocca la prima → attacco combinato dei colori della catena
+   8 → ×1,5 · 12 → ×2 · 16 → ×3 (si moltiplica al danno finale, combo comprese) */
+function ringOf(ch){if(!ch||ch.length<8)return null;const a=ch[0],b=ch[ch.length-1];if(!nb(...b).some(q=>same(q,a)))return null;
+ const lv=ch.length>=16?3:ch.length>=12?2:1,cols=new Set(ch.map(p=>G(p)).filter(g=>g&&g.t==='n').map(g=>g.el));return{lv,mul:[0,1.5,2,3][lv],cols}}
 async function resolve(ch){try{await resolveMove(ch)}catch(e){console.error(e);try{CELLS.forEach(([c,r])=>{const g=grid[c][r];if(g){g.pend=0;g.act=0}});collapse();await settle();ensureMove()}catch(e2){}busy=false}}
-async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.length);const gim0=gimCount(),rb0=ch.some(p=>G(p).t==='r');const counts={};let heal=0,maxCombo=0;combo=-1;
+async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.length);const gim0=gimCount(),rb0=ch.some(p=>G(p).t==='r');const counts={};let heal=0,maxCombo=0;combo=-1;const RING=ringOf(ch);if(RING)BS.ring=(BS.ring||0)+1;
  const firstCol=ch.map(p=>G(p)).find(g=>g.t==='n').el,add=el=>{counts[el]=(counts[el]||0)+1};
  let last=null;
  for(const p of ch){const g=G(p);
@@ -128,7 +132,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
   else g.pend=1;
   await sleep(40)}
  combo=0;
- {const near=new Map();ch.forEach(p=>nb(...p).forEach(q=>near.set(q+'',q)));near.forEach(q=>{const g=G(q);if(g.s<=0)return;if(g.lk>0){g.lk=0;burst(cx(q[0]),cy(...q),'#ff8ad0',10,3)}if(g.t==='x'){g.hp--;burst(cx(q[0]),cy(...q),'#9aa3b5',10,3);if(g.hp<=0)g.s=0}})}
+ {const near=new Map();ch.forEach(p=>nb(...p).forEach(q=>near.set(q+'',q)));near.forEach(q=>{const g=G(q);if(g.s<=0)return;if(g.lk>0){g.lk=0;burst(cx(q[0]),cy(...q),'#ff8ad0',10,3)}if(RING&&g.bn>0){g.bn=0;burst(cx(q[0]),cy(...q),'#ffb07a',10,3)}if(RING&&typeof ringClean==='function')ringClean(g,q);if(g.t==='x'){g.hp--;burst(cx(q[0]),cy(...q),'#9aa3b5',10,3);if(g.hp<=0)g.s=0}})}
  /* prima cadono le gemme, poi i blocchi in attesa si attivano da dove sono atterrati; ogni ondata = +1 combo */
  while(true){await sleep(80);collapse();await settle();
   const pend=CELLS.filter(([c,r])=>grid[c][r].pend);if(!pend.length)break;
@@ -152,12 +156,15 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
  /* ordine d'attacco = formazione: retro sinistra, retro destra, fronte sinistra, fronte destra;
     le gemme di un colore senza personaggi in squadra non fanno danni */
  const order=TEAM.filter(u=>counts[u.el]);ELS.forEach(el=>{if(counts[el]&&!TEAM.some(u=>u.el===el))float(150,330,EL[el].n+': nessuno attacca','#bbb')});
- {for(const u of order){const el=u.el,n=counts[el];const f=curTarget();if(!f)break;u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200);
+ const P=RING?order.filter(u=>RING.cols.has(u.el)):[];
+ if(P.length&&curTarget()){const f=curTarget();float(240,300,(P.length>1?'Attacco combinato':'Anello')+' ×'+String(RING.mul).replace('.',','),'#fff',1);
+  P.forEach(u=>{u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,Math.max(counts[u.el],9))});if(typeof afxRing==='function')afxRing(P,f,RING);shake=Math.max(shake,14+RING.lv*4);await sleep(480)}
+ {for(const u of order){const el=u.el,n=counts[el],inR=P.includes(u),mul=inR?RING.mul:1;const f=curTarget();if(!f)break;if(!inR){u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200)}
    let a=u.atk*supAtkM();if(u.ps==='lowhp'&&team.hp<team.max*.3)a*=1.5;if(u.ps==='firstcrit'&&!u.fc){a*=2;u.fc=1;float(f.x,f.y-f.h-40,'Colpo critico!','#ffe27a')}else if(supCritOn()||u.crit&&Math.random()*100<u.crit){a*=u.cx;float(f.x,f.y-f.h-40,'Critico!','#ffe27a')}if(u.pf.execute&&f.hp<f.max*.3)a*=1+u.pf.execute;const fd=u.pf.pierce?{...f,def:0}:f;
-   const d=dmgVs(fd,a*n*(1+bonus),el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
+   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
    if(u.ps==='multi'&&!f.dead){await sleep(140);hitFoe(f,dmgVs(fd,a*n*(1+bonus)*.4,el),el)}
    if(hasPs('stun')&&!f.dead&&Math.random()<.15){f.turns++;float(f.x,f.y-f.h-40,'Rallentato','#ffd0f6')}
-   shake=Math.max(shake,n>5?12:6);await sleep(170)}}
+   shake=Math.max(shake,n>5?12:6);await sleep(inR?70:170)}}
  if(heal){heal=Math.round(heal*(1+GT.cure/100));team.hp=Math.min(team.max,team.hp+heal);float(150,360,'+'+heal,'#8dffb0',1)}
  TEAM.forEach(h=>{if(h.cd>0)h.cd--});
  for(const u of TEAM)for(const a of u.ab){if(--a.c>0)continue;a.c=a.cd;const f=curTarget();if(!f&&['volley','nova','slow'].includes(a.fx))continue;float(u.pos[0],u.pos[1]-125,a.n,'#ffe27a',1);u.lunge=1;if(typeof afxAb==='function')afxAb(u,a.fx,f);await sleep(260);
@@ -248,7 +255,7 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
    ctx.fillStyle='#ffd34daa';ctx.beginPath();ctx.ellipse(0,-R*.05,R*.25,R*.4+fl,0,0,7);ctx.fill();
    ctx.fillStyle='#000c';ctx.beginPath();ctx.arc(R*.5,-R*.5,11,0,7);ctx.fill();ctx.fillStyle=g.bn<=1?'#ff4a4a':'#ffb07a';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(g.bn,R*.5,-R*.5+5)}
   ctx.restore()}
- if(chain.length>1){const col=chainColor(chain),c0=col?EL[col].c:'#ffffff';ctx.lineCap=ctx.lineJoin='round';[[16,c0+'66'],[7,'#fff']].forEach(([lw,cl])=>{ctx.strokeStyle=cl;ctx.lineWidth=lw;ctx.beginPath();chain.forEach(([c,r])=>ctx.lineTo(cx(c),cy(c,r)));ctx.stroke()})}
+ if(chain.length>1){const col=chainColor(chain),c0=col?EL[col].c:'#ffffff';ctx.lineCap=ctx.lineJoin='round';[[16,c0+'66'],[7,'#fff']].forEach(([lw,cl])=>{ctx.strokeStyle=cl;ctx.lineWidth=lw;ctx.beginPath();chain.forEach(([c,r])=>ctx.lineTo(cx(c),cy(c,r)));if(ringOf(chain))ctx.lineTo(cx(chain[0][0]),cy(...chain[0]));ctx.stroke()});{const R=ringOf(chain);if(R){ctx.save();ctx.shadowColor='#fff';ctx.shadowBlur=14+6*Math.sin(Date.now()/120);ctx.strokeStyle='#ffffffcc';ctx.lineWidth=3;ctx.beginPath();chain.forEach(([c,r])=>ctx.lineTo(cx(c),cy(c,r)));ctx.closePath();ctx.stroke();ctx.restore();const[a,b]=chain[0];ctx.font='900 22px Nunito';ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000';const t='×'+String(R.mul).replace('.',',');ctx.strokeText(t,cx(a),cy(a,b)-26);ctx.fillStyle='#fff';ctx.fillText(t,cx(a),cy(a,b)-26)}}}
  fx=fx.filter(f=>(f.l-=.04)>0);fx.forEach(f=>{ctx.globalAlpha=f.l;ctx.lineCap='round';
   if(f.t==='beam')f.pts.forEach(([a,b])=>{[[22,f.col],[8,'#fff']].forEach(([lw,cl])=>{ctx.strokeStyle=cl;ctx.lineWidth=lw*f.l;ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke()})});
   if(f.t==='cols'){ctx.fillStyle=f.col;ctx.globalAlpha=f.l*.45;ctx.fillRect(f.x-DX*1.5,412,DX*3,H-DYT-412)}
