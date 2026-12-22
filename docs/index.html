@@ -1524,10 +1524,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.868 · aggiornato il 22/12/2026 12:59</div>
+<div id="verTag">v2.869 · aggiornato il 22/12/2026 13:05</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222125924';if(location.protocol==='file:')return;
+(function(){var B='20261222130524';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6772,10 +6772,17 @@ const SUPFX={
     [['meteor',0,'f',2],['rain',6,'a',1.8]],[['arrow',0,'f',2.6],['pillar',10,'f',1.6]],[['wave',0,'a',1.6],['rain',8,'a',1.6]],[['rain',0,'f',2.6],['bomb',8,'f',2]],[['spin',0,'a',1.6],['arrow',6,'a',2]]],
  4:[[['stab',0,'f',2.4],['stab',4,'f',2.4],['stab',8,'f',2.4]],[['shuriken',0,'r',1.8],['shuriken',2,'r',1.8],['shuriken',4,'r',1.8],['shuriken',6,'r',1.8]],[['ninja',0,'a',2],['cross',8,'f',2.2]],[['spin',0,'f',2.6],['stab',6,'f',2.4]],[['ninja',0,'r',1.8],['ninja',4,'r',1.8],['ninja',8,'r',1.8]],
     [['shuriken',0,'f',2.8],['ring',8,'f',1.4]],[['cross',0,'r',1.8],['cross',3,'r',1.8],['cross',6,'r',1.8]],[['beam',0,'f',1.6],['stab',5,'f',2.6]],[['bomb',0,'f',2],['ninja',8,'a',1.8]],[['stab',0,'a',2],['spin',6,'a',1.6]]]};
-function supFx(u){const L=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R=L[Math.random()*L.length|0],al=alive();if(!al.length)return Promise.resolve();
+/* tipo della Suprema dalla sua descrizione: solo cura → effetti di cura sulla squadra; colpo singolo → tutto sul bersaglio */
+function supKind(u){const d=((SUP[u.id]&&SUP[u.id].d)||'').toLowerCase().replace(/^riempi[^.]*\.|^si carica[^.]*\./,''),atk=/atk|colpi|colpo|raffic|dard|tagli|avvelena|incendia/.test(d);
+ return{heal:/cura|rigenera/.test(d),atk,all:/tutti|raffic|a caso|dardi|tagli/.test(d),guard:/non si può cadere|dimezza/.test(d)}}
+function supFx(u){const K=supKind(u),al=alive();if(!al.length)return Promise.resolve();
+ const LL=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R0=LL[Math.random()*LL.length|0];
+ let R=!K.atk?[]:K.all?R0:R0.map(([k,w,tg,sc])=>[k,w,'f',sc]);
+ if(K.heal||K.guard){R=R.length?R:[['rune',0,'f',1.6]];}
  const f=curTarget()||al[0],el=u.el,sx=u.pos[0]+30,sy=u.pos[1]-55,rm=afxRM();AFX_DARK=rm?0:40;
+ if(K.heal)TEAM.forEach((t,i)=>afxAdd('heal',t.pos[0],t.pos[1]-50,t.pos[0],t.pos[1]-50,'earth',0,{w:i*2,S:1.6,T:1.4}));if(K.guard)afxAdd('dome',150,330,150,330,'light',0,{w:4,S:1.4,T:1.4});if(!K.atk)R=[];
  R.forEach(([k,w,tg,sc])=>{const L2=tg==='a'?al:tg==='r'?[al[Math.random()*al.length|0]]:[f];L2.forEach(q=>afxAdd(k,sx,sy,q.x,q.y-q.h*.5,el,0,{w,S:sc*1.25,T:1.15}))});
- const last=Math.max(...R.map(r=>r[1]));
+ const last=R.length?Math.max(...R.map(r=>r[1])):6;
  setTimeout(()=>{AFX_SLOW=rm?0:10;flash=0;if(typeof shake!=='undefined')shake=24;afxWhite=1},Math.round((last+12)*16));
  return new Promise(r=>setTimeout(r,820))}
 let afxWhite=0;
