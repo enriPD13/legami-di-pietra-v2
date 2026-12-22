@@ -34,7 +34,7 @@ function pickPack(i,art){const P=PACKS[i],ov=$('pkov');
  let st=null,done=false;
  const cut=()=>{if(done)return;done=true;line.style.setProperty('--p',1);
   /* solo ora la busta viene consumata e le carte estratte */
-  const c=ensureC();if(!busPayOk()){pkPay=null;ov.classList.remove('on');return}busPayTake();pkPay=null;c.pts+=5;c.opened++;const res=rollPack10(P.id);
+  const c=ensureC();if(!busPayOk()){pkPay=null;ov.classList.remove('on');return}busPayTake();pkPay=null;spxS().fr+=5;c.opened++;const res=rollPack10(P.id);
   if(c.firstFree){c.firstFree=0;res.cards[4]=CARDS.find(x=>x.id==='p:lumen')}
   const got=res.cards.map(card=>({card,...grant(card)}));c.dm.opened=(c.dm.opened||0)+1;mission('open1');if(c.dm.opened>=2)mission('open2');save();
   pk.classList.add('cut');ov.querySelector('.cuth').textContent=res.rare?'✦ Busta rara! ✦':'';ov.querySelector('.row2').remove();

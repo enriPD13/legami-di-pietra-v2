@@ -71,7 +71,7 @@ if(typeof ntPrizePool==='function'){const np=ntPrizePool;ntPrizePool=function(){
 async function multiOpen(ids,title){const ov=$('pkov'),c=ensureC(),packs=ids.map(id=>PACKS.find(p=>p.id===id)).filter(Boolean);if(!packs.length)return;
  const res=packs.map(P=>rollPack10(P.id));
  if(packs.length>=10&&!res.some(r=>r.cards.some(x=>x.r>=5))){const k=Math.random()*res.length|0,P=packs[k];res[k].cards[9]=pickCard(P.id,5)||res[k].cards[9]}
- const got=res.map((r,k)=>r.cards.map(card=>({card,pk:k,...grant(card)})));c.pts+=5*packs.length;c.opened+=packs.length;c.dm.opened=(c.dm.opened||0)+packs.length;mission('open1');if(c.dm.opened>=2)mission('open2');
+ const got=res.map((r,k)=>r.cards.map(card=>({card,pk:k,...grant(card)})));spxS().fr+=5*packs.length;c.opened+=packs.length;c.dm.opened=(c.dm.opened||0)+packs.length;mission('open1');if(c.dm.opened>=2)mission('open2');
  if(packs.length>1&&typeof qEv==='function')qEv('open',packs.length-1);save();
  const n=packs.length,arts=packs.map(P=>packArts(P)[0]);
  ov.innerHTML=`<div class="mow"><h2 class="mot">${esc(title)}</h2><div class="mofan">${packs.map((P,k)=>bpk(P,arts[k],{cls:'mopk',attr:` style="--k:${k};--n:${n};--c1:${P.c1};--c2:${P.c2}"`})).join('')}</div>
@@ -88,7 +88,7 @@ function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=
  ov.innerHTML=`<div class="moscroll"><div class="sum mores"><h2>Risultati apertura</h2><p class="mosub">${got.length} ${got.length>1?'buste':'busta'} · ${all.length} carte${nw?` · <b>${nw} nuove</b>`:''}</p>
   ${best.length?`<div class="mobest">${best.map((g,k)=>`<div class="deal r${g.card.r}" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div>`:''}
   ${got.map((L,k)=>`${P(k)}<div class="mogrid">${L.map((g,j)=>`<div class="deal${g.card.r>=4?' hi':''}" style="--k:${Math.min(j,9)}">${cardFace(g.card,{isNew:g.isNew,small:1})}</div>`).join('')}</div>`).join('')}
-  <p class="note">+${5*got.length} Punti Busta · totale ${ensureC().pts}${nw?` · +${nw} Livello Collezione`:''}</p></div></div><div class="mofoot"><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
+  <p class="note">+${5*got.length} Frammenti di ricordo · totale ${spxS().fr}${nw?` · +${nw} Livello Collezione`:''}</p></div></div><div class="mofoot"><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw&&typeof clReady==='function'&&clReady())openCL()}}
 /* apri una busta singola con un pagamento diverso dal timer */

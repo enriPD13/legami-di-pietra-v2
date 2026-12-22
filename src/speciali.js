@@ -74,7 +74,7 @@ function spxFrame(){const b=document.getElementById('plbadge');if(!b)return;SPX_
 function spxReach(x){if(x.grp==='ss')return owned(HERO[x.hero]);if(x.grp==='sb')return x.ch?doneCh(x.ch):!!(S.ev&&S.ev.natale);if(x.grp==='sp')return x.ch?(x.ch<=4||doneCh(x.ch-1)):!!(S.ev&&S.ev.natale);return false}
 function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!=='old'&&!hasCard(x)&&spxReach(x));
  const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):UIC.ric+' '+p}</button></div></div>`};
- return`<p class="note shn">I Frammenti di ricordo arrivano dalle carte Speciali doppie. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
+ return`<p class="note shn">I Frammenti di ricordo arrivano dalle buste aperte (5 ciascuna) e dai doppioni di Speciali e Bestiario. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
  <div class="spxban">${UIC.ric}<span><b>${X.fr}</b><small>Frammenti di ricordo</small></span></div>
  <h3 class="shh spxh">Cornici</h3>${SPX_FR.map(fr).join('')}
  <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>${UIC.ric} ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
@@ -117,3 +117,16 @@ CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.te
 {const ag=albGroups;albGroups=function(cat){const G=ag.apply(this,arguments);if(cat!=='best')return G;const list=CARDS.filter(x=>x.cat==='best'),used=new Set();G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
  const rest={};list.filter(x=>!used.has(x.id)).forEach(x=>{(rest[x.ch]=rest[x.ch]||[]).push(x)});
  return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:'Altro · '+c),l]))}}
+
+/* ---- Frammenti di ricordo = valuta unica di scambio: i vecchi Punti Busta ◈ diventano Frammenti 1:1;
+   i doppioni del Bestiario si vendono dall'Album (si tiene sempre 1 copia) ---- */
+const BEST_SELL={1:2,2:4,3:10};
+function bestDup(){const c=ensureC().cards;let n=0,v=0;CARDS.forEach(x=>{if(x.cat!=='best')return;const k=(c[x.id]||0)-1;if(k>0){n+=k;v+=k*(BEST_SELL[x.r]||2)}});return{n,v}}
+function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.forEach(x=>{if(x.cat==='best'&&(c[x.id]||0)>1)c[x.id]=1});spxS().fr+=D.v;save();toast(`Venduti ${D.n} doppioni: +${D.v} Frammenti di ricordo`);renderTeam()}
+{const c=ensureC();if(c.pts>0){spxS().fr+=c.pts;c.pts=0;save()}}
+{const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra.apply(this,arguments);if(cat!=='best')return h;const D=bestDup(),X=spxS();
+ return`<div class="spxtop"><span>${UIC.ric} <b>${X.fr}</b> Frammenti</span><button type="button" class="btn2" id="bestSell"${D.n?'':' disabled'}>Vendi doppioni${D.n?` (${D.n}) · +${D.v}`:''}</button></div>
+ <p class="note">I doppioni dei nemici diventano Frammenti di ricordo (comune 2, variante 4, boss 10). Con i Frammenti scambi le carte nel negozio delle buste e compri le Speciali in Bottega › Ricordi.</p>`+h}}
+{const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('bestSell');if(b)b.onclick=()=>{const D=bestDup();if(!D.n)return;
+ $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni nemico resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
+ $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
