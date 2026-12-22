@@ -217,3 +217,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: Budai: aggancio pronto in speciali.js (carta speciale p:budai nella busta c14 + ritaglio dialoghi dlg_budai.png), si attiva quando arriva pt_budai.jpg; prompt dati a Enrico.
 - 22/12: Budai importato: carta speciale pt_budai.jpg (400×600, busta c14) e ritaglio dialoghi dlg_budai.png (sinistra, di fronte a Splendore); originali in art-raw/npc/.
 - 22/12: Signore senza volto (spr_sengoku_b) specchiato: ora guarda a sinistra; aggiunto a tools/flip.txt; IMGV 12.
+- 22/12: nuove carte speciali di Lumen, Gnocco, Collezionista e Splendore (pt_<k>.jpg 400×600, originali in art-raw/npc/); i ritagli dei dialoghi restano; IMGV 13.
