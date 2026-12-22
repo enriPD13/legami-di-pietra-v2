@@ -85,13 +85,15 @@ function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!==
  const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='ric';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
 {const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='shop'){const tb=document.querySelector('.shtabs');if(tb)tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===shopTab))}return r}}
 /* ---- Album › Varianti: una sola scheda con le categorie di variante a fisarmonica (Variante 1, Veneziana, Natalizia) ---- */
+/* icona di ogni categoria di variante: immagine vic_<k>.webp se c'è, altrimenti l'emoji. Ogni nuova variante avrà la sua icona disegnata. */
+const varIc=(k,ic)=>ARTF.has('vic_'+k+'.webp')?`<img class="vic" src="img/vic_${k}.webp" alt="">`:`<i>${ic}</i>`;
 const VAR_CATS=[['v1','Variante 1','✦'],['cos','Variante Veneziana','🎭'],['xmas','Natalizia','🎄']];let varOpen=new Set();
 {const i=ACAT.findIndex(a=>a[0]==='v1');const vc=new Set(VAR_CATS.map(v=>v[0]));for(let k=ACAT.length-1;k>=0;k--)if(vc.has(ACAT[k][0]))ACAT.splice(k,1);ACAT.splice(i<0?2:i,0,['var','Varianti']);if(vc.has(albCat))albCat='var'}
 renderAlbumTabs=function(){return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=k==='var'?CARDS.filter(x=>VAR_CATS.some(v=>v[0]===x.cat)):CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`};
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='var')return ra.apply(this,arguments);
  const miss='<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span></div></div>';
  return VAR_CATS.map(([k,n,ic])=>{const l=CARDS.filter(x=>x.cat===k);if(!l.length)return'';const own=l.filter(hasCard).length,op=varOpen.has(k),done=own===l.length;
-  return`<div class="vacc${op?' open':''}"><button type="button" class="vhead" data-vg="${k}" aria-expanded="${op}"><span class="vtit"><i>${ic}</i>${esc(n)}</span>
+  return`<div class="vacc${op?' open':''}"><button type="button" class="vhead" data-vg="${k}" aria-expanded="${op}"><span class="vtit">${varIc(k,ic)}${esc(n)}</span>
    <span class="vcnt"><b>${own}</b>/${l.length}</span><span class="vchev" aria-hidden="true">⌄</span>${done?'<span class="vdone">Completata!</span>':''}</button>
    ${op?`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}</button>`:miss).join('')}</div>`:''}</div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);$('team').querySelectorAll('[data-vg]').forEach(b=>b.onclick=()=>{const k=b.dataset.vg;varOpen.has(k)?varOpen.delete(k):varOpen.add(k);renderTeam()})}}

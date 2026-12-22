@@ -1552,14 +1552,16 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ngtabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:4px 0 6px;scrollbar-width:none;position:sticky;top:-2px;z-index:2;background:inherit}
 .ngtabs::-webkit-scrollbar{display:none}.ngtabs button{flex:none;display:flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;border:1.5px solid #e8b85a55;background:#0006;color:#f3e6c8;font:800 12.5px Nunito;white-space:nowrap}
 .ngtabs button[aria-selected=true]{background:linear-gradient(#ffe08a,#e8b85a);color:#2a1a05;border-color:#ffe08a}.ngtabs i{font-style:normal}
+.vtit img.vic{width:34px;height:34px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a)}
+.vbtn img.vic{width:20px;height:20px;vertical-align:-4px;object-fit:contain}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.904 · aggiornato il 22/12/2026 17:20</div>
+<div id="verTag">v2.905 · aggiornato il 22/12/2026 17:26</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222172022';if(location.protocol==='file:')return;
+(function(){var B='20261222172613';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3801,7 +3803,7 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
  const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
  const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
   ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
- const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':COS[k].ic+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
   ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
  <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}
@@ -6623,13 +6625,15 @@ function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!==
  const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='ric';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
 {const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='shop'){const tb=document.querySelector('.shtabs');if(tb)tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===shopTab))}return r}}
 /* ---- Album › Varianti: una sola scheda con le categorie di variante a fisarmonica (Variante 1, Veneziana, Natalizia) ---- */
+/* icona di ogni categoria di variante: immagine vic_<k>.webp se c'è, altrimenti l'emoji. Ogni nuova variante avrà la sua icona disegnata. */
+const varIc=(k,ic)=>ARTF.has('vic_'+k+'.webp')?`<img class="vic" src="img/vic_${k}.webp" alt="">`:`<i>${ic}</i>`;
 const VAR_CATS=[['v1','Variante 1','✦'],['cos','Variante Veneziana','🎭'],['xmas','Natalizia','🎄']];let varOpen=new Set();
 {const i=ACAT.findIndex(a=>a[0]==='v1');const vc=new Set(VAR_CATS.map(v=>v[0]));for(let k=ACAT.length-1;k>=0;k--)if(vc.has(ACAT[k][0]))ACAT.splice(k,1);ACAT.splice(i<0?2:i,0,['var','Varianti']);if(vc.has(albCat))albCat='var'}
 renderAlbumTabs=function(){return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=k==='var'?CARDS.filter(x=>VAR_CATS.some(v=>v[0]===x.cat)):CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`};
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='var')return ra.apply(this,arguments);
  const miss='<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span></div></div>';
  return VAR_CATS.map(([k,n,ic])=>{const l=CARDS.filter(x=>x.cat===k);if(!l.length)return'';const own=l.filter(hasCard).length,op=varOpen.has(k),done=own===l.length;
-  return`<div class="vacc${op?' open':''}"><button type="button" class="vhead" data-vg="${k}" aria-expanded="${op}"><span class="vtit"><i>${ic}</i>${esc(n)}</span>
+  return`<div class="vacc${op?' open':''}"><button type="button" class="vhead" data-vg="${k}" aria-expanded="${op}"><span class="vtit">${varIc(k,ic)}${esc(n)}</span>
    <span class="vcnt"><b>${own}</b>/${l.length}</span><span class="vchev" aria-hidden="true">⌄</span>${done?'<span class="vdone">Completata!</span>':''}</button>
    ${op?`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}</button>`:miss).join('')}</div>`:''}</div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);$('team').querySelectorAll('[data-vg]').forEach(b=>b.onclick=()=>{const k=b.dataset.vg;varOpen.has(k)?varOpen.delete(k):varOpen.add(k);renderTeam()})}}

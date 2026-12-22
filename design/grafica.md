@@ -219,3 +219,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: Signore senza volto (spr_sengoku_b) specchiato: ora guarda a sinistra; aggiunto a tools/flip.txt; IMGV 12.
 - 22/12: nuove carte speciali di Lumen, Gnocco, Collezionista e Splendore (pt_<k>.jpg 400×600, originali in art-raw/npc/); i ritagli dei dialoghi restano; IMGV 13.
 - 22/12: scena del desiderio: torna l'illustrazione di prima (pt_splendore.jpg); la nuova carta dell'album è pt_splendore_carta.jpg.
+- 22/12: **Regola: ogni categoria di variante ha un'icona disegnata** (`docs/img/vic_<categoria>.webp`, quadrata, trasparente, ~128 px), usata in Album › Varianti e nei pulsanti dei costumi; senza file resta l'emoji (`varIc` in speciali.js). Quando si crea una nuova variante, preparare anche il prompt della sua icona. Prime tre: vic_v1 (Variante 1), vic_cos (Veneziana), vic_xmas (Natalizia).
