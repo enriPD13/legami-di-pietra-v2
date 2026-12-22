@@ -202,3 +202,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 21/12: copertina della Busta Jolly (docs/img/pk_jolly.jpg, originale in art-raw/buste).
 - 21/12: Sbusto ×10: le immagini delle carte vengono scaricate durante l'animazione (max 6 s) così la griglia dei risultati non mostra riquadri vuoti. Carte senza immagine nelle buste: solo 4 oggetti (2156, 2157, 2159, 23577), che mostrano l'icona.
 - 21/12: immagini mancanti degli oggetti 2156 Guanti di Aurora, 2157 Scudo di Aurora, 2159 Anello di Aurora, 23577 Calzari dello Zeppelin: ora tutte le carte delle buste hanno un'immagine.
+- 22/12: CHIBI_SC vale ora anche per i nemici (non boss). Nuovo tools/grafica/rev_dimensioni.py: pagina di revisione delle dimensioni (sprite alla grandezza di battaglia accanto a Silvana V1, − / + del 5%, «Copia»), --applica aggiorna CHIBI_SC.

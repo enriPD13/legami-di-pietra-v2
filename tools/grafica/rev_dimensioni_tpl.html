@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dimensioni degli sprite</title>
+<style>
+body{margin:0;font:14px/1.4 -apple-system,system-ui,sans-serif;background:#1a1330;color:#eee}
+header{position:sticky;top:0;z-index:5;background:#1a1330f2;padding:10px 12px;border-bottom:1px solid #fff2}
+h1{margin:0 0 4px;font-size:18px}p{margin:3px 0;color:#cfc6ea;font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.tabs button{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #fff3;background:#2a2050;color:#eee;font-weight:700}.tabs button.on{background:#ffd36b;color:#2a1600}
+#cnt{font-weight:800;color:#ffd36b}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;padding:10px}
+.c{background:#2d2350;border-radius:12px;padding:6px;border:2px solid transparent}.c.ch{border-color:#ffd36b}
+.st{position:relative;height:170px;overflow:hidden;border-radius:8px;background:linear-gradient(#3b3070,#251c45 82%,#4a3a2a 82%)}
+.st img{position:absolute;bottom:18%;image-rendering:auto}.st .rf{opacity:.38;filter:grayscale(.3)}
+.st .ln{position:absolute;left:0;right:0;border-top:1px dashed #ffd36b88}
+.nm{font-size:11px;color:#bbb;margin:4px 0 2px;word-break:break-all}
+.ct{display:flex;align-items:center;gap:6px}.ct button{flex:none;width:44px;height:40px;border-radius:10px;border:0;background:#ffd36b;color:#2a1600;font:900 20px system-ui}
+.ct b{flex:1;text-align:center;font-size:15px}.ct .r{width:auto;padding:0 8px;font-size:12px;background:#554a80;color:#fff}
+.bar{position:sticky;bottom:0;background:#1a1330f2;padding:10px 12px;border-top:1px solid #fff2;display:flex;gap:8px}.bar button{flex:1;min-height:46px;border-radius:12px;border:0;background:#ffd36b;color:#2a1600;font-weight:800;font-size:15px}
+textarea{width:100%;height:80px;display:none}
+</style></head><body>
+<header><h1>Dimensioni degli sprite</h1>
+<p>Ogni sprite è mostrato <b>alla sua grandezza in battaglia</b>. In trasparenza a sinistra c'è il riferimento (Silvana V1); la linea tratteggiata è l'altezza della sua testa. Usa <b>−</b> e <b>+</b> (5% per tocco) finché la proporzione ti sembra giusta. Bordo giallo = modificato.</p>
+<div class="tabs" id="tabs"></div><p>Modificati: <span id="cnt">0</span></p></header>
+<div id="list"></div><div class="bar"><button id="copy">Copia le correzioni e incollale in chat</button></div><textarea id="out" readonly></textarea>
+<script>
+const D=__DATA__,REF=__REF__,P=0.9;/* P: scala di visualizzazione */
+const st={};try{Object.assign(st,JSON.parse(localStorage.getItem('dimst')||'{}'))}catch(e){}
+const sc=it=>it[0] in st?st[it[0]]:it[5];const R=D.find(x=>x[0]===REF[0]);let F='Eroine e reclute';
+const grps=[...new Set(D.map(x=>x[2]))];document.getElementById('tabs').innerHTML=grps.map(g=>`<button data-g="${g}">${g}</button>`).join('');
+function h(it){return it[3]*sc(it)*P}
+function tile(it){const hh=h(it),w=hh*it[4],rh=R?h(R):0,rw=rh*(R?R[4]:0);
+ return`<div class="c${it[0] in st&&st[it[0]]!==it[5]?' ch':''}" data-f="${it[0]}"><div class="st">${R?`<img class="rf" src="data:image/webp;base64,${R[6]}" style="height:${rh}px;width:${rw}px;left:4px"><div class="ln" style="bottom:calc(18% + ${rh*0.72}px)"></div>`:''}
+ <img src="data:image/webp;base64,${it[6]}" style="height:${hh}px;width:${w}px;left:${Math.max(rw*0.55,(170-w)/2)}px"></div>
+ <div class="nm">${it[0]}</div><div class="ct"><button data-d="-1">−</button><b>${Math.round(sc(it)*100)}%</b><button data-d="1">+</button><button class="r" data-d="0">↺</button></div></div>`}
+function draw(){document.getElementById('list').innerHTML='<div class="g">'+D.filter(x=>x[2]===F).map(tile).join('')+'</div>';
+ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.g===F));document.getElementById('cnt').textContent=Object.keys(st).filter(k=>{const it=D.find(x=>x[0]===k);return it&&st[k]!==it[5]}).length}
+document.getElementById('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.g;draw();scrollTo(0,0)};
+document.getElementById('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.closest('.c'),it=D.find(x=>x[0]===c.dataset.f),d=+b.dataset.d;
+ st[it[0]]=d===0?it[5]:Math.max(.4,Math.min(2.5,Math.round((sc(it)+d*.05)*100)/100));try{localStorage.setItem('dimst',JSON.stringify(st))}catch(e){}
+ c.outerHTML=tile(it);document.getElementById('cnt').textContent=Object.keys(st).filter(k=>{const x=D.find(y=>y[0]===k);return x&&st[k]!==x[5]}).length};
+document.getElementById('copy').onclick=async()=>{const ch=D.filter(it=>it[0] in st&&st[it[0]]!==it[5]).map(it=>it[0]+'='+st[it[0]]);const t='DIMENSIONI: '+(ch.join(' ')||'-');const o=document.getElementById('out');o.value=t;o.style.display='block';try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='Copiato! Incollalo in chat'}catch(e){o.select()}};
+draw();
+</script></body></html>
