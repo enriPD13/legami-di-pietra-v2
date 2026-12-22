@@ -1545,14 +1545,18 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .fslot.rbx.on{box-shadow:0 0 0 3px #fff,0 0 18px #ffe08a}
 @media (prefers-reduced-motion:reduce){.rbx::after{animation:none}}
+/* Guida del tabellone */
+.ngr{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #ffffff14}.ngi{flex:none;width:32px;height:32px;border-radius:9px;background:#0006;display:grid;place-items:center;font-size:18px}
+.ngr b{font-size:14px}.ngr p{margin:2px 0 0;font-size:13px;line-height:1.35;color:#ddd3f0}.ngr em{color:#ffcf7a;font-style:normal}
+.abs.own{border-color:#e8b85a66;background:#e8b85a12}.abs.own p{margin:3px 0 0}.abs.own p b{color:#ffe08a}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.890 · aggiornato il 22/12/2026 14:53</div>
+<div id="verTag">v2.891 · aggiornato il 22/12/2026 15:08</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222145324';if(location.protocol==='file:')return;
+(function(){var B='20261222150830';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3465,8 +3469,8 @@ function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:
  const chart=(tit,tot,vals)=>{const mx=Math.max(1,...vals);return`<div class="tch"><div class="tch-h"><span>${tit}</span><b>${num(tot)}</b></div><div class="tch-st">${us.map((u,i)=>`<em style="--c:${EL[u.h.el].c};flex:${vals[i]||0}"></em>`).join('')}</div>${us.map((u,i)=>`<div class="tel" style="--c:${EL[u.h.el].c}"><span>${esc(u.h.name)}</span><i><em style="width:${Math.max(3,vals[i]/mx*100)}%"></em></i><b>${num(vals[i])}</b></div>`).join('')}</div>`};
  const dots=hs=>`<span class="tdots">${hs.map(h=>`<i style="--c:${EL[h.el].c}" title="${esc(h.name)}"></i>`).join('')}</span>`,nm=hs=>hs.map(h=>h.name).join(', ');
  const bon=[];if(nC)bon.push({who:cs.map(u=>u.h),t:'Comando',d:`ATK di tutta la squadra +${10*nC}%`});if(nD)bon.push({who:ds.map(u=>u.h),t:'Scudo',d:`Danni subiti −${Math.round((1-Math.pow(.9,nD))*100)}%`});
- us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,'')})}
-  if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`});if(typeof cosM==='function'&&cosM(u.h)>1)bon.push({who:[u.h],t:'Costume '+cosName(u.h),d:`+${Math.round((cosM(u.h)-1)*100)}% statistiche`})});bon.push(...gearTeamItems());
+ us.forEach(u=>{if(u.h.ps&&!['atkbuf','def'].includes(u.h.ps.id)){bon.push({who:[u.h],t:PSN[u.h.ps.id]||'Passiva',d:u.h.ps.d.replace(/^Passiva[^:]*: /,''),me:1,ps:1})}
+  if(hev(u.h))bon.push({who:[u.h],t:EVN[hev(u.h)],d:`+${Math.round((EVM[hev(u.h)]-1)*100)}% statistiche`,me:1,ic:'⬆'});if(typeof cosM==='function'&&cosM(u.h)>1)bon.push({who:[u.h],t:'Costume '+cosName(u.h),d:`+${Math.round((cosM(u.h)-1)*100)}% statistiche`,me:1,ic:'👗'})});bon.push(...gearTeamItems());
  return mode==='abil'?{us,bon,dots,nm}:`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}</div>`}
 /* scheda Squadra › Abilità: abilità attive, passive, mosse supreme e bonus della squadra in campo */
 function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
@@ -3475,10 +3479,11 @@ function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
    <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>
    <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
    ${ps?`<div class="abs pas"><span class="abt">Passiva</span><b>${esc(PSN[ps.id]||'Passiva')}</b><p>${esc(ps.d.replace(/^Passiva[^:]*: /,''))}</p></div>`:''}
-   ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}</div>`};
+   ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}
+   ${(()=>{const mine=bon.filter(x=>x.me&&!x.ps&&x.who[0]===h);return mine.length?`<div class="abs own"><span class="abt">Bonus di costume, armi ed evoluzione</span>${mine.map(x=>`<p><b>${x.ic||'⚔'} ${esc(x.t)}</b> · ${esc(x.d)}</p>`).join('')}</div>`:''})()}</div>`};
  return`<p class="note">In battaglia tocca il personaggio quando la sua abilità è pronta. La mossa suprema si carica come indicato e si attiva da sola.</p>
  <div class="abgrid">${us.map(card).join('')}</div>
- <div class="abbon"><h3 class="sub">Poteri e bonus della squadra</h3>${bon.length?bon.map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus passivo: recluta personaggi con abilità passive o evolvi le carte.</p>'}</div>`}
+ <div class="abbon"><h3 class="sub">Bonus comuni della squadra</h3><p class="note">Qui restano i bonus che si sommano tra più eroine e quelli della collezione; costumi, armi ed evoluzioni sono nella scheda di ciascuna.</p>${bon.filter(x=>!x.me).length?bon.filter(x=>!x.me).map(x=>`<div class="tsk">${dots(x.who)}<span><b>${esc(x.t)}</b><small>${esc(x.d)} · ${esc(nm(x.who))}</small></span></div>`).join(''):'<p class="note">Nessun bonus comune per ora: Comando, Scudo e i bonus di difesa, schivata e cure dell\'equipaggiamento compaiono qui.</p>'}</div>`}
 /* inventario raggruppato: esemplari uguali e liberi in una riga con il numero di copie */
 function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u),by=equippedBy(x.u);if(by){out.push({...it,cnt:1});return}const key=x.id+'.'+(x.s||0);if(seen[key]){seen[key].cnt++;return}seen[key]={...it,cnt:1};out.push(seen[key])});return out}
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
@@ -4028,7 +4033,7 @@ function gearTeamLines(){const t=teamGear(S.team),out=[];if(t.def)out.push(`Equi
 /* bonus dell'equipaggiamento con gli eroi che li forniscono (per i pallini del riepilogo) */
 function gearTeamItems(){const t=teamGear(S.team),gs=S.team.map(id=>({h:HERO[id],g:gearStats(HERO[id])})),w=k=>gs.filter(x=>x.g[k]>0).map(x=>x.h),out=[];
  if(t.def)out.push({who:w('def'),t:'Difesa',d:`Danni subiti −${t.def}% (equipaggiamento)`});if(t.dodge)out.push({who:w('dodge'),t:'Schivata',d:`${t.dodge}% di schivare un attacco (equipaggiamento)`});if(t.cure)out.push({who:w('cure'),t:'Cure',d:`Cure +${t.cure}% (equipaggiamento)`});
- gs.forEach(x=>x.g.ab.forEach(a=>out.push({who:[x.h],t:a.n,d:abTxt(a).replace(/^Passiva[^:]*: /,'')})));return out}
+ gs.forEach(x=>x.g.ab.forEach(a=>out.push({who:[x.h],t:a.n,d:abTxt(a).replace(/^Passiva[^:]*: /,'')+' ('+(a.src||(ITEM[a.id]&&ITEM[a.id].n)||'equipaggiamento')+')',me:1,ic:a.t==='a'?'⚡':'◆'})));return out}
 function equipOn(h,u){const it=invItem(u),k=slotOf(it);if(k<0)return;HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((x,i)=>{if(x===u)q[i]=null})});S.heroes[h.id].eq[k]=u}
 /* vecchi salvataggi: 2 slot liberi -> 8 slot per tipo */
 HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st||(st.eq&&st.eq.length===8))return;const eq=Array(8).fill(null);(st.eq||[]).forEach(u=>{const it=u&&invItem(u);if(!it)return;const k=slotOf(it);if(k>=0&&eq[k]==null)eq[k]=u});st.eq=eq});save();
@@ -6912,6 +6917,10 @@ const NFX={
  vamp:{n:'Gemme vampiro',ic:'🩸',d:'3 gemme vampiro: se le usi il nemico si cura.',h:1},
  shield:{n:'Gemme scudo',ic:'🛡️',d:'3 gemme scudo: finché restano subisce metà danni. Usale per romperlo.',h:1},
  crys:{n:'Cristallo del boss',ic:'💎',d:'Usa il cristallo in una catena: il boss resta stordito un turno.',h:1}};
+const NFX_TIP={"seal": "Si sciolgono da soli, oppure con una catena accanto.", "wall": "Rompili con catene vicine: servono 2 colpi.", "web": "Collegala per ultima, oppure strappala con una catena accanto.", "ice": "Fai 2 catene accanto, oppure chiudi un anello.", "thorn": "Usale quando la vita è alta, oppure toglile con un anello chiuso.", "egg": "Rompile con una catena accanto prima che si schiudano.", "fog": "Puoi collegarle lo stesso; una catena accanto dirada la nebbia.", "ink": "Dura 2 turni; una catena accanto la lava via.", "wind": "Ricontrolla il tabellone prima di muovere.", "cham": "Usale subito, finché sono del colore giusto.", "longc": "Cerca catene da 4 gemme o più.", "slow": "Le abilità tornano pronte un turno dopo: tienine conto.", "bomb": "Usa la gemma con la bomba in una catena prima che arrivi a zero.", "poison": "Collegale o fai catene accanto: finché restano perdi vita.", "cage": "Una catena accanto apre la gabbia.", "mud": "Una catena accanto pulisce il fango.", "lava": "Spegnila con catene vicine che usano gemme blu, oppure con un anello chiuso.", "rocks": "Rompi i massi con catene vicine.", "tint": "Cerca nuove catene con i colori rimasti.", "eclipse": "Per 2 turni punta sugli altri colori.", "theft": "Usa arcobaleni e blocchi abilità appena compaiono.", "sabot": "Usa la bomba in una catena prima che scoppi.", "quake": "Ricontrolla il tabellone: è tutto rimescolato.", "vortex": "Ricontrolla il tabellone: un gruppo di gemme è ruotato.", "flip": "Ricontrolla il tabellone: le colonne sono capovolte.", "shortc": "Per 2 turni niente anelli: catene da 3 a 6 gemme.", "silence": "Nella prossima mossa usa gli altri colori.", "drain": "La Suprema ha perso carica: ricaricala in fretta.", "vamp": "Evita di collegarle, oppure toglile con un anello chiuso.", "shield": "Collegale tutte per rompere lo scudo.", "crys": "Mettilo in una catena: il boss salta un turno!"};
+/* prima volta che un effetto compare: lo spiega un'eroina della squadra */
+async function nfxTut(k,f){S.nfxSeen=S.nfxSeen||{};if(S.nfxSeen[k]||typeof playDialog!=='function')return;S.nfxSeen[k]=1;save();const sp=S.team.filter(id=>SPK[id]),who=sp[Math.random()*sp.length|0]||'brace',E=NFX[k];
+ await playDialog([[who,(f?f.n+' usa «'+E.n+'». ':'«'+E.n+'». ')+E.d+' '+NFX_TIP[k]]])}
 const NFX_LIGHT={fire:['thorn','seal','longc'],water:['ice','ink','wind'],earth:['wall','web','egg'],light:['fog','cham','slow']};
 const NFX_HEAVY={fire:['lava','bomb','sabot','drain'],water:['vortex','poison','shortc','vamp'],earth:['mud','rocks','quake','cage'],light:['eclipse','tint','silence','shield','theft','flip']};
 /* [parole nel nome, effetto leggero (élite), effetto forte (boss)] */
@@ -6927,11 +6936,31 @@ const NFX_KEY=[
  [/robot|androide|cyber|macchin|drone|laser|mech|automa|ingegn/,'longc','sabot'],[/re |regina|imperat|farao|sovran|tiran|signor/,'seal','shield'],
  [/giullar|maschera|illusion|camaleont|mutaform/,'cham','tint']];
 const NFX_OPP={water:'fire',fire:'earth',earth:'water',light:'light'};
+const NFX_BOSS={"Treant antico": ["mud", "cage"], "Drago elementale": ["lava", "tint"], "Treant di cristallo": ["cage", "shield"], "Lucy": ["quake", "rocks"], "Brunto Pietraccia": ["rocks", "quake"], "Ötzi": ["poison", "rocks"], "Ruk": ["cage", "quake"], "Hammurabi": ["silence", "shortc"], "Ishtar": ["tint", "eclipse"], "Eritha": ["vortex", "poison"], "Ulisse": ["vortex", "theft"], "Didone": ["shield", "lava"], "Melqart": ["lava", "drain"], "Ashoka": ["silence", "shield"], "Xiwangmu": ["vamp", "eclipse"], "Aspasia": ["silence", "tint"], "Atena": ["shield", "silence"], "Olimpiade d'Epiro": ["poison", "cage"], "Efestione": ["shield", "quake"], "Cornelia": ["shield", "silence"], "Duro di Gergovia": ["bomb", "rocks"], "Qin Shi Huang": ["cage", "poison"], "Spada del Vento": ["vortex", "shortc"], "Livia Drusilla": ["poison", "theft"], "Lucilla": ["sabot", "poison"], "Diaochan": ["tint", "theft"], "Ban Zhao": ["silence", "shortc"], "Costantino I": ["eclipse", "shield"], "Cassio Varo": ["drain", "bomb"], "Galla Placidia": ["cage", "drain"], "Morgana": ["tint", "flip"], "Giustiniano I": ["poison", "shield"], "Teodata": ["tint", "eclipse"], "Hassan ibn al-Nu'man": ["bomb", "sabot"], "Layla": ["tint", "silence"], "Carlo Magno": ["shield", "quake"], "Orlando": ["rocks", "quake"], "Freydís Eiríksdóttir": ["vortex", "rocks"], "Ragnar Lodbrok": ["vortex", "theft"], "Fatima al-Fihri": ["silence", "shield"], "Bi Sheng": ["tint", "shortc"], "Sindbad": ["vortex", "theft"], "Hu Sanniang": ["cage", "drain"], "Zoe Porfirogenita": ["poison", "vamp"], "Guglielmo da Volpiano": ["rocks", "silence"], "Eleonora d'Aquitania": ["shield", "tint"], "Sibilla di Gerusalemme": ["shield", "eclipse"], "Federico Barbarossa": ["quake", "shield"], "Ser Smargiasso": ["theft", "flip"], "Gengis Khan": ["quake", "theft"], "Khutulun": ["drain", "quake"], "Giovanni Boccaccio": ["poison", "tint"], "Sire Anselmo": ["shield", "rocks"], "Isabella d'Este": ["theft", "tint"], "Caterina Sforza": ["poison", "vamp"], "Maometto II": ["bomb", "rocks"], "Anna Notaras": ["drain", "vortex"], "Isabella di Castiglia": ["shield", "theft"], "Itzel": ["eclipse", "flip"], "Hernán Cortés": ["theft", "lava"], "Kan": ["rocks", "quake"], "Martin Lutero": ["silence", "cage"], "Dottor Faust": ["eclipse", "vamp"], "Maria Sibylla Merian": ["tint", "poison"], "Margaret Cavendish": ["flip", "tint"], "Tokugawa Ieyasu": ["shield", "quake"], "Miyamoto Musashi": ["shortc", "shield"], "Cristina di Svezia": ["tint", "silence"], "Mamma Pagnotta": ["mud", "vortex"], "Madame de Maintenon": ["silence", "cage"], "Milady de Winter": ["poison", "theft"], "Émilie du Châtelet": ["flip", "drain"], "Regina di Brobdingnag": ["rocks", "quake"], "James Watt": ["sabot", "drain"], "Victor Frankenstein": ["drain", "sabot"], "Abigail Adams": ["silence", "shield"], "Katrina Van Tassel": ["eclipse", "flip"], "Napoleone Bonaparte": ["bomb", "mud"], "Edmond Dantès": ["theft", "vortex"], "Klemens von Metternich": ["cage", "shortc"], "Javert": ["cage", "silence"], "Anita Garibaldi": ["bomb", "sabot"], "Principe di Montefalco": ["shield", "rocks"], "Gen. Cornelius Ferrocatene": ["cage", "sabot"], "Rosamunda Delacroix": ["bomb", "drain"], "Thomas Edison": ["drain", "sabot"], "Mina Harker": ["vamp", "eclipse"], "Kaiser Baffobronzo": ["bomb", "mud"], "Hans Lindner": ["bomb", "sabot"], "Vladimir Lenin": ["quake", "silence"], "Rasputin": ["vamp", "eclipse"], "Il Grande Oratore": ["silence", "tint"], "Rita Malloy": ["theft", "bomb"], "Winston Churchill": ["shield", "bomb"], "Tom Valiant": ["mud", "rocks"], "Comandante Čajka": ["flip", "drain"], "Amara Sol": ["lava", "eclipse"], "Indira Gandhi": ["silence", "shield"], "Ravi Anand": ["sabot", "bomb"], "Kanzlerin Rautenmutti": ["shield", "shortc"], "Lukas Brandt": ["sabot", "drain"], "Sir Tim Ragnatela": ["cage", "sabot"], "Hex": ["sabot", "theft"], "Teodoro, il Collezionista": ["theft", "cage"], "Centurione d'Ombra": ["eclipse", "cage"], "Sfinge degli Enigmi": ["silence", "tint"], "Minotauro": ["cage", "quake"], "Signore senza volto": ["eclipse", "tint"], "Re degli Oni": ["lava", "rocks"], "Il Curatore": ["theft", "cage"], "MATRIARCA.exe": ["sabot", "drain"], "Nucleo Ribelle": ["bomb", "flip"], "Re dei Topi": ["theft", "bomb"], "Babbo Natale": ["cage", "bomb"], "Sabretooth": ["rocks", "quake"]};
+/* élite: [parole nel nome, effetto leggero]; " alfa" condivide l'effetto della versione base */
+const NFX_ELITE=[[/scriba|tavoletta|enciclopedia|bibliotec|copista|stratega di carta|torchio|stampa|propagand|troll della rete/,'ink'],
+ [/spirito della neve|ghiacc|gelo|renna/,'ice'],[/spirito del vento|derviscio|drago di carta|cometa/,'wind'],
+ [/grifon|uccell|civetta|aquila|falco|corvo|pappagall|roc\b|gru |gallo|tengu/,'wind'],
+ [/marinai|galea|trireme/,'wind'],[/medusa|sirena|pesce|squalo|caiman|sorgente/,'ink'],
+ [/insett|formic|scarab|larva|gelatina|ratto/,'egg'],
+ [/scorpion|serpe|cobra|serpent|lanciafiamme|brace|fuochist|cannonier|mitraglier|ghigliottina|flagellante|drago bianco|uomo senza testa|locomotiva/,'thorn'],
+ [/spettro|fantasma|ombra|lanterna|icona animata|valchiria|zombie|cavaliere della morte|telepate|gas|spia|assassino|sicario|cecchino|oppio|cospirator|cacciatore di weapon/,'fog'],
+ [/ladro|bandit|predon|brigant|pirata|saccheggiator|mercante|avaro|maschera|attore|attrice|kabuki|cortigian|gangster|volpe|scienziat|assistente|alchimist|yahoo/,'cham'],
+ [/meccanic|ingranagg|automa|molla|robot|drone|cyborg|mech|torretta|server|satellite|glitch|disco volante|treno|carro armato|astrolabio|ufficiale/,'longc'],
+ [/leone|tigre|lupo|lupa|orso|cane |elefante|toro|cervo|gorilla|lama da guerra|cavallo/,'slow'],
+ [/statua|gargoyle|guardiano|ciclope|gigante|castello|pezzo di muro|scheggia|idolo|terracotta|mammut|triceratop|taglialegna|guardia|sentinella|milite|difensore|pretoriano|picchiere|templare/,'wall'],
+ [/sciaman|asceta|monaco|sacerdot|inquisitor|gendarme|poliziott|senator|demone|oni |custode|pellegrin|cardinale/,'seal'],
+ [/fango|pan di zenzero/,'web'],
+ [/legionari|corazzier|mirmillone|samurai corazzato/,'wall'],[/arciere|bersaglier|cannone|folla|ussaro/,'thorn'],[/lottat|cacciatore della giungla|skraeling/,'web'],[/operaio|cercatore/,'longc'],
+ [/soldat|mercenari|guerrier|lanzo|samurai|spahi|conquistador|contadin|pedone/,'slow'],
+ [/orco delle tempeste/,'wind'],[/orco di brace/,'thorn']];
 let BF={};
 const nfxHash=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
 function nfxEl(f){return f.el&&EL[f.el]?f.el:NFX_OPP[f.weak]||'light'}
 function nfxAssign(f){if(!stage||!(f.boss||f.elite))return;if(!f.boss&&+stage.ch<2)return;
- const nm=(' '+(f.n||'')+' ').toLowerCase(),key=NFX_KEY.find(([re])=>re.test(nm)),el=nfxEl(f),h=nfxHash(f.k||f.n);
+ const base=String(f.n||'').replace(/ alfa$/,''),nm=(' '+base+' ').toLowerCase(),key=NFX_KEY.find(([re])=>re.test(nm)),el=nfxEl(f),h=nfxHash(base);
+ if(f.boss&&NFX_BOSS[base]){f.nfx=NFX_BOSS[base].slice();f.nxi=0;f.nx=f.nfx[0];return}
+ if(!f.boss){const r=NFX_ELITE.find(([re])=>re.test(nm));if(r){f.nfx=[r[1]];f.nxi=0;f.nx=r[1];return}}
  if(f.boss){const H=NFX_HEAVY[el].slice(),a=key?key[2]:H[h%H.length],o=H.filter(x=>x!==a),b=o[(h>>>3)%o.length];f.nfx=[a,b]}
  else{const L=NFX_LIGHT[el];f.nfx=[key?key[1]:L[h%L.length]]}
  f.nxi=0;f.nx=f.nfx[0]}
@@ -6977,8 +7006,8 @@ async function nfxTick(){let dot=0,hatch=0;
 /* ---- il nemico attacca: parte l'effetto annunciato ---- */
 async function nfxHit(f){if(!f.nfx||f.dead)return;
  if(f.boss&&f.ph2&&!f.nf2){f.nf2=1;const o=NFX_HEAVY[nfxEl(f)].concat(['shield','vamp','drain','tint']).filter(x=>!f.nfx.includes(x));f.nfx.push(o[nfxHash(f.n)%o.length])}
- const k=f.nx;if(!k)return;const E=NFX[k];float(240,440,E.ic+' '+E.n+'!','#ffcf7a',1);burst(f.x,f.y-f.h*.5,'#c9a0ff',24,6);
- nfxDo(k,f);if(f.boss&&f.ph2)nfxMark('crys',1);
+ const k=f.nx;if(!k)return;const E=NFX[k];await nfxTut(k,f);float(240,440,E.ic+' '+E.n+'!','#ffcf7a',1);burst(f.x,f.y-f.h*.5,'#c9a0ff',24,6);
+ nfxDo(k,f);if(f.boss&&f.ph2){nfxMark('crys',1);await sleep(300);await nfxTut('crys',f)}
  f.nxi=(f.nxi+1)%f.nfx.length;f.nx=f.nfx[f.nxi];await sleep(380);ensureMove()}
 function nfxDo(k,f){const tE=teamEls();
  if(k==='seal')applyGim('lock',3);
@@ -7042,6 +7071,25 @@ function nfxDraw(g){const f=g.fx;
 /* tocca un nemico per leggere il suo prossimo effetto */
 cv.addEventListener('pointerdown',ev=>{if(typeof foes==='undefined')return;const[x,y]=pos(ev);if(y>=400)return;const f=foes.find(f=>!f.dead&&f.nx&&Math.abs(x-f.x)<f.h*.35&&y>f.y-f.h&&y<f.y+10);
  if(f){const E=NFX[f.nx];float(240,215,E.ic+' Prossimo attacco · '+E.n,'#ffcf7a',1);float(240,240,E.d,'#fff',0)}});
+
+/* ---- Guida del tabellone: pulsante nella pagina principale ---- */
+function nfxGuide(){const seen=S.nfxSeen||{},row=(ic,n,d,t)=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+ const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys');
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida del tabellone</h2>
+ <h3 class="sub">Catene e blocchi</h3>
+ ${row('🔗','Catena','Collega almeno 3 gemme dello stesso colore. Ogni eroina attacca con le gemme del suo colore.')}
+ ${row('🌈','Gemma arcobaleno','Si collega a qualsiasi colore e permette di cambiare colore a metà catena.')}
+ ${row('⭕','Anello chiuso','Una catena di 8 o più gemme che torna a toccare la prima: le eroine dei colori usati attaccano insieme. ×1,5 da 8 gemme, ×2 da 12, ×3 da 16. Pulisce anche gli effetti vicini.')}
+ ${row('⚔️','Spada','Colpisce una diagonale di gemme (Super: due diagonali).')}${row('💣','Bomba','Esplode sulle gemme intorno (Super: tre colonne).')}${row('🏹','Freccia','Colpisce 6 gemme a caso (Super: 12).')}${row('🧪','Pozione','Cura la squadra del 20% (Super: 40%).')}
+ ${row('✨','Combo e blocchi Super','Le gemme che cadono possono attivare altri blocchi: ogni ondata è una combo. Da Combo 3 compare un blocco Super.')}
+ <h3 class="sub">Effetti leggeri dei nemici élite</h3>${L.map(k=>row(NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k])).join('')}
+ <h3 class="sub">Effetti forti dei boss</h3>${H.map(k=>row(NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k])).join('')}
+ ${row(NFX.crys.ic,NFX.crys.n+' · ti aiuta',NFX.crys.d,'Compare nella seconda fase dei boss.')}
+ <p class="note">Sopra ogni élite e boss un'icona annuncia l'effetto del suo prossimo attacco: toccalo in battaglia per leggerlo. I nemici che usano effetti fanno un po' meno danno.</p>`;
+ $('modal').classList.add('on','big');$('cls').onclick=closeModal}
+{const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=guida]')){const b=document.createElement('button');b.type='button';b.dataset.side='guida';
+ b.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><path d="M12 8v5M12 16v.5" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/></svg><span>Guida</span>';
+ b.onclick=()=>nfxGuide();side.appendChild(b)}}
 
 show('home');
 }

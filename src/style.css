@@ -1527,3 +1527,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .fslot.rbx.on{box-shadow:0 0 0 3px #fff,0 0 18px #ffe08a}
 @media (prefers-reduced-motion:reduce){.rbx::after{animation:none}}
+/* Guida del tabellone */
+.ngr{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #ffffff14}.ngi{flex:none;width:32px;height:32px;border-radius:9px;background:#0006;display:grid;place-items:center;font-size:18px}
+.ngr b{font-size:14px}.ngr p{margin:2px 0 0;font-size:13px;line-height:1.35;color:#ddd3f0}.ngr em{color:#ffcf7a;font-style:normal}
+.abs.own{border-color:#e8b85a66;background:#e8b85a12}.abs.own p{margin:3px 0 0}.abs.own p b{color:#ffe08a}

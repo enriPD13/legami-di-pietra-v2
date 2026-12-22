@@ -61,7 +61,7 @@ function gearTeamLines(){const t=teamGear(S.team),out=[];if(t.def)out.push(`Equi
 /* bonus dell'equipaggiamento con gli eroi che li forniscono (per i pallini del riepilogo) */
 function gearTeamItems(){const t=teamGear(S.team),gs=S.team.map(id=>({h:HERO[id],g:gearStats(HERO[id])})),w=k=>gs.filter(x=>x.g[k]>0).map(x=>x.h),out=[];
  if(t.def)out.push({who:w('def'),t:'Difesa',d:`Danni subiti −${t.def}% (equipaggiamento)`});if(t.dodge)out.push({who:w('dodge'),t:'Schivata',d:`${t.dodge}% di schivare un attacco (equipaggiamento)`});if(t.cure)out.push({who:w('cure'),t:'Cure',d:`Cure +${t.cure}% (equipaggiamento)`});
- gs.forEach(x=>x.g.ab.forEach(a=>out.push({who:[x.h],t:a.n,d:abTxt(a).replace(/^Passiva[^:]*: /,'')})));return out}
+ gs.forEach(x=>x.g.ab.forEach(a=>out.push({who:[x.h],t:a.n,d:abTxt(a).replace(/^Passiva[^:]*: /,'')+' ('+(a.src||(ITEM[a.id]&&ITEM[a.id].n)||'equipaggiamento')+')',me:1,ic:a.t==='a'?'⚡':'◆'})));return out}
 function equipOn(h,u){const it=invItem(u),k=slotOf(it);if(k<0)return;HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((x,i)=>{if(x===u)q[i]=null})});S.heroes[h.id].eq[k]=u}
 /* vecchi salvataggi: 2 slot liberi -> 8 slot per tipo */
 HEROES.forEach(h=>{const st=S.heroes[h.id];if(!st||(st.eq&&st.eq.length===8))return;const eq=Array(8).fill(null);(st.eq||[]).forEach(u=>{const it=u&&invItem(u);if(!it)return;const k=slotOf(it);if(k>=0&&eq[k]==null)eq[k]=u});st.eq=eq});save();
