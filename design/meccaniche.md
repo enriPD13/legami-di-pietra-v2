@@ -189,3 +189,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 21/12: risultati dello Sbusto ×10: lo scorrimento è sull'elenco (.moscroll) e «Ottimo!» è fisso in basso; su iPhone la schermata non resta più bloccata.
 - 21/12: apertura singola: i risultati (ora 10 carte) usano lo stesso schema dello Sbusto ×10 (elenco scorrevole + «Ottimo!» fisso in basso); su iPhone la schermata non resta più bloccata.
 - 22/12: Frammenti di ricordo = valuta unica di scambio. I Punti Busta ◈ diventano Frammenti 1:1 (5 per busta); lo «Scambia carte» del negozio buste costa in Frammenti; Album › Bestiario ha «Vendi doppioni» (comune 2, variante 4, boss 10; resta 1 copia).
+- 22/12: Scambia carte solo Bestiario (niente reclute); Speciali in Bottega 30→60 Frammenti, cornici ×1,5.

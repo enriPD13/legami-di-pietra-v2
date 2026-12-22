@@ -107,7 +107,7 @@ function wonderPick(id){const c=ensureC(),o=wpOffers().find(x=>x.id===id);if(!o|
    setTimeout(()=>els.forEach(x=>x.classList.remove('down')),900);
    setTimeout(()=>{ov.querySelector('.hint').innerHTML=`Hai preso <b>${esc(card.n)}</b>${g.isNew?' · NUOVA':''}${g.note?' · '+esc(g.note):''}<br><button type="button" class="btn" id="wpok">OK</button>`;$('wpok').onclick=e2=>{e2.stopPropagation();ov.classList.remove('on');ov.innerHTML='';delete ov.dataset.done;renderBuste()}},1300)})},2900)}
 /* ---- scambio punti ---- */
-function ptsExchange(){const c=ensureC(),P=PACKS[packSel],list=CARDS.filter(x=>x.pack.includes(P.id)&&x.t!=='item'&&cardOk(x)).sort((a,b)=>b.r-a.r);
+function ptsExchange(){const c=ensureC(),P=PACKS[packSel],list=CARDS.filter(x=>x.pack.includes(P.id)&&x.cat==='best'&&cardOk(x)).sort((a,b)=>b.r-a.r);
  $('modalBox').innerHTML=`<h2>Scambio carte · ${esc(P.n)}</h2><p class="note">Hai ${UIC.ric} ${spxS().fr} Frammenti di ricordo. Ogni busta aperta ne dà 5; altri arrivano dai doppioni di Speciali e Bestiario.</p><div class="xgrid">${list.map(x=>`<button type="button" class="xc" data-id="${x.id}"${spxS().fr<PTS_COST[x.r]?' disabled':''}>${cardFace(x,{small:1,count:1})}<span>${UIC.ric} ${PTS_COST[x.r]}</span></button>`).join('')}</div><button type="button" class="btn" id="cls" style="margin-top:12px;width:100%">Chiudi</button>`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  $('modalBox').querySelectorAll('.xc').forEach(b=>b.onclick=()=>{const x=CARD[b.dataset.id],cost=PTS_COST[x.r],X=spxS();if(X.fr<cost)return;X.fr-=cost;const g=grant(x);save();toast(`${x.n}${g.isNew?' (nuova)':''}`);ptsExchange()})}
