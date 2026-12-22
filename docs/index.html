@@ -1528,13 +1528,24 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .itl.nk.nr7{background:linear-gradient(160deg,#6a5a8a,#3a2a5c 60%,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;border-width:2.5px}
 @media (prefers-reduced-motion:reduce){.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{animation:none!important}}
 
+.fig.fmax{border-width:3px!important}
+.gro.gmax{border:3px solid transparent;background:linear-gradient(color-mix(in srgb,var(--c) 40%,#2a1d4f),#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;background-size:100% 100%,200% 100%;animation:rbb 3s linear infinite;box-shadow:0 0 8px #ff6ad5aa,0 0 12px #6ad0ff88}
+.gro.gmax.sel{box-shadow:0 0 0 2px #fff,0 0 10px 3px #ffffffcc,0 0 22px 6px #bfe8ff88}
+@media (prefers-reduced-motion:reduce){.gro.gmax{animation:none}}
+.gstage.gsmax{border-color:transparent;box-shadow:0 0 8px #ff6ad5aa,0 0 18px #6ad0ff77,0 6px 18px #0007}
+.gstage.gsmax::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:2.5px;pointer-events:none;z-index:6;
+ background:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a);background-size:200% 100%;animation:rbb2 3s linear infinite;
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+@keyframes rbb2{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){.gstage.gsmax::after{animation:none}}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.880 · aggiornato il 22/12/2026 14:01</div>
+<div id="verTag">v2.881 · aggiornato il 22/12/2026 14:12</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222140152';if(location.protocol==='file:')return;
+(function(){var B='20261222141236';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3712,8 +3723,11 @@ const EVFX=['','Bordo luminoso','Profondità 3D','Riflesso animato','Nome in lam
 /* copie extra di un personaggio: di ogni versione posseduta se ne tiene una */
 function heroSpare(h){const c=ensureC();return VORD.reduce((a,v)=>a+Math.max(0,(c.cards[v+':'+h.id]||0)-1)*VER[v].v,0)}
 function heroCopies(h){const c=ensureC();return VORD.reduce((a,v)=>a+(c.cards[v+':'+h.id]||0),0)}
-function canEvolve(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
-function doEvolve(h){const e=hev(h);if(!canEvolve(h))return false;const c=ensureC();let need=EVC[e];
+/* «Evolvi!» = c'è almeno una fusione possibile (2 copie della stessa rarità + oro), linea base o Variante.
+   Il vecchio sistema a gradi (heroSpare) contava anche copie di versioni non più usate e dava falsi avvisi. */
+function canEvolve(h){if(!owned(h))return false;return['h','v'].some(l=>{for(let r=0;r<RKMAX;r++)if(canFuse(h,l,r))return true;return false})}
+function canEvolveOld(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
+function doEvolve(h){const e=hev(h);if(!canEvolveOld(h))return false;const c=ensureC();let need=EVC[e];
  for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
  S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
@@ -4028,7 +4042,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   h.ps?`<div class="gak ps"><i>◆</i><div><b>Passiva dell'eroe</b><span>${esc(h.ps.d.replace(/^Passiva[^:]*: /,''))}</span></div></div>`:'',
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
- const top=`<div class="gstage" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
+ const top=`<div class="gstage${mr>=7?' gsmax':''}" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
   <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
@@ -4060,7 +4074,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  else body=`<p class="note">Tocca un personaggio per vederlo in alto con il suo equipaggiamento.</p>${rosterHTML()}`;
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
- return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${Math.min(100,st.lv/plv()*100)}%"></em><small>Liv. ${st.lv}/${plv()}</small></span></button>`
+ return o?`<button type="button" class="gro r${hr(x)}${Math.max(rkOf(x,'h'),rkOf(x,'v'))>=7?' gmax':''}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${Math.min(100,st.lv/plv()*100)}%"></em><small>Liv. ${st.lv}/${plv()}</small></span></button>`
   :`<div class="gro lock" style="--c:#555"><span class="gro-i sil" style="background-image:url(${A[x.chibi]})"></span><b class="qq" aria-label="Personaggio non ancora incontrato">? ? ?</b><span class="gro-l"><small>${x.guest?'Sfida in Battaglia':x.ev?(x.evt||'Evento di Natale, livello 6'):(x.rc?'Si unisce in '+esc(CHAPTERS[x.ch].lab):(typeof x.ch==='string'?esc(chInfo(x.ch).n):'Cap. '+x.ch)+' · '+x.need+'★')}</small></span></div>`}).join('')}</div>`}
 /* scheda di un oggetto dello zaino, confrontato con quello che l'eroe indossa nello stesso slot */
 function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S.heroes[h.id],k=slotOf(it),cu=st.eq[k]&&st.eq[k]!==u?invItem(st.eq[k]):null,by=equippedBy(u),q=GQ[it.g],m=clsM(it,h),sec=itemSec(it),cs=cu?itemSec(cu):null,ab=ABIL[it.id],cm=cu?clsM(cu,h):1;

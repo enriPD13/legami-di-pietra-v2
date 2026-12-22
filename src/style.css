@@ -1509,3 +1509,14 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .fig.fmax{background:linear-gradient(#1a1130,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;box-shadow:0 0 0 1px #000,0 0 10px #ff6ad5aa,0 0 14px #6ad0ff88!important}
 .itl.nk.nr7{background:linear-gradient(160deg,#6a5a8a,#3a2a5c 60%,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;border-width:2.5px}
 @media (prefers-reduced-motion:reduce){.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{animation:none!important}}
+
+.fig.fmax{border-width:3px!important}
+.gro.gmax{border:3px solid transparent;background:linear-gradient(color-mix(in srgb,var(--c) 40%,#2a1d4f),#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;background-size:100% 100%,200% 100%;animation:rbb 3s linear infinite;box-shadow:0 0 8px #ff6ad5aa,0 0 12px #6ad0ff88}
+.gro.gmax.sel{box-shadow:0 0 0 2px #fff,0 0 10px 3px #ffffffcc,0 0 22px 6px #bfe8ff88}
+@media (prefers-reduced-motion:reduce){.gro.gmax{animation:none}}
+.gstage.gsmax{border-color:transparent;box-shadow:0 0 8px #ff6ad5aa,0 0 18px #6ad0ff77,0 6px 18px #0007}
+.gstage.gsmax::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:2.5px;pointer-events:none;z-index:6;
+ background:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a);background-size:200% 100%;animation:rbb2 3s linear infinite;
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+@keyframes rbb2{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){.gstage.gsmax::after{animation:none}}

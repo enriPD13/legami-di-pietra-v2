@@ -8,8 +8,11 @@ const EVFX=['','Bordo luminoso','Profondità 3D','Riflesso animato','Nome in lam
 /* copie extra di un personaggio: di ogni versione posseduta se ne tiene una */
 function heroSpare(h){const c=ensureC();return VORD.reduce((a,v)=>a+Math.max(0,(c.cards[v+':'+h.id]||0)-1)*VER[v].v,0)}
 function heroCopies(h){const c=ensureC();return VORD.reduce((a,v)=>a+(c.cards[v+':'+h.id]||0),0)}
-function canEvolve(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
-function doEvolve(h){const e=hev(h);if(!canEvolve(h))return false;const c=ensureC();let need=EVC[e];
+/* «Evolvi!» = c'è almeno una fusione possibile (2 copie della stessa rarità + oro), linea base o Variante.
+   Il vecchio sistema a gradi (heroSpare) contava anche copie di versioni non più usate e dava falsi avvisi. */
+function canEvolve(h){if(!owned(h))return false;return['h','v'].some(l=>{for(let r=0;r<RKMAX;r++)if(canFuse(h,l,r))return true;return false})}
+function canEvolveOld(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
+function doEvolve(h){const e=hev(h);if(!canEvolveOld(h))return false;const c=ensureC();let need=EVC[e];
  for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
  S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
