@@ -5,7 +5,7 @@
    Nessuno sa da che parte stia: aiuta le eroine, parla con l'Eco del Collezionista, si prende il merito di tutto.
    La storia ci scherza sopra: ogni volta che gli si chiede quale sia il suo ruolo, cambia argomento parlando di sé. */
 SPK.splendore={n:'Splendore',img:'dlg_splendore',cut:1,side:'r'};
-addCard({id:'p:splendore',t:'npc',r:6,n:'Splendore',img:'img/pt_splendore.jpg',pack:['valle'],cat:'spec'});
+addCard({id:'p:splendore',t:'npc',r:6,n:'Splendore',img:'img/pt_splendore_carta.jpg',pack:['valle'],cat:'spec'});
 const DRAGON_TALK={
  1:[['splendore','Fermi. Inchinatevi. No, più in basso. Ecco: così si saluta il drago più splendido mai esistito.'],['aurea','E tu saresti…?'],['splendore','Splendore. Concedo un desiderio a chi sconfigge un boss. Perché? Perché sono generoso. E perché mi annoio.'],['silvana','Lavori per il Collezionista?'],['splendore','Lavoro per me stesso, tesoro. Scegli una carta, prima che cambi idea.']],
  2:[['splendore','Di nuovo voi. Il drago del vulcano era un mio lontano cugino. Molto meno bello di me, come avrete notato.'],['brace','L\'abbiamo appena sconfitto.'],['splendore','Lo so. Ho preso appunti. E ho applaudito. Dentro di me, con discrezione.']],
