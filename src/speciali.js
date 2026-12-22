@@ -132,5 +132,5 @@ function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.for
  $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
 /* Budai, il Monaco Ridente (guida dell'Età Assiale, cap. 14): carta speciale come Lumen, Collezionista, Gnocco e Splendore,
    e ritaglio per i dialoghi. Si attiva da solo quando ci sono pt_budai.jpg (carta 400×600) e dlg_budai.png. */
-if(ARTF.has('pt_budai.jpg')){SPK.budai={n:'Budai, il Monaco Ridente',img:'dlg_budai',cut:1,side:'r'};
+if(ARTF.has('pt_budai.jpg')){SPK.budai={n:'Budai, il Monaco Ridente',img:'dlg_budai',cut:1,side:'l'};
  if(!CARD['p:budai']){addCard({id:'p:budai',t:'npc',r:6,n:'Budai, il Monaco Ridente',img:'img/pt_budai.jpg',pack:['c14'],cat:'spec'});CARD['p:budai'].grp='old'}}
