@@ -152,7 +152,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
  /* ordine d'attacco = formazione: retro sinistra, retro destra, fronte sinistra, fronte destra;
     le gemme di un colore senza personaggi in squadra non fanno danni */
  const order=TEAM.filter(u=>counts[u.el]);ELS.forEach(el=>{if(counts[el]&&!TEAM.some(u=>u.el===el))float(150,330,EL[el].n+': nessuno attacca','#bbb')});
- {for(const u of order){const el=u.el,n=counts[el];const f=curTarget();if(!f)break;u.lunge=1;if(typeof afxHero==='function')afxHero(u,f);await sleep(200);
+ {for(const u of order){const el=u.el,n=counts[el];const f=curTarget();if(!f)break;u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200);
    let a=u.atk*supAtkM();if(u.ps==='lowhp'&&team.hp<team.max*.3)a*=1.5;if(u.ps==='firstcrit'&&!u.fc){a*=2;u.fc=1;float(f.x,f.y-f.h-40,'Colpo critico!','#ffe27a')}else if(supCritOn()||u.crit&&Math.random()*100<u.crit){a*=u.cx;float(f.x,f.y-f.h-40,'Critico!','#ffe27a')}if(u.pf.execute&&f.hp<f.max*.3)a*=1+u.pf.execute;const fd=u.pf.pierce?{...f,def:0}:f;
    const d=dmgVs(fd,a*n*(1+bonus),el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
    if(u.ps==='multi'&&!f.dead){await sleep(140);hitFoe(f,dmgVs(fd,a*n*(1+bonus)*.4,el),el)}

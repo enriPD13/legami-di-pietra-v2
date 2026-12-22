@@ -10,8 +10,14 @@ const AFX_KIND={1:['slash','cross','quake'],2:['bolt','orb','rune'],3:['arrow','
 const AFX_EL={fire:['quake','orb','bomb'],water:['rune','bolt','rain'],earth:['cross','quake','arrow'],light:['bolt','slash','shuriken']};
 function afxAdd(kind,sx,sy,tx,ty,el,big,o={}){const E=EL[el]||EL.light;AFX.push({k:kind,sx,sy,tx,ty,c:E.c,l:E.l,d:E.d,t:0,w:o.w||0,T:(o.T||1)*(big?1.6:1)*(kind==='rain'||kind==='stab'?34:26),S:o.S||(big?1.8:1),big:!!big,r:Math.random()*6.28,ang:o.ang||0})}
 /* eroina → nemico */
-function afxHero(u,f){if(!u||!f)return;const cls=u.h&&u.h.cls||1,L=AFX_KIND[cls]||AFX_KIND[1],k=L[Math.random()*L.length|0];
- afxAdd(k,u.pos[0]+30,u.pos[1]-55,f.x,f.y-f.h*.5,u.el,0)}
+/* n = gemme collegate di quel colore: più gemme, effetto più grande e ricco
+   1-5 normale · 6-8 grande + bagliore · 9-11 enorme + secondo colpo + scossa · 12+ massimo + aura, terzo colpo, lampo */
+function afxHero(u,f,n){if(!u||!f)return;const cls=u.h&&u.h.cls||1,L=AFX_KIND[cls]||AFX_KIND[1],pick=()=>L[Math.random()*L.length|0],k=pick(),
+ lv=!n||n<6?0:n<9?1:n<12?2:3,S=[1,1.3,1.6,2][lv],sx=u.pos[0]+30,sy=u.pos[1]-55,tx=f.x,ty=f.y-f.h*.5;
+ afxAdd(k,sx,sy,tx,ty,u.el,0,{S});
+ if(lv>=1)afxAdd('ring',tx,ty,tx,ty,u.el,0,{w:8,S:.7+lv*.3});
+ if(lv>=2){const k2=L.find(x=>x!==k)||k;afxAdd(k2,sx,sy,tx,ty,u.el,0,{w:6,S:S*.8});if(typeof shake!=='undefined')shake=Math.max(shake,lv*4)}
+ if(lv>=3){afxAdd('aura',u.pos[0],u.pos[1]-50,u.pos[0],u.pos[1]-50,u.el,0,{S:.9,T:1.6});afxAdd(pick(),sx,sy,tx,ty,u.el,0,{w:12,S:1.4});if(!afxRM())setTimeout(()=>{afxWhite=Math.max(afxWhite,.45)},260)}}
 /* boss → eroina */
 function afxBoss(f){const tg=TEAM.filter(u=>u.pos);if(!tg.length)return;const u=tg[Math.random()*tg.length|0],el=f.el||(f.weak?ELS.find(e=>e!==f.weak):'fire')||'fire',L=AFX_EL[el]||AFX_EL.fire;
  afxAdd(L[Math.random()*L.length|0],f.x-20,f.y-f.h*.55,u.pos[0],u.pos[1]-50,el,1)}
