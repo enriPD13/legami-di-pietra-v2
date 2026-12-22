@@ -483,3 +483,4 @@ xm_b
 xm_b_v
 xm_brace
 xm_m_v
+sengoku_b
