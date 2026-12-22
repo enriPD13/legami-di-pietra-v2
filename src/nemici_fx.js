@@ -41,6 +41,9 @@ const NFX_TIP={"seal": "Si sciolgono da soli, oppure con una catena accanto.", "
 /* prima volta che un effetto compare: lo spiega un'eroina della squadra */
 async function nfxTut(k,f){S.nfxSeen=S.nfxSeen||{};if(S.nfxSeen[k]||typeof playDialog!=='function')return;S.nfxSeen[k]=1;save();const sp=S.team.filter(id=>SPK[id]),who=sp[Math.random()*sp.length|0]||'brace',E=NFX[k];
  await playDialog([[who,(f?f.n+' usa «'+E.n+'». ':'«'+E.n+'». ')+E.d+' '+NFX_TIP[k]]])}
+/* icone disegnate degli effetti (nfx_<k>.webp); senza file resta l'emoji */
+const NFXI={};Object.keys(NFX).forEach(k=>{if(ARTF.has('nfx_'+k+'.webp')){const im=new Image();im.src=`img/nfx_${k}.webp`;NFXI[k]=im}});
+const nfxIcH=k=>NFXI[k]?`<img class="nfxi" src="img/nfx_${k}.webp" alt="">`:NFX[k].ic;
 const NFX_LIGHT={fire:['thorn','seal','longc'],water:['ice','ink','wind'],earth:['wall','web','egg'],light:['fog','cham','slow']};
 const NFX_HEAVY={fire:['lava','bomb','sabot','drain'],water:['vortex','poison','shortc','vamp'],earth:['mud','rocks','quake','cage'],light:['eclipse','tint','silence','shield','theft','flip']};
 /* [parole nel nome, effetto leggero (élite), effetto forte (boss)] */
@@ -126,7 +129,7 @@ async function nfxTick(){let dot=0,hatch=0;
 /* ---- il nemico attacca: parte l'effetto annunciato ---- */
 async function nfxHit(f){if(!f.nfx||f.dead)return;
  if(f.boss&&f.ph2&&!f.nf2){f.nf2=1;const o=NFX_HEAVY[nfxEl(f)].concat(['shield','vamp','drain','tint']).filter(x=>!f.nfx.includes(x));f.nfx.push(o[nfxHash(f.n)%o.length])}
- const k=f.nx;if(!k)return;const E=NFX[k];await nfxTut(k,f);float(240,440,E.ic+' '+E.n+'!','#ffcf7a',1);burst(f.x,f.y-f.h*.5,'#c9a0ff',24,6);
+ const k=f.nx;if(!k)return;const E=NFX[k];await nfxTut(k,f);float(240,440,E.n+'!','#ffcf7a',1);burst(f.x,f.y-f.h*.5,'#c9a0ff',24,6);
  nfxDo(k,f);if(f.boss&&f.ph2){nfxMark('crys',1);await sleep(300);await nfxTut('crys',f)}
  f.nxi=(f.nxi+1)%f.nfx.length;f.nx=f.nfx[f.nxi];await sleep(380);ensureMove()}
 function nfxDo(k,f){const tE=teamEls();
@@ -183,7 +186,7 @@ function nfxDraw(g){const f=g.fx;
  ctx.restore()}
 /* ---- annunci sopra i nemici e regole attive sopra il tabellone ---- */
 {const d=drawAtkFx;drawAtkFx=function(){d.apply(this,arguments);if(typeof foes==='undefined')return;ctx.save();ctx.textAlign='center';
- foes.forEach(f=>{if(f.dead||!f.nx||!f.in)return;const x=Math.min(W-20,f.x+f.h*.34),y=f.y-f.h+22,p=1+.08*Math.sin(t/7);ctx.fillStyle='#1a0f2ee6';ctx.strokeStyle=NFX[f.nx].h?'#ff7a4a':'#c9a0ff';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(x,y,15*p,0,7);ctx.fill();ctx.stroke();ctx.font='17px sans-serif';ctx.fillText(NFX[f.nx].ic,x,y+6);
+ foes.forEach(f=>{if(f.dead||!f.nx||!f.in)return;const x=Math.min(W-20,f.x+f.h*.34),y=f.y-f.h+22,p=1+.08*Math.sin(t/7);ctx.fillStyle='#1a0f2ee6';ctx.strokeStyle=NFX[f.nx].h?'#ff7a4a':'#c9a0ff';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(x,y,15*p,0,7);ctx.fill();ctx.stroke();{const im=NFXI[f.nx];if(im&&im.complete&&im.naturalWidth){const z=30*p;ctx.drawImage(im,x-z/2,y-z/2,z,z)}else{ctx.font='17px sans-serif';ctx.fillText(NFX[f.nx].ic,x,y+6)}}
   if(f.shd&&nfxHas('shield')){ctx.strokeStyle='#7fd4ffaa';ctx.lineWidth=4;ctx.beginPath();ctx.ellipse(f.x,f.y-f.h*.5,f.h*.42,f.h*.55,0,0,7);ctx.stroke()}});
  const tags=[];if(BF.ecl)tags.push('🌑 '+EL[BF.ecl.el].n+' oscurato ('+BF.ecl.n+')');if(BF.min)tags.push('➕ catene da 4+ ('+BF.min.n+')');if(BF.max)tags.push('➖ catene max 6 ('+BF.max.n+')');if(BF.sil)tags.push('🤐 '+EL[BF.sil.el].n+' in silenzio');
  if(tags.length){ctx.font='800 12px Nunito';const s=tags.join('  ·  '),w=Math.min(W-12,ctx.measureText(s).width+20);ctx.fillStyle='#120a22e0';ctx.beginPath();ctx.roundRect(W/2-w/2,352,w,22,11);ctx.fill();ctx.fillStyle='#ffcf7a';ctx.fillText(s,W/2,367,W-24)}
@@ -278,8 +281,8 @@ const GUIDE=[
   ['🏪','Bottega','Carte eroe e oggetti in vendita con l\'oro, Zaino, offerte in diamanti (energia, clessidre, forziere mitico) e il negozio dei Ricordi.']]}];
 function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
  const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
- if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([NFX[k].ic,NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
-  body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([NFX.crys.ic,NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
+ if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([nfxIcH(k),NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
+  body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([nfxIcH('crys'),NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
  else body=C.rows.map(row).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida</h2>
  <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${g.ic}</i>${esc(g.n)}</button>`).join('')}</div>

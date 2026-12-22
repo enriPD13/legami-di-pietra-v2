@@ -1541,3 +1541,4 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .bres span{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 6px;font:900 22px Nunito;line-height:1;white-space:nowrap}
 .bres .hgi,.bres .emo,.bres img{width:32px!important;height:32px!important;flex:none}
 .bres .uic{width:32px;height:32px;display:block;flex:none;color:#ffd36b}
+.ngi img.nfxi{width:30px;height:30px;object-fit:contain}
