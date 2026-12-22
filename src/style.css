@@ -1536,3 +1536,8 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ngtabs button[aria-selected=true]{background:linear-gradient(#ffe08a,#e8b85a);color:#2a1a05;border-color:#ffe08a}.ngtabs i{font-style:normal}
 .vtit img.vic{width:34px;height:34px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a)}
 .vbtn img.vic{width:20px;height:20px;vertical-align:-4px;object-fit:contain}
+/* barra delle risorse delle Buste: tre caselle larghe, icona grande e numero a destra */
+.bres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bres span{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 6px;font:900 22px Nunito;line-height:1;white-space:nowrap}
+.bres .hgi,.bres .emo,.bres img{width:32px!important;height:32px!important;flex:none}
+.bres .uic{width:32px;height:32px;display:block;flex:none;color:#ffd36b}

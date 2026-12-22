@@ -4,7 +4,8 @@ const ELS=Object.keys(EL);
 /* icone minimal dei menu (Squadra e Bottega): tratto oro sottile, piccole campiture */
 const UIC=(()=>{const hx=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i+Math.PI/6;return(x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}"/>`,sv=b=>`<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`,F='fill="currentColor" fill-opacity=".28"';
  return{form:sv(`<g ${F}>${hx(12,5.2,3.6)}${hx(5.6,12,3.6)}${hx(18.4,12,3.6)}${hx(12,18.8,3.6)}</g>`),
-  ric:sv(`<path d="M5.5 6.5h3.2a2.3 2.3 0 1 1 4.6 0h3.2v3.2a2.3 2.3 0 1 1 0 4.6v3.2h-3.2a2.3 2.3 0 1 0-4.6 0H5.5v-3.2a2.3 2.3 0 1 0 0-4.6z" ${F}/>`),
+  /* pezzo di puzzle classico: incastri sporgenti in alto e a destra, rientranti a sinistra e in basso (definitivo) */
+  ric:sv(`<path d="M4 7h4.2c.4 0 .6-.4.4-.8A2.6 2.6 0 0 1 11 2.6a2.6 2.6 0 0 1 2.4 3.6c-.2.4 0 .8.4.8H18v4.2c0 .4.4.6.8.4a2.6 2.6 0 0 1 3.6 2.4 2.6 2.6 0 0 1-3.6 2.4c-.4-.2-.8 0-.8.4V21h-4.2c-.4 0-.6-.4-.4-.8a2.6 2.6 0 0 0-2.4-3.6 2.6 2.6 0 0 0-2.4 3.6c.2.4 0 .8-.4.8H4v-4.2c0-.4.4-.6.8-.4a2.6 2.6 0 0 0 3.6-2.4 2.6 2.6 0 0 0-3.6-2.4c-.4.2-.8 0-.8-.4z" fill="currentColor" fill-opacity=".45"/>`),
   zaino:sv(`<path d="M8.5 7V5.8a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4.5"/><path d="M8 13.5h8v4H8z" ${F}/><path d="M12 13.5v1.6"/>`),
   eroe:sv(`<path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" ${F}/>`),
   pers:sv(`<circle cx="9" cy="8.3" r="3.3" ${F}/><path d="M3.3 19.5c.6-3.7 2.9-5.7 5.7-5.7s5.1 2 5.7 5.7"/><circle cx="16.8" cy="9.3" r="2.6"/><path d="M15.6 13.9c2.7-.3 4.6 1.5 5.1 4.6"/>`),
