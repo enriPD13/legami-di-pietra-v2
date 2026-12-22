@@ -1564,10 +1564,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.912 · aggiornato il 22/12/2026 20:09</div>
+<div id="verTag">v2.913 · aggiornato il 22/12/2026 20:10</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222200956';if(location.protocol==='file:')return;
+(function(){var B='20261222201009';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6974,8 +6974,9 @@ const NFX_TIP={"seal": "Si sciolgono da soli, oppure con una catena accanto.", "
 async function nfxTut(k,f){S.nfxSeen=S.nfxSeen||{};if(S.nfxSeen[k]||typeof playDialog!=='function')return;S.nfxSeen[k]=1;save();const sp=S.team.filter(id=>SPK[id]),who=sp[Math.random()*sp.length|0]||'brace',E=NFX[k];
  await playDialog([[who,(f?f.n+' usa «'+E.n+'». ':'«'+E.n+'». ')+E.d+' '+NFX_TIP[k]]])}
 /* icone disegnate degli effetti (nfx_<k>.webp); senza file resta l'emoji */
-const NFXI={};Object.keys(NFX).forEach(k=>{if(ARTF.has('nfx_'+k+'.webp')){const im=new Image();im.src=`img/nfx_${k}.webp`;NFXI[k]=im}});
-const nfxIcH=k=>NFXI[k]?`<img class="nfxi" src="img/nfx_${k}.webp" alt="">`:NFX[k].ic;
+/* caricate solo quando servono (prima battaglia con effetti) */
+const NFXI={},nfxImg=k=>{if(!(k in NFXI)){NFXI[k]=null;if(ARTF.has('nfx_'+k+'.webp')){const im=new Image();im.src=`img/nfx_${k}.webp`;NFXI[k]=im}}return NFXI[k]};
+const nfxIcH=k=>ARTF.has('nfx_'+k+'.webp')?`<img class="nfxi" src="img/nfx_${k}.webp" alt="">`:NFX[k].ic;
 const NFX_LIGHT={fire:['thorn','seal','longc'],water:['ice','ink','wind'],earth:['wall','web','egg'],light:['fog','cham','slow']};
 const NFX_HEAVY={fire:['lava','bomb','sabot','drain'],water:['vortex','poison','shortc','vamp'],earth:['mud','rocks','quake','cage'],light:['eclipse','tint','silence','shield','theft','flip']};
 /* [parole nel nome, effetto leggero (élite), effetto forte (boss)] */
@@ -7118,7 +7119,7 @@ function nfxDraw(g){const f=g.fx;
  ctx.restore()}
 /* ---- annunci sopra i nemici e regole attive sopra il tabellone ---- */
 {const d=drawAtkFx;drawAtkFx=function(){d.apply(this,arguments);if(typeof foes==='undefined')return;ctx.save();ctx.textAlign='center';
- foes.forEach(f=>{if(f.dead||!f.nx||!f.in)return;const x=Math.min(W-20,f.x+f.h*.34),y=f.y-f.h+22,p=1+.08*Math.sin(t/7);ctx.fillStyle='#1a0f2ee6';ctx.strokeStyle=NFX[f.nx].h?'#ff7a4a':'#c9a0ff';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(x,y,15*p,0,7);ctx.fill();ctx.stroke();{const im=NFXI[f.nx];if(im&&im.complete&&im.naturalWidth){const z=30*p;ctx.drawImage(im,x-z/2,y-z/2,z,z)}else{ctx.font='17px sans-serif';ctx.fillText(NFX[f.nx].ic,x,y+6)}}
+ foes.forEach(f=>{if(f.dead||!f.nx||!f.in)return;const x=Math.min(W-20,f.x+f.h*.34),y=f.y-f.h+22,p=1+.08*Math.sin(t/7);ctx.fillStyle='#1a0f2ee6';ctx.strokeStyle=NFX[f.nx].h?'#ff7a4a':'#c9a0ff';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(x,y,15*p,0,7);ctx.fill();ctx.stroke();{const im=nfxImg(f.nx);if(im&&im.complete&&im.naturalWidth){const z=30*p;ctx.drawImage(im,x-z/2,y-z/2,z,z)}else{ctx.font='17px sans-serif';ctx.fillText(NFX[f.nx].ic,x,y+6)}}
   if(f.shd&&nfxHas('shield')){ctx.strokeStyle='#7fd4ffaa';ctx.lineWidth=4;ctx.beginPath();ctx.ellipse(f.x,f.y-f.h*.5,f.h*.42,f.h*.55,0,0,7);ctx.stroke()}});
  const tags=[];if(BF.ecl)tags.push('🌑 '+EL[BF.ecl.el].n+' oscurato ('+BF.ecl.n+')');if(BF.min)tags.push('➕ catene da 4+ ('+BF.min.n+')');if(BF.max)tags.push('➖ catene max 6 ('+BF.max.n+')');if(BF.sil)tags.push('🤐 '+EL[BF.sil.el].n+' in silenzio');
  if(tags.length){ctx.font='800 12px Nunito';const s=tags.join('  ·  '),w=Math.min(W-12,ctx.measureText(s).width+20);ctx.fillStyle='#120a22e0';ctx.beginPath();ctx.roundRect(W/2-w/2,352,w,22,11);ctx.fill();ctx.fillStyle='#ffcf7a';ctx.fillText(s,W/2,367,W-24)}
