@@ -1520,3 +1520,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 @keyframes rbb2{to{background-position:200% 0}}
 @media (prefers-reduced-motion:reduce){.gstage.gsmax::after{animation:none}}
+/* anello arcobaleno LMAX generico (riquadri con sfondo proprio) */
+.rbx{border-color:transparent!important;box-shadow:0 0 8px #ff6ad5aa,0 0 14px #6ad0ff77}
+.rbx::after{content:'';position:absolute;inset:-2px;border-radius:inherit;padding:2.5px;pointer-events:none;z-index:3;
+ background:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a);background-size:200% 100%;animation:rbb2 3s linear infinite;
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.fslot.rbx.on{box-shadow:0 0 0 3px #fff,0 0 18px #ffe08a}
+@media (prefers-reduced-motion:reduce){.rbx::after{animation:none}}
