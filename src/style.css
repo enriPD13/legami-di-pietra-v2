@@ -1502,3 +1502,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mofoot .btn{width:min(480px,100%);margin:0 auto;min-height:50px}
 .moscroll .sumg{grid-template-columns:repeat(5,1fr)}.moscroll .sumg .deal{grid-column:auto!important}
 .pkov:has(.crv){touch-action:manipulation}
+/* LMAX: nessun arcobaleno sull'intera carta, solo il bordo arcobaleno (scorre piano) */
+@keyframes rbb{to{background-position:0 0,200% 0}}
+.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{border-color:transparent!important;background-size:100% 100%,200% 100%!important;animation:rbb 3s linear infinite!important;filter:none}
+.cc.nk.nr7{background:linear-gradient(160deg,#3a2a5a,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;box-shadow:0 0 6px #ff6ad5,0 0 12px #6ad0ff,0 4px 12px #0008}
+.fig.fmax{background:linear-gradient(#1a1130,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;box-shadow:0 0 0 1px #000,0 0 10px #ff6ad5aa,0 0 14px #6ad0ff88!important}
+.itl.nk.nr7{background:linear-gradient(160deg,#6a5a8a,#3a2a5c 60%,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;border-width:2.5px}
+@media (prefers-reduced-motion:reduce){.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{animation:none!important}}

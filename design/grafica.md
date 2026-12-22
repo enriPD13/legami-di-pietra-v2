@@ -210,3 +210,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: effetti delle Supreme coerenti con la mossa (supKind dalla descrizione): Supreme solo di cura (Nerea, Çatalhöyük) → anelli di cura sulla squadra, nessun colpo sui nemici; colpo singolo (Aurea, Tomoe, Bramante…) → tutto sul bersaglio; cura o protezione in più → anelli verdi o cupola.
 - 22/12: abilità dell'equipaggiamento con effetto coerente (afxAb): raffica e nova = colpo della classe, rallenta = vortici, cura = anelli verdi, barriera = cupola, rapidità = bagliore.
 - 22/12: attacchi normali più intensi con più gemme collegate (afxHero n): 6+ grande con anello, 9+ secondo colpo e scossa, 12+ aura, terzo colpo e lampo.
+- 22/12: LMAX (Leggendaria MAX): tolto l'arcobaleno su tutta la carta (hue-rotate) in album, squadra e oggetti; ora solo bordo arcobaleno che scorre.

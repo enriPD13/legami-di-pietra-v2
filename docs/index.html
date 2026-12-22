@@ -1520,14 +1520,21 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mofoot .btn{width:min(480px,100%);margin:0 auto;min-height:50px}
 .moscroll .sumg{grid-template-columns:repeat(5,1fr)}.moscroll .sumg .deal{grid-column:auto!important}
 .pkov:has(.crv){touch-action:manipulation}
+/* LMAX: nessun arcobaleno sull'intera carta, solo il bordo arcobaleno (scorre piano) */
+@keyframes rbb{to{background-position:0 0,200% 0}}
+.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{border-color:transparent!important;background-size:100% 100%,200% 100%!important;animation:rbb 3s linear infinite!important;filter:none}
+.cc.nk.nr7{background:linear-gradient(160deg,#3a2a5a,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;box-shadow:0 0 6px #ff6ad5,0 0 12px #6ad0ff,0 4px 12px #0008}
+.fig.fmax{background:linear-gradient(#1a1130,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;box-shadow:0 0 0 1px #000,0 0 10px #ff6ad5aa,0 0 14px #6ad0ff88!important}
+.itl.nk.nr7{background:linear-gradient(160deg,#6a5a8a,#3a2a5c 60%,#1a1130) padding-box,linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a) border-box;border-width:2.5px}
+@media (prefers-reduced-motion:reduce){.cc.nk.nr7,.fig.fmax,.itl.nk.nr7{animation:none!important}}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.878 · aggiornato il 22/12/2026 13:57</div>
+<div id="verTag">v2.879 · aggiornato il 22/12/2026 13:59</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261222135720';if(location.protocol==='file:')return;
+(function(){var B='20261222135908';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6468,7 +6475,7 @@ UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="cur
    e le cornici del badge giocatore. Galleria: la carta a tutto schermo con didascalia; «Usa come sfondo» cambia la home.
    Bonus di collezione (scheda Abilità della squadra): ogni 10 Boss furiosi +1% danni ai boss; ogni 10 Paesaggi +1% oro dai
    livelli; Suprema alternativa di un'eroina: la sua Suprema si carica il 5% più in fretta. */
-const SPX_DUP=3,SPX_COST=60,SPX_FR=[['oro',"Cornice d'oro",40,'#ffd36b'],['brace','Cornice di brace',90,'#ff5a2a'],['gelo','Cornice di gelo',90,'#7fd4ff'],['bosco','Cornice del bosco',90,'#3bd46a'],['arc','Cornice arcobaleno',150,'']];
+const SPX_DUP=3,SPX_COST=60,SPX_FR=[['oro',"Cornice d'oro",60,'#ffd36b'],['brace','Cornice di brace',90,'#ff5a2a'],['gelo','Cornice di gelo',90,'#7fd4ff'],['bosco','Cornice del bosco',90,'#3bd46a'],['arc','Cornice arcobaleno',225,'']];
 const SPX_SUPN={"agnese": "Sabba di Benevento", "albane": "Pioggia di sassi di Roche", "alessandro": "Falange di Gaugamela", "antarah": "Il canto del cavaliere nero", "arendt": "Banalità infranta", "artu": "Excalibur risorta", "augusto": "Pax Augusta", "aurore": "Colpo della dama di Valmont", "bradamante": "Carica dell'ippogrifo", "caterina": "Fiamma di Siena", "cavour": "L'Italia è fatta", "cerulario": "Scisma dei cieli", "clelia": "Il ponte crolla", "cole": "Mezzogiorno di fuoco", "colombo": "Rotta delle tre caravelle", "crisanto": "Tessera d'oceano", "cristinabelgiojoso": "Barricate di Milano", "curie": "Luce del radio", "dartagnan": "Tutti per uno", "dhuoda": "Lezione della madre", "dihya": "Fuoco dell'Aurès", "elenaflavia": "La Vera Croce", "elizabethfry": "Le porte di Newgate", "elizabethlavenza": "Tempesta sul Lemano", "eracle": "Tredicesima fatica", "fioccogiada": "Bufera di giada", "galileo": "Il cannocchiale di Giove", "gandhi": "La forza della verità", "giustiniani": "Difesa del Bosforo", "gorbaciov": "Caduta del muro", "guanyu": "Il dio della guerra", "gulliver": "Il gigante si sveglia", "harriet": "La ferrovia sotterranea", "ichabod": "Il cavaliere senza testa", "ida": "Notte in trincea", "ilse": "Fuga sui tetti", "ipazia": "Geometria delle stelle", "jackcalloway": "Il tempio perduto", "jeanvaljean": "I candelabri del vescovo", "katharina": "La porta di Wittenberg", "kennedy": "Siamo andati sulla Luna", "khwarizmi": "L'equazione perfetta", "kollontaj": "Ottobre rosso", "lagertha": "Lo scudo di Kattegat", "leif": "Terra oltre il mare", "leonardo": "La macchina volante", "linchong": "Rivolta di Liangshan", "liqingzhao": "Ci dei fiori caduti", "luigixiv": "Il Re Sole", "maitreyi": "L'immortalità di Yajnavalkya", "malika": "Inchiostro del deserto", "malinche": "Il ponte delle lingue", "mara": "La sultana di pace", "margot": "Doppio gioco", "matilde": "Il perdono di Canossa", "munchhausen": "Sulla palla di cannone", "nancywake": "Il volo del Topo bianco", "nayeli": "Sole di mezzogiorno", "nemo": "Ventimila leghe", "nia": "Sciame dorato", "odoacre": "Ultimo imperatore", "okuni": "Il palcoscenico del fiume", "olympe": "Dichiarazione delle donne", "pericle": "L'età d'oro di Atene", "ramiro": "La grande truffa", "rashid": "Lama del silenzio", "rexvalentine": "Missione atomica", "richelieu": "L'eminenza rossa", "rosalia": "Il valzer del ventaglio", "saladino": "La riconquista di Gerusalemme", "sherazade": "Mille e una notte", "simplicius": "La ruota della fortuna", "sofonisba": "Il calice di Cirta", "sohayato": "Kamikaze", "sorghaghtani": "La madre dei khan", "talestri": "Regina delle Amazzoni", "tancredi": "Raffica della balestra", "teodolinda": "La corona di ferro", "teodora": "La porpora è il miglior sudario", "teofano": "Il codice purpureo", "titocallido": "Pollice verso", "vedovaqing": "La flotta di cinabro", "vera": "Il treno della neve", "voltaire": "Il migliore dei mondi possibili", "washington": "Il Delaware ghiacciato", "wilson": "La Società delle Nazioni", "wukong": "Il bastone del mare", "zero": "Sistema violato", "zhangqian": "Oltre le montagne celesti"};/* nomi della seconda Suprema per chi non ha una Mossa Suprema */
 const accOpen={best:new Set(),item:new Set(),spec:new Set()};
 const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi']];
