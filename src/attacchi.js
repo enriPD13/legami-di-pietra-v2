@@ -4,11 +4,11 @@
      Arciere:  freccia, pioggia di frecce, bomba               Ladro: pugnalate rapide, shuriken, colpo ninja dall'ombra
    I boss usano gli stessi effetti in versione «esagerata» (×1,8, più lunghi e con alone), scelti in base al loro elemento,
    sull'eroina colpita. Disegnati sul canvas, nessuna immagine. Riduci movimento: solo l'impatto, senza scie. */
-let AFX=[];
+let AFX=[],AFX_DARK=0,AFX_SLOW=0;
 const afxRM=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 const AFX_KIND={1:['slash','cross','quake'],2:['bolt','orb','rune'],3:['arrow','rain','bomb'],4:['stab','shuriken','ninja']};
 const AFX_EL={fire:['quake','orb','bomb'],water:['rune','bolt','rain'],earth:['cross','quake','arrow'],light:['bolt','slash','shuriken']};
-function afxAdd(kind,sx,sy,tx,ty,el,big){const E=EL[el]||EL.light;AFX.push({k:kind,sx,sy,tx,ty,c:E.c,l:E.l,d:E.d,t:0,T:(big?1.6:1)*(kind==='rain'||kind==='stab'?34:26),S:big?1.8:1,big:!!big,r:Math.random()*6.28})}
+function afxAdd(kind,sx,sy,tx,ty,el,big,o={}){const E=EL[el]||EL.light;AFX.push({k:kind,sx,sy,tx,ty,c:E.c,l:E.l,d:E.d,t:0,w:o.w||0,T:(o.T||1)*(big?1.6:1)*(kind==='rain'||kind==='stab'?34:26),S:o.S||(big?1.8:1),big:!!big,r:Math.random()*6.28,ang:o.ang||0})}
 /* eroina → nemico */
 function afxHero(u,f){if(!u||!f)return;const cls=u.h&&u.h.cls||1,L=AFX_KIND[cls]||AFX_KIND[1],k=L[Math.random()*L.length|0];
  afxAdd(k,u.pos[0]+30,u.pos[1]-55,f.x,f.y-f.h*.5,u.el,0)}
@@ -17,8 +17,9 @@ function afxBoss(f){const tg=TEAM.filter(u=>u.pos);if(!tg.length)return;const u=
  afxAdd(L[Math.random()*L.length|0],f.x-20,f.y-f.h*.55,u.pos[0],u.pos[1]-50,el,1)}
 const ease=p=>1-Math.pow(1-p,3);
 function afxGlow(c,b){ctx.shadowColor=c;ctx.shadowBlur=b}
-function drawAtkFx(){if(!AFX.length)return;const rm=afxRM();ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
- AFX=AFX.filter(a=>{a.t++;const p=a.t/a.T;if(p>=1)return false;const S=a.S*1.25,{tx,ty,sx,sy}=a,fly=Math.min(1,p/.45),hit=Math.max(0,(p-.4)/.6),al=1-Math.max(0,(p-.7)/.3);
+function drawAtkFx(){if(!AFX.length)return;const rm=afxRM();if(AFX_SLOW>0)AFX_SLOW--;ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+ if(AFX_DARK>0){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=`rgba(5,0,15,${Math.min(.62,AFX_DARK/12*.62)})`;ctx.fillRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();AFX_DARK--}
+ AFX=AFX.filter(a=>{if(a.w>0){a.w--;return true}a.t+=AFX_SLOW>0?.35:1;const p=a.t/a.T;if(p>=1)return false;const S=a.S*1.25,{tx,ty,sx,sy}=a,fly=Math.min(1,p/.45),hit=Math.max(0,(p-.4)/.6),al=1-Math.max(0,(p-.7)/.3);
   ctx.globalAlpha=al;afxGlow(a.c,a.big?30:18);
   if(hit>0&&!a.hb){a.hb=1;burst(tx,ty,a.c,a.big?30:14,a.big?9:6);burst(tx,ty,a.l,a.big?14:6,a.big?6:4)}
   if(hit>0&&hit<.5){ctx.fillStyle=a.l;ctx.globalAlpha=al*(.5-hit)*1.2;ctx.beginPath();ctx.arc(tx,ty,(a.big?70:42)*ease(hit*2),0,7);ctx.fill();ctx.globalAlpha=al}
@@ -37,6 +38,33 @@ function drawAtkFx(){if(!AFX.length)return;const rm=afxRM();ctx.save();ctx.lineC
    case'stab':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*2-i*.35));if(q<=0||q>=1)continue;const g=a.r+i*2.1,dx=Math.cos(g)*44*S,dy=Math.sin(g)*44*S;ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=(6-5*q)*S;ctx.beginPath();ctx.moveTo(tx-dx*(1-q),ty-dy*(1-q));ctx.lineTo(tx+dx*q*.4,ty+dy*q*.4);ctx.stroke()}break}
    case'shuriken':{proj((x,y)=>{ctx.translate(x,y);ctx.rotate(a.t*.6);ctx.fillStyle=a.l;ctx.beginPath();for(let i=0;i<8;i++){const g=i*Math.PI/4,rr=i%2?4*S:14*S;ctx.lineTo(Math.cos(g)*rr,Math.sin(g)*rr)}ctx.fill();ctx.fillStyle=a.d;ctx.beginPath();ctx.arc(0,0,2.5*S,0,7);ctx.fill();});if(fly>=1)impact(30,3);break}
    case'ninja':{if(p<.5){ctx.fillStyle='#000';ctx.globalAlpha=al*.45*(1-p*2);ctx.beginPath();ctx.ellipse(tx,ty+36*S,40*S,10*S,0,0,7);ctx.fill();ctx.globalAlpha=al}const q=ease(Math.max(0,(p-.25)/.5));if(q>0&&q<1){ctx.strokeStyle=a.l;ctx.lineWidth=7*S*(1-q);ctx.beginPath();ctx.moveTo(tx+60*S,ty-50*S);ctx.lineTo(tx+60*S-120*S*q,ty-50*S+100*S*q);ctx.stroke();ctx.strokeStyle=a.c;ctx.lineWidth=3*S*(1-q);ctx.stroke()}if(p>.5)impact(36,3);break}
+   case'beam':{const q=ease(Math.min(1,p/.35)),x0=sx,len=(tx-sx+260)*q;ctx.save();ctx.translate(x0,ty);ctx.rotate(a.ang);ctx.fillStyle=a.c;ctx.globalAlpha=al*.55;ctx.fillRect(0,-22*S*(1-p*.5),len,44*S*(1-p*.5));ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(0,-8*S*(1-p*.5),len,16*S*(1-p*.5));ctx.restore();break}
+   case'pillar':{const q=ease(Math.min(1,p/.3)),w=34*S*(1-p*.6);ctx.fillStyle=a.c;ctx.globalAlpha=al*.6;ctx.fillRect(tx-w,ty+50*S-320*S*q,w*2,320*S*q);ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(tx-w*.35,ty+50*S-320*S*q,w*.7,320*S*q);break}
+   case'meteor':{if(fly<1){const x=tx+140*S*(1-ease(fly)),y=ty-300*S*(1-ease(fly));ctx.fillStyle=a.c;ctx.globalAlpha=al*.5;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+90*S,y-160*S);ctx.lineTo(x+60*S,y-170*S);ctx.fill();ctx.globalAlpha=al;ctx.fillStyle=a.l;ctx.beginPath();ctx.arc(x,y,16*S,0,7);ctx.fill()}else impact(80,8);break}
+   case'ring':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*1.4-i*.15));ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=(10-8*q)*S;ctx.globalAlpha=al*(1-q);ctx.beginPath();ctx.arc(tx,ty,110*S*ease(q),0,7);ctx.stroke()}break}
+   case'spin':{ctx.save();ctx.translate(tx,ty);ctx.rotate(a.r+p*14);for(let i=0;i<4;i++){ctx.rotate(Math.PI/2);ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=7*S*(1-p);ctx.beginPath();ctx.arc(0,0,58*S,0,1.1);ctx.stroke()}ctx.restore();break}
+   case'wave':{const x=sx+(tx-sx+200)*ease(p);ctx.fillStyle=a.c;ctx.globalAlpha=al*.45;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,0,7);ctx.fill();ctx.strokeStyle=a.l;ctx.lineWidth=6*S;ctx.globalAlpha=al;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,-1.4,1.4);ctx.stroke();break}
   }
   ctx.globalAlpha=1;ctx.shadowBlur=0;return true});
  ctx.restore()}
+
+/* ---- Mosse Supreme: dopo l'immagine, un colpo spettacolare (< 1 s) scelto a caso tra 10 della classe ----
+   schermo che si oscura, rallentatore sull'impatto, lampo bianco e scossa forte. Ogni ricetta: [tipo, attesa in frame, bersaglio, scala]
+   bersaglio: f = nemico principale, a = tutti i nemici, r = un nemico a caso (ripetuto) */
+const SUPFX={
+ 1:[[['slash',0,'f',2.6],['slash',5,'f',2.2],['ring',9,'f',1.4]],[['cross',0,'a',2],['quake',6,'f',2.2]],[['meteor',0,'f',2.2],['quake',10,'f',2.4]],[['wave',0,'a',1.6],['slash',8,'a',1.8]],[['spin',0,'f',2.4],['spin',4,'f',1.8],['ring',10,'f',1.2]],
+    [['slash',0,'r',1.8],['slash',3,'r',1.8],['slash',6,'r',1.8],['cross',9,'f',2.4]],[['pillar',0,'a',1.4],['quake',6,'a',1.6]],[['beam',0,'f',1.8],['cross',7,'f',2.2]],[['quake',0,'f',2.6],['ring',4,'f',1.6],['ring',9,'f',1.2]],[['rain',0,'a',1.8],['slash',8,'f',2.6]]],
+ 2:[[['bolt',0,'a',2.2],['bolt',5,'a',2],['ring',9,'f',1.4]],[['orb',0,'f',2.6],['ring',10,'f',1.6]],[['rune',0,'a',2],['pillar',6,'a',1.4]],[['meteor',0,'r',1.8],['meteor',4,'r',1.8],['meteor',8,'r',1.8]],[['beam',0,'f',2.4],['bolt',6,'f',2.4]],
+    [['pillar',0,'f',2],['ring',5,'f',1.8],['bolt',8,'a',1.8]],[['orb',0,'r',1.8],['orb',3,'r',1.8],['orb',6,'r',1.8],['orb',9,'r',1.8]],[['wave',0,'a',1.8],['rune',8,'a',1.6]],[['spin',0,'f',2.2],['bolt',6,'f',2.6]],[['rune',0,'f',2.6],['meteor',4,'f',2.4]]],
+ 3:[[['rain',0,'a',2],['rain',6,'a',2]],[['arrow',0,'r',1.8],['arrow',2,'r',1.8],['arrow',4,'r',1.8],['arrow',6,'r',1.8],['arrow',8,'r',1.8]],[['bomb',0,'f',2.4],['ring',12,'f',1.6]],[['bomb',0,'r',1.8],['bomb',4,'r',1.8],['bomb',8,'r',1.8]],[['beam',0,'f',2],['arrow',4,'f',2.4]],
+    [['meteor',0,'f',2],['rain',6,'a',1.8]],[['arrow',0,'f',2.6],['pillar',10,'f',1.6]],[['wave',0,'a',1.6],['rain',8,'a',1.6]],[['rain',0,'f',2.6],['bomb',8,'f',2]],[['spin',0,'a',1.6],['arrow',6,'a',2]]],
+ 4:[[['stab',0,'f',2.4],['stab',4,'f',2.4],['stab',8,'f',2.4]],[['shuriken',0,'r',1.8],['shuriken',2,'r',1.8],['shuriken',4,'r',1.8],['shuriken',6,'r',1.8]],[['ninja',0,'a',2],['cross',8,'f',2.2]],[['spin',0,'f',2.6],['stab',6,'f',2.4]],[['ninja',0,'r',1.8],['ninja',4,'r',1.8],['ninja',8,'r',1.8]],
+    [['shuriken',0,'f',2.8],['ring',8,'f',1.4]],[['cross',0,'r',1.8],['cross',3,'r',1.8],['cross',6,'r',1.8]],[['beam',0,'f',1.6],['stab',5,'f',2.6]],[['bomb',0,'f',2],['ninja',8,'a',1.8]],[['stab',0,'a',2],['spin',6,'a',1.6]]]};
+function supFx(u){const L=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R=L[Math.random()*L.length|0],al=alive();if(!al.length)return Promise.resolve();
+ const f=curTarget()||al[0],el=u.el,sx=u.pos[0]+30,sy=u.pos[1]-55,rm=afxRM();AFX_DARK=rm?0:40;
+ R.forEach(([k,w,tg,sc])=>{const L2=tg==='a'?al:tg==='r'?[al[Math.random()*al.length|0]]:[f];L2.forEach(q=>afxAdd(k,sx,sy,q.x,q.y-q.h*.5,el,0,{w,S:sc*1.25,T:1.15}))});
+ const last=Math.max(...R.map(r=>r[1]));
+ setTimeout(()=>{AFX_SLOW=rm?0:10;flash=0;if(typeof shake!=='undefined')shake=24;afxWhite=1},Math.round((last+12)*16));
+ return new Promise(r=>setTimeout(r,820))}
+let afxWhite=0;
+{const d=drawAtkFx;drawAtkFx=function(){d();if(afxWhite>0){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=`rgba(255,255,255,${afxWhite*.55})`;ctx.fillRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();afxWhite-=.2}}}
