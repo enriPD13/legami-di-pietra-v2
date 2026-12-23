@@ -475,6 +475,7 @@ roma_3
 roma_b
 sengoku_0
 sengoku_2
+sengoku_b
 xm_1_v
 xm_2
 xm_2_v
@@ -483,4 +484,3 @@ xm_b
 xm_b_v
 xm_brace
 xm_m_v
-sengoku_b
