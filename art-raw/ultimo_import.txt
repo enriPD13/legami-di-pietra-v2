@@ -1,11 +1,3 @@
 Ultimo import automatico
 
-nt_veneziana_aurea_carta.png -> Non t'arrabbiare (veneziana_aurea_carta)
-nt_veneziana_aurea_chibi.png -> Non t'arrabbiare (veneziana_aurea_chibi)
-nt_veneziana_brace_carta.png -> Non t'arrabbiare (veneziana_brace_carta)
-nt_veneziana_brace_chibi.png -> Non t'arrabbiare (veneziana_brace_chibi)
-nt_veneziana_nerea_carta.png -> Non t'arrabbiare (veneziana_nerea_carta)
-nt_veneziana_nerea_chibi.png -> Non t'arrabbiare (veneziana_nerea_chibi)
-nt_veneziana_silvana_carta.png -> Non t'arrabbiare (veneziana_silvana_carta)
-nt_veneziana_silvana_chibi.png -> Non t'arrabbiare (veneziana_silvana_chibi)
-DIREZIONE: 4 sprite nuovi da verificare (python3 tools/grafica/rev_direzione.py)
+Nessun file da importare.
