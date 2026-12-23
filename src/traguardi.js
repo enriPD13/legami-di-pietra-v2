@@ -1,5 +1,5 @@
 /* ================= TRAGUARDI (achievements) =================
-   18 traguardi, ognuno con 8 gradi che hanno i colori delle rarità delle carte (C grigio … LMAX arcobaleno).
+   22 traguardi (4 dei minigiochi: Nave e Non t'arrabbiare), ognuno con 8 gradi che hanno i colori delle rarità delle carte (C grigio … LMAX arcobaleno).
    Il badge del traguardo si colora del grado raggiunto e mostra il numero di avanzamento verso il grado successivo.
    Pagina in stile «Achievements»: Sfida del mese (TGM_GOAL missioni giornaliere → badge del mese S.tg.mb[aaaa-mm] + premio,
    avanzamento in S.tg.mo), griglia «Premi» con le illustrazioni tg_<id>.webp, griglia «Badge <anno>» con tg_m01…tg_m12.webp.
@@ -20,6 +20,10 @@ const TG=[
  {id:'energy',n:'Instancabile',d:'Energia spesa',ic:'⚡',t:[50,500,2000,5000,12000,30000,70000,150000]},
  {id:'mis',n:'Costanza',d:'Missioni giornaliere completate',ic:'✔',t:[5,30,100,250,600,1200,2500,5000]},
  {id:'hell',n:'Discesa agli Inferi',d:'Piano più alto raggiunto',ic:'♨',t:[1,2,3,5,7,8,9,10],max:1},
+ {id:'nv_tappa',n:'Lupo di mare',d:'Tappe superate con la Nave',ic:'⚓',t:[5,25,60,120,250,500,1000,2000]},
+ {id:'nv_rotta',n:'Capitano',d:'Rotte della Nave completate',ic:'⛵',t:[1,3,7,15,30,60,120,250]},
+ {id:'nv_sp',n:'Armatore',d:'Spedizioni della Nave raccolte',ic:'🧭',t:[1,10,30,75,150,300,600,1200]},
+ {id:'nt_eat',n:'Mangiapedine',d:'Pedine mangiate a Non t\'arrabbiare',ic:'🎲',t:[1,10,30,75,150,300,600,1200]},
  {id:'plv',n:'Veterano',d:'Livello giocatore',ic:'⬆',t:[5,10,20,35,50,75,100,150],get:()=>plv()},
  {id:'album',n:'Album',d:'Carte diverse possedute',ic:'▦',t:[10,25,50,100,150,200,300,400],get:()=>CARDS.filter(x=>x.cat!=='off'&&hasCard(x)).length},
  {id:'team',n:'Squadra',d:'Eroine possedute',ic:'♥',t:[4,6,8,12,16,24,32,50],get:()=>HEROES.filter(owned).length},

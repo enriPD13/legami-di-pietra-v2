@@ -198,3 +198,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 23/12: Nave lotto 1 in src/nave.js (vedi design/nave.md); costume Corsara 'k' in costumi (cosArt ora let).
 - 23/12: Nave lotto 2: viaggio a tappe (navBuild/navGo/navEnd in src/nave.js), wrapper di startStage (bonus Cannoni) e finish (scafo, bottino) per gli stage con flag nv; nuovo file src/nave_testi.js nel build prima di nave.js.
 - 23/12: Nave lotti 3-4: set del Mare (ITEM 91xxx, SETS nv-1..4), Taglia (stage nvt, wrapper di finish), mappa del tesoro (S.nave.tm), battute boss (wrapper di loadWave).
+- 23/12: Nave revisione: wrapper nfxHit/bar (scafo in battaglia), rosterHTML (eroine in mare), missioni speciali (QX in missioni.js, campo x nelle missioni, escluse da qCount), qRw/giveRw/rwIc nvsh/nvmat/nvpv, hook in dadi.js, 4 traguardi.

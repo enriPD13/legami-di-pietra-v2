@@ -160,7 +160,7 @@ nav button:disabled{opacity:.45}
 @media (prefers-reduced-motion:reduce){.news span{animation:none;padding-left:10px}}
 
 /* dialoghi */
-.dlg{position:fixed;inset:0;z-index:40;display:none;align-items:flex-end;justify-content:center;background:linear-gradient(#0a061400 30%,#0a0614cc 70%);cursor:pointer;padding:0 10px calc(16px + env(safe-area-inset-bottom))}
+.dlg{position:fixed;inset:0;z-index:40;display:none;align-items:flex-end;justify-content:center;background:linear-gradient(#0a061400 0%,#0a061499 30%,#0a0614dd 65%);cursor:pointer;padding:0 10px calc(16px + env(safe-area-inset-bottom))}
 .dlg.on{display:flex}
 .dlg .box{position:relative;width:min(520px,100%);min-height:150px;display:flex;gap:12px;align-items:flex-end;background:linear-gradient(#2a1d4ff2,#140d28f7);border:2px solid #e8b85a;border-radius:18px;padding:14px;box-shadow:0 10px 40px #000c;animation:dlgIn .25s ease-out}
 .dlg .box.r{flex-direction:row-reverse}
@@ -1604,3 +1604,37 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .nvhex:active{transform:scale(.92)}.nvhex:not(.op)::after{content:"";position:absolute;inset:6px;clip-path:inherit;background:radial-gradient(circle,#ffffff55,transparent 70%)}
 .nvhex.op{background:#0b0618aa;opacity:1;cursor:default;box-shadow:inset 0 0 0 2px #e8b85a}.nvhex.op .nvi{width:34px;height:34px}
 .nvhex.cu{background:radial-gradient(circle,#ffe08acc,#b8741acc)}
+.dlg .box.long{width:min(620px,100%)}.dlg .box.long .txs{max-height:32vh;overflow-y:auto;padding-right:8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#e8b85a #0000}
+.dlg .txs p+p{margin-top:.75em}.dlg .box.long .txs::-webkit-scrollbar{width:5px}.dlg .box.long .txs::-webkit-scrollbar-thumb{background:#e8b85a;border-radius:3px}
+/* Nave: Porto compatto (tutto in una schermata) */
+.nvpg .nvres{margin-bottom:4px}
+.nvport{display:grid;grid-template-columns:86px 1fr 86px;gap:6px;align-items:center;margin:2px 10px 8px;min-height:0}
+.nvcol{display:flex;flex-direction:column;gap:8px}
+.nvtile{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 4px 6px;border-radius:14px;border:1.5px solid #e8b85a99;background:linear-gradient(#2a1d4fe6,#140b2ae6);color:#fff;cursor:pointer;box-shadow:0 4px 10px #0008}
+.nvtile:active{transform:scale(.95)}.nvtile .nvi{width:40px;height:40px;filter:drop-shadow(0 2px 3px #000a)}
+.nvtile b{font:900 12.5px Nunito;line-height:1.1}.nvtile small{font:700 10px Nunito;color:#d8ccf0;line-height:1.1;text-align:center}
+.nvtile.dot::after{content:"";position:absolute;right:5px;top:5px;width:11px;height:11px;border-radius:50%;background:#ff3a3a;box-shadow:0 0 0 2px #fff}
+.nvport .nvship{margin:0;padding:4px 0}.nvport .nvship img{width:100%;max-height:min(40vh,300px);object-fit:contain}
+.nvport .nvship b{font-size:16px;text-align:center}
+.nvsail{margin:0 12px;width:calc(100% - 24px);min-height:58px}
+/* Spedizioni: riepilogo della squadra */
+.nvsum{position:sticky;top:0;z-index:2;margin:0 12px 10px;padding:10px;border-radius:16px;background:#120b22f2;border:1.5px solid #7fe0d8aa;box-shadow:0 6px 16px #000a;color:#fff}
+.nvsq{display:flex;gap:8px;justify-content:center;margin-bottom:8px}
+.nvsq button,.nvsq0{width:76px;height:76px;border-radius:14px;border:1.5px dashed #e8b85a88;background:#0006;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 24px Nunito;color:#e8b85a88}
+.nvsq button{border-style:solid;border-color:#7fe0d8;cursor:pointer}.nvsq button img{width:54px;height:54px;object-fit:contain}.nvsq button small{font:800 10px Nunito;color:#fff;max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nvpw{display:flex;align-items:center;gap:8px;font:800 12.5px Nunito}.nvpw .bar{position:relative;flex:1;height:10px;border-radius:5px;background:#ffffff22;overflow:visible}
+.nvpw .bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#ff8a5a,#ffe08a,#4fd1a5)}.nvpw .bar em{position:absolute;top:-3px;width:2px;height:16px;background:#fff}
+.nvodds{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:8px 0;font:800 12.5px Nunito}.nvodds span{display:flex;align-items:center;gap:3px}.nvodds .nvi{width:20px;height:20px}.nvodds b{color:#7fe0d8}
+.nvpick button{position:relative;cursor:pointer}.nvpick button.on{border:2px solid #7fe0d8;background:#1f6a7a88;box-shadow:0 0 10px #7fe0d888}
+.nvpick button small{font:700 10px Nunito;color:#d8ccf0}.nvpick .nvr{display:block;width:100%;height:5px;border-radius:3px;background:#ffffff22;overflow:hidden}.nvpick .nvr i{display:block;height:100%;background:var(--c,#7fe0d8)}
+.nvsqi{display:flex}.nvsqi img{width:42px;height:42px;object-fit:contain;margin-right:-10px}.nvslot>span:nth-child(2){flex:1;margin-left:10px}
+.gro-away{position:absolute;left:4px;top:4px;z-index:2;padding:2px 6px;border-radius:8px;background:#0a3a4aee;color:#bff6ee;font:900 10px Nunito;font-style:normal}
+.gro[data-away]{opacity:.65}
+.qxh{margin:14px 4px 6px;font:900 15px Cinzel,serif;color:var(--gold2,#ffe08a)}
+.nvpg.nvhome{display:flex;flex-direction:column;overflow:hidden}.nvhome .nvport{flex:1;align-items:stretch}
+.nvhome .nvcol{justify-content:space-evenly}.nvhome .nvship{justify-content:center}.nvhome .nvport .nvship img{max-height:52vh}
+.nvhome .nvsail{margin-bottom:6px}
+.nvpg.nvhome{justify-content:flex-start}.nvhome .nvport{flex:none;grid-template-columns:80px 1fr 80px;margin-top:auto;margin-bottom:auto}.nvhome .nvcol{justify-content:center;gap:12px}
+.nvhome .nvport .nvship img{max-height:46vh;width:115%;max-width:none;margin:0 -8%}
+.nvslot b{font:900 13.5px Nunito;line-height:1.2}.nvslot small{font:700 11.5px Nunito;color:#d8ccf0}
+.dlg .box.long .pt{width:80px;height:100px}.dlg .box.long .tx{flex:1;min-width:0}.dlg .box.long .tx p{font-size:15px}

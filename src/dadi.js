@@ -306,3 +306,10 @@ function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)
  b.onclick=()=>openDadi();side.appendChild(b)}}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{ntBadge()}catch(e){}return r}}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const N=ntS();if(N.l>=1)l.push('🎲 Non t\'arrabbiare: hai '+N.l+' lanci da giocare al tavolo di Rubina')}catch(e){}return l}}
+/* ---- missioni speciali di Non t'arrabbiare (missioni.js, gruppo 'nt') ---- */
+{const qe=(k,n)=>{if(typeof qEv==='function')qEv(k,n)};
+ {const r0=ntRoll;ntRoll=async function(){const g=ntS().g,had=!!(g&&g.dice);const r=await r0.apply(this,arguments);const g2=ntS().g;if(!had&&g2&&(g2.dice||g2!==g))qe('nt_roll');return r}}
+ {const p0=ntPlace;ntPlace=function(g,pl,i,to){const live=S&&S.nt&&g===S.nt.g&&pl===0,b=live?g.p[0][i]:null,e=p0(g,pl,i,to);
+  if(live){if(e)qe('nt_eat');if(b<0&&to>=0)qe('nt_out');if(b<40&&to>=40)qe('nt_home')}return e}}
+ {const l0=ntLand;ntLand=async function(i){const g=ntS().g,p=g&&g.p[0][i],pr=g&&p>=0&&p<40&&g.prize[ntAbs(0,p)];const r=await l0.apply(this,arguments);if(pr)qe('nt_sq');return r}}
+ {const s0=ntShield;ntShield=function(pl,i){return s0(pl,i).then(y=>{if(y)qe('nt_shield');return y})}}}

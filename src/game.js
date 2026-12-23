@@ -536,7 +536,8 @@ const HOOD='<svg viewBox="0 0 80 80"><path d="M40 6C22 6 12 24 12 44v30h56V44C68
 function portrait(k){const s=SPK[k];if(s.cut)return`<div class="pt cut" style="background-image:url(img/${s.img}.png?v=3)"></div>`;if(s.img)return`<div class="pt ill" style="background-image:url(img/${s.img}.jpg)"></div>`;if(s.hero)return`<div class="pt" style="background-image:url(${A[s.hero]})"></div>`;if(s.ill)return`<div class="pt ill" style="background-image:url(img/ill_${s.ill}.jpg)${s.hue!=null?`;filter:hue-rotate(${s.hue}deg) saturate(${s.sat})`:''}"></div>`;return`<div class="pt svg">${s.svg==='owl'?OWL:HOOD}</div>`}
 function playDialog(lines){return new Promise(res=>{let i=0;const d=$('dlg');
  const step=()=>{if(i>=lines.length){d.classList.remove('on');d.innerHTML='';res();return}const[k,tx]=lines[i++],s=SPK[k];
-  d.innerHTML=`<div class="box ${s.side}">${portrait(k)}<div class="tx"><b>${esc(s.n)}</b><p>${esc(tx).replace(/«([^»]+)»/g,'<q class="cit">$1</q>')}</p><span class="nx">${i<lines.length?'Tocca per continuare ▸':'Tocca per chiudere'}</span></div><button type="button" class="skip">Salta</button></div>`;
+  const ps=String(tx).split(/\n\n+/).map(x=>`<p>${esc(x).replace(/«([^»]+)»/g,'<q class="cit">$1</q>').replace(/\*([^*]+)\*/g,'<i>$1</i>')}</p>`).join('');
+  d.innerHTML=`<div class="box ${s.side}${String(tx).length>360?' long':''}">${portrait(k)}<div class="tx"><b>${esc(s.n)}</b><div class="txs">${ps}</div><span class="nx">${i<lines.length?'Tocca per continuare ▸':'Tocca per chiudere'}</span></div><button type="button" class="skip">Salta</button></div>`;
   d.querySelector('.skip').onclick=ev=>{ev.stopPropagation();i=lines.length;step()}};
  d.onclick=step;d.classList.add('on');step()})}
 /* menu principale */

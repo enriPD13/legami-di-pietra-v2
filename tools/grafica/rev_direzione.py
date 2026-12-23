@@ -9,6 +9,8 @@ from PIL import Image
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));D=os.path.join(ROOT,'docs','img')
 Q=os.path.join(ROOT,'art-raw','sprites','_direzione.txt');J=os.path.join(ROOT,'build','rev_direzione.json')
 def side(f):
+    if re.match(r'spr_nv\d_[0-2b]\.webp$',f): return 'L'
+    if re.match(r'nave_corsara_\w+_chibi\.webp$',f): return 'R'
     if re.match(r'spr_(c\d+|k\w+)_[0-3bm](_v)?\.webp$',f) or re.match(r'spr_xm_[0-3bm](_v)?\.webp$',f): return 'L'
     if re.match(r'spr_(rc|alt)_\w+\.webp$',f) or re.match(r'spr_xm_[a-z]{4,}\.webp$',f) or re.match(r'(hero|v1)_\w+Chibi\.png$',f): return 'R'
 def build(files):

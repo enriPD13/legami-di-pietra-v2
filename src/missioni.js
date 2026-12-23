@@ -47,7 +47,7 @@ function qState(){const t=dToday();if(!S.qd||S.qd.day!==t||S.qd.v!==2){const rng
   for(let i=rest.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]]}
   S.qd={day:t,v:2,list:['login#1',...rest.slice(0,QN-1)].map(id=>({id,k:QBY[id].k,p:0,c:0})),ch:[0,0,0,0,0],sw:0};save()}
  return S.qd}
-const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(qDone).length;
+const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(m=>!m.x&&qDone(m)).length;
 const qReady=()=>{const s=qState();return s.list.some(m=>qDone(m)&&!m.c)||QCH.some((n,i)=>qCount()>=n&&!s.ch[i])};
 function qBadge(){document.querySelectorAll('[data-side=missions]').forEach(b=>b.classList.toggle('dot',qReady()))}
 function qEv(k,n=1){if(!S||!S.heroes)return;const s=qState();let any=0;
@@ -73,16 +73,17 @@ const qChestSVG=(c,open)=>`<svg viewBox="0 0 48 40" class="qchs"><path d="M6 16h
 function qLeft(){const d=new Date(),e=new Date(d);e.setHours(24,0,0,0);const m=Math.max(1,Math.ceil((e-d)/6e4));return`${Math.floor(m/60)} h ${m%60} min`}
 function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.length;i++)if(n<QCH[i]){const pv=i?QCH[i-1]:0;pct=(i+(n-pv)/(QCH[i]-pv))/QCH.length*100;break}
  const chests=QCH.map((need,i)=>{const C=QCHEST[i],ok=n>=need,got=s.ch[i];return`<button type="button" class="qch${got?' got':ok?' rdy':''}" data-ch="${i}" style="left:${(i+1)/QCH.length*100}%;--cc:${C.c}" aria-label="${esc(C.n)}: ${need} missioni">${qChestSVG(C.c,got)}<small>${got?'✔':need}</small></button>`}).join('');
- const rows=s.list.map((m,i)=>{const q=QBY[m.id],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
+ const rowOf=(m,i)=>{const q=QBY[m.id],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
   return`<li class="qm${d?' done':''}${m.c?' got':''}"><div class="qmt"><b>${esc(qTxt(q))}</b><div class="qbar"><i style="width:${pc}%"></i><span>${m.p.toLocaleString('it-IT')} / ${q.n.toLocaleString('it-IT')}</span></div></div>
   <div class="qmr">${rwIc(rw)}<small>${esc(rw.t)}</small></div>
-  ${m.c?'<span class="qok">✔</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`}).join('');
+  ${m.c?'<span class="qok">✔</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&!m.x&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`},rows=s.list.map((m,i)=>m.x?'':rowOf(m,i)).join(''),
+  xrows=QXG.map(([g,h])=>{const r=s.list.map((m,i)=>m.x===g?rowOf(m,i):'').join('');return r?`<h4 class="qxh">${h}</h4><ul class="qlist">${r}</ul>`:''}).join('');
  return`<div class="dlw qw"><div class="clh dlh"><b>Missioni del giorno</b><button type="button" class="clx" id="qx" aria-label="Chiudi">✕</button></div>
  <div class="dlbody">
  <div class="qtop"><span><b>${n}/${QN}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
  <div class="qtrack"><div class="qline"><i style="width:${pct}%"></i></div>${chests}</div>
- <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Puoi cambiare una missione al giorno (↻).</p>
- <ul class="qlist">${rows}</ul>
+ <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali della Nave e dei Dadi sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
+ <ul class="qlist">${rows}</ul>${xrows}
  <button type="button" class="btn2 wide" id="qstars">Stelle dei capitoli</button></div></div>`}
 function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;bind()};
  const close=()=>{ov.classList.remove('on');ov.innerHTML='';qBadge()};
@@ -100,3 +101,28 @@ function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML(
 /* il tasto «Missioni» del menu apre le missioni del giorno; le stelle dei capitoli restano raggiungibili da lì */
 let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(b=>{qOldMissions=b.onclick;b.onclick=()=>openQuests()});
 {const rl=renderLobby;renderLobby=function(){rl();qState();qEv('login');qBadge()}}
+
+/* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, non contano per i forzieri e non si possono cambiare) ----
+   La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare']];
+const QX=[
+ {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
+ {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
+ {k:'nv_ev',x:'nave',t:'Affronta {n} eventi del diario di bordo',n:2,rw:{k:'nvsh',v:25}},
+ {k:'nv_rotta',x:'nave',t:'Completa una rotta fino al boss',n:1,rw:{k:'nvpv',v:1}},
+ {k:'nv_sp',x:'nave',t:'Raccogli {n} spedizioni',n:2,rw:{k:'nvmat',v:5}},
+ {k:'nv_spgo',x:'nave',t:'Manda {n} eroine in spedizione',n:3,rw:{k:'nvsh',v:20}},
+ {k:'nv_yard',x:'nave',t:'Migliora una parte della nave',n:1,rw:{k:'dia',v:15}},
+ {k:'nv_map',x:'nave',t:'Scopri {n} esagoni della mappa del tesoro',n:2,rw:{k:'nvsh',v:30}},
+ {k:'nv_shop',x:'nave',t:'Compra qualcosa nella Bottega del Porto',n:1,rw:{k:'nvmat',v:3}},
+ {k:'nt_roll',x:'nt',t:'Tira i dadi {n} volte',n:5,rw:{k:'fic',v:15}},
+ {k:'nt_eat',x:'nt',t:'Mangia {n} pedine avversarie',n:2,rw:{k:'dado',v:2}},
+ {k:'nt_out',x:'nt',t:'Fai uscire {n} pedine dalla base',n:2,rw:{k:'fic',v:20}},
+ {k:'nt_home',x:'nt',t:'Porta una pedina nel corridoio d\'arrivo',n:1,rw:{k:'dado',v:2}},
+ {k:'nt_shield',x:'nt',t:'Salva una pedina con lo scudo',n:1,rw:{k:'fic',v:25}},
+ {k:'nt_sq',x:'nt',t:'Fermati su {n} caselle premio',n:2,rw:{k:'dia',v:10}}];
+QX.forEach(q=>{const id=q.k+'#x';QBY[id]={...q,id,g:1}});
+const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():typeof ntS==='function';
+{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
+  [['nave',4],['nt',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+   L.slice(0,n).forEach(id=>s.list.push({id,k:QBY[id].k,p:0,c:0,x:g}))});s.xd=s.day;save()}return s}}

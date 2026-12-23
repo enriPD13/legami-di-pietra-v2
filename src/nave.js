@@ -58,16 +58,17 @@ function navHead(title,back){const N=navS();return`<div class="ntch2"><button ty
  <div class="nvres"><span title="Provviste">${navIco('provviste')}<b>${N.pv}/${NAVE_PV_MAX}</b><small>${navPvNext()}</small></span><span title="Materiali">${navIco('materiali')}<b>${N.mat}</b></span><span title="Frammenti di mappa">${navIco('mappa')}<b>${N.mp}</b></span></div>`}
 function navPage(html,back){const ov=$('pkov');ov.innerHTML=`<div class="ntcas casart nvpg" style="--evbg:url(img/nave_porto.jpg)">${html}</div>`;ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('nvBack').onclick=back||(()=>{ov.classList.remove('on');ov.innerHTML='';navBadge()})}
-function navPorto(){navS();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length;
+function navPorto(){navS();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length,tg=typeof navTgOpen==='function'&&navTgOpen(),tgd=tg&&navTgDone();
+ const tile=(id,ic,n,sub,dot)=>`<button type="button" class="nvtile${dot?' dot':''}" id="${id}">${navIco(ic)}<b>${n}</b><small>${sub}</small></button>`;
  navPage(`${navHead('Il Porto')}
- <div class="nvship"><img src="img/nave_stadio${st}.webp" alt="La Vetraia d'Ossa"><b>La Vetraia d'Ossa</b><small>Livello della nave ${navLvTot()}/20 · aspetto ${st}/4</small></div>
- <div class="nvmenu">
-  <button type="button" class="nvbtn big" id="nvSail">${navIco('rotte')}<span><b>${N.v?'Riprendi il viaggio':'Salpa'}</b><small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+'/'+NAVE_N:'Il diario di bordo · '+N.cap+'/7 capitoli'}</small></span></button>
-  <button type="button" class="nvbtn" id="nvYard">${navIco('cantiere')}<span><b>Cantiere</b><small>Migliora la nave</small></span></button>
-  <button type="button" class="nvbtn${ready?' dot':''}" id="nvExp">${navIco('spedizione')}<span><b>Spedizioni</b><small>${N.sp.length}/${NAVE_SPN} in mare${ready?' · '+ready+' di ritorno!':''}</small></span></button>
-  <button type="button" class="nvbtn" id="nvShop">${navIco('mercante')}<span><b>Bottega del Porto</b><small>Busta Corsara e altro</small></span></button>
- </div>`);
- $('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop}
+ <div class="nvport">
+  <div class="nvcol">${tile('nvYard','cantiere','Cantiere','liv. '+navLvTot()+'/20')}${tile('nvExp','spedizione','Spedizioni',N.sp.length+'/'+NAVE_SPN+' in mare',ready)}${tile('nvShop','mercante','Bottega','Busta Corsara')}</div>
+  <div class="nvship"><img src="img/nave_stadio${st}.webp" alt="La Vetraia d'Ossa"><b>La Vetraia d'Ossa</b><small>aspetto ${st}/4</small></div>
+  <div class="nvcol">${tile('nvTgB',tg?'taglia':'bloccato','Taglia',tg?(tgd?'riscossa':'ricercato!'):'dopo cap. 3',tg&&!tgd)}${tile('nvMapB','mappa','Mappa',N.mp+' frammenti')}${tile('nvDiaB','evento','Diario',N.cap+'/7 capitoli')}</div>
+ </div>
+ <button type="button" class="nvbtn big nvsail" id="nvSail">${navIco('rotte')}<span><b>${N.v?'Riprendi il viaggio':'Salpa'}</b><small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+'/'+NAVE_N:'1 Provviste · scegli la rotta nel diario'}</small></span></button>`);
+ $('pkov').querySelector('.nvpg').classList.add('nvhome');$('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvDiaB').onclick=navDiario;$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop;
+ $('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
 function navDiario(){const N=navS();
  navPage(`${navHead('Il diario di bordo')}<p class="note shn">«Ho trovato questo quaderno tra le assi marce di un molo che non esiste più…» — Lumen</p><div class="nvcaps">${NAVE_CAP.map((n,i)=>{const open=chDone(NAVE_REQ[i]),prev=N.cap>=i,done=N.cap>i;
   return`<div class="nvcap${done?' done':''}${open&&prev?'':' lk'}"${open&&prev?` data-c="${i}" role="button"`:''}><span class="nvn">${i<6?i+1:'★'}</span><span><b>${esc(n)}</b><small>${done?'Completato · rigioca la rotta':!open?`Dopo l'epoca ${NAVE_EPO[i]} della storia`:!prev?'Prima completa il capitolo precedente':'Salpa · 1 Provviste'}</small></span>${open&&prev?navIco('rotte'):navIco('bloccato')}</div>`}).join('')}</div>`,navPorto);
@@ -79,22 +80,43 @@ function navYard(){const N=navS();
    ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}>${navIco('materiali')}${c[0]} ${navIco('conchiglia')}${c[1]}</button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
  document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const k=b.dataset.up,l=N.lv[k],c=NAVE_COST[l];if(!c||N.mat<c[0]||N.sh<c[1])return;const st0=navStage();
   N.mat-=c[0];N.sh-=c[1];N.lv[k]++;save();toast(NAVE_PARTS.find(p=>p[0]===k)[1]+' al livello '+N.lv[k]+(navStage()>st0?' · la nave cambia aspetto!':''));navYard()})}
-/* Spedizioni */
-function navExp(){const N=navS(),now=Date.now(),busy=new Set(N.sp.map(x=>x.h));
- const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!busy.has(h.id));
- navPage(`${navHead('Le Spedizioni')}<p class="note shn">Le eroine che non sono in squadra possono partire con una scialuppa e tornare con materiali, Conchiglie e, a volte, un frammento di mappa.</p>
+/* Spedizioni: una squadra di 1-3 eroine fuori formazione. La forza (livello + equipaggiamento, rispetto al punto della storia)
+   decide la probabilità di tornare con il bottino pieno e quanto è ricco; chi è in mare non può entrare in squadra fino al rientro. */
+const NAVE_SPQ=[1.2,2,2.8],NAVE_SPH=3;/* forza richiesta per 2/4/8 ore; eroine per scialuppa */
+const navSpHs=x=>x.hs||(x.h?[x.h]:[]);
+const navAway=()=>new Set(navS().sp.flatMap(navSpHs));
+function navHeroR(h){const P=pwTeam(Math.max(18,typeof hellRef==='function'?hellRef():18)),s=stats(h);return Math.sqrt(Math.max(.01,(s.atk/P.atk)*(s.hp/(P.hp/4))))}
+const navEqN=h=>((S.heroes[h.id]||{}).eq||[]).filter(Boolean).length;
+function navSpOdds(ids,d){const R=ids.reduce((a,id)=>a+navHeroR(HERO[id]),0),q=R/NAVE_SPQ[d];return{R,q,p:Math.max(.25,Math.min(.97,.25+.55*q)),lm:.7+.3*Math.min(2,q)}}
+function navExp(){const N=navS(),now=Date.now(),away=navAway();
+ const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id));
+ navPage(`${navHead('Le Spedizioni')}<p class="note shn">Fino a ${NAVE_SPH} eroine fuori squadra per scialuppa. Più sono forti (livello ed equipaggiamento), più è facile che tornino con il bottino pieno, e più è ricco. Finché sono in mare non possono combattere altrove.</p>
  <div class="nvexp">${[...Array(NAVE_SPN).keys()].map(i=>{const x=N.sp[i];if(!x)return`<div class="nvslot empty"><span>Molo libero</span><div class="nvdur">${NAVE_SPD.map(([h],j)=>`<button type="button" class="btn2" data-go="${j}"${free.length?'':' disabled'}>${h} ore</button>`).join('')}</div></div>`;
-  const h=HERO[x.h],left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><img src="${heroChibi(h)}" alt=""><span><b>${esc(h.name)}</b><small>${left>0?'Torna tra '+navH(left):'È tornata!'}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
+  const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><span class="nvsqi">${hs.map(id=>`<img src="${heroChibi(HERO[id])}" alt="">`).join('')}</span><span><b>${hs.map(id=>esc(HERO[id].name)).join(', ')}</b><small>${left>0?'Torna tra '+navH(left):'Sono tornate!'}${x.p?' · successo '+Math.round(x.p*100)+'%':''}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
  ${free.length?'':'<p class="note">Tutte le eroine disponibili sono in squadra o già in mare.</p>'}`,navPorto);
- document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>navPick(+b.dataset.go));
- document.querySelectorAll('[data-get]').forEach(b=>b.onclick=()=>{const x=N.sp[+b.dataset.get];if(!x||x.end>Date.now())return;const D=NAVE_SPD[x.d],m=navStiva(),
-  mat=Math.round(navRnd(D[1])*m),sh=Math.round(navRnd(D[2])*m),mp=Math.random()<D[3]?1:0;N.mat+=mat;N.sh+=sh;N.mp+=mp;N.sp.splice(+b.dataset.get,1);save();
-  toast(`${HERO[x.h].name} è tornata: +${mat} materiali, +${sh} Conchiglie${mp?', +1 frammento di mappa':''}`);navExp()});
+ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>navPick(+b.dataset.go,[]));
+ document.querySelectorAll('[data-get]').forEach(b=>b.onclick=()=>{const x=N.sp[+b.dataset.get];if(!x||x.end>Date.now())return;const D=NAVE_SPD[x.d],ok=x.ok!=null?x.ok:1,m=navStiva()*(x.lm||1)*(ok?1:.3),
+  mat=Math.max(1,Math.round(navRnd(D[1])*m)),sh=Math.round(navRnd(D[2])*m),mp=ok&&Math.random()<D[3]*(x.lm||1)?1:0;N.mat+=mat;N.sh+=sh;N.mp+=mp;N.sp.splice(+b.dataset.get,1);save();
+  if(typeof qEv==='function')qEv('nv_sp');
+  navOut(ok?'Bottino pieno!':'Ritorno difficile','spedizione',ok?'La scialuppa rientra carica fino all\'orlo.':'Il mare è stato più forte di loro: tornano stanche, con poco nella stiva.',[navIco('materiali')+' +'+mat+' materiali',navIco('conchiglia')+' +'+sh+' Conchiglie',...(mp?[navIco('mappa')+' +1 frammento di mappa']:[])],null);
+  $('nvNext').onclick=navExp;$('nvBack').onclick=navExp});
  clearTimeout(navExp.t);navExp.t=setTimeout(()=>{if(document.querySelector('.nvexp'))navExp()},30000)}
-function navPick(d){const N=navS(),busy=new Set(N.sp.map(x=>x.h)),L=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!busy.has(h.id));
- navPage(`${navHead('Chi parte per '+NAVE_SPD[d][0]+' ore?')}<div class="nvpick">${L.map(h=>`<button type="button" data-h="${h.id}"><img src="${heroChibi(h)}" alt=""><span>${esc(h.name)}</span></button>`).join('')}</div>`,navExp);
- document.querySelectorAll('.nvpick [data-h]').forEach(b=>b.onclick=()=>{if(N.sp.length>=NAVE_SPN)return;N.sp.push({h:b.dataset.h,d,end:Date.now()+NAVE_SPD[d][0]*36e5});save();toast(HERO[b.dataset.h].name+' è salpata');navExp()})}
-/* Bottega del Porto (formato evShop) */
+function navPick(d,sel){const N=navS(),away=navAway(),L=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)).sort((a,b)=>navHeroR(b)-navHeroR(a));
+ const o=sel.length?navSpOdds(sel,d):null,D=NAVE_SPD[d],rg=(a,m)=>Math.round(a[0]*m)+'-'+Math.round(a[1]*m),m=o?navStiva()*o.lm:1,need=NAVE_SPQ[d];
+ navPage(`${navHead('Spedizione di '+D[0]+' ore')}
+ <div class="nvsum"><div class="nvsq">${[0,1,2].map(i=>sel[i]?`<button type="button" data-rm="${sel[i]}"><img src="${heroChibi(HERO[sel[i]])}" alt=""><small>${esc(HERO[sel[i]].name)}</small></button>`:'<span class="nvsq0">+</span>').join('')}</div>
+  <div class="nvpw"><span>Forza</span><div class="bar"><i style="width:${o?Math.min(100,o.q/1.6*100):0}%"></i><em style="left:${100/1.6}%"></em></div><b>${o?Math.round(o.q*100)+'%':'—'}</b></div>
+  <div class="nvodds"><span>Successo <b>${o?Math.round(o.p*100)+'%':'—'}</b></span><span>${navIco('materiali')}${o?rg(D[1],m):'?'}</span><span>${navIco('conchiglia')}${o?rg(D[2],m):'?'}</span><span>${navIco('mappa')}${o?Math.round(Math.min(1,D[3]*o.lm)*100)+'%':'?'}</span></div>
+  <button type="button" class="btn wide" id="nvGoSp"${sel.length?'':' disabled'}>Salpa per ${D[0]} ore</button></div>
+ <div class="nvpick">${L.map(h=>{const on=sel.includes(h.id),r=navHeroR(h);return`<button type="button" class="${on?'on':''}" data-h="${h.id}" style="--c:${EL[h.el].c}"><img src="${heroChibi(h)}" alt=""><span>${esc(h.name)}</span><small>Liv. ${S.heroes[h.id].lv} · ⚔ ${navEqN(h)}</small><i class="nvr"><i style="width:${Math.min(100,r/need*100*1.6)}%"></i></i></button>`}).join('')}</div>`,navExp);
+ document.querySelectorAll('.nvpick [data-h]').forEach(b=>b.onclick=()=>{const id=b.dataset.h,i=sel.indexOf(id);if(i>=0)sel.splice(i,1);else if(sel.length<NAVE_SPH)sel.push(id);else{toast('Al massimo '+NAVE_SPH+' eroine per scialuppa');return}navPick(d,sel)});
+ document.querySelectorAll('.nvsq [data-rm]').forEach(b=>b.onclick=()=>{sel.splice(sel.indexOf(b.dataset.rm),1);navPick(d,sel)});
+ $('nvGoSp').onclick=()=>{if(!sel.length||N.sp.length>=NAVE_SPN)return;const q=navSpOdds(sel,d);N.sp.push({hs:sel.slice(),d,end:Date.now()+D[0]*36e5,p:q.p,lm:q.lm,ok:Math.random()<q.p?1:0});save();
+  if(typeof qEv==='function')qEv('nv_spgo',sel.length);toast(sel.length>1?'La squadra è salpata':HERO[sel[0]].name+' è salpata');navExp()}}
+/* chi è in mare non può entrare in squadra */
+{const rh=rosterHTML;rosterHTML=function(){let h=rh();try{navAway().forEach(id=>{h=h.replace(`data-h="${id}" style=`,`data-h="${id}" data-away="1" style=`).replace(new RegExp(`(data-h="${id}" data-away="1"[^>]*>)`),'$1<i class="gro-away">⛵ in mare</i>')})}catch(e){}return h}}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-act=hero][data-away]');if(!b||typeof sqSlot==='undefined'||sqSlot===null)return;ev.stopPropagation();ev.preventDefault();
+ const x=navS().sp.find(y=>navSpHs(y).includes(b.dataset.h));toast(HERO[b.dataset.h].name+' è in spedizione: torna tra '+navH(x?x.end-Date.now():0))},true);
 function navShop(){const N=navS(),c=ensureC().cards,miss=NAVE_CORS.filter(id=>CARD['k:'+id]&&!(c['k:'+id]>0)),
  vsp=[1,2,3,4,5,6,7].filter(i=>CARD['ve:'+i]&&!(c['ve:'+i]>0));
  evShop({title:'Bottega del Porto',cur:navIco('conchiglia'),n:N.sh,bg:'img/nave_porto.jpg',note:'Le Conchiglie di vetro si trovano in viaggio e con le spedizioni.',back:navPorto,
@@ -129,8 +151,8 @@ const navCP=c=>Math.max(NAVE_REQ[c],(typeof hellRef==='function'?hellRef():0)-6)
 /* nemici: 3 equipaggi + boss per capitolo, con gli sprite della Nave */
 for(let c=1;c<=7;c++){const C=navTx(c-1);if(!C)continue;const bn=C.boss.replace(/\s*\(.*\)\s*/,'').trim();
  SPK['nv_b'+c]=ARTF.has('nave_pt_c'+c+'_boss.jpg')?{n:bn,img:'nave_pt_c'+c+'_boss',side:'r'}:{n:bn,ph:bn[0],col:'#c0392b',side:'r'};
- [0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,f=k==='b'?'nave_c'+c+'_boss_sprite.webp':'nave_c'+c+'_mob'+k+'.webp';
-  EN[key]={n:k==='b'?bn:C.mob[k]||'Equipaggio nemico',img:key,col:k==='b'?'#ff8a5a':'#ffd27a',...(k===2?{elite:1}:{}),...(k==='b'?{boss:1}:{})};
+ [0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,f='spr_'+key+'.webp';
+  EN[key]={n:k==='b'?bn:C.mob[k]||'Equipaggio nemico',img:key,col:k==='b'?'#ff8a5a':'#ffd27a',...(k===2?{elite:1}:{}),...(k==='b'?{boss:1}:{}),...(ARTF.has('ill_'+key+'.jpg')?{ill:key}:{})};
   if(!IMG[key]){IMG[key]=new Image();IMG[key].dataset.src='img/'+(ARTF.has(f)?f:'spr_xm_0.webp')}})}
 function navBuild(c,t,boss){for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].nv)STAGES.splice(i,1);
  const cP=navCP(c),wk=NAVE_EL[c],wk2=NX_EL[wk],K=k=>'nv'+(c+1)+'_'+k;
@@ -203,13 +225,13 @@ function navGo(k){const N=navS(),v=N.v,C=navTx(v.c);
  navNext()}
 /* battaglia in mare */
 function navFight(boss){const v=navS().v,i=navBuild(v.c,v.t,boss);$('pkov').classList.remove('on');$('pkov').innerHTML='';const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
-{const ss=startStage;startStage=function(i){const r=ss(i),st=STAGES[i];if(st&&st.nv&&Array.isArray(TEAM)){const N=navS(),v=N.v,b=1+.06*N.lv.cann+(v&&v.ally?.15:0);TEAM.forEach(u=>u.atk=Math.round(u.atk*b));
+{const ss=startStage;startStage=function(i){const r=ss(i),st=STAGES[i];if(st&&st.nv&&Array.isArray(TEAM)){const N=navS(),v=N.v;if(v)v.bl=0;const b=1+.06*N.lv.cann+(v&&v.ally?.15:0);TEAM.forEach(u=>u.atk=Math.round(u.atk*b));
   if(v){v.ally=0;const t=$('ttl');if(t)t.textContent=NAVE_CAP[v.c]+' · ⚓ '+v.hull+'/'+v.hmax}}return r}}
 {const fi=finish;finish=function(win,retired){if(!(stage&&stage.nv))return fi(win,retired);busy=true;const N=navS(),v=N.v,box=$('overIn');
  if(!v){show('home');return}
- if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'} in mare</h2><p class="note">L'equipaggio nemico ha la meglio: la Vetraia d'Ossa torna in porto con metà del bottino.</p><div class="row2"><button class="btn" type="button" id="nvOut">Al porto</button></div>`;
+ if(!win){v.bl=0;box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'} in mare</h2><p class="note">${v.hull<=0?'Lo scafo ha ceduto sotto i colpi dei cannoni':'L\'equipaggio nemico ha la meglio'}: la Vetraia d'Ossa torna in porto con metà del bottino.</p><div class="row2"><button class="btn" type="button" id="nvOut">Al porto</button></div>`;
   $('over').classList.add('on');$('nvOut').onclick=()=>{show('home');navEnd(false,'Sconfitta in mare.')};return}
- const boss=!!stage.boss,cp=navCP(v.c),lost=Math.round(v.hmax*((boss?.08:.04)+.2*(1-team.hp/team.max)));navHull(-lost);
+ const boss=!!stage.boss,cp=navCP(v.c),lost=v.bl||0;v.bl=0;
  navLoot({sh:navRnd(boss?[30,45]:[8,14]),mat:boss?4:navRnd([1,2]),mp:boss?2:0,oro:pwGold(cp)*(boss?1.2:.4)});save();
  if(boss){const C=navTx(v.c),L=C?[...C.bpost.map(x=>['nv_b'+(v.c+1),x]),...(C.fin?[['lumen',C.fin],['lumen',C.riv],...C.frea]:[])]:[];
   setTimeout(()=>playDialog(L).then(()=>{show('home');navEnd(true)}),500);return}
@@ -259,7 +281,7 @@ const navTgOpen=()=>navS().cap>=3;
 function navTgCh(){const n=Math.min(7,navS().cap);return n?((hellWeek()%n)+n)%n:0}
 const navTgDone=()=>navS().tg===hellWeek();
 function navTaglia(){const N=navS(),c=navTgCh(),C=navTx(c),done=navTgDone(),bn=SPK['nv_b'+(c+1)]?SPK['nv_b'+(c+1)].n:'';
- navPage(`${navHead('Taglia della settimana')}<div class="nvout nvtg">${ARTF.has('nave_c'+(c+1)+'_boss_carta.jpg')?`<img class="nvtgc" src="img/nave_c${c+1}_boss_carta.jpg" alt="">`:navIco('taglia')}
+ navPage(`${navHead('Taglia della settimana')}<div class="nvout nvtg">${ARTF.has('ill_nv'+(c+1)+'_b.jpg')?`<img class="nvtgc" src="img/ill_nv${c+1}_b.jpg" alt="">`:navIco('taglia')}
   <h3>RICERCATO: ${esc(bn)}</h3><p>Dalla rotta «${esc(NAVE_CAP[c])}», più forte del solito (vita +${Math.round((NAVE_TG_HP-1)*100)}%, attacco +${Math.round((NAVE_TG_AT-1)*100)}%). La taglia cambia ogni lunedì.</p>
   <ul class="rew">${done?'<li>Premio della settimana<b>riscosso ✓</b></li>':'<li>1ª vittoria<b>Busta Corsara</b></li><li>1ª vittoria<b>Pezzo del set del Mare</b></li><li>1ª vittoria<b>60 Conchiglie</b></li>'}<li>Vittorie successive<b>20 Conchiglie</b></li><li>Costo<b>1 Provviste</b></li></ul></div>
  <div class="nvmenu"><button type="button" class="nvbtn big" id="nvTg"${N.pv<1?' disabled':''}>${navIco('boss')}<span><b>Dai la caccia</b><small>${N.pv<1?'Niente Provviste ('+navPvNext()+')':'Provviste: '+N.pv}</small></span></button></div>`,navPorto);
@@ -291,11 +313,28 @@ function navMap(){const N=navS(),T=navTm(),all=T.o.every(Boolean);
  <div class="nvmenu">${all?'<button type="button" class="nvbtn big" id="nvNew"><span><b>Nuova mappa</b><small>Hai scoperto tutto: Lumen ne disegna un\'altra</small></span></button>':`<p class="note shn" style="grid-column:1/-1">${N.mp<1?'Niente frammenti di mappa: salpa o manda le eroine in spedizione.':'Tocca un esagono nella nebbia.'}</p>`}</div>`,navPorto);
  $('pkov').querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>navMapOpen(+b.dataset.h));if(all)$('nvNew').onclick=()=>{T.n++;T.c=null;navTm();save();navMap()}}
 /* Porto: Taglia e Mappa; Bottega: set del Mare */
-{const pp=navPorto;navPorto=function(){pp();const m=$('pkov').querySelector('.nvmenu');if(!m)return;const N=navS(),tg=navTgOpen();
- m.insertAdjacentHTML('beforeend',`<button type="button" class="nvbtn${tg&&!navTgDone()?' dot':''}" id="nvTgB">${navIco(tg?'taglia':'bloccato')}<span><b>Taglia della settimana</b><small>${tg?(navTgDone()?'Riscossa: torna lunedì':'Un boss ricercato'):'Dopo il capitolo 3 della Nave'}</small></span></button>
-  <button type="button" class="nvbtn" id="nvMapB">${navIco('mappa')}<span><b>Mappa del tesoro</b><small>${N.mp} frammenti</small></span></button>`);
- $('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}}
 {const ev=evShop;evShop=function(o){if(o&&o.title==='Bottega del Porto'&&!o.nvset){o.nvset=1;const N=navS();
  o.sections.splice(1,0,{h:'Set del Mare',sub:'Leggendario, cresce con la storia · anche nei forzieri',items:NV_ITEMS.map(it=>({id:'i:'+it.id,n:it.n,sub:CLS[it.cls]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),img:ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:'',ic:icon(it.k),col:RK[0].c,tag:rkLabel(0),cls:it.cls,price:it.k===NV_SET[it.cls][2]?NV_PIECE[0]:NV_PIECE[1]}))});
  const b=o.buy;o.buy=id=>{if(/^i:/.test(id)){const it=ITEM[+id.slice(2)],c=it.k===NV_SET[it.cls][2]?NV_PIECE[0]:NV_PIECE[1];if(N.sh<c)return;N.sh-=c;grant(CARD['i:'+it.id]);save();toast(it.n+' nello zaino');navShop();return}return b(id)}}return ev(o)}}
+
+/* ---- barra dello Scafo in battaglia: ogni colpo nemico scalfisce anche lo scafo (boss 5%, élite 3,5%, equipaggio 2,5%); a zero la nave è persa ---- */
+{const nh=nfxHit;nfxHit=async function(f){const r=await nh.apply(this,arguments);try{const v=stage&&stage.nv&&!stage.nvt&&navS().v;if(v&&f&&!f.dead){const e=EN[f.k]||{},d=Math.max(1,Math.round(v.hmax*(e.boss?.05:e.elite?.035:.025)));
+ navHull(-d);v.bl=(v.bl||0)+d;float(330,250,'⚓ −'+d,'#ffcf7a',0);if(v.hull<=0){team.hp=0;float(240,220,'Lo scafo cede!','#ff7a7a',1)}}}catch(e){}return r}}
+{const br=bar;bar=function(x,y,w,h,val,col,lbl){br(x,y,w,h,val,col,lbl);try{const v=y===380&&stage&&stage.nv&&!stage.nvt&&navS().v;if(v){const yy=40-DYT;br(16,yy,200,12,v.hull/v.hmax,v.hull/v.hmax>.5?'#4fd1a5':v.hull/v.hmax>.25?'#ffb21a':'#ff4a5a','');
+ ctx.save();ctx.font='900 13px Nunito';ctx.textAlign='left';ctx.lineWidth=3;ctx.strokeStyle='#000c';const tx='⚓ Scafo '+v.hull+'/'+v.hmax;ctx.strokeText(tx,222,yy+11);ctx.fillStyle='#ffe9b8';ctx.fillText(tx,222,yy+11);ctx.restore()}}catch(e){}}}
+
+/* ---- missioni speciali della Nave e premi della Nave nei premi del gioco ---- */
+{const qe=(k,n)=>{if(typeof qEv==='function')qEv(k,n)};
+ {const f=navNext;navNext=function(){const v=navS().v;if(v&&v.hull>0)qe('nv_tappa');return f.apply(this,arguments)}}
+ {const f=navEnd;navEnd=function(win,why){if(win)qe('nv_rotta');return f.apply(this,arguments)}}
+ {const f=navMapOpen;navMapOpen=function(i){const T=navTm(),was=T.o[i];const r=f(i);if(!was&&T.o[i])qe('nv_map');return r}}
+ {const f=navGo;navGo=function(k){if(k==='ev')qe('nv_ev');return f(k)}}
+ {const fi=finish;finish=function(win,retired){if(win&&stage&&stage.nv)qe('nv_bat');return fi(win,retired)}}
+ document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('[data-up]');if(t&&!t.disabled){const m=navS().mat;setTimeout(()=>{if(navS().mat<m)qe('nv_yard')},0)}},true);
+ {const ev0=evShop;evShop=function(o){if(o&&o.title==='Bottega del Porto'&&!o.qx){o.qx=1;const b=o.buy;o.buy=id=>{const s0=navS().sh;const r=b(id);if(navS().sh<s0)qe('nv_shop');return r}}return ev0(o)}}}
+{const q=qRw;qRw=function(r){if(r&&r.k==='nvsh')return{...r,t:r.v+' Conchiglie di vetro',ic:'nvsh'};if(r&&r.k==='nvmat')return{...r,t:r.v+' Materiali per la nave',ic:'nvmat'};if(r&&r.k==='nvpv')return{...r,t:r.v+(r.v>1?' Provviste':' Provviste'),ic:'nvpv'};return q(r)}}
+{const gr=giveRw;giveRw=async function(rw){const N=navS();if(rw&&rw.k==='nvsh'){N.sh+=rw.v;save();return null}if(rw&&rw.k==='nvmat'){N.mat+=rw.v;save();return null}if(rw&&rw.k==='nvpv'){N.pv=Math.min(9,N.pv+rw.v);save();return null}return gr(rw)}}
+{const ri=rwIc;rwIc=rw=>{const m={nvsh:'conchiglia',nvmat:'materiali',nvpv:'provviste'}[rw.ic];return m?`<span class="dic dien">${navIco(m)}</span>`:ri(rw)}}
+/* forzieri delle missioni: Conchiglie e Provviste quando la Nave è aperta */
+QCHEST.forEach((C,i)=>{const rw=C.rw;C.rw=()=>rw().concat(navOpen()?[{k:'nvsh',v:[20,30,45,60,100][i]},...(i===2||i===4?[{k:'nvpv',v:1}]:[])]:[])});
 setInterval(navBadge,30000);setTimeout(navBadge,500);
