@@ -26,7 +26,7 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - **Nemici:** Pirati di Vespero, Marinai fantasma (equipaggi di navi già «spente»), Creature del mare (sirene, kraken, granchi corazzati, serpenti marini), Ammiragliato di Vespero (la flotta ufficiale che vuole la Pietra: antagonisti del passato).
 
 ## Premi
-- **Variante «Corsara»** per le 4 eroine iniziali (Brace, Aurea, Silvana, Nerea) + 2 reclute marinare (proposta: Freydís e Anna Notaras), legate alle tappe della mappa; con icona di categoria (regola vic_).
+- **Variante «Corsara»** per 14 personaggi: le 4 eroine iniziali (Brace, Aurea, Silvana, Nerea) + 10 reclute a tema mare (proposta: Vedova Qing, Capitano Nemo, Colombo, Leif, Lagertha, Nausicaa, Hiram, Tanit, Giustiniani, Sherazade; riserva: Gulliver). Legate alle tappe della mappa e ai forzieri del viaggio; con icona di categoria (regola vic_).
 - **Set di equipaggiamento «del Mare»**, pezzi dai forzieri di bordo.
 - **Carte speciali di Vespero:** illustrazioni dei capitoli del passato.
 - **Valute del gioco** come bottino: oro, clessidre, buste Jolly, Frammenti di ricordo.
@@ -36,7 +36,7 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - Nave in 4 stadi.
 - Capitano Teo: ritratto per i dialoghi + carta.
 - Equipaggi nemici: sprite chibi (pirati, fantasmi, creature, ammiragliato) e boss delle 7 rotte.
-- 6 varianti Corsara (carta + chibi) + icona di categoria.
+- 14 varianti Corsara (carta + chibi) + icona di categoria.
 - Pezzi del set del Mare, carte speciali di Vespero, sfondi delle battaglie in mare.
 
 ## Ordine di lavoro proposto
@@ -46,3 +46,4 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 
 ## Registro
 - 23/12: decisioni iniziali con Enrico (questo documento).
+- 23/12: Corsara estesa a 4 iniziali + 10 reclute marinare.
