@@ -299,7 +299,7 @@ function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nf
    Immagini 160×140 con l'esagono largo 148 e alto 128: si disegnano con l'esagono largo quanto la gemma (2·(R-3)).
    Modo: 'in' = solo l'interno dell'esagono, semitrasparente, così si vede il colore della gemma sotto; 'full' = tessera intera. */
 const OVI={},OVM={ov_lock:['in',.72],ov_burn:['in',.62],nb_web:['scr',1],nb_ice:['in',.72],nb_mud:['in',.9],nb_fog:['in',.96],nb_ink:['in',.95],nb_cage:['in',.78],
- nb_poison:['in',.6],nb_egg:['full',1],nb_vamp:['in',.85],nb_shield:['in',.85],nb_crys:['full',.88]};
+ nb_poison:['in',.6],nb_thorn:['in',1],nb_lava:['in',.8],nb_egg:['full',1],nb_vamp:['in',.85],nb_shield:['in',.85],nb_crys:['full',.88]};
 Object.keys(OVM).concat(['blk_wall']).forEach(k=>{if(!ARTF.has(k+'.webp'))return;const im=new Image();im.onload=()=>{OVI[k]=im;
  if(k==='blk_wall'&&typeof BLOCK_ICON!=='undefined'){const c=BLOCK_ICON,g=c.getContext('2d'),r=R-3,w=im.width*2*r/148,h=im.height*1.732*r/128;g.clearRect(0,0,c.width,c.height);g.drawImage(im,(c.width-w)/2,(c.height-h)/2,w,h)}};im.src='img/'+k+'.webp'});
 function ovDraw(k){const im=OVI[k],M=OVM[k];if(!im||!M)return false;const r=R-3,w=im.width*2*r/148,h=im.height*1.732*r/128;ctx.save();
