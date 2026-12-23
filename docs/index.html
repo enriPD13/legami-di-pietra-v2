@@ -1671,10 +1671,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.969 · aggiornato il 23/12/2026 23:45</div>
+<div id="verTag">v2.970 · aggiornato il 23/12/2026 23:54</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261223234508';if(location.protocol==='file:')return;
+(function(){var B='20261223235444';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4092,23 +4092,9 @@ const iconOf=g=>g.t==='n'?GEM[g.el]:g.t==='r'?ICON.rainbow:ICON[g.k+(g.sup?'S':'
 /* blocchi abilità illustrati (sk_<k>.webp, sk_<k>S.webp per i Super): sostituiscono il disegno in codice quando l'immagine c'è.
    Le immagini sono 2× con l'esagono largo 148 px: si disegnano in modo che l'esagono sia largo 2r come quello del gioco. */
 SKS.forEach(k=>['','S'].forEach(s=>{const f='sk_'+k+s+'.webp';if(typeof ARTF==='undefined'||!ARTF.has(f))return;const im=new Image();
- im.onload=()=>skDress(ICON[k+s],im,k,!!s);im.src='img/'+f}));
-/* rifinitura dei blocchi abilità: ogni abilità ha il suo colore (bordo e bagliore interno, quello dell'elemento SK[k].el),
-   oggetto ingrandito al centro e riflesso lucido come le gemme. Super: bordo oro, bagliore interno colorato. */
-function skDress(c,im,k,sup){const g=c.getContext('2d'),r=R-3,d=im.width*(2*r)/148,m=c.width/2,col=EL[SK[k].el].c,x0=m-d/2;
- g.clearRect(0,0,c.width,c.height);g.imageSmoothingQuality='high';
- if(!sup){g.save();g.shadowColor=col;g.shadowBlur=10;hexPath(g,m,m,r);g.fillStyle='#0008';g.fill();g.restore()}
- g.drawImage(im,x0,x0,d,d);
- /* oggetto più grande: l'interno dell'esagono ridisegnato al 135% */
- g.save();hexPath(g,m,m,r*.8);g.clip();const z=1.35,dz=d*z;g.drawImage(im,m-dz/2,m-dz/2,dz,dz);
- /* bagliore interno del colore dell'abilità (ai bordi, non sull'oggetto) */
- const rg=g.createRadialGradient(m,m,r*.38,m,m,r*.86);rg.addColorStop(0,col+'00');rg.addColorStop(1,col+(sup?'99':'b0'));g.globalCompositeOperation='screen';g.fillStyle=rg;g.fillRect(0,0,c.width,c.height);
- /* riflesso lucido */
- g.globalCompositeOperation='source-over';const lg=g.createLinearGradient(0,m-r*.8,0,m+r*.1);lg.addColorStop(0,'#ffffff52');lg.addColorStop(1,'#ffffff00');g.fillStyle=lg;g.fillRect(0,0,c.width,m);
- g.fillStyle='#ffffff40';g.beginPath();g.ellipse(m-r*.3,m-r*.48,r*.24,r*.08,-.45,0,7);g.fill();g.restore();
- /* bordo colorato: la tinta prende la luce del metallo grigio */
- if(!sup){g.save();g.beginPath();for(const[rr,dir]of[[r*1.02,1],[r*.8,-1]]){for(let i=0;i<=6;i++){const a=Math.PI/3*(dir>0?i:6-i);g[i?'lineTo':'moveTo'](m+rr*Math.cos(a),m+rr*Math.sin(a))}g.closePath()}g.clip('evenodd');
-  g.globalCompositeOperation='color';g.fillStyle=col;g.fillRect(0,0,c.width,c.height);g.globalCompositeOperation='overlay';g.globalAlpha=.35;g.fillRect(0,0,c.width,c.height);g.restore()}}
+ im.onload=()=>skDress(k+s,im);im.src='img/'+f}));
+/* le immagini (2×, esagono largo 148 px) hanno l'oggetto che sfora un po' dall'esagono: la tela si allarga quanto serve */
+function skDress(key,im){const r=R-3,d=im.width*(2*r)/148,c=document.createElement('canvas');c.width=c.height=Math.ceil(d)+2;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(im,(c.width-d)/2,(c.height-d)/2,d,d);ICON[key]=c}
 
 /* ---- equipaggiamento: 8 slot per eroe, statistiche secondarie, abilità degli oggetti rari ----
    Slot (4 a sinistra e 4 a destra del chibi): Arma, Elmo, Armatura, Guanti | Scudo, Collana, Anello, Stivali.
