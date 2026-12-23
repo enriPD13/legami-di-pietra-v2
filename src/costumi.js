@@ -20,7 +20,7 @@ function cosHas(h,k){const c=ensureC();if(k==='v')return typeof v1Ok==='function
 function cosOf(h){const k=cosStOf(h).cos;return k&&cosHas(h,k)?k:''}
 function cosM(h){const k=cosOf(h);return k?1+Math.round(COS[k].b*cosFasc(h)*100)/100:1}
 const cosName=h=>{const k=cosOf(h);return k?COS[k].n:''};
-const cosArt=(h,k)=>k==='v'?v1Card(h):k==='a'?'img/alt_'+h.id+'Card.jpg':k==='x'&&typeof skinCard==='function'?skinCard(h.id):null;
+let cosArt=(h,k)=>k==='v'?v1Card(h):k==='a'?'img/alt_'+h.id+'Card.jpg':k==='x'&&typeof skinCard==='function'?skinCard(h.id):null;
 /* immagine standard (l'album mostra sempre questa) */
 function baseArt(h){const st=S.heroes[h.id];if(!st)return heroArt(h);const c=st.cos;st.cos='';const a=heroArt(h);st.cos=c;return a}
 /* carte album dei costumi natalizi e alternativi */
@@ -29,7 +29,7 @@ if(typeof XM_SKIN!=='undefined')XM_SKIN.forEach(([id])=>{const h=HERO[id];if(h)a
 HEROES.filter(h=>typeof altHas==='function'&&altHas(h)).forEach(h=>addCard({id:'a:'+h.id,t:'hero',r:7,n:h.name+' · Veneziana',hero:h.id,img:'img/alt_'+h.id+'Card.jpg',pack:[],cat:'cos',fx:'holo'}));
 /* arriva una carta costume: segna il costume come posseduto e aggiunge 1 copia Comune alla carta base */
 function cosGrant(cid){const x=CARD[cid],c=ensureC();if(!x)return{card:x,isNew:false};const isNew=!(c.cards[cid]>0);c.cards[cid]=1;c.cards['h:'+x.hero]=(c.cards['h:'+x.hero]||0)+1;save();return{card:x,isNew}}
-{const g0=grant;grant=function(x){if(x&&x.t==='hero'&&/^[van]:/.test(x.id))return cosGrant(x.id);return g0.apply(this,arguments)}}
+{const g0=grant;grant=function(x){if(x&&x.t==='hero'&&/^[vank]:/.test(x.id))return cosGrant(x.id);return g0.apply(this,arguments)}}
 /* il costume alternativo si sblocca quando la carta base arriva a Super rara: la carta entra nell'album */
 function cosSync(){let ch=0;HEROES.forEach(h=>{if(owned(h)&&typeof altOpen==='function'&&altOpen(h)&&!(typeof NT_VEN!=='undefined'&&NT_VEN.has(h.id))&&CARD['a:'+h.id]&&!(ensureC().cards['a:'+h.id]>0)){cosGrant('a:'+h.id);ch=1}});if(ch)save()}
 /* migrazione dei salvataggi */
