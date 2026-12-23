@@ -1,6 +1,6 @@
 # La Nave dell'Avventura — documento di progetto
 
-Modalità nuova, disponibile subito dal menu **Battaglia**. Decisa con Enrico il 23/12/2026.
+Modalità nuova («un gioco nel gioco»), con un **pulsante proprio nella pagina principale** (spazio libero in basso a destra). Decisa con Enrico il 23/12/2026. Testo completo di Gemini: `design/nave-storia-gemini.md` (da ripulire all'inserimento: note di ragionamento negli effetti degli eventi, battuta spezzata nel cap. 6).
 Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo (2), battaglie tra equipaggi (3), mappa del tesoro da scoprire (4).
 
 ## Narrazione
@@ -11,7 +11,17 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - **Tesoro in fondo alla mappa: il cuore della Pietra di Vespero.** Teodoro cerca di salvare il suo mondo e fallisce: è il seme del Collezionista.
 - **Tono:** leggero nei dialoghi brevi di bordo e negli eventi; crescente e più cupo nelle narrazioni lunghe di inizio capitolo («pre capitolo»).
 - **Struttura:** 6 zone + Viaggio leggendario = 7 capitoli del passato. Ogni zona scoperta sblocca il suo capitolo (introduzione lunga + boss della rotta).
-- Legata alla trama principale (Vespero, Teodoro, Lumen), ma giocabile subito.
+- Legata alla trama principale (Vespero, Teodoro, Lumen).
+
+## Sblocchi (approvati)
+- Il pulsante resta **bloccato** (lucchetto, «Dopo l'epoca 8») finché non si sblocca il capitolo 1.
+- Capitoli 1-6 **prima della confessione di Lumen** (epoca 36, cap. 74), così il mistero regge: cap. 1 dopo l'epoca 8 (cap. 18), cap. 2 dopo l'epoca 13 (cap. 28), cap. 3 dopo l'epoca 18 (cap. 38), cap. 4 dopo l'epoca 23 (cap. 48), cap. 5 dopo l'epoca 28 (cap. 58), cap. 6 dopo l'epoca 33 (cap. 68).
+- **Viaggio leggendario dopo l'epoca 50 (cap. 103), subito prima di Vespero (cap. 104).** Cornice da riadattare: Lumen ha già confessato, non finge più di «leggere»; il silenzio finale è vergogna. Il finale mostra come è nato l'uomo che si sta per affrontare.
+- Difficoltà: ogni capitolo della Nave ha nemici della forza dell'epoca che lo sblocca, poi cresce.
+
+## Ripetibilità
+- **Rotte libere:** ogni capitolo finito resta rigiocabile con eventi e tappe pescati a caso dal suo mazzo.
+- **Taglia della settimana:** dopo il capitolo 3, un boss pirata a rotazione (tra i boss dei capitoli, potenziato); premio: Busta Corsara garantita + Conchiglie di vetro.
 
 ## Meccaniche
 - **Viaggio:** 8-10 tappe, circa 15 minuti, si può interrompere e riprendere. A ogni tappa si sceglie tra 2-3 rotte: battaglia, evento (dialogo con scelta), mercante, tesoro, tempesta, cantiere; alla fine il boss della rotta.
@@ -26,7 +36,9 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - **Nemici:** Pirati di Vespero, Marinai fantasma (equipaggi di navi già «spente»), Creature del mare (sirene, kraken, granchi corazzati, serpenti marini), Ammiragliato di Vespero (la flotta ufficiale che vuole la Pietra: antagonisti del passato).
 
 ## Premi
-- **Variante «Corsara»** per 14 personaggi: le 4 eroine iniziali (Brace, Aurea, Silvana, Nerea) + 10 reclute a tema mare (proposta: Vedova Qing, Capitano Nemo, Colombo, Leif, Lagertha, Nausicaa, Hiram, Tanit, Giustiniani, Sherazade; riserva: Gulliver). Legate alle tappe della mappa e ai forzieri del viaggio; con icona di categoria (regola vic_).
+- **Valuta di bordo: Conchiglie di vetro** (bottino dei viaggi; icona disegnata).
+- **La Bottega del Porto** (dentro la Nave, formato evShop come Natale e Casinò): Busta Corsara, pezzi del set del Mare, carte speciali di Vespero mancanti, Provviste extra (con limite al giorno).
+- **Variante «Corsara»** (si ottiene dalla **Busta Corsara**, comprata con le Conchiglie) per 14 personaggi: le 4 eroine iniziali (Brace, Aurea, Silvana, Nerea) + 10 reclute a tema mare (proposta: Vedova Qing, Capitano Nemo, Colombo, Leif, Lagertha, Nausicaa, Hiram, Tanit, Giustiniani, Sherazade; riserva: Gulliver). Legate alle tappe della mappa e ai forzieri del viaggio; con icona di categoria (regola vic_).
 - **Set di equipaggiamento «del Mare»**, pezzi dai forzieri di bordo.
 - **Carte speciali di Vespero:** illustrazioni dei capitoli del passato.
 - **Valute del gioco** come bottino: oro, clessidre, buste Jolly, Frammenti di ricordo.
@@ -48,3 +60,4 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - 23/12: decisioni iniziali con Enrico (questo documento).
 - 23/12: Corsara estesa a 4 iniziali + 10 reclute marinare.
 - 23/12: prompt per Gemini della storia della Nave: design/prompt-nave-storia.txt
+- 23/12: testo di Gemini salvato; decisi sblocchi (cap. 1-6 alle epoche 8/13/18/23/28/33, Viaggio leggendario dopo l'epoca 50), pulsante bloccato, Rotte libere, Taglia della settimana, Conchiglie di vetro, Bottega del Porto, Busta Corsara.
