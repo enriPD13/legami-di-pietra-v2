@@ -30,4 +30,20 @@ const iconOf=g=>g.t==='n'?GEM[g.el]:g.t==='r'?ICON.rainbow:ICON[g.k+(g.sup?'S':'
 /* blocchi abilità illustrati (sk_<k>.webp, sk_<k>S.webp per i Super): sostituiscono il disegno in codice quando l'immagine c'è.
    Le immagini sono 2× con l'esagono largo 148 px: si disegnano in modo che l'esagono sia largo 2r come quello del gioco. */
 SKS.forEach(k=>['','S'].forEach(s=>{const f='sk_'+k+s+'.webp';if(typeof ARTF==='undefined'||!ARTF.has(f))return;const im=new Image();
- im.onload=()=>{const c=ICON[k+s],g=c.getContext('2d'),r=R-3,d=im.width*(2*r)/148;g.clearRect(0,0,c.width,c.height);g.imageSmoothingQuality='high';g.drawImage(im,(c.width-d)/2,(c.height-d)/2,d,d)};im.src='img/'+f}));
+ im.onload=()=>skDress(ICON[k+s],im,k,!!s);im.src='img/'+f}));
+/* rifinitura dei blocchi abilità: ogni abilità ha il suo colore (bordo e bagliore interno, quello dell'elemento SK[k].el),
+   oggetto ingrandito al centro e riflesso lucido come le gemme. Super: bordo oro, bagliore interno colorato. */
+function skDress(c,im,k,sup){const g=c.getContext('2d'),r=R-3,d=im.width*(2*r)/148,m=c.width/2,col=EL[SK[k].el].c,x0=m-d/2;
+ g.clearRect(0,0,c.width,c.height);g.imageSmoothingQuality='high';
+ if(!sup){g.save();g.shadowColor=col;g.shadowBlur=10;hexPath(g,m,m,r);g.fillStyle='#0008';g.fill();g.restore()}
+ g.drawImage(im,x0,x0,d,d);
+ /* oggetto più grande: l'interno dell'esagono ridisegnato al 135% */
+ g.save();hexPath(g,m,m,r*.8);g.clip();const z=1.35,dz=d*z;g.drawImage(im,m-dz/2,m-dz/2,dz,dz);
+ /* bagliore interno del colore dell'abilità (ai bordi, non sull'oggetto) */
+ const rg=g.createRadialGradient(m,m,r*.38,m,m,r*.86);rg.addColorStop(0,col+'00');rg.addColorStop(1,col+(sup?'99':'b0'));g.globalCompositeOperation='screen';g.fillStyle=rg;g.fillRect(0,0,c.width,c.height);
+ /* riflesso lucido */
+ g.globalCompositeOperation='source-over';const lg=g.createLinearGradient(0,m-r*.8,0,m+r*.1);lg.addColorStop(0,'#ffffff52');lg.addColorStop(1,'#ffffff00');g.fillStyle=lg;g.fillRect(0,0,c.width,m);
+ g.fillStyle='#ffffff40';g.beginPath();g.ellipse(m-r*.3,m-r*.48,r*.24,r*.08,-.45,0,7);g.fill();g.restore();
+ /* bordo colorato: la tinta prende la luce del metallo grigio */
+ if(!sup){g.save();g.beginPath();for(const[rr,dir]of[[r*1.02,1],[r*.8,-1]]){for(let i=0;i<=6;i++){const a=Math.PI/3*(dir>0?i:6-i);g[i?'lineTo':'moveTo'](m+rr*Math.cos(a),m+rr*Math.sin(a))}g.closePath()}g.clip('evenodd');
+  g.globalCompositeOperation='color';g.fillStyle=col;g.fillRect(0,0,c.width,c.height);g.globalCompositeOperation='overlay';g.globalAlpha=.35;g.fillRect(0,0,c.width,c.height);g.restore()}}
