@@ -294,3 +294,15 @@ function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nf
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=guida]')){const b=document.createElement('button');b.type='button';b.dataset.side='guida';
  b.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><path d="M12 8v5M12 16v.5" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/></svg><span>Guida</span>';
  b.onclick=()=>nfxGuide();side.appendChild(b)}}
+/* ---- immagini illustrate di blocchi ed effetti sul tabellone (Gemini, ritagliate a esagono con la base appoggiata) ----
+   blk_wall.webp = muro; ov_lock / ov_burn = sigillo e bruciatura; nb_<effetto>.webp = effetti dei nemici sopra le gemme.
+   Immagini 160×140 con l'esagono largo 148 e alto 128: si disegnano con l'esagono largo quanto la gemma (2·(R-3)).
+   Modo: 'in' = solo l'interno dell'esagono, semitrasparente, così si vede il colore della gemma sotto; 'full' = tessera intera. */
+const OVI={},OVM={ov_lock:['in',.72],ov_burn:['in',.62],nb_web:['scr',1],nb_ice:['in',.72],nb_mud:['in',.9],nb_fog:['in',.96],nb_ink:['in',.95],nb_cage:['in',.78],
+ nb_poison:['in',.6],nb_egg:['full',1],nb_vamp:['in',.85],nb_shield:['in',.85],nb_crys:['full',.88]};
+Object.keys(OVM).concat(['blk_wall']).forEach(k=>{if(!ARTF.has(k+'.webp'))return;const im=new Image();im.onload=()=>{OVI[k]=im;
+ if(k==='blk_wall'&&typeof BLOCK_ICON!=='undefined'){const c=BLOCK_ICON,g=c.getContext('2d'),r=R-3,w=im.width*2*r/148,h=im.height*1.732*r/128;g.clearRect(0,0,c.width,c.height);g.drawImage(im,(c.width-w)/2,(c.height-h)/2,w,h)}};im.src='img/'+k+'.webp'});
+function ovDraw(k){const im=OVI[k],M=OVM[k];if(!im||!M)return false;const r=R-3,w=im.width*2*r/148,h=im.height*1.732*r/128;ctx.save();
+ if(M[0]!=='full'){hexPath(ctx,0,0,r*.84);ctx.clip()}if(M[0]==='scr')ctx.globalCompositeOperation='screen';ctx.globalAlpha=M[1];ctx.drawImage(im,-w/2,-h/2,w,h);ctx.restore();return true}
+{const nd=nfxDraw;nfxDraw=function(g){const f=g&&g.fx;if(!f||!OVI['nb_'+f.k])return nd(g);g.fx=null;nd(g);g.fx=f;ovDraw('nb_'+f.k);
+ if(f.n!=null&&(f.k==='ice'||f.k==='egg')){ctx.save();ctx.textAlign='center';ctx.fillStyle='#000c';ctx.beginPath();ctx.arc(R*.5,-R*.5,11,0,7);ctx.fill();ctx.fillStyle=f.k==='ice'?'#bfeaff':f.n<=1?'#ff6a4a':'#fff3c0';ctx.font='900 14px Nunito';ctx.fillText(f.n,R*.5,-R*.5+5);ctx.restore()}}}
