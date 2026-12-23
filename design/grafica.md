@@ -224,3 +224,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: icona Frammenti (UIC.ric) = pezzo di puzzle classico, definitivo; barra risorse delle Buste a 3 caselle larghe con icone 32 px e numero a destra.
 - 22/12: icone disegnate degli effetti dei nemici: nfx_<k>.webp (31, dal foglio art-raw/effetti/foglio_effetti.png, scontornate, schiarite, con alone chiaro) negli annunci sopra i nemici e nella Guida; senza file resta l'emoji.
 - 23/12: icone della Nave importate dal foglio di Gemini (art-raw/nave/foglio_icone.png): docs/img/nave_ico_<nome>.webp (23) + vic_corsara.webp; ARTF riconosce nave_*.
+- 23/12: blocchi abilità illustrati (Gemini): docs/img/sk_{sword,bomb,arrow,potion}[S].webp ritagliati da art-raw/blocchi_abilita.jpg con maschera esagonale (normali) e alone schiarito (Super); icons.js li disegna al posto del codice quando ci sono (esagono 148 px nell'immagine 2× = 2r nel gioco).

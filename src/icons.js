@@ -27,3 +27,7 @@ function rainbowIcon(r){const c=document.createElement('canvas'),s=r*2+16;c.widt
 const ICON={};SKS.forEach(k=>{ICON[k]=skillIcon(k,0,R-3);ICON[k+'S']=skillIcon(k,1,R-3)});ICON.rainbow=rainbowIcon(R-3);
 const iconOf=g=>g.t==='n'?GEM[g.el]:g.t==='r'?ICON.rainbow:ICON[g.k+(g.sup?'S':'')];
 
+/* blocchi abilità illustrati (sk_<k>.webp, sk_<k>S.webp per i Super): sostituiscono il disegno in codice quando l'immagine c'è.
+   Le immagini sono 2× con l'esagono largo 148 px: si disegnano in modo che l'esagono sia largo 2r come quello del gioco. */
+SKS.forEach(k=>['','S'].forEach(s=>{const f='sk_'+k+s+'.webp';if(typeof ARTF==='undefined'||!ARTF.has(f))return;const im=new Image();
+ im.onload=()=>{const c=ICON[k+s],g=c.getContext('2d'),r=R-3,d=im.width*(2*r)/148;g.clearRect(0,0,c.width,c.height);g.imageSmoothingQuality='high';g.drawImage(im,(c.width-d)/2,(c.height-d)/2,d,d)};im.src='img/'+f}));
