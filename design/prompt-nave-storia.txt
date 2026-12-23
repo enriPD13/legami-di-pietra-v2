@@ -1,0 +1,65 @@
+Sei uno sceneggiatore di narrativa fantasy per videogiochi. Scrivi in italiano. Ti chiedo la storia completa di una modalità di gioco: deve essere adulta, non banale, coerente con un mondo già esistente, con intrighi politici, tradimenti e una caduta morale lenta e credibile. Come riferimento di atmosfera pensa a un incrocio tra la grande epica sull'origine di un male antico che seduce con le buone intenzioni (forge, artefatti, un male che nasce dal desiderio di salvare) e il dramma politico di casate in lotta per il potere (alleanze, matrimoni di convenienza, voltafaccia, nessuno è del tutto buono). NON usare nomi, luoghi, oggetti o frasi riconoscibili di opere esistenti: tutto deve essere originale.
+
+=== IL GIOCO ===
+«Legami di Pietra» è un puzzle RPG per telefono: si collegano gemme esagonali colorate per far attaccare quattro eroine. Ha una storia principale con un antagonista, il Collezionista. Ora aggiungiamo una modalità a parte, «La Nave dell'Avventura»: un viaggio per mare a tappe, con battaglie tra equipaggi, eventi con scelte, una nave da migliorare e una mappa del tesoro da scoprire. Questa modalità è uno SPIN-OFF NEL PASSATO del Collezionista.
+
+=== IL MONDO (canone, da rispettare) ===
+- Ogni mondo ha una Pietra Spirituale nata dai legami tra i suoi abitanti (amicizie, amori, debiti, rancori). Finché i legami sono vivi la Pietra brilla e gli elementi obbediscono; quando troppi legami si spezzano, la Pietra si crepa.
+- Vespero era il mondo d'origine del Collezionista. La sua Pietra si è spenta perché gli abitanti hanno smesso di volersi bene. Oggi Vespero non esiste più.
+- Il Collezionista si chiama Teodoro, «ultimo Custode di Vespero». Da anziano conserva ciò che ama dentro teche di cristallo: chi è in una teca non invecchia, non soffre, non può andarsene. Ha ceduto pezzi di sé alle Pietre per tenerle accese: il volto è stata la prima cosa a sparire. Il suo desiderio: che nessun legame finisca più. Il suo errore: ciò che salva non può più scegliere; il suo amore diventa possesso.
+- Gufo Lumen, oggi mentore saggio e un po' pedante delle eroine, è stato l'apprendista di Teodoro a Vespero. Quando Vespero si stava spegnendo è fuggito e ha abbandonato il maestro. Le eroine non lo sanno ancora.
+- Gnocco, oggi l'aiutante goffo e tenero del Collezionista, era un «frammento scartato»: una creatura nata da una Pietra spezzata e destinata a spegnersi. Teodoro lo ha tenuto in vita e Gnocco lo ama come un padre.
+- Le quattro eroine (giocabili): Brace (guerriera impulsiva, terrorizzata dagli abbandoni), Nerea (maga e guaritrice razionale e pungente, che ha sempre fatto da madre a Brace), Aurea (ladra dalla battuta pronta, orfana, con un debito di gratitudine infinito), Silvana (arciera calma e silenziosa, ultima dei Custodi della sua Valle).
+
+=== LA PREMESSA DELLA MODALITÀ ===
+- Lumen dice di aver trovato un vecchio diario di bordo e lo «legge» alle eroine. Grazie a un frammento di Pietra, le eroine rivivono il viaggio come ricordi: combattono e scelgono al posto dei marinai di allora.
+- Il protagonista del passato è il giovane Teodoro, a bordo sotto un nome di bordo: «il Capitano Teo». È luminoso, generoso, idealista, ironico, amato dall'equipaggio. Salpa per salvare il CUORE DELLA PIETRA DI VESPERO, che si sta crepando.
+- REGOLA FONDAMENTALE: NON si deve capire subito che Teo è il Collezionista. Gli indizi devono crescere poco a poco (gesti, frasi, oggetti, ossessioni, il rapporto con il vetro e il cristallo, il terrore di perdere le persone) e la rivelazione completa arriva solo nel Viaggio leggendario. Un giocatore attento deve poterlo sospettare a metà; uno distratto deve restare sorpreso ma pensare «era tutto lì».
+- Anche Lumen è nel passato, sotto un altro nome: il giovane apprendista di bordo («il Mozzo» o un nome che inventi), devoto a Teo. Lumen, leggendo, si tradisce: conosce dettagli che nessun diario potrebbe contenere (odori, pensieri, cose mai scritte). Le eroine se ne accorgono a poco a poco. Anche questo NON va rivelato del tutto: deve restare un sospetto forte, perché nella storia principale Lumen confessa più avanti.
+- Il viaggio FALLISCE: Teo non riesce a salvare il cuore della Pietra. Il fallimento è il seme del Collezionista: la prima volta che decide che «ciò che ami va fermato prima che se ne vada». Nel finale, tra i frammenti del cuore spezzato, nasce una piccola creatura scartata destinata a spegnersi, che Teo decide di tenere in vita: è Gnocco (non chiamarlo per nome, ma rendilo riconoscibile: goffo, verde, grandi orecchie, occhi enormi).
+
+=== TONO ===
+- Dialoghi brevi di bordo: leggeri, ironici, affettuosi, con battute tra marinai e commenti delle eroine.
+- Narrazioni lunghe di inizio capitolo (lette da Lumen): sempre più cupe, malinconiche e adulte capitolo dopo capitolo.
+- Temi: il prezzo di salvare qualcuno, il potere che corrompe le buone intenzioni, la lealtà contro il dovere, la paura di perdere chi ami, il possesso scambiato per amore.
+- Ammessi: morti in scena, tradimenti, violenza psicologica e fisica, dipendenze, abbandono. Vietati: violenza sessuale, sessualizzazione. Citazioni famose solo se di pubblico dominio, con ironia e senza esagerare. Nessun personaggio protetto da copyright.
+
+=== FAZIONI (da sviluppare con nomi originali) ===
+1. L'Ammiragliato di Vespero: la flotta ufficiale. Vuole il cuore della Pietra per la corona o per sé. È diviso in casate rivali con interessi opposti: intrighi, alleanze, matrimoni di convenienza, voltafaccia.
+2. I Pirati di Vespero: liberi e spietati, ma con un loro codice. Alcuni possono diventare alleati, poi traditori, o il contrario.
+3. I Marinai fantasma: equipaggi di navi i cui legami si sono già spenti; non sono malvagi, sono vuoti. Sono un presagio di ciò che attende Vespero.
+4. Le Creature del mare: sirene, kraken, granchi corazzati, serpenti marini; antiche, legate alla Pietra, né buone né cattive.
+Aggiungi una FIGURA SEDUCENTE E AMBIGUA (non un mago di altre opere): qualcuno che offre a Teo un sapere proibito su come «conservare» le cose nel cristallo. È lei/lui a insegnargli il principio delle future teche. Deve sembrare un aiuto, a lungo.
+
+=== STRUTTURA RICHIESTA ===
+7 capitoli: 6 zone della mappa del tesoro + il Viaggio leggendario. Ogni capitolo è un viaggio di 8-10 tappe che finisce con il boss della rotta.
+
+Prima di tutto (PARTE 0 — la bibbia della Nave):
+- Nome e descrizione della nave.
+- L'equipaggio fisso: il Capitano Teo, il Mozzo (Lumen giovane) e 3-4 marinai originali (nome, ruolo a bordo, carattere in una riga, ferita, destino: almeno due devono morire o tradire).
+- Le fazioni con i loro capi e le casate dell'Ammiragliato.
+- La figura seducente: chi è, cosa vuole davvero, come cambia Teo.
+- Il cuore della Pietra di Vespero: dov'è, perché si crepa, perché il viaggio non può riuscire.
+- Elenco degli indizi su Teo e su Lumen, capitolo per capitolo.
+
+Poi, per OGNI capitolo, con queste intestazioni fisse:
+## Capitolo N — Titolo
+- **Zona del mare:** nome e descrizione visiva in 2-3 righe (serve per l'illustrazione della mappa).
+- **Narrazione di Lumen (pre capitolo):** 350-500 parole, in prima persona di Lumen che legge e a tratti si tradisce; si chiude con 2-3 battute di reazione delle eroine (Brace, Nerea, Aurea, Silvana), nel formato `Personaggio: battuta`.
+- **Dialoghi di bordo:** 10 scenette brevi (2-4 battute ciascuna) da mostrare tra una tappa e l'altra, nel formato `Personaggio: battuta`. Leggere, ma con un dettaglio che lascia il segno. Possono parlare Teo, il Mozzo, i marinai e le eroine come «ricordi».
+- **Eventi con scelta:** 6 eventi. Per ognuno: titolo, situazione (3-5 righe), 2 o 3 scelte. Per ogni scelta: cosa succede (2-3 righe) e l'effetto di gioco tra questi: battaglia, +provviste, −provviste, +oro, −scafo, +scafo, +frammento di mappa, +materiale per la nave, un marinaio ferito/perso, un alleato temporaneo. Le scelte devono avere un costo morale vero, non una risposta giusta.
+- **Equipaggi nemici:** 3 tipi di nemici comuni della zona (nome + una riga di descrizione visiva per lo sprite).
+- **Boss della rotta:** nome, fazione, descrizione visiva (4-5 righe, per l'illustrazione), cosa vuole, 3 battute prima della battaglia, 2 battute alla seconda fase (quando è sotto metà vita), 3 battute dopo la sconfitta (con una conseguenza per la trama).
+- **Indizi:** quali indizi su Teo e su Lumen compaiono in questo capitolo.
+
+Il Capitolo 7 (Viaggio leggendario) contiene anche:
+- La scena finale lunga (600-900 parole): il tentativo di salvare il cuore, il fallimento, la prima «teca», la nascita della piccola creatura scartata.
+- La rivelazione: le eroine capiscono che Teo è il Collezionista. Lumen non confessa del tutto: le sue ultime battute devono essere un silenzio pieno di colpa.
+- Le reazioni delle quattro eroine (2-3 battute ciascuna), coerenti con i loro caratteri: Brace capisce il Collezionista più di quanto vorrebbe.
+
+Infine (PARTE FINALE):
+- 14 brevi didascalie (1-2 righe ciascuna) per le carte della variante «Corsara», che spieghino perché questi personaggi hanno un costume da corsaro in questo ricordo: Brace, Nerea, Aurea, Silvana, la Vedova Qing, il Capitano Nemo, Colombo, Leif, Lagertha, Nausicaa, Hiram, Tanit, Giustiniani, Sherazade.
+- 7 brevi didascalie (1-2 righe) per le carte speciali di Vespero, una per capitolo (un momento chiave da illustrare, descritto visivamente).
+
+=== COME CONSEGNARE ===
+Il testo sarà lungo: dividilo in parti. Consegna prima la PARTE 0 e il Capitolo 1, poi fermati e scrivi «— continua —». Io ti scriverò «continua» e proseguirai con i capitoli successivi, due alla volta, fino alla parte finale. Mantieni sempre le stesse intestazioni e lo stesso formato, perché il testo verrà importato nel gioco. Non riassumere: scrivi tutto per esteso.

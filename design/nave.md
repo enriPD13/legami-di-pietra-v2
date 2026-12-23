@@ -47,3 +47,4 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 ## Registro
 - 23/12: decisioni iniziali con Enrico (questo documento).
 - 23/12: Corsara estesa a 4 iniziali + 10 reclute marinare.
+- 23/12: prompt per Gemini della storia della Nave: design/prompt-nave-storia.txt
