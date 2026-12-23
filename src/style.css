@@ -1578,3 +1578,20 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .nvpick img{width:60px;height:60px;object-fit:contain}
 .nvcard{display:flex;justify-content:center}.nvcard .cc{width:min(220px,60vw)}
 .ntfi .nvi{width:24px;height:24px}
+/* Nave: il viaggio */
+.nvcap[data-c]{cursor:pointer}.nvcap[data-c]:active{transform:scale(.98)}
+.nvvoy{margin:0 12px 10px;padding:12px;border-radius:16px;border:1px solid #7fe0d855;background:linear-gradient(#0b0618aa,#0b0618ee),var(--nvbg) center/cover;color:#fff;text-align:center}
+.nvvoy>small{display:block;font:800 12px Nunito;color:#d8ccf0;margin:4px 0 8px}
+.nvtrk{display:flex;gap:5px;justify-content:center}.nvtrk i{width:22px;height:8px;border-radius:4px;background:#ffffff26}.nvtrk i.on{background:linear-gradient(90deg,#7fe0d8,#ffe08a)}.nvtrk i.cur{background:#fff;box-shadow:0 0 8px #fff}.nvtrk i.bs{width:30px;outline:1px solid #ff8a5a}
+.nvhull{display:flex;align-items:center;gap:8px;font:800 13px Nunito}.nvhull span{display:flex;align-items:center;gap:4px}.nvhull .nvi{width:24px;height:24px}
+.nvhull .bar{flex:1;height:12px;border-radius:6px;background:#ffffff22;overflow:hidden}.nvhull .bar i{display:block;height:100%;border-radius:6px;transition:width .4s}
+.nvloot{margin-top:8px;font:700 13px Nunito;display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center}.nvloot .nvi{width:22px;height:22px;vertical-align:middle}
+.nvh{margin:4px 14px 8px;font:900 16px Nunito;color:#ffe08a;text-shadow:0 2px 4px #000}
+.nvbtn.ghost{grid-column:1/-1;min-height:48px;background:#0b0618aa;border-color:#ffffff44}
+.nvbtn em{margin-left:auto;font:900 14px Nunito;font-style:normal;display:flex;align-items:center;gap:3px}.nvbtn em .nvi{width:22px;height:22px}
+.nvbtn[disabled]{opacity:.45;cursor:default}
+.nvout{margin:0 12px 12px;padding:14px;border-radius:16px;background:#0b0618dd;border:1px solid #e8b85a55;color:#fff;text-align:center}
+.nvout>.nvi{width:64px;height:64px}.nvout h3{font:900 17px Nunito;color:#ffe08a;margin:6px 0}.nvout p{font:700 14px/1.45 Nunito;margin:6px 0}
+.nvout .rew{text-align:left}.nvout .rew .nvi{width:22px;height:22px;vertical-align:middle}
+.nvmenu.one{grid-template-columns:1fr}
+.rew .nvlt{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}.rew .nvlt .nvi{width:22px;height:22px}

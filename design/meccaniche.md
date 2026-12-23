@@ -196,3 +196,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 22/12: Guida del gioco a categorie (GUIDE in nemici_fx.js): Tabellone, Battaglia, Nemici, Effetti dei nemici, Eroine, Equipaggiamento, Carte e buste, Valute, Modalità, Premi e progressi. Da tenere allineata quando cambia una meccanica. Intestazione Buste: Frammenti al posto dei Punti ◈.
 - 23/12: progettata la modalità «La Nave dell'Avventura»: vedi design/nave.md (viaggio a tappe, nave a 4 parti, spedizioni, battaglie con scafo, mappa del tesoro, premi).
 - 23/12: Nave lotto 1 in src/nave.js (vedi design/nave.md); costume Corsara 'k' in costumi (cosArt ora let).
+- 23/12: Nave lotto 2: viaggio a tappe (navBuild/navGo/navEnd in src/nave.js), wrapper di startStage (bonus Cannoni) e finish (scafo, bottino) per gli stage con flag nv; nuovo file src/nave_testi.js nel build prima di nave.js.
