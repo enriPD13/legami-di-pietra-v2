@@ -62,9 +62,12 @@ def build():
       else: a[...,3]=hm*255
       tile=Image.fromarray(a.astype(np.uint8),'RGBA')
       Cv=Image.new('RGBA',(C,C),(0,0,0,0));Cv.alpha_composite(tile,((C-S)//2,(C-S)//2))
-      tgt=268 if k!='bomb' else 250
+      tgt=168 if k!='bomb' else 158
       sc=tgt/max(obj.size);o=obj.resize((round(obj.width*sc),round(obj.height*sc)),Image.LANCZOS)
-      sh=Image.new('RGBA',o.size,(0,0,0,0));sh.putalpha(o.getchannel('A').point(lambda v:int(v*.5)));sh=sh.filter(ImageFilter.GaussianBlur(6))
-      x,y=(C-o.width)//2,(C-o.height)//2;Cv.alpha_composite(sh,(x+5,y+8));Cv.alpha_composite(o,(x,y))
+      sh=Image.new('RGBA',o.size,(0,0,0,0));sh.putalpha(o.getchannel('A').point(lambda v:int(v*.35)));sh=sh.filter(ImageFilter.GaussianBlur(4))
+      A_=np.array(o.getchannel('A')).astype(float);yy_,xx_=np.mgrid[0:o.height,0:o.width];mcx=(A_*xx_).sum()/A_.sum();mcy=(A_*yy_).sum()/A_.sum()
+      if k=='bomb':x,y=round(C/2-mcx),round(C/2-mcy)
+      else:x,y=(C-o.width)//2,(C-o.height)//2
+      Cv.alpha_composite(sh,(x+3,y+5));Cv.alpha_composite(o,(x,y))
       Cv.resize((out,out),Image.LANCZOS).save(R+f"docs/img/sk_{k}{'S' if row else ''}.webp",quality=92,method=6)
 build()
