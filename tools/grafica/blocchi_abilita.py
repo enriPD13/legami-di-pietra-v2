@@ -36,6 +36,7 @@ def gloss(bg,sup):
   m=Image.fromarray((hexmask(r*1.0,S)*255).astype(np.uint8));ov.putalpha(Image.fromarray(np.minimum(np.array(ov.getchannel('A')),np.array(m))))
   e=Image.new('RGBA',(S,S),(0,0,0,0));ImageDraw.Draw(e).ellipse([S/2-r*.55,S/2-r*.68,S/2-r*.05,S/2-r*.5],fill=(255,255,255,70));e=e.rotate(20,center=(S/2-r*.3,S/2-r*.59)).filter(ImageFilter.GaussianBlur(2))
   im.alpha_composite(ov);im.alpha_composite(e);return im
+FREE=1  # 1 = solo l'oggetto, senza la tessera esagonale (Super con alone dorato)
 def build():
   C=420;out=round(C*148/258)
   arrow_v=extract(crop(0,2))[1]
@@ -61,13 +62,17 @@ def build():
         rgb=(base-255*(1-hm[...,None]))/np.maximum(hm[...,None],1e-3);a=np.dstack([np.clip(rgb,0,255),hm*255])
       else: a[...,3]=hm*255
       tile=Image.fromarray(a.astype(np.uint8),'RGBA')
-      Cv=Image.new('RGBA',(C,C),(0,0,0,0));Cv.alpha_composite(tile,((C-S)//2,(C-S)//2))
-      tgt=168 if k!='bomb' else 158
+      Cv=Image.new('RGBA',(C,C),(0,0,0,0))
+      if not FREE:Cv.alpha_composite(tile,((C-S)//2,(C-S)//2))
+      tgt=(212 if k!='bomb' else 200) if FREE else (168 if k!='bomb' else 158)
       sc=tgt/max(obj.size);o=obj.resize((round(obj.width*sc),round(obj.height*sc)),Image.LANCZOS)
       sh=Image.new('RGBA',o.size,(0,0,0,0));sh.putalpha(o.getchannel('A').point(lambda v:int(v*.35)));sh=sh.filter(ImageFilter.GaussianBlur(4))
       A_=np.array(o.getchannel('A')).astype(float);yy_,xx_=np.mgrid[0:o.height,0:o.width];mcx=(A_*xx_).sum()/A_.sum();mcy=(A_*yy_).sum()/A_.sum()
       if k=='bomb':x,y=round(C/2-mcx),round(C/2-mcy)
       else:x,y=(C-o.width)//2,(C-o.height)//2
+      if FREE and row==1:
+        A0=Image.new('L',(C,C),0);A0.paste(o.getchannel('A'),(x,y));ga=A0.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(10)).point(lambda v:min(255,int(v*1.4)))
+        pad=Image.new('RGBA',(C,C),(255,205,60,0));pad.putalpha(ga);Cv.alpha_composite(pad);Cv.alpha_composite(pad)
       Cv.alpha_composite(sh,(x+3,y+5));Cv.alpha_composite(o,(x,y))
       Cv.resize((out,out),Image.LANCZOS).save(R+f"docs/img/sk_{k}{'S' if row else ''}.webp",quality=92,method=6)
 build()
