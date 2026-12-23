@@ -337,4 +337,28 @@ function navMap(){const N=navS(),T=navTm(),all=T.o.every(Boolean);
 {const ri=rwIc;rwIc=rw=>{const m={nvsh:'conchiglia',nvmat:'materiali',nvpv:'provviste'}[rw.ic];return m?`<span class="dic dien">${navIco(m)}</span>`:ri(rw)}}
 /* forzieri delle missioni: Conchiglie e Provviste quando la Nave è aperta */
 QCHEST.forEach((C,i)=>{const rw=C.rw;C.rw=()=>rw().concat(navOpen()?[{k:'nvsh',v:[20,30,45,60,100][i]},...(i===2||i===4?[{k:'nvpv',v:1}]:[])]:[])});
+
+/* ================= Carte della Nave: Bestiario, equipaggio, espansione nelle Buste =================
+   Ogni carta nuova deve stare in almeno una busta (vedi tools/test/carte.py). L'espansione «La Nave dell'Avventura»
+   si apre insieme alla Nave e contiene: 21 equipaggi + 7 boss (Bestiario), set del Mare, Corsare (solo delle eroine
+   già reclutate), Ricordi di Vespero e le carte dell'equipaggio della Vetraia d'Ossa. */
+const NAVE_CREW=[['teo','Capitano Teo'],['tiro','Tiro'],['mirella','Mirella Vane'],['corvo','Corvo Basso'],['odoardo','Odoardo Fiori'],['soraia','Soraia Kael']];
+if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='nv'))SPX_G.push(['nv','Equipaggio della Vetraia']);
+NAVE_CREW.forEach(([k,n])=>{if(ARTF.has('nave_'+k+'_carta.jpg'))addCard({id:'nv:'+k,t:'npc',r:6,n,img:'img/nave_'+k+'_carta.jpg',pack:[],cat:'spec',grp:'nv',cap:'La Nave dell\'Avventura · equipaggio'})});
+for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,e=EN[key];if(!e||CARD['m:'+key])return;
+ addCard({id:'m:'+key,t:k==='b'?'boss':'mob',r:k==='b'?3:k===2?2:1,n:e.n,img:'img/spr_'+key+'.webp',pack:[],ch:'NV'+c,cat:'best'})});
+{const hu=188,P={id:'nave',n:'Espansione · La Nave dell\'Avventura',d:'Equipaggi e boss dei mari di Vespero, set del Mare, Corsare, Ricordi di Vespero',c1:`hsl(${hu},62%,30%)`,c2:'hsl(40,92%,62%)',exp:1,nave:1,bg:'img/nave_porto.jpg',img:'nave_porto.jpg'};
+ const ill=k=>ARTF.has('ill_'+k+'.jpg')?'img/ill_'+k+'.jpg':'img/spr_'+k+'.webp';
+ P.tri=[ARTF.has('nave_corsara_brace_carta.jpg')?'img/nave_corsara_brace_carta.jpg':ill('nv1_0'),ill('nv1_b'),ill('nv3_1')];P.arts=[P.tri[1],P.tri[0],P.tri[2]];
+ const ji=PACKS.findIndex(x=>x.id==='jolly');PACKS.splice(ji<0?PACKS.length:ji,0,P);
+ CARDS.forEach(x=>{if(/^(m:nv\d_|k:|ve:|nv:)/.test(x.id)||(x.t==='item'&&ITEM[x.item]&&ITEM[x.item].ev==='nave'))if(!x.pack.includes('nave'))x.pack.push('nave')})}
+{const po=packOpenOk;packOpenOk=function(P){if(P&&P.nave)return navOpen();return po(P)}}
+/* Album: gruppi della Nave nel Bestiario e nell'Equipaggiamento */
+{const ag=albGroups;albGroups=function(cat){let G=ag.apply(this,arguments);
+ if(cat==='best'){G=G.filter(g=>!/^xNV\d$/.test(g[0]));for(let c=1;c<=7;c++){const l=CARDS.filter(x=>x.cat==='best'&&x.ch==='NV'+c);if(l.length)G.push(['nv'+c,'La Nave · '+NAVE_CAP[c-1],l])}}
+ if(cat==='item'){const nv=CARDS.filter(x=>x.cat==='item'&&ITEM[x.item]&&ITEM[x.item].ev==='nave');G=G.map(g=>[g[0],g[1],g[2].filter(x=>!nv.includes(x))]);if(nv.length)G.push(['evnv','La Nave dell\'Avventura · Set del Mare',nv])}
+ return G}}
+/* le carte del Bestiario della Nave si trovano anche vincendo in mare (come nella storia): 20% a battaglia, il boss sempre la prima volta */
+{const fi=finish;finish=function(win,retired){try{if(win&&stage&&stage.nv){const ks=[...new Set(stage.waves.flat().map(f=>f.k))].filter(k=>CARD['m:'+k]),c=ensureC().cards,bk=ks.find(k=>EN[k].boss);
+  const k=bk&&!c['m:'+bk]?bk:Math.random()<.2?ks[Math.random()*ks.length|0]:null;if(k){const r=grant(CARD['m:'+k]);if(r&&r.isNew)setTimeout(()=>toast('Nuova carta nel Bestiario: '+EN[k].n),900)}}}catch(e){}return fi(win,retired)}}
 setInterval(navBadge,30000);setTimeout(navBadge,500);

@@ -1,0 +1,23 @@
+import asyncio,os
+from playwright.async_api import async_playwright
+URL='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../build/test.html'))
+# ogni carta nuova deve stare in una busta: Bestiario, eroine (non ospiti/evento), equipaggiamento (tranne set di eventi a negozio),
+# carte della Nave (le reclute dei capitoli bonus fai da te, ch 'K…', per ora restano fuori); e ogni nemico che compare in battaglia deve avere la sua carta nel Bestiario
+CHECK=r"""(()=>{const out=[];const EVOK=new Set(['natale','dadi']);
+ CARDS.forEach(c=>{if(c.cat==='off'||c.pack.length)return;
+  if(c.cat==='best')out.push(c.id);
+  else if(c.cat==='hero'&&c.t==='hero'){const h=HERO[c.hero];if(h&&!h.guest&&!h.ev&&!(typeof h.ch==='string'&&/^K/.test(h.ch))&&c.id.startsWith('h:'))out.push(c.id)}
+  else if(c.t==='item'){const it=ITEM[c.item];if(it&&!EVOK.has(it.ev))out.push(c.id)}
+  else if(/^(k:|ve:|nv:)/.test(c.id))out.push(c.id)});
+ const noCard=[];for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{if(EN['nv'+c+'_'+k]&&!CARD['m:nv'+c+'_'+k])noCard.push('nv'+c+'_'+k)});
+ return JSON.stringify({senza_busta:out.slice(0,20),n:out.length,bestiario_mancante:noCard,nave:CARDS.filter(c=>c.pack.includes('nave')).length})})()"""
+async def m():
+ async with async_playwright() as p:
+  b=await p.chromium.launch();pg=await b.new_page(viewport={'width':390,'height':844})
+  e=[];pg.on('pageerror',lambda x:e.append(str(x)))
+  await pg.goto(URL);await pg.wait_for_timeout(900)
+  r=await pg.evaluate("c=>__ev(c)",CHECK);print('carte:',r)
+  import json;d=json.loads(r)
+  if d['n'] or d['bestiario_mancante']:e.append('carte senza busta o nemici senza carta')
+  print('err',e);await b.close()
+asyncio.run(m())
