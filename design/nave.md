@@ -66,3 +66,4 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 ## Icone
 Riusate (già nel gioco): oro, diamanti, energia, clessidre, carta, oggetto, tempo, frammenti (puzzle), avanti/indietro/casa, regole, scambio, effetti dei nemici (nfx_*), icone varianti (vic_*).
 Nuove dal foglio di Gemini, in ordine: 1 conchiglia (valuta), 2 provviste, 3 frammento di mappa, 4 materiali, 5 scafo, 6 vele, 7 cannoni, 8 stiva, 9 battaglia, 10 evento, 11 mercante, 12 tesoro, 13 tempesta, 14 cantiere, 15 boss della rotta, 16 porto, 17 spedizione, 18 taglia, 19 rotte libere, 20 alleato, 21 marinaio ferito, 22 capitolo bloccato, 23 pulsante della Nave, 24 icona Corsara (vic_corsara).
+- 23/12: 24 icone importate (nave_ico_* e vic_corsara).

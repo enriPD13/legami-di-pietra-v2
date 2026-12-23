@@ -223,3 +223,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 22/12: icone delle varianti importate: vic_v1, vic_cos, vic_xmas (160 px trasparenti; originali in art-raw/varianti/).
 - 22/12: icona Frammenti (UIC.ric) = pezzo di puzzle classico, definitivo; barra risorse delle Buste a 3 caselle larghe con icone 32 px e numero a destra.
 - 22/12: icone disegnate degli effetti dei nemici: nfx_<k>.webp (31, dal foglio art-raw/effetti/foglio_effetti.png, scontornate, schiarite, con alone chiaro) negli annunci sopra i nemici e nella Guida; senza file resta l'emoji.
+- 23/12: icone della Nave importate dal foglio di Gemini (art-raw/nave/foglio_icone.png): docs/img/nave_ico_<nome>.webp (23) + vic_corsara.webp; ARTF riconosce nave_*.
