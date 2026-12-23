@@ -1633,9 +1633,19 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .qxh{margin:14px 4px 6px;font:900 15px Cinzel,serif;color:var(--gold2,#ffe08a)}
 .nvpg.nvhome{display:flex;flex-direction:column;overflow:hidden}.nvhome .nvport{flex:1;align-items:stretch}
 .nvhome .nvcol{justify-content:space-evenly}.nvhome .nvship{justify-content:center}.nvhome .nvport .nvship img{max-height:52vh}
-.nvhome .nvsail{margin-bottom:6px}
+.nvhome .nvsail{margin-bottom:0}
 .nvpg.nvhome{justify-content:flex-start}.nvhome .nvport{flex:none;grid-template-columns:80px 1fr 80px;margin-top:auto;margin-bottom:auto}.nvhome .nvcol{justify-content:center;gap:12px}
 .nvhome .nvport .nvship img{max-height:46vh;width:115%;max-width:none;margin:0 -8%}
 .nvslot b{font:900 13.5px Nunito;line-height:1.2}.nvslot small{font:700 11.5px Nunito;color:#d8ccf0}
 .dlg .box.long .pt{width:80px;height:100px}.dlg .box.long .tx{flex:1;min-width:0}.dlg .box.long .tx p{font-size:15px}
 .o-ship .orbic{width:88%;height:88%}
+/* Nave: Guida */
+.nvbot{display:grid;grid-template-columns:1fr 80px;gap:8px;margin:0 12px 6px}.nvbot .nvsail{margin:0;width:100%}
+.nvguide{justify-content:center;border-color:#7fe0d8aa}
+.nvgd{margin:0 12px 16px;display:flex;flex-direction:column;gap:8px}
+.nvgd details{border-radius:14px;background:#0b0618e0;border:1px solid #e8b85a66;color:#fff;overflow:hidden}
+.nvgd summary{display:flex;align-items:center;gap:10px;padding:10px 12px;cursor:pointer;list-style:none;font:900 15px Nunito}.nvgd summary::-webkit-details-marker{display:none}
+.nvgd summary .nvi{width:32px;height:32px}.nvgd summary::after{content:"▾";margin-left:auto;color:#e8b85a;transition:transform .2s}.nvgd details[open] summary::after{transform:rotate(180deg)}
+.nvgd details>div{padding:0 14px 12px;font:600 13.5px/1.5 Nunito;color:#efe6ff}.nvgd p{margin:6px 0}.nvgd ul{margin:6px 0;padding-left:4px;list-style:none}.nvgd li{margin:6px 0}
+.nvgd li .nvi{width:20px;height:20px;vertical-align:-4px}.nvgd b{color:#ffe08a}
+.nvbot .nvsail{grid-column:auto}

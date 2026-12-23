@@ -66,9 +66,9 @@ function navPorto(){navS();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.e
   <div class="nvship"><img src="img/nave_stadio${st}.webp" alt="La Vetraia d'Ossa"><b>La Vetraia d'Ossa</b><small>aspetto ${st}/4</small></div>
   <div class="nvcol">${tile('nvTgB',tg?'taglia':'bloccato','Taglia',tg?(tgd?'riscossa':'ricercato!'):'dopo cap. 3',tg&&!tgd)}${tile('nvMapB','mappa','Mappa',N.mp+' frammenti')}${tile('nvDiaB','evento','Diario',N.cap+'/7 capitoli')}</div>
  </div>
- <button type="button" class="nvbtn big nvsail" id="nvSail">${navIco('rotte')}<span><b>${N.v?'Riprendi il viaggio':'Salpa'}</b><small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+'/'+NAVE_N:'1 Provviste · scegli la rotta nel diario'}</small></span></button>`);
+ <div class="nvbot"><button type="button" class="nvbtn big nvsail" id="nvSail">${navIco('rotte')}<span><b>${N.v?'Riprendi il viaggio':'Salpa'}</b><small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+'/'+NAVE_N:'1 Provviste · scegli la rotta nel diario'}</small></span></button><button type="button" class="nvtile nvguide" id="nvGuide">${navIco('porto')}<b>Guida</b></button></div>`);
  $('pkov').querySelector('.nvpg').classList.add('nvhome');$('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvDiaB').onclick=navDiario;$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop;
- $('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
+ $('nvGuide').onclick=navGuide;$('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
 function navDiario(){const N=navS();
  navPage(`${navHead('Il diario di bordo')}<p class="note shn">«Ho trovato questo quaderno tra le assi marce di un molo che non esiste più…» — Lumen</p><div class="nvcaps">${NAVE_CAP.map((n,i)=>{const open=chDone(NAVE_REQ[i]),prev=N.cap>=i,done=N.cap>i;
   return`<div class="nvcap${done?' done':''}${open&&prev?'':' lk'}"${open&&prev?` data-c="${i}" role="button"`:''}><span class="nvn">${i<6?i+1:'★'}</span><span><b>${esc(n)}</b><small>${done?'Completato · rigioca la rotta':!open?`Dopo l'epoca ${NAVE_EPO[i]} della storia`:!prev?'Prima completa il capitolo precedente':'Salpa · 1 Provviste'}</small></span>${open&&prev?navIco('rotte'):navIco('bloccato')}</div>`}).join('')}</div>`,navPorto);
@@ -361,4 +361,43 @@ for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,e=EN[key];if
 /* le carte del Bestiario della Nave si trovano anche vincendo in mare (come nella storia): 20% a battaglia, il boss sempre la prima volta */
 {const fi=finish;finish=function(win,retired){try{if(win&&stage&&stage.nv){const ks=[...new Set(stage.waves.flat().map(f=>f.k))].filter(k=>CARD['m:'+k]),c=ensureC().cards,bk=ks.find(k=>EN[k].boss);
   const k=bk&&!c['m:'+bk]?bk:Math.random()<.2?ks[Math.random()*ks.length|0]:null;if(k){const r=grant(CARD['m:'+k]);if(r&&r.isNew)setTimeout(()=>toast('Nuova carta nel Bestiario: '+EN[k].n),900)}}}catch(e){}return fi(win,retired)}}
+
+/* ---- Guida della Nave: tutto il funzionamento, per argomento (i numeri vengono dalle costanti del gioco) ---- */
+function navGuideTxt(){const pv=NAVE_PV_MS/36e5,ic=navIco;return[
+ ['porto','Cos\'è la Nave dell\'Avventura',`<p>Un gioco nel gioco: Lumen legge un vecchio diario di bordo e voi rivivete il viaggio della <b>Vetraia d'Ossa</b> e del suo giovane Capitano Teo, nei mari di Vespero, alla ricerca del cuore della Pietra.</p>
+  <p>La Nave si apre dopo l'<b>epoca ${NAVE_EPO[0]}</b> della storia. I capitoli del diario si aprono man mano: ${NAVE_EPO.slice(0,6).map((e,i)=>`cap. ${i+1} dopo l'epoca ${e}`).join(', ')}; il <b>Viaggio leggendario</b> dopo l'epoca ${NAVE_EPO[6]}. Ogni capitolo va anche finito in ordine.</p>`],
+ ['conchiglia','Le risorse di bordo',`<ul><li>${ic('conchiglia')} <b>Conchiglie di vetro</b>: la moneta della Nave. Si trovano in viaggio, nelle spedizioni, nella mappa, nella Taglia e nei forzieri delle missioni; si spendono in Cantiere, Bottega e dal mercante.</li>
+  <li>${ic('provviste')} <b>Provviste</b>: 1 per salpare (viaggio o Taglia). Se ne ricarica 1 ogni ${pv} ore fino a ${NAVE_PV_MAX}; in Bottega se ne comprano fino a ${NAVE_PVB_MAX} al giorno, e alcune scelte, mercanti e missioni ne danno altre.</li>
+  <li>${ic('materiali')} <b>Materiali</b>: servono al Cantiere per migliorare la nave.</li>
+  <li>${ic('mappa')} <b>Frammenti di mappa</b>: scoprono gli esagoni della Mappa del tesoro.</li></ul>`],
+ ['rotte','Il viaggio',`<p>Dal <b>Diario</b> (o da <b>Salpa</b>) scegli un capitolo aperto: costa 1 Provviste. Il viaggio ha <b>${NAVE_N} tappe</b>: nelle prime ${NAVE_N-1} scegli fra <b>2 rotte</b> (3 con le Vele al livello 3), l'ultima è sempre il <b>boss della rotta</b>.</p>
+  <p>Al primo viaggio di ogni capitolo Lumen racconta, e ogni 2 tappe c'è un dialogo di bordo. Puoi chiudere quando vuoi: il viaggio resta a metà e riprende da «Riprendi il viaggio».</p>
+  <p>Il bottino si accumula nella stiva e si consegna alla fine. Se vinci il boss lo tieni tutto; se perdi una battaglia, se lo scafo cede o se torni in porto prima, ne tieni <b>metà</b>.</p>`],
+ ['evento','Le rotte',`<ul><li>${ic('battaglia')} <b>Battaglia</b>: uno scontro sul tabellone contro un equipaggio nemico. Vinci bottino (Conchiglie, materiali, oro) e a volte una carta del Bestiario.</li>
+  <li>${ic('evento')} <b>Evento</b>: una pagina del diario con 3 scelte. Ognuna ha conseguenze: Provviste, oro, materiali, frammenti di mappa, danni o riparazioni allo scafo, un marinaio ferito, un alleato o una battaglia.</li>
+  <li>${ic('mercante')} <b>Mercante</b>: in Conchiglie ripari lo scafo (+30%), compri materiali o Provviste.</li>
+  <li>${ic('tesoro')} <b>Tesoro</b>: un relitto con Conchiglie, materiali, a volte un frammento di mappa o un pezzo del set del Mare.</li>
+  <li>${ic('tempesta')} <b>Tempesta</b>: ammainare le vele (pochi danni) o sfidare il vento (più danni, ma bottino). Le Vele riducono i danni.</li>
+  <li>${ic('cantiere')} <b>Cantiere</b>: ripara lo scafo del 35%. Quando lo scafo è sotto il 45% ne compare sempre uno fra le rotte.</li>
+  <li>${ic('boss')} <b>Boss della rotta</b>: alla fine di ogni viaggio. La prima vittoria apre il capitolo successivo e regala la carta <b>Ricordo di Vespero</b> del capitolo.</li></ul>`],
+ ['scafo','Lo scafo e le battaglie in mare',`<p>Lo <b>Scafo</b> è la seconda barra di vita: dura per tutto il viaggio e si vede in alto durante le battaglie. Ogni colpo nemico lo scalfisce (equipaggio 2,5%, élite 3,5%, boss 5%), e lo colpiscono anche tempeste e scelte sbagliate. <b>A zero la nave è persa</b> e la battaglia finisce.</p>
+  <p>Le battaglie sono normali battaglie sul tabellone, con la tua squadra (le eroine in spedizione non ci sono). I nemici sono al livello del capitolo che apre la rotta, o più forti se sei molto avanti nella storia. Bonus: <b>Cannoni</b> +6% di danno per livello, <b>alleato</b> di un evento +15% per una battaglia.</p>`],
+ ['cantiere','Il Cantiere',`<p>Quattro parti, ognuna fino al livello 5, pagate in materiali e Conchiglie (dal livello 1 al 5: ${NAVE_COST.map(c=>c[0]+' + '+c[1]).join(' · ')}).</p>
+  <ul>${NAVE_PARTS.map(([k,n,d])=>`<li>${ic(NAVE_PICO[k])} <b>${n}</b>: ${d}</li>`).join('')}</ul><p>Ogni 5 livelli in totale la Vetraia d'Ossa cambia aspetto (4 aspetti).</p>`],
+ ['spedizione','Le Spedizioni',`<p>${NAVE_SPN} moli: su ognuno parte una scialuppa con <b>da 1 a ${NAVE_SPH} eroine</b> che non sono in squadra, per ${NAVE_SPD.map(d=>d[0]).join(', ')} ore.</p>
+  <p>La <b>forza</b> della squadra dipende da livello ed equipaggiamento delle eroine, rispetto al punto della storia. Più è alta, più è probabile tornare con il <b>bottino pieno</b> (dal 25% al 97%) e più il bottino è ricco (fino al 30% in più). Se va male tornano con poco. Mentre scegli vedi forza, probabilità e bottino previsto.</p>
+  <p>Le eroine in mare sono segnate «in mare» e <b>non si possono schierare</b> altrove fino al rientro. Bottino: materiali, Conchiglie e a volte un frammento di mappa; la Stiva lo aumenta.</p>`],
+ ['mercante','La Bottega del Porto',`<ul><li><b>Busta Corsara</b> (${NAVE_BUSTA} Conchiglie): una carta variante Corsara a caso, prima quelle che non hai. Il costume si indossa dalla scheda del personaggio.</li>
+  <li><b>Set del Mare</b>: 4 set Leggendari (uno per classe) che crescono con la storia; ${NV_PIECE[0]} Conchiglie l'arma, ${NV_PIECE[1]} gli altri pezzi. Si trovano anche nei forzieri.</li>
+  <li><b>Provviste extra</b> (${NAVE_PVB_COST} Conchiglie, ${NAVE_PVB_MAX} al giorno).</li>
+  <li><b>Ricordi di Vespero</b> (${NAVE_VSP} Conchiglie): le carte dei capitoli già finiti, se non le hai.</li></ul>`],
+ ['taglia','La Taglia della settimana',`<p>Si apre dopo il <b>capitolo 3</b>. Ogni settimana (da lunedì) c'è un boss ricercato, preso a turno tra i capitoli che hai già finito, più forte del solito (vita +${Math.round((NAVE_TG_HP-1)*100)}%, attacco +${Math.round((NAVE_TG_AT-1)*100)}%). Costa 1 Provviste a tentativo.</p>
+  <p>La prima vittoria della settimana dà una <b>Busta Corsara</b>, un <b>pezzo del set del Mare</b> e 60 Conchiglie; le successive 20 Conchiglie.</p>`],
+ ['mappa','La Mappa del tesoro',`<p>19 esagoni coperti dalla nebbia: ognuno costa <b>1 frammento di mappa</b>. Sotto ci sono il <b>Cuore del tesoro</b> (150 Conchiglie e una Busta Corsara), pezzi del set del Mare, una Busta Corsara, Conchiglie, materiali, oro, Frammenti di ricordo e Provviste. Scoperta tutta, Lumen ne disegna una nuova.</p>`],
+ ['tesoro','Carte, premi e missioni',`<ul><li><b>Album</b>: Bestiario della Nave (equipaggi e boss di ogni capitolo), Speciali › Ricordi di Vespero ed Equipaggio della Vetraia, Varianti › Corsara, Equipaggiamento › Set del Mare.</li>
+  <li><b>Buste</b>: l'<b>Espansione · La Nave dell'Avventura</b> contiene tutte queste carte (le Corsare solo delle eroine già reclutate).</li>
+  <li><b>Missioni del giorno</b>: 4 missioni speciali della Nave in fondo alla lista, con premi propri.</li>
+  <li><b>Forzieri delle missioni</b>: danno anche Conchiglie (e Provviste nel 3° e nel 5°).</li>
+  <li><b>Traguardi</b>: Lupo di mare (tappe), Capitano (rotte completate), Armatore (spedizioni).</li></ul>`]]}
+function navGuide(){navPage(`${navHead('Guida della Nave')}<div class="nvgd">${navGuideTxt().map(([ic,t,h],i)=>`<details${i?'':' open'}><summary>${navIco(ic)}<b>${t}</b></summary><div>${h}</div></details>`).join('')}</div>`,navPorto)}
 setInterval(navBadge,30000);setTimeout(navBadge,500);
