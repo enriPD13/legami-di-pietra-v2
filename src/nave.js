@@ -48,7 +48,7 @@ if(typeof SPX_G!=='undefined'){SPX_G.push(['ve','Ricordi di Vespero']);
  for(let i=1;i<=7;i++)if(ARTF.has('nave_vespero'+i+'.jpg'))addCard({id:'ve:'+i,t:'npc',r:6,n:'Ricordo di Vespero · '+NAVE_CAP[i-1],img:'img/nave_vespero'+i+'.jpg',pack:[],cat:'spec',grp:'ve',cap:'La Nave dell\'Avventura · capitolo '+i})}
 /* ---------- pulsante nella pagina principale ---------- */
 {const orbs=document.querySelector('.orbs');if(orbs&&!orbs.querySelector('.o-ship')){const b=document.createElement('button');b.type='button';b.className='orb o-ship';b.id='orbShip';
- b.innerHTML=`<img class="orbic" src="img/nave_ico_nave.webp" alt=""><span>Nave</span>`;b.onclick=()=>navOpen()?navPorto():navLocked();orbs.appendChild(b)}}
+ b.innerHTML=`<img class="orbic" src="img/orb_ship.png" alt=""><span>Nave</span>`;b.onclick=()=>navOpen()?navPorto():navLocked();orbs.appendChild(b)}}
 function navBadge(){const b=$('orbShip');if(!b||!S)return;const op=navOpen();b.classList.toggle('lk',!op);b.setAttribute('aria-label',op?'La Nave dell\'Avventura':'La Nave dell\'Avventura: si apre dopo l\'epoca 8');
  const N=op?navS():null;b.classList.toggle('dot',!!N&&N.sp.some(x=>x.end<=Date.now()))}
 function navLocked(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${navIco('bloccato')} La Nave dell'Avventura</h2>

@@ -20,8 +20,8 @@ def elites():
             return json.loads(await pg.evaluate("__ev('JSON.stringify(Object.values(EN).filter(e=>e.elite&&!e.boss).map(e=>e.img))')"))
     return set(asyncio.run(go()))
 def kind(f):
-    if re.match(r'(hero|v1)_\w+Chibi\.png$',f) or re.match(r'spr_(rc|alt)_\w+\.webp$',f) or re.match(r'spr_xm_[a-z]{4,}\.webp$',f): return 'H'
-    if re.match(r'spr_(c\d+|k\w+)_[0-3m](_v)?\.webp$',f) or re.match(r'spr_xm_[0-3m](_v)?\.webp$',f): return 'E'
+    if re.match(r'(hero|v1)_\w+Chibi\.png$',f) or re.match(r'spr_(rc|alt)_\w+\.webp$',f) or re.match(r'spr_xm_[a-z]{4,}\.webp$',f) or re.match(r'nave_corsara_\w+_chibi\.webp$',f): return 'H'
+    if re.match(r'spr_(c\d+|k\w+)_[0-3m](_v)?\.webp$',f) or re.match(r'spr_xm_[0-3m](_v)?\.webp$',f) or re.match(r'spr_nv\d_[0-2]\.webp$',f): return 'E'
 def build():
     S=sc_map();EL=elites();L=[]
     for f in sorted(os.listdir(D)):
