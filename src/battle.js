@@ -247,8 +247,8 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
  for(const[c,r]of CELLS){ctx.fillStyle='#ffffff0d';hexPath(ctx,cx(c),cy(c,r),R-2);ctx.fill()}
  for(const[c,r]of CELLS){const g=grid[c][r];if(!g)continue;const ty=cy(c,r);g.y+=(ty-g.y)*.25+(g.y<ty?2:0);if(g.y>ty)g.y=ty;
   const sel=chain.some(q=>q[0]===c&&q[1]===r),sc=g.s*(sel?1.15+Math.sin(t/4)*.04:1);if(sc<=0)continue;const im=g.t==='x'?BLOCK_ICON:iconOf(g);
-  ctx.save();ctx.translate(cx(c),g.y);ctx.scale(sc,sc);if(g.t==='s'&&g.sup){ctx.globalAlpha=.5+.3*Math.sin(t/6);ctx.fillStyle='#ffe27a';ctx.beginPath();ctx.arc(0,0,R*1.05,0,7);ctx.fill();ctx.globalAlpha=1}
-  if(g.pend){ctx.globalAlpha=.6+.4*Math.sin(t/3);ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,R*.95,0,7);ctx.stroke();ctx.globalAlpha=1}if(g.t==='r')ctx.rotate(Math.sin(t/20)*.15);ctx.drawImage(im,-im.width/2,-im.height/2);
+  ctx.save();ctx.translate(cx(c),g.y);ctx.scale(sc,sc);if(g.t==='s'&&typeof skUnder==='function')skUnder(g,sel);
+  if(g.pend){ctx.globalAlpha=.6+.4*Math.sin(t/3);ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,R*.95,0,7);ctx.stroke();ctx.globalAlpha=1}if(g.t==='r')ctx.rotate(Math.sin(t/20)*.15);ctx.drawImage(im,-im.width/2,-im.height/2);if(g.t==='s'&&typeof skOver==='function')skOver(g,c,r);
   if(g.t==='x'){for(let k=0;k<2;k++){ctx.fillStyle=k<g.hp?'#ffe27a':'#0006';ctx.beginPath();ctx.arc(-7+k*14,R*.62,4.5,0,7);ctx.fill()}}
   if(g.lk>0){if(typeof ovDraw==='function'&&ovDraw('ov_lock')){}else{ctx.fillStyle='#1a0a2acc';hexPath(ctx,0,0,R-6);ctx.fill();ctx.strokeStyle='#ff6ad5';ctx.lineWidth=4;[[-1,1],[1,1]].forEach(([a])=>{ctx.beginPath();ctx.moveTo(-R*.6*a,-R*.6);ctx.lineTo(R*.6*a,R*.6);ctx.stroke()});for(let k=-2;k<=2;k++){ctx.strokeStyle='#ffd0f0';ctx.lineWidth=2;ctx.beginPath();ctx.arc(k*R*.22,k*R*.22,4,0,7);ctx.stroke();ctx.beginPath();ctx.arc(k*R*.22,-k*R*.22,4,0,7);ctx.stroke()}}
    ctx.fillStyle='#000c';ctx.beginPath();ctx.arc(R*.5,-R*.5,11,0,7);ctx.fill();ctx.fillStyle='#ff8ad0';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(g.lk,R*.5,-R*.5+5)}

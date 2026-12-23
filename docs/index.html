@@ -1671,10 +1671,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.975 · aggiornato il 24/12/2026 00:08</div>
+<div id="verTag">v2.976 · aggiornato il 24/12/2026 00:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261224000827';if(location.protocol==='file:')return;
+(function(){var B='20261224001533';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4095,6 +4095,14 @@ SKS.forEach(k=>['','S'].forEach(s=>{const f='sk_'+k+s+'.webp';if(typeof ARTF==='
  im.onload=()=>skDress(k+s,im);im.src='img/'+f}));
 /* le immagini (2×, esagono largo 148 px) hanno l'oggetto che sfora un po' dall'esagono: la tela si allarga quanto serve */
 function skDress(key,im){const r=R-3,d=im.width*(2*r)/148,c=document.createElement('canvas');c.width=c.height=Math.ceil(d)+2;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(im,(c.width-d)/2,(c.height-d)/2,d,d);ICON[key]=c}
+/* blocchi abilità sul tabellone: cornice color bronzo che disegna l'esagono, la casella si illumina quando la catena ci passa sopra,
+   e sulle Super un luccichio che attraversa l'esagono ogni pochi secondi (ctx già al centro della casella) */
+function skUnder(g,sel){const r=R-3;ctx.save();hexPath(ctx,0,0,r);
+ if(sel){const rg=ctx.createRadialGradient(0,0,r*.1,0,0,r);rg.addColorStop(0,'#fff4d0aa');rg.addColorStop(1,'#ffd98a33');ctx.fillStyle=rg;ctx.fill()}
+ ctx.strokeStyle=sel?'#ffd08a':'#b0763a';ctx.lineWidth=sel?3:2.2;ctx.globalAlpha=sel?1:.9;ctx.stroke();ctx.restore()}
+function skOver(g,c,r0){if(!g.sup)return;const r=R-3,per=150,ph=((t+c*23+r0*41)%per)/per;if(ph>.35)return;const x=-r*1.3+ph/.35*r*2.6;
+ ctx.save();hexPath(ctx,0,0,r);ctx.clip();ctx.globalCompositeOperation='lighter';const lg=ctx.createLinearGradient(x-r*.35,0,x+r*.35,0);
+ lg.addColorStop(0,'#fff0c000');lg.addColorStop(.5,'#fff0c08c');lg.addColorStop(1,'#fff0c000');ctx.fillStyle=lg;ctx.rotate(-.5);ctx.fillRect(-r*2,-r*2,r*4,r*4);ctx.restore()}
 
 /* ---- equipaggiamento: 8 slot per eroe, statistiche secondarie, abilità degli oggetti rari ----
    Slot (4 a sinistra e 4 a destra del chibi): Arma, Elmo, Armatura, Guanti | Scudo, Collana, Anello, Stivali.
@@ -5968,8 +5976,8 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
  for(const[c,r]of CELLS){ctx.fillStyle='#ffffff0d';hexPath(ctx,cx(c),cy(c,r),R-2);ctx.fill()}
  for(const[c,r]of CELLS){const g=grid[c][r];if(!g)continue;const ty=cy(c,r);g.y+=(ty-g.y)*.25+(g.y<ty?2:0);if(g.y>ty)g.y=ty;
   const sel=chain.some(q=>q[0]===c&&q[1]===r),sc=g.s*(sel?1.15+Math.sin(t/4)*.04:1);if(sc<=0)continue;const im=g.t==='x'?BLOCK_ICON:iconOf(g);
-  ctx.save();ctx.translate(cx(c),g.y);ctx.scale(sc,sc);if(g.t==='s'&&g.sup){ctx.globalAlpha=.5+.3*Math.sin(t/6);ctx.fillStyle='#ffe27a';ctx.beginPath();ctx.arc(0,0,R*1.05,0,7);ctx.fill();ctx.globalAlpha=1}
-  if(g.pend){ctx.globalAlpha=.6+.4*Math.sin(t/3);ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,R*.95,0,7);ctx.stroke();ctx.globalAlpha=1}if(g.t==='r')ctx.rotate(Math.sin(t/20)*.15);ctx.drawImage(im,-im.width/2,-im.height/2);
+  ctx.save();ctx.translate(cx(c),g.y);ctx.scale(sc,sc);if(g.t==='s'&&typeof skUnder==='function')skUnder(g,sel);
+  if(g.pend){ctx.globalAlpha=.6+.4*Math.sin(t/3);ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,R*.95,0,7);ctx.stroke();ctx.globalAlpha=1}if(g.t==='r')ctx.rotate(Math.sin(t/20)*.15);ctx.drawImage(im,-im.width/2,-im.height/2);if(g.t==='s'&&typeof skOver==='function')skOver(g,c,r);
   if(g.t==='x'){for(let k=0;k<2;k++){ctx.fillStyle=k<g.hp?'#ffe27a':'#0006';ctx.beginPath();ctx.arc(-7+k*14,R*.62,4.5,0,7);ctx.fill()}}
   if(g.lk>0){if(typeof ovDraw==='function'&&ovDraw('ov_lock')){}else{ctx.fillStyle='#1a0a2acc';hexPath(ctx,0,0,R-6);ctx.fill();ctx.strokeStyle='#ff6ad5';ctx.lineWidth=4;[[-1,1],[1,1]].forEach(([a])=>{ctx.beginPath();ctx.moveTo(-R*.6*a,-R*.6);ctx.lineTo(R*.6*a,R*.6);ctx.stroke()});for(let k=-2;k<=2;k++){ctx.strokeStyle='#ffd0f0';ctx.lineWidth=2;ctx.beginPath();ctx.arc(k*R*.22,k*R*.22,4,0,7);ctx.stroke();ctx.beginPath();ctx.arc(k*R*.22,-k*R*.22,4,0,7);ctx.stroke()}}
    ctx.fillStyle='#000c';ctx.beginPath();ctx.arc(R*.5,-R*.5,11,0,7);ctx.fill();ctx.fillStyle='#ff8ad0';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(g.lk,R*.5,-R*.5+5)}

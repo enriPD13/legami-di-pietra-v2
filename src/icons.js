@@ -33,3 +33,11 @@ SKS.forEach(k=>['','S'].forEach(s=>{const f='sk_'+k+s+'.webp';if(typeof ARTF==='
  im.onload=()=>skDress(k+s,im);im.src='img/'+f}));
 /* le immagini (2×, esagono largo 148 px) hanno l'oggetto che sfora un po' dall'esagono: la tela si allarga quanto serve */
 function skDress(key,im){const r=R-3,d=im.width*(2*r)/148,c=document.createElement('canvas');c.width=c.height=Math.ceil(d)+2;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(im,(c.width-d)/2,(c.height-d)/2,d,d);ICON[key]=c}
+/* blocchi abilità sul tabellone: cornice color bronzo che disegna l'esagono, la casella si illumina quando la catena ci passa sopra,
+   e sulle Super un luccichio che attraversa l'esagono ogni pochi secondi (ctx già al centro della casella) */
+function skUnder(g,sel){const r=R-3;ctx.save();hexPath(ctx,0,0,r);
+ if(sel){const rg=ctx.createRadialGradient(0,0,r*.1,0,0,r);rg.addColorStop(0,'#fff4d0aa');rg.addColorStop(1,'#ffd98a33');ctx.fillStyle=rg;ctx.fill()}
+ ctx.strokeStyle=sel?'#ffd08a':'#b0763a';ctx.lineWidth=sel?3:2.2;ctx.globalAlpha=sel?1:.9;ctx.stroke();ctx.restore()}
+function skOver(g,c,r0){if(!g.sup)return;const r=R-3,per=150,ph=((t+c*23+r0*41)%per)/per;if(ph>.35)return;const x=-r*1.3+ph/.35*r*2.6;
+ ctx.save();hexPath(ctx,0,0,r);ctx.clip();ctx.globalCompositeOperation='lighter';const lg=ctx.createLinearGradient(x-r*.35,0,x+r*.35,0);
+ lg.addColorStop(0,'#fff0c000');lg.addColorStop(.5,'#fff0c08c');lg.addColorStop(1,'#fff0c000');ctx.fillStyle=lg;ctx.rotate(-.5);ctx.fillRect(-r*2,-r*2,r*4,r*4);ctx.restore()}
