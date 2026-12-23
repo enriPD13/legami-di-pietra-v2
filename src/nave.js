@@ -225,4 +225,77 @@ function navEnd(win,why){const N=navS(),v=N.v;if(!v)return navPorto();const L={.
   <p>${win?(first?`Capitolo ${c<6?c+1:'leggendario'} completato: «${esc(NAVE_CAP[c])}».`:'Rotta completata di nuovo.'):esc(why||'')}</p>${win&&first&&C&&C.cons?`<p class="note shn">${esc(C.cons[0].toUpperCase()+C.cons.slice(1).replace(/\.+$/,''))}.</p>`:''}
   <ul class="rew"><li>Bottino${win?'':' (metà)'}<b>${navLootTxt(L)}</b></li>${first&&c<6?`<li>Nuovo capitolo<b>${esc(NAVE_CAP[c+1])}</b></li>`:''}</ul>${card?`<div class="nvcard">${cardFace(card)}</div><p class="note shn">Nuovo Ricordo di Vespero nell'album.</p>`:''}</div>
   <div class="nvmenu"><button type="button" class="nvbtn big" id="nvNext"><span><b>Al porto</b></span></button></div>`,navPorto);$('nvNext').onclick=navPorto}
+
+/* ================= Lotto 3-4: battute del boss, set del Mare, Taglia, mappa del tesoro ================= */
+/* battute del boss quando entra in campo (seconda ondata) */
+{const lw=loadWave;loadWave=function(){const r=lw.apply(this,arguments);try{if(stage&&stage.nv&&stage.boss&&wave>0&&wave===stage.waves.length-1){const C=navTx(stage.nc);
+ if(C&&C.bph&&C.bph.length)setTimeout(()=>playDialog(C.bph.map(x=>['nv_b'+(stage.nc+1),x])),450)}}catch(e){}return r}}
+/* ---- Set del Mare: 4 classi × 8 pezzi, Leggendario, statistiche al punto della storia; dai forzieri e dalla Bottega ---- */
+const NV_SET={1:['del Mare in Tempesta','Sciabola d\'arrembaggio','blade'],2:['del Navigatore di Vetro','Bastone dell\'astrolabio','staff'],3:['della Vedetta','Arco d\'osso di balena','bow'],4:['del Contrabbandiere','Pugnali d\'abbordaggio','dagger']};
+const NV_WAB={1:{n:'Arrembaggio',t:'a',fx:'nova',cd:3,v:2.4,d:"infligge al bersaglio il 240% dell'ATK del portatore"},2:{n:'Marea che cura',t:'a',fx:'heal',cd:4,v:.15,d:'cura il 15% della vita della squadra'},
+ 3:{n:'Bordata',t:'a',fx:'volley',cd:4,v:1.4,d:"colpisce tutti i nemici con il 140% dell'ATK del portatore"},4:{n:'Colpo di contrabbando',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
+const NV_SAB={1:{n:'Scafo di quercia',t:'p',fx:'guard',v:.15,d:'la squadra subisce il 15% di danni in meno'},2:{n:'Brezza salmastra',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
+ 3:{n:'Fuoco di sbarramento',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},4:{n:'Fortuna del pirata',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
+const NV_PIECE=[140,80];/* Conchiglie: arma, altri pezzi */
+const NV_C0=(()=>{let r=18;try{r=hellRef()||18}catch(e){}return Math.min(104,Math.max(18,r+4))})();
+const NV_ITEMS=[];
+Object.entries(NV_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='nv-'+cls,P=pwSet(NV_C0),m=1.95*1.12;SETS[key]={key,c:NV_C0,cls,t:3,n,wn,wk,ev:1,sab:NV_SAB[cls]};
+ GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=91000+cls*10+i,it={id,g:5,cls,ev:'nave',rare:0,set:key,k,
+  atk:wp?Math.round(P.a*m):sl==='gloves'?Math.round(P.a*m*.15):0,hp:wp?0:Math.round(P.h*m*GHPF[sl]/10)*10,price:Math.round(pwGold(NV_C0)*(wp?2:1)*12/100)*100,
+  n:(wp?wn:SET_PIECES[cls][i-1])+' '+n};
+  ITEM[id]=it;NV_ITEMS.push(it);if(wp)ABIL[id]=NV_WAB[cls];
+  addCard({id:'i:'+id,t:'item',r:4,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'})})});
+const nvMissing=()=>NV_ITEMS.filter(it=>!S.inv.some(x=>x.id===it.id));
+function nvPiece(){const l=nvMissing(),p=l.length?l:NV_ITEMS,it=p[Math.random()*p.length|0];grant(CARD['i:'+it.id]);return it}
+/* Busta Corsara regalata (Taglia, mappa) */
+function navBusta(){const c=ensureC().cards,miss=NAVE_CORS.filter(id=>CARD['k:'+id]&&!(c['k:'+id]>0)),pool=miss.length?miss:NAVE_CORS.filter(x=>CARD['k:'+x]);if(!pool.length)return null;
+ const cd=CARD['k:'+pool[Math.random()*pool.length|0]];grant(cd);return cd}
+/* il forziere del tesoro e il boss possono lasciare un pezzo del set */
+{const g=navGo;navGo=function(k){if(k==='tes'&&Math.random()<.25){const it=nvPiece();save();toast('Nel forziere: '+it.n)}return g(k)}}
+{const e2=navEnd;navEnd=function(win,why){const N=navS(),v=N.v;let it=null;if(win&&v)it=nvPiece();const r=e2(win,why);if(it){const o=$('pkov').querySelector('.nvout .rew');if(o)o.insertAdjacentHTML('beforeend',`<li>Forziere del boss<b>${esc(it.n)}</b></li>`)}save();return r}}
+/* ---- Taglia della settimana (dopo il capitolo 3): un boss già battuto, potenziato; prima vittoria della settimana = Busta Corsara + set + Conchiglie ---- */
+const NAVE_TG_HP=1.45,NAVE_TG_AT=1.2;
+const navTgOpen=()=>navS().cap>=3;
+function navTgCh(){const n=Math.min(7,navS().cap);return n?((hellWeek()%n)+n)%n:0}
+const navTgDone=()=>navS().tg===hellWeek();
+function navTaglia(){const N=navS(),c=navTgCh(),C=navTx(c),done=navTgDone(),bn=SPK['nv_b'+(c+1)]?SPK['nv_b'+(c+1)].n:'';
+ navPage(`${navHead('Taglia della settimana')}<div class="nvout nvtg">${ARTF.has('nave_c'+(c+1)+'_boss_carta.jpg')?`<img class="nvtgc" src="img/nave_c${c+1}_boss_carta.jpg" alt="">`:navIco('taglia')}
+  <h3>RICERCATO: ${esc(bn)}</h3><p>Dalla rotta «${esc(NAVE_CAP[c])}», più forte del solito (vita +${Math.round((NAVE_TG_HP-1)*100)}%, attacco +${Math.round((NAVE_TG_AT-1)*100)}%). La taglia cambia ogni lunedì.</p>
+  <ul class="rew">${done?'<li>Premio della settimana<b>riscosso ✓</b></li>':'<li>1ª vittoria<b>Busta Corsara</b></li><li>1ª vittoria<b>Pezzo del set del Mare</b></li><li>1ª vittoria<b>60 Conchiglie</b></li>'}<li>Vittorie successive<b>20 Conchiglie</b></li><li>Costo<b>1 Provviste</b></li></ul></div>
+ <div class="nvmenu"><button type="button" class="nvbtn big" id="nvTg"${N.pv<1?' disabled':''}>${navIco('boss')}<span><b>Dai la caccia</b><small>${N.pv<1?'Niente Provviste ('+navPvNext()+')':'Provviste: '+N.pv}</small></span></button></div>`,navPorto);
+ $('nvTg').onclick=()=>{if(N.pv<1)return;if(N.pv>=NAVE_PV_MAX)N.pt=Date.now();N.pv--;save();const i=navBuild(c,8,true),st=STAGES[i];st.nvt=1;st.id='nvt-'+c;st.n='Taglia: '+bn;STORY[st.id]=STORY['nv-'+c+'-b']||{};
+  st.waves.flat().forEach(f=>{f.hp=Math.round(f.hp*NAVE_TG_HP/50)*50;f.atk=Math.round(f.atk*NAVE_TG_AT/10)*10});$('pkov').classList.remove('on');$('pkov').innerHTML='';
+  const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}}
+{const fi=finish;finish=function(win,retired){if(!(stage&&stage.nvt))return fi(win,retired);busy=true;const N=navS(),box=$('overIn');
+ if(!win){box.innerHTML=`<h2>La preda è sfuggita</h2><p class="note">La taglia resta aperta fino a lunedì. Migliora la nave o la squadra e riprova.</p><div class="row2"><button class="btn" type="button" id="nvOut">Al porto</button></div>`;
+  $('over').classList.add('on');$('nvOut').onclick=()=>{show('home');navPorto()};return}
+ const first=!navTgDone(),L=[];let cd=null,it=null;
+ if(first){N.tg=hellWeek();N.sh+=60;cd=navBusta();it=nvPiece();L.push('+60 Conchiglie');if(cd)L.push(cd.n);if(it)L.push(it.n)}else{N.sh+=20;L.push('+20 Conchiglie')}save();
+ box.innerHTML=`<h2>Taglia riscossa!</h2><ul class="rew">${L.map(t=>`<li>Premio<b>${esc(t)}</b></li>`).join('')}</ul>${cd?`<div class="hcards">${cardFace(cd)}</div>`:''}<div class="row2"><button class="btn" type="button" id="nvOut">Al porto</button></div>`;
+ $('over').classList.add('on');$('nvOut').onclick=()=>{show('home');navPorto()}}}
+/* ---- Mappa del tesoro: 19 esagoni coperti dalla nebbia, ognuno costa 1 frammento di mappa; il Cuore del tesoro è il premio grande ---- */
+const NAVE_MAP=[['cuore',1],['set',2],['cors',1],['sh',4],['mat',4],['oro',3],['fr',2],['pv',2]];
+const NAVE_HEX=(()=>{const o=[];for(let q=-2;q<=2;q++)for(let r=-2;r<=2;r++)if(Math.abs(q+r)<=2)o.push([q,r]);return o})();
+function navTm(){const N=navS();if(!N.tm||!N.tm.c){const c=NAVE_MAP.flatMap(([k,n])=>Array(n).fill(k));shuffle(c);N.tm={c,o:c.map(()=>0),n:(N.tm&&N.tm.n)||0}}return N.tm}
+const NAVE_MAPIC={cuore:['tesoro','Il Cuore del tesoro'],set:['tesoro','Pezzo del set del Mare'],cors:['taglia','Busta Corsara'],sh:['conchiglia','Conchiglie'],mat:['materiali','Materiali'],oro:['tesoro','Oro'],fr:['mappa','Frammenti di ricordo'],pv:['provviste','Provviste']};
+function navMapOpen(i){const N=navS(),T=navTm();if(T.o[i]||N.mp<1)return;N.mp--;T.o[i]=1;const k=T.c[i];let t='';
+ if(k==='cuore'){N.sh+=150;const cd=navBusta();t='Il Cuore del tesoro: +150 Conchiglie'+(cd?' e '+cd.n:'')}
+ else if(k==='set'){const it=nvPiece();t=it.n}else if(k==='cors'){const cd=navBusta();t=cd?cd.n:'+40 Conchiglie';if(!cd)N.sh+=40}
+ else if(k==='sh'){const v=navRnd([25,40]);N.sh+=v;t='+'+v+' Conchiglie'}else if(k==='mat'){const v=navRnd([3,5]);N.mat+=v;t='+'+v+' materiali'}
+ else if(k==='oro'){const v=Math.round(pwGold(NV_C0)*.8/50)*50;S.gold+=v;if(typeof setGold==='function')setGold();t='+'+v.toLocaleString('it-IT')+' oro'}
+ else if(k==='fr'){if(typeof spxS==='function')spxS().fr+=5;t='+5 Frammenti di ricordo'}else{N.pv=Math.min(9,N.pv+1);t='+1 Provviste'}
+ save();toast(t);navMap()}
+function navMap(){const N=navS(),T=navTm(),all=T.o.every(Boolean);
+ navPage(`${navHead('La mappa del tesoro')}<p class="note shn">Ogni esagono costa 1 frammento di mappa (li trovi nei viaggi e nelle spedizioni). Mappe completate: ${T.n}.</p>
+ <div class="nvmap" style="--mbg:url(img/nave_mappa.jpg)">${NAVE_HEX.map(([q,r],i)=>{const k=T.c[i],o=T.o[i];return`<button type="button" class="nvhex${o?' op':''}${o&&k==='cuore'?' cu':''}" data-h="${i}" style="left:calc(50% + ${(q+r/2)*62}px);top:calc(50% + ${r*54}px)"${o?' disabled':''} aria-label="${o?NAVE_MAPIC[k][1]:'Esagono nella nebbia'}">${o?navIco(NAVE_MAPIC[k][0]):''}</button>`}).join('')}</div>
+ <div class="nvmenu">${all?'<button type="button" class="nvbtn big" id="nvNew"><span><b>Nuova mappa</b><small>Hai scoperto tutto: Lumen ne disegna un\'altra</small></span></button>':`<p class="note shn" style="grid-column:1/-1">${N.mp<1?'Niente frammenti di mappa: salpa o manda le eroine in spedizione.':'Tocca un esagono nella nebbia.'}</p>`}</div>`,navPorto);
+ $('pkov').querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>navMapOpen(+b.dataset.h));if(all)$('nvNew').onclick=()=>{T.n++;T.c=null;navTm();save();navMap()}}
+/* Porto: Taglia e Mappa; Bottega: set del Mare */
+{const pp=navPorto;navPorto=function(){pp();const m=$('pkov').querySelector('.nvmenu');if(!m)return;const N=navS(),tg=navTgOpen();
+ m.insertAdjacentHTML('beforeend',`<button type="button" class="nvbtn${tg&&!navTgDone()?' dot':''}" id="nvTgB">${navIco(tg?'taglia':'bloccato')}<span><b>Taglia della settimana</b><small>${tg?(navTgDone()?'Riscossa: torna lunedì':'Un boss ricercato'):'Dopo il capitolo 3 della Nave'}</small></span></button>
+  <button type="button" class="nvbtn" id="nvMapB">${navIco('mappa')}<span><b>Mappa del tesoro</b><small>${N.mp} frammenti</small></span></button>`);
+ $('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}}
+{const ev=evShop;evShop=function(o){if(o&&o.title==='Bottega del Porto'&&!o.nvset){o.nvset=1;const N=navS();
+ o.sections.splice(1,0,{h:'Set del Mare',sub:'Leggendario, cresce con la storia · anche nei forzieri',items:NV_ITEMS.map(it=>({id:'i:'+it.id,n:it.n,sub:CLS[it.cls]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),img:ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:'',ic:icon(it.k),col:RK[0].c,tag:rkLabel(0),cls:it.cls,price:it.k===NV_SET[it.cls][2]?NV_PIECE[0]:NV_PIECE[1]}))});
+ const b=o.buy;o.buy=id=>{if(/^i:/.test(id)){const it=ITEM[+id.slice(2)],c=it.k===NV_SET[it.cls][2]?NV_PIECE[0]:NV_PIECE[1];if(N.sh<c)return;N.sh-=c;grant(CARD['i:'+it.id]);save();toast(it.n+' nello zaino');navShop();return}return b(id)}}return ev(o)}}
 setInterval(navBadge,30000);setTimeout(navBadge,500);
