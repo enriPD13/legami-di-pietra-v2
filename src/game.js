@@ -118,6 +118,8 @@ const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
 function rkOf(h,line){line=line||'h';const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
 const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
+/* una recluta entra in squadra come carta Comune: al livello medio della squadra, ma mai oltre il tetto della sua rarità (Comune = 30) */
+function joinLv(h){const st=S.heroes[h.id],av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length),cap=RCAP[hrk(h)];if(st.lv<av){st.lv=Math.max(1,Math.min(cap,av));st.exp=0}if(st.lv>cap){st.lv=cap;st.exp=0}}
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}

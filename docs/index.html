@@ -1671,10 +1671,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.977 · aggiornato il 24/12/2026 00:15</div>
+<div id="verTag">v2.978 · aggiornato il 24/12/2026 00:56</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261224001537';if(location.protocol==='file:')return;
+(function(){var B='20261224005602';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1842,6 +1842,8 @@ const NEON={0:'#e8eef8',1:'#ff3b30',2:'#2f8bff',3:'#34ff6a',4:'#ffe01a'};
 function rkCounts(h,line){const st=S.heroes[h.id],k=line==='v'?'rkv':'rk',c=S.cs&&S.cs.cards||{};if(!st[k])st[k]=[0,0,0,0,0,0,0,0];const a=st[k].slice();a[0]=c[line+':'+h.id]||0;return a}
 function rkOf(h,line){line=line||'h';const a=rkCounts(h,line);for(let r=RKMAX;r>0;r--)if(a[r]>0)return r;return 0}
 const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
+/* una recluta entra in squadra come carta Comune: al livello medio della squadra, ma mai oltre il tetto della sua rarità (Comune = 30) */
+function joinLv(h){const st=S.heroes[h.id],av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length),cap=RCAP[hrk(h)];if(st.lv<av){st.lv=Math.max(1,Math.min(cap,av));st.exp=0}if(st.lv>cap){st.lv=cap;st.exp=0}}
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
@@ -3893,6 +3895,8 @@ if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[
   ['x','c'].forEach(v=>{const n=c.cards[v+':'+h.id]||0;if(n){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+n*VER[v].v;c.cards[v+':'+h.id]=0}});
   const e=Math.min(6,st.ev||0);if(e>0&&owned(h)){st.rk[e]=1;c.cards['h:'+h.id]=Math.max(0,(c.cards['h:'+h.id]||0)-1)}st.ev=0;
   if(st.ver==='x'||st.ver==='c')st.ver='h'});S.inv.forEach(x=>{if((x.s||0)>RKMAX)x.s=RKMAX});S.rk2=1;save()}
+/* reclute entrate oltre il tetto della loro rarità (prima prendevano il livello medio della squadra): si riportano al tetto (Comune = 30) */
+if(!S.lvcap1){HEROES.forEach(h=>{const st=S.heroes[h.id];if(owned(h)&&st.lv>RCAP[hrk(h)]){st.lv=RCAP[hrk(h)];st.exp=0}});S.lvcap1=1;save()}
 /* ---- animazione di evoluzione ---- */
 /* ---- dettaglio carta personaggio, con il tasto Evolvi ---- */
 function heroCardFace(h,v){return cardHTML(h,v==='v'?'v':'h')}
@@ -5549,7 +5553,7 @@ let XM_FIRST=false;
 {const fs=finishShow;finishShow=function(win,retired,rc){const t=stage,r=fs(win,retired,rc);if(!(win&&t&&t.xm))return r;
  const X=xmS(),D=XM_D[t.xd],boss=!!t.boss,n=D.f*(boss?3:1)*(XM_FIRST?2:1),lines=['❄ +'+n+' Fiocchi di neve'+(XM_FIRST?' (prima vittoria ×2)':'')],cards=[];
  xmEarn(n).forEach(o=>{lines.push('🎁 Barra dei premi: '+o.t);if(o.card)cards.push(o)});
- if(t.xs===6){if(!owned(XM_BEF)){const st=S.heroes.befana;st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
+ if(t.xs===6){if(!owned(XM_BEF)){const st=S.heroes.befana;st.own=1;joinLv(XM_BEF);
    ensureC().cards['h:befana']=(ensureC().cards['h:befana']||0)+1;lines.push('🧹 La Befana si unisce alla squadra!')}
   if(!X.got['m'+t.xd]){X.got['m'+t.xd]=1;X.tk++;lines.push('🎁 Premio del Re dei Topi: 1 Busta natalizia')}}
  if(t.xs===12){X.tk++;lines.push('🎁 Premio di Babbo Natale: 1 Busta natalizia');
@@ -5921,7 +5925,7 @@ async function checkWave(enemyTurn){if(!alive().length){await sleep(700);wave++;
  ensureMove();busy=false}
 /* fine livello: stelle, oro, EXP con le curve originali, oggetto trovato */
 function recruitCheck(){const h=HEROES.find(x=>!x.start&&(joinStage(x)===stage.id||x.join2===stage.id));if(!h)return null;const st=S.heroes[h.id];
- const cc=ensureC().cards;if(st.own){cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,dup:1}}if(h.join2===stage.id||chStars(h.ch)>=h.need){st.own=1;{const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}const ae=Math.round(S.team.reduce((a,id)=>a+(S.heroes[id].ev||0),0)/S.team.length);if((st.ev||0)<ae)st.ev=ae}cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,join:1}}return{h,wait:1}}
+ const cc=ensureC().cards;if(st.own){cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,dup:1}}if(h.join2===stage.id||chStars(h.ch)>=h.need){st.own=1;joinLv(h);cc['h:'+h.id]=(cc['h:'+h.id]||0)+1;return{h,join:1}}return{h,wait:1}}
 function finish(win,retired){busy=true;const st=STORY[stage.id];
  const after=()=>{const rc=win?recruitCheck():null;save();if(rc&&(rc.join||rc.wait)&&RSTORY[rc.h.id]&&!rc.h.rc&&rc.h.join2!==stage.id)playDialog(rc.join?RSTORY[rc.h.id].join:RSTORY[rc.h.id].wait).then(()=>finishShow(win,retired,rc));else finishShow(win,retired,rc)};
  const chk=()=>win&&st&&st.choice&&typeof askChoice==='function'&&(!st.choice.cond||stoIf(st.choice.cond))&&!stoS().done[stage.id]?askChoice(stage.id,st.choice).then(after):after();
@@ -6474,7 +6478,7 @@ async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw
 const ntRwT=rw=>rw.k==='roll'?(rw.v>1?rw.v+' lanci bonus':'1 lancio bonus'):rw.k==='fic'?rw.v+' Fiches':qRw(rw).t;
 function ntRwShow(rw){return rw.k==='roll'?{...rw,t:ntRwT(rw),ic:'dado'}:qRw(rw)}/* qRw conosce anche le fiches (sotto) */
 function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'Rubina: +1 copia'}
- st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
+ st.own=1;joinLv(NT_HERO);
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
 /* premio finale; restituisce righe e carte da mostrare */
 function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];

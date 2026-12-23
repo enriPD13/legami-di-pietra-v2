@@ -153,7 +153,7 @@ async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw
 const ntRwT=rw=>rw.k==='roll'?(rw.v>1?rw.v+' lanci bonus':'1 lancio bonus'):rw.k==='fic'?rw.v+' Fiches':qRw(rw).t;
 function ntRwShow(rw){return rw.k==='roll'?{...rw,t:ntRwT(rw),ic:'dado'}:qRw(rw)}/* qRw conosce anche le fiches (sotto) */
 function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'Rubina: +1 copia'}
- st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
+ st.own=1;joinLv(NT_HERO);
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
 /* premio finale; restituisce righe e carte da mostrare */
 function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];

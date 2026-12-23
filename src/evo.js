@@ -46,6 +46,8 @@ if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[
   ['x','c'].forEach(v=>{const n=c.cards[v+':'+h.id]||0;if(n){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+n*VER[v].v;c.cards[v+':'+h.id]=0}});
   const e=Math.min(6,st.ev||0);if(e>0&&owned(h)){st.rk[e]=1;c.cards['h:'+h.id]=Math.max(0,(c.cards['h:'+h.id]||0)-1)}st.ev=0;
   if(st.ver==='x'||st.ver==='c')st.ver='h'});S.inv.forEach(x=>{if((x.s||0)>RKMAX)x.s=RKMAX});S.rk2=1;save()}
+/* reclute entrate oltre il tetto della loro rarità (prima prendevano il livello medio della squadra): si riportano al tetto (Comune = 30) */
+if(!S.lvcap1){HEROES.forEach(h=>{const st=S.heroes[h.id];if(owned(h)&&st.lv>RCAP[hrk(h)]){st.lv=RCAP[hrk(h)];st.exp=0}});S.lvcap1=1;save()}
 /* ---- animazione di evoluzione ---- */
 /* ---- dettaglio carta personaggio, con il tasto Evolvi ---- */
 function heroCardFace(h,v){return cardHTML(h,v==='v'?'v':'h')}

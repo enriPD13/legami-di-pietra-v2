@@ -168,7 +168,7 @@ let XM_FIRST=false;
 {const fs=finishShow;finishShow=function(win,retired,rc){const t=stage,r=fs(win,retired,rc);if(!(win&&t&&t.xm))return r;
  const X=xmS(),D=XM_D[t.xd],boss=!!t.boss,n=D.f*(boss?3:1)*(XM_FIRST?2:1),lines=['❄ +'+n+' Fiocchi di neve'+(XM_FIRST?' (prima vittoria ×2)':'')],cards=[];
  xmEarn(n).forEach(o=>{lines.push('🎁 Barra dei premi: '+o.t);if(o.card)cards.push(o)});
- if(t.xs===6){if(!owned(XM_BEF)){const st=S.heroes.befana;st.own=1;const av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length);if(st.lv<av){st.lv=Math.max(1,av);st.exp=0}
+ if(t.xs===6){if(!owned(XM_BEF)){const st=S.heroes.befana;st.own=1;joinLv(XM_BEF);
    ensureC().cards['h:befana']=(ensureC().cards['h:befana']||0)+1;lines.push('🧹 La Befana si unisce alla squadra!')}
   if(!X.got['m'+t.xd]){X.got['m'+t.xd]=1;X.tk++;lines.push('🎁 Premio del Re dei Topi: 1 Busta natalizia')}}
  if(t.xs===12){X.tk++;lines.push('🎁 Premio di Babbo Natale: 1 Busta natalizia');
