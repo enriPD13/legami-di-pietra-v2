@@ -61,3 +61,8 @@ Unisce: viaggio a tappe con scelte (1), nave da migliorare e spedizioni a tempo 
 - 23/12: Corsara estesa a 4 iniziali + 10 reclute marinare.
 - 23/12: prompt per Gemini della storia della Nave: design/prompt-nave-storia.txt
 - 23/12: testo di Gemini salvato; decisi sblocchi (cap. 1-6 alle epoche 8/13/18/23/28/33, Viaggio leggendario dopo l'epoca 50), pulsante bloccato, Rotte libere, Taglia della settimana, Conchiglie di vetro, Bottega del Porto, Busta Corsara.
+- 23/12: lotto completo delle immagini: `design/prompt-nave-perchance.txt` (115 prompt, avvio con `python tools/perchance_auto.py --lista nave`) e foglio di 24 icone per Gemini `design/prompt-nave-icone.txt`.
+
+## Icone
+Riusate (già nel gioco): oro, diamanti, energia, clessidre, carta, oggetto, tempo, frammenti (puzzle), avanti/indietro/casa, regole, scambio, effetti dei nemici (nfx_*), icone varianti (vic_*).
+Nuove dal foglio di Gemini, in ordine: 1 conchiglia (valuta), 2 provviste, 3 frammento di mappa, 4 materiali, 5 scafo, 6 vele, 7 cannoni, 8 stiva, 9 battaglia, 10 evento, 11 mercante, 12 tesoro, 13 tempesta, 14 cantiere, 15 boss della rotta, 16 porto, 17 spedizione, 18 taglia, 19 rotte libere, 20 alleato, 21 marinaio ferito, 22 capitolo bloccato, 23 pulsante della Nave, 24 icona Corsara (vic_corsara).

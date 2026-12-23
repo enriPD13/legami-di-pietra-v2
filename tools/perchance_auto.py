@@ -18,6 +18,7 @@ USO:
     python tools/perchance_auto.py                       riparte da dove era arrivato
     python tools/perchance_auto.py --dopo item_20686     riparte dal prompt dopo item_20686
     python tools/perchance_auto.py --blocchi 5           fa 5 blocchi e si ferma
+    python tools/perchance_auto.py --lista nave          usa design/prompt-nave-perchance.txt (ognuna ricorda il suo punto)
 
   Mentre lavora il mouse è suo: lascia Chrome aperto e visibile (con il pannello AutoGen e la scheda di Perchance)
   e non bloccare il PC. PER FERMARLO: sposta il mouse nell'angolo in alto a sinistra dello schermo, oppure Ctrl+C qui.
@@ -48,7 +49,10 @@ def leggi_conf():
 
 def salva_conf(c): json.dump(c, open(CONF, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-def prompt():
+def prompt(lista=''):
+    global LISTA, URL
+    if lista:
+        LISTA = os.path.join(os.path.dirname(QUI), 'design', f'prompt-{lista}-perchance.txt'); URL = f'https://raw.githubusercontent.com/enriPD13/legami-di-pietra-v2/main/design/prompt-{lista}-perchance.txt'
     if os.path.exists(LISTA): t = open(LISTA, encoding='utf-8').read(); print('Prompt da', LISTA)
     else: t = urllib.request.urlopen(URL, timeout=60).read().decode('utf-8'); print('Prompt scaricati da GitHub')
     return [p.strip() for p in t.split('\n\n') if p.strip()]
@@ -170,14 +174,14 @@ def aspetta_fine(c):
     return 'troppo lungo'
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--calibra', action='store_true'); ap.add_argument('--dopo'); ap.add_argument('--blocchi', type=int, default=0)
+    ap = argparse.ArgumentParser(); ap.add_argument('--calibra', action='store_true'); ap.add_argument('--dopo'); ap.add_argument('--blocchi', type=int, default=0); ap.add_argument('--lista', default='')
     a = ap.parse_args()
     if a.calibra: return calibra()
     c = leggi_conf()
     if not all(k in c for k in ('box', 'start', 'stato')): sys.exit('Prima fai la calibrazione:  python tools/perchance_auto.py --calibra')
     if not (os.path.exists(TPL_START) and os.path.exists(TPL_FERMO) and os.path.exists(TPL_CODA) and 'dbox' in c and 'barra' in c): sys.exit('Rifai la calibrazione:  python tools/perchance_auto.py --calibra')
-    P = prompt()
-    dopo = (a.dopo or c.get('ultimo') or '').lower().replace('item', 'item_').replace('item__', 'item_')
+    P = prompt(a.lista); KU = 'ultimo_' + a.lista if a.lista else 'ultimo'
+    dopo = (a.dopo or c.get(KU) or '').lower().replace('item', 'item_').replace('item__', 'item_')
     i = 0
     if dopo:
         k = next((j for j, p in enumerate(P) if nome(p) == dopo), None)
@@ -196,11 +200,11 @@ def main():
                 print('   il batch non è partito, riprovo')
             if esito == 'non partito': sys.exit('   non parte: controlla Chrome (in Perchance c\'è il pulsante generate?) e rifai la calibrazione se hai spostato la finestra')
             print('   ' + ('fatto' if esito == 'finito' else 'più lungo del previsto, passo al blocco dopo'))
-            i += len(b); fatti += 1; c['ultimo'] = nome(b[-1]); salva_conf(c)
+            i += len(b); fatti += 1; c[KU] = nome(b[-1]); salva_conf(c)
             time.sleep(3)
     except (KeyboardInterrupt, pyautogui.FailSafeException):
         print('\nFermato.')
-    print(f'Ultimo prompt completato: {c.get("ultimo", "-")} (si riparte da lì)')
+    print(f'Ultimo prompt completato: {c.get(KU, "-")} (si riparte da lì)')
 
 if __name__ == '__main__':
     main()
