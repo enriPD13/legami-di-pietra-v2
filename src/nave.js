@@ -71,7 +71,7 @@ function navPorto(){navS();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.e
  $('nvGuide').onclick=navGuide;$('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
 function navDiario(){const N=navS();
  navPage(`${navHead('Il diario di bordo')}<p class="note shn">«Ho trovato questo quaderno tra le assi marce di un molo che non esiste più…» — Lumen</p><div class="nvcaps">${NAVE_CAP.map((n,i)=>{const open=chDone(NAVE_REQ[i]),prev=N.cap>=i,done=N.cap>i;
-  return`<div class="nvcap${done?' done':''}${open&&prev?'':' lk'}"${open&&prev?` data-c="${i}" role="button"`:''}><span class="nvn">${i<6?i+1:'★'}</span><span><b>${esc(n)}</b><small>${done?'Completato · rigioca la rotta':!open?`Dopo l'epoca ${NAVE_EPO[i]} della storia`:!prev?'Prima completa il capitolo precedente':'Salpa · 1 Provviste'}</small></span>${open&&prev?navIco('rotte'):navIco('bloccato')}</div>`}).join('')}</div>`,navPorto);
+  return`<div class="nvcap${done?' done':''}${open&&prev?'':' lk'}"${open&&prev?` data-c="${i}" role="button"`:''}><span class="nvn">${i<6?i+1:'★'}</span><span><b>${esc(n)}</b><small>${done?'Completato · rigioca la rotta':!open?`Dopo l'epoca ${NAVE_EPO[i]} della storia`:!prev?'Prima completa il capitolo precedente':'Salpa · 1 Provviste'}</small></span>${open&&prev?navIco('rotte'):navIco('bloccato')}</div>`}).join('')}</div>`,navPorto);$('pkov').querySelector('.nvpg').classList.add('nvdia');
  $('pkov').querySelectorAll('.nvcap[data-c]').forEach(b=>b.onclick=()=>navSail(+b.dataset.c))}
 /* Cantiere */
 function navYard(){const N=navS();
@@ -331,7 +331,7 @@ function navMap(){const N=navS(),T=navTm(),all=T.o.every(Boolean);
  {const f=navGo;navGo=function(k){if(k==='ev')qe('nv_ev');return f(k)}}
  {const fi=finish;finish=function(win,retired){if(win&&stage&&stage.nv)qe('nv_bat');return fi(win,retired)}}
  document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('[data-up]');if(t&&!t.disabled){const m=navS().mat;setTimeout(()=>{if(navS().mat<m)qe('nv_yard')},0)}},true);
- {const ev0=evShop;evShop=function(o){if(o&&o.title==='Bottega del Porto'&&!o.qx){o.qx=1;const b=o.buy;o.buy=id=>{const s0=navS().sh;const r=b(id);if(navS().sh<s0)qe('nv_shop');return r}}return ev0(o)}}}
+ {const ev0=evShop;evShop=function(o){const nv=o&&o.title==='Bottega del Porto';if(nv&&!o.qx){o.qx=1;const b=o.buy;o.buy=id=>{const s0=navS().sh;const r=b(id);if(navS().sh<s0)qe('nv_shop');return r}}const r=ev0(o);if(nv){const pg=$('pkov').querySelector('.ntcas');if(pg)pg.classList.add('nvpg')}return r}}}
 {const q=qRw;qRw=function(r){if(r&&r.k==='nvsh')return{...r,t:r.v+' Conchiglie di vetro',ic:'nvsh'};if(r&&r.k==='nvmat')return{...r,t:r.v+' Materiali per la nave',ic:'nvmat'};if(r&&r.k==='nvpv')return{...r,t:r.v+(r.v>1?' Provviste':' Provviste'),ic:'nvpv'};return q(r)}}
 {const gr=giveRw;giveRw=async function(rw){const N=navS();if(rw&&rw.k==='nvsh'){N.sh+=rw.v;save();return null}if(rw&&rw.k==='nvmat'){N.mat+=rw.v;save();return null}if(rw&&rw.k==='nvpv'){N.pv=Math.min(9,N.pv+rw.v);save();return null}return gr(rw)}}
 {const ri=rwIc;rwIc=rw=>{const m={nvsh:'conchiglia',nvmat:'materiali',nvpv:'provviste'}[rw.ic];return m?`<span class="dic dien">${navIco(m)}</span>`:ri(rw)}}
