@@ -1651,5 +1651,5 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .nvbot .nvsail{grid-column:auto}
 /* Nave: niente spazio vuoto in alto (la regola .ntcas .shn{margin-top:150px} è per il Casinò), velo scuro su tutto lo sfondo */
 .ntcas.nvpg .shn{margin-top:4px}
-.ntcas.casart.nvpg{background:linear-gradient(180deg,#0b0618b8 0,#0b0618a0 35%,#0b0618c8 100%),var(--evbg) center top/cover no-repeat;background-blend-mode:normal}
+.ntcas.casart.nvpg{background:linear-gradient(180deg,#0b061870 0,#0b061850 35%,#0b061890 100%),var(--evbg) center top/cover no-repeat;background-blend-mode:normal}
 .nvdia .nvcaps{gap:6px}.nvdia .nvcap{padding:8px 12px}.nvdia{overflow:hidden}
