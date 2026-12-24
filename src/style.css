@@ -1653,3 +1653,6 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntcas.nvpg .shn{margin-top:4px}
 .ntcas.casart.nvpg{background:linear-gradient(180deg,#0b061870 0,#0b061850 35%,#0b061890 100%),var(--evbg) center top/cover no-repeat;background-blend-mode:normal}
 .nvdia .nvcaps{gap:6px}.nvdia .nvcap{padding:8px 12px}.nvdia{overflow:hidden}
+/* la nave del Porto sta sopra i riquadri laterali e può allargarsi sotto di loro */
+.nvhome .nvport{position:relative}.nvhome .nvport .nvship{position:relative;z-index:3;pointer-events:none;overflow:visible}
+.nvhome .nvport .nvship img{width:140%;max-width:none;margin:0 -20%;max-height:50vh}
