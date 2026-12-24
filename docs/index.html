@@ -1675,10 +1675,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.985 · aggiornato il 24/12/2026 02:14</div>
+<div id="verTag">v2.986 · aggiornato il 24/12/2026 02:20</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261224021416';if(location.protocol==='file:')return;
+(function(){var B='20261224022018';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -7469,7 +7469,7 @@ function navHead(title,back){const N=navS();return`<div class="ntch2"><button ty
  <div class="nvres"><span title="Provviste">${navIco('provviste')}<b>${N.pv}/${NAVE_PV_MAX}</b><small>${navPvNext()}</small></span><span title="Materiali">${navIco('materiali')}<b>${N.mat}</b></span><span title="Frammenti di mappa">${navIco('mappa')}<b>${N.mp}</b></span></div>`}
 function navPage(html,back){const ov=$('pkov');ov.innerHTML=`<div class="ntcas casart nvpg" style="--evbg:url(img/nave_porto.jpg)">${html}</div>`;ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('nvBack').onclick=back||(()=>{ov.classList.remove('on');ov.innerHTML='';navBadge()})}
-function navPorto(){navS();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length,tg=typeof navTgOpen==='function'&&navTgOpen(),tgd=tg&&navTgDone();
+function navPorto(){navS();if(typeof navShipCards==='function')navShipCards();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length,tg=typeof navTgOpen==='function'&&navTgOpen(),tgd=tg&&navTgDone();
  const tile=(id,ic,n,sub,dot)=>`<button type="button" class="nvtile${dot?' dot':''}" id="${id}">${navIco(ic)}<b>${n}</b><small>${sub}</small></button>`;
  navPage(`${navHead('Il Porto')}
  <div class="nvport">
@@ -7490,7 +7490,7 @@ function navYard(){const N=navS();
   return`<div class="nvpart">${navIco(NAVE_PICO[k])}<div><b>${n} <small>liv. ${l}/5</small></b><p>${d}</p><div class="nvpips">${[0,1,2,3,4].map(i=>`<i class="${i<l?'on':''}"></i>`).join('')}</div></div>
    ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}>${navIco('materiali')}${c[0]} ${navIco('conchiglia')}${c[1]}</button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
  document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const k=b.dataset.up,l=N.lv[k],c=NAVE_COST[l];if(!c||N.mat<c[0]||N.sh<c[1])return;const st0=navStage();
-  N.mat-=c[0];N.sh-=c[1];N.lv[k]++;save();toast(NAVE_PARTS.find(p=>p[0]===k)[1]+' al livello '+N.lv[k]+(navStage()>st0?' · la nave cambia aspetto!':''));navYard()})}
+  N.mat-=c[0];N.sh-=c[1];N.lv[k]++;save();if(navStage()>st0)navShipCards();toast(NAVE_PARTS.find(p=>p[0]===k)[1]+' al livello '+N.lv[k]+(navStage()>st0?' · la nave cambia aspetto!':''));navYard()})}
 /* Spedizioni: una squadra di 1-3 eroine fuori formazione. La forza (livello + equipaggiamento, rispetto al punto della storia)
    decide la probabilità di tornare con il bottino pieno e quanto è ricco; chi è in mare non può entrare in squadra fino al rientro. */
 const NAVE_SPQ=[1.2,2,2.8],NAVE_SPH=3;/* forza richiesta per 2/4/8 ore; eroine per scialuppa */
@@ -7533,11 +7533,12 @@ function navShop(){const N=navS(),c=ensureC().cards,miss=NAVE_CORS.filter(id=>CA
  evShop({title:'Bottega del Porto',cur:navIco('conchiglia'),n:N.sh,bg:'img/nave_porto.jpg',note:'Le Conchiglie di vetro si trovano in viaggio e con le spedizioni.',back:navPorto,
   sections:[{h:'Busta Corsara',sub:miss.length?`${miss.length} costumi Corsara da trovare`:'Hai tutte le Corsare: ogni busta dà una copia',items:[{id:'busta',n:'Busta Corsara',sub:'Una carta variante Corsara a caso',price:NAVE_BUSTA,img:ARTF.has('nave_busta_corsara.jpg')?'img/nave_busta_corsara.jpg':null,ic:'🏴‍☠️',col:'#c88aff'}]},
    {h:'Provviste',sub:`al massimo ${NAVE_PVB_MAX} al giorno`,items:[{id:'pv',n:'Provviste extra',sub:`Oggi: ${N.pvb}/${NAVE_PVB_MAX}`,price:NAVE_PVB_COST,ic:'🍞',dis:N.pvb>=NAVE_PVB_MAX||N.pv>=9}]},
+   {h:'La Vetraia d\'Ossa',sub:'carte degli aspetti della nave già raggiunti',items:[1,2,3,4].filter(i=>CARD['vs:'+i]&&!(c['vs:'+i]>0)&&navStage()>=i).map(i=>({id:'vs:'+i,n:CARD['vs:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['vs:'+i].img}))},
    {h:'Ricordi di Vespero',sub:'si vendono dopo aver finito il loro capitolo',items:vsp.filter(i=>N.cap>=i).map(i=>({id:'ve:'+i,n:CARD['ve:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['ve:'+i].img}))}],
   buy:id=>{let price=id==='busta'?NAVE_BUSTA:id==='pv'?NAVE_PVB_COST:NAVE_VSP;if(N.sh<price)return;
    if(id==='busta'){N.sh-=price;const pool=miss.length?miss:NAVE_CORS.filter(x=>CARD['k:'+x]);const pk=pool[Math.random()*pool.length|0],cd=CARD['k:'+pk],r=grant(cd);save();navCard(cd,r&&r.isNew);return}
    if(id==='pv'){if(N.pvb>=NAVE_PVB_MAX)return;N.sh-=price;N.pvb++;N.pv++;save();toast('+1 Provviste');navShop();return}
-   if(/^ve:/.test(id)){N.sh-=price;grant(CARD[id]);save();toast('Nuovo Ricordo di Vespero nell\'album');navShop()}}})}
+   if(/^(ve|vs):/.test(id)){N.sh-=price;grant(CARD[id]);save();toast('Nuova carta speciale nell\'album');navShop()}}})}
 function navCard(cd,isNew){navPage(`${navHead(isNew?'Nuova Corsara!':'Busta Corsara')}<div class="nvcard">${cardFace(cd)}</div>
  <p class="note shn">${isNew?'Il costume è nell\'album, in Varianti › Corsara. Indossalo dalla scheda del personaggio.':'Ce l\'avevi già: vale una copia per la fusione.'}</p><div class="nvmenu"><button type="button" class="nvbtn big" id="nvAgain"><span><b>Torna alla Bottega</b></span></button></div>`,navShop);$('nvAgain').onclick=navShop}
 
@@ -7755,6 +7756,11 @@ QCHEST.forEach((C,i)=>{const rw=C.rw;C.rw=()=>rw().concat(navOpen()?[{k:'nvsh',v
    già reclutate), Ricordi di Vespero e le carte dell'equipaggio della Vetraia d'Ossa. */
 const NAVE_CREW=[['teo','Capitano Teo'],['tiro','Tiro'],['mirella','Mirella Vane'],['corvo','Corvo Basso'],['odoardo','Odoardo Fiori'],['soraia','Soraia Kael']];
 if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='nv'))SPX_G.push(['nv','Equipaggio della Vetraia']);
+/* carte speciali della nave: «La Vetraia d'Ossa» nei 4 aspetti (nave_carta_stadio1-4.jpg). Si ottengono quando la nave raggiunge
+   quell'aspetto al Cantiere (il primo all'apertura del Porto), si comprano in Bottega se mancano ed escono nell'espansione della Nave */
+const NAVE_SHIPC=['La Vetraia d\'Ossa · Varo','La Vetraia d\'Ossa · Brigantino','La Vetraia d\'Ossa · Costole di vetro','La Vetraia d\'Ossa · Leggenda'];
+NAVE_SHIPC.forEach((n,i)=>{if(ARTF.has('nave_carta_stadio'+(i+1)+'.jpg'))addCard({id:'vs:'+(i+1),t:'npc',r:6+(i===3),n,img:'img/nave_carta_stadio'+(i+1)+'.jpg',pack:[],cat:'spec',grp:'nv',cap:'La Nave dell\'Avventura · aspetto '+(i+1)+' di 4'})});
+function navShipCards(){const st=navStage(),c=ensureC().cards,got=[];for(let i=1;i<=st;i++){const cd=CARD['vs:'+i];if(cd&&!(c[cd.id]>0)){grant(cd);got.push(cd)}}if(got.length){save();setTimeout(()=>toast('Nuova carta speciale: '+got.map(x=>x.n).join(', ')),400)}return got}
 NAVE_CREW.forEach(([k,n])=>{if(ARTF.has('nave_'+k+'_carta.jpg'))addCard({id:'nv:'+k,t:'npc',r:6,n,img:'img/nave_'+k+'_carta.jpg',pack:[],cat:'spec',grp:'nv',cap:'La Nave dell\'Avventura · equipaggio'})});
 for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,e=EN[key];if(!e||CARD['m:'+key])return;
  addCard({id:'m:'+key,t:k==='b'?'boss':'mob',r:k==='b'?3:k===2?2:1,n:e.n,img:'img/spr_'+key+'.webp?v=17',pack:[],ch:'NV'+c,cat:'best'})});
@@ -7762,7 +7768,7 @@ for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{const key='nv'+c+'_'+k,e=EN[key];if
  const ill=k=>ARTF.has('ill_'+k+'.jpg')?'img/ill_'+k+'.jpg':'img/spr_'+k+'.webp?v=17';
  P.tri=[ARTF.has('nave_corsara_brace_carta.jpg')?'img/nave_corsara_brace_carta.jpg':ill('nv1_0'),ill('nv1_b'),ill('nv3_1')];P.arts=[P.tri[1],P.tri[0],P.tri[2]];
  const ji=PACKS.findIndex(x=>x.id==='jolly');PACKS.splice(ji<0?PACKS.length:ji,0,P);
- CARDS.forEach(x=>{if(/^(m:nv\d_|k:|ve:|nv:)/.test(x.id)||(x.t==='item'&&ITEM[x.item]&&ITEM[x.item].ev==='nave'))if(!x.pack.includes('nave'))x.pack.push('nave')})}
+ CARDS.forEach(x=>{if(/^(m:nv\d_|k:|ve:|nv:|vs:)/.test(x.id)||(x.t==='item'&&ITEM[x.item]&&ITEM[x.item].ev==='nave'))if(!x.pack.includes('nave'))x.pack.push('nave')})}
 {const po=packOpenOk;packOpenOk=function(P){if(P&&P.nave)return navOpen();return po(P)}}
 /* Album: gruppi della Nave nel Bestiario e nell'Equipaggiamento */
 {const ag=albGroups;albGroups=function(cat){let G=ag.apply(this,arguments);
@@ -7805,7 +7811,7 @@ function navGuideTxt(){const pv=NAVE_PV_MS/36e5,ic=navIco;return[
  ['taglia','La Taglia della settimana',`<p>Si apre dopo il <b>capitolo 3</b>. Ogni settimana (da lunedì) c'è un boss ricercato, preso a turno tra i capitoli che hai già finito, più forte del solito (vita +${Math.round((NAVE_TG_HP-1)*100)}%, attacco +${Math.round((NAVE_TG_AT-1)*100)}%). Costa 1 Provviste a tentativo.</p>
   <p>La prima vittoria della settimana dà una <b>Busta Corsara</b>, un <b>pezzo del set del Mare</b> e 60 Conchiglie; le successive 20 Conchiglie.</p>`],
  ['mappa','La Mappa del tesoro',`<p>19 esagoni coperti dalla nebbia: ognuno costa <b>1 frammento di mappa</b>. Sotto ci sono il <b>Cuore del tesoro</b> (150 Conchiglie e una Busta Corsara), pezzi del set del Mare, una Busta Corsara, Conchiglie, materiali, oro, Frammenti di ricordo e Provviste. Scoperta tutta, Lumen ne disegna una nuova.</p>`],
- ['tesoro','Carte, premi e missioni',`<ul><li><b>Album</b>: Bestiario della Nave (equipaggi e boss di ogni capitolo), Speciali › Ricordi di Vespero ed Equipaggio della Vetraia, Varianti › Corsara, Equipaggiamento › Set del Mare.</li>
+ ['tesoro','Carte, premi e missioni',`<ul><li><b>Album</b>: Bestiario della Nave (equipaggi e boss di ogni capitolo), Speciali › Ricordi di Vespero ed Equipaggio della Vetraia (con le 4 carte della nave, una per aspetto: si ottengono migliorando la nave al Cantiere), Varianti › Corsara, Equipaggiamento › Set del Mare.</li>
   <li><b>Buste</b>: l'<b>Espansione · La Nave dell'Avventura</b> contiene tutte queste carte (le Corsare solo delle eroine già reclutate).</li>
   <li><b>Missioni del giorno</b>: 4 missioni speciali della Nave in fondo alla lista, con premi propri.</li>
   <li><b>Forzieri delle missioni</b>: danno anche Conchiglie (e Provviste nel 3° e nel 5°).</li>

@@ -8,7 +8,7 @@ CHECK=r"""(()=>{const out=[];const EVOK=new Set(['natale','dadi']);
   if(c.cat==='best')out.push(c.id);
   else if(c.cat==='hero'&&c.t==='hero'){const h=HERO[c.hero];if(h&&!h.guest&&!h.ev&&!(typeof h.ch==='string'&&/^K/.test(h.ch))&&c.id.startsWith('h:'))out.push(c.id)}
   else if(c.t==='item'){const it=ITEM[c.item];if(it&&!EVOK.has(it.ev))out.push(c.id)}
-  else if(/^(k:|ve:|nv:)/.test(c.id))out.push(c.id)});
+  else if(/^(k:|ve:|nv:|vs:)/.test(c.id))out.push(c.id)});
  const noCard=[];for(let c=1;c<=7;c++)[0,1,2,'b'].forEach(k=>{if(EN['nv'+c+'_'+k]&&!CARD['m:nv'+c+'_'+k])noCard.push('nv'+c+'_'+k)});
  return JSON.stringify({senza_busta:out.slice(0,20),n:out.length,bestiario_mancante:noCard,nave:CARDS.filter(c=>c.pack.includes('nave')).length})})()"""
 async def m():
