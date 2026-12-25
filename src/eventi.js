@@ -70,7 +70,7 @@ const xmMissing=()=>XM_ITEMS.filter(it=>!S.inv.some(x=>x.id===it.id));
 const xmPiece=()=>{const l=xmMissing(),p=l.length?l:XM_ITEMS;return p[Math.random()*p.length|0]};
 
 /* ---- costumi natalizi delle 4 eroine iniziali ---- */
-const XM_SKIN=[['brace','Brace in rosso Natale'],['nerea','Nerea dei ghiacci'],['silvana','Silvana del vischio'],['aurea','Aurea della stella']];
+const XM_SKIN=[['brace','Brace in rosso Natale'],['nerea','Nerea dei ghiacci'],['silvana','Silvana del vischio'],['aurea','Aurea della stella'],['rubina','Rubina dei sonagli']];
 const skinOn=h=>!!(h&&S.heroes[h.id]&&S.heroes[h.id].cos==='x'&&S.ev&&S.ev.natale&&S.ev.natale.skin[h.id]);/* costume indossato: S.heroes[id].cos (costumi.js) */
 const skinCard=id=>xmArt('xm_'+id+'Card.jpg')?'img/xm_'+id+'Card.jpg':null,skinChibi=id=>xmArt('spr_xm_'+id+'.webp')?'img/spr_xm_'+id+'.webp':null;
 {const ha=heroArt;heroArt=function(h){return skinOn(h)&&hver(h)!=='v'&&skinCard(h.id)?skinCard(h.id):ha(h)}}
@@ -209,7 +209,7 @@ function xmShop(){closeModal();const X=xmS(),SN='<b class="xmfi">❄</b>',OIC={p
 
 /* ---- Costumi: indossa / togli ---- */
 function xmSkins(){$('pkov').classList.remove('on');const X=xmS();
- $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Costumi natalizi</h2><p class="note">Le 4 eroine iniziali in abito natalizio. Mentre lo indossano: +5% Attacco e Vita. Si comprano nel Negozio natalizio e restano tuoi anche dopo l'evento.</p>
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Costumi natalizi</h2><p class="note">Le eroine in abito natalizio (Rubina arriva con il Regalo di Natale). Mentre lo indossano: +5% Attacco e Vita. Si comprano nel Negozio natalizio e restano tuoi anche dopo l'evento.</p>
  <div class="xmshop">${XM_SKIN.map(([id,n])=>{const have=X.skin[id],on=S.heroes[id].cos==='x';return`<button type="button" class="xmit" data-w="${id}"${have?'':' disabled'}><span class="xmart"${skinCard(id)?` style="background-image:url(${skinCard(id)})"`:''}>${skinCard(id)?'':'🎄'}</span><b>${esc(n)}</b><small>${!have?'Nel negozio · ❄ '+XM_SKIN_COST:on?'Indossato ✔ · tocca per toglierlo':'Tocca per indossarlo'}</small></button>`}).join('')}</div>
  ${XM_SKIN.some(([id])=>!skinCard(id))?'<p class="note">Le illustrazioni dei costumi sono in arrivo: il bonus vale già.</p>':''}`;
  $('modal').classList.add('on','big');$('cls').onclick=()=>{closeModal();openXmas()};
@@ -293,3 +293,27 @@ function xmLobby(){const lob=document.querySelector('#v-lobby .lob');if(!lob)ret
  return h+`<div class="alb"><h3><i style="background:#e8202a"></i>Evento · Set natalizio<span>${l.filter(hasCard).length} / ${l.length}</span></h3>${itemAlbum(l)}</div>`}}
 
 
+
+/* ================= Regalo di Natale (25 dicembre 2026, dalle 12:00 ora del telefono, fino all'Epifania) =================
+   Un pacchetto gratuito per tutti, una volta sola: costume e carta di Rubina Natalizia + tante sorprese.
+   Pulsante regalo nella schermata principale finché non è aperto. Stato in S.ev.natale.gift26. */
+const XG_FROM=new Date(2026,11,25,12,0,0).getTime(),XG_TO=new Date(2027,0,7,0,0,0).getTime();
+const xgOn=()=>{const n=Date.now();return n>=XG_FROM&&n<XG_TO&&!xmS().gift26};
+function xgList(){const g=Math.round(pwGold(Math.max(10,typeof hellRef==='function'?hellRef():10))*6/100)*100,L=[{k:'dia',v:200},{k:'gold',v:g},{k:'en',v:100},{k:'hg',v:3},{k:'dado',v:5},{k:'fic',v:100}];
+ if(typeof navOpen==='function'&&navOpen())L.push({k:'nvsh',v:100},{k:'nvpv',v:2});return L}
+async function xgOpen(){const X=xmS();if(X.gift26)return;X.gift26=1;X.skin.rubina=1;X.fio=(X.fio||0)+150;save();xgBtn();
+ const ov=$('pkov');ov.innerHTML=`<div class="xgbox"><div class="xgsnow"></div><div class="xgin"><h2>Buon Natale!</h2><p>Un regalo per tutte le Custodi delle Pietre.</p><div class="xggift" id="xgGift">🎁</div><small>Tocca il pacco per aprirlo</small></div></div>`;ov.classList.add('on');
+ if(typeof xmSnowCanvas==='function')try{xmSnowCanvas(ov.querySelector('.xgsnow'))}catch(e){}
+ await new Promise(r=>$('xgGift').onclick=()=>{$('xgGift').classList.add('pop');setTimeout(r,650)});
+ const L=xgList(),cards=[];for(const rw of L){const c=await giveRw(rw);if(c)cards.push(c)}
+ const shown=L.map(r=>({...r,...qRw(r)})).concat([{k:'x',t:'150 Fiocchi di neve',ic:'snow'}]);
+ await rwPop(shown,'Il Regalo di Natale');
+ const cd=CARD['n:rubina'];if(cd){const r=grant(cd);cards.unshift(r&&r.card?r:{card:cd,isNew:true,note:'Costume natalizio · indossalo dalla scheda di Rubina'})}
+ const xs=XM_ITEMS.filter(it=>!S.inv.some(x=>x.id===it.id)),it=(xs.length?xs:XM_ITEMS)[Math.random()*(xs.length||XM_ITEMS.length)|0];if(it){grant(CARD['i:'+it.id]);cards.push({card:CARD['i:'+it.id],isNew:true,note:'Set natalizio'})}
+ for(let i=0;i<3;i++){const c=await giveRw({k:'card',v:[4,6]});if(c)cards.push(c)}
+ save();if(cards.length)await cardReveal(cards,{title:'Le sorprese del Regalo',chest:1});ov.classList.remove('on');ov.innerHTML='';
+ if(!owned(HERO.rubina))setTimeout(()=>toast('Il costume è tuo: Rubina lo indosserà quando la vinci a Non t\'arrabbiare'),400)}
+function xgBtn(){const h=document.querySelector('#v-lobby .lob');if(!h)return;let b=$('xgBtn');if(!xgOn()){if(b)b.remove();return}
+ if(!b){b=document.createElement('button');b.type='button';b.id='xgBtn';b.className='xgbtn';b.innerHTML='<span>🎁</span><b>Regalo di Natale</b>';b.onclick=xgOpen;h.appendChild(b)}}
+xgBtn();setInterval(xgBtn,30000);
+{const ri=rwIc;rwIc=rw=>rw.ic==='snow'?'<span class="dic dien" style="font-size:34px;color:#cfefff">❄</span>':ri(rw)}

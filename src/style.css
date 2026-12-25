@@ -1656,3 +1656,13 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 /* la nave del Porto sta sopra i riquadri laterali e può allargarsi sotto di loro */
 .nvhome .nvport{position:relative}.nvhome .nvport .nvship{position:relative;z-index:3;pointer-events:none;overflow:visible}
 .nvhome .nvport .nvship img{width:140%;max-width:none;margin:0 -20%;max-height:50vh}
+/* Regalo di Natale */
+.xgbtn{position:absolute;left:12px;top:192px;z-index:6;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 10px 6px;border-radius:16px;border:2px solid #ffd36b;background:linear-gradient(#c8102e,#7a0a1c);color:#fff;box-shadow:0 0 18px #ffd36b88,0 6px 14px #0008;animation:xgb 1.6s ease-in-out infinite;cursor:pointer}
+.xgbtn span{font-size:34px;line-height:1}.xgbtn b{font:900 11px Nunito;white-space:nowrap}
+@keyframes xgb{0%,100%{transform:rotate(-4deg) scale(1)}50%{transform:rotate(4deg) scale(1.06)}}
+.xgbox{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#7a0a1ccc,#12061ef2)}
+.xgsnow{position:absolute;inset:0;pointer-events:none}
+.xgin{position:relative;text-align:center;color:#fff;padding:20px}.xgin h2{font:900 34px Cinzel,serif;color:#ffd36b;text-shadow:0 3px 8px #000}.xgin p{font:700 15px Nunito;margin:6px 0 18px}
+.xggift{font-size:120px;line-height:1;cursor:pointer;filter:drop-shadow(0 10px 20px #000a);animation:xgb 1.2s ease-in-out infinite}
+.xggift.pop{animation:xgpop .65s ease-in forwards}@keyframes xgpop{40%{transform:scale(1.3) rotate(-8deg)}100%{transform:scale(0);opacity:0}}
+.xgin small{display:block;margin-top:10px;font:700 12px Nunito;color:#ffe9b8}
