@@ -8,7 +8,7 @@
 2. **Generazione a lotti su Perchance:** per ogni capitolo ci sono lotti pronti in `design/prompt/` da al massimo 10 prompt, tutti in forma Portrait: `cNN_lotto1_essenziale.txt` (sfondo, mappa, nemici, boss, chibi e carta della recluta: basta questo per vedere il capitolo nel gioco), `cNN_lotto2_carte.txt` (carte del Bestiario, Suprema, Variante 1), `cNN_lotto3_set.txt` (set e ritratti dei comprimari), prompt numerati da 1 per tutto il capitolo e che cominciano con il codice del file (es. «c04 mob0»: l'estensione usa l'inizio del prompt come nome del file, così Claude riconosce ogni immagine), con l'elenco numero → nome del file in `cNN_nomi.txt`. Si incollano in un'estensione di automazione di Perchance (es. «Perchance Automation» per Chrome, gratuita) che genera e scarica tutto nella cartella Download. Art Style: Painted Anime.
 3. **Scelta:** se per un prompt escono più immagini, si tiene la migliore: la più sexy per le donne (sempre entro le regole), la più aggressiva per gli uomini.
 4. **Consegna:** basta dire a Claude «capitolo NN pronto». Claude prende i file dalla cartella Download (collegata), li ritaglia, li scontorna, li converte nei formati del gioco, li carica su GitHub (`docs/img/`) e li collega al gioco.
-**Totale: 2120 immagini da generare in 101 capitoli** (circa 21 per capitolo), più quelle ricavate per ritaglio.
+**Totale: 2128 immagini da generare in 101 capitoli** (circa 21 per capitolo), più quelle ricavate per ritaglio.
 
 5. Le immagini segnate *(ritaglio)* non si generano: Claude le ricava da quelle indicate.
 
@@ -661,11 +661,23 @@
   ```
   sandalpunk Mesopotamia warrior equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: mace or axe, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c09_set_guerriero** · Set dello Schiaccianoci · Guerriero rosso · Leggendario · arma: Sciabola
+  ```
+  sandalpunk Mesopotamia warrior equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 - [ ] **c09_set_mago** · Set dell'Oracolo di Babilonia · Mago blu · Epico · arma: Tavole del destino
   ```
   sandalpunk Mesopotamia mage equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: spellbook or tablet, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c09_set_mago** · Set della Stella Cometa · Mago blu · Leggendario · arma: Palla di neve
+  ```
+  sandalpunk Mesopotamia mage equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 - [ ] **c09_set_arciere** · Set del Carro alato · Arciere verde · Leggendario · arma: Balestra a ingranaggi
+  ```
+  sandalpunk Mesopotamia archer equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
+- [ ] **c09_set_arciere** · Set della Renna Polare · Arciere verde · Leggendario · arma: Arco di vischio
   ```
   sandalpunk Mesopotamia archer equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
@@ -673,8 +685,16 @@
   ```
   sandalpunk Mesopotamia rogue equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c09_set_ladro** · Set dell'Elfo Furtivo · Ladro giallo · Leggendario · arma: Pugnale di zucchero
+  ```
+  sandalpunk Mesopotamia rogue equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
+- [ ] **c09_set_ladro** · Set della Dama dei Dadi · Ladro giallo · Leggendario · arma: Dadi della Dama
+  ```
+  sandalpunk Mesopotamia rogue equipment set, made with the materials and craft typical of sandalpunk Mesopotamia, brass gears, winged bull machines, cedar forest, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 
-*Totale capitolo: 21 immagini da generare.*
+*Totale capitolo: 26 immagini da generare.*
 
 ---
 
@@ -1180,12 +1200,6 @@
   Maitreyi, mage hero, outfit dominated by blue, beautiful adult woman, South Asian, warm brown skin, long black hair, dark eyes, square jaw, large round eyes, strong roman nose, messy bob, painted dots under the eyes, cute and confident, setting: Axial Age India, forest hermitages, Mauryan war elephants, Ganges, alternative festive outfit, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
   ```
 
-### Altri personaggi che parlano
-- [ ] **c14_budai** · ritratto (9 battute)
-  ```
-  Budai, il Monaco Ridente, from Axial Age India, forest hermitages, Mauryan war elephants, Ganges, half-body portrait, anime fantasy style, expressive face, soft background, portrait format 2:3, no text
-  ```
-
 ### Set di armature
 - [ ] **c14_set_guerriero** · Set del Kshatriya · Guerriero rosso · Epico · arma: Spada khanda
   ```
@@ -1204,7 +1218,7 @@
   Axial Age India rogue equipment set, made with the materials and craft typical of Axial Age India, forest hermitages, Mauryan war elephants, Ganges, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 
-*Totale capitolo: 22 immagini da generare.*
+*Totale capitolo: 21 immagini da generare.*
 
 ---
 
@@ -1796,23 +1810,23 @@
 ### Recluta · Orazio Coclite (Guerriero rosso, Argento, abilità «Il ponte Sublicio»)
 - [ ] **c20_recluta_carta** · carta (da qui ritratto e ritaglio per i dialoghi)
   ```
-  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, wiry build, curly hair, thick mustache, one milky scarred eye, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, square jaw, hooded eyes, small upturned nose, young adult, tall slender build, curly hair, sideburns and stubble, broken nose, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_chibi** · chibi di battaglia (stesso costume della carta)
   ```
-  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, wiry build, curly hair, thick mustache, one milky scarred eye, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, square jaw, hooded eyes, small upturned nose, young adult, tall slender build, curly hair, sideburns and stubble, broken nose, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
   ```
 - [ ] **c20_recluta_suprema** · Mossa Suprema: «Il ponte Sublicio»
   ```
-  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, wiry build, curly hair, thick mustache, one milky scarred eye, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
+  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, square jaw, hooded eyes, small upturned nose, young adult, tall slender build, curly hair, sideburns and stubble, broken nose, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, unleashing a spectacular special attack, a sweeping strike that hits every enemy, red energy effects, epic anime key visual, portrait format 2:3, no text
   ```
 - [ ] **c20_recluta_v1_carta** · Variante 1: carta con costume alternativo
   ```
-  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, wiry build, curly hair, thick mustache, one milky scarred eye, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
+  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, square jaw, hooded eyes, small upturned nose, young adult, tall slender build, curly hair, sideburns and stubble, broken nose, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, still mostly red, anime fantasy game card art, full body, dynamic pose, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right
   ```
 - [ ] **c20_recluta_v1_chibi** · Variante 1: chibi con lo stesso costume alternativo
   ```
-  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, round face, hooded eyes, small upturned nose, man in his thirties, wiry build, curly hair, thick mustache, one milky scarred eye, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
+  Orazio Coclite, warrior hero, outfit dominated by red, adult man, Mediterranean, olive skin, dark hair, dark eyes, square jaw, hooded eyes, small upturned nose, young adult, tall slender build, curly hair, sideburns and stubble, broken nose, charismatic and captivating, full of personality, dynamic action pose, heroic bold look, not necessarily muscular, clothing, armor and gear typical of the setting, not medieval unless the setting is medieval, dramatic lighting, setting: Roman Republic, Senate, legions, Forum, alternative festive outfit, super deformed chibi game sprite, very big head about half of the total height, tiny body, exactly the same outfit, colors, hairstyle and accessories as the character card, cute non-sexualized pose, full body, battle pose, facing right, plain white background, no shadow, no text
   ```
 
 ### Set di armature
@@ -2030,20 +2044,36 @@
   ```
   Qin dynasty China warrior equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, epic, ornate with glowing details, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c22_set_guerriero** · Set del Mare in Tempesta · Guerriero rosso · Leggendario · arma: Sciabola d'arrembaggio
+  ```
+  Qin dynasty China warrior equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: sword or spear, helmet, breastplate, gauntlets, shield, medallion, signet ring, greaves, all dyed red, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 - [ ] **c22_set_mago** · Set dell'Alchimista dell'immortalità · Mago blu · Leggendario · arma: Elisir di cinabro
   ```
   Qin dynasty China mage equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: magic orb or artifact, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
+- [ ] **c22_set_mago** · Set del Navigatore di Vetro · Mago blu · Leggendario · arma: Bastone dell'astrolabio
+  ```
+  Qin dynasty China mage equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: magic staff, diadem, robe, gloves, aegis shield, amulet, ring, slippers, all dyed blue, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
 - [ ] **c22_set_arciere** · Set della Balestra imperiale · Arciere verde · Comune · arma: Balestra a grilletto
   ```
   Qin dynasty China archer equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, common, simple materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c22_set_arciere** · Set della Vedetta · Arciere verde · Leggendario · arma: Arco d'osso di balena
+  ```
+  Qin dynasty China archer equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: bow or ranged weapon, light helmet, tunic, bracers, buckler, necklace, ring, boots, all dyed green, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 - [ ] **c22_set_ladro** · Set della Vedova del cinabro · Ladro giallo · Raro · arma: Lame di cinabro
   ```
   Qin dynasty China rogue equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, rare, fine materials, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
   ```
+- [ ] **c22_set_ladro** · Set del Contrabbandiere · Ladro giallo · Leggendario · arma: Pugnali d'abbordaggio
+  ```
+  Qin dynasty China rogue equipment set, made with the materials and craft typical of Qin dynasty China, terracotta army, Great Wall, alchemists, empty objects without any person: dagger, hood, jerkin, gloves, small buckler, pendant, ring, boots, all dyed yellow, legendary, magnificent with radiant aura, game item sheet, 8 separate items arranged in a 4x2 grid on plain white background, no text
+  ```
 
-*Totale capitolo: 21 immagini da generare.*
+*Totale capitolo: 25 immagini da generare.*
 
 ---
 

@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toni delle reclute</title><style>
+body{margin:0;background:#140c26;color:#fff;font:15px system-ui,sans-serif}h1{font-size:19px;margin:14px}p{margin:0 14px 10px;color:#d8ccf0}
+.r{margin:10px;padding:10px;border-radius:14px;background:#22173f}.r h2{font-size:16px;margin:0 0 8px}
+.o{display:flex;gap:8px;overflow-x:auto}.c{flex:none;width:156px;border:3px solid transparent;border-radius:12px;padding:3px;background:#0006;text-align:center;cursor:pointer}
+.c.on{border-color:#ffd36b;background:#3a2a10}.c img.k{width:150px;border-radius:8px;display:block}.c img.s{height:80px;margin-top:4px}.c b{display:block;font-size:13px;margin-top:2px}
+#out{position:sticky;bottom:0;background:#0b0618;padding:10px;display:flex;gap:8px;align-items:center}#txt{flex:1;font:12px monospace;color:#ffe08a;word-break:break-all}
+button{font:700 15px system-ui;padding:10px 14px;border-radius:10px;border:0;background:#ffd36b}
+</style></head><body><h1>Toni delle reclute maschili</h1><p>Per ogni recluta tocca la tonalità che preferisci (Originale = lasciarla com'è). Poi «Copia» e incolla il testo nella chat.</p>
+<div id="L"></div><div id="out"><span id="txt"></span><button id="cp">Copia</button></div>
+<script>const D=__DATA__,sel={};const L=document.getElementById('L');
+D.forEach(([id,opts])=>{sel[id]=0;const r=document.createElement('div');r.className='r';r.innerHTML='<h2>'+id+'</h2><div class="o">'+opts.map((o,k)=>'<div class="c'+(k?'':' on')+'" data-k="'+k+'"><img class="k" src="'+o[1]+'"><img class="s" src="'+o[2]+'"><b>'+o[0]+'</b></div>').join('')+'</div>';
+ r.querySelectorAll('.c').forEach(c=>c.onclick=()=>{r.querySelectorAll('.c').forEach(x=>x.classList.remove('on'));c.classList.add('on');sel[id]=+c.dataset.k;upd()});L.appendChild(r)});
+function upd(){document.getElementById('txt').textContent='TONI: '+Object.entries(sel).map(([a,b])=>a+'='+b).join(',')}upd();
+document.getElementById('cp').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('txt').textContent);document.getElementById('cp').textContent='Copiato!'}
+</script></body></html>
