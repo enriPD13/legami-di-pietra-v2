@@ -3,15 +3,20 @@
 body{margin:0;background:#140c26;color:#fff;font:15px system-ui,sans-serif}h1{font-size:19px;margin:14px 14px 4px}p{margin:0 14px 10px;color:#d8ccf0;font-size:13px}
 .r{margin:10px;padding:10px;border-radius:14px;background:#22173f}.r h2{font-size:16px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center}
 .im{display:flex;gap:8px;align-items:flex-end}.im canvas{border-radius:8px;max-width:100%}.im .k{width:58%}.im .s{width:36%;background:#3a2c5e;border-radius:8px}
-.cmp{font-size:11px;color:#bfb3df;margin-top:4px}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.sw button{flex:1 0 17%;min-height:44px;border-radius:9px;border:2px solid #0000;color:#fff;font:600 10.5px system-ui;text-shadow:0 1px 2px #000;padding:2px}.sw button.on{border-color:#ffd36b}.cmp{font-size:11px;color:#bfb3df;margin-top:4px}
 label{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13px}label span{width:92px}label input{flex:1;accent-color:#ffd36b}label b{width:48px;text-align:right;font-variant-numeric:tabular-nums}
 .bt{font:600 12px system-ui;padding:5px 9px;border-radius:8px;border:1px solid #ffd36b88;background:#0004;color:#ffe08a}
 #out{position:sticky;bottom:0;background:#0b0618;padding:10px;display:flex;gap:8px;align-items:center;border-top:1px solid #ffd36b55}#txt{flex:1;font:11px monospace;color:#ffe08a;word-break:break-all;max-height:60px;overflow:auto}
 #cp{font:700 15px system-ui;padding:10px 14px;border-radius:10px;border:0;background:#ffd36b}
 </style></head><body><h1>Tonalità delle reclute maschili</h1>
-<p>Il colore della classe resta, cambi solo la sua sfumatura sull'abito: tonalità (verso i colori vicini), saturazione e luminosità. Tieni premuto sull'immagine per vedere l'originale. Alla fine «Copia» e incolla il testo nella chat.</p>
+<p>Tocca una delle 10 sfumature pronte, poi se vuoi rifinisci con i cursori. Il colore della classe resta, cambi solo la sua sfumatura sull'abito: tonalità (verso i colori vicini), saturazione e luminosità. Tieni premuto sull'immagine per vedere l'originale. Alla fine «Copia» e incolla il testo nella chat.</p>
 <div id="L"></div><div id="out"><span id="txt"></span><button id="cp">Copia</button></div>
 <script>const D=__DATA__,C=__CFG__,val={},L=document.getElementById('L');
+const PRE={1:[['Bordeaux',-6,.95,.6],['Vinaccia',-12,.8,.55],['Cremisi',-8,1,.8],['Scarlatto',5,1.1,1.05],['Rosso vivo',0,1.15,1],['Ruggine',13,.8,.75],['Mattone',10,.65,.7],['Corallo',10,.75,1.15],['Rosa antico',-14,.5,1.05],['Granata',-4,.9,.45]],
+4:[['Ocra',-7,.9,.75],['Oro antico',-3,.75,.85],['Limone',6,1.1,1.1],['Ambra',-12,1,.9],['Senape',2,.7,.7],['Zafferano',-15,1.1,1],['Miele',-9,.8,1.05],['Bronzo',-14,.75,.6],['Paglia',4,.5,1.15],['Oliva dorata',12,.7,.65]],
+2:[['Blu notte',0,.9,.55],['Ceruleo',-20,1,1.1],['Indaco',22,1,.85],['Acciaio',-5,.45,.9],['Zaffiro',8,1.15,.95],['Pervinca',18,.6,1.15],['Petrolio',-28,.8,.65],['Cobalto',4,1.1,.8],['Ardesia',0,.35,.7],['Celeste',-14,.6,1.3]],
+3:[['Verde bosco',0,.9,.6],['Smeraldo',12,1.1,1],['Oliva',-28,.7,.8],['Giada',30,.8,.95],['Salvia',-10,.45,1.05],['Muschio',-18,.75,.6],['Menta',20,.6,1.25],['Bottiglia',8,.9,.45],['Acquamarina',30,.7,1.1],['Pistacchio',-24,.7,1.15]]};
+function chip(cls,t){const c=C.CEN[cls],sb={1:.85,4:.85,2:.75,3:.7}[cls];const n=rgb(c+t[1],Math.min(1,sb*t[2]),Math.min(1,.78*t[3]));return 'rgb('+n.map(x=>Math.round(x*255)).join(',')+')'}
 const NOMI={1:'Guerriero · rosso',2:'Mago · blu',3:'Arciere · verde',4:'Ladro · giallo'};
 function hsv(r,g,b){const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn+1e-9;let h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360;return[h,mx>0?d/mx:0,mx]}
 function rgb(h,s,v){h=((h%360)+360)%360/60;const i=Math.floor(h)%6,f=h-Math.floor(h),p=v*(1-s),q=v*(1-s*f),t=v*(1-s*(1-f));return[[v,t,p],[q,v,p],[p,v,t],[p,q,v],[t,p,v],[v,p,q]][i]}
@@ -24,6 +29,7 @@ function apply(src,cv,cls,dh,ks,kv){const g=cv.getContext('2d');g.drawImage(src,
 function load(u){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=u})}
 (async()=>{for(const d of D){val[d.id]=[0,1,1];const r=document.createElement('div');r.className='r';
  r.innerHTML=`<h2><span>${d.id}</span><small style="font-weight:400;color:#bfb3df">${NOMI[d.cls]}</small><button class="bt">Ripristina</button></h2><div class="im"><canvas class="k"></canvas><canvas class="s"></canvas></div>
+ <div class="sw">${PRE[d.cls].map((t,j)=>`<button data-p="${j}" style="background:${chip(d.cls,t)}">${t[0]}</button>`).join('')}</div>
  <label><span>Tonalità</span><input type="range" min="-30" max="30" step="1" value="0" data-k="0"><b>0°</b></label>
  <label><span>Saturazione</span><input type="range" min="30" max="150" step="5" value="100" data-k="1"><b>100%</b></label>
  <label><span>Luminosità</span><input type="range" min="40" max="150" step="5" value="100" data-k="2"><b>100%</b></label>`;L.appendChild(r);
@@ -31,6 +37,9 @@ function load(u){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.
  const draw=()=>{const[x,y,z]=val[d.id];apply(ik,ck,d.cls,x,y,z);apply(is,cs,d.cls,x,y,z)};let t=0;
  const ins=r.querySelectorAll('input'),bs=r.querySelectorAll('label b');
  ins.forEach((inp,j)=>inp.oninput=()=>{val[d.id][j]=j?inp.value/100:+inp.value;bs[j].textContent=j?inp.value+'%':inp.value+'°';clearTimeout(t);t=setTimeout(draw,40);upd()});
+ const set=(x,y,z)=>{val[d.id]=[x,y,z];ins[0].value=x;ins[1].value=Math.round(y*100);ins[2].value=Math.round(z*100);bs[0].textContent=x+'°';bs[1].textContent=Math.round(y*100)+'%';bs[2].textContent=Math.round(z*100)+'%';draw();upd()};
+ const pb=r.querySelectorAll('.sw button');pb.forEach(b=>b.onclick=()=>{const t=PRE[d.cls][b.dataset.p];pb.forEach(q=>q.classList.toggle('on',q===b));set(t[1],t[2],t[3])});
+ ins.forEach(inp=>inp.addEventListener('input',()=>pb.forEach(q=>q.classList.remove('on'))));
  r.querySelector('.bt').onclick=()=>{val[d.id]=[0,1,1];ins[0].value=0;ins[1].value=100;ins[2].value=100;bs[0].textContent='0°';bs[1].textContent='100%';bs[2].textContent='100%';draw();upd()};
  const orig=e=>{e.preventDefault();ck.getContext('2d').drawImage(ik,0,0);cs.getContext('2d').clearRect(0,0,cs.width,cs.height);cs.getContext('2d').drawImage(is,0,0)};
  [ck,cs].forEach(c=>{c.addEventListener('pointerdown',orig);c.addEventListener('pointerup',draw);c.addEventListener('pointerleave',draw)});draw()}upd()})();
