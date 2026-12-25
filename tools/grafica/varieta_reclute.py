@@ -16,6 +16,8 @@ V=[('axotas',10,dict(h='curly chestnut-brown hair and short beard',e='amber eyes
  ('jackcalloway',93,dict(h='salt-and-pepper hair and a neat goatee',e='steel-grey eyes',o='outfit in tan and mustard with honey-gold accents')),
  ('rexvalentine',97,dict(h='slicked-back auburn hair',o='outfit in emerald and bottle green')),
  ('zero',103,dict(e='ice-blue glowing eyes',o='outfit in teal-green and dark jade'))]
+HAIR_M=['long hair tied back','shaved head','short cropped hair','wild shaggy mane','topknot','braided hair','slicked back hair','curly hair']
+BEARD=['clean shaven with a scar on the chin','full thick beard','short stubble','clean shaven','braided beard','long goatee','thick mustache','sideburns and stubble']
 PARTS=[('carta','recluta carta'),('chibi','recluta chibi'),('suprema','recluta suprema'),('v1_carta','recluta v1 carta'),('v1_chibi','recluta v1 chibi')]
 out=[]
 for i,c,t in V:
@@ -30,9 +32,11 @@ for i,c,t in V:
     if 'o' in t:p=re.sub(r'outfit dominated by (\w+)',t['o'],p);p=re.sub(r'still mostly \w+','still in the same color family',p)
     if 'h' in t:
       p=re.sub(r'(dark|black|brown|blond|red|grey|gray|long black|straight black|dark curly|light brown or blond|brown or blond|blond or red)( wavy| curly| straight)? hair','',p,count=1)
-      p=re.sub(r', (braided hair|long flowing hair|short hair|shaved head|topknot|ponytail|curly hair|wavy hair|bald)\b','',p,count=1)
-      p=re.sub(r', (clean shaven|full beard|short beard|stubble|long beard|goatee|mustache|braided beard|trimmed beard)\b','',p,count=1)
+      for x in HAIR_M+BEARD:p=p.replace(', '+x+',',',')
+      p=p.replace(', mature man with grey streaks,',', mature man,')
       p=p.replace('adult man, ','adult man, '+t['h']+', ',1)
-    if 'e' in t:p=re.sub(r'(dark|blue|grey|blue or grey|dark kohl-lined|light|brown|hazel|green|sometimes light) eyes',t['e'],p,count=1)
+    if 'e' in t:
+      p=re.sub(r'(dark|blue|grey|blue or grey|dark kohl-lined|light|brown|hazel|green|sometimes light) eyes',t['e'],p,count=1)
+      if t['e'] not in p:p=p.replace('adult man, ','adult man, '+t['e']+', ',1)
     p=re.sub(r',\s*,',',',p);out.append('var_%s_%s, %s'%(i,k,p))
 open(os.path.join(R,'design/prompt-varieta-perchance.txt'),'w').write('\n\n'.join(out)+'\n');print(len(out),'prompt')
