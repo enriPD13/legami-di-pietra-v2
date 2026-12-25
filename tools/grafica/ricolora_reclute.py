@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Varietà delle reclute maschili: sposta il colore della classe dell'abito su un'altra tonalità della stessa famiglia
 (il colore resta quello della classe: rosso, giallo, blu, verde). Stessa trasformazione su carta, chibi, ritratto, Suprema e variante.
-Uso: anteprima  -> python3 tools/grafica/ricolora_reclute.py anteprima   (build/rev_toni.html)
-     applica    -> python3 tools/grafica/ricolora_reclute.py applica "id=n,id=n,..."   (n = numero della tonalità, 0 = nessuna)"""
+Uso: strumento  -> python3 tools/grafica/ricolora_reclute.py strumento   (build/rev_toni.html, cursori per ogni recluta)
+     applica    -> python3 tools/grafica/ricolora_reclute.py applica "id=tonalità:saturazione:luminosità,..."  (es. dartagnan=-8:0.9:0.7; 0:1:1 = nessuna modifica)"""
 import os,sys,io,base64,json,numpy as np
 from PIL import Image
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')
@@ -32,6 +32,17 @@ def recolor(im,cls,tono):
   out=rgb*(1-w[...,None])+nr*w[...,None];o=np.dstack([out,a[...,3]]);return Image.fromarray((o*255).round().astype(np.uint8),'RGBA')
 def b64(im,w,fmt='WEBP'):
   im=im.copy();im.thumbnail((w,w*2));bio=io.BytesIO();im.save(bio,fmt,quality=80);return 'data:image/webp;base64,'+base64.b64encode(bio.getvalue()).decode()
+def strumento():
+  """pagina con cursori (tonalità, saturazione, luminosità) per ogni recluta: build/rev_toni.html"""
+  rows=[]
+  for i in LISTA:
+    card=Image.open(os.path.join(R,'docs/img/hero_%sCard.jpg'%i)).convert('RGB');chi=Image.open(os.path.join(R,'docs/img/spr_rc_%s.webp'%i))
+    def enc(im,w,fmt):
+      im=im.copy();im.thumbnail((w,w*2));bio=io.BytesIO();im.save(bio,fmt,quality=85);return 'data:image/%s;base64,'%fmt.lower()+base64.b64encode(bio.getvalue()).decode()
+    rows.append(dict(id=i,cls=CLS[i],card=enc(card,300,'JPEG'),chi=enc(chi,160,'PNG')))
+  cfg=dict(CEN=CEN,WID=WID,SMIN=SMIN)
+  html=open(os.path.join(R,'tools/grafica/rev_toni_tpl.html')).read().replace('__DATA__',json.dumps(rows)).replace('__CFG__',json.dumps(cfg))
+  open(os.path.join(R,'build/rev_toni.html'),'w').write(html);print(len(rows),'reclute in build/rev_toni.html')
 def anteprima():
   rows=[]
   for i in LISTA:
@@ -43,13 +54,19 @@ def anteprima():
 def applica(sel):
   for kv in sel.replace(' ','').split(','):
     if '=' not in kv:continue
-    i,n=kv.split('=');n=int(n)
-    if not n:continue
-    t=TONI[CLS[i]][n-1]
+    i,n=kv.split('=')
+    if ':' in n:
+      dh,ks,kv_=[float(x) for x in n.split(':')]
+      if dh==0 and ks==1 and kv_==1:continue
+      t=('su misura',dh,ks,kv_)
+    else:
+      n=int(n)
+      if not n:continue
+      t=TONI[CLS[i]][n-1]
     for f in FILES(i):
       p=os.path.join(R,'docs/img',f);im=recolor(Image.open(p),CLS[i],t)
       if f.endswith('.jpg'):im.convert('RGB').save(p,quality=90)
       else:im.save(p,quality=90,method=6)
     print(i,t[0],len(FILES(i)),'immagini')
 if __name__=='__main__':
-  anteprima() if sys.argv[1]=='anteprima' else applica(sys.argv[2])
+  {'anteprima':anteprima,'strumento':strumento}.get(sys.argv[1],lambda:applica(sys.argv[2]))()
