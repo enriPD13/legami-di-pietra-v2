@@ -1774,10 +1774,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1020 · aggiornato il 26/12/2026 16:25</div>
+<div id="verTag">v2.1021 · aggiornato il 26/12/2026 17:28</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261226162526';if(location.protocol==='file:')return;
+(function(){var B='20261226172843';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6087,7 +6087,7 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
  const tf=curTarget();
  foes.slice().sort((a,b)=>a.y-b.y).forEach(f=>{f.hit=Math.max(0,f.hit-.06);if(f.dead>0&&f.dead<1)f.dead+=.05;f.in=Math.min(1,f.in+.04);const ea=f.atkA;f.atkA=Math.max(0,ea-.05);if(f.dead>=1)return;
   const k=f.dead>0?1-f.dead:1,x=f.x-Math.sin(ea*Math.PI)*80;
-  if(f===tf&&!f.dead&&alive().length>1){ctx.save();ctx.translate(f.x,f.y);ctx.strokeStyle='#ff5a6a';ctx.lineWidth=3;ctx.setLineDash([10,8]);ctx.lineDashOffset=-t*1.4;ctx.beginPath();ctx.ellipse(0,0,f.h*.36,12,0,0,7);ctx.stroke();ctx.restore()/* l'anello gira sul terreno: scorrono i tratti, l'ellisse resta piatta */}
+  if(f===tf&&!f.dead&&alive().length>1){ctx.save();ctx.translate(f.x,f.y);ctx.strokeStyle='#ff5a6a';ctx.lineWidth=3;ctx.setLineDash([10,8]);ctx.lineDashOffset=-t*.5;ctx.beginPath();ctx.ellipse(0,0,f.h*.36,12,0,0,7);ctx.stroke();ctx.restore()/* l'anello gira sul terreno: scorrono i tratti, l'ellisse resta piatta */}
   sprite(f,x,f.y,k);
   if(!f.dead){const top=f.y-f.h-4,bw=Math.min(128,Math.max(74,f.h*.75));ctx.font=`700 ${f.boss?16:13}px Cinzel`;ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000c';ctx.strokeText(f.n,f.x,top-20);ctx.fillStyle='#fff';ctx.fillText(f.n,f.x,top-20);
    bar(f.x-bw/2+10,top-14,bw-10,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(f.x-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.fillText(f.turns,f.x-bw/2-6,top-4);
