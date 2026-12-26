@@ -37,3 +37,17 @@ cas_banner_nt, wide banner illustration of a fantasy board game table with golde
 cas_banner_ml, wide banner illustration of a rocky spiral mountain trail under storm clouds with a small red whirlwind spinning down the path, no people, no text, wide horizontal format 3:1
 
 tg_ml_vetta, glossy mobile game icon, thick dark outline, centered single object, isolated on pure plain white background, no text, no shadow, game achievement icon of a small golden flag planted on a rocky summit with a tiny red whirlwind circling it
+
+item_90201, a heavy warrior helmet of brick-red stone and bronze shaped like a dinosaur skull, a crest of ragged storm-grey feathers on top, swirling wind runes, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90202, a heavy warrior breastplate of brick-red stone scales and bronze plates, a spiral whirlwind emblem in the center, small dinosaur teeth along the collar, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90203, a pair of heavy warrior gauntlets of brick-red scales and bronze, claw-shaped fingertips, leather wristbands with spiral wind runes, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90204, a round warrior shield of brick-red stone and bronze, a carved spiral tornado in the center, dinosaur teeth around the rim, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90205, a bronze warrior medallion on a leather cord with a spiral of red stone in the center, a tiny swirling vortex of dust trapped inside a crystal, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90206, a heavy bronze signet ring with a brick-red stone carved like a spinning top and a tiny dinosaur footprint seal, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
+
+item_90207, a pair of heavy warrior greaves of brick-red stone scales and bronze, spiral wind runes on the knees, small swirling dust clouds at the feet, part of the Whirlsaur set, legendary, ornate with glowing details, displayed alone on a stone pedestal, background evoking a stormy mountain summit, fantasy RPG game item illustration, dramatic lighting, painterly digital art, centered, highly detailed, no people, no text
