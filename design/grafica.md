@@ -239,3 +239,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 25/12/2026: applicate le tonalità scelte a 47 reclute femminili (nancywake e ilse invariate), IMGV 20.
 - 26/12/2026: importate le 20 immagini della Scalata del Mulinello e del Casinò (tools/grafica/importa_mulinello.py).
 - 26/12/2026: Non t'arrabbiare: spazio verticale distribuito tra le righe (niente buco sotto il tabellone), riquadri dei giocatori e pulsanti più grandi sugli schermi alti.
+- 26/12/2026: immagini dei 7 pezzi del Set del Vortisauro (item_90201-90207).

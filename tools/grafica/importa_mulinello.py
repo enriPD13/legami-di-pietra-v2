@@ -31,7 +31,7 @@ for a in sys.argv[1:]:
   elif k=='ml_titolo':small(cutout(im),720,D+'ml_titolo.webp')
   elif k=='ml_dorso':fit(im,200,300,D+'ml_dorso.jpg')
   elif k.startswith('ml_ico_'):small(cutout(im),160,D+k+'.webp')
-  elif k=='item_90200':fit(im,240,360,D+'item_90200.jpg')
+  elif k.startswith('item_'):fit(im,240,360,D+k+'.jpg')
   elif k=='cas_sfondo':fit(im,900,1600,D+'cas_sfondo.jpg')
   elif k.startswith('cas_banner'):fit(im,720,240,D+k+'.jpg')
   elif k.startswith('tg_'):small(cutout(im),180,D+k+'.webp')
