@@ -1740,3 +1740,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mlzoom{position:absolute;right:10px;top:10px;z-index:7;width:44px;height:44px;border-radius:50%;border:2px solid #f2c46a;background:#2b1940e6;color:#ffe7a8;font:900 20px/1 Nunito;box-shadow:0 3px 0 #0008;cursor:pointer}
 .mlw .mlbar{min-height:0;margin:0}
 .ntw.mlw{height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 8px);max-height:100%}
+/* Non t'arrabbiare: lo spazio libero si distribuisce tra le righe invece di restare un buco sotto il tabellone */
+.ntw:not(.mlw){justify-content:space-evenly}
+.ntw:not(.mlw) .ntbar{margin:0}
+@media (min-height:740px){
+ .ntw:not(.mlw) .ntch{padding:6px 4px}.ntw:not(.mlw) .ntav{width:38px;height:38px}.ntw:not(.mlw) .ntch b{font-size:11.5px}.ntw:not(.mlw) .ntch u{width:9px;height:9px}
+ .ntw:not(.mlw) .ntroll{min-height:76px}.ntw:not(.mlw) .ntfoot .ntbig{min-height:60px}
+ .ntw:not(.mlw) .ntttl.logo img{max-height:76px}}

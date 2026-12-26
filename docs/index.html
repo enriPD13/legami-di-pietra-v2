@@ -1758,14 +1758,21 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mlzoom{position:absolute;right:10px;top:10px;z-index:7;width:44px;height:44px;border-radius:50%;border:2px solid #f2c46a;background:#2b1940e6;color:#ffe7a8;font:900 20px/1 Nunito;box-shadow:0 3px 0 #0008;cursor:pointer}
 .mlw .mlbar{min-height:0;margin:0}
 .ntw.mlw{height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 8px);max-height:100%}
+/* Non t'arrabbiare: lo spazio libero si distribuisce tra le righe invece di restare un buco sotto il tabellone */
+.ntw:not(.mlw){justify-content:space-evenly}
+.ntw:not(.mlw) .ntbar{margin:0}
+@media (min-height:740px){
+ .ntw:not(.mlw) .ntch{padding:6px 4px}.ntw:not(.mlw) .ntav{width:38px;height:38px}.ntw:not(.mlw) .ntch b{font-size:11.5px}.ntw:not(.mlw) .ntch u{width:9px;height:9px}
+ .ntw:not(.mlw) .ntroll{min-height:76px}.ntw:not(.mlw) .ntfoot .ntbig{min-height:60px}
+ .ntw:not(.mlw) .ntttl.logo img{max-height:76px}}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1011 · aggiornato il 26/12/2026 12:27</div>
+<div id="verTag">v2.1012 · aggiornato il 26/12/2026 12:35</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261226122753';if(location.protocol==='file:')return;
+(function(){var B='20261226123534';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
