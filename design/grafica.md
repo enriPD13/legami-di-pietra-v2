@@ -241,3 +241,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 26/12/2026: Non t'arrabbiare: spazio verticale distribuito tra le righe (niente buco sotto il tabellone), riquadri dei giocatori e pulsanti più grandi sugli schermi alti.
 - 26/12/2026: immagini dei 7 pezzi del Set del Vortisauro (item_90201-90207).
 - 26/12/2026: Scalata: ordine dei livelli sul tabellone (grotte < caselle < premi < pedine).
+- 26/12/2026: battaglia: l'anello rosso del nemico selezionato gira sul terreno (tratti che scorrono) invece di ruotare inclinato.
