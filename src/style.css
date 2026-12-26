@@ -1728,3 +1728,15 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .casbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.casbtns.one{grid-template-columns:1fr}
 .mllog{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
 .mllog li{padding:4px 10px 4px 12px;border-radius:10px;background:#0007;border-left:4px solid var(--pc);color:#fff3dc;font:700 11.5px/1.25 Nunito;text-align:left}
+/* tabellone grande: finestra scorrevole, ingrandito di default (pulsante per vedere tutto il monte) */
+.mlw .mlvw{position:relative;flex:1;min-height:0;display:flex;margin:0 0 4px}
+.mlvp{flex:1;min-height:0;overflow:auto;border-radius:16px;border:3px solid #f2c46a;box-shadow:0 0 0 3px #4a1a0a,0 8px 20px #000a;background:#1a1410;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:none}
+.mlvp::-webkit-scrollbar{display:none}
+.mlvp .mlb{width:auto;height:100%;margin:0 auto;border:0;border-radius:0;box-shadow:none}
+.mlvp .mlb.z{width:760px;height:auto;max-width:none}
+.mlb.z .mls{width:3.4%}.mlb.z .mls.ten{width:4.2%}.mlb.z .mls em{font-size:11px}.mlb.z .mls b{width:200%}
+.mlb.z .mlp{width:7.4%}.mlb.z .mlcv{width:7.5%}.mlb.z .mltop{width:10%}.mlb.z .mlden{width:12%}.mlb.z .mltor{width:16%}
+.mlb.z .mlbase span{font-size:14px;bottom:-22px}
+.mlzoom{position:absolute;right:10px;top:10px;z-index:7;width:44px;height:44px;border-radius:50%;border:2px solid #f2c46a;background:#2b1940e6;color:#ffe7a8;font:900 20px/1 Nunito;box-shadow:0 3px 0 #0008;cursor:pointer}
+.mlw .mlbar{min-height:0;margin:0}
+.ntw.mlw{height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 8px);max-height:100%}

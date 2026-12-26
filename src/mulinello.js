@@ -187,13 +187,26 @@ function mlHTML(){const M=mlS(),g=M.g,bn=M.bn||0,buyOk=bn<ML_BUYN,c=g.card;
   ${mlArt('ml_titolo.webp')?'<h2 class="ntttl logo"><img src="img/ml_titolo.webp" alt="La Scalata del Mulinello"></h2>':'<h2 class="ntttl"><span>La Scalata del Mulinello</span></h2>'}
   <button type="button" class="ntclose" id="mlX" aria-label="Chiudi">✕</button></div>
  <div class="ntchips ml3">${ML_PL.map(chip).join('')}</div>
- <div class="mlb${mlArt('ml_monte.jpg')?' art':''}" id="mlB">${mlBoardHTML(g)}</div>
+ <div class="mlvw"><div class="mlvp" id="mlVp"><div class="mlb${mlArt('ml_monte.jpg')?' art':''}${M.z!==0?' z':''}" id="mlB">${mlBoardHTML(g)}</div></div>
+  <button type="button" class="mlzoom" id="mlZoom" aria-label="${M.z!==0?'Vedi tutto il monte':'Ingrandisci'}">${M.z!==0?'⤡':'🔍'}</button></div>
  <div class="ntbar mlbar" id="mlBar">${bar}</div>
  <div class="ntfoot">
   <button type="button" class="ntbig gem" id="mlBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${ML_BUY[0]} pescate`:'Esaurite'}</b><small>${buyOk?`${mlBuyCost()} 💎`:'domani'}</small></span></button>
   <div class="nttime"><i>${ntI('time')}</i><b>${mlLeftTxt(g)}</b><small>alla fine</small></div>
   <button type="button" class="ntbig info" id="mlRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
-function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=mlHTML();if(say){const w=ov.querySelector('.mlw');if(w)w.appendChild(say)}ov.classList.add('on');mlBind();mlGlow()}
+/* tabellone ingrandito (predefinito) dentro una finestra scorrevole: si segue chi si muove */
+let mlScroll=null;
+function mlFocus(x,y,smooth){const vp=$('mlVp'),b=$('mlB');if(!vp||!b||!b.classList.contains('z'))return;const px=x/100*b.offsetWidth,py=y/100*b.offsetHeight;
+ vp.scrollTo({left:px-vp.clientWidth/2,top:py-vp.clientHeight/2,behavior:smooth&&!window.__NTFAST?'smooth':'auto'})}
+function mlSeen(x,y){const vp=$('mlVp'),b=$('mlB');if(!vp||!b)return true;const px=x/100*b.offsetWidth,py=y/100*b.offsetHeight,m=40;
+ return px>vp.scrollLeft+m&&px<vp.scrollLeft+vp.clientWidth-m&&py>vp.scrollTop+m&&py<vp.scrollTop+vp.clientHeight-m}
+const mlKeep=(x,y,smooth)=>{if(!mlSeen(x,y))mlFocus(x,y,smooth)};
+function mlLead(){const g=mlS().g,x=g.h[0].reduce((a,b)=>b.p<ML_END&&(a.p>=ML_END||b.p>a.p)?b:a);return x.cv>=0?ML_CAVES[x.cv][1]:ML_PTS[x.p]}
+function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay'),vp0=$('mlVp');if(vp0)mlScroll=[vp0.scrollLeft,vp0.scrollTop];ov.innerHTML=mlHTML();
+if(say){const w=ov.querySelector('.mlw');if(w)w.appendChild(say)}ov.classList.add('on');
+ {const vp=$('mlVp');if(vp){if(mlScroll)vp.scrollTo(mlScroll[0],mlScroll[1]);else{const[x,y]=mlLead();mlFocus(x,y)}}}
+ mlBind();mlGlow();
+ {const T=mlTargets();if(T.length&&!T.some(([q,j])=>{const b=document.querySelector(`.mlp[data-pl="${q}"][data-i="${j}"]`);return b&&mlSeen(parseFloat(b.style.left),parseFloat(b.style.top))})){const b=document.querySelector(`.mlp[data-pl="${T[0][0]}"][data-i="${T[0][1]}"]`);if(b)mlFocus(parseFloat(b.style.left),parseFloat(b.style.top),1)}}}
 /* escursionisti toccabili nella modalità corrente */
 function mlTargets(){const g=mlS().g,md=mlMode,c=g&&g.card;if(!c||!md)return[];const T=[];
  if(md.k==='num'||md.k==='sw11')[0,1].forEach(i=>{if(mlCanMove(g,0,i))T.push([0,i])});
@@ -209,12 +222,13 @@ function mlBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=
  if($('mlSw'))$('mlSw').onclick=()=>{const g=mlS().g;if(![0,1].some(i=>mlOnTrail(g.h[0][i])&&mlCanMove(g,0,i))){toast('Nessuna tua escursionista sul sentiero da scambiare');return}mlMode={k:'swA'};mlMsg='Tocca la tua escursionista da scambiare';mlDraw()};
  ov.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>mlSplit(+b.dataset.sp));
  ov.querySelectorAll('.mlp').forEach(b=>b.onclick=()=>mlTap(+b.dataset.pl,+b.dataset.i));
- $('mlBuy').onclick=mlBuy;$('mlRules').onclick=mlRules}
+ $('mlBuy').onclick=mlBuy;$('mlRules').onclick=mlRules;
+ $('mlZoom').onclick=()=>{const M=mlS();M.z=M.z===0?1:0;save();mlScroll=null;mlDraw()}}
 const mlWait=ms=>new Promise(r=>setTimeout(r,window.__NTFAST?0:ms));
 /* anima un escursionista casella per casella (from/to: caselle del sentiero) */
 async function mlAnim(pl,i,from,to){const g=mlS().g,b=document.querySelector(`.mlp[data-pl="${pl}"][data-i="${i}"]`);if(!b)return;b.classList.add('mv');
  const steps=Math.abs(to-from)>14||from===to?[to]:[...Array(Math.abs(to-from))].map((_,k)=>from+(to>from?k+1:-k-1));
- for(const p of steps){b.setAttribute('style',`${mlPos(p)};--pc:${ML_PL[pl].c}`);await mlWait(steps.length>8?60:110)}
+ for(const p of steps){b.setAttribute('style',`${mlPos(p)};--pc:${ML_PL[pl].c}`);mlKeep(...ML_PTS[p]);await mlWait(steps.length>8?60:110)}
  b.setAttribute('style',`${mlTokPos(g,pl,i)};--pc:${ML_PL[pl].c}`);b.classList.remove('mv')}
 async function mlPick(){const M=mlS(),g=M.g;if(mlBusy||g.card)return;if(M.l<1){toast('Non hai pescate: aspetta la ricarica o fai le missioni');return}
  M.l--;mlBusy=true;mlLog=[];const r=mlRise(g,0),c=mlDrawCard(g);g.card=c;mlMode=null;
@@ -247,7 +261,7 @@ async function mlSplit(k){const g=mlS().g;if(mlBusy)return;mlBusy=true;const mov
 async function mlTor(drawer){const g=mlS().g,R=mlTornado(g,drawer);if(typeof qEv==='function'&&drawer===0)qEv('ml_tor');
  const b=$('mlB');if(b){const t=document.createElement('i');t.className='mltor';t.innerHTML=mlArt('ml_trottola.webp')?'<img src="img/ml_trottola.webp" alt="">':mlI('mulinello');b.appendChild(t);
   const den=b.querySelector('.mlden');if(den)den.classList.add('gone');
-  for(let p=ML_END-1;p>=R.stop;p--){t.setAttribute('style',mlPos(p));await mlWait(45)}t.classList.add('off');await mlWait(350)}
+  mlFocus(...ML_PTS[ML_END-1]);for(let p=ML_END-1;p>=R.stop;p--){t.setAttribute('style',mlPos(p));mlKeep(...ML_PTS[p]);await mlWait(45)}t.classList.add('off');await mlWait(350)}
  const me=R.hits.filter(h=>h.pl===0),nm=h=>h.pl===0?HERO[g.tm[h.i]].name:ML_PL[h.pl].n;
  mlMsg=(drawer?ML_PL[drawer].n+' libera il Mulinello! ':'Il Mulinello scende dal monte! ')+(R.hits.length?R.hits.map(h=>nm(h)+(h.k==='off'?' precipita al Campo base':h.k==='out'?' viene sbalzata fuori dalla grotta':' cade a terra')).join(', ')+'.':'Non colpisce nessuno.');
  save();mlDraw();mlSay(me.length?'hitme':'tor');await mlWait(me.length?1400:900)}
@@ -266,7 +280,7 @@ async function mlAfter(moved){const M=mlS(),g=M.g;g.card=null;mlMode=null;save()
    mlMsg=ML_PL[pl].n+(mlNum(c)||!o?' ':' gioca «'+ML_CT[c]+'» e ')+t+'.';mlLog.push([pl,mlMsg]);save();mlDraw()}
   if(mlTopN(g,pl)===2){mlBusy=false;return mlEnd(false,pl)}}
  mlBusy=false;if(mlLeft(g)<=0)return mlEnd(false,-1);
- mlMsg='';save();mlDraw()}
+ mlMsg='';save();mlScroll=null;mlDraw()}
 async function mlLand(i){const g=mlS().g,x=g.h[0][i];if(x.p>=ML_END){if(typeof qEv==='function')qEv('ml_vetta');mlSay('top');return}if(!mlOnTrail(x)||x.cv>=0)return;
  if(g.prize[x.p]){const k=g.prize[x.p];delete g.prize[x.p];if(Math.random()<.6)mlSay('prize');const rw=mlPrizeRw(k),c=await mlRw(rw);save();setGold();mlDraw();await rwPop([mlRwShow(rw)],'Casella premio');if(c&&c.card&&typeof cardReveal==='function')await cardReveal([c],{title:'Casella premio'});mlDraw();return}
  const sp=g.spec[x.p];if(!sp)return;const from=x.p;mlMove(g,0,i,sp==='av'?3:-3);mlMsg=(sp==='av'?'Scorciatoia: avanti di 3!':'Frana: indietro di 3!');mlDraw();await mlAnim(0,i,from,x.p);save();if(sp==='av')return mlLand(i)}
@@ -293,7 +307,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}
-async function openMl(){const M=mlS(),ov=$('pkov');
+async function openMl(){const M=mlS(),ov=$('pkov');mlScroll=null;
  if(!M.seen){M.seen=1;save();ov.classList.remove('on');const[a,b]=mlTeam();
   await playDialog([['mulinello','Vrrrooom! Chi osa salire sul MIO monte?'],[a,'Un… dinosauro? Con un tornado al posto delle gambe?'],['mulinello','Sono Mulinello il Vortisauro! E da quassù butto giù chiunque provi ad arrivare in vetta.'],
    [b,'E se in vetta ci arriviamo lo stesso?'],['mulinello','Allora… allora vengo con voi! Ma tanto non succede. Vrrr!'],[a,'Facciamo a gara con quelle due cordate, allora. Chi arriva prima vince.']])}
