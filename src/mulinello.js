@@ -165,7 +165,7 @@ function mlTokPos(g,pl,i){const x=g.h[pl][i];if(x.cv>=0){const[cx,cy]=ML_CAVES[x
  const same=[];g.h.forEach((P,q)=>P.forEach((y,j)=>{if(y.p===x.p&&y.cv<0)same.push(q*2+j)}));const k=same.indexOf(pl*2+i),n=same.length,[px,py]=ML_PTS[x.p];
  const sp=x.p===0||x.p===ML_END?7:3.2,dx=n>1?(k-(n-1)/2)*sp:0;return`left:${px+dx}%;top:${py}%`}
 function mlBoardHTML(g){let h='';
- for(let a=1;a<ML_END;a++){const pz=g.prize[a],sp=g.spec[a];h+=`<i class="mls${a%10===0?' ten':''}" style="${mlPos(a)}">${pz?`<b>${mlI(pz)}</b>`:sp?`<b>${mlI(sp)}</b>`:a%10===0?`<em>${a}</em>`:''}</i>`}
+ for(let a=1;a<ML_END;a++){const pz=g.prize[a],sp=g.spec[a];h+=`<i class="mls${a%10===0?' ten':''}" style="${mlPos(a)}">${a%10===0&&!pz&&!sp?`<em>${a}</em>`:''}</i>`;if(pz||sp)h+=`<i class="mlpz" style="${mlPos(a)}">${mlI(pz||sp)}</i>`}
  ML_CAVES.forEach(([a,[x,y]],k)=>{h+=`<i class="mlcv" style="left:${x}%;top:${y}%">${mlI('grotta')}</i>`});
  h+=`<i class="mlbase" style="${mlPos(0)}"><span>Campo base</span></i><i class="mltop" style="${mlPos(ML_END)}">${mlI('vetta')}</i>`;
  h+=`<i class="mlden" style="left:${ML_DEN[0]}%;top:${ML_DEN[1]}%">${mlArt('ml_trottola.webp')?'<img src="img/ml_trottola.webp" alt="">':mlI('mulinello')}</i>`;

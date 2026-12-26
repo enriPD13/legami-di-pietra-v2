@@ -1765,14 +1765,19 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
  .ntw:not(.mlw) .ntch{padding:6px 4px}.ntw:not(.mlw) .ntav{width:38px;height:38px}.ntw:not(.mlw) .ntch b{font-size:11.5px}.ntw:not(.mlw) .ntch u{width:9px;height:9px}
  .ntw:not(.mlw) .ntroll{min-height:76px}.ntw:not(.mlw) .ntfoot .ntbig{min-height:60px}
  .ntw:not(.mlw) .ntttl.logo img{max-height:76px}}
+/* Scalata: livelli sul tabellone, dal basso: grotte, caselle, premi, pedine */
+.mlcv{z-index:1}.mls{z-index:2}.mlbase,.mltop{z-index:2}.mlden{z-index:3}
+.mlpz{position:absolute;z-index:3;width:8.3%;aspect-ratio:1;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3vw,15px);filter:drop-shadow(0 1px 1px #000);pointer-events:none}
+.mlpz .nti{width:100%;height:100%}.mlb.z .mlpz{width:6.8%}
+.mlp{z-index:5}.mlp.cv{z-index:5}.mlp.can{z-index:6}.mlp.mv{z-index:7}.mltor{z-index:8}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1016 · aggiornato il 26/12/2026 12:50</div>
+<div id="verTag">v2.1017 · aggiornato il 26/12/2026 14:57</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261226125012';if(location.protocol==='file:')return;
+(function(){var B='20261226145702';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -8111,7 +8116,7 @@ function mlTokPos(g,pl,i){const x=g.h[pl][i];if(x.cv>=0){const[cx,cy]=ML_CAVES[x
  const same=[];g.h.forEach((P,q)=>P.forEach((y,j)=>{if(y.p===x.p&&y.cv<0)same.push(q*2+j)}));const k=same.indexOf(pl*2+i),n=same.length,[px,py]=ML_PTS[x.p];
  const sp=x.p===0||x.p===ML_END?7:3.2,dx=n>1?(k-(n-1)/2)*sp:0;return`left:${px+dx}%;top:${py}%`}
 function mlBoardHTML(g){let h='';
- for(let a=1;a<ML_END;a++){const pz=g.prize[a],sp=g.spec[a];h+=`<i class="mls${a%10===0?' ten':''}" style="${mlPos(a)}">${pz?`<b>${mlI(pz)}</b>`:sp?`<b>${mlI(sp)}</b>`:a%10===0?`<em>${a}</em>`:''}</i>`}
+ for(let a=1;a<ML_END;a++){const pz=g.prize[a],sp=g.spec[a];h+=`<i class="mls${a%10===0?' ten':''}" style="${mlPos(a)}">${a%10===0&&!pz&&!sp?`<em>${a}</em>`:''}</i>`;if(pz||sp)h+=`<i class="mlpz" style="${mlPos(a)}">${mlI(pz||sp)}</i>`}
  ML_CAVES.forEach(([a,[x,y]],k)=>{h+=`<i class="mlcv" style="left:${x}%;top:${y}%">${mlI('grotta')}</i>`});
  h+=`<i class="mlbase" style="${mlPos(0)}"><span>Campo base</span></i><i class="mltop" style="${mlPos(ML_END)}">${mlI('vetta')}</i>`;
  h+=`<i class="mlden" style="left:${ML_DEN[0]}%;top:${ML_DEN[1]}%">${mlArt('ml_trottola.webp')?'<img src="img/ml_trottola.webp" alt="">':mlI('mulinello')}</i>`;
