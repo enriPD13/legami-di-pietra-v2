@@ -243,3 +243,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 26/12/2026: Scalata: ordine dei livelli sul tabellone (grotte < caselle < premi < pedine).
 - 26/12/2026: battaglia: l'anello rosso del nemico selezionato gira sul terreno (tratti che scorrono) invece di ruotare inclinato.
 - 26/12/2026: anello del bersaglio più lento.
+- 26/12/2026: Oni del cancello (spr_anime_3): tolto il terreno inclinato sotto i piedi e girato verso sinistra come gli altri nemici, IMGV 21.
