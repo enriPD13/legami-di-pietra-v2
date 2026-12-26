@@ -104,7 +104,7 @@ let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(
 
 /* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, non contano per i forzieri e non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
-const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare']];
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello']];
 const QX=[
  {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
  {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
@@ -120,9 +120,14 @@ const QX=[
  {k:'nt_out',x:'nt',t:'Fai uscire {n} pedine dalla base',n:2,rw:{k:'fic',v:20}},
  {k:'nt_home',x:'nt',t:'Porta una pedina nel corridoio d\'arrivo',n:1,rw:{k:'dado',v:2}},
  {k:'nt_shield',x:'nt',t:'Salva una pedina con lo scudo',n:1,rw:{k:'fic',v:25}},
- {k:'nt_sq',x:'nt',t:'Fermati su {n} caselle premio',n:2,rw:{k:'dia',v:10}}];
+ {k:'nt_sq',x:'nt',t:'Fermati su {n} caselle premio',n:2,rw:{k:'dia',v:10}},
+ {k:'ml_draw',x:'ml',t:'Pesca {n} carte alla Scalata',n:5,rw:{k:'fic',v:15}},
+ {k:'ml_tor',x:'ml',t:'Libera il Mulinello',n:1,rw:{k:'pes',v:1}},
+ {k:'ml_cave',x:'ml',t:'Porta un\'eroina in una grotta',n:1,rw:{k:'fic',v:10}},
+ {k:'ml_climb',x:'ml',t:'Sali di {n} caselle sul sentiero',n:30,rw:{k:'fic',v:20}},
+ {k:'ml_vetta',x:'ml',t:'Porta un\'eroina in Vetta',n:1,rw:{k:'pes',v:2}}];
 QX.forEach(q=>{const id=q.k+'#x';QBY[id]={...q,id,g:1}});
-const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():typeof ntS==='function';
-{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
-  [['nave',4],['nt',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':typeof ntS==='function';
+{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
+  [['nave',4],['nt',3],['ml',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
    L.slice(0,n).forEach(id=>s.list.push({id,k:QBY[id].k,p:0,c:0,x:g}))});s.xd=s.day;save()}return s}}

@@ -237,3 +237,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 25/12/2026: applicate le tonalità scelte con lo strumento a 18 reclute maschili (7 immagini ciascuna), IMGV 19.
 - 25/12/2026: strumento tonalità anche per le 49 reclute femminili (`ricolora_reclute.py donne` → build/rev_toni_donne.html); per rosso e giallo soglia di saturazione più alta (0,62) così pelle, labbra e capelli rossi/biondi non si ricolorano. In sospeso: 60 immagini di varietà per 12 reclute maschili (design/prompt-varieta-perchance.txt) da generare.
 - 25/12/2026: applicate le tonalità scelte a 47 reclute femminili (nancywake e ilse invariate), IMGV 20.
+- 26/12/2026: importate le 20 immagini della Scalata del Mulinello e del Casinò (tools/grafica/importa_mulinello.py).

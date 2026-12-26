@@ -58,3 +58,8 @@ Pallino rosso sull'icona se uno dei giochi ha mosse disponibili.
 
 ## Immagini
 Prompt in `design/prompt-mulinello-perchance.txt` (20, prefissi `ml_`, `cas_`, `item_90200`, `tg_ml_vetta`). Finché mancano: segnaposto disegnati, sentiero disegnato dal codice sopra lo sfondo del monte.
+
+## Stato (26/12/2026)
+Fatto: gioco completo (src/mulinello.js), menu Casinò con tendine, Mulinello recluta (Guerriero, terra, Suprema «Mulinello furioso»), Set del Vortisauro (90200-90207), carte (h:, v:, m:mulinello), busta «Espansione · Il Casinò» (si apre dopo la prima vittoria in uno dei due giochi), 5 missioni (3 al giorno), traguardo «Re della Vetta», test tools/test/mulinello.py.
+Bilanciamento (simulazione, giocatore «greedy»): ~53% di vittorie, ~30 pescate a partita; gli avversari scelgono a caso metà delle volte (ML_BOTDUMB).
+Rivali: Lanzichenecco (c62) e Creatura galvanica (c75). Le immagini mancanti degli altri pezzi del set (item_90201-90207) usano l'icona.

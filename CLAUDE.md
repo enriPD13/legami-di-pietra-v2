@@ -28,7 +28,7 @@ Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con font
 ## Flusso di lavoro dopo ogni modifica
 1. `git pull` prima di iniziare (altre sessioni possono aver lavorato su altre aree).
 2. Modifica i file in `src/` (mai `docs/index.html` a mano).
-3. `python3 tools/build.py` e `tools/test/run.sh` (test automatici con Playwright: tutte le righe «err []», oggi 8).
+3. `python3 tools/build.py` e `tools/test/run.sh` (test automatici con Playwright: tutte le righe «err []», oggi 9).
 4. Commit e push su `main` (repo `enriPD13/legami-di-pietra-v2`), poi di nuovo `python3 tools/build.py` e commit "build" perché il numero di versione dipende dal numero di commit.
 5. Pubblica l'anteprima su Claude: artifact "Legami di Pietra v2" (slug in `design/README.md`) con `publish_files`, di solito solo `index.html`. Limite 512 file: se si aggiungono immagini, toglierne di obsolete.
 6. Aggiorna il documento dell'area: stato, backlog e una riga nel Registro.

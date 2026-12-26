@@ -105,7 +105,7 @@ function albGroups(cat){const list=CARDS.filter(x=>x.cat===cat);
   ...Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&(c===4||doneCh(c-1))).map(c=>['c'+c,CHAPTERS[c].n,list.filter(x=>ITEM[x.item].c===c)])];
  G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
  const ev=list.filter(x=>!used.has(x.id)&&ITEM[x.item].ev),cas=ev.filter(x=>ITEM[x.item].ev==='dadi'),nat=ev.filter(x=>ITEM[x.item].ev!=='dadi');
- if(nat.length)G.push(['evn','Evento · Natale',nat]);if(cas.length)G.push(['evc','Evento · Casinò di Rubina',cas]);return G}
+ if(nat.length)G.push(['evn','Evento · Natale',nat]);if(cas.length)G.push(['evc','Evento · Casinò',cas]);return G}
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='best'&&cat!=='item')return ra.apply(this,arguments);
  const miss=x=>`<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span><span class="cr">${RAR[x.r].s}</span></div></div>`;
  return albGroups(cat).filter(g=>g[2].length).map(([k,n,l])=>{const own=l.filter(hasCard).length,op=accOpen[cat].has(k),done=own===l.length;

@@ -139,14 +139,16 @@ function ntShopList(){const L=[];
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Veneziana',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
  NT_VEN4.forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
-function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id.startsWith('ven:'),
- it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:4,price:o.c,done:o.done}};
- evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>ntDraw(),
-  note:'Spendi le fiches vinte al tavolo di Rubina. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.',
-  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i').map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.id.startsWith('ven:')).map(it)},{h:'Variante Veneziana',sub:'costumi del Carnevale per le eroine della Valle',items:L.filter(o=>o.id.startsWith('ven:')).map(it)}],
+let ntShopBack=null;/* da dove si è aperto il negozio (Casinò o tavolo) */
+function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id.startsWith('ven:'),
+ it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.ml?1:4,price:o.c,done:o.done}};
+ evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
+  note:'Spendi le fiches vinte nei giochi del Casinò. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. Ogni vittoria al tavolo dà un premio a caso tra gli oggetti del set (Super rari, Ultra rari o Mitici) e le carte di Rubina.',
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i'&&!o.ml).map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.ml&&!o.id.startsWith('ven:')).map(it)},
+   ...(L.some(o=>o.ml)?[{h:'Set del Vortisauro',sub:'Guerriero · set completo: Occhio del ciclone (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.ml&&o.id[0]==='i').map(it)},{h:'Carte di Mulinello',items:L.filter(o=>o.ml&&o.id[0]!=='i').map(it)}]:[]),{h:'Variante Veneziana',sub:'costumi del Carnevale per le eroine della Valle',items:L.filter(o=>o.id.startsWith('ven:')).map(it)}],
   buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
    N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
-   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':o.id.startsWith('ven:')?'a:'+o.id.slice(4):'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
+   if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.card?o.card:o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':o.id.startsWith('ven:')?'a:'+o.id.slice(4):'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
 
 /* ---- premi della partita ---- */
 async function ntRw(rw){if(rw.k==='roll'){ntS().l+=rw.v;save();return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}
@@ -217,7 +219,7 @@ function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
  document.querySelectorAll('.ntp.me').forEach(b=>b.classList.toggle('can',ms.some(m=>m.i===+b.dataset.i)))}
 function ntBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- $('ntX').onclick=()=>{if(ntBusy)return;ov.classList.remove('on');ov.innerHTML='';ntBadge()};
+ $('ntX').onclick=()=>{if(ntBusy)return;if(typeof casOpen==='function'){casOpen();return}ov.classList.remove('on');ov.innerHTML='';ntBadge()};
  if($('ntShop'))$('ntShop').onclick=()=>{if(!ntBusy)ntShop()};if($('ntRoll'))$('ntRoll').onclick=ntRoll;if($('ntSkip'))$('ntSkip').onclick=()=>{if(!ntBusy)ntEndTurn()};
  ov.querySelectorAll('[data-die]').forEach(b=>b.onclick=()=>{if(ntBusy||b.disabled)return;const k=b.dataset.die,d=ntS().g.dice;if((k==='a'&&d.ua)||(k==='b'&&d.ub))return;ntSel=ntSel===k?null:k;ntMsg='';ntDraw()});
  ov.querySelectorAll('.ntp.me').forEach(b=>b.onclick=()=>ntTap(+b.dataset.i));
@@ -303,7 +305,7 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'dado',v:1}])});
 function ntBadge(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const N=ntS();b.classList.toggle('dot',N.l>=1);const c=b.querySelector('em');if(c)c.textContent=N.l>0?N.l:''}/* senza lanci niente pallino rosso */
 {const side=document.querySelector('.side');if(side&&!side.querySelector('[data-side=dadi]')){const b=document.createElement('button');b.type='button';b.dataset.side='dadi';
  b.innerHTML='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#f3dfb0" stroke="#7a4a10" stroke-width="1.5"/><circle cx="8" cy="8" r="1.8" fill="#c0392b"/><circle cx="16" cy="8" r="1.8" fill="#c0392b"/><circle cx="12" cy="12" r="1.8" fill="#c0392b"/><circle cx="8" cy="16" r="1.8" fill="#c0392b"/><circle cx="16" cy="16" r="1.8" fill="#c0392b"/></svg><span>Dadi</span><em></em>';
- b.onclick=()=>openDadi();side.appendChild(b)}}
+ b.onclick=()=>typeof casOpen==='function'?casOpen():openDadi();side.appendChild(b)}}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{ntBadge()}catch(e){}return r}}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const N=ntS();if(N.l>=1)l.push('🎲 Non t\'arrabbiare: hai '+N.l+' lanci da giocare al tavolo di Rubina')}catch(e){}return l}}
 /* ---- missioni speciali di Non t'arrabbiare (missioni.js, gruppo 'nt') ---- */

@@ -10,6 +10,7 @@ async def m():
   await pg.evaluate("__show('lobby')");await pg.wait_for_timeout(400)
   print('pulsante:',await pg.evaluate("!!document.querySelector('[data-side=dadi]')"))
   await pg.click('[data-side=dadi]');await pg.wait_for_timeout(500)
+  print('casino:',await pg.evaluate("!!document.querySelector('.casw #casNt')"));await pg.click('.castab[data-t=nt] summary');await pg.wait_for_timeout(200);await pg.click('#casNt');await pg.wait_for_timeout(500)
   for i in range(10): await pg.mouse.click(195,700);await pg.wait_for_timeout(150)
   await pg.screenshot(path='/tmp/d1.png')
   print('partita:',await pg.evaluate("__ev('!!S.nt.g')"),'lanci:',await pg.evaluate("__ev('S.nt.l')"))

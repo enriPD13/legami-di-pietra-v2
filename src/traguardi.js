@@ -24,6 +24,7 @@ const TG=[
  {id:'nv_rotta',n:'Capitano',d:'Rotte della Nave completate',ic:'⛵',t:[1,3,7,15,30,60,120,250]},
  {id:'nv_sp',n:'Armatore',d:'Spedizioni della Nave raccolte',ic:'🧭',t:[1,10,30,75,150,300,600,1200]},
  {id:'nt_eat',n:'Mangiapedine',d:'Pedine mangiate a Non t\'arrabbiare',ic:'🎲',t:[1,10,30,75,150,300,600,1200]},
+ {id:'ml_vetta',n:'Re della Vetta',d:'Eroine portate in Vetta alla Scalata del Mulinello',ic:'⛰',t:[1,5,15,40,80,160,320,640]},
  {id:'plv',n:'Veterano',d:'Livello giocatore',ic:'⬆',t:[5,10,20,35,50,75,100,150],get:()=>plv()},
  {id:'album',n:'Album',d:'Carte diverse possedute',ic:'▦',t:[10,25,50,100,150,200,300,400],get:()=>CARDS.filter(x=>x.cat!=='off'&&hasCard(x)).length},
  {id:'team',n:'Squadra',d:'Eroine possedute',ic:'♥',t:[4,6,8,12,16,24,32,50],get:()=>HEROES.filter(owned).length},

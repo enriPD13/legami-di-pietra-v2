@@ -1666,3 +1666,65 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .xggift{font-size:120px;line-height:1;cursor:pointer;filter:drop-shadow(0 10px 20px #000a);animation:xgb 1.2s ease-in-out infinite}
 .xggift.pop{animation:xgpop .65s ease-in forwards}@keyframes xgpop{40%{transform:scale(1.3) rotate(-8deg)}100%{transform:scale(0);opacity:0}}
 .xgin small{display:block;margin-top:10px;font:700 12px Nunito;color:#ffe9b8}
+
+/* ===== La Scalata del Mulinello (mulinello.js) ===== */
+.pkov:has(.mlw){background:radial-gradient(circle at 50% 30%,#3a2a3a,#0c0810 80%);padding:calc(env(safe-area-inset-top) + 4px) 4px calc(env(safe-area-inset-bottom) + 4px);overflow:hidden;place-items:stretch center}
+.ntchips.ml3{grid-template-columns:repeat(3,1fr)}
+.mlb{position:relative;flex:none;margin:0 auto;aspect-ratio:2/3;width:min(100%,calc((100dvh - 372px - env(safe-area-inset-top) - env(safe-area-inset-bottom))*2/3));border-radius:16px;border:3px solid #f2c46a;box-shadow:0 0 0 3px #4a1a0a,0 8px 20px #000a;background:linear-gradient(#5a6a7a,#2a3a2a);overflow:hidden}
+.mlb.art{background:url(img/ml_monte.jpg) center/cover}
+.mls{position:absolute;width:3.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff3d6,#c9a46e);box-shadow:0 0 0 1px #0009,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
+.mls.ten{width:4.6%;background:radial-gradient(circle at 40% 35%,#fff,#f2c46a)}
+.mls em{font:900 8px/1 Nunito;color:#4a2400;font-style:normal}
+.mls b{position:absolute;width:230%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3vw,15px);filter:drop-shadow(0 1px 1px #000)}
+.mls b .nti{width:100%;height:100%}
+.mlcv{position:absolute;width:9%;aspect-ratio:1;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font-size:18px;opacity:.95}
+.mlcv .nti{width:100%;height:100%}
+.mlbase{position:absolute;transform:translate(-50%,-50%);width:22%;height:6%;border-radius:12px;background:#0007;border:2px dashed #f2c46a99}
+.mlbase span{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);font:800 10px Nunito;color:#ffe9b0;white-space:nowrap;text-shadow:0 1px 2px #000}
+.mltop{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-70%);display:flex;align-items:center;justify-content:center;font-size:26px}.mltop .nti{width:100%;height:100%}
+.mlden{position:absolute;width:15%;aspect-ratio:1;transform:translate(-50%,-50%);transition:opacity .3s}.mlden img{width:100%;height:100%;object-fit:contain;animation:mlspin 1.2s ease-in-out infinite alternate}.mlden.gone{opacity:0}
+@keyframes mlspin{from{transform:rotate(-6deg)}to{transform:rotate(6deg) scale(1.05)}}
+.mltor{position:absolute;width:20%;aspect-ratio:1;transform:translate(-50%,-70%);z-index:6;transition:left .045s linear,top .045s linear,opacity .35s,transform .35s;pointer-events:none}
+.mltor img{width:100%;height:100%;object-fit:contain;animation:mltw .25s linear infinite}.mltor.off{opacity:0;transform:translate(-50%,-70%) scale(1.6)}
+@keyframes mltw{0%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}100%{transform:rotate(-8deg)}}
+.mlp{position:absolute;width:9.5%;aspect-ratio:1;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2}
+.mlp span{display:block;width:100%;height:100%;border-radius:50%;background:center 18%/150% no-repeat,radial-gradient(circle at 40% 35%,#fff,var(--pc));border:2.5px solid var(--pc);box-shadow:0 3px 4px #000a}
+.mlp:not(.me) span{background-color:#2a1a1a;background-size:165%;background-position:center 22%}
+.mlp.me span{background-color:#3a2a10}
+.mlp.dn span{transform:rotate(80deg);filter:grayscale(.5) brightness(.8)}
+.mlp.cv{z-index:3}.mlp.cv span{box-shadow:0 0 0 2px #fff,0 0 10px #ffd23a}
+.mlp.mv{z-index:5;transform:translate(-50%,-80%)}
+.mlp.can{z-index:4;cursor:pointer}.mlp.can span{animation:ntglow .7s ease-in-out infinite alternate}
+.mlbar{min-height:120px}
+.mltray{display:flex;gap:10px;align-items:stretch;padding:8px;border-radius:18px;background:radial-gradient(120% 140% at 50% 0%,#7a1426,#3a0814);border:2px solid #f2c46a;box-shadow:inset 0 2px 8px #0009,0 4px 0 #2a0408}
+.mlcard{flex:none;width:76px;min-height:108px;border-radius:10px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:linear-gradient(#fffaf0,#efe2c4);border:3px solid #c99a2a;box-shadow:0 4px 0 #6a4a1a,0 6px 10px #0008;animation:mlflip .35s ease-out;text-align:center}
+.mlcard b{font:900 30px/1 Georgia,serif;color:#a01a1a}.mlcard i{font-style:normal;font-size:26px;line-height:1;color:#5a2a0a;font-weight:900}.mlcard i .nti{width:44px;height:44px}
+.mlcard small{font:800 10px/1.1 Nunito;color:#4a2400}
+.mlcard.tor{background:linear-gradient(#ffdcd0,#e88a6a);border-color:#8a1a0a}.mlcard.bk{background:linear-gradient(#e0e6ff,#a8b4e8)}
+@keyframes mlflip{from{transform:rotateY(90deg) scale(.8)}to{transform:none}}
+.mlside{flex:1;display:flex;flex-direction:column;gap:6px;justify-content:center;min-width:0}
+.mlside .ntmsg{background:#0005}
+.mlside .ntopt2 .ntbig{min-height:46px;padding:4px 6px}.mlside .ntopt2 .ntbig b{font-size:14px}
+.mlside>.ntg{align-self:flex-end;min-height:36px;min-width:72px}
+.mlsplit{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.mlsplit .ntg{min-width:0;min-height:44px;padding:2px}.mlsplit .ntg small{font-size:8.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.mlrl li::before{content:'🌪'}
+
+/* ===== Casinò: una tendina per gioco ===== */
+.pkov:has(.casw){background:#0c0614 url(img/cas_sfondo.jpg) center/cover;padding:calc(env(safe-area-inset-top) + 6px) 8px calc(env(safe-area-inset-bottom) + 8px);place-items:stretch center;overflow-y:auto}
+.casw{width:100%;max-width:560px;box-sizing:border-box}
+.casw .ntttl span{font-size:22px;padding:8px 22px}
+.caslist{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.castab{border-radius:18px;overflow:hidden;background:linear-gradient(#2c1838f2,#150c20f2);border:2px solid #f2c46a;box-shadow:0 0 0 2px #4a1a0a,0 8px 20px #000a}
+.castab summary{list-style:none;position:relative;display:block;cursor:pointer;min-height:64px}
+.castab summary::-webkit-details-marker{display:none}
+.castab summary img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover}
+.castab summary span{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;padding:16px 40px 8px 12px;background:linear-gradient(#0000,#000c 55%)}
+.castab summary:not(:has(img)) span{position:static;background:none;padding:12px 40px 12px 14px}
+.castab summary b{font:900 19px/1.1 Georgia,serif;color:#ffe7a8;text-shadow:0 2px 0 #7a3a00}
+.castab summary small{font:700 12px/1.2 Nunito;color:#f6e2c0}
+.castab summary::after{content:'▾';position:absolute;right:14px;bottom:12px;font:900 20px/1 Nunito;color:#ffd36a;transition:transform .2s}
+.castab[open] summary::after{transform:rotate(180deg)}
+.casbody{padding:10px 12px 12px}.casbody p{margin:0 0 10px;font:600 14px/1.35 Nunito;color:#f6ecd8}
+.casbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.casbtns.one{grid-template-columns:1fr}
+.mllog{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.mllog li{padding:4px 10px 4px 12px;border-radius:10px;background:#0007;border-left:4px solid var(--pc);color:#fff3dc;font:700 11.5px/1.25 Nunito;text-align:left}
