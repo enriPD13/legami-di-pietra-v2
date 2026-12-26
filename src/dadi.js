@@ -211,7 +211,6 @@ function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
   :`<button type="button" class="ntbig gold ntroll" id="ntRoll"${N.l<1&&!g.free?' disabled':''}><i>${ntI('roll')}</i><span><b>${g.free?'Lancio gratis!':'Lancia i dadi'}</b><small>${g.free?'doppio 6: ritira':N.l<1?'nessun lancio: '+esc(ntNext()):'usa 1 lancio'}</small></span></button><p class="ntmsg" id="ntMsg">${esc(ntMsg||'')}</p>`}</div>
  <div class="ntfoot">
   <button type="button" class="ntbig gem" id="ntBuy"${buyOk?'':' disabled'}><i>${ntI('dia')}</i><span><b>${buyOk?`+${NT_BUY[0]} lanci`:'Esauriti'}</b><small>${buyOk?`${ntBuyCost()} 💎`:'domani'}</small></span></button>
-  <button type="button" class="ntbig gold" id="ntShop"><i>${ntI('fic')}</i><span><b>Negozio</b><small>${N.fi||0} fiches</small></span></button>
   <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
   <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
 let ntSel=null,ntMsg='';
@@ -286,7 +285,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
  <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Veneziana) e le Veneziane di Brace, Nerea, Silvana e Aurea, più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
- <li><b>Negozio del Casinò:</b> con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
+ <li><b>Negozio del Casinò</b> (dal menu del Casinò): con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
 async function openDadi(){const N=ntS(),ov=$('pkov');
