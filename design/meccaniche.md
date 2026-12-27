@@ -208,3 +208,8 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 27/12/2026: Squadra: pulsanti «Equipaggia il meglio» (autoEquip: oggetti liberi o già suoi, itemVal + bonus set, ricerca locale) e «Togli tutto»; badge ⬆ sugli oggetti indossati migliorabili (altra copia libera dello stesso rango) e pulsante «Migliora» nel dettaglio.
 - 27/12/2026: tolto il pulsante «Azzera progressi» dall'Album.
 - 27/12/2026: diario di gioco (src/diario.js: S.diario con le ultime 300 battaglie e un'istantanea al giorno, minuti giocati) e pulsante «Esporta salvataggio» nell'Album (condividi file, oppure copia negli appunti, oppure scarica).
+- 27/12/2026: analisi del salvataggio di Enrico (cap. 49, giocatore liv. 87) con tools/sim/salvataggio.py (carica il salvataggio esportato e gioca prove coi bot):
+  squadra +52% ATK e +63% vita sul modello PW del cap. 49 (rango 7 già raggiunto contro 5 previsto; Set della Dama dei Dadi al rango 5 su Aurea: arma 4543 ATK contro 531 di un'arma del cap. 49).
+  Coi suoi oggetti vince i cap. 40-70 in metà delle mosse del par con ~100% di vita; senza il set della Dama il cap. 49 torna al par e i boss dei cap. 60-90 diventano impegnativi.
+  Le stelle perse vengono dagli obiettivi combo 3 / debolezza 5 / catena 7, irraggiungibili quando la battaglia finisce in 5-6 mosse.
+  Livelli fermi a 46-49 (tetto 70): portarli a 70 costerebbe ~4,8 milioni di oro (ne ha 2,28). Nerea usa un'arma da 87 ATK.
