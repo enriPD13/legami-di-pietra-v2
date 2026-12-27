@@ -207,3 +207,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 26/12/2026: Non t'arrabbiare: tolto il pulsante Negozio dal tavolo (il negozio è nel menu del Casinò).
 - 27/12/2026: Squadra: pulsanti «Equipaggia il meglio» (autoEquip: oggetti liberi o già suoi, itemVal + bonus set, ricerca locale) e «Togli tutto»; badge ⬆ sugli oggetti indossati migliorabili (altra copia libera dello stesso rango) e pulsante «Migliora» nel dettaglio.
 - 27/12/2026: tolto il pulsante «Azzera progressi» dall'Album.
+- 27/12/2026: diario di gioco (src/diario.js: S.diario con le ultime 300 battaglie e un'istantanea al giorno, minuti giocati) e pulsante «Esporta salvataggio» nell'Album (condividi file, oppure copia negli appunti, oppure scarica).
