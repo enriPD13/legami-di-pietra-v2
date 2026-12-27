@@ -205,3 +205,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 26/12/2026: La Scalata del Mulinello (src/mulinello.js) + menu Casinò (icona dadi), Mulinello recluta, Set del Vortisauro, busta del Casinò, missioni ml_*, traguardo ml_vetta, test mulinello.py.
 - 26/12/2026: Scalata del Mulinello: tabellone ingrandito (760 px) in una finestra scorrevole che segue chi si muove, pulsante per vedere tutto il monte.
 - 26/12/2026: Non t'arrabbiare: tolto il pulsante Negozio dal tavolo (il negozio è nel menu del Casinò).
+- 27/12/2026: Squadra: pulsanti «Equipaggia il meglio» (autoEquip: oggetti liberi o già suoi, itemVal + bonus set, ricerca locale) e «Togli tutto»; badge ⬆ sugli oggetti indossati migliorabili (altra copia libera dello stesso rango) e pulsante «Migliora» nel dettaglio.
