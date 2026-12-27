@@ -46,7 +46,9 @@ const MISS=[['login','Accedi al gioco'],['open1','Apri 1 busta'],['open2','Apri 
 const fmtT=ms=>{ms=Math.max(0,ms);const h=Math.floor(ms/H1),m=Math.floor(ms%H1/60e3),s=Math.floor(ms%60e3/1e3);return`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`};
 /* ---- estrazione ---- */
 function rollR(tab,rng=Math.random){const tot=Object.values(tab).reduce((a,b)=>a+b,0);let x=rng()*tot;for(const[r,p]of Object.entries(tab)){x-=p;if(x<0)return+r}return+Object.keys(tab).pop()}
-function pickCard(pack,r,rng=Math.random){let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===5&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
+function pickCard(pack,r,rng=Math.random){const c0=pickCard0(pack,r,rng);/* dal capitolo 20 le copie delle 4 iniziali escono la metà delle volte: la carta viene ripescata tra le altre */
+ if(c0&&c0.t==='hero'&&typeof STARTERS!=='undefined'&&STARTERS.includes(c0.hero)&&typeof starterSlow==='function'&&starterSlow()&&rng()<.5){const c1=pickCard0(pack,r,rng,1);if(c1)return c1}return c0}
+function pickCard0(pack,r,rng,noSt){const okC=c=>cardOk(c)&&!(noSt&&c.t==='hero'&&STARTERS.includes(c.hero));let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&okC(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===5&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
 function rollPack(pack,rng=Math.random){if(rng()<.0005)return{rare:1,cards:[0,1,2,3,4].map(()=>pickCard(pack,rollR(RARE_P,rng),rng))};
  return{rare:0,cards:[pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,rollR(SLOT4,rng),rng),pickCard(pack,rollR(SLOT5,rng),rng)]}}
 function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof clPts==='function')clPts(1);c.cards[card.id]=(c.cards[card.id]||0)+1;let note='';

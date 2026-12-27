@@ -260,9 +260,9 @@ const NV_WAB={1:{n:'Arrembaggio',t:'a',fx:'nova',cd:3,v:2.4,d:"infligge al bersa
 const NV_SAB={1:{n:'Scafo di quercia',t:'p',fx:'guard',v:.15,d:'la squadra subisce il 15% di danni in meno'},2:{n:'Brezza salmastra',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
  3:{n:'Fuoco di sbarramento',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},4:{n:'Fortuna del pirata',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
 const NV_PIECE=[140,80];/* Conchiglie: arma, altri pezzi */
-const NV_C0=(()=>{let r=18;try{r=hellRef()||18}catch(e){}return Math.min(104,Math.max(18,r+4))})();
+const NV_C0=(()=>{let r=18;try{r=hellRef()||18}catch(e){}return Math.min(104,Math.max(18,r))})();
 const NV_ITEMS=[];
-Object.entries(NV_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='nv-'+cls,P=pwSet(NV_C0),m=1.95*1.12;SETS[key]={key,c:NV_C0,cls,t:3,n,wn,wk,ev:1,sab:NV_SAB[cls]};
+Object.entries(NV_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='nv-'+cls,P=pwSet(NV_C0),m=EVSM;SETS[key]={key,c:NV_C0,cls,t:3,n,wn,wk,ev:1,sab:NV_SAB[cls]};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=91000+cls*10+i,it={id,g:5,cls,ev:'nave',rare:0,set:key,k,
   atk:wp?Math.round(P.a*m):sl==='gloves'?Math.round(P.a*m*.15):0,hp:wp?0:Math.round(P.h*m*GHPF[sl]/10)*10,price:Math.round(pwGold(NV_C0)*(wp?2:1)*12/100)*100,
   n:(wp?wn:SET_PIECES[cls][i-1])+' '+n};

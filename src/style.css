@@ -1759,3 +1759,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .gupg.poor{filter:grayscale(.6) brightness(.85);animation:none}
 @keyframes gupg{from{transform:translateY(1px) scale(.92)}to{transform:translateY(-2px) scale(1.06)}}
 .gupb{margin:8px 0;background:linear-gradient(#3fd46a,#168a3a)}
+/* spedizioni (legami.js) */
+#maptabs .spedbtn{margin-top:4px;padding:4px 12px;min-height:30px;border-radius:14px;border:1.5px solid #f2c46a;background:linear-gradient(#3a7a5a,#1a4a34);color:#fff;font:800 12px Nunito;box-shadow:0 2px 0 #0c2a1c;cursor:pointer;width:auto;height:auto;min-width:0}
+.spedl{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;max-height:46vh;overflow-y:auto;margin:10px 0}
+.spedh{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:12px;border:2px solid #fff2;background:#0004;color:#fff;cursor:pointer}
+.spedh img{width:64px;height:64px;object-fit:contain}.spedh b{font:800 11.5px/1.1 Nunito;text-align:center}.spedh small{font:600 9.5px Nunito;opacity:.8;text-align:center}
+.spedh.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 30%,#0006);box-shadow:0 0 10px var(--c)}
+.note.ok{color:#8dffb0}

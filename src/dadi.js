@@ -112,14 +112,14 @@ if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
 
 /* ---- i Dadi della Dama: pugnale leggendario da Ladro ---- */
-const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,it={id,g:5,cls:4,ev:'dadi',rare:0,k:'dagger',atk:Math.round(P.a*1.95*1.2),hp:0,
+const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,it={id,g:5,cls:4,ev:'dadi',rare:0,k:'dagger',atk:Math.round(P.a*EVSM),hp:0,
  price:Math.round(pwGold(c)*24/100)*100,n:'Dadi della Dama'};ITEM[id]=it;
  ABIL[id]={n:'Doppio sei',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'};
  addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
 
 /* ---- Set della Dama dei Dadi (Ladro, Leggendario): i Dadi della Dama + 7 pezzi 90101-90107, si comprano con le fiches ---- */
 const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
-{const c=NT_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=1.95*1.12,n='della Dama dei Dadi';
+{const c=NT_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=EVSM,n='della Dama dei Dadi';
  SETS[NT_SETK]={key:NT_SETK,c,cls:4,t:3,n,wn:NT_ITEM.n,wk:'dagger',ev:1,sab:{n:'Il banco vince sempre',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
  NT_ITEM.set=NT_SETK;
  GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90101+i,it={id,g:5,cls:4,ev:'dadi',rare:0,set:NT_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,
@@ -166,7 +166,7 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
 
 /* premio di ogni vittoria: uno a caso tra gli 8 oggetti del set (SR, UR o Mitico) e le carte di Rubina
    (se manca si unisce alla squadra, poi copia SR-UR-Mitica; Variante 1 e 2 finché non le hai) */
-function ntPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().cards;
+function ntPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
  NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
  if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});

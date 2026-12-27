@@ -119,12 +119,12 @@ SUP.mulinello={n:'Mulinello furioso',k:'hit',need:4,c:['#d8402a','#e8d6a8'],p:'f
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,SUP.mulinello.c[0],10,4));await sleep(450)}}
 
 /* ---- Set del Vortisauro (Guerriero, Leggendario): Martello del Vortice + 7 pezzi, premi e negozio del Casinò ---- */
-const ML_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90200,it={id,g:5,cls:1,ev:'dadi',rare:0,k:'mace',atk:Math.round(P.a*1.95*1.2),hp:0,
+const ML_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90200,it={id,g:5,cls:1,ev:'dadi',rare:0,k:'mace',atk:Math.round(P.a*EVSM),hp:0,
  price:Math.round(pwGold(c)*24/100)*100,n:'Martello del Vortice'};ITEM[id]=it;
  ABIL[id]={n:'Occhio del ciclone',t:'a',fx:'slow',cd:5,d:'tutti i nemici aspettano 1 turno in più prima di attaccare'};
  addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
 const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
-{const c=ML_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=1.95*1.12,n='del Vortisauro';
+{const c=ML_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=EVSM,n='del Vortisauro';
  SETS[ML_SETK]={key:ML_SETK,c,cls:1,t:3,n,wn:ML_ITEM.n,wk:'mace',ev:1,sab:{n:'Occhio del ciclone',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
  ML_ITEM.set=ML_SETK;
  GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90201+i,it={id,g:5,cls:1,ev:'dadi',rare:0,set:ML_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,
@@ -135,7 +135,7 @@ const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
 const ML_COST={w:600,p:250,copy:300,v1:900};
 function mlJoin(){const st=S.heroes.mulinello,ca=ensureC().cards;if(owned(ML_HERO)){ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'Mulinello: +1 copia'}
  st.own=1;joinLv(ML_HERO);ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'🃏 Mulinello il Vortisauro si unisce alla squadra!'}
-function mlPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().cards;
+function mlPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
  ML_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{const s=sr(),a=rkCounts(ML_HERO,'h');rkSet(ML_HERO,'h',s,a[s]+1);return{t:'Mulinello '+RK[s].k,card:CARD['h:mulinello'],isNew:false}}});
  if(CARD['v:mulinello']&&!(ca['v:mulinello']>0))L.push({go:()=>{const g=cosGrant('v:mulinello');return{t:'Mulinello · Variante 1',card:CARD['v:mulinello'],isNew:g.isNew}}});
@@ -303,7 +303,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (SR, UR o Mitici) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (da Non comune a Super rara) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}
@@ -358,3 +358,9 @@ function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('o
 ntBadge=function(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=ntS().l+mlS().l;b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
+
+/* ---- riequilibrio dic 2026: gli oggetti di evento, Casinò e Nave arrivano al massimo a SR (EVRK); i ranghi in più diventano fiches ---- */
+{if(!S.evr1){let fi=0;S.inv.forEach(x=>{const it=ITEM[x.id];if(it&&it.ev&&(x.s||0)>EVRK){fi+=400*(x.s-EVRK);x.s=EVRK}});S.evr1=1;if(fi){ntFicAdd(fi);S.evr1m=fi}save()}
+ S.inv.forEach(x=>{const it=ITEM[x.id];if(it&&it.ev&&(x.s||0)>EVRK)x.s=EVRK});
+ if(S.evr1m)setTimeout(async()=>{if(!S.evr1m)return;const fi=S.evr1m;delete S.evr1m;save();
+  await rwPop([qRw({k:'fic',v:fi})],'Riequilibrio: gli oggetti degli eventi, del Casinò e della Nave ora arrivano al massimo a Super rara e seguono il capitolo che hai raggiunto. Per i ranghi in più ricevi fiches da spendere nel Negozio del Casinò.')},2500)}

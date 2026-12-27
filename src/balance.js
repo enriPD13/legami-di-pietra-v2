@@ -72,7 +72,9 @@ function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-
 const cpTot=x=>4*Math.pow(2,pwI(PW.R,x)),cpNeed=x=>Math.max(.5,cpTot(x+.5)-cpTot(x-.5));
 /* le copie vanno al titolare più indietro (conta il valore di tutte le sue copie, rarità comprese) */
 const cpVal=h=>rkCounts(h,'h').reduce((a,n,r)=>a+n*Math.pow(2,r),0);
-function cpGive(n){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
+/* le 4 eroine iniziali: dal capitolo 20 ricevono meno copie da buste e premi giornalieri (red=1: metà delle copie a loro va perse; quelle per le reclute in squadra restano) */
+const STARTERS=['aurea','nerea','brace','silvana'],starterSlow=()=>pwNow()>=20;
+function cpGive(n,red){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;if(red&&STARTERS.includes(id)&&starterSlow()&&k%2===1)continue;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
  return Object.keys(got).map(id=>[HERO[id],got[id]])}
 /* punto della storia raggiunto dal giocatore (capitolo frazionario) */
 function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&&!x.hell&&S.stars[x.id]&&x.ch>c)c=x.ch});const L=STAGES.filter(x=>x.ch===c&&!x.world),d=L.filter(x=>S.stars[x.id]).length;return c-1+d/(L.length||7)}
@@ -86,9 +88,9 @@ const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},
  chain:{t:v=>`Fai una catena da ${v} gemme`,ok:(b,v)=>b.chain>=v},
  combo:{t:v=>`Raggiungi una Combo ${v}`,ok:(b,v)=>b.combo>=v},
  skill:{t:v=>`Usa ${v} abilità delle eroine`,ok:(b,v)=>b.skill>=v},
- weak:{t:v=>`Colpisci ${v} volte una debolezza`,ok:(b,v)=>b.weak>=v}};
+ weak:{t:v=>`Colpisci una debolezza con ${v} gemme del colore giusto`,ok:(b,v)=>(b.wch||0)>=v}};/* dic 2026: obiettivi «in un colpo», fattibili anche in battaglie corte */
 function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','combo','skill','weak'][(c*3+s)%5];
- return[k,k==='hp'?50:k==='chain'?(c<=3?6:7):k==='combo'?(c<=4?2:3):k==='skill'?(c<=5?2:3):(c<=3?3:c<=7?4:5)]}
+ return[k,k==='hp'?50:k==='chain'?(c<=3?6:7):k==='combo'?2:k==='skill'?(c<=5?2:3):(c<=3?3:c<=7?4:5)]}
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */

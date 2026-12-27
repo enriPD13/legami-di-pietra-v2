@@ -121,8 +121,10 @@ const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 /* una recluta entra in squadra come carta Comune: al livello medio della squadra, ma mai oltre il tetto della sua rarità (Comune = 30) */
 function joinLv(h){const st=S.heroes[h.id],av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length),cap=RCAP[hrk(h)];if(st.lv<av){st.lv=Math.max(1,Math.min(cap,av));st.exp=0}if(st.lv>cap){st.lv=cap;st.exp=0}}
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
-const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
-function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
+/* carte necessarie per fondere dal rango r: 2, ma 3 dal rango 5 (Mitica) in su (riequilibrio dic 2026) */
+const FUSN=r=>r>=5?3:2;
+const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=FUSN(r)&&S.gold>=FUSG[r+1];
+function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-FUSN(r));rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
 const rkLabel=r=>`<span class="rkb rkb${r}" style="--nc:${RK[r].c}">${RK[r].k}</span>`,rkStars=r=>'★'.repeat(r+1);
 const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
 /* ===== MODELLO DI POTENZA (dic 2026) =====

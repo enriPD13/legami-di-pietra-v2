@@ -213,3 +213,10 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   Coi suoi oggetti vince i cap. 40-70 in metà delle mosse del par con ~100% di vita; senza il set della Dama il cap. 49 torna al par e i boss dei cap. 60-90 diventano impegnativi.
   Le stelle perse vengono dagli obiettivi combo 3 / debolezza 5 / catena 7, irraggiungibili quando la battaglia finisce in 5-6 mosse.
   Livelli fermi a 46-49 (tetto 70): portarli a 70 costerebbe ~4,8 milioni di oro (ne ha 2,28). Nerea usa un'arma da 87 ATK.
+- 28/12/2026: riequilibrio dopo l'analisi del salvataggio:
+  1) oggetti di evento/Casinò/Nave al capitolo raggiunto (non più +6/+4) e ×1,18 di un Leggendario (EVSM), rango massimo SR (EVRK, itemMaxRk); ranghi in più rimborsati in fiches (400 per rango, migrazione S.evr1);
+  2) FUSN: dal rango 5 servono 3 copie; dal capitolo 20 copie delle 4 iniziali dimezzate in buste (pickCard) e premi giornalieri (cpGive(n,1));
+  3) obiettivi «in un colpo» (debolezza = gemme del colore giusto in una catena, BS.wch; combo sempre 2), obiettivo sempre visibile in battaglia (hudObj, dentro il blocco di battle.js), sfida «metà mosse» sui livelli a 3 stelle (+5 💎, S.half);
+  4) src/legami.js: legami d'epoca (+10% ATK), spedizioni solo reclute dal cap. 20 (livello N-6, 1 al giorno per capitolo: +1 copia per recluta, 30 fiches, 50 💎 la prima volta), allenamento della panchina (ogni 10 vittorie +1 livello a chi è 5+ sotto la media), allenamento a metà prezzo per le reclute sotto la media;
+  5) dai livelli già completati un oggetto ogni 3 vittorie (S.rpd).
+  Nota: i file JS da game.js a battle.js stanno dentro un unico blocco { }: il codice aggiunto dopo la «}» finale di battle.js non vede stage, TEAM ecc.

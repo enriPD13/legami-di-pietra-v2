@@ -1777,14 +1777,21 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .gupg.poor{filter:grayscale(.6) brightness(.85);animation:none}
 @keyframes gupg{from{transform:translateY(1px) scale(.92)}to{transform:translateY(-2px) scale(1.06)}}
 .gupb{margin:8px 0;background:linear-gradient(#3fd46a,#168a3a)}
+/* spedizioni (legami.js) */
+#maptabs .spedbtn{margin-top:4px;padding:4px 12px;min-height:30px;border-radius:14px;border:1.5px solid #f2c46a;background:linear-gradient(#3a7a5a,#1a4a34);color:#fff;font:800 12px Nunito;box-shadow:0 2px 0 #0c2a1c;cursor:pointer;width:auto;height:auto;min-width:0}
+.spedl{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;max-height:46vh;overflow-y:auto;margin:10px 0}
+.spedh{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:12px;border:2px solid #fff2;background:#0004;color:#fff;cursor:pointer}
+.spedh img{width:64px;height:64px;object-fit:contain}.spedh b{font:800 11.5px/1.1 Nunito;text-align:center}.spedh small{font:600 9.5px Nunito;opacity:.8;text-align:center}
+.spedh.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 30%,#0006);box-shadow:0 0 10px var(--c)}
+.note.ok{color:#8dffb0}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1034 · aggiornato il 27/12/2026 23:22</div>
+<div id="verTag">v2.1036 · aggiornato il 28/12/2026 00:31</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261227232251';if(location.protocol==='file:')return;
+(function(){var B='20261228003138';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1955,8 +1962,10 @@ const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 /* una recluta entra in squadra come carta Comune: al livello medio della squadra, ma mai oltre il tetto della sua rarità (Comune = 30) */
 function joinLv(h){const st=S.heroes[h.id],av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length),cap=RCAP[hrk(h)];if(st.lv<av){st.lv=Math.max(1,Math.min(cap,av));st.exp=0}if(st.lv>cap){st.lv=cap;st.exp=0}}
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
-const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=2&&S.gold>=FUSG[r+1];
-function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-2);rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
+/* carte necessarie per fondere dal rango r: 2, ma 3 dal rango 5 (Mitica) in su (riequilibrio dic 2026) */
+const FUSN=r=>r>=5?3:2;
+const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=FUSN(r)&&S.gold>=FUSG[r+1];
+function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-FUSN(r));rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
 const rkLabel=r=>`<span class="rkb rkb${r}" style="--nc:${RK[r].c}">${RK[r].k}</span>`,rkStars=r=>'★'.repeat(r+1);
 const ISTAR=[1,1.3,1.7,2.2,2.8,3.5,4.3,5.2];
 /* ===== MODELLO DI POTENZA (dic 2026) =====
@@ -3832,7 +3841,9 @@ const MISS=[['login','Accedi al gioco'],['open1','Apri 1 busta'],['open2','Apri 
 const fmtT=ms=>{ms=Math.max(0,ms);const h=Math.floor(ms/H1),m=Math.floor(ms%H1/60e3),s=Math.floor(ms%60e3/1e3);return`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`};
 /* ---- estrazione ---- */
 function rollR(tab,rng=Math.random){const tot=Object.values(tab).reduce((a,b)=>a+b,0);let x=rng()*tot;for(const[r,p]of Object.entries(tab)){x-=p;if(x<0)return+r}return+Object.keys(tab).pop()}
-function pickCard(pack,r,rng=Math.random){let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===5&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
+function pickCard(pack,r,rng=Math.random){const c0=pickCard0(pack,r,rng);/* dal capitolo 20 le copie delle 4 iniziali escono la metà delle volte: la carta viene ripescata tra le altre */
+ if(c0&&c0.t==='hero'&&typeof STARTERS!=='undefined'&&STARTERS.includes(c0.hero)&&typeof starterSlow==='function'&&starterSlow()&&rng()<.5){const c1=pickCard0(pack,r,rng,1);if(c1)return c1}return c0}
+function pickCard0(pack,r,rng,noSt){const okC=c=>cardOk(c)&&!(noSt&&c.t==='hero'&&STARTERS.includes(c.hero));let pool=CARDS.filter(c=>c.r===r&&c.pack.includes(pack)&&okC(c));if(!pool.length)pool=CARDS.filter(c=>c.r===r&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===Math.min(6,r)&&cardOk(c));if(!pool.length)pool=CARDS.filter(c=>c.r===5&&cardOk(c));return pool[Math.floor(rng()*pool.length)]}
 function rollPack(pack,rng=Math.random){if(rng()<.0005)return{rare:1,cards:[0,1,2,3,4].map(()=>pickCard(pack,rollR(RARE_P,rng),rng))};
  return{rare:0,cards:[pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,1,rng),pickCard(pack,rollR(SLOT4,rng),rng),pickCard(pack,rollR(SLOT5,rng),rng)]}}
 function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof clPts==='function')clPts(1);c.cards[card.id]=(c.cards[card.id]||0)+1;let note='';
@@ -3979,7 +3990,9 @@ const itemCopies=id=>S.inv.filter(x=>x.id===id).length;
 function itemBase(id){return S.inv.filter(x=>x.id===id).sort((a,b)=>(b.s||0)-(a.s||0)||(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0))[0]}
 /* fusione: bastano 2 esemplari con le stesse stelle; si fonde la coppia di livello più alto disponibile.
    Se uno dei due è equipaggiato, il risultato prende il suo posto (resta addosso allo stesso eroe). */
-function itemPair(id){const l=S.inv.filter(x=>x.id===id&&(x.s||0)<RKMAX);for(let st=RKMAX-1;st>=0;st--){const g=l.filter(x=>(x.s||0)===st).sort((a,b)=>(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0));if(g.length>=2)return{s:st,keep:g[0],drop:g[1],n:g.length}}return null}
+/* rango massimo di un oggetto: SR per gli oggetti di evento, Casinò e Nave */
+const itemMaxRk=id=>ITEM[id]&&ITEM[id].ev?EVRK:RKMAX;
+function itemPair(id){const mx=itemMaxRk(id),l=S.inv.filter(x=>x.id===id&&(x.s||0)<mx);for(let st=mx-1;st>=0;st--){const g=l.filter(x=>(x.s||0)===st).sort((a,b)=>(equippedBy(b.u)?1:0)-(equippedBy(a.u)?1:0));if(g.length>=2)return{s:st,keep:g[0],drop:g[1],n:g.length}}return null}
 function itemEvoCost(id){const b=itemBase(id),p=itemPair(id),st=p?p.s:(b&&b.s)||0;return{b,s:st,p,n:2,g:ISGOLD[Math.min(RKMAX-1,st)]*ITEM[id].g}}
 function canEvolveItem(id){const k=itemEvoCost(id);return!!k.p&&S.gold>=k.g}
 function doEvolveItem(id){if(!canEvolveItem(id))return false;const k=itemEvoCost(id),o=k.p.drop;
@@ -3991,8 +4004,8 @@ function itemOffers(id){const out=[];const best=S.inv.filter(x=>x.id===id&&!equi
  [...new Set(S.team)].forEach(hid=>{const h=HERO[hid],st=S.heroes[hid];if(it.cls&&it.cls!==h.cls)return;const cu=st.eq[k]&&invItem(st.eq[k]);
   if(!cu||itemVal(it,h)>itemVal(cu,h))out.push({h:hid,k,v:itemVal(it,h),t:`Equipaggia su ${h.name}${cu?' al posto di '+cu.n:' ('+GSLOT[k].n.toLowerCase()+')'}`,f:()=>{equipOn(h,best.u);save();toast(it.n+' su '+h.name)}})});return out}
 function verOffer(card){if(card.t!=='hero')return null;const h=HERO[card.hero],line=card.id[0]==='v'?'v':'h';if(!h||!owned(h))return null;
- const r=rkCounts(h,line).findIndex((n,k)=>k<RKMAX&&n>=2);if(r<0)return null;
- return{t:`Fondi 2 carte ${RK[r].k} di ${h.name}${line==='v'?' (Variante)':''} → ${RK[r+1].k}${S.gold<FUSG[r+1]?' · servono '+FUSG[r+1]+' oro':''}`,f:()=>{if(doFuse(h,line,r))toast(h.name+': ora '+RK[rkOf(h,line)].n);else toast('Oro insufficiente')}}}
+ const r=rkCounts(h,line).findIndex((n,k)=>k<RKMAX&&n>=FUSN(k));if(r<0)return null;
+ return{t:`Fondi ${FUSN(r)} carte ${RK[r].k} di ${h.name}${line==='v'?' (Variante)':''} → ${RK[r+1].k}${S.gold<FUSG[r+1]?' · servono '+FUSG[r+1]+' oro':''}`,f:()=>{if(doFuse(h,line,r))toast(h.name+': ora '+RK[rkOf(h,line)].n);else toast('Oro insufficiente')}}}
 function offersFor(cards){const seen=new Set(),out=[],best={};cards.forEach(card=>{if(seen.has(card.id))return;seen.add(card.id);const o=verOffer(card);if(o)out.push(o);if(card.t==='item'&&itemPair(card.item)){const it=ITEM[card.item],k=itemEvoCost(card.item);out.push({t:`Fondi 2 ${it.n} ${RK[k.s].k} → ${RK[k.s+1].k}${S.gold<k.g?' · servono '+k.g+' oro':''}`,f:()=>{const r=doEvolveItem(card.item);toast(r?it.n+': ora '+RK[r.s].n:'Oro insufficiente')}})}if(card.t==='item')itemOffers(card.item).forEach(x=>{const key=x.h+'.'+x.k;if(!best[key]||x.v>best[key].v)best[key]=x})});return out.concat(Object.values(best).sort((a,b)=>b.v-a.v).slice(0,4))}
 function offersHTML(list,pre){return list.length?`<div class="offers"><b>Puoi migliorare la squadra</b>${list.map((o,i)=>`<button type="button" class="btn2 wide" data-offer="${pre}${i}">${esc(o.t)}</button>`).join('')}</div>`:''}
 function bindOffers(root,list,pre,after){root.querySelectorAll('[data-offer^="'+pre+'"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=list[+b.dataset.offer.slice(pre.length)];o.f();b.disabled=true;b.textContent='✓ '+o.t;if(after)after()})}
@@ -4012,9 +4025,9 @@ function heroCardFace(h,v){return cardHTML(h,v==='v'?'v':'h')}
 /* scala delle rarità di una linea: copie per rarità e tasti per fondere */
 function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
  return`<div class="fuse"><div class="fuh"><b>Rarità ${RK[top].n}</b><span class="note">Tetto livello ${RCAP[top]} · statistiche ×${RKM[top]}</span></div>
- <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=2?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>2 → ${RK[r+1].k}<small>${a[r]>=2&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
+ <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=FUSN(r)?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>${FUSN(r)} → ${RK[r+1].k}<small>${a[r]>=FUSN(r)&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
  <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
- <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva. In campo va sempre la più rara.</p></div>`}
+ <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva (tre dalla Mitica in su). In campo va sempre la più rara.</p></div>`}
 async function fuseGo(h,line,r,after){const done=[];
  if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);done.push(k);go=1;break}}}else if(doFuse(h,line,+r))done.push(+r);
  if(!done.length)return;const a=Math.min(...done),t=Math.max(...done)+1;closeModal();
@@ -4065,7 +4078,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  <p class="note">Le tue copie: ${RK.map((x,r)=>[x.k,S.inv.filter(y=>y.id===id&&(y.s||0)===r).length]).filter(z=>z[1]).map(z=>z[1]+' '+z[0]).join(' · ')||'nessuna'}. Si fondono due copie della stessa rarità.</p>
  ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${RK[k.s].k} → ${RK[k.s+1].k}</span></div>
  <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${S.gold<k.g?`<p class="dwarn">Mancano ${(k.g-S.gold).toLocaleString('it-IT')} oro per fondere.</p>`:''}${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
- :k.b&&(k.b.s||0)<RKMAX?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
+ :k.b&&(k.b.s||0)<itemMaxRk(id)?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
  ${offers.slice(0,2).map((o,i)=>`<button type="button" class="btn2 wide sm2" data-offer="i${i}">${esc(o.t)}</button>`).join('')}
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ${UIC.ric} ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));
@@ -4294,7 +4307,7 @@ const fmt=n=>Math.round(n).toLocaleString('it-IT');
 /* freccia verde disegnata (badge «migliorabile») */
 const UPARROW=`<svg viewBox="0 0 24 28" aria-hidden="true"><defs><linearGradient id="ua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6ffc4"/><stop offset=".45" stop-color="#3fe06a"/><stop offset="1" stop-color="#0f8a32"/></linearGradient></defs>
  <path d="M12 1.5 L22.5 13 H16 V26 H8 V13 H1.5 Z" fill="url(#ua)" stroke="#063d16" stroke-width="2" stroke-linejoin="round"/><path d="M12 4.6 L18.6 11.8" stroke="#fff" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round" fill="none"/><path d="M10 14.5 V23.5" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/></svg>`;
-function eqUpg(u){const x=S.inv.find(i=>i.u===u);if(!x||(x.s||0)>=RKMAX)return null;const s0=x.s||0,o=S.inv.find(i=>i.u!==u&&i.id===x.id&&(i.s||0)===s0&&!equippedBy(i.u));if(!o)return null;return{keep:x,drop:o,s:s0,g:ISGOLD[Math.min(RKMAX-1,s0)]*ITEM[x.id].g}}
+function eqUpg(u){const x=S.inv.find(i=>i.u===u);if(!x||(x.s||0)>=itemMaxRk(x.id))return null;const s0=x.s||0,o=S.inv.find(i=>i.u!==u&&i.id===x.id&&(i.s||0)===s0&&!equippedBy(i.u));if(!o)return null;return{keep:x,drop:o,s:s0,g:ISGOLD[Math.min(RKMAX-1,s0)]*ITEM[x.id].g}}
 function eqUpgDo(u){const k=eqUpg(u);if(!k)return null;if(S.gold<k.g)return false;S.inv.splice(S.inv.indexOf(k.drop),1);k.keep.s=k.s+1;S.gold-=k.g;save();setGold();return k.keep}
 function gslotHTML(h,k){const u=S.heroes[h.id].eq[k],it=u&&invItem(u),ab=it&&ABIL[it.id],up=u&&eqUpg(u);
  return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}${up?' (migliorabile)':''}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${icon(GSLOT[k].ic)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?`<i class="gupg${S.gold<up.g?' poor':''}" title="Migliorabile: hai un'altra copia da fondere">${UPARROW}</i>`:''}<small>${GSLOT[k].n}</small></button>`}
@@ -4467,7 +4480,9 @@ function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-
 const cpTot=x=>4*Math.pow(2,pwI(PW.R,x)),cpNeed=x=>Math.max(.5,cpTot(x+.5)-cpTot(x-.5));
 /* le copie vanno al titolare più indietro (conta il valore di tutte le sue copie, rarità comprese) */
 const cpVal=h=>rkCounts(h,'h').reduce((a,n,r)=>a+n*Math.pow(2,r),0);
-function cpGive(n){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
+/* le 4 eroine iniziali: dal capitolo 20 ricevono meno copie da buste e premi giornalieri (red=1: metà delle copie a loro va perse; quelle per le reclute in squadra restano) */
+const STARTERS=['aurea','nerea','brace','silvana'],starterSlow=()=>pwNow()>=20;
+function cpGive(n,red){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&!HERO[id].guest);if(!ids.length)break;const id=ids.sort((a,b)=>cpVal(HERO[a])-cpVal(HERO[b]))[0],cc=ensureC().cards;if(red&&STARTERS.includes(id)&&starterSlow()&&k%2===1)continue;cc['h:'+id]=(cc['h:'+id]||0)+1;got[id]=(got[id]||0)+1}
  return Object.keys(got).map(id=>[HERO[id],got[id]])}
 /* punto della storia raggiunto dal giocatore (capitolo frazionario) */
 function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&&!x.hell&&S.stars[x.id]&&x.ch>c)c=x.ch});const L=STAGES.filter(x=>x.ch===c&&!x.world),d=L.filter(x=>S.stars[x.id]).length;return c-1+d/(L.length||7)}
@@ -4481,9 +4496,9 @@ const OBJ={hp:{t:v=>`Finisci con almeno il ${v}% di vita`,ok:(b,v)=>b.hp>=v},
  chain:{t:v=>`Fai una catena da ${v} gemme`,ok:(b,v)=>b.chain>=v},
  combo:{t:v=>`Raggiungi una Combo ${v}`,ok:(b,v)=>b.combo>=v},
  skill:{t:v=>`Usa ${v} abilità delle eroine`,ok:(b,v)=>b.skill>=v},
- weak:{t:v=>`Colpisci ${v} volte una debolezza`,ok:(b,v)=>b.weak>=v}};
+ weak:{t:v=>`Colpisci una debolezza con ${v} gemme del colore giusto`,ok:(b,v)=>(b.wch||0)>=v}};/* dic 2026: obiettivi «in un colpo», fattibili anche in battaglie corte */
 function stObj(c,s,boss){if(boss)return['hp',c<=3?50:40];const k=['hp','chain','combo','skill','weak'][(c*3+s)%5];
- return[k,k==='hp'?50:k==='chain'?(c<=3?6:7):k==='combo'?(c<=4?2:3):k==='skill'?(c<=5?2:3):(c<=3?3:c<=7?4:5)]}
+ return[k,k==='hp'?50:k==='chain'?(c<=3?6:7):k==='combo'?2:k==='skill'?(c<=5?2:3):(c<=3?3:c<=7?4:5)]}
 const objText=st=>st.obj?OBJ[st.obj[0]].t(st.obj[1]):'';
 /* ---- economia ---- */
 /* oro di riferimento = oro del livello a cui è arrivato il giocatore (per premi giornalieri, Collezione, sacchetti) */
@@ -4654,7 +4669,7 @@ const WNAME=['Scrigno di bronzo','Scrigno d\'argento','Scrigno d\'oro','Scrigno 
 async function giveRw(rw){const cs=ensureC();
  if(rw.k==='gold'){S.gold+=rw.v;setGold()}else if(rw.k==='en'){if(typeof enAdd==='function')enAdd(rw.v)}else if(rw.k==='hg')cs.hg+=rw.v;else if(rw.k==='whg')cs.whg+=rw.v;else if(rw.k==='dia')addDia(rw.v);
  else if(rw.k==='card'){let pool=CARDS.filter(x=>x.r>=rw.v[0]&&x.r<=rw.v[1]&&cardOk(x)&&x.t!=='item');if(!pool.length)pool=CARDS.filter(x=>x.r>=3&&cardOk(x)&&x.t!=='item');const nw=pool.filter(x=>!cs.cards[x.id]);if(nw.length)pool=nw;const card=pool[Math.random()*pool.length|0];if(card){const gr=grant(card);save();return{card,isNew:gr.isNew,note:gr.note}}}
- else if(rw.k==='copy'){const got=cpGive(rw.v);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
+ else if(rw.k==='copy'){const got=cpGive(rw.v,1);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
 let rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
@@ -5572,9 +5587,10 @@ const XM_SAB={1:{n:'Marcia di Natale',t:'p',fx:'guard',v:.15,d:'la squadra subis
  2:{n:'Neve che cura',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
  3:{n:'Slitta lanciata',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},
  4:{n:'Regalo esplosivo',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
-const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r+6))})();
+/* dic 2026 (riequilibrio): gli oggetti di evento seguono il capitolo raggiunto (prima +6) e valgono il 18% più di un Leggendario della storia (EVSM); rango massimo SR (EVRK) */
+const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r))})(),EVSM=1.95*1.18,EVRK=3;
 const XM_ITEMS=[];
-Object.entries(XM_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='xm-'+cls,P=pwSet(XM_C0),m=1.95*1.12;SETS[key]={key,c:XM_C0,cls,t:3,n,wn,wk,ev:1,sab:XM_SAB[cls]};
+Object.entries(XM_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='xm-'+cls,P=pwSet(XM_C0),m=EVSM;SETS[key]={key,c:XM_C0,cls,t:3,n,wn,wk,ev:1,sab:XM_SAB[cls]};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=90000+cls*10+i,it={id,g:5,cls,ev:'natale',rare:0,set:key,k,
   atk:wp?Math.round(P.a*m):sl==='gloves'?Math.round(P.a*m*.15):0,hp:wp?0:Math.round(P.h*m*GHPF[sl]/10)*10,price:Math.round(pwGold(XM_C0)*(wp?2:1)*12/100)*100,
   n:(wp?wn:SET_PIECES[cls][i-1])+' '+n};
@@ -5949,7 +5965,7 @@ function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];stage.waves.flat
  const p=START[Math.random()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes);
  grid=[...Array(COLS)].map(()=>[]);CELLS.forEach(([c,r],k)=>{grid[c][r]={...fromCode(codes[k]),y:cy(c,r)-420-r*24}});
  TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:ldI(HIMG[id]),lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
- {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}guard=0;
+ {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}if(typeof bondApply==='function')bondApply();guard=0;
  TEAM.forEach(u=>{const g=gearStats(u.h);u.crit=g.crit;u.cx=1.5;u.ab=g.ab.filter(a=>a.t==='a').map(a=>({...a,c:a.cd}));u.pf={};g.ab.filter(a=>a.t==='p').forEach(a=>u.pf[a.fx]=(u.pf[a.fx]||0)+(a.v||1));if(u.pf.deadly)u.cx=u.pf.deadly;u.cd=Math.max(0,u.cd-g.rapid)});
  GT={...teamGear(S.team),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
  const mx=TEAM.reduce((a,u)=>a+u.hp,0);team={hp:mx,max:mx};wave=0;moves=0;BS={combo:0,chain:0,skill:0,weak:0,hp:100};supReset();combo=-1;chain=[];parts=[];texts=[];fx=[];loadWave();
@@ -6047,7 +6063,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
   P.forEach(u=>{u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,Math.max(counts[u.el],9))});if(typeof afxRing==='function')afxRing(P,f,RING);shake=Math.max(shake,14+RING.lv*4);await sleep(480)}
  {for(const u of order){const el=u.el,n=counts[el],inR=P.includes(u),mul=inR?RING.mul:1;const f=curTarget();if(!f)break;if(!inR){u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200)}
    let a=u.atk*supAtkM();if(u.ps==='lowhp'&&team.hp<team.max*.3)a*=1.5;if(u.ps==='firstcrit'&&!u.fc){a*=2;u.fc=1;float(f.x,f.y-f.h-40,'Colpo critico!','#ffe27a')}else if(supCritOn()||u.crit&&Math.random()*100<u.crit){a*=u.cx;float(f.x,f.y-f.h-40,'Critico!','#ffe27a')}if(u.pf.execute&&f.hp<f.max*.3)a*=1+u.pf.execute;const fd=u.pf.pierce?{...f,def:0}:f;
-   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
+   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;BS.wch=Math.max(BS.wch||0,n);supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
    if(u.ps==='multi'&&!f.dead){await sleep(140);hitFoe(f,dmgVs(fd,a*n*(1+bonus)*.4,el),el)}
    if(hasPs('stun')&&!f.dead&&Math.random()<.15){f.turns++;float(f.x,f.y-f.h-40,'Rallentato','#ffd0f6')}
    shake=Math.max(shake,n>5?12:6);await sleep(inR?70:170)}}
@@ -6086,14 +6102,15 @@ function finish(win,retired){busy=true;const st=STORY[stage.id];
 function finishShow(win,retired,rc){busy=true;const box=$('overIn');let bOffs=[],drop=null,dropNew=false,cp=null;
  if(!win){box.innerHTML=`<h2>${retired?'Ritirata':'Sconfitta'}</h2><p class="note">${retired?'La squadra torna alla mappa.':'La squadra è stata sopraffatta. Prova a equipaggiarla meglio o a livellare.'}</p><div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button><button class="btn" type="button" id="again">Riprova</button></div>`}
  else{BS.hp=Math.round(team.hp/team.max*100);const okM=moves<=stage.par,okO=!stage.obj||OBJ[stage.obj[0]].ok(BS,stage.obj[1]),st=1+(okM?1:0)+(okO?1:0),prev=S.stars[stage.id]||0,first=!prev;mission('win');if(first)ensureC().hg+=1;S.stars[stage.id]=Math.max(prev,st);
+  /* sfida «metà mosse» sui livelli già a 3 stelle: la prima volta +5 diamanti */if(prev>=3&&moves<=Math.ceil(stage.par/2)&&!(S.half&&S.half[stage.id])){S.half=S.half||{};S.half[stage.id]=1;addDia(5);BS.half=1}
   const gold=first?stage.gold:Math.round(stage.gold*.6);/* ripetizioni: 60% dell'oro */S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[];/* dic 2026: gli eroi salgono di livello solo con l'oro (scheda dell'eroe); l'esperienza delle battaglie va al livello giocatore */
-  if(Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
+  if((first||(S.rpd=(S.rpd||0)+1)%3===0)&&Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
    const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
   else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
   cp=battleCopies(stage,first);/* copie per le fusioni: vedi cpGive in balance.js */
   save();setGold();const nx=STAGES[stageIdx+1],nextI=nx&&(stage.world?nx.ch===stage.ch:!nx.world)?stageIdx+1:-1;
   bOffs=drop?itemOffers(drop.id):[];
-  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}${cp?cp.map(([h,n])=>`<li>Copie per la fusione<b>${esc(h.name)} +${n}</b></li>`).join(''):''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
+  box.innerHTML=`<h2>Vittoria</h2><div class="bigstars">${[0,1,2].map(i=>`<span class="${i<st?'':'off'}">★</span>`).join('')}</div><ul class="rew stars3"><li class="ok">★ Vittoria<b>✔</b></li><li class="${okM?'ok':'no'}">★ Entro ${stage.par} mosse<b>${okM?'✔':'✖'} ${moves}</b></li>${stage.obj?`<li class="${okO?'ok':'no'}">★ ${esc(objText(stage))}<b>${okO?'✔':'✖'}</b></li>`:''}</ul><ul class="rew"><li>Oro<b>+${gold}${first?'':' (ripetizione)'}</b></li>${first?'<li>Clessidra busta<b>+1 ⏳</b></li>':''}${BS.half?`<li>Sfida «metà mosse» (≤ ${Math.ceil(stage.par/2)})<b>+5 💎</b></li>`:''}${dr.n?`<li>Diamanti<b>+${dr.n} 💎 (${dr.why.join(', ')})</b></li>`:''}${cp?cp.map(([h,n])=>`<li>Copie per la fusione<b>${esc(h.name)} +${n}</b></li>`).join(''):''}${rc&&rc.join?`<li>Nuova recluta<b>${esc(rc.h.name)}!</b></li>`:''}${rc&&rc.wait?`<li>${esc(rc.h.name)}<b>serve ${rc.h.need}★ in ${rc.h.ch}-1…${rc.h.ch}-6 (hai ${chStars(rc.h.ch)})</b></li>`:''}${rc&&rc.dup?`<li>Copia di ${esc(rc.h.name)}<b>+1</b></li>`:''}${ups.map(([h,n])=>`<li>${h.name}<b>Livello ${S.heroes[h.id].lv}!</b></li>`).join('')}${drop?`<li>Trovato<b>${esc(drop.n)}</b></li>`:''}${stage.boss&&first&&CHAPTERS[stage.ch+1]?`<li>Sbloccato<b>Capitolo ${stage.ch+1}: ${esc(CHAPTERS[stage.ch+1].n)}</b></li><li>Bottega<b>nuovi oggetti</b></li>`:''}${stage.boss&&first&&!CHAPTERS[stage.ch+1]?`<li>Pietre Spirituali<b>3 su 3</b></li>`:''}</ul>${offersHTML(bOffs,'b')}<div class="row2"><button class="btn2" type="button" id="toMap">Mappa</button>${nextI>0?'<button class="btn" type="button" id="next">Livello successivo</button>':'<button class="btn" type="button" id="again">Rigioca</button>'}</div>`}
  bindOffers(box,bOffs,'b');const loot=[];if(win&&cp)cp.forEach(([h,n])=>{if(CARD['h:'+h.id])loot.push({card:CARD['h:'+h.id],isNew:false,note:'+'+n+(n>1?' copie':' copia')+' per la fusione'})});if(win&&drop&&CARD['i:'+drop.id])loot.push({card:CARD['i:'+drop.id],isNew:dropNew,note:(drop.atk?'Attacco +'+drop.atk:'Vita +'+drop.hp)+' · '+GSLOT[slotOf(drop)].n});
  if(win&&rc&&(rc.dup||rc.join)&&CARD['h:'+rc.h.id])loot.push({card:CARD['h:'+rc.h.id],isNew:!!rc.join,note:rc.join?'Si unisce alla squadra!':'Copia per l\'evoluzione'});
  if(loot.length)cardReveal(loot,{title:'Bottino del livello',chest:1}).then(()=>$('over').classList.add('on'));else $('over').classList.add('on');$('toMap').onclick=()=>show('map');if($('again'))$('again').onclick=()=>startStage(stageIdx);if($('next'))$('next').onclick=()=>startStage(stageIdx+1)}
@@ -6129,6 +6146,7 @@ function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((M
    ctx.fillStyle='#1a1030';ctx.textAlign='left';lines.forEach((l,k)=>ctx.fillText(l,bx2+9,by2+19+k*16));ctx.restore()}}});
  bar(16,380,448,16,team.hp/team.max,'#5be07a',`${team.hp} / ${team.max}`);
  ctx.font='700 14px Cinzel';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.lineWidth=4;ctx.strokeStyle='#000b';ctx.strokeText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);ctx.fillText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);
+ if(typeof hudObj==='function')hudObj();
  const bg=ctx.createLinearGradient(0,410,0,H-DYT);bg.addColorStop(0,'#1d1440e8');bg.addColorStop(1,'#0e0a1cf5');ctx.fillStyle=bg;ctx.fillRect(0,408,W,H-408);ctx.fillStyle='#e8b85a';ctx.fillRect(0,406,W,3);
  for(const[c,r]of CELLS){ctx.fillStyle='#ffffff0d';hexPath(ctx,cx(c),cy(c,r),R-2);ctx.fill()}
  for(const[c,r]of CELLS){const g=grid[c][r];if(!g)continue;const ty=cy(c,r);g.y+=(ty-g.y)*.25+(g.y<ty?2:0);if(g.y>ty)g.y=ty;
@@ -6161,6 +6179,12 @@ function loop(ts){if(!document.getElementById('v-battle').classList.contains('on
  if(!lastTs)lastTs=ts-FSTEP;fAcc+=Math.min(250,ts-lastTs);lastTs=ts;let n=Math.floor(fAcc/FSTEP);fAcc-=n*FSTEP;if(n>6){n=6;fAcc=0}
  if(n>0){ctx=CSTUB;try{for(let i=1;i<n;i++)draw()}finally{ctx=ctx0}draw()}
  requestAnimationFrame(loop)}
+/* obiettivo della stella sempre visibile in alto, con la spunta quando è fatto (dic 2026); sui livelli a 3 stelle mostra la sfida «metà mosse» */
+function hudObj(){if(!stage||!stage.obj)return;const b={...BS,hp:Math.round(Math.max(0,team.hp)/team.max*100)},ok=stage.obj[0]==='hp'?b.hp>=stage.obj[1]:OBJ[stage.obj[0]].ok(b,stage.obj[1]),
+ three=(S.stars[stage.id]||0)>=3,hf=Math.ceil(stage.par/2),done=three&&S.half&&S.half[stage.id];
+ let t='★ '+objText(stage)+(ok&&stage.obj[0]!=='hp'?'  ✔':'');if(three&&!done)t+='  ·  Sfida: entro '+hf+' mosse (+5 💎)';
+ ctx.save();ctx.font='800 15px Nunito';ctx.textAlign='left';const w=Math.min(W-24,ctx.measureText(t).width+20);ctx.fillStyle='#000a';ctx.beginPath();ctx.roundRect(10,36-DYT,w,24,12);ctx.fill();
+ ctx.fillStyle=ok&&stage.obj[0]!=='hp'?'#8dffb0':'#ffe7a8';ctx.fillText(t,20,53-DYT,W-44);ctx.restore()}
 /* ================= MISSIONI GIORNALIERE =================
    Ispirate ad Archero (missioni del giorno con barra di attività), Pokémon Pocket e Marvel Snap (forzieri a soglia).
    - Ogni giorno escono 30 missioni (sempre "Entra nel gioco" + 29 pescate dal mazzo di 59: 19 tipi in 3 gradi + 2 singole)
@@ -6596,14 +6620,14 @@ if(!S.heroes.rubina)S.heroes.rubina={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:rubina',t:'hero',r:7,n:'Rubina',hero:'rubina',img:A.rubinaCard,pack:[],cat:'hero'});
 
 /* ---- i Dadi della Dama: pugnale leggendario da Ladro ---- */
-const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,it={id,g:5,cls:4,ev:'dadi',rare:0,k:'dagger',atk:Math.round(P.a*1.95*1.2),hp:0,
+const NT_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90100,it={id,g:5,cls:4,ev:'dadi',rare:0,k:'dagger',atk:Math.round(P.a*EVSM),hp:0,
  price:Math.round(pwGold(c)*24/100)*100,n:'Dadi della Dama'};ITEM[id]=it;
  ABIL[id]={n:'Doppio sei',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'};
  addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
 
 /* ---- Set della Dama dei Dadi (Ladro, Leggendario): i Dadi della Dama + 7 pezzi 90101-90107, si comprano con le fiches ---- */
 const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
-{const c=NT_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=1.95*1.12,n='della Dama dei Dadi';
+{const c=NT_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=EVSM,n='della Dama dei Dadi';
  SETS[NT_SETK]={key:NT_SETK,c,cls:4,t:3,n,wn:NT_ITEM.n,wk:'dagger',ev:1,sab:{n:'Il banco vince sempre',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
  NT_ITEM.set=NT_SETK;
  GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90101+i,it={id,g:5,cls:4,ev:'dadi',rare:0,set:NT_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,
@@ -6650,7 +6674,7 @@ function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
 
 /* premio di ogni vittoria: uno a caso tra gli 8 oggetti del set (SR, UR o Mitico) e le carte di Rubina
    (se manca si unisce alla squadra, poi copia SR-UR-Mitica; Variante 1 e 2 finché non le hai) */
-function ntPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().cards;
+function ntPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
  NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
  if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});
@@ -7827,9 +7851,9 @@ const NV_WAB={1:{n:'Arrembaggio',t:'a',fx:'nova',cd:3,v:2.4,d:"infligge al bersa
 const NV_SAB={1:{n:'Scafo di quercia',t:'p',fx:'guard',v:.15,d:'la squadra subisce il 15% di danni in meno'},2:{n:'Brezza salmastra',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
  3:{n:'Fuoco di sbarramento',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},4:{n:'Fortuna del pirata',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
 const NV_PIECE=[140,80];/* Conchiglie: arma, altri pezzi */
-const NV_C0=(()=>{let r=18;try{r=hellRef()||18}catch(e){}return Math.min(104,Math.max(18,r+4))})();
+const NV_C0=(()=>{let r=18;try{r=hellRef()||18}catch(e){}return Math.min(104,Math.max(18,r))})();
 const NV_ITEMS=[];
-Object.entries(NV_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='nv-'+cls,P=pwSet(NV_C0),m=1.95*1.12;SETS[key]={key,c:NV_C0,cls,t:3,n,wn,wk,ev:1,sab:NV_SAB[cls]};
+Object.entries(NV_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='nv-'+cls,P=pwSet(NV_C0),m=EVSM;SETS[key]={key,c:NV_C0,cls,t:3,n,wn,wk,ev:1,sab:NV_SAB[cls]};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=91000+cls*10+i,it={id,g:5,cls,ev:'nave',rare:0,set:key,k,
   atk:wp?Math.round(P.a*m):sl==='gloves'?Math.round(P.a*m*.15):0,hp:wp?0:Math.round(P.h*m*GHPF[sl]/10)*10,price:Math.round(pwGold(NV_C0)*(wp?2:1)*12/100)*100,
   n:(wp?wn:SET_PIECES[cls][i-1])+' '+n};
@@ -8096,12 +8120,12 @@ SUP.mulinello={n:'Mulinello furioso',k:'hit',need:4,c:['#d8402a','#e8d6a8'],p:'f
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,SUP.mulinello.c[0],10,4));await sleep(450)}}
 
 /* ---- Set del Vortisauro (Guerriero, Leggendario): Martello del Vortice + 7 pezzi, premi e negozio del Casinò ---- */
-const ML_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90200,it={id,g:5,cls:1,ev:'dadi',rare:0,k:'mace',atk:Math.round(P.a*1.95*1.2),hp:0,
+const ML_ITEM=(()=>{const c=typeof XM_C0==='number'?XM_C0:8,P=pwSet(c),id=90200,it={id,g:5,cls:1,ev:'dadi',rare:0,k:'mace',atk:Math.round(P.a*EVSM),hp:0,
  price:Math.round(pwGold(c)*24/100)*100,n:'Martello del Vortice'};ITEM[id]=it;
  ABIL[id]={n:'Occhio del ciclone',t:'a',fx:'slow',cd:5,d:'tutti i nemici aspettano 1 turno in più prima di attaccare'};
  addCard({id:'i:'+id,t:'item',r:6,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'});return it})();
 const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
-{const c=ML_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=1.95*1.12,n='del Vortisauro';
+{const c=ML_ITEM.c0||(typeof XM_C0==='number'?XM_C0:8),P=pwSet(c),m=EVSM,n='del Vortisauro';
  SETS[ML_SETK]={key:ML_SETK,c,cls:1,t:3,n,wn:ML_ITEM.n,wk:'mace',ev:1,sab:{n:'Occhio del ciclone',t:'p',fx:'execute',v:.45,d:'+45% di danni ai nemici sotto il 30% di vita'}};
  ML_ITEM.set=ML_SETK;
  GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90201+i,it={id,g:5,cls:1,ev:'dadi',rare:0,set:ML_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,
@@ -8112,7 +8136,7 @@ const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
 const ML_COST={w:600,p:250,copy:300,v1:900};
 function mlJoin(){const st=S.heroes.mulinello,ca=ensureC().cards;if(owned(ML_HERO)){ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'Mulinello: +1 copia'}
  st.own=1;joinLv(ML_HERO);ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'🃏 Mulinello il Vortisauro si unisce alla squadra!'}
-function mlPrizePool(){const L=[],sr=()=>3+(Math.random()*3|0),ca=ensureC().cards;
+function mlPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
  ML_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{const s=sr(),a=rkCounts(ML_HERO,'h');rkSet(ML_HERO,'h',s,a[s]+1);return{t:'Mulinello '+RK[s].k,card:CARD['h:mulinello'],isNew:false}}});
  if(CARD['v:mulinello']&&!(ca['v:mulinello']>0))L.push({go:()=>{const g=cosGrant('v:mulinello');return{t:'Mulinello · Variante 1',card:CARD['v:mulinello'],isNew:g.isNew}}});
@@ -8280,7 +8304,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (SR, UR o Mitici) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (da Non comune a Super rara) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}
@@ -8336,6 +8360,12 @@ ntBadge=function(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
 
+/* ---- riequilibrio dic 2026: gli oggetti di evento, Casinò e Nave arrivano al massimo a SR (EVRK); i ranghi in più diventano fiches ---- */
+{if(!S.evr1){let fi=0;S.inv.forEach(x=>{const it=ITEM[x.id];if(it&&it.ev&&(x.s||0)>EVRK){fi+=400*(x.s-EVRK);x.s=EVRK}});S.evr1=1;if(fi){ntFicAdd(fi);S.evr1m=fi}save()}
+ S.inv.forEach(x=>{const it=ITEM[x.id];if(it&&it.ev&&(x.s||0)>EVRK)x.s=EVRK});
+ if(S.evr1m)setTimeout(async()=>{if(!S.evr1m)return;const fi=S.evr1m;delete S.evr1m;save();
+  await rwPop([qRw({k:'fic',v:fi})],'Riequilibrio: gli oggetti degli eventi, del Casinò e della Nave ora arrivano al massimo a Super rara e seguono il capitolo che hai raggiunto. Per i ranghi in più ricevi fiches da spendere nel Negozio del Casinò.')},2500)}
+
 /* ================= DIARIO DI GIOCO ed ESPORTAZIONE DEL SALVATAGGIO =================
    S.diario = {b:[...ultime 300 battaglie], d:{numero del giorno (dToday): istantanea}}
    battaglia: t (secondi), s (livello), ch (capitolo), w vinta, r ritirata, rv rianimata, mv mosse, wv ondate superate/totali,
@@ -8363,6 +8393,55 @@ async function diaExport(){diaDay();save();const txt=JSON.stringify({gioco:'lega
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=nm;document.body.appendChild(a);a.click();a.remove();toast('Salvataggio scaricato ('+kb+' KB)')}
 {const sec=$('v-team');if(sec&&!$('diaExp')){const b=document.createElement('button');b.className='btn2';b.id='diaExp';b.type='button';b.textContent='Esporta salvataggio';b.onclick=diaExport;
  const p=document.createElement('p');p.className='note';p.textContent='Per un\'analisi della partita: esporta il salvataggio (contiene anche il diario delle ultime battaglie) e mandalo a Claude.';sec.appendChild(b);sec.appendChild(p)}}
+
+/* ================= RECLUTE: legami d'epoca, spedizioni, allenamento della panchina (riequilibrio dic 2026) =================
+   - Legame d'epoca: due o più reclute della stessa epoca (l'epoca N e il suo filler N) in squadra: +10% ATK a ciascuna e una battuta a inizio battaglia.
+   - Spedizioni: dal capitolo 20, a capitolo finito, sulla mappa c'è «Spedizione»: si gioca il livello N-6 con una squadra di sole reclute
+     (scelta prima di partire). Una volta al giorno per capitolo: +1 copia a ogni recluta della spedizione e 30 fiches; la prima volta anche 50 diamanti.
+   - Allenamento della panchina: ogni 10 vittorie i personaggi posseduti fuori squadra che sono più di 5 livelli sotto la media della squadra salgono di 1.
+   - Allenamento scontato: le reclute sotto il livello medio della squadra salgono di livello a metà prezzo. */
+const bondKey=h=>h&&h.rc&&typeof h.ch==='number'&&typeof EPOCHE!=='undefined'&&EPOCHE[h.ch-4]?EPOCHE[h.ch-4].num:null;
+function bondGroups(ids){const g={};(ids||S.team).forEach(id=>{const k=bondKey(HERO[id]);if(k!=null)(g[k]=g[k]||[]).push(id)});return Object.entries(g).filter(([,l])=>l.length>=2).map(([k,l])=>({k:+k,ids:l,ep:(EPOCHE.find(E=>E.kind==='epoca'&&E.num===+k)||{}).n||''}))}
+const BOND_SAY=['Come ai vecchi tempi, {b}!','{b}, copriamoci le spalle come allora.','Stessa epoca, stessa testardaggine. Andiamo, {b}!','{b}! Non pensavo di rivederti qui.'];
+function bondApply(){const G=bondGroups(TEAM.map(u=>u.id));if(!G.length)return;G.forEach(g=>{const us=TEAM.filter(u=>g.ids.includes(u.id));us.forEach(u=>u.atk=Math.round(u.atk*1.1));
+  const[a,b]=us;setTimeout(()=>{try{float(a.pos[0]+30,a.pos[1]-150,'Legame d\'epoca · +10% ATK','#ffd36a',1);say(a,BOND_SAY[Math.random()*BOND_SAY.length|0].replace('{b}',b.h.name.split(' ')[0]))}catch(e){}},700)})}
+/* nella Formazione: i legami attivi */
+{const ts=teamSummary;teamSummary=function(mode){const G=bondGroups();return ts(mode)+(G.length?`<p class="note ok">🔗 Legame d'epoca${G.length>1?'i':''}: ${G.map(g=>g.ids.map(id=>esc(HERO[id].name)).join(' e ')+(g.ep?' ('+esc(g.ep)+')':'')).join(' · ')} → +10% ATK</p>`:'')}}
+
+/* ---- allenamento scontato per le reclute sotto la media della squadra ---- */
+const teamAvgLv=()=>{const t=S.team.filter(id=>S.heroes[id]);return t.length?t.reduce((a,id)=>a+S.heroes[id].lv,0)/t.length:1};
+{const lg=lvGold;lvGold=function(h,L){const c=lg(h,L),l=L||S.heroes[h.id].lv;if(h.rc&&l<teamAvgLv()&&l>lvTopOwned()-10)return Math.round(c/2/10)*10;return c}}
+
+/* ---- allenamento della panchina ---- */
+function benchTrain(){S.bench=(S.bench||0)+1;if(S.bench%10)return;const avg=teamAvgLv();HEROES.forEach(h=>{if(!owned(h)||S.team.includes(h.id)||h.guest)return;const st=S.heroes[h.id];if(st.lv<avg-5&&st.lv<lvCap(h)){st.lv++;st.exp=0}})}
+
+/* ---- spedizioni ---- */
+const spedS=()=>{if(!S.sped)S.sped={d:0,done:{},first:{}};if(S.sped.d!==dToday()){S.sped.d=dToday();S.sped.done={}}return S.sped};
+const spedOk=c=>typeof c==='number'&&c>=20&&CHAPTERS[c]&&chDone(c);
+const spedStage=c=>STAGES.findIndex(s=>s.id===c+'-6');
+const spedPool=()=>HEROES.filter(h=>owned(h)&&h.rc&&!h.guest&&!STARTERS.includes(h.id)).sort((a,b)=>{const p=x=>{const s=stats(x);return s.atk+s.hp/10};return p(b)-p(a)});
+let spedPick=[];
+function spedOpen(c){const P=spedPool();if(P.length<1){toast('Ti serve almeno una recluta');return}if(!spedPick.length||spedPick.some(id=>!P.find(h=>h.id===id)))spedPick=P.slice(0,4).map(h=>h.id);const done=spedS().done[c];
+ const draw=()=>{$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>🧭 Spedizione · ${esc(chShort(CHAPTERS[c],c))}</h2>
+  <p class="note">Solo reclute: scegline fino a 4. Si gioca il livello ${c}-6. ${done?'<b>Oggi l\'hai già fatta</b>: puoi rigiocarla, ma senza i premi della spedizione.':'Premio di oggi: +1 copia a ogni recluta della squadra e 30 fiches'+(spedS().first[c]?'':', la prima volta anche 50 💎')+'.'}</p>
+  ${bondGroups(spedPick).length?`<p class="note ok">🔗 Legame d'epoca attivo: +10% ATK</p>`:''}
+  <div class="spedl">${P.map(h=>{const on=spedPick.includes(h.id),st=S.heroes[h.id],s=stats(h);return`<button type="button" class="spedh${on?' on':''}" data-h="${h.id}" style="--c:${EL[h.el].c}"><img src="${heroChibi(h)}" alt=""><b>${esc(h.name)}</b><small>Liv. ${st.lv} · ${CLS[h.cls]} · ⚔ ${fmt(s.atk)}</small></button>`}).join('')}</div>
+  <button type="button" class="btn wide" id="spedGo"${spedPick.length?'':' disabled'}>Parti con ${spedPick.length} recluta${spedPick.length===1?'':'e'}</button>`;
+  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
+  $('modalBox').querySelectorAll('.spedh').forEach(b=>b.onclick=()=>{const id=b.dataset.h,i=spedPick.indexOf(id);if(i>=0)spedPick.splice(i,1);else if(spedPick.length<4)spedPick.push(id);else{toast('Massimo 4 reclute');return}draw()});
+  $('spedGo').onclick=()=>{const i=spedStage(c);if(i<0)return;closeModal();const sp=spedS();sp.prev=S.team.slice();sp.on=c;S.team=spedPick.slice();save();window.__sped=c;startStage(i)}};draw()}
+function spedRestore(){const sp=S.sped;if(sp&&sp.prev){S.team=sp.prev;delete sp.prev;delete sp.on;save()}window.__sped=0}
+try{if(S.sped&&S.sped.prev)spedRestore()}catch(e){}/* app chiusa a metà spedizione */
+{const f=finish;finish=function(win,retired){if(win)try{benchTrain()}catch(e){}
+  const c=window.__sped;if(c&&win){const sp=spedS();if(!sp.done[c]){sp.done[c]=1;const ids=S.team.slice(),cc=ensureC().cards,rw=[{k:'fic',v:30}];ids.forEach(id=>{cc['h:'+id]=(cc['h:'+id]||0)+1});ntFicAdd(30);
+   if(!sp.first[c]){sp.first[c]=1;addDia(50);rw.push({k:'dia',v:50})}save();
+   setTimeout(()=>rwPop([...rw.map(qRw),...ids.map(id=>({t:'1 copia di '+HERO[id].name,ic:'card'}))],'Spedizione riuscita!'),1400)}}
+  return f(win,retired)}}
+{const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);if(window.__sped)spedRestore();return r}}
+{const ss=startStage;startStage=function(i){if(window.__sped&&!(S.sped&&S.sped.prev))window.__sped=0;return ss(i)}}
+/* pulsante sulla mappa */
+{const rm=renderMap;renderMap=function(){rm();try{const c=selCh;if(!spedOk(c)||typeof c!=='number')return;const m=$('maptabs'),l=m&&m.querySelector('.chl');if(!l||l.querySelector('.spedbtn'))return;const b=document.createElement('button');b.type='button';b.className='spedbtn';
+  b.innerHTML=`🧭 Spedizione · ${spedS().done[c]?'fatta oggi':'solo reclute'}`;b.onclick=()=>spedOpen(c);l.appendChild(b)}catch(e){}}}
 
 show('home');
 }
