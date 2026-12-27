@@ -18,7 +18,7 @@ function diaDay(){const D=diaS(),k=dToday(),o=D.d[k]||(D.d[k]={min:0,bw:0,bl:0})
 /* minuti di gioco: un minuto ogni 60 secondi con la pagina visibile */
 setInterval(()=>{try{if(document.visibilityState!=='visible'||!S)return;diaDay().min++;save()}catch(e){}},6e4);
 try{diaDay()}catch(e){}
-async function diaExport(){diaDay();save();const txt=JSON.stringify({gioco:'legami-di-pietra-v2',versione:(||{}).textContent||'',esportato:new Date().toISOString(),salvataggio:S}),
+async function diaExport(){diaDay();save();const txt=JSON.stringify({gioco:'legami-di-pietra-v2',versione:(document.getElementById('verTag')||{}).textContent||'',esportato:new Date().toISOString(),salvataggio:S}),
  nm='legami-salvataggio-'+dToday()+'.json',kb=Math.round(txt.length/1024);
  try{const file=new File([txt],nm,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Salvataggio Legami di Pietra'});toast('Salvataggio esportato ('+kb+' KB)');return}}catch(e){if(e&&e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(txt);toast('Salvataggio copiato negli appunti ('+kb+' KB): incollalo a Claude');return}catch(e){}
