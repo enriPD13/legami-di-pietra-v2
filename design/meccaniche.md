@@ -220,3 +220,5 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   4) src/legami.js: legami d'epoca (+10% ATK), spedizioni solo reclute dal cap. 20 (livello N-6, 1 al giorno per capitolo: +1 copia per recluta, 30 fiches, 50 💎 la prima volta), allenamento della panchina (ogni 10 vittorie +1 livello a chi è 5+ sotto la media), allenamento a metà prezzo per le reclute sotto la media;
   5) dai livelli già completati un oggetto ogni 3 vittorie (S.rpd).
   Nota: i file JS da game.js a battle.js stanno dentro un unico blocco { }: il codice aggiunto dopo la «}» finale di battle.js non vede stage, TEAM ecc.
+- 28/12/2026: simulazioni dopo il riequilibrio (salvataggio di Enrico): Aurea 6819 → 4728 ATK (arma del set della Dama 4543 → 2686 al rango SR), media squadra 3090 → 2568 (modello 2033).
+  Cap. 45-52: vittorie in ~0,6 del par e obiettivi riusciti quasi sempre (3 stelle); boss 60-70: vita 30-90%; boss 90: 2 vittorie su 4. Squadra di reclute (spedizioni): vince 20-6…49-6 in 10-30 mosse.
