@@ -1754,7 +1754,8 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mlp{z-index:5}.mlp.cv{z-index:5}.mlp.can{z-index:6}.mlp.mv{z-index:7}.mltor{z-index:8}
 /* Formazione: equipaggia il meglio / togli tutto; oggetto indossato migliorabile */
 .gauto{display:flex;gap:8px;justify-content:center;margin-top:8px}.gauto .btn2{flex:1;min-height:40px;font-size:13px}
-.gupg{position:absolute;left:-3px;top:-4px;z-index:4;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 14px/1 Nunito;font-style:normal;color:#fff;background:radial-gradient(circle at 40% 35%,#7dff9a,#14a83a);border:2px solid #fff;box-shadow:0 0 0 1px #0008,0 0 10px #4dff7a;animation:gupg 1s ease-in-out infinite alternate}
+.gupg{position:absolute;left:-6px;top:-8px;z-index:4;width:24px;height:28px;display:block;font-style:normal;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 5px #4dff7a) drop-shadow(0 2px 1px #0009);animation:gupg 1s ease-in-out infinite alternate}
+.gupg svg,.gupi svg{display:block;width:100%;height:100%}.gupi{display:inline-block;width:15px;height:18px;vertical-align:-3px;margin-right:4px;filter:drop-shadow(0 0 1px #fff)}
 .gupg.poor{filter:grayscale(.6) brightness(.85);animation:none}
 @keyframes gupg{from{transform:translateY(1px) scale(.92)}to{transform:translateY(-2px) scale(1.06)}}
 .gupb{margin:8px 0;background:linear-gradient(#3fd46a,#168a3a)}

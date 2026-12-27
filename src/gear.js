@@ -72,10 +72,13 @@ let gTab='form',gSort='q',gFilt=-1,gMine=0;
 function openHero(id){sqHero=id;sqSlot=null;show('squad')}
 const fmt=n=>Math.round(n).toLocaleString('it-IT');
 /* oggetto indossato migliorabile: nello zaino c'è un'altra copia libera dello stesso oggetto e dello stesso rango (fusione 2 → 1 di rango superiore) */
+/* freccia verde disegnata (badge «migliorabile») */
+const UPARROW=`<svg viewBox="0 0 24 28" aria-hidden="true"><defs><linearGradient id="ua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6ffc4"/><stop offset=".45" stop-color="#3fe06a"/><stop offset="1" stop-color="#0f8a32"/></linearGradient></defs>
+ <path d="M12 1.5 L22.5 13 H16 V26 H8 V13 H1.5 Z" fill="url(#ua)" stroke="#063d16" stroke-width="2" stroke-linejoin="round"/><path d="M12 4.6 L18.6 11.8" stroke="#fff" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round" fill="none"/><path d="M10 14.5 V23.5" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/></svg>`;
 function eqUpg(u){const x=S.inv.find(i=>i.u===u);if(!x||(x.s||0)>=RKMAX)return null;const s0=x.s||0,o=S.inv.find(i=>i.u!==u&&i.id===x.id&&(i.s||0)===s0&&!equippedBy(i.u));if(!o)return null;return{keep:x,drop:o,s:s0,g:ISGOLD[Math.min(RKMAX-1,s0)]*ITEM[x.id].g}}
 function eqUpgDo(u){const k=eqUpg(u);if(!k)return null;if(S.gold<k.g)return false;S.inv.splice(S.inv.indexOf(k.drop),1);k.keep.s=k.s+1;S.gold-=k.g;save();setGold();return k.keep}
 function gslotHTML(h,k){const u=S.heroes[h.id].eq[k],it=u&&invItem(u),ab=it&&ABIL[it.id],up=u&&eqUpg(u);
- return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}${up?' (migliorabile)':''}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${icon(GSLOT[k].ic)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?`<i class="gupg${S.gold<up.g?' poor':''}" title="Migliorabile: hai un'altra copia da fondere">⬆</i>`:''}<small>${GSLOT[k].n}</small></button>`}
+ return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}${up?' (migliorabile)':''}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${icon(GSLOT[k].ic)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?`<i class="gupg${S.gold<up.g?' poor':''}" title="Migliorabile: hai un'altra copia da fondere">${UPARROW}</i>`:''}<small>${GSLOT[k].n}</small></button>`}
 /* Equipaggia il meglio: per ogni tipo sceglie tra gli oggetti liberi e quelli già indossati dall'eroina (non toglie niente alle altre);
    valore = itemVal (attacco, vita, statistiche, abilità; dimezzato per un'altra classe) + bonus dei set (3, 5, 8 pezzi della sua classe) */
 function autoEquip(h){const st=S.heroes[h.id],mine=new Set(st.eq.filter(Boolean)),seen={},C=GSLOT.map(()=>[]);
@@ -141,7 +144,7 @@ function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S
  ${m<1?`<p class="note warn">Oggetto da ${CLS[it.cls]}: su ${esc(h.name)} (${CLS[h.cls]}) i valori sono dimezzati, i poteri non si attivano e non conta per il bonus del set.</p>`:''}
  ${ab?`<div class="gak ${ab.t}"><i>${ab.t==='a'?'⚡':'◆'}</i><div><b>${esc(ab.n)}${m<1?' · non attiva':''}</b><span>${esc(abTxt(ab))}</span></div></div>`:''}
  ${cu?`<p class="note">Confronto con ${esc(cu.n)} che ${esc(h.name)} indossa ora.</p>`:''}
- ${by&&eqUpg(u)?(()=>{const k2=eqUpg(u);return`<button type="button" class="btn wide gupb" id="gupg"${S.gold<k2.g?' disabled':''}>⬆ Migliora a ${RK[k2.s+1].n} · fondi l'altra copia · ${fmt(k2.g)} oro${S.gold<k2.g?' (non basta)':''}</button>`})():''}
+ ${by&&eqUpg(u)?(()=>{const k2=eqUpg(u);return`<button type="button" class="btn wide gupb" id="gupg"${S.gold<k2.g?' disabled':''}><i class="gupi">${UPARROW}</i> Migliora a ${RK[k2.s+1].n} · fondi l'altra copia · ${fmt(k2.g)} oro${S.gold<k2.g?' (non basta)':''}</button>`})():''}
  <div class="row2">${by===h?`<button type="button" class="btn2" id="gun">Togli</button>`:`<button type="button" class="btn" id="geq">Equipaggia su ${esc(h.name)}</button>`}<button type="button" class="btn2" id="gcard">Fusione e collezione</button></div>
  ${by&&by!==h?`<p class="note">Equipaggiandolo lo togli a ${esc(by.name)}.</p>`:''}</div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;
