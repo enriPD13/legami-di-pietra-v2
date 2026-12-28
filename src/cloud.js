@@ -6,7 +6,9 @@
      al primo accesso, se telefono e cloud sono diversi, il giocatore sceglie quale tenere
    - classifiche: classifiche/{tabella}/voci/{uid} (torre della settimana per difficoltà, storia, livello giocatore)
    Per i test: window.__CLMOCK sostituisce Firebase con un finto server in memoria (stessa interfaccia di olReal). */
-const FB_CFG={/* da incollare dalla console Firebase: apiKey, authDomain, projectId, storageBucket, messagingSenderId, appId */};
+/* progetto Firebase «legami-di-pietra» (piano Spark). Non è un segreto: i dati sono protetti dalle regole (firebase/firestore.rules) */
+const FB_CFG={apiKey:'AIzaSyAm92FJGI_06W-bBLGtQJ7fZ78JV59hUqg',authDomain:'legami-di-pietra.firebaseapp.com',projectId:'legami-di-pietra',
+ storageBucket:'legami-di-pietra.firebasestorage.app',messagingSenderId:'287292688903',appId:'1:287292688903:web:e926b77307706c6d1e78a2'};
 const FB_VER='13.5.1',OL_UP_MS=120000,OL_LB_MS=300000;
 const olOn=()=>!!(window.__CLMOCK||FB_CFG.apiKey);
 const OL_BOARDS={
@@ -108,7 +110,8 @@ function olHTML(){if(!olOn())return'';const C=olS();
   <div class="row2"><button type="button" class="btn2" id="olNm">Cambia nome</button><button type="button" class="btn2" id="olOut">Esci</button></div>
   <button type="button" class="linkb" id="olDel">Elimina account e dati online</button></div>`}
 function olBind(){const on=(id,f)=>{const b=$(id);if(b)b.onclick=f};
- on('olIn',async()=>{await olInit();if(!OL){toast('Online non disponibile');return}try{await OL.signIn()}catch(e){if(!/cancel|closed/i.test(String(e&&e.code||e)))toast('Accesso non riuscito: riprova da Safari')}});
+ on('olIn',async()=>{/* Safari blocca il popup se prima c'è un'attesa: si apre subito, solo se Firebase è già caricato */
+  if(!OL){toast('Collegamento in corso, riprova tra un attimo');olInit();return}try{await OL.signIn()}catch(e){if(!/cancel|closed/i.test(String(e&&e.code||e)))toast('Accesso non riuscito: riprova da Safari')}});
  on('olLb',()=>olBoards());on('olUp',async()=>{await olUpload();toast('Salvato nel cloud');olRender()});on('olNm',olName);
  on('olOut',async()=>{if(olDirty)await olUpload();await OL.signOut();toast('Disconnesso: i progressi restano su questo telefono')});
  on('olDel',()=>{if(confirm('Eliminare account, salvataggio online, nome e punteggi? I progressi su questo telefono restano.'))olDelete()})}
@@ -116,4 +119,4 @@ function olRender(){const b=document.querySelector('.clbox');if(b){b.outerHTML=o
 {const po=plOpen;plOpen=function(){const r=po.apply(this,arguments);const h=olHTML();if(h){const c=$('modalBox').querySelector('h2');c.insertAdjacentHTML('afterend',h);olBind()}/* in cima, sotto il titolo */return r}}
 /* classifica della settimana dalla Porta degli Inferi */
 {const oh=openHell;openHell=async function(){const r=await oh.apply(this,arguments);const p=document.querySelector('.hellp .row2');if(olOn()&&p&&!p.querySelector('#hLb')){p.insertAdjacentHTML('afterbegin','<button class="btn2" type="button" id="hLb">Classifica</button>');$('hLb').onclick=()=>{$('pkov').classList.remove('on');olBoards('torre',hellDsel())}}return r}}
-if(olOn())setTimeout(olInit,1500);
+if(olOn())setTimeout(()=>{if(!window.__NODRAGON||window.__CLMOCK)olInit()},1500);/* nella build di test (__NODRAGON) Firebase non si carica: si usa __CLMOCK */

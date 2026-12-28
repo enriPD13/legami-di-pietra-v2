@@ -54,10 +54,12 @@ voci di classifica e l'account). Prima della pubblicazione: pagina dell'informat
 
 ## Stato
 - [x] Progetto tecnico, modello dati, regole, `src/cloud.js` (spento finché manca la configurazione)
-- [ ] Configurazione Firebase (Enrico) e prima prova su GitHub Pages / iPhone
+- [x] Configurazione Firebase: progetto «legami-di-pietra» (Spark), FB_CFG in src/cloud.js
+- [ ] Prima prova di accesso su GitHub Pages / iPhone (Safari e icona Home)
 - [ ] App Check prima dell'apertura al pubblico
 - [ ] Informativa privacy completa sul sito
 - [ ] Modalità online (PvP/eventi) con Cloud Functions
 
 ## Registro
 - 28/12/2026: progetto dell'online (account Google, salvataggio nel cloud, classifiche torre/storia/livello) e prima versione di cloud.js e delle regole.
+- 28/12/2026: configurazione Firebase inserita, online acceso. Nella build di test Firebase non si carica (__NODRAGON): si usa __CLMOCK. Il pulsante di accesso apre il popup senza attese (Safari lo bloccherebbe).
