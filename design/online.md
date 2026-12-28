@@ -1,0 +1,63 @@
+# Online: account Google, salvataggio nel cloud, classifiche
+
+Area: Meccaniche (codice in `src/cloud.js`, regole in `firebase/firestore.rules`). Avviato il 28/12/2026.
+Il gioco resta un file statico su GitHub Pages: tutto passa da **Firebase** (Authentication + Firestore), piano gratuito Spark.
+Finché `FB_CFG` in `src/cloud.js` è vuoto, l'online è spento e il gioco funziona come prima (solo salvataggio locale).
+
+## Principi
+- **Offline prima di tutto**: il salvataggio vero resta in `localStorage`; il cloud è una copia. Si gioca anche senza rete e senza account.
+- **Account facoltativo**: «Accedi con Google» dalla scheda del livello giocatore (badge in alto). Senza account niente classifiche.
+- **Nome pubblico scelto dal giocatore** (3-16 caratteri, unico): l'email e il nome Google non vengono mai mostrati agli altri.
+- **Pochi accessi al database**: il salvataggio sale al massimo ogni 2 minuti di gioco e quando l'app va in secondo piano;
+  le classifiche si leggono a richiesta (prime 50 + la propria posizione) e restano in memoria 5 minuti.
+- **Accesso con popup** (`signInWithPopup`): il reindirizzamento non funziona su Safari quando il gioco non è ospitato da Firebase.
+  Da provare anche col gioco aggiunto alla schermata Home di iPhone. Nell'anteprima su Claude l'accesso non funziona (pagina chiusa): si prova su GitHub Pages.
+
+## Dati (Firestore)
+| Raccolta | Documento | Contenuto | Chi legge / scrive |
+|---|---|---|---|
+| `salvataggi` | `{uid}` | `data` (JSON del salvataggio, stringa), `ts`, `ver` (build), `ch`, `lv` | solo il proprietario |
+| `profili` | `{uid}` | `nome`, `nomeLc`, `lv`, `ch`, `eroe` (avatar), `ts` | tutti gli utenti con account / il proprietario |
+| `nomi` | `{nomeLc}` | `uid` — prenotazione del nome, garantisce l'unicità | tutti / solo chi lo prenota, una volta |
+| `classifiche` | `{tabella}` → `voci/{uid}` | `nome`, `score`, `v` (testo da mostrare), `ts`, `ver` | tutti gli utenti con account / il proprietario, solo a salire |
+| `bloccati` | `{uid}` | motivo — chi è qui non può scrivere in classifica | solo console (admin) |
+
+### Tabelle di classifica (id della tabella)
+- `torre-<settimana>-<d>`: Porta degli Inferi della settimana, per difficoltà (d = 0 Facile, 1 Intermedio, 2 Difficile).
+  `score = piano × 1.000.000 + (604.800 − secondi dall'inizio della settimana)`: a parità di piano vince chi ci è arrivato prima.
+  Nessuna pulizia: ogni settimana è una tabella nuova (le vecchie restano come storico, pochi KB).
+- `storia`: avanzamento. `score = capitolo massimo × 100.000 + stelle totali`.
+- `livello`: livello giocatore. `score = livello × 10.000.000 + PE`.
+- Pronte per la modalità online (da fare): `mulinello` (vittorie), `pvp-<stagione>` (punti), `evento-<id>`.
+Una tabella nuova = una riga in `CL_BOARDS` (src/cloud.js) + un limite di punteggio nelle regole.
+
+## Anti-imbroglio (per gradi)
+Il gioco gira tutto sul telefono, quindi chi sa modificare il salvataggio può barare. Difese:
+1. **Adesso (piano gratuito)**: regole del database. Punteggi solo in salita, entro limiti plausibili per tabella, al massimo una scrittura ogni 20 s,
+   nome obbligatoriamente uguale a quello del profilo, lista `bloccati` gestita a mano dalla console.
+2. **Prima di aprire al pubblico**: Firebase App Check (reCAPTCHA v3) per accettare richieste solo dal sito del gioco.
+3. **Modalità online vera (PvP, eventi a premi)**: piano Blaze + Cloud Functions. Il client manda seme della battaglia e mosse,
+   il server ricalcola il risultato e scrive lui il punteggio (le regole vietano allora la scrittura diretta di quelle tabelle).
+
+## Privacy (GDPR)
+Dati raccolti: identificativo Google, email (solo in Firebase Authentication, non nel database), salvataggio, nome pubblico, punteggi.
+Nel gioco: informativa breve prima del primo accesso + pulsante «Elimina account e dati» (cancella salvataggio, profilo, nome,
+voci di classifica e l'account). Prima della pubblicazione: pagina dell'informativa completa sul sito.
+
+## Da fare a mano nella console Firebase (Enrico)
+1. console.firebase.google.com → Aggiungi progetto (nome es. «legami-di-pietra»), Google Analytics non serve.
+2. Authentication → Inizia → Metodo di accesso: **Google** → attiva, email di assistenza.
+   Impostazioni → Domini autorizzati: aggiungi `enripd13.github.io`.
+3. Firestore Database → Crea database → posizione `eur3` (Europa) → modalità produzione.
+   Regole: incolla `firebase/firestore.rules` → Pubblica.
+4. Impostazioni progetto → Le tue app → icona Web `</>` → registra l'app (niente Hosting) → copia l'oggetto `firebaseConfig` e mandalo a Claude.
+
+## Stato
+- [x] Progetto tecnico, modello dati, regole, `src/cloud.js` (spento finché manca la configurazione)
+- [ ] Configurazione Firebase (Enrico) e prima prova su GitHub Pages / iPhone
+- [ ] App Check prima dell'apertura al pubblico
+- [ ] Informativa privacy completa sul sito
+- [ ] Modalità online (PvP/eventi) con Cloud Functions
+
+## Registro
+- 28/12/2026: progetto dell'online (account Google, salvataggio nel cloud, classifiche torre/storia/livello) e prima versione di cloud.js e delle regole.

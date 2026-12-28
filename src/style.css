@@ -1793,3 +1793,16 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .infsay p{margin:0;font-size:14px;line-height:1.35}.infsay b{display:block;color:#e8b85a;font-size:12px}
 .pkbox.hellp.infbg{background:linear-gradient(#140a20e6,#140a20f2 40%,#0a0614fa),url(img/inf_banner.jpg) center top/cover}
 .infsay .pt.cut{background-color:transparent}
+/* ---- cloud.js: account, classifiche ---- */
+.clbox{margin:12px 0;padding:10px 12px;border-radius:14px;background:#ffffff0d;border:1px solid #6ad0ff66;text-align:left}
+.clbox>b{font:900 15px Cinzel,serif;color:#bfe9ff}.clbox .row2{margin-top:8px}.clbox .linkb{display:block;margin:10px auto 0;font-size:12px;opacity:.75}
+.clch{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.clopt{display:flex;flex-direction:column;gap:4px;padding:12px 8px;border-radius:14px;background:#1a1130;border:2px solid #e8b85a;color:#fff;text-align:center}
+.clopt b{font:900 14px Cinzel,serif;color:#ffd36b}.clopt small{opacity:.7}
+.clin{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:12px;border:2px solid #e8b85a;background:#140c26;color:#fff;font-size:17px}
+.cltabs{display:flex;gap:4px;margin:6px 0}.cltabs button{flex:1;font-size:12px;padding:6px 2px}
+.cllist{max-height:52vh;overflow-y:auto;display:flex;flex-direction:column;justify-content:flex-start;gap:4px;margin-top:6px}
+.clrow{flex:none;display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:center;height:40px;box-sizing:border-box;padding:0 10px;border-radius:10px;background:#ffffff0a}
+.clrow b{font:900 15px Cinzel,serif;color:#ffd36b;text-align:center}.clrow em{font-style:normal;font-size:13px;opacity:.85}
+.clrow:nth-child(1) b{color:#ffd21a}.clrow:nth-child(2) b{color:#d6dde8}.clrow:nth-child(3) b{color:#e0915a}
+.clrow.me{background:#39ff6a22;border:1px solid #39ff6a88}

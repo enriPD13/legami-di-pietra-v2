@@ -1,0 +1,63 @@
+rules_version = '2';
+// Legami di Pietra v2 — regole di Firestore (vedi design/online.md).
+// Da incollare in console Firebase → Firestore Database → Regole → Pubblica.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signed() { return request.auth != null; }
+    function me(uid) { return signed() && request.auth.uid == uid; }
+    function blocked() { return exists(/databases/$(database)/documents/bloccati/$(request.auth.uid)); }
+    function onlyKeys(ks) { return request.resource.data.keys().hasOnly(ks); }
+    function nowTs() { return request.resource.data.ts == request.time; }
+
+    // salvataggio privato: solo il proprietario, al massimo ~900 KB
+    match /salvataggi/{uid} {
+      allow read, delete: if me(uid);
+      allow create, update: if me(uid) && onlyKeys(['data','ts','ver','ch','lv'])
+        && request.resource.data.data is string && request.resource.data.data.size() < 900000
+        && nowTs();
+    }
+
+    // nome pubblico unico: il documento si chiama come il nome in minuscolo
+    match /nomi/{nomeLc} {
+      allow read: if signed();
+      allow create: if signed() && onlyKeys(['uid']) && request.resource.data.uid == request.auth.uid
+        && nomeLc.matches('^[a-z0-9àèéìòù _]{3,16}$');
+      allow delete: if signed() && resource.data.uid == request.auth.uid;
+    }
+
+    // profilo pubblico
+    match /profili/{uid} {
+      allow read: if signed();
+      allow delete: if me(uid);
+      allow create, update: if me(uid) && onlyKeys(['nome','nomeLc','lv','ch','eroe','ts'])
+        && request.resource.data.nomeLc == request.resource.data.nome.lower()
+        && get(/databases/$(database)/documents/nomi/$(request.resource.data.nomeLc)).data.uid == request.auth.uid
+        && request.resource.data.lv is int && request.resource.data.lv >= 1 && request.resource.data.lv <= 200
+        && request.resource.data.ch is int && request.resource.data.ch >= 0 && request.resource.data.ch <= 200
+        && nowTs();
+    }
+
+    // classifiche: una voce per giocatore e per tabella, solo a salire, una scrittura ogni 20 s
+    match /classifiche/{tab}/voci/{uid} {
+      function maxScore() {
+        return tab.matches('^torre-[0-9]+-[0-2]$') ? 10604800
+          : tab == 'storia' ? 20000000
+          : tab == 'livello' ? 2010000000
+          : 0;
+      }
+      allow read: if signed();
+      allow delete: if me(uid);
+      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','score','v','ts','ver'])
+        && request.resource.data.score is int && request.resource.data.score > 0 && request.resource.data.score <= maxScore()
+        && request.resource.data.v is string && request.resource.data.v.size() <= 40
+        && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome
+        && nowTs()
+        && (resource == null || (request.resource.data.score >= resource.data.score
+            && request.time > resource.data.ts + duration.value(20, 's')));
+    }
+
+    // tabelle (documento padre): sola lettura; bloccati: solo da console
+    match /classifiche/{tab} { allow read: if signed(); }
+    match /bloccati/{uid} { allow read: if me(uid); }
+  }
+}
