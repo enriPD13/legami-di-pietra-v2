@@ -1,0 +1,32 @@
+"""Guide e sfondi dei menu Inferi e Battaglia. Da art-raw/inferi/ (e art-raw/viaggi/):
+   <k>.png 2:3 (dante, virgilio, caronte, fogg, passepartout) -> docs/img/pt_<k>.png scontornato (rembg isnet, mezzo busto) + <pre>_<k>_carta.jpg 400x600
+   banner.png -> inf_banner.jpg + inf_discesa_carta.jpg;  inf_bg<N>.png (1:1) -> bg_inf_<N>.jpg 720x720.  Salta i file che mancano."""
+import os,sys
+from PIL import Image
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));D=os.path.join(R,'docs','img')
+G={'inferi':['dante','virgilio','caronte'],'viaggi':['fogg','passepartout']};PRE={'inferi':'inf','viaggi':'via'}
+ses=None
+def cut(im,k):
+    global ses
+    from rembg import remove,new_session
+    ses=ses or new_session('isnet-general-use')
+    c=remove(im,session=ses);a=c.getchannel('A').point(lambda v:0 if v<24 else v);c.putalpha(a)
+    x0,y0,x1,y1=a.getbbox();h=round((y1-y0)*(.78 if k=='caronte' else .62));c=c.crop((x0,y0,x1,y0+h))
+    return c.resize((round(c.width*420/c.height),420),Image.LANCZOS)
+for g,ks in G.items():
+    A=os.path.join(R,'art-raw',g)
+    for k in ks:
+        f=os.path.join(A,k+'.png')
+        if not os.path.exists(f):continue
+        im=Image.open(f).convert('RGB');im.resize((400,600),Image.LANCZOS).save(os.path.join(D,f'{PRE[g]}_{k}_carta.jpg'),quality=88)
+        cut(im,k).save(os.path.join(D,f'pt_{k}.png'),optimize=True);print('guida',k)
+A=os.path.join(R,'art-raw','inferi')
+f=os.path.join(A,'banner.png')
+if os.path.exists(f):
+    b=Image.open(f).convert('RGB');b.resize((900,600),Image.LANCZOS).save(os.path.join(D,'inf_banner.jpg'),quality=85)
+    w=round(b.height*2/3);b.crop((220,0,220+w,b.height)).resize((400,600),Image.LANCZOS).save(os.path.join(D,'inf_discesa_carta.jpg'),quality=88)
+for n in range(1,11):
+    f=os.path.join(A,f'inf_bg{n}.png')
+    if not os.path.exists(f):continue
+    im=Image.open(f).convert('RGB');s=min(im.size);x=(im.width-s)//2;y=(im.height-s)//2
+    im.crop((x,y,x+s,y+s)).resize((720,720),Image.LANCZOS).save(os.path.join(D,f'bg_inf_{n}.jpg'),quality=85);print('sfondo',n)

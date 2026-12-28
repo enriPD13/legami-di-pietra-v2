@@ -11,7 +11,7 @@
    Ritratti scontornati per i dialoghi: pt_dante/virgilio/caronte.png; immagini intere: carte Speciali inf_<k>_carta.jpg
    (gruppo «Guide degli Inferi», anche nella busta della Valle come le altre Speciali); inf_banner.jpg fa da sfondo alla torre.
    Carte garantite: Caronte al primo ingresso, Virgilio al primo piano 5, Dante alla prima torre completata,
-   «La discesa» alla prima torre completata in Difficile (tools/grafica/importa_inferi.py prepara le immagini). */
+   «La discesa» alla prima torre completata in Difficile (tools/grafica/importa_guide.py prepara le immagini). */
 {const pt=k=>ARTF.has('pt_'+k+'.png')?{img:'pt_'+k,cut:1}:{};
  SPK.dante={n:'Dante',side:'l',...pt('dante')};SPK.virgilio={n:'Virgilio',side:'r',...pt('virgilio')};SPK.caronte={n:'Caronte',side:'r',...pt('caronte')}}
 const HELL_CER=['Antinferno','Limbo','Lussuriosi','Golosi','Avari e prodighi','Palude dello Stige','Città di Dite','Violenti','Malebolge','Cocito'];
@@ -90,3 +90,6 @@ const infCard=k=>{const I=infS();if(!I.cards)I.cards={};if(I.cards[k]||!CARD['in
 {const oh=openHell;openHell=async function(){const r=await oh();if(hellOpen()&&infS().intro)infCard('caronte');const b=document.querySelector('.hellp');if(b&&ARTF.has('inf_banner.jpg'))b.classList.add('infbg');return r}}
 {const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,d=HR&&HR.d,r=fi(win,retired);
  if(hell&&win){if(f>=5)infCard('virgilio');if(f===HELL_N){infCard('dante');if(d===2)infCard('discesa')}}return r}}
+/* sfondi di battaglia dei piani: bg_inf_<piano>.jpg (da inf_bg<piano>.png), se ci sono */
+{const hb=hellBuild;hellBuild=function(){const r=hb.apply(this,arguments);STAGES.forEach(s=>{if(!s.hell)return;const k='inf_'+s.hf;if(!ARTF.has('bg_'+k+'.jpg'))return;s.bgv=k;
+ if(typeof WBG!=='undefined'&&!WBG[k]){WBG[k]=new Image();WBG[k].dataset.src='img/bg_'+k+'.jpg'}});return r}}
