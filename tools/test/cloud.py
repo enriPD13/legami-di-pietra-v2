@@ -25,6 +25,9 @@ async def m():
   await ev("olBoards('storia');0");await pg.wait_for_timeout(500)
   await pg.screenshot(path='/tmp/cl2.png');rows=await pg.locator('.clrow').all_inner_texts();print('classifica:',rows)
   if len(rows)<2:e.append('classifica vuota')
+  # finestra chiusa mentre la classifica carica: nessun errore
+  await pg.evaluate("__CLMOCK.top0=__CLMOCK.top;__CLMOCK.top=async(t,n)=>{await new Promise(r=>setTimeout(r,300));return __CLMOCK.top0(t,n)}")
+  await ev("olBoards('livello');closeModal();0");await pg.wait_for_timeout(600);await pg.evaluate("__CLMOCK.top=__CLMOCK.top0")
   # salvataggio diverso nel cloud (da altro dispositivo) + modifica locale -> scelta
   await pg.evaluate("(()=>{const c=JSON.parse(__DB['salvataggi/u1'].data);c.cloud.up=Date.now()+5000;c.gold=123456789;__DB['salvataggi/u1'].data=JSON.stringify(c);__DB['salvataggi/u1'].ch=9})()")
   await ev("closeModal();S.gold=1;save();olOnUser();0");await pg.wait_for_timeout(400)

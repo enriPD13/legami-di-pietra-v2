@@ -63,3 +63,4 @@ voci di classifica e l'account). Prima della pubblicazione: pagina dell'informat
 ## Registro
 - 28/12/2026: progetto dell'online (account Google, salvataggio nel cloud, classifiche torre/storia/livello) e prima versione di cloud.js e delle regole.
 - 28/12/2026: configurazione Firebase inserita, online acceso. Nella build di test Firebase non si carica (__NODRAGON): si usa __CLMOCK. Il pulsante di accesso apre il popup senza attese (Safari lo bloccherebbe).
+- 28/12/2026: prima prova su iPhone riuscita (accesso). Corretto: la classifica non cerca più la lista se la finestra è stata chiusa durante il caricamento; i propri punteggi salgono in parallelo alla lettura; l'errore mostra il codice.

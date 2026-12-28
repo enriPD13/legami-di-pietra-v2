@@ -94,10 +94,12 @@ async function olBoards(k,d){k=k||'torre';d=d!=null?d:(typeof hellDsel==='functi
  $('modal').classList.add('on');$('cls').onclick=closeModal;
  box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>olBoards(b.dataset.k,0));box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>olBoards(k,+b.dataset.d));
  if(!OLU||!olS().nome){$('olList').innerHTML='<p class="note">Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p>';return}
- await olScores();try{const L=await olBoard(tab),me=OLU.uid;
-  $('olList').innerHTML=L.top.length?L.top.map((x,i)=>`<div class="clrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
-   +(L.me&&L.me>L.top.length?`<div class="clrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>'}
- catch(e){$('olList').innerHTML='<p class="note">Classifica non raggiungibile in questo momento.</p>'}}
+ olScores();/* i propri punteggi salgono in parallelo: la lettura non li aspetta */
+ const put=h=>{const el=$('olList');if(el&&el.dataset.tab===tab)el.innerHTML=h};$('olList').dataset.tab=tab;/* la finestra può essere stata chiusa o cambiata nel frattempo */
+ try{const L=await olBoard(tab),me=OLU.uid;
+  put(L.top.length?L.top.map((x,i)=>`<div class="clrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
+   +(L.me&&L.me>L.top.length?`<div class="clrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
+ catch(e){console.warn('classifica',e);put('<p class="note">Classifica non raggiungibile in questo momento ('+esc(String(e&&e.code||e))+').</p>')}}
 /* ---- account ---- */
 async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
  const ps=['salvataggi/'+uid,'profili/'+uid,...Object.keys(C.sc||{}).map(t=>`classifiche/${t}/voci/${uid}`),...(C.nome?['nomi/'+C.nome.toLowerCase()]:[])];
