@@ -60,6 +60,8 @@ function olChoose(lm,cm,cs){const d=t=>t?new Date(t).toLocaleString('it-IT',{dat
  <button type="button" class="clopt" id="olC"><b>Account Google</b><span>Capitolo ${cm.ch} · livello ${cm.lv}</span><small>salvato il ${d(cm.ts)}</small></button></div>`;
  $('modal').classList.add('on');$('olL').onclick=()=>{closeModal();olUpload();toast('Tenuti i progressi del telefono')};$('olC').onclick=()=>{closeModal();olTake(cs)}}
 /* ---- nome pubblico ---- */
+const OL_ERR={'auth/unauthorized-domain':'dominio del gioco non autorizzato in Firebase','auth/operation-not-allowed':'accesso con Google non attivato in Firebase',
+ 'auth/popup-blocked':'finestra bloccata dal browser, riprova','auth/network-request-failed':'nessuna connessione','auth/internal-error':'errore di Google, riprova'};
 const OL_BAD=['cazz','merd','stronz','puttan','troia','fanculo','vaffan','negr','frocio','nazi','hitler','fuck','shit','bitch','porco dio','porcodio','dio cane','diocane'];
 const olNameOk=n=>/^[A-Za-z0-9àèéìòùÀÈÉÌÒÙ _]{3,16}$/.test(n)&&!OL_BAD.some(w=>n.toLowerCase().replace(/[ _]/g,'').includes(w.replace(/ /g,'')));
 function olName(){const C=olS();$('modalBox').innerHTML=`<h2>Il tuo nome nel gioco</h2><p class="note">Lo vedranno gli altri giocatori nelle classifiche. Da 3 a 16 caratteri: lettere, numeri, spazi. Il tuo nome e la tua email di Google restano privati.</p>
@@ -111,7 +113,7 @@ function olHTML(){if(!olOn())return'';const C=olS();
   <button type="button" class="linkb" id="olDel">Elimina account e dati online</button></div>`}
 function olBind(){const on=(id,f)=>{const b=$(id);if(b)b.onclick=f};
  on('olIn',async()=>{/* Safari blocca il popup se prima c'è un'attesa: si apre subito, solo se Firebase è già caricato */
-  if(!OL){toast('Collegamento in corso, riprova tra un attimo');olInit();return}try{await OL.signIn()}catch(e){if(!/cancel|closed/i.test(String(e&&e.code||e)))toast('Accesso non riuscito: riprova da Safari')}});
+  if(!OL){toast('Collegamento in corso, riprova tra un attimo');olInit();return}try{await OL.signIn()}catch(e){if(!/cancel|closed/i.test(String(e&&e.code||e))){const c=String(e&&e.code||e&&e.message||e);console.warn('accesso',e);toast('Accesso non riuscito: '+(OL_ERR[c]||c))}}});
  on('olLb',()=>olBoards());on('olUp',async()=>{await olUpload();toast('Salvato nel cloud');olRender()});on('olNm',olName);
  on('olOut',async()=>{if(olDirty)await olUpload();await OL.signOut();toast('Disconnesso: i progressi restano su questo telefono')});
  on('olDel',()=>{if(confirm('Eliminare account, salvataggio online, nome e punteggi? I progressi su questo telefono restano.'))olDelete()})}
