@@ -1787,3 +1787,12 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .gstage[data-fr=arcobaleno]{outline:3px solid #ffd21a;animation:decoRb 6s linear infinite}
 @keyframes decoRb{0%{outline-color:#ff2a4a}25%{outline-color:#ffd21a}50%{outline-color:#39ff6a}75%{outline-color:#2fa8ff}100%{outline-color:#ff2a4a}}
 @media (prefers-reduced-motion:reduce){.gstage[data-fr=arcobaleno]{animation:none}}
+/* ---- inferi.js: guide della Porta degli Inferi ---- */
+.hdoor{margin:-4px 0 8px;text-align:center;font-style:italic;letter-spacing:.04em;color:#ff8a5a;text-shadow:0 0 8px #ff3a1a88;font-size:14px}
+.hrow .hcer{font-style:normal;font-size:11px;font-weight:600;opacity:.9;letter-spacing:.03em;text-transform:uppercase;font-family:inherit}
+.infsay{display:flex;gap:10px;align-items:center;margin:6px 0 10px;padding:8px 10px;border-radius:14px;background:#ffffff0d;border:1px solid #e8b85a55;text-align:left}
+.infsay.r{flex-direction:row-reverse;text-align:right}
+.infsay .pt{width:52px;height:65px;flex:none;border-radius:10px}.infsay .pt.svg svg{width:100%;height:100%}
+.infsay p{margin:0;font-size:14px;line-height:1.35}.infsay b{display:block;color:#e8b85a;font-size:12px}
+.pkbox.hellp.infbg{background:linear-gradient(#140a20e6,#140a20f2 40%,#0a0614fa),url(img/inf_banner.jpg) center top/cover}
+.infsay .pt.cut{background-color:transparent}

@@ -245,3 +245,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 26/12/2026: anello del bersaglio più lento.
 - 26/12/2026: Oni del cancello (spr_anime_3): tolto il terreno inclinato sotto i piedi e girato verso sinistra come gli altri nemici, IMGV 21.
 - 27/12/2026: badge «migliorabile»: freccia verde disegnata in SVG (UPARROW) al posto del carattere ⬆.
+- 28/12/2026: guide degli Inferi (tools/grafica/importa_inferi.py, originali in art-raw/inferi): pt_dante/virgilio/caronte.png scontornati (rembg isnet) per i dialoghi, inf_<k>_carta.jpg carte Speciali (gruppo «Guide degli Inferi», busta Valle + garantite nella torre), inf_banner.jpg sfondo della torre. Prompt in design/prompt-inferi-perchance.txt.
