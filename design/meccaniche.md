@@ -222,3 +222,8 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   Nota: i file JS da game.js a battle.js stanno dentro un unico blocco { }: il codice aggiunto dopo la «}» finale di battle.js non vede stage, TEAM ecc.
 - 28/12/2026: simulazioni dopo il riequilibrio (salvataggio di Enrico): Aurea 6819 → 4728 ATK (arma del set della Dama 4543 → 2686 al rango SR), media squadra 3090 → 2568 (modello 2033).
   Cap. 45-52: vittorie in ~0,6 del par e obiettivi riusciti quasi sempre (3 stelle); boss 60-70: vita 30-90%; boss 90: 2 vittorie su 4. Squadra di reclute (spedizioni): vince 20-6…49-6 in 10-30 mosse.
+- 28/12/2026: campagna completa da zero (tools/sim/campagna_tutto.py, 14 vittorie al giorno, Casinò vinto ogni 3 giorni, forzieri, spedizioni, livelli comprati):
+  storia finita in 52-53 giorni senza mai bloccarsi; dal cap. 11 nessuna sconfitta. Con il Casinò la squadra è a ×1,4-1,6 del modello (cap. 20-60) e indossa 29-31 pezzi di evento su 32: i set della storia non servono più.
+  Senza Casinò la squadra resta a ×0,85-1,1 del modello e i boss chiedono ~0,8 del par (attento) o 1,2-1,3 (distratto, 3 stelle rare): la curva della storia è calibrata bene.
+  Oro e diamanti si accumulano (fine storia 18,6 milioni e 80.000 💎): i livelli sono fermi al tetto della rarità (55 dal cap. 40, 60 dal 96) e non c'è altro in cui spenderli.
+  Corretto sim.js: autoEvolve andava in ciclo infinito (canEvolve controlla le fusioni, doEvolve no).

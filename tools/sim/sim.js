@@ -37,7 +37,8 @@ function autoBuy(reserve){const list=shopList().map(id=>ITEM[id]);let tries=0;
   for(const it of list){if(it.price>S.gold-reserve)continue;const k=slotOf(it);for(const id of S.team){const h=HERO[id];if(it.cls&&it.cls!==h.cls&&k===0)continue;const cu=S.heroes[id].eq[k]&&invItem(S.heroes[id].eq[k]);
     const gain=itemVal({...it,s:0},h)-(cu?itemVal(cu,h):0);if(gain>0&&gain/it.price>bv){bv=gain/it.price;best=it}}}
   if(!best)break;S.gold-=best.price;S.inv.push({u:S.uid++,id:best.id});autoEquip()}}
-function autoEvolve(){for(const h of HEROES.filter(owned))while(canEvolve(h))doEvolve(h)}
+/* fusioni delle carte eroe (rarità) e vecchia evoluzione: canEvolve ora controlla le fusioni, doEvolve fa solo l'evoluzione → altrimenti ciclo infinito */
+function autoEvolve(){for(const h of HEROES.filter(owned)){for(const l of['h','v'])for(let r=0;r<RKMAX;r++){let n=0;while(canFuse(h,l,r)&&n++<50)doFuse(h,l,r)}let n=0;while(typeof canEvolveOld==='function'&&canEvolveOld(h)&&n++<10)doEvolve(h)}}
 function openPacks(){const c=ensureC();let n=0;while(c.hg>=12){c.hg-=12;n++}n+=window.__freePacks||0;window.__freePacks=0;
  for(let k=0;k<n;k++){const P=PACKS[Math.min(2,Math.floor((maxCh()-1)/4))];const r=rollPack(P.id);r.cards.forEach(card=>card&&grant(card));c.opened++}
  return n}
@@ -56,6 +57,9 @@ window.__campaign=async(o={})=>{const good=o.good!==false,log=[];S.seen=S.seen||
   console.log('LV '+s.id+' tent.'+att+' vinto:'+wins+' mosse:'+mv[0]+' supreme:'+(res&&res.sup));
   if(!wins&&o.stopOnFail)break}
  return log};
+/* agganci per tools/sim/campagna_tutto.py */
+window.__fight=fight;window.__step=step;window.__newDay=newDay;window.__snap=snap;window.__autoTeam=autoTeam;window.__autoEquip=autoEquip;
+window.__simCnt=(d,b)=>{if(d!=null){simDay=d;battles=b}return[simDay,battles]};
 /* prova ripetuta di un livello con uno stato dato */
 window.__trial=async(i,n,good,snap)=>{const out=[];const keep=snap||JSON.stringify(S);for(let k=0;k<n;k++){S=JSON.parse(keep);migrate();const r=await fight(i,good);out.push({win:r.win,moves:r.moves,hp:Math.round(r.hp*100)/100})}S=JSON.parse(keep);migrate();return out};
 window.__scale=(i,a,b)=>{const st=STAGES[i];if(!st.base)st.base=JSON.stringify(st.waves);const w=JSON.parse(st.base);w.flat().forEach(f=>{f.hp=Math.max(100,Math.round(f.hp*a/50)*50);f.atk=Math.max(10,Math.round(f.atk*b/10)*10)});st.waves=w};
