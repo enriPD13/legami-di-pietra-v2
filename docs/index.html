@@ -1788,10 +1788,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1038 · aggiornato il 28/12/2026 00:44</div>
+<div id="verTag">v2.1040 · aggiornato il 28/12/2026 09:51</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261228004405';if(location.protocol==='file:')return;
+(function(){var B='20261228095132';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4461,14 +4461,16 @@ function rebalance(){
 /* ---- capitoli 4-104: nemici costruiti dal modello di potenza (PW in game.js) ----
    Livelli normali: facili per una squadra in linea con il capitolo (si vincono anche un po' indietro).
    Boss: un muro, tarato sulla squadra di fine capitolo: spesso si torna dopo essersi potenziati (fusioni, oggetti, ripetizioni). */
-const EPB={K:19,KB:13,HPN:1.05,HPB:1.7,ATN:.85,ATB:1.15,AF:9,AFB:11,XP1:.75};/* tarati con i bot (tools/sim): livelli normali vinti quasi sempre, boss vinti dal bot bravo con la squadra in linea, spesso persi due capitoli indietro */
+const EPB={K:19,KB:13,HPN:1.05,HPB:1.7,ATN:.85,ATB:1.15,AF:9,AFB:11,XP1:.75};
+/* dic 2026: un po' più di sfida dal capitolo 6 (al 100% dal 26): nemici +15% vita e +12% attacco */
+const epHard=c=>Math.max(0,Math.min(1,(c-6)/20));/* tarati con i bot (tools/sim): livelli normali vinti quasi sempre, boss vinti dal bot bravo con la squadra in linea, spesso persi due capitoli indietro */
 const epMoves=(c,s,boss)=>{const g=(Math.min(c,104)-4)/100;return boss?12+4*g:(7.5+2.5*g)*[.9,1,1.05,1,1.1,1.12,1.15][Math.min(s,6)]};
 function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-1,boss=!!st.boss,x=boss?c:c-1+s/N,ref=pwTeam(x),T=epMoves(c,s,boss);
- const w=st.waves,hpTot=T*(boss?EPB.KB:EPB.K)*ref.atk*(boss?EPB.HPB:EPB.HPN);
+ const w=st.waves,hpTot=T*(boss?EPB.KB:EPB.K)*ref.atk*(boss?EPB.HPB:EPB.HPN)*(1+.15*epHard(c));
  let sh=w.map(x=>x.reduce((a,f)=>a+f.hp,0));const sum=sh.reduce((a,b)=>a+b,0);sh=sh.map(v=>v/sum);
  if(boss){const bi=w.findIndex(x=>x.some(f=>EN[f.k].boss));if(bi>=0&&sh[bi]<.6){const r=.4/(1-sh[bi]);sh=sh.map((v,k)=>k===bi?.6:v*r)}}
  w.forEach((y,k)=>{const ws=y.reduce((a,f)=>a+f.hp,0);y.forEach(f=>{f.hp=Math.max(100,Math.round(hpTot*sh[k]*f.hp/ws/50)*50)})});
- const dC=(1+.4*(c-4)/100)*(boss?EPB.ATB:EPB.ATN);
+ const dC=(1+.4*(c-4)/100)*(boss?EPB.ATB:EPB.ATN)*(1+.12*epHard(c));
  w.flat().forEach(f=>{const e=EN[f.k],hf=e.boss?.16:e.elite?.1:.06;f.atk=Math.max(10,Math.round(hf*dC*(boss?EPB.AFB:EPB.AF)*ref.hp*f.cd/10/10)*10);f.def=e.boss?Math.round(ref.atk*.5):e.elite?Math.round(ref.atk*.25):0});
  st.T=T;st.par=Math.ceil(T*1.3);
  /* esperienza: la prima vittoria porta il 75% della crescita prevista per quel livello; il resto arriva dalle ripetizioni e dagli altri modi di giocare */
@@ -5587,8 +5589,8 @@ const XM_SAB={1:{n:'Marcia di Natale',t:'p',fx:'guard',v:.15,d:'la squadra subis
  2:{n:'Neve che cura',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
  3:{n:'Slitta lanciata',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},
  4:{n:'Regalo esplosivo',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
-/* dic 2026 (riequilibrio): gli oggetti di evento seguono il capitolo raggiunto (prima +6) e valgono il 18% più di un Leggendario della storia (EVSM); rango massimo SR (EVRK) */
-const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r))})(),EVSM=1.95*1.18,EVRK=3;
+/* dic 2026 (riequilibrio): gli oggetti di evento seguono il capitolo raggiunto (prima +6) e valgono quanto un Leggendario della storia (EVSM; il loro vantaggio è il potere del set); rango massimo SR (EVRK) */
+const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r))})(),EVSM=1.95,EVRK=3;
 const XM_ITEMS=[];
 Object.entries(XM_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='xm-'+cls,P=pwSet(XM_C0),m=EVSM;SETS[key]={key,c:XM_C0,cls,t:3,n,wn,wk,ev:1,sab:XM_SAB[cls]};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=90000+cls*10+i,it={id,g:5,cls,ev:'natale',rare:0,set:key,k,
@@ -6636,7 +6638,7 @@ const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
 
 /* ---- Fiches e Negozio del Casinò ---- */
 const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
-const NT_COST={w:600,p:250,copy:300,v1:900,v2:900,ven:700};
+const NT_COST={w:1200,p:500,copy:300,v1:900,v2:900,ven:700};
 const NT_VEN=new Set(['rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
@@ -6667,16 +6669,19 @@ function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
 /* premio finale; restituisce righe e carte da mostrare */
 function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
- if(win){N.wins++;const w=N.wins,P=ntPrizePool(),o=P[Math.random()*P.length|0],r=o.go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew});
-  const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=2?NT_FIC.win:NT_FIC.win3},{k:'dia',v:Math.round(200*k)})}
+ /* dic 2026: solo la prima vittoria dà un pezzo del set (e Rubina, se manca); poi carte e costumi di Rubina e più fiches: i pezzi si comprano nel negozio */
+ if(win){N.wins++;const w=N.wins,P=ntPrizePool(),it=P.filter(o=>o.it),ca=P.filter(o=>!o.it);
+  if(w===1){if(!owned(NT_HERO)){const j=ca.find(o=>o.hero);if(j){const r=j.go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}}const r=it[Math.random()*it.length|0].go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}
+  else if(ca.length){const r=ca[Math.random()*ca.length|0].go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}
+  const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=1?NT_FIC.win:NT_FIC.win3+150},{k:'dia',v:Math.round(200*k)})}
  else{const h=ntHome(g,0);if(h)rws.push({k:'fic',v:NT_FIC.home*h},{k:'dia',v:20*h});else rws.push({k:'fic',v:NT_FIC.lose})}
  N.g=null;save();return{lines,cards,rws}}
 
 /* premio di ogni vittoria: uno a caso tra gli 8 oggetti del set (SR, UR o Mitico) e le carte di Rubina
    (se manca si unisce alla squadra, poi copia SR-UR-Mitica; Variante 1 e 2 finché non le hai) */
 function ntPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
- NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
- L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
+ NT_SET_ITEMS.forEach(it=>L.push({it:1,go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
+ L.push({hero:1,go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
  if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});
  if(CARD['a:rubina']&&!(ca['a:rubina']>0))L.push({go:()=>{const g=cosGrant('a:rubina');return{t:'Rubina · Veneziana',card:CARD['a:rubina'],isNew:g.isNew}}});
  NT_VEN4.forEach(id=>{if(CARD['a:'+id]&&!(ca['a:'+id]>0))L.push({go:()=>{const g=cosGrant('a:'+id);return{t:HERO[id].name+' · Veneziana',card:CARD['a:'+id],isNew:g.isNew}}})});
@@ -6792,7 +6797,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Veneziana) e le Veneziane di Brace, Nerea, Silvana e Aurea, più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria Rubina si unisce alla squadra e ricevi un pezzo del set della Dama dei Dadi, più ${NT_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta a caso tra le copie di Rubina, la Variante 1 e le Veneziane (di Rubina, Brace, Nerea, Silvana e Aurea) e ${NT_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
  <li><b>Negozio del Casinò</b> (dal menu del Casinò): con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
@@ -8133,17 +8138,20 @@ const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
   addCard({id:'i:'+id,t:'item',r:4,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'})})}
 
 /* ---- premi ---- */
-const ML_COST={w:600,p:250,copy:300,v1:900};
+const ML_COST={w:1200,p:500,copy:300,v1:900};
 function mlJoin(){const st=S.heroes.mulinello,ca=ensureC().cards;if(owned(ML_HERO)){ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'Mulinello: +1 copia'}
  st.own=1;joinLv(ML_HERO);ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'🃏 Mulinello il Vortisauro si unisce alla squadra!'}
 function mlPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
- ML_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
+ ML_SET_ITEMS.forEach(it=>L.push({it:1,go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{const s=sr(),a=rkCounts(ML_HERO,'h');rkSet(ML_HERO,'h',s,a[s]+1);return{t:'Mulinello '+RK[s].k,card:CARD['h:mulinello'],isNew:false}}});
  if(CARD['v:mulinello']&&!(ca['v:mulinello']>0))L.push({go:()=>{const g=cosGrant('v:mulinello');return{t:'Mulinello · Variante 1',card:CARD['v:mulinello'],isNew:g.isNew}}});
  return L}
 function mlFinal(win){const M=mlS(),g=M.g,cards=[],lines=[],rws=[];
- if(win){M.wins++;let r;if(!owned(ML_HERO))r={t:mlJoin().replace(/^🃏 /,''),card:CARD['h:mulinello'],isNew:true};else{const P=mlPrizePool();r=P[Math.random()*P.length|0].go()}
-  lines.push(r.t);cards.push({card:r.card,isNew:r.isNew});const k=M.wins<=2?1:1.8;rws.push({k:'fic',v:M.wins<=2?ML_FIC.win:ML_FIC.win3},{k:'dia',v:Math.round(200*k)})}
+ /* dic 2026: solo la prima vittoria dà un pezzo del set (e Mulinello si unisce); poi carte di Mulinello e più fiches */
+ if(win){M.wins++;const P=mlPrizePool(),it=P.filter(o=>o.it),ca=P.filter(o=>!o.it),add=r=>{lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})};
+  if(M.wins===1){if(!owned(ML_HERO))add({t:mlJoin().replace(/^🃏 /,''),card:CARD['h:mulinello'],isNew:true});add(it[Math.random()*it.length|0].go())}
+  else if(ca.length)add(ca[Math.random()*ca.length|0].go());
+  const k=M.wins<=2?1:1.8;rws.push({k:'fic',v:M.wins<=1?ML_FIC.win:ML_FIC.win3+150},{k:'dia',v:Math.round(200*k)})}
  else{const t=mlTopN(g,0);if(t)rws.push({k:'fic',v:ML_FIC.top*t},{k:'dia',v:20*t});else rws.push({k:'fic',v:ML_FIC.lose})}
  M.g=null;save();return{lines,cards,rws}}
 async function mlRw(rw){if(rw.k==='pes'){mlEarn(rw.v);return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}
@@ -8304,7 +8312,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (da Non comune a Super rara) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie e Variante 1) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}

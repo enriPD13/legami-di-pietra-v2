@@ -58,8 +58,8 @@ const XM_SAB={1:{n:'Marcia di Natale',t:'p',fx:'guard',v:.15,d:'la squadra subis
  2:{n:'Neve che cura',t:'p',fx:'regen',v:.03,d:'la squadra recupera il 3% della vita a fine turno'},
  3:{n:'Slitta lanciata',t:'a',fx:'volley',cd:4,v:1.8,d:"colpisce tutti i nemici con il 180% dell'ATK del portatore"},
  4:{n:'Regalo esplosivo',t:'p',fx:'deadly',v:2.5,d:'i colpi critici del portatore fanno ×2,5 invece di ×1,5'}};
-/* dic 2026 (riequilibrio): gli oggetti di evento seguono il capitolo raggiunto (prima +6) e valgono il 18% più di un Leggendario della storia (EVSM); rango massimo SR (EVRK) */
-const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r))})(),EVSM=1.95*1.18,EVRK=3;
+/* dic 2026 (riequilibrio): gli oggetti di evento seguono il capitolo raggiunto (prima +6) e valgono quanto un Leggendario della storia (EVSM; il loro vantaggio è il potere del set); rango massimo SR (EVRK) */
+const XM_C0=(()=>{let r=3;try{r=hellRef()||3}catch(e){}return Math.min(104,Math.max(8,r))})(),EVSM=1.95,EVRK=3;
 const XM_ITEMS=[];
 Object.entries(XM_SET).forEach(([cs,[n,wn,wk]])=>{const cls=+cs,key='xm-'+cls,P=pwSet(XM_C0),m=EVSM;SETS[key]={key,c:XM_C0,cls,t:3,n,wn,wk,ev:1,sab:XM_SAB[cls]};
  GSET_SLOTS.slice(3).forEach((sl,i)=>{const wp=i===0,k=wp?wk:sl,id=90000+cls*10+i,it={id,g:5,cls,ev:'natale',rare:0,set:key,k,

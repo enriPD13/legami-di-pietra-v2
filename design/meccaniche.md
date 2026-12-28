@@ -227,3 +227,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   Senza Casinò la squadra resta a ×0,85-1,1 del modello e i boss chiedono ~0,8 del par (attento) o 1,2-1,3 (distratto, 3 stelle rare): la curva della storia è calibrata bene.
   Oro e diamanti si accumulano (fine storia 18,6 milioni e 80.000 💎): i livelli sono fermi al tetto della rarità (55 dal cap. 40, 60 dal 96) e non c'è altro in cui spenderli.
   Corretto sim.js: autoEvolve andava in ciclo infinito (canEvolve controlla le fusioni, doEvolve no).
+- 28/12/2026: set degli eventi e del Casinò al valore di un Leggendario (EVSM=1,95); al Casinò solo la prima vittoria dà un pezzo del set (poi carte/costumi e +150 fiches), pezzi in negozio a 1200 (arma) e 500; difficoltà: dal cap. 6 al 26 nemici fino a +15% vita e +12% attacco (epHard, il par non cambia).

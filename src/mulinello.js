@@ -132,17 +132,20 @@ const ML_SETK='ml-1',ML_SET_ITEMS=[ML_ITEM];
   addCard({id:'i:'+id,t:'item',r:4,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'})})}
 
 /* ---- premi ---- */
-const ML_COST={w:600,p:250,copy:300,v1:900};
+const ML_COST={w:1200,p:500,copy:300,v1:900};
 function mlJoin(){const st=S.heroes.mulinello,ca=ensureC().cards;if(owned(ML_HERO)){ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'Mulinello: +1 copia'}
  st.own=1;joinLv(ML_HERO);ca['h:mulinello']=(ca['h:mulinello']||0)+1;return'🃏 Mulinello il Vortisauro si unisce alla squadra!'}
 function mlPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
- ML_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
+ ML_SET_ITEMS.forEach(it=>L.push({it:1,go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{const s=sr(),a=rkCounts(ML_HERO,'h');rkSet(ML_HERO,'h',s,a[s]+1);return{t:'Mulinello '+RK[s].k,card:CARD['h:mulinello'],isNew:false}}});
  if(CARD['v:mulinello']&&!(ca['v:mulinello']>0))L.push({go:()=>{const g=cosGrant('v:mulinello');return{t:'Mulinello · Variante 1',card:CARD['v:mulinello'],isNew:g.isNew}}});
  return L}
 function mlFinal(win){const M=mlS(),g=M.g,cards=[],lines=[],rws=[];
- if(win){M.wins++;let r;if(!owned(ML_HERO))r={t:mlJoin().replace(/^🃏 /,''),card:CARD['h:mulinello'],isNew:true};else{const P=mlPrizePool();r=P[Math.random()*P.length|0].go()}
-  lines.push(r.t);cards.push({card:r.card,isNew:r.isNew});const k=M.wins<=2?1:1.8;rws.push({k:'fic',v:M.wins<=2?ML_FIC.win:ML_FIC.win3},{k:'dia',v:Math.round(200*k)})}
+ /* dic 2026: solo la prima vittoria dà un pezzo del set (e Mulinello si unisce); poi carte di Mulinello e più fiches */
+ if(win){M.wins++;const P=mlPrizePool(),it=P.filter(o=>o.it),ca=P.filter(o=>!o.it),add=r=>{lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})};
+  if(M.wins===1){if(!owned(ML_HERO))add({t:mlJoin().replace(/^🃏 /,''),card:CARD['h:mulinello'],isNew:true});add(it[Math.random()*it.length|0].go())}
+  else if(ca.length)add(ca[Math.random()*ca.length|0].go());
+  const k=M.wins<=2?1:1.8;rws.push({k:'fic',v:M.wins<=1?ML_FIC.win:ML_FIC.win3+150},{k:'dia',v:Math.round(200*k)})}
  else{const t=mlTopN(g,0);if(t)rws.push({k:'fic',v:ML_FIC.top*t},{k:'dia',v:20*t});else rws.push({k:'fic',v:ML_FIC.lose})}
  M.g=null;save();return{lines,cards,rws}}
 async function mlRw(rw){if(rw.k==='pes'){mlEarn(rw.v);return null}if(rw.k==='fic'){ntFicAdd(rw.v);return null}return giveRw(rw)}
@@ -303,7 +306,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra). Poi ogni vittoria dà un premio a caso tra gli 8 pezzi del Set del Vortisauro (da Non comune a Super rara) e le carte di Mulinello (copie e Variante 1), più ${ML_FIC.win} fiches e diamanti (dalla 3ª vittoria ${ML_FIC.win3} fiches e più diamanti). Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie e Variante 1) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}

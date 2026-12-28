@@ -128,7 +128,7 @@ const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
 
 /* ---- Fiches e Negozio del Casinò ---- */
 const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
-const NT_COST={w:600,p:250,copy:300,v1:900,v2:900,ven:700};
+const NT_COST={w:1200,p:500,copy:300,v1:900,v2:900,ven:700};
 const NT_VEN=new Set(['rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
@@ -159,16 +159,19 @@ function ntJoin(){const st=S.heroes.rubina;if(owned(NT_HERO)){ensureC().cards['h
  ensureC().cards['h:rubina']=(ensureC().cards['h:rubina']||0)+1;return'🃏 Rubina, la Dama dei Dadi, si unisce alla squadra!'}
 /* premio finale; restituisce righe e carte da mostrare */
 function ntFinal(win){const N=ntS(),g=N.g,lines=[],cards=[],rws=[];
- if(win){N.wins++;const w=N.wins,P=ntPrizePool(),o=P[Math.random()*P.length|0],r=o.go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew});
-  const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=2?NT_FIC.win:NT_FIC.win3},{k:'dia',v:Math.round(200*k)})}
+ /* dic 2026: solo la prima vittoria dà un pezzo del set (e Rubina, se manca); poi carte e costumi di Rubina e più fiches: i pezzi si comprano nel negozio */
+ if(win){N.wins++;const w=N.wins,P=ntPrizePool(),it=P.filter(o=>o.it),ca=P.filter(o=>!o.it);
+  if(w===1){if(!owned(NT_HERO)){const j=ca.find(o=>o.hero);if(j){const r=j.go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}}const r=it[Math.random()*it.length|0].go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}
+  else if(ca.length){const r=ca[Math.random()*ca.length|0].go();lines.push(r.t);cards.push({card:r.card,isNew:r.isNew})}
+  const k=w<=2?1:1.8;rws.push({k:'fic',v:w<=1?NT_FIC.win:NT_FIC.win3+150},{k:'dia',v:Math.round(200*k)})}
  else{const h=ntHome(g,0);if(h)rws.push({k:'fic',v:NT_FIC.home*h},{k:'dia',v:20*h});else rws.push({k:'fic',v:NT_FIC.lose})}
  N.g=null;save();return{lines,cards,rws}}
 
 /* premio di ogni vittoria: uno a caso tra gli 8 oggetti del set (SR, UR o Mitico) e le carte di Rubina
    (se manca si unisce alla squadra, poi copia SR-UR-Mitica; Variante 1 e 2 finché non le hai) */
 function ntPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
- NT_SET_ITEMS.forEach(it=>L.push({go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
- L.push({go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
+ NT_SET_ITEMS.forEach(it=>L.push({it:1,go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
+ L.push({hero:1,go:()=>{if(!owned(NT_HERO))return{t:ntJoin().replace(/^🃏 /,''),card:CARD['h:rubina'],isNew:true};const s=sr(),a=rkCounts(NT_HERO,'h');rkSet(NT_HERO,'h',s,a[s]+1);return{t:'Rubina '+RK[s].k,card:CARD['h:rubina'],isNew:false}}});
  if(CARD['v:rubina']&&!(ca['v:rubina']>0))L.push({go:()=>{const g=cosGrant('v:rubina');return{t:'Rubina · Variante 1',card:CARD['v:rubina'],isNew:g.isNew}}});
  if(CARD['a:rubina']&&!(ca['a:rubina']>0))L.push({go:()=>{const g=cosGrant('a:rubina');return{t:'Rubina · Veneziana',card:CARD['a:rubina'],isNew:g.isNew}}});
  NT_VEN4.forEach(id=>{if(CARD['a:'+id]&&!(ca['a:'+id]>0))L.push({go:()=>{const g=cosGrant('a:'+id);return{t:HERO[id].name+' · Veneziana',card:CARD['a:'+id],isNew:g.isNew}}})});
@@ -284,7 +287,7 @@ function ntRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw">
  <li>Caselle premio: ${NT_PRZ.map(([k])=>ntI(k)).join(' ')} (una volta per partita; ${ntI('fic')} = ${NT_FIC.sq} fiches). Caselle speciali: ${ntI('av')} avanti di 4, ${ntI('in')} indietro di 3, ${ntI('sc')} scambio di posto con l'avversario più vicino davanti.</li>
  <li>Vinci portando tutte e 4 le pedine nel tuo corridoio d'arrivo (serve il numero esatto). La partita dura al massimo ${NT_DAYS} giorni.</li>
  <li><b>Lanci:</b> 1 ogni 2 ore (la ricarica si ferma a ${NT_MAX}), 1 da ogni forziere delle Missioni, e ${NT_BUY[0]} lanci con i diamanti al massimo ${NT_BUYN} volte al giorno (${NT_BUY[1]} 💎, poi ${NT_BUY[1]*2} 💎). Nessun limite giornaliero.</li>
- <li><b>Premi:</b> ogni vittoria dà un premio a caso tra gli 8 oggetti del set della Dama dei Dadi (in versione SR, UR o Mitica) e le carte di Rubina (lei stessa, le sue copie SR-UR-Mitiche, la Variante 1 e la Veneziana) e le Veneziane di Brace, Nerea, Silvana e Aurea, più ${NT_FIC.win} fiches e diamanti (dalla 3ª vittoria ${NT_FIC.win3} fiches e più diamanti). Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria Rubina si unisce alla squadra e ricevi un pezzo del set della Dama dei Dadi, più ${NT_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta a caso tra le copie di Rubina, la Variante 1 e le Veneziane (di Rubina, Brace, Nerea, Silvana e Aurea) e ${NT_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi o scade il tempo ricevi ${NT_FIC.home} fiches e 20 💎 per ogni pedina arrivata (almeno ${NT_FIC.lose} fiches).</li>
  <li><b>Negozio del Casinò</b> (dal menu del Casinò): con le fiches compri i pezzi del set della Dama dei Dadi e le carte di Rubina.</li></ul>
  <button type="button" class="ntbig gold wide" id="ntBack"><i>${ntI('roll')}</i><span><b>Torna al tavolo</b></span></button></div>`;
  ov.classList.add('on');$('ntBack').onclick=openDadi}
