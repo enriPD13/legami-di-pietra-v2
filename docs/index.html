@@ -1784,14 +1784,35 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .spedh img{width:64px;height:64px;object-fit:contain}.spedh b{font:800 11.5px/1.1 Nunito;text-align:center}.spedh small{font:600 9.5px Nunito;opacity:.8;text-align:center}
 .spedh.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 30%,#0006);box-shadow:0 0 10px var(--c)}
 .note.ok{color:#8dffb0}
+/* ---- oro.js: Ritempra, Risveglio, Decorazioni ---- */
+.rtbox{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:8px 0;padding:8px 10px;border-radius:12px;background:#ffffff0d;border:1px solid #e8b85a55}
+.rtbox small{display:block;opacity:.8;font-size:12px}.rtbox .btn2{flex:none;max-width:52%}
+.awb{background:linear-gradient(90deg,#5a2a8a,#a8326e);color:#fff}
+.dh{margin:14px 0 4px;font-size:16px}.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dcard{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border-radius:12px;background:#ffffff0a;border:1px solid #ffffff22;text-align:center;font-size:12px}
+.dcard.on{border-color:#39ff6a;box-shadow:0 0 8px #39ff6a66}.dcard .btn,.dcard .btn2{width:100%;padding:6px 4px;font-size:12px}
+.dprev{width:100%;aspect-ratio:1.4;border-radius:10px;overflow:hidden;background:#2a1d4f;display:flex}
+.dprev i{flex:1;background-size:cover;background-position:center;border-radius:10px}
+.dfr{margin:8px;border:4px solid}
+.fr-oro,.gstage[data-fr=oro]{border-color:#ffd21a!important;--rc:#ffd21a}
+.fr-rubino,.gstage[data-fr=rubino]{border-color:#ff2a4a!important;--rc:#ff2a4a}
+.fr-smeraldo,.gstage[data-fr=smeraldo]{border-color:#39ff6a!important;--rc:#39ff6a}
+.fr-zaffiro,.gstage[data-fr=zaffiro]{border-color:#2fa8ff!important;--rc:#2fa8ff}
+.fr-ossidiana,.gstage[data-fr=ossidiana]{border-color:#1a1022!important;--rc:#b06bff}
+.gstage[data-fr]:not([data-fr=""]){border-width:3px!important}
+.fr-arcobaleno,.gstage[data-fr=arcobaleno]{border-color:transparent!important;background-clip:padding-box;--rc:#ff9a1a}
+.fr-arcobaleno{border-image:linear-gradient(90deg,#ff2a4a,#ffd21a,#39ff6a,#2fa8ff,#c04bff) 1}
+.gstage[data-fr=arcobaleno]{outline:3px solid #ffd21a;animation:decoRb 6s linear infinite}
+@keyframes decoRb{0%{outline-color:#ff2a4a}25%{outline-color:#ffd21a}50%{outline-color:#39ff6a}75%{outline-color:#2fa8ff}100%{outline-color:#ff2a4a}}
+@media (prefers-reduced-motion:reduce){.gstage[data-fr=arcobaleno]{animation:none}}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1044 · aggiornato il 28/12/2026 11:19</div>
+<div id="verTag">v2.1045 · aggiornato il 28/12/2026 11:30</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261228111957';if(location.protocol==='file:')return;
+(function(){var B='20261228113053';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -3612,7 +3633,7 @@ const slotOf0=it=>['blade','staff','orb','bow','dagger','star','mace','book'].in
 load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
-const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u}};
+const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u,rt:x.rt}};
 function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
@@ -4247,7 +4268,7 @@ function itemSec(it){const g=it.g,k=it.k,o={crit:0,def:0,cure:0,dodge:0,rapid:0}
  if(GSLOT[0].k.includes(k)){o.crit=k==='dagger'||k==='star'?3*g:k==='bow'?2*g:k==='blade'||k==='mace'?g:0;if(k==='staff'||k==='orb'||k==='book')o.cure=4*g}
  else if(k==='helm')o.def=g;else if(k==='armor'||k==='shield')o.def=2*g;else if(k==='gloves')o.crit=2*g;else if(k==='necklace')o.cure=6*g;else if(k==='ring')o.crit=g;
  else if(k==='boots'){o.dodge=2*g;o.rapid=g>=5?2:g>=3?1:0}
- const m=1+.25*(it.s||0);['crit','def','cure','dodge'].forEach(q=>o[q]=Math.round(o[q]*m));return o}
+ const m=1+.25*(it.s||0);['crit','def','cure','dodge'].forEach(q=>o[q]=Math.round(o[q]*m));if(it.rt)o[it.rt.k]=(o[it.rt.k]||0)+it.rt.v;/* Ritempra (oro.js) */return o}
 /* abilità: le 4 armi del set raro di ogni mondo condividono un'abilità a tema;
    il set completo (8 pezzi dello stesso mondo sullo stesso eroe) ne sblocca una seconda */
 const WABIL={
@@ -4350,7 +4371,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  else if(gTab==='eroe'&&0){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
   <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
-  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
+  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():(typeof awHTML==='function'?awHTML(h):'')}</div></div>
   ${fuseHTML(h,hver(h)==='v'?'v':'h')}
   <p class="note"><button type="button" class="linkb" data-act="card">vedi la carta${typeof v1Ok==='function'&&v1Ok(h)?' e la Variante':''}</button></p><p class="note">${esc(h.bio||'')}</p>`}
  else if(gTab==='form'){const els=S.team.map(id=>HERO[id].el),miss=ELS.filter(e=>!els.includes(e));
@@ -4377,12 +4398,14 @@ function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S
  ${ab?`<div class="gak ${ab.t}"><i>${ab.t==='a'?'⚡':'◆'}</i><div><b>${esc(ab.n)}${m<1?' · non attiva':''}</b><span>${esc(abTxt(ab))}</span></div></div>`:''}
  ${cu?`<p class="note">Confronto con ${esc(cu.n)} che ${esc(h.name)} indossa ora.</p>`:''}
  ${by&&eqUpg(u)?(()=>{const k2=eqUpg(u);return`<button type="button" class="btn wide gupb" id="gupg"${S.gold<k2.g?' disabled':''}><i class="gupi">${UPARROW}</i> Migliora a ${RK[k2.s+1].n} · fondi l'altra copia · ${fmt(k2.g)} oro${S.gold<k2.g?' (non basta)':''}</button>`})():''}
+ ${typeof rtHTML==='function'?rtHTML(u):''}
  <div class="row2">${by===h?`<button type="button" class="btn2" id="gun">Togli</button>`:`<button type="button" class="btn" id="geq">Equipaggia su ${esc(h.name)}</button>`}<button type="button" class="btn2" id="gcard">Fusione e collezione</button></div>
  ${by&&by!==h?`<p class="note">Equipaggiandolo lo togli a ${esc(by.name)}.</p>`:''}</div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;
  if($('geq'))$('geq').onclick=()=>{equipOn(h,u);save();closeModal();toast(it.n+' su '+h.name);renderSquad()};
  if($('gun'))$('gun').onclick=()=>{st.eq[k]=null;save();closeModal();toast('Oggetto tolto');renderSquad()};
  $('gcard').onclick=()=>{closeModal();openItemCard('i:'+it.id)};
+ if($('grt'))$('grt').onclick=()=>{const r=rtDo(u);if(r===false){toast('Oro insufficiente');return}toast('Ritempra: '+SECN[r.k][0]+' +'+r.v+'%');openGear(u)};
  if($('gupg'))$('gupg').onclick=()=>{const r=eqUpgDo(u);if(!r){toast('Oro insufficiente');return}toast(it.n+': ora '+RK[r.s].n+'!');closeModal();renderSquad()}}
 $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act,h=HERO[sqHero],st=S.heroes[sqHero];
  if(act==='gprev'||act==='gnext'){const l=sqList(),i=l.indexOf(sqHero);sqHero=l[i<0?0:(i+(act==='gnext'?1:l.length-1))%l.length]}
@@ -4395,6 +4418,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='cancel')sqSlot=null;
  else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;if(gTab==='pers'){openHeroCard(id);return}appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
+ else if(act==='awake'){const r=awDo(h);if(!r){toast('Oro insufficiente');return}save();setGold();toast(h.name+' si risveglia: livello '+st.lv+'!')}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
@@ -4746,8 +4770,10 @@ function openEnergy(need,then){const e=enS(),l=enLeft(),c=enBuyCost();
  ${need?`<p class="dwarn">Servono ${need} energia per questo livello.</p>`:''}${enOxLeft()?`<p class="dwarn">Hai ${e.v-EN_MAX} energia oltre il massimo: si perde tra ${enOxLeft()} min se non la usi.</p>`:''}
  <ul class="rew"><li>Livello nuovo<b>5 ⚡</b></li><li>Livello già superato<b>3 ⚡</b></li><li>Capitolo 1<b>gratis</b></li><li>Se perdi<b>perdi solo 1 ⚡</b></li>${l?`<li>Prossima ricarica<b>tra ${l.next}</b></li><li>Pieno<b>tra ${l.full}</b></li>`:'<li>Ricarica<b>al massimo</b></li>'}</ul>
  <p class="note">Si ricarica da sola: 1 ogni 5 minuti, pieno in ${Math.floor(EN_MAX*5/60)} ore${EN_MAX*5%60?' e mezza':''}. Altra energia arriva dai premi di accesso. Oltre ${EN_MAX} l'energia in più dura 1 ora: poi torna a ${EN_MAX}. Con i diamanti: la prima ricarica costa ${EN_BUY0} 💎, ogni acquisto raddoppia il prezzo (oggi ne hai fatte ${e.bn} su ${SHOP_LIM.en}); domani si riparte da ${EN_BUY0}.</p>
+ ${typeof enGoldHTML==='function'?enGoldHTML():''}
  <div class="row2"><button type="button" class="btn2" id="cls2">Chiudi</button><button type="button" class="btn" id="enbuy"${dia()<c||e.v>=EN_CAP||e.bn>=SHOP_LIM.en?' disabled':''}>${e.bn>=SHOP_LIM.en?'Ricariche finite per oggi':e.v>=EN_CAP?'Energia al massimo ('+EN_CAP+')':`+${EN_PACK} ⚡ · ${c.toLocaleString('it-IT')} 💎`}</button></div>`;
  $('modal').classList.add('on');$('cls').onclick=$('cls2').onclick=closeModal;
+ if($('engold'))$('engold').onclick=()=>{if(!enGoldDo())return;setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)};
  $('enbuy').onclick=()=>{const c2=enBuyCost();if(c2==null||enS().v>=EN_CAP||enS().bn>=SHOP_LIM.en||!spendDia(c2))return;S.en.bn++;enAdd(EN_PACK);setGold();toast('+'+EN_PACK+' energia');if(then&&enS().v>=need){closeModal();then()}else openEnergy(need,then)}}
 /* il costo si paga all'avvio; la sconfitta ne restituisce quasi tutto */
 {const ss=startStage;startStage=function(i){if(window.__NOENERGY)return ss(i);const c=enCost(i),e=enS();if(e.v<c){openEnergy(c,()=>startStage(i));return}e.v-=c;if(e.v<EN_MAX&&e.v+c>=EN_MAX)e.t=Date.now();enSpent=c;save();enDraw();return ss(i)}}
@@ -8450,6 +8476,53 @@ try{if(S.sped&&S.sped.prev)spedRestore()}catch(e){}/* app chiusa a metà spedizi
 /* pulsante sulla mappa */
 {const rm=renderMap;renderMap=function(){rm();try{const c=selCh;if(!spedOk(c)||typeof c!=='number')return;const m=$('maptabs'),l=m&&m.querySelector('.chl');if(!l||l.querySelector('.spedbtn'))return;const b=document.createElement('button');b.type='button';b.className='spedbtn';
   b.innerHTML=`🧭 Spedizione · ${spedS().done[c]?'fatta oggi':'solo reclute'}`;b.onclick=()=>spedOpen(c);l.appendChild(b)}catch(e){}}}
+
+/* ================= COSE DA COMPRARE CON L'ORO (dic 2026) =================
+   1. Ritempra: su ogni oggetto, una statistica secondaria in più scelta a caso (critico, difesa, cure, schivata) fino a 2×grado %;
+      ogni nuovo tentativo sullo stesso oggetto costa il 50% in più (dopo 8 tentativi il prezzo smette di salire).
+   2. Risveglio: dal capitolo 60 (o da rarità Mitica), un'eroina al tetto della sua rarità può salire fino a 5 livelli oltre; ogni livello costa 6 volte un livello normale e il 60% in più del precedente.
+   3. Energia con l'oro: 2 ricariche al giorno, a prezzo crescente.
+   4. Decorazioni (Bottega › Decorazioni): cornici e sfondi della scheda Squadra, solo estetici. */
+/* ---- 1. Ritempra ---- */
+const RT_K=['crit','def','cure','dodge'];
+const rtCost=x=>Math.round(goldRef()*2*Math.pow(1.5,Math.min(8,x.rtn||0))/100)*100;
+function rtHTML(u){const x=S.inv.find(i=>i.u===u);if(!x)return'';const it=ITEM[x.id],c=rtCost(x);
+ return`<div class="rtbox"><div><b>Ritempra</b><small>${x.rt?`Bonus attuale: <b>${SECN[x.rt.k][0]} +${x.rt.v}%</b>`:'Aggiunge una statistica secondaria a caso'} · fino a +${2*it.g}%</small></div>
+  <button type="button" class="btn2 sm" id="grt"${S.gold<c?' disabled':''}>${x.rt?'Ritempra di nuovo':'Ritempra'} · ${fmt(c)} oro</button></div>`}
+function rtDo(u){const x=S.inv.find(i=>i.u===u);if(!x)return null;const c=rtCost(x);if(S.gold<c)return false;S.gold-=c;x.rtn=(x.rtn||0)+1;
+ const g=ITEM[x.id].g,k=RT_K[Math.random()*RT_K.length|0],v=1+(Math.random()*2*g|0);x.rt={k,v};save();setGold();return x.rt}
+/* ---- 2. Risveglio ---- */
+const AW_MAX=5,awOpen=h=>maxCh()>=60||hrk(h)>=5;/* dal capitolo 60, o subito per le eroine di rarità Mitica e oltre */
+{const lc=lvCap;lvCap=h=>{const b=lc(h);return b>=RCAP[hrk(h)]?b+((S.heroes[h.id]&&S.heroes[h.id].aw)||0):b}}
+const awCost=h=>{const st=S.heroes[h.id];return Math.round(lvGold(h)*6*Math.pow(1.6,st.aw||0)/100)*100};
+function awHTML(h){const st=S.heroes[h.id];if(!owned(h)||st.lv<lvCap(h))return'';const aw=st.aw||0;
+ if(aw>=AW_MAX)return`<p class="note">Risveglio completo: +${AW_MAX} livelli oltre il tetto.</p>`;
+ if(lvCap(h)-aw<RCAP[hrk(h)])return'';if(!awOpen(h))return`<p class="note">Tetto di livello raggiunto. Dal capitolo 60 (o con rarità Mitica) potrai risvegliarla e superarlo di ${AW_MAX} livelli.</p>`;
+ const c=awCost(h);return`<button type="button" class="btn2 wide awb" data-act="awake"${S.gold<c?' disabled':''}>✨ Risveglio ${aw+1}/${AW_MAX} · +1 livello oltre il tetto · ${fmt(c)} oro</button>`}
+function awDo(h){const st=S.heroes[h.id];if((st.aw||0)>=AW_MAX||!awOpen(h)||lvCap(h)-(st.aw||0)<RCAP[hrk(h)]||st.lv<lvCap(h))return false;const c=awCost(h);if(S.gold<c)return false;S.gold-=c;st.aw=(st.aw||0)+1;st.lv++;st.exp=0;return true}
+/* ---- 3. Energia con l'oro ---- */
+const ENG_N=2,engCost=n=>Math.round(goldRef()*4*(1+n)/100)*100;
+function engS(){const e=enS(),d=new Date().toDateString();if(e.gd!==d){e.gd=d;e.gn=0}return e}
+function enGoldHTML(){const e=engS(),c=engCost(e.gn);return`<p class="note">Con l'oro: ${ENG_N} ricariche al giorno (oggi ${e.gn}/${ENG_N}).</p><button type="button" class="btn2 wide" id="engold"${e.gn>=ENG_N||S.gold<c||e.v>=EN_CAP?' disabled':''}>${e.gn>=ENG_N?'Ricariche con l\'oro finite per oggi':`+${EN_PACK} ⚡ · ${fmt(c)} oro`}</button>`}
+function enGoldDo(){const e=engS(),c=engCost(e.gn);if(e.gn>=ENG_N||S.gold<c||e.v>=EN_CAP)return false;S.gold-=c;e.gn++;enAdd(EN_PACK);save();return true}
+/* ---- 4. Decorazioni ---- */
+const DECO_FR=[['oro','Cornice d\'oro',150000],['rubino','Cornice di rubino',300000],['smeraldo','Cornice di smeraldo',300000],['zaffiro','Cornice di zaffiro',300000],['ossidiana','Cornice di ossidiana',600000],['arcobaleno','Cornice arcobaleno',1500000]];
+const decoS=()=>{if(!S.deco)S.deco={own:{},fr:'',bg:''};return S.deco};
+const decoBgs=()=>{const L=[];for(let c=4;c<=Math.min(104,maxCh());c++){const f='bg_c'+String(c).padStart(2,'0')+'.jpg';if(ARTF.has(f))L.push([c,f])}return L};
+const decoBgCost=c=>50000+c*5000;
+function decoHTML(){const D=decoS(),card=(id,n,c,prev,on,own)=>`<div class="dcard${on?' on':''}"><div class="dprev">${prev}</div><b>${esc(n)}</b>
+  ${own?`<button type="button" class="btn2 sm" data-dset="${id}">${on?'In uso · togli':'Usa'}</button>`:`<button type="button" class="btn sm" data-dbuy="${id}"${S.gold<c?' disabled':''}>${fmt(c)} oro</button>`}</div>`;
+ return`<p class="note">Decorazioni della scheda Squadra: solo estetiche, non cambiano la potenza.</p>
+ <h3 class="dh">Cornici</h3><div class="dgrid">${DECO_FR.map(([k,n,c])=>card('fr:'+k,n,c,`<i class="dfr fr-${k}"></i>`,D.fr===k,D.own['fr:'+k])).join('')}</div>
+ <h3 class="dh">Sfondi</h3><p class="note">Uno per ogni capitolo raggiunto.</p><div class="dgrid">${decoBgs().map(([c,f])=>card('bg:'+c,chShort(CHAPTERS[c]||{},c),decoBgCost(c),`<i class="dbg" style="background-image:url(img/${f})"></i>`,D.bg==c,D.own['bg:'+c])).join('')}</div>`}
+function bindDeco(){const D=decoS();$('shop').querySelectorAll('[data-dbuy]').forEach(b=>b.onclick=()=>{const id=b.dataset.dbuy,[t,k]=id.split(':'),c=t==='fr'?DECO_FR.find(x=>x[0]===k)[2]:decoBgCost(+k);if(S.gold<c)return;S.gold-=c;D.own[id]=1;if(t==='fr')D.fr=k;else D.bg=+k;save();setGold();toast('Decorazione acquistata');renderShop()});
+ $('shop').querySelectorAll('[data-dset]').forEach(b=>b.onclick=()=>{const[t,k]=b.dataset.dset.split(':');if(t==='fr')D.fr=D.fr===k?'':k;else D.bg=D.bg==k?'':+k;save();renderShop()})}
+{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=deco]')){const b=document.createElement('button');b.type='button';b.dataset.t='deco';b.setAttribute('aria-pressed','false');b.innerHTML='<i>🖼</i>Decorazioni';
+ const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='deco';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
+{const rs=renderShop;renderShop=function(){if(shopTab==='deco'){$('shop').innerHTML=decoHTML();bindDeco();return}return rs()}}
+/* applica cornice e sfondo alla scheda della Squadra */
+function decoApply(){const D=decoS(),g=document.querySelector('.gstage');if(!g)return;g.dataset.fr=D.fr||'';if(D.bg){const f='bg_c'+String(D.bg).padStart(2,'0')+'.jpg';g.style.backgroundImage=`linear-gradient(#160e2c99,#160e2ccc),url(img/${f})`;g.style.backgroundSize='cover';g.style.backgroundPosition='center'}}
+{const rq=renderSquad;renderSquad=function(){const r=rq.apply(this,arguments);try{decoApply()}catch(e){}return r}}
 
 show('home');
 }

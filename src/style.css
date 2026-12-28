@@ -1766,3 +1766,24 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .spedh img{width:64px;height:64px;object-fit:contain}.spedh b{font:800 11.5px/1.1 Nunito;text-align:center}.spedh small{font:600 9.5px Nunito;opacity:.8;text-align:center}
 .spedh.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 30%,#0006);box-shadow:0 0 10px var(--c)}
 .note.ok{color:#8dffb0}
+/* ---- oro.js: Ritempra, Risveglio, Decorazioni ---- */
+.rtbox{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:8px 0;padding:8px 10px;border-radius:12px;background:#ffffff0d;border:1px solid #e8b85a55}
+.rtbox small{display:block;opacity:.8;font-size:12px}.rtbox .btn2{flex:none;max-width:52%}
+.awb{background:linear-gradient(90deg,#5a2a8a,#a8326e);color:#fff}
+.dh{margin:14px 0 4px;font-size:16px}.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dcard{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border-radius:12px;background:#ffffff0a;border:1px solid #ffffff22;text-align:center;font-size:12px}
+.dcard.on{border-color:#39ff6a;box-shadow:0 0 8px #39ff6a66}.dcard .btn,.dcard .btn2{width:100%;padding:6px 4px;font-size:12px}
+.dprev{width:100%;aspect-ratio:1.4;border-radius:10px;overflow:hidden;background:#2a1d4f;display:flex}
+.dprev i{flex:1;background-size:cover;background-position:center;border-radius:10px}
+.dfr{margin:8px;border:4px solid}
+.fr-oro,.gstage[data-fr=oro]{border-color:#ffd21a!important;--rc:#ffd21a}
+.fr-rubino,.gstage[data-fr=rubino]{border-color:#ff2a4a!important;--rc:#ff2a4a}
+.fr-smeraldo,.gstage[data-fr=smeraldo]{border-color:#39ff6a!important;--rc:#39ff6a}
+.fr-zaffiro,.gstage[data-fr=zaffiro]{border-color:#2fa8ff!important;--rc:#2fa8ff}
+.fr-ossidiana,.gstage[data-fr=ossidiana]{border-color:#1a1022!important;--rc:#b06bff}
+.gstage[data-fr]:not([data-fr=""]){border-width:3px!important}
+.fr-arcobaleno,.gstage[data-fr=arcobaleno]{border-color:transparent!important;background-clip:padding-box;--rc:#ff9a1a}
+.fr-arcobaleno{border-image:linear-gradient(90deg,#ff2a4a,#ffd21a,#39ff6a,#2fa8ff,#c04bff) 1}
+.gstage[data-fr=arcobaleno]{outline:3px solid #ffd21a;animation:decoRb 6s linear infinite}
+@keyframes decoRb{0%{outline-color:#ff2a4a}25%{outline-color:#ffd21a}50%{outline-color:#39ff6a}75%{outline-color:#2fa8ff}100%{outline-color:#ff2a4a}}
+@media (prefers-reduced-motion:reduce){.gstage[data-fr=arcobaleno]{animation:none}}

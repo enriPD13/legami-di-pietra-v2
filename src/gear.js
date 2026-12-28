@@ -15,7 +15,7 @@ function itemSec(it){const g=it.g,k=it.k,o={crit:0,def:0,cure:0,dodge:0,rapid:0}
  if(GSLOT[0].k.includes(k)){o.crit=k==='dagger'||k==='star'?3*g:k==='bow'?2*g:k==='blade'||k==='mace'?g:0;if(k==='staff'||k==='orb'||k==='book')o.cure=4*g}
  else if(k==='helm')o.def=g;else if(k==='armor'||k==='shield')o.def=2*g;else if(k==='gloves')o.crit=2*g;else if(k==='necklace')o.cure=6*g;else if(k==='ring')o.crit=g;
  else if(k==='boots'){o.dodge=2*g;o.rapid=g>=5?2:g>=3?1:0}
- const m=1+.25*(it.s||0);['crit','def','cure','dodge'].forEach(q=>o[q]=Math.round(o[q]*m));return o}
+ const m=1+.25*(it.s||0);['crit','def','cure','dodge'].forEach(q=>o[q]=Math.round(o[q]*m));if(it.rt)o[it.rt.k]=(o[it.rt.k]||0)+it.rt.v;/* Ritempra (oro.js) */return o}
 /* abilità: le 4 armi del set raro di ogni mondo condividono un'abilità a tema;
    il set completo (8 pezzi dello stesso mondo sullo stesso eroe) ne sblocca una seconda */
 const WABIL={
@@ -118,7 +118,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  else if(gTab==='eroe'&&0){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);
   body=`<div class="sqd"><div class="sqcard" data-act="zoom">${cardHTML(h)}</div><div class="sqinfo"><h2>${esc(h.name)}</h2><div class="note">${EL[h.el].n} · ${CLS[h.cls]}</div>${potLine(h)}${supInfo(h)}
   <div class="lv">Liv. ${st.lv}<span class="note">${st.lv>=lvCap(h)?(lvCap(h)<RCAP[hrk(h)]?'tetto del livello giocatore ('+lvCap(h)+')':'massimo per la rarità ('+lvCap(h)+'): fondi per salire'):'tetto '+lvCap(h)}</span></div>
-  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():''}</div></div>
+  ${st.lv<lvCap(h)?(()=>{const c1=lvGold(h),mx=lvMaxBuy(h),disc=st.lv<=lvTopOwned()-10;return`<button type="button" class="btn2 wide" data-act="train"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' (metà prezzo)':''}</button>${mx.n>1?`<button type="button" class="btn2 wide" data-act="trainmax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}`})():(typeof awHTML==='function'?awHTML(h):'')}</div></div>
   ${fuseHTML(h,hver(h)==='v'?'v':'h')}
   <p class="note"><button type="button" class="linkb" data-act="card">vedi la carta${typeof v1Ok==='function'&&v1Ok(h)?' e la Variante':''}</button></p><p class="note">${esc(h.bio||'')}</p>`}
  else if(gTab==='form'){const els=S.team.map(id=>HERO[id].el),miss=ELS.filter(e=>!els.includes(e));
@@ -145,12 +145,14 @@ function openGear(u){const it=invItem(u);if(!it)return;const h=HERO[sqHero],st=S
  ${ab?`<div class="gak ${ab.t}"><i>${ab.t==='a'?'⚡':'◆'}</i><div><b>${esc(ab.n)}${m<1?' · non attiva':''}</b><span>${esc(abTxt(ab))}</span></div></div>`:''}
  ${cu?`<p class="note">Confronto con ${esc(cu.n)} che ${esc(h.name)} indossa ora.</p>`:''}
  ${by&&eqUpg(u)?(()=>{const k2=eqUpg(u);return`<button type="button" class="btn wide gupb" id="gupg"${S.gold<k2.g?' disabled':''}><i class="gupi">${UPARROW}</i> Migliora a ${RK[k2.s+1].n} · fondi l'altra copia · ${fmt(k2.g)} oro${S.gold<k2.g?' (non basta)':''}</button>`})():''}
+ ${typeof rtHTML==='function'?rtHTML(u):''}
  <div class="row2">${by===h?`<button type="button" class="btn2" id="gun">Togli</button>`:`<button type="button" class="btn" id="geq">Equipaggia su ${esc(h.name)}</button>`}<button type="button" class="btn2" id="gcard">Fusione e collezione</button></div>
  ${by&&by!==h?`<p class="note">Equipaggiandolo lo togli a ${esc(by.name)}.</p>`:''}</div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;
  if($('geq'))$('geq').onclick=()=>{equipOn(h,u);save();closeModal();toast(it.n+' su '+h.name);renderSquad()};
  if($('gun'))$('gun').onclick=()=>{st.eq[k]=null;save();closeModal();toast('Oggetto tolto');renderSquad()};
  $('gcard').onclick=()=>{closeModal();openItemCard('i:'+it.id)};
+ if($('grt'))$('grt').onclick=()=>{const r=rtDo(u);if(r===false){toast('Oro insufficiente');return}toast('Ritempra: '+SECN[r.k][0]+' +'+r.v+'%');openGear(u)};
  if($('gupg'))$('gupg').onclick=()=>{const r=eqUpgDo(u);if(!r){toast('Oro insufficiente');return}toast(it.n+': ora '+RK[r.s].n+'!');closeModal();renderSquad()}}
 $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act,h=HERO[sqHero],st=S.heroes[sqHero];
  if(act==='gprev'||act==='gnext'){const l=sqList(),i=l.indexOf(sqHero);sqHero=l[i<0?0:(i+(act==='gnext'?1:l.length-1))%l.length]}
@@ -163,6 +165,7 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='cancel')sqSlot=null;
  else if(act==='hero'){const id=b.dataset.h;if(sqSlot!==null){const j=S.team.indexOf(id);if(j>=0)S.team[j]=S.team[sqSlot];S.team[sqSlot]=id;sqSlot=null;save();toast(HERO[id].name+' in '+TEAM_POS[S.team.indexOf(id)])}else{sqHero=id;if(gTab==='pers'){openHeroCard(id);return}appEl().scrollTo({top:0,behavior:'smooth'})}}
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
+ else if(act==='awake'){const r=awDo(h);if(!r){toast('Oro insufficiente');return}save();setGold();toast(h.name+' si risveglia: livello '+st.lv+'!')}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
  else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
