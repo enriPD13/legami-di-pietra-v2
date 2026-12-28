@@ -71,7 +71,7 @@ function olName(){const C=olS();$('modalBox').innerHTML=`<h2>Il tuo nome nel gio
  $('olNo').onclick=async()=>{const n=$('olN').value.trim().replace(/\s+/g,' ');if(!olNameOk(n)){$('olNe').textContent='Nome non valido: 3-16 caratteri tra lettere, numeri e spazi, senza parolacce.';return}
   $('olNo').disabled=true;try{await OL.claim(n.toLowerCase(),OLU.uid,C.nome&&C.nome.toLowerCase());C.nome=n;save0();await olProfile();closeModal();toast('Benvenuto, '+n+'!');olOnUser()}
   catch(e){$('olNo').disabled=false;$('olNe').textContent=String(e.message).includes('preso')?'Questo nome è già usato da un altro giocatore.':'Errore di rete, riprova.'}}}
-async function olProfile(){if(!OLU||!olS().nome)return;const m=olMeta(S);try{await OL.set('profili/'+OLU.uid,{nome:olS().nome,nomeLc:olS().nome.toLowerCase(),lv:m.lv,ch:m.ch,eroe:S.team&&S.team[0]||'',ts:1})}catch(e){}}
+async function olProfile(){if(!OLU||!olS().nome)return;const m=olMeta(S);try{await OL.set('profili/'+OLU.uid,{nome:olS().nome,nomeLc:olS().nome.toLowerCase(),lv:m.lv,ch:m.ch,eroe:(typeof pfAv==='function'&&pfAv())||S.team&&S.team[0]||'',ts:1})}catch(e){}}
 /* ---- classifiche ---- */
 function olMyScores(){const out=[],m=olMeta(S),stars=Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0),p=S.pl||{lv:1,xp:0};
  out.push(['storia',m.ch*100000+Math.min(99999,stars),`Capitolo ${m.ch} · ${stars} ★`]);

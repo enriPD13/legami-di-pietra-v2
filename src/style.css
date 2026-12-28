@@ -1806,3 +1806,31 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .clrow b{font:900 15px Cinzel,serif;color:#ffd36b;text-align:center}.clrow em{font-style:normal;font-size:13px;opacity:.85}
 .clrow:nth-child(1) b{color:#ffd21a}.clrow:nth-child(2) b{color:#d6dde8}.clrow:nth-child(3) b{color:#e0915a}
 .clrow.me{background:#39ff6a22;border:1px solid #39ff6a88}
+/* ---- profilo.js: profilo giocatore ---- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.plav{width:38px;height:38px;flex:none;border-radius:50%;background:#2a1d4f center top/cover;border:2px solid #ffd36b;box-shadow:0 0 6px #0008}
+.pfp{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:6px}
+.pfid{align-self:flex-end;text-align:right;margin:0 34px -4px 0;line-height:1.15}.pfid small{display:block;font-size:11px;opacity:.7}.pfid b{font:800 15px Nunito;letter-spacing:.5px;color:#e9e3ff}
+.pfav{position:relative;width:186px;height:186px;border-radius:50%;padding:0;border:0;cursor:pointer;
+ background:conic-gradient(#39d4ff var(--pc),#ffffff1f 0);display:grid;place-items:center;box-shadow:0 0 24px #39d4ff44}
+.pfav i{width:154px;height:154px;border-radius:50%;background:#2a1d4f center top/cover;border:5px solid #1a1030}
+.pfed{position:absolute;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f4f0ff;color:#3a2a6a;font-size:17px;box-shadow:0 2px 6px #0008}
+.pfav .pfed{right:20px;bottom:20px}
+.pflv{font:900 28px Cinzel,serif;color:#ffd36b;margin-top:2px}.pfxp{font:700 14px Nunito;opacity:.8;margin-top:-6px}
+.pfpill{position:relative;width:100%;max-width:330px;min-height:46px;border-radius:24px;border:1.5px solid #ffffff33;background:#ffffff10;color:#fff;font:800 17px Nunito;padding:8px 46px;cursor:pointer}
+.pfname{font:900 20px Cinzel,serif;color:#ffe9b0}.pfname .pfed{right:7px;top:6px;width:32px;height:32px;font-size:15px}
+.pfmot{border-image:none;border-color:#e8b85a88;font-weight:700;font-size:15px;background:linear-gradient(90deg,#ff5a8a1a,#ffd36b1a,#39ff6a1a)}
+.pfst{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%;margin-top:4px}
+.pfst div{display:flex;flex-direction:column;align-items:center;padding:7px 2px;border-radius:12px;background:#ffffff0a;border:1px solid #ffffff18}
+.pfst b{font:900 16px Nunito;color:#ffd36b}.pfst small{font-size:11px;opacity:.75}
+.pfbtns{display:flex;gap:18px;justify-content:center;margin:4px 0}
+.pfbtn{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:#fff;font:700 12px Nunito;cursor:pointer}
+.pfbtn span{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#f4f0ff;font-size:26px;box-shadow:0 3px 10px #0008}
+.pfnext{width:100%;text-align:left}.pfnext summary{cursor:pointer;font-weight:800;padding:6px 0}
+.pfp .clbox{width:100%;box-sizing:border-box}
+.pfgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-height:62vh;overflow-y:auto;padding:4px}
+.pfch{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#fff;cursor:pointer;padding:0}
+.pfch i{width:68px;height:68px;border-radius:50%;background:#2a1d4f center top/cover;border:3px solid var(--cc)}
+.pfch.on i{box-shadow:0 0 0 3px #39ff6a,0 0 12px #39ff6a}.pfch small{font-size:10px;line-height:1.1;max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pfmots{display:flex;flex-direction:column;gap:8px;align-items:center;max-height:62vh;overflow-y:auto}
+.pfmots .pfpill{padding:8px 16px}.pfmots .pfpill.on{border-color:#39ff6a;box-shadow:0 0 8px #39ff6a88}

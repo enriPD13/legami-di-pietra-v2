@@ -1824,14 +1824,42 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .clrow b{font:900 15px Cinzel,serif;color:#ffd36b;text-align:center}.clrow em{font-style:normal;font-size:13px;opacity:.85}
 .clrow:nth-child(1) b{color:#ffd21a}.clrow:nth-child(2) b{color:#d6dde8}.clrow:nth-child(3) b{color:#e0915a}
 .clrow.me{background:#39ff6a22;border:1px solid #39ff6a88}
+/* ---- profilo.js: profilo giocatore ---- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.plav{width:38px;height:38px;flex:none;border-radius:50%;background:#2a1d4f center top/cover;border:2px solid #ffd36b;box-shadow:0 0 6px #0008}
+.pfp{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:6px}
+.pfid{align-self:flex-end;text-align:right;margin:0 34px -4px 0;line-height:1.15}.pfid small{display:block;font-size:11px;opacity:.7}.pfid b{font:800 15px Nunito;letter-spacing:.5px;color:#e9e3ff}
+.pfav{position:relative;width:186px;height:186px;border-radius:50%;padding:0;border:0;cursor:pointer;
+ background:conic-gradient(#39d4ff var(--pc),#ffffff1f 0);display:grid;place-items:center;box-shadow:0 0 24px #39d4ff44}
+.pfav i{width:154px;height:154px;border-radius:50%;background:#2a1d4f center top/cover;border:5px solid #1a1030}
+.pfed{position:absolute;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f4f0ff;color:#3a2a6a;font-size:17px;box-shadow:0 2px 6px #0008}
+.pfav .pfed{right:20px;bottom:20px}
+.pflv{font:900 28px Cinzel,serif;color:#ffd36b;margin-top:2px}.pfxp{font:700 14px Nunito;opacity:.8;margin-top:-6px}
+.pfpill{position:relative;width:100%;max-width:330px;min-height:46px;border-radius:24px;border:1.5px solid #ffffff33;background:#ffffff10;color:#fff;font:800 17px Nunito;padding:8px 46px;cursor:pointer}
+.pfname{font:900 20px Cinzel,serif;color:#ffe9b0}.pfname .pfed{right:7px;top:6px;width:32px;height:32px;font-size:15px}
+.pfmot{border-image:none;border-color:#e8b85a88;font-weight:700;font-size:15px;background:linear-gradient(90deg,#ff5a8a1a,#ffd36b1a,#39ff6a1a)}
+.pfst{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%;margin-top:4px}
+.pfst div{display:flex;flex-direction:column;align-items:center;padding:7px 2px;border-radius:12px;background:#ffffff0a;border:1px solid #ffffff18}
+.pfst b{font:900 16px Nunito;color:#ffd36b}.pfst small{font-size:11px;opacity:.75}
+.pfbtns{display:flex;gap:18px;justify-content:center;margin:4px 0}
+.pfbtn{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:#fff;font:700 12px Nunito;cursor:pointer}
+.pfbtn span{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#f4f0ff;font-size:26px;box-shadow:0 3px 10px #0008}
+.pfnext{width:100%;text-align:left}.pfnext summary{cursor:pointer;font-weight:800;padding:6px 0}
+.pfp .clbox{width:100%;box-sizing:border-box}
+.pfgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-height:62vh;overflow-y:auto;padding:4px}
+.pfch{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#fff;cursor:pointer;padding:0}
+.pfch i{width:68px;height:68px;border-radius:50%;background:#2a1d4f center top/cover;border:3px solid var(--cc)}
+.pfch.on i{box-shadow:0 0 0 3px #39ff6a,0 0 12px #39ff6a}.pfch small{font-size:10px;line-height:1.1;max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pfmots{display:flex;flex-direction:column;gap:8px;align-items:center;max-height:62vh;overflow-y:auto}
+.pfmots .pfpill{padding:8px 16px}.pfmots .pfpill.on{border-color:#39ff6a;box-shadow:0 0 8px #39ff6a88}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1066 · aggiornato il 28/12/2026 16:45</div>
+<div id="verTag">v2.1067 · aggiornato il 28/12/2026 17:02</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261228164553';if(location.protocol==='file:')return;
+(function(){var B='20261228170221';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -8761,7 +8789,7 @@ function olName(){const C=olS();$('modalBox').innerHTML=`<h2>Il tuo nome nel gio
  $('olNo').onclick=async()=>{const n=$('olN').value.trim().replace(/\s+/g,' ');if(!olNameOk(n)){$('olNe').textContent='Nome non valido: 3-16 caratteri tra lettere, numeri e spazi, senza parolacce.';return}
   $('olNo').disabled=true;try{await OL.claim(n.toLowerCase(),OLU.uid,C.nome&&C.nome.toLowerCase());C.nome=n;save0();await olProfile();closeModal();toast('Benvenuto, '+n+'!');olOnUser()}
   catch(e){$('olNo').disabled=false;$('olNe').textContent=String(e.message).includes('preso')?'Questo nome è già usato da un altro giocatore.':'Errore di rete, riprova.'}}}
-async function olProfile(){if(!OLU||!olS().nome)return;const m=olMeta(S);try{await OL.set('profili/'+OLU.uid,{nome:olS().nome,nomeLc:olS().nome.toLowerCase(),lv:m.lv,ch:m.ch,eroe:S.team&&S.team[0]||'',ts:1})}catch(e){}}
+async function olProfile(){if(!OLU||!olS().nome)return;const m=olMeta(S);try{await OL.set('profili/'+OLU.uid,{nome:olS().nome,nomeLc:olS().nome.toLowerCase(),lv:m.lv,ch:m.ch,eroe:(typeof pfAv==='function'&&pfAv())||S.team&&S.team[0]||'',ts:1})}catch(e){}}
 /* ---- classifiche ---- */
 function olMyScores(){const out=[],m=olMeta(S),stars=Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0),p=S.pl||{lv:1,xp:0};
  out.push(['storia',m.ch*100000+Math.min(99999,stars),`Capitolo ${m.ch} · ${stars} ★`]);
@@ -8814,6 +8842,63 @@ function olRender(){const b=document.querySelector('.clbox');if(b){b.outerHTML=o
 /* classifica della settimana dalla Porta degli Inferi */
 {const oh=openHell;openHell=async function(){const r=await oh.apply(this,arguments);const p=document.querySelector('.hellp .row2');if(olOn()&&p&&!p.querySelector('#hLb')){p.insertAdjacentHTML('afterbegin','<button class="btn2" type="button" id="hLb">Classifica</button>');$('hLb').onclick=()=>{$('pkov').classList.remove('on');olBoards('torre',hellDsel())}}return r}}
 if(olOn())setTimeout(()=>{if(!window.__NODRAGON||window.__CLMOCK)olInit()},1500);/* nella build di test (__NODRAGON) Firebase non si carica: si usa __CLMOCK */
+
+/* ================= PROFILO GIOCATORE (dic 2026) =================
+   Toccando il badge del livello si apre il profilo: immagine scelta tra le eroine e le reclute sbloccate (anello = avanzamento del livello),
+   livello e PE, nome (quello online se c'è un account, altrimenti locale), motto scelto da una lista, ID amico (solo con account),
+   risultati, prossimi premi, classifiche e account. La spiegazione dei PE è nella Guida › Premi e progressi.
+   Il badge della pagina principale mostra la stessa immagine accanto al livello. Dati: S.prof = {av, nome, motto}. */
+const PF_MOTTI=['Piacere!','Pronta all\'avventura','Una gemma alla volta','Collezionista di pietre','Nessun boss mi spaventa','Amo le catene lunghe',
+ 'Anello chiuso o niente','Cerco compagni di viaggio','Squadra che vince non si cambia','Viaggio nel tempo per hobby','Oggi si scende agli Inferi','Fusione dopo fusione'];
+const pfS=()=>{if(!S.prof)S.prof={av:'',nome:'',motto:PF_MOTTI[0]};return S.prof};
+/* immagine di un'eroina o recluta: ritratto dei dialoghi se c'è, altrimenti la carta */
+function pfImg(id){const s=SPK[id];if(s){if(s.cut)return`img/${s.img}.png?v=3`;if(s.img)return`img/${s.img}.jpg`;if(s.hero&&A[s.hero])return A[s.hero]}
+ const h=HERO[id];return h&&A[h.id]||''}
+const pfAvList=()=>HEROES.filter(h=>owned(h)&&pfImg(h.id));
+const pfAv=()=>{const P=pfS(),L=pfAvList();return L.some(h=>h.id===P.av)?P.av:(S.team&&S.team.find(id=>L.some(h=>h.id===id)))||(L[0]&&L[0].id)||''};
+const pfName=()=>(S.cloud&&S.cloud.nome)||pfS().nome||'Viaggiatore';
+const pfId=()=>{const u=typeof OLU!=='undefined'&&OLU&&OLU.uid;if(!u)return'';let h=0n;for(const c of u)h=(h*131n+BigInt(c.charCodeAt(0)))%10000000000000000n;return String(h).padStart(16,'0').replace(/(\d{4})(?=\d)/g,'$1-')};
+/* badge della pagina principale: immagine scelta accanto al livello */
+{const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);const b=document.getElementById('plbadge'),av=pfAv();
+ if(b&&av&&!b.querySelector('.plav'))b.insertAdjacentHTML('afterbegin',`<span class="plav" style="background-image:url('${pfImg(av)}')"></span>`);return r}}
+plOpen=function(){const p=plS(),need=PLXP(p.lv),pc=p.lv>=PL_MAX?100:Math.round(p.xp/need*100),av=pfAv(),id=pfId(),P=pfS();
+ const nx=[p.lv+1,p.lv+2,p.lv+3].filter(L=>L<=PL_MAX),stars=Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0),H=hellAll(),tor=Math.max(...H.d.map(d=>d.best||0));
+ const st=[['Capitolo',maxCh()],['Stelle',stars],['Eroine',HEROES.filter(owned).length],['Torre',tor?`piano ${tor}`:'—']];
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button>
+ <div class="pfp">${id?`<div class="pfid"><small>ID amico</small><b>${id}</b></div>`:''}
+  <h2 class="vh">Profilo</h2>
+  <button type="button" class="pfav" id="pfAv" style="--pc:${pc}%" aria-label="Cambia immagine"><i style="background-image:url('${pfImg(av)}')"></i><span class="pfed">✎</span></button>
+  <div class="pflv">L. ${p.lv}</div><div class="pfxp">${p.lv>=PL_MAX?'livello massimo':`${dfmt(p.xp)} / ${dfmt(need)} PE`}</div>
+  <button type="button" class="pfpill pfname" id="pfNm"><span>${esc(pfName())}</span><span class="pfed">✎</span></button>
+  <button type="button" class="pfpill pfmot" id="pfMo">${esc(P.motto||PF_MOTTI[0])}</button>
+  <div class="pfst">${st.map(([n,v])=>`<div><b>${esc(String(v))}</b><small>${n}</small></div>`).join('')}</div>
+  <div class="pfbtns">${typeof olOn==='function'&&olOn()?`<button type="button" class="pfbtn" id="pfLb"><span>🏆</span>Classifiche</button>`:''}<button type="button" class="pfbtn" id="pfGd"><span>✨</span>Come si sale</button></div>
+  <details class="pfnext"><summary>Prossimi premi di livello</summary>${nx.map(L=>`<p class="note"><b>Livello ${L}</b>: ${plRw(L).map(r=>esc(r.t)).join(' · ')}</p>`).join('')}</details>
+  ${typeof olHTML==='function'?olHTML():''}</div>`;
+ $('modal').classList.add('on');$('cls').onclick=closeModal;if(typeof olBind==='function')olBind();
+ $('pfAv').onclick=pfPickAv;$('pfMo').onclick=pfPickMotto;
+ $('pfNm').onclick=()=>{if(typeof OLU!=='undefined'&&OLU)olName();else pfLocalName()};
+ if($('pfLb'))$('pfLb').onclick=()=>olBoards();
+ $('pfGd').onclick=()=>{closeModal();nfxGuide('pre')}}
+function pfPickAv(){const L=pfAvList(),av=pfAv();
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Immagine del profilo</h2><p class="note">Scegli tra le eroine e le reclute che hai sbloccato.</p>
+ <div class="pfgrid">${L.map(h=>`<button type="button" class="pfch${h.id===av?' on':''}" data-av="${h.id}" style="--cc:${CLSC[h.cls]||'#e8b85a'}"><i style="background-image:url('${pfImg(h.id)}')"></i><small>${esc(h.name)}</small></button>`).join('')}</div>`;
+ $('modal').classList.add('on');$('cls').onclick=plOpen;
+ $('modalBox').querySelectorAll('[data-av]').forEach(b=>b.onclick=()=>{pfS().av=b.dataset.av;save();const o=document.querySelector('#plbadge .plav');if(o)o.remove();plDraw();if(typeof olProfile==='function')olProfile();plOpen()})}
+function pfPickMotto(){const P=pfS();
+ $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Il tuo motto</h2>
+ <div class="pfmots">${PF_MOTTI.map((m,i)=>`<button type="button" class="pfpill${m===P.motto?' on':''}" data-m="${i}">${esc(m)}</button>`).join('')}</div>`;
+ $('modal').classList.add('on');$('cls').onclick=plOpen;
+ $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=PF_MOTTI[+b.dataset.m];save();plOpen()})}
+function pfLocalName(){const P=pfS();
+ $('modalBox').innerHTML=`<h2>Il tuo nome</h2><p class="note">Da 3 a 16 caratteri. Per comparire nelle classifiche serve l'accesso con Google: lì sceglierai il nome pubblico.</p>
+ <input id="pfN" class="clin" maxlength="16" value="${esc(P.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="pfNe"></p>
+ <div class="row2"><button type="button" class="btn2" id="pfNx">Annulla</button><button type="button" class="btn" id="pfNo">Conferma</button></div>`;
+ $('modal').classList.add('on');$('pfNx').onclick=plOpen;
+ $('pfNo').onclick=()=>{const n=$('pfN').value.trim().replace(/\s+/g,' ');if(!olNameOk(n)){$('pfNe').textContent='Nome non valido: 3-16 caratteri tra lettere, numeri e spazi, senza parolacce.';return}P.nome=n;save();plOpen()}}
+/* la spiegazione dei PE passa nella Guida */
+{const G=GUIDE.find(g=>g.k==='pre');if(G&&!G.rows.some(r=>r[1]==='Esperienza (PE)')){const i=G.rows.findIndex(r=>r[1]==='Livello giocatore');
+ G.rows.splice(i+1,0,['✨','Esperienza (PE)','Le eroine non possono superare il livello giocatore. Si sale con tutto quello che fai, e più è raro più conta: nemico 2 PE, nemico élite 6, boss 20, livello vinto 10, piano degli Inferi 5 + 2 × piano, missione 3, busta 5, premio di accesso 10, forzieri delle missioni da 10 a 50, fusione da 5 (NC) a 320 (LMAX), oggetti la metà.'])}}
 
 show('home');
 }
