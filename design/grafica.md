@@ -249,3 +249,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 28/12/2026: Bottega › Decori rifatta con le schede del negozio (.shi come Ricordi), icona UIC.deco; bordi della Squadra con classi dfr-* (le vecchie fr-* si scontravano con le cornici del badge).
 - 28/12/2026: sfondi di battaglia degli Inferi bg_inf_1…10.jpg (da art-raw/inferi/inf_bg<N>.png con importa_guide.py), uno per piano/cerchio.
 - 28/12/2026: guide della Battaglia: pt_fogg/pt_passepartout.png scontornati e via_<k>_carta.jpg (originali in art-raw/viaggi).
+- 28/12/2026: pt_fogg/pt_passepartout ritagliati più stretti attorno alla testa (metà superiore, larghezza ≈ altezza): nei dialoghi appaiono grandi come le altre guide.
