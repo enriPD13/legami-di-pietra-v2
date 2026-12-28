@@ -27,18 +27,22 @@ function engS(){const e=enS(),d=new Date().toDateString();if(e.gd!==d){e.gd=d;e.
 function enGoldHTML(){const e=engS(),c=engCost(e.gn);return`<p class="note">Con l'oro: ${ENG_N} ricariche al giorno (oggi ${e.gn}/${ENG_N}).</p><button type="button" class="btn2 wide" id="engold"${e.gn>=ENG_N||S.gold<c||e.v>=EN_CAP?' disabled':''}>${e.gn>=ENG_N?'Ricariche con l\'oro finite per oggi':`+${EN_PACK} ⚡ · ${fmt(c)} oro`}</button>`}
 function enGoldDo(){const e=engS(),c=engCost(e.gn);if(e.gn>=ENG_N||S.gold<c||e.v>=EN_CAP)return false;S.gold-=c;e.gn++;enAdd(EN_PACK);save();return true}
 /* ---- 4. Decorazioni ---- */
-const DECO_FR=[['oro','Cornice d\'oro',150000],['rubino','Cornice di rubino',300000],['smeraldo','Cornice di smeraldo',300000],['zaffiro','Cornice di zaffiro',300000],['ossidiana','Cornice di ossidiana',600000],['arcobaleno','Cornice arcobaleno',1500000]];
+const DECO_FR=[['oro','Bordo dorato',150000],['rubino','Bordo di rubino',300000],['smeraldo','Bordo di smeraldo',300000],['zaffiro','Bordo di zaffiro',300000],['ossidiana','Bordo di ossidiana',600000],['arcobaleno','Bordo arcobaleno',1500000]];
 const decoS=()=>{if(!S.deco)S.deco={own:{},fr:'',bg:''};return S.deco};
 const decoBgs=()=>{const L=[];for(let c=4;c<=Math.min(104,maxCh());c++){const f='bg_c'+String(c).padStart(2,'0')+'.jpg';if(ARTF.has(f))L.push([c,f])}return L};
 const decoBgCost=c=>50000+c*5000;
-function decoHTML(){const D=decoS(),card=(id,n,c,prev,on,own)=>`<div class="dcard${on?' on':''}"><div class="dprev">${prev}</div><b>${esc(n)}</b>
-  ${own?`<button type="button" class="btn2 sm" data-dset="${id}">${on?'In uso · togli':'Usa'}</button>`:`<button type="button" class="btn sm" data-dbuy="${id}"${S.gold<c?' disabled':''}>${fmt(c)} oro</button>`}</div>`;
- return`<p class="note">Decorazioni della scheda Squadra: solo estetiche, non cambiano la potenza.</p>
- <h3 class="dh">Cornici</h3><div class="dgrid">${DECO_FR.map(([k,n,c])=>card('fr:'+k,n,c,`<i class="dfr fr-${k}"></i>`,D.fr===k,D.own['fr:'+k])).join('')}</div>
- <h3 class="dh">Sfondi</h3><p class="note">Uno per ogni capitolo raggiunto.</p><div class="dgrid">${decoBgs().map(([c,f])=>card('bg:'+c,chShort(CHAPTERS[c]||{},c),decoBgCost(c),`<i class="dbg" style="background-image:url(img/${f})"></i>`,D.bg==c,D.own['bg:'+c])).join('')}</div>`}
-function bindDeco(){const D=decoS();$('shop').querySelectorAll('[data-dbuy]').forEach(b=>b.onclick=()=>{const id=b.dataset.dbuy,[t,k]=id.split(':'),c=t==='fr'?DECO_FR.find(x=>x[0]===k)[2]:decoBgCost(+k);if(S.gold<c)return;S.gold-=c;D.own[id]=1;if(t==='fr')D.fr=k;else D.bg=+k;save();setGold();toast('Decorazione acquistata');renderShop()});
+/* icona della scheda, nello stile delle altre (UIC): cornice con un paesaggio */
+UIC.deco='<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><rect x="6" y="7" width="12" height="10" rx="1" fill="currentColor" fill-opacity=".28"/><path d="M6.5 16l3.4-3.8 2.6 2.6 2-2 3 3.2"/><circle cx="15" cy="9.8" r="1.1"/></svg>';
+const DECO_C={oro:'#ffd21a',rubino:'#ff2a4a',smeraldo:'#39ff6a',zaffiro:'#2fa8ff',ossidiana:'#b06bff',arcobaleno:'#ff9a1a'};
+function decoHTML(){const D=decoS(),btn=(id,own,on,c)=>own?`<button type="button" class="btn2" data-dset="${id}">${on?'Togli':'Usa'}</button>`:`<button type="button" class="btn2" data-dbuy="${id}"${S.gold<c?' disabled':''}>${fmt(c)} oro</button>`;
+ const fr=([k,n,c])=>{const id='fr:'+k,own=D.own[id],on=D.fr===k;return`<div class="shi spxf" style="--nc:${DECO_C[k]}"><span class="shbg dcofr dfr-${k}"></span><div class="shbot"><b>${esc(n)}</b>${own?`<small>${on?'In uso sulla Squadra':'Tuo'}</small>`:''}${btn(id,own,on,c)}</div></div>`};
+ const bg=([c,f])=>{const id='bg:'+c,own=D.own[id],on=D.bg==c;return`<div class="shi" style="--nc:${on?'#39ff6a':'#e8b85a'};--sbg:url(img/${f})"><span class="shbg"></span><div class="shbot"><b>${esc(chShort(CHAPTERS[c]||{},c))}</b>${own?`<small>${on?'In uso sulla Squadra':'Tuo'}</small>`:''}${btn(id,own,on,decoBgCost(c))}</div></div>`};
+ return`<p class="note shn">Decorazioni per la scheda della Squadra, da comprare con l'oro: cambiano solo l'aspetto, non la potenza. Gli sfondi si aggiungono man mano che raggiungi nuovi capitoli.</p>
+ <h3 class="shh spxh">Bordi</h3>${DECO_FR.map(fr).join('')}
+ <h3 class="shh spxh">Sfondi</h3>${decoBgs().map(bg).join('')}`}
+function bindDeco(){const D=decoS();$('shop').querySelectorAll('[data-dbuy]').forEach(b=>b.onclick=()=>{const id=b.dataset.dbuy,[t,k]=id.split(':'),c=t==='fr'?DECO_FR.find(x=>x[0]===k)[2]:decoBgCost(+k);if(S.gold<c)return;S.gold-=c;D.own[id]=1;if(t==='fr')D.fr=k;else D.bg=+k;save();setGold();toast('Decorazione acquistata e messa sulla Squadra');renderShop()});
  $('shop').querySelectorAll('[data-dset]').forEach(b=>b.onclick=()=>{const[t,k]=b.dataset.dset.split(':');if(t==='fr')D.fr=D.fr===k?'':k;else D.bg=D.bg==k?'':+k;save();renderShop()})}
-{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=deco]')){const b=document.createElement('button');b.type='button';b.dataset.t='deco';b.setAttribute('aria-pressed','false');b.innerHTML='<i>🖼</i>Decorazioni';
+{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=deco]')){const b=document.createElement('button');b.type='button';b.dataset.t='deco';b.setAttribute('aria-pressed','false');b.innerHTML='<i>'+UIC.deco+'</i>Decori';
  const d=tb.querySelector('[data-t=dia]');tb.insertBefore(b,d);b.onclick=()=>{shopTab='deco';appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
 {const rs=renderShop;renderShop=function(){if(shopTab==='deco'){$('shop').innerHTML=decoHTML();bindDeco();return}return rs()}}
 /* applica cornice e sfondo alla scheda della Squadra */
