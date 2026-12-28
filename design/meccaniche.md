@@ -228,3 +228,6 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
   Oro e diamanti si accumulano (fine storia 18,6 milioni e 80.000 💎): i livelli sono fermi al tetto della rarità (55 dal cap. 40, 60 dal 96) e non c'è altro in cui spenderli.
   Corretto sim.js: autoEvolve andava in ciclo infinito (canEvolve controlla le fusioni, doEvolve no).
 - 28/12/2026: set degli eventi e del Casinò al valore di un Leggendario (EVSM=1,95); al Casinò solo la prima vittoria dà un pezzo del set (poi carte/costumi e +150 fiches), pezzi in negozio a 1200 (arma) e 500; difficoltà: dal cap. 6 al 26 nemici fino a +15% vita e +12% attacco (epHard, il par non cambia).
+- 28/12/2026: campagna da zero dopo le modifiche (Casinò a Leggendario, pezzi solo alla 1ª vittoria, nemici +15%/+12%):
+  attento finisce in 52 giorni (cap. 1-90 boss in 0,7-0,8 del par, cap. 91-104 al par, 3 stelle 80-87% poi 50-70%); distratto si blocca al cap. 94 (sconfitte soprattutto dal 71).
+  Pezzi di evento indossati 10-23 su 32 (prima 29-31). Squadra ×1,2-1,46 del modello fino al cap. 50, ×0,9 dal 91: rango 6 e tetto 60 contro 7/68 del modello (le fusioni da 3 copie dal rango 5 rallentano il finale). Oro a fine storia ~17 milioni.
