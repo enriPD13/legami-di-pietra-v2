@@ -231,3 +231,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 28/12/2026: campagna da zero dopo le modifiche (Casinò a Leggendario, pezzi solo alla 1ª vittoria, nemici +15%/+12%):
   attento finisce in 52 giorni (cap. 1-90 boss in 0,7-0,8 del par, cap. 91-104 al par, 3 stelle 80-87% poi 50-70%); distratto si blocca al cap. 94 (sconfitte soprattutto dal 71).
   Pezzi di evento indossati 10-23 su 32 (prima 29-31). Squadra ×1,2-1,46 del modello fino al cap. 50, ×0,9 dal 91: rango 6 e tetto 60 contro 7/68 del modello (le fusioni da 3 copie dal rango 5 rallentano il finale). Oro a fine storia ~17 milioni.
+- 28/12/2026: FUSN: 3 copie solo per l'ultima fusione (rango 6 → 7).

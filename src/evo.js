@@ -58,7 +58,7 @@ function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
  return`<div class="fuse"><div class="fuh"><b>Rarità ${RK[top].n}</b><span class="note">Tetto livello ${RCAP[top]} · statistiche ×${RKM[top]}</span></div>
  <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=FUSN(r)?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>${FUSN(r)} → ${RK[r+1].k}<small>${a[r]>=FUSN(r)&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
  <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
- <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva (tre dalla Mitica in su). In campo va sempre la più rara.</p></div>`}
+ <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva (tre per l'ultima fusione). In campo va sempre la più rara.</p></div>`}
 async function fuseGo(h,line,r,after){const done=[];
  if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);done.push(k);go=1;break}}}else if(doFuse(h,line,+r))done.push(+r);
  if(!done.length)return;const a=Math.min(...done),t=Math.max(...done)+1;closeModal();

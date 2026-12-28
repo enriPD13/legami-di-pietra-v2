@@ -1788,10 +1788,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1041 · aggiornato il 28/12/2026 09:54</div>
+<div id="verTag">v2.1043 · aggiornato il 28/12/2026 11:16</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261228095442';if(location.protocol==='file:')return;
+(function(){var B='20261228111656';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1962,8 +1962,8 @@ const hrk=h=>rkOf(h);let lvCap=h=>RCAP[hrk(h)];
 /* una recluta entra in squadra come carta Comune: al livello medio della squadra, ma mai oltre il tetto della sua rarità (Comune = 30) */
 function joinLv(h){const st=S.heroes[h.id],av=Math.round(S.team.reduce((a,id)=>a+S.heroes[id].lv,0)/S.team.length),cap=RCAP[hrk(h)];if(st.lv<av){st.lv=Math.max(1,Math.min(cap,av));st.exp=0}if(st.lv>cap){st.lv=cap;st.exp=0}}
 function rkSet(h,line,r,n){const st=S.heroes[h.id];if(r===0){ensureC().cards[line+':'+h.id]=n}else{const k=line==='v'?'rkv':'rk';if(!st[k])st[k]=[0,0,0,0,0,0,0,0];st[k][r]=n}}
-/* carte necessarie per fondere dal rango r: 2, ma 3 dal rango 5 (Mitica) in su (riequilibrio dic 2026) */
-const FUSN=r=>r>=5?3:2;
+/* carte necessarie per fondere dal rango r: 2, ma 3 per l'ultima fusione (rango 6 → 7) (riequilibrio dic 2026) */
+const FUSN=r=>r>=6?3:2;
 const canFuse=(h,line,r)=>r<RKMAX&&rkCounts(h,line)[r]>=FUSN(r)&&S.gold>=FUSG[r+1];
 function doFuse(h,line,r){if(!canFuse(h,line,r))return false;const a=rkCounts(h,line);rkSet(h,line,r,a[r]-FUSN(r));rkSet(h,line,r+1,a[r+1]+1);S.gold-=FUSG[r+1];save();setGold();return true}
 const rkLabel=r=>`<span class="rkb rkb${r}" style="--nc:${RK[r].c}">${RK[r].k}</span>`,rkStars=r=>'★'.repeat(r+1);
@@ -4027,7 +4027,7 @@ function fuseHTML(h,line){const a=rkCounts(h,line),top=rkOf(h,line);
  return`<div class="fuse"><div class="fuh"><b>Rarità ${RK[top].n}</b><span class="note">Tetto livello ${RCAP[top]} · statistiche ×${RKM[top]}</span></div>
  <div class="fus">${RK.map((x,r)=>`<div class="fur${a[r]?' on':''}" style="--nc:${x.c}"><span class="rkb">${x.k}</span><b>×${a[r]}</b>${r<RKMAX?`<button type="button" class="btn2 fub${a[r]>=FUSN(r)?' ready':''}" data-fuse="${line}${r}"${canFuse(h,line,r)?'':' disabled'}>${FUSN(r)} → ${RK[r+1].k}<small>${a[r]>=FUSN(r)&&S.gold<FUSG[r+1]?'mancano '+(FUSG[r+1]-S.gold).toLocaleString('it-IT')+' oro':FUSG[r+1].toLocaleString('it-IT')+' oro'}</small></button>`:''}</div>`).join('')}</div>
  <button type="button" class="btn wide" data-fuseall="${line}"${a.some((n,r)=>canFuse(h,line,r))?'':' disabled'}>Fondi tutto quello che si può</button>
- <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva (tre dalla Mitica in su). In campo va sempre la più rara.</p></div>`}
+ <p class="note">Due carte di ${esc(h.name)} con la stessa rarità diventano una carta della rarità successiva (tre per l'ultima fusione). In campo va sempre la più rara.</p></div>`}
 async function fuseGo(h,line,r,after){const done=[];
  if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);done.push(k);go=1;break}}}else if(doFuse(h,line,+r))done.push(+r);
  if(!done.length)return;const a=Math.min(...done),t=Math.max(...done)+1;closeModal();
