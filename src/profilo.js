@@ -47,7 +47,7 @@ function pfPickMotto(){const P=pfS();
  $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=PF_MOTTI[+b.dataset.m];save();plOpen()})}
 function pfLocalName(){const P=pfS();
  $('modalBox').innerHTML=`<h2>Il tuo nome</h2><p class="note">Da 3 a 16 caratteri. Per comparire nelle classifiche serve l'accesso con Google: lì sceglierai il nome pubblico.</p>
- <input id="pfN" class="clin" maxlength="16" value="${esc(P.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="pfNe"></p>
+ <input id="pfN" class="olin" maxlength="16" value="${esc(P.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="pfNe"></p>
  <div class="row2"><button type="button" class="btn2" id="pfNx">Annulla</button><button type="button" class="btn" id="pfNo">Conferma</button></div>`;
  $('modal').classList.add('on');$('pfNx').onclick=plOpen;
  $('pfNo').onclick=()=>{const n=$('pfN').value.trim().replace(/\s+/g,' ');if(!olNameOk(n)){$('pfNe').textContent='Nome non valido: 3-16 caratteri tra lettere, numeri e spazi, senza parolacce.';return}P.nome=n;save();plOpen()}}

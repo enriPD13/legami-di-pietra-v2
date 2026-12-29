@@ -66,8 +66,8 @@ async function olOnUser(){olRender();if(!OLU)return;const C=olS();
 function olTake(cs){const C=olS();cs.cloud={...(cs.cloud||{}),uid:C.uid,nome:C.nome,pu:0};S=cs;save0();toast('Progressi caricati dal cloud');setTimeout(()=>location.reload(),600)}
 function olChoose(lm,cm,cs){const d=t=>t?new Date(t).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'—';
  $('modalBox').innerHTML=`<h2>Due salvataggi diversi</h2><p class="note">Su questo telefono e nel tuo account ci sono progressi diversi. Quale vuoi tenere? L'altro verrà sostituito.</p>
- <div class="clch"><button type="button" class="clopt" id="olL"><b>Questo telefono</b><span>Capitolo ${lm.ch} · livello ${lm.lv}</span><small>adesso</small></button>
- <button type="button" class="clopt" id="olC"><b>Account Google</b><span>Capitolo ${cm.ch} · livello ${cm.lv}</span><small>salvato il ${d(cm.ts)}</small></button></div>`;
+ <div class="olch"><button type="button" class="olopt" id="olL"><b>Questo telefono</b><span>Capitolo ${lm.ch} · livello ${lm.lv}</span><small>adesso</small></button>
+ <button type="button" class="olopt" id="olC"><b>Account Google</b><span>Capitolo ${cm.ch} · livello ${cm.lv}</span><small>salvato il ${d(cm.ts)}</small></button></div>`;
  $('modal').classList.add('on');$('olL').onclick=()=>{closeModal();olBackup(cs,'account Google');olUpload();toast('Tenuti i progressi del telefono')};$('olC').onclick=()=>{closeModal();olBackup(S,'questo telefono');olTake(cs)}}
 /* ---- nome pubblico ---- */
 const OL_ERR={'auth/unauthorized-domain':'dominio del gioco non autorizzato in Firebase','auth/operation-not-allowed':'accesso con Google non attivato in Firebase',
@@ -75,7 +75,7 @@ const OL_ERR={'auth/unauthorized-domain':'dominio del gioco non autorizzato in F
 const OL_BAD=['cazz','merd','stronz','puttan','troia','fanculo','vaffan','negr','frocio','nazi','hitler','fuck','shit','bitch','porco dio','porcodio','dio cane','diocane'];
 const olNameOk=n=>/^[A-Za-z0-9àèéìòùÀÈÉÌÒÙ _]{3,16}$/.test(n)&&!OL_BAD.some(w=>n.toLowerCase().replace(/[ _]/g,'').includes(w.replace(/ /g,'')));
 function olName(){const C=olS();$('modalBox').innerHTML=`<h2>Il tuo nome nel gioco</h2><p class="note">Lo vedranno gli altri giocatori nelle classifiche. Da 3 a 16 caratteri: lettere, numeri, spazi. Il tuo nome e la tua email di Google restano privati.</p>
- <input id="olN" class="clin" maxlength="16" value="${esc(C.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="olNe"></p>
+ <input id="olN" class="olin" maxlength="16" value="${esc(C.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="olNe"></p>
  <div class="row2"><button type="button" class="btn2" id="olNx">Più tardi</button><button type="button" class="btn" id="olNo">Conferma</button></div>`;
  $('modal').classList.add('on');$('olNx').onclick=closeModal;
  $('olNo').onclick=async()=>{const n=$('olN').value.trim().replace(/\s+/g,' ');if(!olNameOk(n)){$('olNe').textContent='Nome non valido: 3-16 caratteri tra lettere, numeri e spazi, senza parolacce.';return}
@@ -98,17 +98,17 @@ async function olBoard(tab){const c=olLb[tab];if(c&&Date.now()-c.t<OL_LB_MS)retu
  return olLb[tab]={t:Date.now(),top,me}}
 async function olBoards(k,d){k=k||'torre';d=d!=null?d:(typeof hellDsel==='function'?hellDsel():0);const B=OL_BOARDS[k],tab=B.id(d);
  const box=$('modalBox');box.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Classifiche</h2>
- <div class="tabs cltabs">${Object.entries(OL_BOARDS).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
- ${B.ds?`<div class="tabs cltabs cld">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}
- <p class="note">${esc(B.sub)}${k==='torre'?' · si azzera ogni lunedì':''}</p><div id="olList" class="cllist"><p class="note">Caricamento…</p></div>`;
+ <div class="tabs oltabs">${Object.entries(OL_BOARDS).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
+ ${B.ds?`<div class="tabs oltabs old">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}
+ <p class="note">${esc(B.sub)}${k==='torre'?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;
  box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>olBoards(b.dataset.k,0));box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>olBoards(k,+b.dataset.d));
  if(!OLU||!olS().nome){$('olList').innerHTML='<p class="note">Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p>';return}
  olScores();/* i propri punteggi salgono in parallelo: la lettura non li aspetta */
  const put=h=>{const el=$('olList');if(el&&el.dataset.tab===tab)el.innerHTML=h};$('olList').dataset.tab=tab;/* la finestra può essere stata chiusa o cambiata nel frattempo */
  try{const L=await olBoard(tab),me=OLU.uid;
-  put(L.top.length?L.top.map((x,i)=>`<div class="clrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
-   +(L.me&&L.me>L.top.length?`<div class="clrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
+  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
+   +(L.me&&L.me>L.top.length?`<div class="olrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
  catch(e){console.warn('classifica',e);put('<p class="note">Classifica non raggiungibile in questo momento ('+esc(String(e&&e.code||e))+').</p>')}}
 /* ---- account ---- */
 async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
@@ -117,9 +117,9 @@ async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
  try{await OL.delUser()}catch(e){toast('Per eliminare l\'account Google dal gioco serve un nuovo accesso: esci, rientra e riprova');return}
  S.cloud={};save0();toast('Account e dati online eliminati: i progressi restano su questo telefono');olRender()}
 function olHTML(){if(!olOn())return'';const C=olS();
- if(!OLU)return`<div class="clbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai e i tuoi punteggi; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="btn wide" id="olIn">Accedi con Google</button></div>`;
+ if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai e i tuoi punteggi; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="btn wide" id="olIn">Accedi con Google</button></div>`;
  const ok=C.ok?new Date(C.ok).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'non ancora';
- return`<div class="clbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
+ return`<div class="olbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
   <div class="row2"><button type="button" class="btn2" id="olLb">Classifiche</button><button type="button" class="btn2" id="olUp">Salva ora</button></div>
   <div class="row2"><button type="button" class="btn2" id="olNm">Cambia nome</button><button type="button" class="btn2" id="olOut">Esci</button></div>
   ${(()=>{const b=olBackupInfo();return b?`<button type="button" class="linkb" id="olRs">Ripristina la copia di riserva (${esc(b.from)}, ${new Date(b.ts).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'})}: capitolo ${b.m.ch}, livello ${b.m.lv})</button>`:''})()}
@@ -131,7 +131,7 @@ function olBind(){const on=(id,f)=>{const b=$(id);if(b)b.onclick=f};
  on('olOut',async()=>{if(olDirty)await olUpload();await OL.signOut();toast('Disconnesso: i progressi restano su questo telefono')});
  on('olRs',()=>{const b=olBackupInfo();if(b&&confirm(`Ripristinare la copia di riserva (capitolo ${b.m.ch}, livello ${b.m.lv})? I progressi attuali diventano la nuova copia di riserva.`))olRestore()});
  on('olDel',()=>{if(confirm('Eliminare account, salvataggio online, nome e punteggi? I progressi su questo telefono restano.'))olDelete()})}
-function olRender(){const b=document.querySelector('.clbox');if(b){b.outerHTML=olHTML();olBind()}}
+function olRender(){const b=document.querySelector('.olbox');if(b){b.outerHTML=olHTML();olBind()}}
 {const po=plOpen;plOpen=function(){const r=po.apply(this,arguments);const h=olHTML();if(h){const c=$('modalBox').querySelector('h2');c.insertAdjacentHTML('afterend',h);olBind()}/* in cima, sotto il titolo */return r}}
 /* classifica della settimana dalla Porta degli Inferi */
 {const oh=openHell;openHell=async function(){const r=await oh.apply(this,arguments);const p=document.querySelector('.hellp .row2');if(olOn()&&p&&!p.querySelector('#hLb')){p.insertAdjacentHTML('afterbegin','<button class="btn2" type="button" id="hLb">Classifica</button>');$('hLb').onclick=()=>{$('pkov').classList.remove('on');olBoards('torre',hellDsel())}}return r}}

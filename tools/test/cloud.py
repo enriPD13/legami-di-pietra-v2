@@ -16,14 +16,14 @@ async def m():
   # un altro giocatore in classifica
   await pg.evaluate("__DB['classifiche/storia/voci/u9']={nome:'Rivale',score:500000,v:'Capitolo 5'}")
   await ev("for(let c=1;c<=5;c++)STAGES.filter(s=>s.ch===c).forEach(s=>S.stars[s.id]=3);plS().lv=12;save();0")
-  await ev("plOpen();0");await pg.wait_for_timeout(200);await pg.evaluate("document.querySelector('.olbox,.clbox')&&document.querySelector('.clbox').scrollIntoView()");await pg.screenshot(path='/tmp/cl1.png');print('pulsante:',await pg.locator('#olIn').count())
+  await ev("plOpen();0");await pg.wait_for_timeout(200);await pg.evaluate("document.querySelector('.olbox')&&document.querySelector('.olbox').scrollIntoView()");await pg.screenshot(path='/tmp/cl1.png');print('pulsante:',await pg.locator('#olIn').count())
   await ev("olInit();0");await pg.wait_for_timeout(100);await pg.click('#olIn');await pg.wait_for_timeout(300)
   await pg.fill('#olN','Enrico');await pg.click('#olNo');await pg.wait_for_timeout(500)
   db=json.loads(await pg.evaluate("JSON.stringify(Object.keys(__DB))"));print('db:',sorted(db))
   if 'salvataggi/u1' not in db or 'profili/u1' not in db or 'nomi/enrico' not in db:e.append('salvataggio/profilo/nome mancanti')
   # classifiche
   await ev("olBoards('storia');0");await pg.wait_for_timeout(500)
-  await pg.screenshot(path='/tmp/cl2.png');rows=await pg.locator('.clrow').all_inner_texts();print('classifica:',rows)
+  await pg.screenshot(path='/tmp/cl2.png');rows=await pg.locator('.olrow').all_inner_texts();print('classifica:',rows)
   if len(rows)<2:e.append('classifica vuota')
   # finestra chiusa mentre la classifica carica: nessun errore
   await pg.evaluate("__CLMOCK.top0=__CLMOCK.top;__CLMOCK.top=async(t,n)=>{await new Promise(r=>setTimeout(r,300));return __CLMOCK.top0(t,n)}")

@@ -95,13 +95,21 @@ async function clClaim(m){const c=clS(),rw=clReward(m),cs=ensureC();if(c.got>=m)
  else if(rw.k==='item'){const it=giveItem(rw.v);save();await cardReveal([{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}],{title:'Equipaggiamento',chest:1})}
  save()}
 const clLevel=()=>clS().xp,clReady=()=>Math.max(0,Math.floor(clLevel()/CL_STEP)-clS().got);
-function clTrack(anim=0){const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),from=Math.max(1,got-1),to=Math.max(cur+6,from+8),ms=[];for(let m=from;m<=to;m++)ms.push(m);
- return`<div class="clw"><div class="clh"><b>Livello Collezione</b><button type="button" class="clx" id="clx" aria-label="Chiudi">✕</button></div>
- <div class="clpath" id="clpath"><div class="clin"><div class="clline"><i style="height:${Math.min(100,Math.max(0,(lv/CL_STEP-from+.5)/(to-from+1)*100))}%"></i></div>
- ${ms.slice().reverse().map(m=>{const rw=clReward(m),st=m<=got?'done':m*CL_STEP<=lv?'ready':'lock';return`<div class="clrow ${m%2?'l':'r'} ${st}"><span class="cldot"></span><button type="button" class="clnode" data-m="${m}"${st!=='ready'?' disabled':''}><span class="clic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span><b>${esc(rw.t)}</b><small>Liv. ${m*CL_STEP}${st==='done'?' · ✔':st==='lock'?' · 🔒':' · riscatta!'}</small></button></div>`}).join('')}</div></div>
+/* Sentiero delle Gemme (dic 2026): non più la linea verde centrale alla Snap, ma un sentiero che serpeggia tra gemme esagonali
+   (come quelle del tabellone). Gemma d'oro = riscattato, gemma che pulsa = da riscattare, pietra grigia = da raggiungere. */
+const CL_X=[24,50,76,50],CL_RH=118,CL_GC={gold:'#ffc83a',hg:'#ffb43a',whg:'#cfd8ff',dia:'#4ad8ff',card:'#c06bff',card2:'#ff5ad0',item:'#ff8a3a'};
+function clTrack(anim=0){const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),from=Math.max(1,got-1),to=Math.max(cur+6,from+8),ms=[];for(let m=to;m>=from;m--)ms.push(m);
+ const H=ms.length*CL_RH,pt=(m,k)=>[CL_X[m%4],k*CL_RH+46];
+ const d=ms.map((m,k)=>{const[x,y]=pt(m,k);if(!k)return`M${x} ${y}`;const[px,py]=pt(ms[k-1],k-1);return`C${px} ${py+CL_RH*.5} ${x} ${y-CL_RH*.5} ${x} ${y}`}).join(' ');
+ const reach=ms.findIndex(m=>m*CL_STEP<=lv),dOn=reach<0?'':ms.slice(reach).map((m,k)=>{const kk=reach+k,[x,y]=pt(m,kk);if(!k)return`M${x} ${y}`;const[px,py]=pt(ms[kk-1],kk-1);return`C${px} ${py+CL_RH*.5} ${x} ${y-CL_RH*.5} ${x} ${y}`}).join(' ');
+ const nx=(cur+1)*CL_STEP,pc=Math.round((lv-cur*CL_STEP)/CL_STEP*100);
+ return`<div class="clw"><div class="clh"><b>Livello Collezione</b><button type="button" class="clx" id="clx" aria-label="Chiudi">✕</button>
+ <div class="clprog"><small>Prossimo premio al livello ${nx}</small><span class="clbar"><i style="width:${pc}%"></i></span></div></div>
+ <div class="clpath" id="clpath"><div class="clin" style="height:${H}px"><svg class="clsvg" viewBox="0 0 100 ${H}" preserveAspectRatio="none"><path class="cloff" d="${d}"/>${dOn?`<path class="clon" d="${dOn}"/>`:''}</svg>
+ ${ms.map((m,k)=>{const rw=clReward(m),st=m<=got?'done':m*CL_STEP<=lv?'ready':'lock',[x]=pt(m,k);return`<div class="clrow ${st}" style="top:${k*CL_RH}px;left:${x}%;--gc:${CL_GC[rw.ic]||'#ffc83a'}"><button type="button" class="clnode" data-m="${m}"${st!=='ready'?' disabled':''} aria-label="${esc(rw.t)}, livello ${m*CL_STEP}"><span class="clgem"><span class="clic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>${st==='done'?'<em class="clok">✓</em>':''}</span><span class="cllab"><b>${esc(rw.t)}</b><small>${st==='ready'?'Riscatta!':'Liv. '+m*CL_STEP}</small></span></button></div>`}).join('')}</div></div>
  <div class="clfoot"><div class="clhex"><span id="cllv">${lv-anim}</span></div>${clReady()?`<button type="button" class="btn" id="clall">Riscatta tutto (${clReady()})</button>`:'<p class="note">Evolvi carte e oggetti o trova carte nuove per salire di livello.</p>'}</div></div>`}
 function openCL(anim=0){return new Promise(res=>{const ov=$('pkov');ov.innerHTML=clTrack(anim);ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- const p=$('clpath');const rs=[...ov.querySelectorAll('.clrow.ready')],ls=[...ov.querySelectorAll('.clrow.lock')],rd=rs.length?rs[rs.length-1]:ls[ls.length-1];if(rd)p.scrollTop=Math.max(0,rd.offsetTop-p.clientHeight*.55);
+ const p=$('clpath');const rs=[...ov.querySelectorAll('.clrow.ready')],ls=[...ov.querySelectorAll('.clrow.lock')],rd=rs.length?rs[0]:ls[ls.length-1];if(rd)p.scrollTop=Math.max(0,rd.offsetTop-p.clientHeight*.5);
  const close=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-team').classList.contains('on'))renderTeam();res()};
  $('clx').onclick=close;
  ov.querySelectorAll('.clnode:not([disabled])').forEach(b=>b.onclick=async()=>{await clClaimUpTo(+b.dataset.m);openCL().then(res)});

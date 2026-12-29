@@ -250,3 +250,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 28/12/2026: sfondi di battaglia degli Inferi bg_inf_1…10.jpg (da art-raw/inferi/inf_bg<N>.png con importa_guide.py), uno per piano/cerchio.
 - 28/12/2026: guide della Battaglia: pt_fogg/pt_passepartout.png scontornati e via_<k>_carta.jpg (originali in art-raw/viaggi).
 - 28/12/2026: pt_fogg/pt_passepartout ritagliati più stretti attorno alla testa (metà superiore, larghezza ≈ altezza): nei dialoghi appaiono grandi come le altre guide.
+- 29/12/2026: Livello Collezione rifatto come «Sentiero delle Gemme»: sentiero che serpeggia tra gemme esagonali (oro = riscattato, pulsante = da riscattare, pietra grigia = da raggiungere), barra verso il prossimo premio, livello in una gemma esagonale viola; via il verde alla Snap. Corretto anche lo scombinamento: le classi .clrow/.clin del cloud si scontravano con quelle del Livello Collezione (ora ol*).
