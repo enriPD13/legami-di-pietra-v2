@@ -1859,3 +1859,10 @@ html.sahome{--sb:20px}
 /* font dei titoli (29/12/2026): Metamorphous ha un solo spessore, lo ingrossa un contorno dello stesso colore proporzionale alla dimensione;
    sotto i 15px il contorno si assottiglia ancora (le regole dei titoli leggono --epw) */
 :root{--epw:.035em}
+/* titolo-logo della pagina di apertura (tools/grafica/importa_logo.py): pulsa lento come un battito di cuore */
+#v-home .logo.logoimg{font-size:0;line-height:0;-webkit-text-stroke:0;text-shadow:none;margin:0 0 4px;width:min(100%,460px)}
+#v-home .logoimg img{display:block;width:100%;height:auto;transform-origin:50% 55%;filter:drop-shadow(0 6px 10px #0009);animation:logobeat 2.6s ease-in-out infinite}
+@keyframes logobeat{0%,100%{transform:scale(1);filter:drop-shadow(0 6px 10px #0009) brightness(1)}
+ 12%{transform:scale(1.035);filter:drop-shadow(0 6px 14px #b06aff88) brightness(1.08)}24%{transform:scale(1.005)}
+ 36%{transform:scale(1.03);filter:drop-shadow(0 6px 14px #b06aff77) brightness(1.06)}55%{transform:scale(1);filter:drop-shadow(0 6px 10px #0009) brightness(1)}}
+@media (prefers-reduced-motion:reduce){#v-home .logoimg img{animation:none}}
