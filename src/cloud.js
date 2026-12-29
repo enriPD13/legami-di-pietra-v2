@@ -35,30 +35,40 @@ async function olInit(){if(OL||!olOn())return OL;try{OL=window.__CLMOCK||await o
 /* ---- salvataggio ---- */
 const olMeta=s=>({ch:Math.max(0,...STAGES.filter(x=>typeof x.ch==='number'&&s.stars&&s.stars[x.id]).map(x=>x.ch)),lv:(s.pl&&s.pl.lv)||1});
 const olVer=()=>((document.getElementById('verTag')||{}).textContent||'').trim();
-async function olUpload(){if(!OL||!OLU||!olS().nome)return;olDirty=false;const m=olMeta(S);S.cloud.up=Date.now();
- try{save0();await OL.set('salvataggi/'+OLU.uid,{data:JSON.stringify(S),ts:1,ver:olVer(),ch:m.ch,lv:m.lv});olS().ok=Date.now();save0();olProfile();olScores()}catch(e){olDirty=true;console.warn('cloud up',e)}}
-const save0=save;save=function(){if(S&&S.cloud)S.cloud.ls=Date.now();save0();if(OLU&&olS().nome){olDirty=true;if(!olTimer)olTimer=setTimeout(()=>{olTimer=0;if(olDirty)olUpload()},OL_UP_MS)}};
+/* Caricamento: il segno «up» (ora del caricamento) va nella copia del cloud, ma qui si registra solo a caricamento riuscito.
+   Prima di partire si annota «pu» (caricamento in corso): se l'app viene chiusa a metà (iPhone in secondo piano), alla riapertura
+   si capisce comunque se quella copia è arrivata. Così il cloud non sembra mai «cambiato altrove» per colpa nostra. */
+async function olUpload(){if(!OL||!OLU||!olS().nome)return;olDirty=false;const m=olMeta(S),C=olS(),u=Date.now();C.pu=u;save0();
+ try{const data=JSON.stringify({...S,cloud:{...C,up:u,pu:0}});await OL.set('salvataggi/'+OLU.uid,{data,ts:1,ver:olVer(),ch:m.ch,lv:m.lv});
+  C.up=u;C.pu=0;C.ok=Date.now();save0();olProfile();olScores()}catch(e){olDirty=true;console.warn('cloud up',e)}}
+const save0=save;save=function(){save0();if(OLU&&olS().nome){olDirty=true;if(!olTimer)olTimer=setTimeout(()=>{olTimer=0;if(olDirty)olUpload()},OL_UP_MS)}};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&olDirty)olUpload()});
-/* primo accesso su questo telefono, o cloud cambiato altrove: chi tenere */
+/* copia di riserva: quando una copia viene sostituita, resta qui (sul telefono) e si può ripristinare dal profilo */
+const OL_BK='legami-di-pietra-v2-riserva';
+function olBackup(obj,from){try{localStorage.setItem(OL_BK,JSON.stringify({ts:Date.now(),from,m:olMeta(obj),data:JSON.stringify(obj)}))}catch(e){}}
+const olBackupInfo=()=>{try{return JSON.parse(localStorage.getItem(OL_BK)||'null')}catch(e){return null}};
+function olRestore(){const b=olBackupInfo();if(!b)return;const cur=S;let o;try{o=JSON.parse(b.data)}catch(e){return}
+ olBackup(cur,'prima del ripristino');o.cloud={...(o.cloud||{}),...olS(),pu:0};S=o;save0();olUpload().then(()=>{toast('Copia di riserva ripristinata');setTimeout(()=>location.reload(),600)})}
+/* All'avvio: di norma il cloud è la nostra ultima copia e non si chiede niente.
+   Se è cambiato altrove (altro dispositivo) si prende il cloud: qui al massimo mancano gli ultimi 2 minuti, che restano nella copia di riserva.
+   Si chiede solo una volta, collegando un telefono che ha già progressi suoi a un account che ne ha altri. */
 async function olOnUser(){olRender();if(!OLU)return;const C=olS();
- if(C.uid&&C.uid!==OLU.uid){C.nome='';C.up=0}C.uid=OLU.uid;
+ if(C.uid&&C.uid!==OLU.uid){C.nome='';C.up=0;C.pu=0}C.uid=OLU.uid;
  let cl=null;try{cl=await OL.get('salvataggi/'+OLU.uid)}catch(e){toast('Cloud non raggiungibile: si continua sul telefono');return}
  const pr=await OL.get('profili/'+OLU.uid).catch(()=>null);if(pr&&pr.nome)C.nome=pr.nome;save0();
  if(!C.nome){olRender();olName();return}
  if(!cl){olUpload();return}
  const lm=olMeta(S),cs=(()=>{try{return JSON.parse(cl.data)}catch(e){return null}})();if(!cs)return;
- /* cs.cloud.up = momento del caricamento di quella copia; C.up = ultima copia caricata da qui; C.ls = ultima modifica locale */
- const cts=+(cs.cloud&&cs.cloud.up)||0,mine=+C.up||0,localNew=(+C.ls||0)>mine+1000;
- if(cts===mine){if(localNew||olDirty)olUpload();return}/* il cloud è la nostra ultima copia */
- const fresh=lm.lv<=1&&lm.ch<=1;
- if(fresh||(mine&&!localNew&&cts>mine)){olTake(cs);return}/* telefono nuovo, o cambiato solo altrove */
+ const cts=+(cs.cloud&&cs.cloud.up)||0,mine=+C.up||0,pend=+C.pu||0;
+ if(cts&&(cts===mine||cts===pend)){if(cts===pend){C.up=cts;C.pu=0;save0()}olUpload();return}/* il cloud è la nostra ultima copia: si aggiorna */
+ if(mine||lm.lv<=1&&lm.ch<=1){olBackup(S,'questo telefono');olTake(cs);return}/* cambiato su un altro dispositivo, o telefono senza progressi */
  olChoose(lm,{ch:cl.ch,lv:cl.lv,ts:cts},cs)}
-function olTake(cs){const C=olS();cs.cloud={...(cs.cloud||{}),uid:C.uid,nome:C.nome};S=cs;save0();toast('Progressi caricati dal cloud');setTimeout(()=>location.reload(),600)}
+function olTake(cs){const C=olS();cs.cloud={...(cs.cloud||{}),uid:C.uid,nome:C.nome,pu:0};S=cs;save0();toast('Progressi caricati dal cloud');setTimeout(()=>location.reload(),600)}
 function olChoose(lm,cm,cs){const d=t=>t?new Date(t).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'—';
  $('modalBox').innerHTML=`<h2>Due salvataggi diversi</h2><p class="note">Su questo telefono e nel tuo account ci sono progressi diversi. Quale vuoi tenere? L'altro verrà sostituito.</p>
  <div class="clch"><button type="button" class="clopt" id="olL"><b>Questo telefono</b><span>Capitolo ${lm.ch} · livello ${lm.lv}</span><small>adesso</small></button>
  <button type="button" class="clopt" id="olC"><b>Account Google</b><span>Capitolo ${cm.ch} · livello ${cm.lv}</span><small>salvato il ${d(cm.ts)}</small></button></div>`;
- $('modal').classList.add('on');$('olL').onclick=()=>{closeModal();olUpload();toast('Tenuti i progressi del telefono')};$('olC').onclick=()=>{closeModal();olTake(cs)}}
+ $('modal').classList.add('on');$('olL').onclick=()=>{closeModal();olBackup(cs,'account Google');olUpload();toast('Tenuti i progressi del telefono')};$('olC').onclick=()=>{closeModal();olBackup(S,'questo telefono');olTake(cs)}}
 /* ---- nome pubblico ---- */
 const OL_ERR={'auth/unauthorized-domain':'dominio del gioco non autorizzato in Firebase','auth/operation-not-allowed':'accesso con Google non attivato in Firebase',
  'auth/popup-blocked':'finestra bloccata dal browser, riprova','auth/network-request-failed':'nessuna connessione','auth/internal-error':'errore di Google, riprova'};
@@ -112,12 +122,14 @@ function olHTML(){if(!olOn())return'';const C=olS();
  return`<div class="clbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
   <div class="row2"><button type="button" class="btn2" id="olLb">Classifiche</button><button type="button" class="btn2" id="olUp">Salva ora</button></div>
   <div class="row2"><button type="button" class="btn2" id="olNm">Cambia nome</button><button type="button" class="btn2" id="olOut">Esci</button></div>
+  ${(()=>{const b=olBackupInfo();return b?`<button type="button" class="linkb" id="olRs">Ripristina la copia di riserva (${esc(b.from)}, ${new Date(b.ts).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'})}: capitolo ${b.m.ch}, livello ${b.m.lv})</button>`:''})()}
   <button type="button" class="linkb" id="olDel">Elimina account e dati online</button></div>`}
 function olBind(){const on=(id,f)=>{const b=$(id);if(b)b.onclick=f};
  on('olIn',async()=>{/* Safari blocca il popup se prima c'è un'attesa: si apre subito, solo se Firebase è già caricato */
   if(!OL){toast('Collegamento in corso, riprova tra un attimo');olInit();return}try{await OL.signIn()}catch(e){if(!/cancel|closed/i.test(String(e&&e.code||e))){const c=String(e&&e.code||e&&e.message||e);console.warn('accesso',e);toast('Accesso non riuscito: '+(OL_ERR[c]||c))}}});
  on('olLb',()=>olBoards());on('olUp',async()=>{await olUpload();toast('Salvato nel cloud');olRender()});on('olNm',olName);
  on('olOut',async()=>{if(olDirty)await olUpload();await OL.signOut();toast('Disconnesso: i progressi restano su questo telefono')});
+ on('olRs',()=>{const b=olBackupInfo();if(b&&confirm(`Ripristinare la copia di riserva (capitolo ${b.m.ch}, livello ${b.m.lv})? I progressi attuali diventano la nuova copia di riserva.`))olRestore()});
  on('olDel',()=>{if(confirm('Eliminare account, salvataggio online, nome e punteggi? I progressi su questo telefono restano.'))olDelete()})}
 function olRender(){const b=document.querySelector('.clbox');if(b){b.outerHTML=olHTML();olBind()}}
 {const po=plOpen;plOpen=function(){const r=po.apply(this,arguments);const h=olHTML();if(h){const c=$('modalBox').querySelector('h2');c.insertAdjacentHTML('afterend',h);olBind()}/* in cima, sotto il titolo */return r}}

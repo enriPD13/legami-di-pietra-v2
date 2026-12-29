@@ -28,20 +28,36 @@ async def m():
   # finestra chiusa mentre la classifica carica: nessun errore
   await pg.evaluate("__CLMOCK.top0=__CLMOCK.top;__CLMOCK.top=async(t,n)=>{await new Promise(r=>setTimeout(r,300));return __CLMOCK.top0(t,n)}")
   await ev("olBoards('livello');closeModal();0");await pg.wait_for_timeout(600);await pg.evaluate("__CLMOCK.top=__CLMOCK.top0")
-  # salvataggio diverso nel cloud (da altro dispositivo) + modifica locale -> scelta
-  await pg.evaluate("(()=>{const c=JSON.parse(__DB['salvataggi/u1'].data);c.cloud.up=Date.now()+5000;c.gold=123456789;__DB['salvataggi/u1'].data=JSON.stringify(c);__DB['salvataggi/u1'].ch=9})()")
-  await ev("closeModal();S.gold=1;save();olOnUser();0");await pg.wait_for_timeout(400)
-  print('scelta:',await pg.locator('#olC').count())
-  if not await pg.locator('#olC').count():e.append('manca la scelta tra i salvataggi')
+  # A) caricamento interrotto ma arrivato (app chiusa a metà): nessuna domanda
+  await pg.evaluate("(()=>{const c=JSON.parse(__DB['salvataggi/u1'].data);c.cloud.up=777;__DB['salvataggi/u1'].data=JSON.stringify(c)})()")
+  await ev("closeModal();S.cloud.pu=777;S.cloud.up=5;olOnUser();0");await pg.wait_for_timeout(400)
+  a=await pg.locator('#olC').count();up=await ev("S.cloud.up");print('A domanda:',a,'up:',up)
+  if a or up==5:e.append('caricamento interrotto non riconosciuto')
+  # B) primo collegamento di un telefono con progressi suoi: una sola domanda, la copia scartata va in riserva
+  await pg.evaluate("(()=>{const c=JSON.parse(__DB['salvataggi/u1'].data);c.cloud.up=888;c.gold=123456789;__DB['salvataggi/u1'].data=JSON.stringify(c);__DB['salvataggi/u1'].ch=9})()")
+  await ev("S.cloud.up=0;S.cloud.pu=0;S.gold=1;save();olOnUser();0");await pg.wait_for_timeout(400)
+  print('B domanda:',await pg.locator('#olC').count())
+  if not await pg.locator('#olC').count():e.append('manca la scelta al primo collegamento')
   await pg.click('#olL');await pg.wait_for_timeout(400)
-  g=await pg.evaluate("JSON.parse(__DB['salvataggi/u1'].data).gold");print('oro nel cloud dopo «telefono»:',g)
-  if g!=1:e.append('il cloud non ha preso il salvataggio del telefono')
+  g=await pg.evaluate("JSON.parse(__DB['salvataggi/u1'].data).gold");bk=await pg.evaluate("JSON.parse(JSON.parse(localStorage.getItem('legami-di-pietra-v2-riserva')).data).gold")
+  print('B oro cloud:',g,'riserva:',bk)
+  if g!=1 or bk!=123456789:e.append('scelta/riserva sbagliate')
   # nome già preso
   await pg.evaluate("__DB['nomi/rivale']={uid:'u9'}");await ev("olName();0");await pg.fill('#olN','Rivale');await pg.click('#olNo');await pg.wait_for_timeout(300)
   print('nome preso:',await pg.inner_text('#olNe'))
+  # C) cambiato su un altro dispositivo: si prende il cloud senza chiedere, il telefono va in riserva
+  await pg.evaluate("(()=>{const c=JSON.parse(__DB['salvataggi/u1'].data);c.cloud.up=999;c.gold=4242;__DB['salvataggi/u1'].data=JSON.stringify(c)})()")
+  await ev("olOnUser();0");await pg.wait_for_timeout(250)
+  c=await ev("S.gold");print('C domanda:',await pg.locator('#olC').count(),'oro:',c)
+  if c!=4242:e.append('cloud cambiato altrove non preso')
+  snap=await pg.evaluate("JSON.stringify(__DB)");await pg.wait_for_timeout(1000)  # olTake ricarica la pagina
+  await pg.evaluate(MOCK);await pg.evaluate("s=>Object.assign(__DB,JSON.parse(s))",snap);await ev("olInit();0");await pg.wait_for_timeout(100);await pg.evaluate("__CLMOCK.signIn()");await pg.wait_for_timeout(400)
+  print('C dopo il ricaricamento, oro:',await ev("S.gold"),'domanda:',await pg.locator('#modal.on #olC').count())
+  if await pg.locator('#modal.on #olC').count():e.append('domanda dopo il ricaricamento')
   # eliminazione
   await ev("closeModal();olDelete();0");await pg.wait_for_timeout(500)
   left=[k for k in json.loads(await pg.evaluate("JSON.stringify(Object.keys(__DB))")) if 'u1' in k or k=='nomi/enrico'];print('resti:',left)
   if left:e.append('dati non eliminati')
+  await pg.wait_for_timeout(900)
   print('err',e);await b.close()
 asyncio.run(m())
