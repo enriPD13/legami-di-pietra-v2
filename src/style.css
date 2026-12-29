@@ -1855,3 +1855,4 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 @media (prefers-reduced-motion:reduce){#ldgem i{animation:none}}
 /* ---- barra in basso su iPhone (app dalla schermata Home): vedi src/schermo.js ---- */
 html.sastrip{--sb:0px}
+html.sahome{--sb:20px}

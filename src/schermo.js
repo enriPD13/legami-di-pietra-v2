@@ -7,11 +7,18 @@
       barretta Home, quindi la barra delle icone non deve lasciarle altro spazio (classe sastrip → --sb 0).
    Provato il 29/12/2026 su iPhone: spostare la barra dentro quella striscia non funziona (viene tagliata). La striscia sparisce
    solo con la barra di stato non trasparente (meta apple-mobile-web-app-status-bar-style = black in head.html), che iOS legge
-   quando l'icona viene aggiunta alla schermata Home: chi ha l'icona vecchia deve toglierla e aggiungerla di nuovo. */
+   quando l'icona viene aggiunta alla schermata Home: chi ha l'icona vecchia deve toglierla e aggiungerla di nuovo.
+   Con la barra scura la barra delle icone arriva in fondo: lì serve spazio per la barretta Home (classe sahome se iOS non lo dà). */
 {const sa=()=>window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  let mx=window.innerHeight;
- const strip=()=>{if(!sa())return;const port=screen.height>screen.width,sh=port?screen.height:screen.width,gap=sh-Math.max(window.innerHeight,mx);
-  document.documentElement.classList.toggle('sastrip',port&&gap>=40);document.documentElement.style.setProperty('--gapb',Math.max(0,gap)+'px')};
+ /* margini di sicurezza reali (env() letto con un elemento di prova) */
+ const inset=()=>{const d=document.createElement('div');d.style.cssText='position:fixed;visibility:hidden;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)';
+  document.body.appendChild(d);const cs=getComputedStyle(d),r={t:parseFloat(cs.paddingTop)||0,b:parseFloat(cs.paddingBottom)||0};d.remove();return r};
+ const strip=()=>{const H=document.documentElement;if(!sa())return;const port=screen.height>screen.width,sh=port?screen.height:screen.width,gap=sh-Math.max(window.innerHeight,mx),I=inset();
+  /* barra di stato trasparente (icone vecchie): la striscia vuota è in fondo e la barretta Home è lì dentro */
+  H.classList.toggle('sastrip',port&&I.t>0&&gap>=40);
+  /* barra di stato scura (icone nuove): la pagina arriva in fondo; se iOS non dà il margine della barretta Home, lo mettiamo noi */
+  H.classList.toggle('sahome',port&&I.t===0&&I.b<12&&sh>=812)};
 
  const refit=()=>{if(!sa()||window.innerHeight>=mx-4)return;const app=document.querySelector('.app'),nav=document.getElementById('nav');if(!app)return;
   const st=app.scrollTop;app.style.display='none';void app.offsetHeight;app.style.display='';if(nav){nav.style.display='none';void nav.offsetHeight;nav.style.display=''}app.scrollTop=st;
@@ -19,4 +26,4 @@
  window.addEventListener('resize',()=>{if(window.innerHeight>mx&&!document.querySelector('input:focus,textarea:focus'))mx=window.innerHeight;strip()});
  document.addEventListener('focusout',e=>{if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName))setTimeout(refit,140)});
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(refit,140)});
- strip()}
+ if(document.body)strip();else addEventListener('DOMContentLoaded',strip)}
