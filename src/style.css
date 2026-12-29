@@ -1874,3 +1874,7 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 /* passaggio dalla pagina di apertura alla home: sfumatura in bianco */
 #wfade{position:fixed;inset:0;z-index:200;background:#fff;opacity:0;pointer-events:all;transition:opacity .45s ease-in}
 #wfade.in{opacity:1}#wfade.out{opacity:0;transition:opacity .8s ease-out;pointer-events:none}
+/* pulsante ufficiale «Accedi con Google» (linee guida di Google: tema chiaro, logo G a colori, Roboto Medium 14, bordo #747775, forma a pillola) */
+.gsi-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:320px;height:40px;margin:6px auto 0;padding:0 12px;
+ border:1px solid #747775;border-radius:20px;background:#fff;color:#1f1f1f;font:500 14px/20px Roboto,Arial,sans-serif;letter-spacing:.25px;cursor:pointer;-webkit-text-stroke:0;text-transform:none}
+.gsi-btn:active{background:#f2f2f2}.gsi-btn .gsi-g{width:20px;height:20px;flex:none}

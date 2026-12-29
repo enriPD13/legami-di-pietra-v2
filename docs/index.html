@@ -14,7 +14,7 @@
 <link rel="icon" href="img/icon-192.png">
 <title>Legami di Pietra</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Metamorphous&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Metamorphous&family=Roboto:wght@500&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* ===== GRAFICA: tutto lo stile dell'interfaccia (inserito da tools/build.py dentro <style> di head.html) ===== */
 /* VOICE: fiaba eroica notturna, giocosa ma preziosa
@@ -1892,14 +1892,18 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 /* passaggio dalla pagina di apertura alla home: sfumatura in bianco */
 #wfade{position:fixed;inset:0;z-index:200;background:#fff;opacity:0;pointer-events:all;transition:opacity .45s ease-in}
 #wfade.in{opacity:1}#wfade.out{opacity:0;transition:opacity .8s ease-out;pointer-events:none}
+/* pulsante ufficiale «Accedi con Google» (linee guida di Google: tema chiaro, logo G a colori, Roboto Medium 14, bordo #747775, forma a pillola) */
+.gsi-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:320px;height:40px;margin:6px auto 0;padding:0 12px;
+ border:1px solid #747775;border-radius:20px;background:#fff;color:#1f1f1f;font:500 14px/20px Roboto,Arial,sans-serif;letter-spacing:.25px;cursor:pointer;-webkit-text-stroke:0;text-transform:none}
+.gsi-btn:active{background:#f2f2f2}.gsi-btn .gsi-g{width:20px;height:20px;flex:none}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1094 · aggiornato il 29/12/2026 21:12</div>
+<div id="verTag">v2.1095 · aggiornato il 29/12/2026 21:33</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261229211221';if(location.protocol==='file:')return;
+(function(){var B='20261229213353';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -8919,7 +8923,7 @@ async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
  try{await OL.delUser()}catch(e){toast('Per eliminare l\'account Google dal gioco serve un nuovo accesso: esci, rientra e riprova');return}
  S.cloud={};save0();toast('Account e dati online eliminati: i progressi restano su questo telefono');olRender()}
 function olHTML(){if(!olOn())return'';const C=olS();
- if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai e i tuoi punteggi; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="btn wide" id="olIn">Accedi con Google</button></div>`;
+ if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai e i tuoi punteggi; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="gsi-btn" id="olIn" aria-label="Accedi con Google"><svg class="gsi-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Accedi con Google</span></button></div>`;
  const ok=C.ok?new Date(C.ok).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'non ancora';
  return`<div class="olbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
   <div class="row2"><button type="button" class="btn2" id="olLb">Classifiche</button><button type="button" class="btn2" id="olUp">Salva ora</button></div>
@@ -8942,7 +8946,7 @@ if(olOn())setTimeout(()=>{if(!window.__NODRAGON||window.__CLMOCK)olInit()},1500)
 /* ================= PROFILO GIOCATORE (dic 2026) =================
    Toccando il badge del livello si apre il profilo: immagine scelta tra le eroine e le reclute sbloccate (anello = avanzamento del livello),
    livello e PE, nome (quello online se c'è un account, altrimenti locale), motto scelto da una lista, ID amico (solo con account),
-   risultati, prossimi premi, classifiche e account. La spiegazione dei PE è nella Guida › Premi e progressi.
+   risultati, prossimi premi, classifiche e account. La spiegazione dei PE è nella Guida › Premi e progressi (niente pulsante nel profilo).
    Il badge della pagina principale mostra la stessa immagine accanto al livello. Dati: S.prof = {av, nome, motto}. */
 const PF_MOTTI=['Piacere!','Pronta all\'avventura','Una gemma alla volta','Collezionista di pietre','Nessun boss mi spaventa','Amo le catene lunghe',
  'Anello chiuso o niente','Cerco compagni di viaggio','Squadra che vince non si cambia','Viaggio nel tempo per hobby','Oggi si scende agli Inferi','Fusione dopo fusione'];
@@ -8968,14 +8972,13 @@ plOpen=function(){const p=plS(),need=PLXP(p.lv),pc=p.lv>=PL_MAX?100:Math.round(p
   <button type="button" class="pfpill pfname" id="pfNm"><span>${esc(pfName())}</span><span class="pfed">✎</span></button>
   <button type="button" class="pfpill pfmot" id="pfMo">${esc(P.motto||PF_MOTTI[0])}</button>
   <div class="pfst">${st.map(([n,v])=>`<div><b>${esc(String(v))}</b><small>${n}</small></div>`).join('')}</div>
-  <div class="pfbtns">${typeof olOn==='function'&&olOn()?`<button type="button" class="pfbtn" id="pfLb"><span>🏆</span>Classifiche</button>`:''}<button type="button" class="pfbtn" id="pfGd"><span>✨</span>Come si sale</button></div>
+  <div class="pfbtns">${typeof olOn==='function'&&olOn()?`<button type="button" class="pfbtn" id="pfLb"><span>🏆</span>Classifiche</button>`:''}</div>
   <details class="pfnext"><summary>Prossimi premi di livello</summary>${nx.map(L=>`<p class="note"><b>Livello ${L}</b>: ${plRw(L).map(r=>esc(r.t)).join(' · ')}</p>`).join('')}</details>
   ${typeof olHTML==='function'?olHTML():''}</div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;if(typeof olBind==='function')olBind();
  $('pfAv').onclick=pfPickAv;$('pfMo').onclick=pfPickMotto;
  $('pfNm').onclick=()=>{if(typeof OLU!=='undefined'&&OLU)olName();else pfLocalName()};
- if($('pfLb'))$('pfLb').onclick=()=>olBoards();
- $('pfGd').onclick=()=>{closeModal();nfxGuide('pre')}}
+ if($('pfLb'))$('pfLb').onclick=()=>olBoards();}
 function pfPickAv(){const L=pfAvList(),av=pfAv();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Immagine del profilo</h2><p class="note">Scegli tra le eroine e le reclute che hai sbloccato.</p>
  <div class="pfgrid">${L.map(h=>`<button type="button" class="pfch${h.id===av?' on':''}" data-av="${h.id}" style="--cc:${CLSC[h.cls]||'#e8b85a'}"><i style="background-image:url('${pfImg(h.id)}')"></i><small>${esc(h.name)}</small></button>`).join('')}</div>`;

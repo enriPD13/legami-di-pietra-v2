@@ -1,7 +1,7 @@
 /* ================= PROFILO GIOCATORE (dic 2026) =================
    Toccando il badge del livello si apre il profilo: immagine scelta tra le eroine e le reclute sbloccate (anello = avanzamento del livello),
    livello e PE, nome (quello online se c'è un account, altrimenti locale), motto scelto da una lista, ID amico (solo con account),
-   risultati, prossimi premi, classifiche e account. La spiegazione dei PE è nella Guida › Premi e progressi.
+   risultati, prossimi premi, classifiche e account. La spiegazione dei PE è nella Guida › Premi e progressi (niente pulsante nel profilo).
    Il badge della pagina principale mostra la stessa immagine accanto al livello. Dati: S.prof = {av, nome, motto}. */
 const PF_MOTTI=['Piacere!','Pronta all\'avventura','Una gemma alla volta','Collezionista di pietre','Nessun boss mi spaventa','Amo le catene lunghe',
  'Anello chiuso o niente','Cerco compagni di viaggio','Squadra che vince non si cambia','Viaggio nel tempo per hobby','Oggi si scende agli Inferi','Fusione dopo fusione'];
@@ -27,14 +27,13 @@ plOpen=function(){const p=plS(),need=PLXP(p.lv),pc=p.lv>=PL_MAX?100:Math.round(p
   <button type="button" class="pfpill pfname" id="pfNm"><span>${esc(pfName())}</span><span class="pfed">✎</span></button>
   <button type="button" class="pfpill pfmot" id="pfMo">${esc(P.motto||PF_MOTTI[0])}</button>
   <div class="pfst">${st.map(([n,v])=>`<div><b>${esc(String(v))}</b><small>${n}</small></div>`).join('')}</div>
-  <div class="pfbtns">${typeof olOn==='function'&&olOn()?`<button type="button" class="pfbtn" id="pfLb"><span>🏆</span>Classifiche</button>`:''}<button type="button" class="pfbtn" id="pfGd"><span>✨</span>Come si sale</button></div>
+  <div class="pfbtns">${typeof olOn==='function'&&olOn()?`<button type="button" class="pfbtn" id="pfLb"><span>🏆</span>Classifiche</button>`:''}</div>
   <details class="pfnext"><summary>Prossimi premi di livello</summary>${nx.map(L=>`<p class="note"><b>Livello ${L}</b>: ${plRw(L).map(r=>esc(r.t)).join(' · ')}</p>`).join('')}</details>
   ${typeof olHTML==='function'?olHTML():''}</div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;if(typeof olBind==='function')olBind();
  $('pfAv').onclick=pfPickAv;$('pfMo').onclick=pfPickMotto;
  $('pfNm').onclick=()=>{if(typeof OLU!=='undefined'&&OLU)olName();else pfLocalName()};
- if($('pfLb'))$('pfLb').onclick=()=>olBoards();
- $('pfGd').onclick=()=>{closeModal();nfxGuide('pre')}}
+ if($('pfLb'))$('pfLb').onclick=()=>olBoards();}
 function pfPickAv(){const L=pfAvList(),av=pfAv();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Immagine del profilo</h2><p class="note">Scegli tra le eroine e le reclute che hai sbloccato.</p>
  <div class="pfgrid">${L.map(h=>`<button type="button" class="pfch${h.id===av?' on':''}" data-av="${h.id}" style="--cc:${CLSC[h.cls]||'#e8b85a'}"><i style="background-image:url('${pfImg(h.id)}')"></i><small>${esc(h.name)}</small></button>`).join('')}</div>`;
