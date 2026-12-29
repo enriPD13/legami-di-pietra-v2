@@ -1871,3 +1871,6 @@ body.full #v-home.on{padding-bottom:calc(34px + max(0px,env(safe-area-inset-bott
 #v-home .logo.logoimg{width:min(86%,370px);margin:0 0 18px}
 #v-home #play{margin-bottom:0}
 body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-bottom) - 18px))}
+/* passaggio dalla pagina di apertura alla home: sfumatura in bianco */
+#wfade{position:fixed;inset:0;z-index:200;background:#fff;opacity:0;pointer-events:all;transition:opacity .45s ease-in}
+#wfade.in{opacity:1}#wfade.out{opacity:0;transition:opacity .8s ease-out;pointer-events:none}

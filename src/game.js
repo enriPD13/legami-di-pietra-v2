@@ -532,7 +532,10 @@ function evShop(o){const ov=$('pkov'),pg=ov.querySelector('.ntcas'),sc=pg?pg.scr
  ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.filter(S_=>S_.items.length).map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.ntcas').scrollTop=sc;$('evBack').onclick=o.back;
  ov.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>o.buy(b.dataset.ev))}
-$('play').onclick=()=>show('lobby');
+$('play').onclick=()=>{/* passaggio alla home: sfuma in bianco, cambia pagina, poi il bianco svanisce */
+ if(window.__NODRAGON||matchMedia('(prefers-reduced-motion: reduce)').matches){show('lobby');return}
+ if(document.getElementById('wfade'))return;const w=document.createElement('div');w.id='wfade';document.body.appendChild(w);
+ requestAnimationFrame(()=>w.classList.add('in'));setTimeout(()=>{show('lobby');requestAnimationFrame(()=>{w.classList.remove('in');w.classList.add('out')});setTimeout(()=>w.remove(),900)},480)};
 ['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
 /* dialoghi */
 const OWL='<svg viewBox="0 0 80 80"><ellipse cx="40" cy="48" rx="24" ry="26" fill="#8a6a4a"/><ellipse cx="40" cy="54" rx="15" ry="17" fill="#e8d3a0"/><path d="M18 30l6-14 10 10M62 30l-6-14-10 10" fill="#8a6a4a"/><circle cx="30" cy="36" r="10" fill="#fff"/><circle cx="50" cy="36" r="10" fill="#fff"/><circle cx="30" cy="37" r="5" fill="#1a1030"/><circle cx="50" cy="37" r="5" fill="#1a1030"/><path d="M24 27h12M44 27h12" stroke="#4a3a2a" stroke-width="3"/><path d="M37 44l3 6 3-6z" fill="#e8a03a"/><path d="M28 60q-4 6 0 10M52 60q4 6 0 10" stroke="#6a4a2a" stroke-width="2" fill="none"/><circle cx="54" cy="37" r="11" fill="none" stroke="#e8b85a" stroke-width="2"/></svg>';
