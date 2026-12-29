@@ -157,7 +157,7 @@ const RC_EL={1:'fire',2:'water',3:'earth',4:'light'};
 function rcPh(name,cls,W,H,card){try{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),col=CLSC[cls],r=Math.min(W,H)*.36;
  if(card){x.fillStyle='#1c1238';x.fillRect(0,0,W,H)}
  x.beginPath();x.arc(W/2,H*.45,r,0,7);x.fillStyle=col;x.fill();x.lineWidth=r*.08;x.strokeStyle='#ffe7a8';x.stroke();
- x.fillStyle='#fff';x.font=`700 ${r*1.1}px Cinzel,serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(name.replace(/^(Prof\.|Agente|Re|Capitano) /,'')[0],W/2,H*.47);
+ x.fillStyle='#fff';x.font=`900 ${r*1.1}px Nunito,sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(name.replace(/^(Prof\.|Agente|Re|Capitano) /,'')[0],W/2,H*.47);
  if(card){x.font=`700 ${W*.075}px Nunito,sans-serif`;x.fillText(name,W/2,H*.86,W*.9)}return c.toDataURL('image/png')}catch(_){return''}}
 /* reclute con la grafica vera: chibi di battaglia spr_rc_<id>.webp, carta hero_<id>Card.jpg, ritratto pt_<id>.jpg
    sup:1 → Mossa Suprema con scena sup_<id>.jpg (effetto in supreme.js), v1:1 → Variante 1 con v1_<id>Card.jpg e spr_rc_<id>_v1.webp */
