@@ -1855,7 +1855,3 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 @media (prefers-reduced-motion:reduce){#ldgem i{animation:none}}
 /* ---- barra in basso su iPhone (app dalla schermata Home): vedi src/schermo.js ---- */
 html.sastrip{--sb:0px}
-/* prova: barra delle icone dentro la striscia che iOS riserva in fondo (attivabile toccando 3 volte la versione, vedi schermo.js) */
-html.sastrip.saexp .app{bottom:calc(-1 * var(--gapb,0px))!important}
-html.sastrip.saexp nav{bottom:calc(-1 * var(--gapb,0px))!important;padding-bottom:20px!important}
-body.full:has(#v-lobby.on) #verTag{pointer-events:auto;cursor:default}/* tre tocchi: prova della striscia (schermo.js) */
