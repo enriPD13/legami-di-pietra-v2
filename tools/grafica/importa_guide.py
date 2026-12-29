@@ -4,15 +4,15 @@
 import os,sys
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));D=os.path.join(R,'docs','img')
-G={'inferi':['dante','virgilio','caronte'],'viaggi':['fogg','passepartout']};PRE={'inferi':'inf','viaggi':'via'}
+G={'inferi':['dante','virgilio','caronte'],'viaggi':['fogg','passepartout'],'eventi':['kairos','kronos']};PRE={'inferi':'inf','viaggi':'via','eventi':'evt'}
 ses=None
 def cut(im,k):
     global ses
     from rembg import remove,new_session
     ses=ses or new_session('isnet-general-use')
     c=remove(im,session=ses);a=c.getchannel('A').point(lambda v:0 if v<24 else v);c.putalpha(a)
-    x0,y0,x1,y1=a.getbbox();h=round((y1-y0)*{'caronte':.78,'fogg':.5,'passepartout':.5}.get(k,.62))
-    if k in ('fogg','passepartout'):# figure larghe (orologio, borse): ritaglio stretto attorno alla testa, così nel dialogo appaiono grandi come le altre
+    x0,y0,x1,y1=a.getbbox();h=round((y1-y0)*{'caronte':.78,'fogg':.5,'passepartout':.5,'kairos':.36,'kronos':.5}.get(k,.62))
+    if k in ('fogg','passepartout','kairos','kronos'):# figure larghe (orologio, borse): ritaglio stretto attorno alla testa, così nel dialogo appaiono grandi come le altre
         hb=a.crop((x0,y0,x1,y0+round(h*.35))).getbbox();cx=x0+(hb[0]+hb[2])//2;w=round(h*.95);x0,x1=max(0,cx-w//2),min(c.width,cx+w//2)
     c=c.crop((x0,y0,x1,y0+h))
     return c.resize((round(c.width*420/c.height),420),Image.LANCZOS)

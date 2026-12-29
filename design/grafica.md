@@ -259,3 +259,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 29/12/2026: titolo-logo nella pagina di apertura (docs/img/logo_titolo.webp da art-raw/logo/logo_titolo.png con tools/grafica/importa_logo.py: rembg per il soggetto + alfa dalla luminosità per i bagliori), con pulsazione lenta a doppio battito (2,6 s, ferma con «riduci movimento»).
 - 29/12/2026: pagina di apertura: tolta l'introduzione, logo più piccolo (max 370px) e più in basso, Gioca e versione più in basso, sfondo alzato di poco (background-size auto 108%, posizione 85%).
 - 29/12/2026: «Gioca» non stacca più di colpo: la pagina sfuma in bianco (0,45 s), cambia, poi il bianco svanisce sulla home (0,8 s). Niente sfumatura con «riduci movimento».
+- 29/12/2026: Kairos e Kronos (art-raw/eventi, importa_guide.py): pt_kairos/pt_kronos.png scontornati per i dialoghi, evt_<k>_carta.jpg carte Speciali.
