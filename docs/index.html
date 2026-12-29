@@ -1884,14 +1884,19 @@ html.sahome{--sb:20px}
  12%{transform:scale(1.035);filter:drop-shadow(0 6px 14px #b06aff88) brightness(1.08)}24%{transform:scale(1.005)}
  36%{transform:scale(1.03);filter:drop-shadow(0 6px 14px #b06aff77) brightness(1.06)}55%{transform:scale(1);filter:drop-shadow(0 6px 10px #0009) brightness(1)}}
 @media (prefers-reduced-motion:reduce){#v-home .logoimg img{animation:none}}
+/* pagina di apertura (29/12/2026): niente introduzione, logo più piccolo e più in basso, Gioca e versione più in basso, sfondo un po' più in alto */
+body.full #v-home.on{padding-bottom:calc(34px + max(0px,env(safe-area-inset-bottom) - 14px));background-size:auto 108%;background-position:center 85%}
+#v-home .logo.logoimg{width:min(86%,370px);margin:0 0 18px}
+#v-home #play{margin-bottom:0}
+body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-bottom) - 18px))}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1086 · aggiornato il 29/12/2026 20:31</div>
+<div id="verTag">v2.1087 · aggiornato il 29/12/2026 20:35</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261229203120';if(location.protocol==='file:')return;
+(function(){var B='20261229203546';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -1899,7 +1904,7 @@ html.sahome{--sb:20px}
 <div class="app">
 <header><h1 id="ttl">Valle delle Lucciole</h1><span class="cur"><span class="gold"><span class="coin"></span><span id="goldv">0</span></span><span class="gold dgem"><i class="dia"></i><span id="diav">0</span></span></span></header>
 
-<section id="v-home" class="on"><h2 class="logo logoimg"><img src="img/logo_titolo.webp" alt="Legami di Pietra" width="900" height="591" decoding="async"></h2><p>Le Pietre Spirituali sono andate in frantumi. Quattro eroine partono dalla Valle delle Lucciole per riunirle.</p><button class="btn" id="play" type="button">Gioca</button></section>
+<section id="v-home" class="on"><h2 class="logo logoimg"><img src="img/logo_titolo.webp" alt="Legami di Pietra" width="900" height="591" decoding="async"></h2><button class="btn" id="play" type="button">Gioca</button></section>
 
 <section id="v-lobby"><div class="lob">
  <div class="top" id="topbar"><div class="res" id="res"></div>

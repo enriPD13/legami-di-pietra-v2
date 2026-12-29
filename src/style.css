@@ -1866,3 +1866,8 @@ html.sahome{--sb:20px}
  12%{transform:scale(1.035);filter:drop-shadow(0 6px 14px #b06aff88) brightness(1.08)}24%{transform:scale(1.005)}
  36%{transform:scale(1.03);filter:drop-shadow(0 6px 14px #b06aff77) brightness(1.06)}55%{transform:scale(1);filter:drop-shadow(0 6px 10px #0009) brightness(1)}}
 @media (prefers-reduced-motion:reduce){#v-home .logoimg img{animation:none}}
+/* pagina di apertura (29/12/2026): niente introduzione, logo più piccolo e più in basso, Gioca e versione più in basso, sfondo un po' più in alto */
+body.full #v-home.on{padding-bottom:calc(34px + max(0px,env(safe-area-inset-bottom) - 14px));background-size:auto 108%;background-position:center 85%}
+#v-home .logo.logoimg{width:min(86%,370px);margin:0 0 18px}
+#v-home #play{margin-bottom:0}
+body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-bottom) - 18px))}
