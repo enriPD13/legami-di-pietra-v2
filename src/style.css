@@ -1847,3 +1847,9 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .pfch.on i{box-shadow:0 0 0 3px #39ff6a,0 0 12px #39ff6a}.pfch small{font-size:10px;line-height:1.1;max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pfmots{display:flex;flex-direction:column;gap:8px;align-items:center;max-height:62vh;overflow-y:auto}
 .pfmots .pfpill{padding:8px 16px}.pfmots .pfpill.on{border-color:#39ff6a;box-shadow:0 0 8px #39ff6a88}
+/* ---- carica.js: attesa del pacchetto di immagini ---- */
+#ldgem{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#0c0718aa;pointer-events:all}
+#ldgem i{width:54px;height:48px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:linear-gradient(160deg,#f4e4ff,#b06aff 45%,#4a1a9a);animation:ldspin 1s linear infinite;filter:drop-shadow(0 0 12px #c08aff)}
+#ldgem small{font:800 13px Nunito;color:#e9dcff}
+@keyframes ldspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#ldgem i{animation:none}}
