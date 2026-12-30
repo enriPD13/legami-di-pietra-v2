@@ -225,21 +225,34 @@ function bar(x,y,w,h,v,col,lbl){ctx.fillStyle='#000a';ctx.beginPath();ctx.roundR
  if(lbl){ctx.font='800 13px Nunito';ctx.fillStyle='#fff';ctx.textAlign='center';ctx.fillText(lbl,x+w/2,y+h-2)}}
 function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);shake*=.85;if(shake<.5)shake=0}
  scene();
-/* nome del nemico sempre intero dentro lo schermo: si rimpicciolisce fino al 72%, poi va su due righe; il centro si sposta
-   quanto basta perché non esca dai bordi (dic 2026) */
-function foeName(n,x,y,boss){const f0=boss?16:13,mx=W-16;let fs=f0,ls=[n];const fnt=z=>ctx.font=`400 ${z}px Metamorphous, Nunito`,wd=a=>Math.max(...a.map(l=>ctx.measureText(l).width));
- fnt(fs);while(wd(ls)>mx*.62&&fs>f0*.72){fs-=.5;fnt(fs)}
- if(wd(ls)>mx*.62&&n.includes(' ')){const w=n.split(' ');let b=[n],bw=1e9;for(let i=1;i<w.length;i++){const c=[w.slice(0,i).join(' '),w.slice(i).join(' ')],v=wd(c);if(v<bw){bw=v;b=c}}ls=b;fs=f0*.86;fnt(fs);while(wd(ls)>mx*.62&&fs>9){fs-=.5;fnt(fs)}}
- const hw=wd(ls)/2,cx=Math.max(8+hw,Math.min(W-8-hw,x));ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000c';ctx.fillStyle='#fff';ctx.lineJoin='round';
- ls.forEach((l,i)=>{const yy=y-(ls.length-1-i)*(fs+2);ctx.strokeText(l,cx,yy);ctx.fillText(l,cx,yy)})}
+/* etichette dei nemici (nome, barra della vita, turni, debolezza) disegnate dopo tutti i nemici, così nessun corpo le copre.
+   Il nome si rimpicciolisce fino al 72% e poi va su due righe, entro lo spazio che lascia il vicino; se due etichette si
+   toccano ancora, quella del nemico più indietro sale sopra l'altra. Mai fuori dai bordi (dic 2026) */
+function nameLay(n,mx,boss){const f0=boss?16:13;let fs=f0,ls=[n];const fnt=z=>ctx.font=`400 ${z}px Metamorphous, Nunito`,wd=a=>Math.max(...a.map(l=>ctx.measureText(l).width));
+ fnt(fs);while(wd(ls)>mx&&fs>f0*.72){fs-=.5;fnt(fs)}
+ if(wd(ls)>mx&&n.includes(' ')){const w=n.split(' ');let b=[n],bw=1e9;for(let i=1;i<w.length;i++){const c=[w.slice(0,i).join(' '),w.slice(i).join(' ')],v=wd(c);if(v<bw){bw=v;b=c}}ls=b;fs=f0*.86;fnt(fs);while(wd(ls)>mx&&fs>9){fs-=.5;fnt(fs)}}
+ return{ls,fs,w:wd(ls)}}
+function foeLabels(list){const L=list.map(f=>{const bw=Math.min(128,Math.max(74,f.h*.75));return{f,bw,gx:Math.max(bw/2+22,Math.min(W-bw/2-22,f.x)),top:f.y-f.h-4,dy:0}});
+ L.forEach(a=>{let mx=W*.62;L.forEach(b=>{const d=Math.abs(b.gx-a.gx);if(b!==a&&Math.abs(b.top-a.top)<70&&d>=(a.bw+b.bw)/2+44)mx=Math.min(mx,d-10)/* se le barre si toccano le etichette vanno comunque una sopra l'altra: il nome può restare largo */});
+  a.nm=nameLay(String(a.f.n).toUpperCase(),Math.max(84,mx),a.f.boss);a.w=Math.max(a.nm.w,a.bw+44);a.h=a.nm.fs+(a.nm.ls.length-1)*(a.nm.fs+2)+28});
+ const box=a=>({x0:a.gx-a.w/2,x1:a.gx+a.w/2,y1:a.top+5+a.dy,y0:a.top+5+a.dy-a.h});
+ /* ostacoli fissi: il tondo dell'abilità speciale del nemico (nemici_fx.js) e i tondi sopra gli eroi */
+ const ob=[];foes.forEach(f=>{if(!f.dead&&f.nx){const x=Math.min(W-20,f.x+f.h*.34),y=f.y-f.h+22;ob.push({x0:x-18,x1:x+18,y0:y-18,y1:y+18})}});
+ (typeof TEAM!=='undefined'?TEAM:[]).forEach(h=>{if(h&&h.pos){const[x,y]=h.pos;ob.push({x0:x-44,x1:x+44,y0:y-112,y1:y-84})}});
+ for(let it=0;it<8;it++){let mv=0;L.forEach(a=>ob.forEach(B=>{const A=box(a);if(A.x0<B.x1+3&&B.x0<A.x1+3&&A.y0<B.y1+2&&B.y0<A.y1+2){a.dy-=A.y1-B.y0+2;mv=1}}));L.forEach(a=>L.forEach(b=>{if(a===b||a.f.y>b.f.y||(a.f.y===b.f.y&&L.indexOf(a)>L.indexOf(b)))return;const A=box(a),B=box(b);
+   if(A.x0<B.x1+4&&B.x0<A.x1+4&&A.y0<B.y1+3&&B.y0<A.y1+3){a.dy-=A.y1-B.y0+3;mv=1}}));if(!mv)break}
+ L.forEach(a=>{const f=a.f,top=a.top+a.dy,{gx,bw}=a,{ls,fs}=a.nm,hw=a.nm.w/2,cx=Math.max(8+hw,Math.min(W-8-hw,gx));
+  ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000c';ctx.fillStyle='#fff';ctx.lineJoin='round';ctx.font=`400 ${fs}px Metamorphous, Nunito`;
+  ls.forEach((l,i)=>{const yy=top-20-(ls.length-1-i)*(fs+2);ctx.strokeText(l,cx,yy);ctx.fillText(l,cx,yy)});
+  bar(gx-bw/2+10,top-14,bw-10,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(gx-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(f.turns,gx-bw/2-6,top-4);
+  if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const an=Math.PI/3*q;ctx.lineTo(gx+bw/2+12+7*Math.cos(an),top-9+7*Math.sin(an))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}})}
  const tf=curTarget();
  foes.slice().sort((a,b)=>a.y-b.y).forEach(f=>{f.hit=Math.max(0,f.hit-.06);if(f.dead>0&&f.dead<1)f.dead+=.05;f.in=Math.min(1,f.in+.04);const ea=f.atkA;f.atkA=Math.max(0,ea-.05);if(f.dead>=1)return;
   const k=f.dead>0?1-f.dead:1,x=f.x-Math.sin(ea*Math.PI)*80;
   if(f===tf&&!f.dead&&alive().length>1){ctx.save();ctx.translate(f.x,f.y);ctx.strokeStyle='#ff5a6a';ctx.lineWidth=3;ctx.setLineDash([10,8]);ctx.lineDashOffset=-t*.5;ctx.beginPath();ctx.ellipse(0,0,f.h*.36,12,0,0,7);ctx.stroke();ctx.restore()/* l'anello gira sul terreno: scorrono i tratti, l'ellisse resta piatta */}
   sprite(f,x,f.y,k);
-  if(!f.dead){const top=f.y-f.h-4,bw=Math.min(128,Math.max(74,f.h*.75));foeName(String(f.n).toUpperCase(),f.x,top-20,f.boss);
-   bar(f.x-bw/2+10,top-14,bw-10,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(f.x-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.fillText(f.turns,f.x-bw/2-6,top-4);
-   if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const a=Math.PI/3*q;ctx.lineTo(Math.min(W-9,f.x+bw/2+12)+7*Math.cos(a),top-9+7*Math.sin(a))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}}});
+  });
+ foeLabels(foes.filter(f=>!f.dead));
  TEAM.map((h,i)=>i).sort((a,b)=>TEAM[a].pos[1]-TEAM[b].pos[1]).forEach(i=>{const h=TEAM[i],[x,y]=h.pos;h.lunge=Math.max(0,h.lunge-.06);h.hit=Math.max(0,h.hit-.05);const L=Math.sin(h.lunge*Math.PI);
   ctx.fillStyle='#0007';ctx.beginPath();ctx.ellipse(x+L*60,y+2,30,7,0,0,7);ctx.fill();supRing(h,x+L*60,y);
   if(h.img.complete&&h.img.naturalWidth){const s=Math.min(100/h.img.naturalHeight,150/h.img.naturalWidth)*(HSZ[h.id]||1)*chibiSc(h.img),br=1+Math.sin(t/14+i)*.02;ctx.save();ctx.translate(x+L*60+(h.hit?Math.sin(t)*4:0),y);ctx.scale(s*(1/br),s*br);ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight);if(h.hit>0){ctx.globalAlpha=Math.min(.8,h.hit);ctx.globalCompositeOperation='lighter';ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight)}ctx.restore()}
