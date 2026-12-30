@@ -23,11 +23,21 @@ async def main():
       if await ev("!S.pr.g"):break
       await ev("(()=>{const g=S.pr.g,D=prDf(g);const c=[...Array(D.W*D.H).keys()].find(c=>!g.o.includes(c)&&!g.m.includes(c));if(c!=null)prTap(c)})();0");await pg.wait_for_timeout(15)
     await pg.wait_for_timeout(250)
-  f0=await ev("ntS().fi||0");await win(0);ok(await ev("ntS().fi")==f0+20 and await ev("S.pr.n===1&&S.pr.cr===1&&S.pr.wins[0]===1&&prOpen(1)&&!prOpen(2)"),'premi del Facile');ok(await pg.locator('.prrs').count()==1,'risultato')
-  await win(1,2);ok(await ev("prOpen(2)&&S.pr.n===2"),'Medio con due errori')
+  f0=await ev("ntS().fi||0");await win(0);ok(await ev("ntS().fi")==f0+5 and await ev("S.pr.cr===1&&S.pr.wins[0]===1&&prOpen(1)&&!prOpen(2)"),'premi del Facile');ok(await pg.locator('.prrs').count()==1,'risultato')
+  await win(1,2);ok(await ev("prOpen(2)&&S.pr.cr===2"),'Medio con due errori')
   await win(2);ok(await ev("owned(PR_HERO)&&S.inv.some(x=>x.id>=90300&&x.id<=90307)"),'Ossidiana e pezzo del set')
-  f1=await ev("ntS().fi");await win(0);ok(await ev("ntS().fi")==f1 and await ev("S.pr.cr===3"),'quarta vittoria senza premio')
-  await ev("S.pr.n=0;S.pr.cr=4;0");c0=await ev("S.inv.length+Object.values(ensureC().cards).reduce((a,x)=>a+x,0)+JSON.stringify(S.heroes.ossidiana).length");await win(0);ok(await ev("S.pr.cr===0"),'dono del Sigillo')
+  await ev("S.pr.cr=19;0");c0=await ev("S.inv.length");await win(0);ok(await ev("S.pr.cr===0") and await pg.locator('#prAg').inner_text()!='','dono del Sigillo')
+  # ingressi: spesi all'inizio, cambio gratis se non toccata, acquisti, ricarica, recupero, forzieri, vecchi salvataggi
+  await ev("S.pr.g=null;S.pr.l=2;S.pr.t=Date.now();S.pr.bn=0;S.dia=1000;prHome();0");await pg.click('[data-d="0"]');ok(await ev("S.pr.l===1&&!!S.pr.g"),'ingresso speso')
+  await ev("prHome();0");await pg.click('[data-d="1"]');ok(await ev("S.pr.l===1&&S.pr.g.d===1"),'cambio senza pagare')
+  await pg.click('.prc[data-c="20"]');await ev("prHome();0");await pg.click('[data-d="1"]');ok(await ev("S.pr.l===1&&S.pr.g.o.length>0"),'ripresa gratis')
+  await ev("prHome();0");await pg.click('[data-d="0"]');ok(await ev("S.pr.l===1&&S.pr.g.d===1"),'chiede prima di lasciare');await pg.click('#prSi');ok(await ev("S.pr.l===0&&S.pr.g.d===0"),'nuova cripta a pagamento')
+  await ev("S.pr.g=null;prHome();0");await pg.click('[data-d="0"]');ok(await ev("S.pr.l===0&&!S.pr.g"),'senza ingressi')
+  await pg.click('#prBy');ok(await ev("S.pr.l===5&&S.dia===950"),'primo acquisto');await pg.click('#prBy');ok(await ev("S.pr.l===10&&S.dia===850") and await pg.locator('#prBy').is_disabled(),'secondo acquisto')
+  ok(await ev("(S.pr.l=0,S.pr.t=Date.now()-3*PR_MS-5,prS().l)")==3 and await ev("(S.pr.l=39,S.pr.t=Date.now()-9*PR_MS,prS().l)")==40,'ricarica')
+  ok(await ev("(()=>{const r=Math.random;let o=[];for(const v of [.1,.9]){S.pr.l=3;S.pr.cr=0;S.pr.g={d:0,m:[1],o:[],f:[],h:[],t:9};Math.random=()=>v;const R=prWin(S.pr.g);o.push(S.pr.l+':'+!!R.back)}Math.random=r;return o.join()})()")=='4:true,3:false','ingresso recuperato')
+  ok(await ev("QCHEST.every(C=>C.rw().filter(r=>r.k==='ing').length===1)"),'forzieri')
+  ok(await ev("(()=>{S.pr={dd:dToday(),n:2,wins:[1,0,0],best:[9,0,0],cr:3,g:null,gd:null,dl:0,dw:0,seen:1};const P=prS();return P.l===5&&P.cr===12&&P.n===undefined})()"),'migrazione')
   # abilità, bandierina, vite e sconfitta
   await ev("prK='g';S.pr.g=prNew(2);prPlay();0");await pg.click('.prc[data-c="44"]');await pg.wait_for_timeout(60);n=await ev("S.pr.g.o.length")
   await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(80);await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(80);ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')
@@ -46,7 +56,7 @@ async def main():
   await ev("(()=>{['mulinello','rubina'].forEach(k=>S.heroes[k].own=1);S.team=['brace','mulinello','rubina','aurea'];save()})();0");await pg.reload();await pg.wait_for_timeout(900);ok(await ev("S.team.join()")=='brace,mulinello,rubina,aurea','squadra persa alla riapertura')
   # numero rosso del Casinò: solo ciò che si può giocare davvero, uguale alla somma delle etichette
   bd="(document.querySelector('[data-side=dadi] em').textContent||'0')"
-  await ev("S.nt.l=0;S.nt.t=Date.now();S.nt.g=null;S.ml.l=0;S.ml.t=Date.now();S.ml.g=null;S.pr.dl=dToday();S.pr.n=0;ntBadge();casOpen();0");ok(await ev(bd)=='0' and await pg.locator('.casp').all_text_contents()==['3 premi oggi'],'badge senza partite')
-  await ev("S.nt.l=2;S.ml.l=1;S.pr.dl=0;ntBadge();casOpen();0");ok(await ev(bd)=='4' and await pg.locator('.casp').all_text_contents()==['2 lanci','1 pescata','Cripta del giorno'],'badge: somma')
+  await ev("S.nt.l=0;S.nt.t=Date.now();S.nt.g=null;S.ml.l=0;S.ml.t=Date.now();S.ml.g=null;S.pr.dl=dToday();S.pr.l=0;S.pr.t=Date.now();S.pr.g=null;ntBadge();casOpen();0");ok(await ev(bd)=='0' and await pg.locator('.casp').all_text_contents()==[],'badge senza partite')
+  await ev("S.nt.l=2;S.ml.l=1;S.pr.l=2;S.pr.dl=0;ntBadge();casOpen();0");ok(await ev(bd)=='6' and await pg.locator('.casp').all_text_contents()==['2 lanci','1 pescata','3 partite'],'badge: somma')
   print('err',e);await b.close()
 asyncio.run(main())

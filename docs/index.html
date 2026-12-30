@@ -1961,7 +1961,7 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
  background:linear-gradient(90deg,color-mix(in srgb,var(--ac) 45%,#0a0414) 0%,color-mix(in srgb,var(--ac) 30%,#0a041499) 40%,#0000 74%),var(--bg) center 60%/cover;box-shadow:0 6px 18px #000a,0 0 16px color-mix(in srgb,var(--ac) 45%,transparent)}
 .arc:active{transform:scale(.985)}.arc.vs .arcin{width:52%}
 /* le finestre (squadra, premi, regole, classifiche) stanno sopra la pagina dell'Arena */
-body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{position:relative}
+body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{position:relative}
 .arcin{position:absolute;left:16px;top:0;bottom:0;width:62%;display:flex;flex-direction:column;justify-content:center;gap:3px;text-shadow:0 2px 4px #000,0 0 10px #000a;z-index:2}
 .arcin em{font:800 12.5px Nunito;color:var(--ac2)}.arcin b{font:400 clamp(19px,5.9vw,26px)/1.08 Metamorphous,Nunito,sans-serif;font-synthesis:none;-webkit-text-stroke-width:.03em;text-transform:uppercase}
 .arcin small{font:700 13px/1.25 Nunito}.arcr{margin-top:5px;font:800 13px/1.2 Nunito;color:#ffe7a8}.arcr .arpos{display:inline;font:900 15px Nunito;color:#fff;-webkit-text-stroke-width:0;background:#0008;padding:1px 7px;border-radius:9px;margin-right:3px}
@@ -2224,7 +2224,7 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .prct b{display:block;font:900 20px/1.1 Nunito;text-shadow:0 2px 3px #0009}.prct small{display:block;font:700 13px/1.25 Nunito;color:#ece6ff;margin-top:2px}.prcp{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.prcp u{text-decoration:none;font:800 12px/1 Nunito;padding:4px 7px;border-radius:8px;background:#0007}.prcp .r{background:#ffd23a;color:#3a2400}.prcv{text-align:right}.prcv b{display:flex;align-items:center;justify-content:flex-end;gap:4px;font:900 17px/1.3 Nunito}.prcv .nti{width:22px;height:22px}.prcv .aric{height:36px}.prcv em,.prrb em{font:900 12px/1 Nunito;font-style:normal;display:inline-block;padding:5px 8px;border-radius:9px;background:#5be07a;color:#06240f}
 .prcd.day{grid-template-columns:62px 1fr auto;min-height:82px;background:linear-gradient(90deg,#6a3ac8,#2a1254 75%)}.prcd.day.dn{filter:saturate(.35) brightness(.75)}.prsun{width:56px;height:56px;border-radius:50%;background:var(--pcc) center/contain no-repeat;animation:augira 20s linear infinite}.prlf{padding:0 6px;text-align:center;text-shadow:0 1px 3px #000}.prlf b{font:900 15px/1.2 Nunito;color:#fff}.prlf small{display:block;font:700 12.5px/1.2 Nunito;color:#d8d0ff}
 .prmini{position:relative;display:block;width:96px;height:78px;overflow:hidden;border-radius:12px;background:#0a0818}.prmini i{--x:calc(mod(var(--k),5) + mod(round(down,var(--k)/5,1),2)*.5);position:absolute;left:calc(var(--x)*19px - 4px);top:calc(round(down,var(--k)/5,1)*16.5px - 1px);width:19px;height:23px;background:var(--b) center/100% 100% no-repeat}.prmini i.o{background-size:86%}
-.prft{grid-template-columns:1fr 1.3fr!important}.prcf{width:34px;height:34px;background:var(--pf1) center/contain no-repeat}
+.prft{grid-template-columns:1.15fr 1fr 1.15fr!important}.pring{display:inline-block;width:32px;height:32px;background:var(--pin) center/contain no-repeat}.prcv em.in{display:inline-flex;align-items:center;gap:2px;background:#0008;color:#fff;padding:3px 7px 3px 4px;font-size:14px}.prcv .pring{width:20px;height:20px}.prcr i.pz{filter:grayscale(calc(1 - var(--z))) brightness(calc(.45 + var(--z)*.5));opacity:.85}.prcf{width:34px;height:34px;background:var(--pf1) center/contain no-repeat}
 /* partita */
 .prw.play .nth{grid-template-columns:auto 1fr auto auto;gap:7px;margin:0 2px 4px}.prw.play .ntclose{font-size:28px;padding-bottom:5px}.prhd b{display:block;font:900 17px/1.1 Nunito;color:#fff;text-shadow:0 2px 3px #000}.prpg{display:block;height:11px;margin-top:4px;border-radius:7px;background:#0009;border:1.5px solid #fff6;overflow:hidden}.prpg i{display:block;height:100%;background:linear-gradient(90deg,#7a5aff,#4ae8ff,#eaffff);transform:scaleX(0);transform-origin:0 50%;transition:transform .8s cubic-bezier(.2,1,.3,1)}
 .prcn{display:flex;align-items:center;gap:4px;min-height:42px;padding:2px 10px 2px 5px;border-radius:14px;background:linear-gradient(#2c2554,#120e26);border:2px solid #8af4ff}.prcn i{width:34px;height:34px;background:var(--pgs) center/contain no-repeat}.prcn b{font:900 20px/1 Nunito;color:#fff;font-variant-numeric:tabular-nums}.prcn.tm{padding:2px 9px;border-color:#fff7}.prcn.tm b{font-size:16px;min-width:36px;text-align:center}
@@ -2270,10 +2270,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1164 · aggiornato il 30/12/2026 23:48</div>
+<div id="verTag">v2.1165 · aggiornato il 31/12/2026 00:06</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230234803';if(location.protocol==='file:')return;
+(function(){var B='20261231000634';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -9033,10 +9033,10 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'pes',v:1}])});
 /* ======================= IL CASINÒ: pagina con una tendina per gioco ======================= */
 let casOpenTab='';
 /* cosa c'è da giocare adesso in ogni gioco: n = numero rosso (la somma è quella sull'icona della home), t = etichetta sul banner.
-   Le vittorie con premio della Cripta NON contano: si può sempre giocare, quindi restano un'etichetta dorata senza numero. */
-function casTodo(){const N=ntS(),M=mlS(),L=prLeft(),D=prDayOk(),pl=(n,a,b)=>n+' '+(n===1?a:b);
+   Per la Cripta contano gli ingressi e la Cripta del giorno, che è gratis e a parte. */
+function casTodo(){const N=ntS(),M=mlS(),L=prS().l,D=prDayOk()?1:0,pl=(n,a,b)=>n+' '+(n===1?a:b);
  return{nt:N.l>0?{n:N.l,t:pl(N.l,'lancio','lanci')}:N.g&&N.g.dice?{n:1,t:'Mossa in sospeso'}:null,ml:M.l>0?{n:M.l,t:pl(M.l,'pescata','pescate')}:M.g&&M.g.card?{n:1,t:'Carta da giocare'}:null,
-  pr:D?{n:1,t:'Cripta del giorno'}:L?{n:0,t:pl(L,'premio','premi')+' oggi'}:null}}
+  pr:L+D>0?{n:L+D,t:L?pl(L+D,'partita','partite'):'Cripta del giorno'}:null}}
 function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,fi=N.fi||0;
  const tab=(id,ban,title,stat,body)=>`<details class="castab" data-t="${id}"${casOpenTab===id?' open':''}><summary>${T[id]?`<em class="casp${T[id].n?'':' or'}">${T[id].n?'<i></i>':''}${T[id].t}</em>`:''}${mlArt(ban)?`<img src="img/${ban}" alt="">`:''}<span><b>${title}</b><small>${stat}</small></span></summary><div class="casbody">${body}</div></details>`;
  const ntStat=(ng?'Partita in corso · '+ntLeftTxt(ng)+' alla fine':'Nessuna partita in corso')+' · '+N.l+' lanci',mlStat=(mg?'Scalata in corso · '+mlLeftTxt(mg)+' alla fine':'Nessuna scalata in corso')+' · '+M.l+' pescate';
@@ -9046,8 +9046,8 @@ function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,fi=N.fi||0;
   <div class="casbtns"><button type="button" class="ntbig gold" id="casNt"><i>${ntI('roll')}</i><span><b>${ng?'Continua':'Gioca'}</b><small>${N.l} lanci</small></span></button><button type="button" class="ntbig info" id="casNtR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
  ${tab('ml','cas_banner_ml.jpg','La Scalata del Mulinello',mlStat,`<p>Corsa in vetta con le carte: due tue eroine contro due cordate rivali, e il Mulinello che scende dal monte a buttare giù chi incontra. Alla prima vittoria Mulinello si unisce alla squadra.</p>
   <div class="casbtns"><button type="button" class="ntbig gold" id="casMl"><i>${mlI('pes')}</i><span><b>${mg?'Continua':'Gioca'}</b><small>${M.l} pescate</small></span></button><button type="button" class="ntbig info" id="casMlR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
- ${tab('pr','cas_banner_cr.jpg','La Cripta dei Golem',(prLeft()?prLeft()+(prLeft()===1?' vittoria':' vittorie')+' con premio oggi':'Premi di oggi già presi')+(prDayOk()?' · Cripta del giorno da giocare':''),`<p>Sotto il Casinò c'è una cripta piena di rune, e sotto le lastre dormono i golem. I numeri dicono quanti ne riposano lì accanto: trovali tutti senza svegliarli. Se vinci la cripta Difficile, Ossidiana si unisce alla squadra.</p>
-  <div class="casbtns"><button type="button" class="ntbig gold" id="casPr"><i class="prcf"></i><span><b>${prS().g||prS().gd?'Continua':'Gioca'}</b><small>sempre libero</small></span></button><button type="button" class="ntbig info" id="casPrR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
+ ${tab('pr','cas_banner_cr.jpg','La Cripta dei Golem',(prS().g?'Cripta in corso':'Nessuna cripta in corso')+' · '+prIng(prS().l)+(prDayOk()?' · Cripta del giorno da giocare':''),`<p>Sotto il Casinò c'è una cripta piena di rune, e sotto le lastre dormono i golem. I numeri dicono quanti ne riposano lì accanto: trovali tutti senza svegliarli. Se vinci la cripta Difficile, Ossidiana si unisce alla squadra.</p>
+  <div class="casbtns"><button type="button" class="ntbig gold" id="casPr"><i class="pring"></i><span><b>${prS().g||prS().gd?'Continua':'Gioca'}</b><small>${prIng(prS().l)}</small></span></button><button type="button" class="ntbig info" id="casPrR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
  ${tab('shop','','Negozio del Casinò',fi+' fiches',`<p>Con le fiches vinte nei tre giochi compri i set della Dama dei Dadi, del Vortisauro e della Runa Desta, le carte di Rubina, Mulinello e Ossidiana e le Veneziane.</p>
   <div class="casbtns one"><button type="button" class="ntbig gold" id="casShop"><i>${ntI('fic')}</i><span><b>Apri il negozio</b><small>${fi} fiches</small></span></button></div>`)}
  </div></div>`}
@@ -9058,7 +9058,7 @@ function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('o
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
  $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
-/* numero rosso sull'icona della home: lanci, pescate e Cripta del giorno */
+/* numero rosso sull'icona della home: lanci, pescate, ingressi e Cripta del giorno */
 ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
@@ -9075,19 +9075,21 @@ try{ntBadge()}catch(e){}
    - Ogni cripta si risolve ragionando: prSolve lo controlla prima di mostrarla (niente colpi di fortuna obbligati). Il primo tocco è sicuro.
    - Le vite sono 4 eroine, una per classe: ognuna rimedia a un golem svegliato e poi si riposa. Ognuna ha un'abilità, una volta a partita:
      Guerriero = apre una cella senza rischi; Mago = rivela 7 celle; Arciere = apre una cella sicura; Ladro = segna un golem sicuro.
-   - Tre cripte (Facile → Medio → Difficile, si sbloccano vincendo) e la Cripta del giorno, uguale per tutti, un tentativo al giorno.
-   - Premi: fiches e diamanti per le prime 3 vittorie del giorno; ogni vittoria con premio incastona una Pietra nel Sigillo, alla 5ª si apre un dono.
+   - Tre cripte (Facile → Medio → Difficile, si sbloccano vincendo) e la Cripta del giorno, uguale per tutti, un tentativo al giorno (gratis).
+   - Ingressi, come lanci e pescate: 1 ogni 2 ore (fino a 40), +1 da ogni forziere delle missioni, 5 con i diamanti (massimo 2 acquisti al giorno).
+     Ogni partita ne spende 1 all'inizio, anche se si perde; una vittoria senza errori a volte lo restituisce (PR_BACK).
+   - Premi a ogni vittoria: fiches e diamanti; 4 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 4), alla 5ª Pietra si apre un dono.
      Alla prima vittoria su Difficile Ossidiana si unisce alla squadra con un pezzo del Set della Runa Desta (Arciere: 90300 + 90301-90307).
-   Stato: S.pr = {dd, n: vittorie con premio oggi, wins:[3], best:[3], cr: Pietre nel Sigillo, g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
+   Stato: S.pr = {dd, l: ingressi, t: ultima ricarica, bn: acquisti di oggi, wins:[3], best:[3], cr: vittorie nel Sigillo (0-19), g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
    Immagini (facoltative; finché mancano, disegni SVG qui sotto; tools/grafica/importa_cripta.py): cr_…, cas_banner_cr, hero_ossidianaCard,
    spr_rc_ossidiana(_v1), sup_ossidiana, v1_ossidianaCard, pt_ossidiana, item_9030x, tg_pr_win. */
 /* chi aveva già vinto Primula ritrova Ossidiana con livello, copie e squadra */
 {const H=S.heroes||{},C=S.cs&&S.cs.cards;if(Array.isArray(TEAM0))TEAM0=TEAM0.map(x=>x==='primula'?'ossidiana':x);if(H.primula){H.ossidiana=H.primula;delete H.primula;Object.keys(S).forEach(k=>{if(Array.isArray(S[k]))S[k]=S[k].map(x=>x==='primula'?'ossidiana':x)});
  if(S.arn&&S.arn.team)Object.values(S.arn.team).forEach(T=>{if(Array.isArray(T)){const i=T.indexOf('primula');if(i>=0)T[i]='ossidiana'}})}
  if(C)[['h:primula','h:ossidiana'],['v:primula','v:ossidiana'],['m:pisolino','m:macigno']].forEach(([a,b])=>{if(C[a]!=null){C[b]=(C[b]||0)+C[a];delete C[a]}})}
-const PR_D=[{n:'Facile',W:7,H:8,M:9,fi:15,cl:5,di:3,c:'#3fd8c0',s:'Pochi golem e sonno pesante'},{n:'Medio',W:8,H:10,M:15,fi:30,cl:10,di:6,c:'#ffb02a',s:'Le rune cominciano a tremare'},
- {n:'Difficile',W:8,H:12,M:20,fi:60,cl:20,di:10,c:'#ff4a8a',s:'Qui i golem dormono a schiere'}],PR_DAY={n:'Cripta del giorno',W:8,H:10,M:16,fi:40,cl:15,di:20,c:'#a07aff',s:'Lo stesso per tutti, un solo tentativo'};
-const PR_MAX=3,PR_CR=5;
+const PR_D=[{n:'Facile',W:7,H:8,M:9,fi:4,cl:1,di:1,c:'#3fd8c0',s:'Pochi golem e sonno pesante'},{n:'Medio',W:8,H:10,M:15,fi:7,cl:2,di:1,c:'#ffb02a',s:'Le rune cominciano a tremare'},
+ {n:'Difficile',W:8,H:12,M:20,fi:12,cl:3,di:2,c:'#ff4a8a',s:'Qui i golem dormono a schiere'}],PR_DAY={n:'Cripta del giorno',W:8,H:10,M:16,fi:40,cl:15,di:20,c:'#a07aff',s:'Gratis, un solo tentativo'};
+const PR_CR=5,PR_W=4,PR_SEAL=PR_CR*PR_W,PR_MAX=40,PR_TOP=99,PR_MS=2*36e5,PR_BUY=[5,50],PR_BUYN=2,PR_BACK=1/3;
 const prArt=f=>ARTF.has(f);
 /* ---- regole (pure: usate anche dai test) ---- */
 const prNbC={};function prNb(W,H){const k=W+'x'+H;if(prNbC[k])return prNbC[k];const L=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++){const o=y%2;L.push([[-1,0],[1,0],[o-1,-1],[o,-1],[o-1,1],[o,1]].map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&a<W&&b>=0&&b<H).map(([a,b])=>b*W+a))}return prNbC[k]=L}
@@ -9109,8 +9111,19 @@ function prSolve(W,H,mines,start){const N=prNb(W,H),n=W*H,mi=new Set(mines),num=
 function prPlant(D,start,rnd=Math.random){const N=prNb(D.W,D.H),no=new Set([start,...N[start]]),free=[...Array(D.W*D.H).keys()].filter(c=>!no.has(c));let M=D.M,last=null;
  for(let t=0;t<600;t++){if(t&&t%200===0)M--;const P=free.slice(),m=[];for(let i=0;i<M;i++)m.push(P.splice(Math.floor(rnd()*P.length),1)[0]);last=m;if(prSolve(D.W,D.H,m,start))return m.sort((a,b)=>a-b)}return last.sort((a,b)=>a-b)}
 /* ---- stato ---- */
-function prS(){if(!S.pr)S.pr={dd:dToday(),n:0,wins:[0,0,0],best:[0,0,0],cr:0,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr;if(P.dd!==dToday()){P.dd=dToday();P.n=0}if(P.gd&&P.gd.day!==dToday())P.gd=null;return P}
-const prLeft=()=>Math.max(0,PR_MAX-prS().n),prDayOk=()=>prS().dl!==dToday(),prOpen=d=>d===0||prS().wins[d-1]>0||prS().wins[d]>0;
+function prS(){if(!S.pr)S.pr={dd:dToday(),bn:0,wins:[0,0,0],best:[0,0,0],cr:0,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr,n=Date.now();
+ if(P.l==null){P.l=5;P.t=n;P.bn=0;P.cr=Math.min(PR_SEAL-1,(P.cr||0)*PR_W);delete P.n}/* salvataggi di prima degli ingressi: le Pietre valgono 4 vittorie */
+ if(P.dd!==dToday()){P.dd=dToday();P.bn=0}if(P.gd&&P.gd.day!==dToday())P.gd=null;
+ const k=Math.floor((n-P.t)/PR_MS);if(k>0){P.l+=Math.max(0,Math.min(k,PR_MAX-P.l));P.t+=k*PR_MS}if(P.l>=PR_MAX||P.t>n)P.t=n;return P}
+function prEarn(v){const P=prS(),a=Math.max(0,Math.min(v,PR_TOP-P.l));P.l+=a;save();if(typeof ntBadge==='function')ntBadge();return a}
+const prNext=()=>{const P=prS();if(P.l>=PR_MAX)return'ricarica piena';const m=Math.ceil((PR_MS-(Date.now()-P.t))/6e4);return'+1 tra '+(m>=60?Math.floor(m/60)+' h '+m%60+' min':m+' min')};
+const prIng=n=>n+(n===1?' ingresso':' ingressi'),prBuyCost=()=>PR_BUY[1]*(1+(prS().bn||0)),prBuyOk=()=>(prS().bn||0)<PR_BUYN;
+function prBuy(){const P=prS();if(!prBuyOk()){toast('Oggi hai già comprato '+PR_BUYN+' volte: si riparte a mezzanotte');return}if(P.l+PR_BUY[0]>PR_TOP){toast('Hai già tanti ingressi: usane qualcuno');return}
+ const c=prBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);P.bn++;toast('+'+prIng(prEarn(PR_BUY[0])));setGold();prHome()}
+/* comincia una cripta spendendo un ingresso; se quella aperta non è ancora stata toccata si cambia senza pagare di nuovo */
+function prStart(d){const P=prS(),fr=P.g&&!P.g.m;if(!fr){if(P.l<1){toast(prBuyOk()?'Ingressi finiti: aspetta la ricarica o prendili con i diamanti':'Ingressi finiti: '+prNext());prHome();return false}P.l--}
+ prK='g';P.g=prNew(d);save();ntBadge();prPlay(1);return true}
+const prDayOk=()=>prS().dl!==dToday(),prOpen=d=>d===0||prS().wins[d-1]>0||prS().wins[d]>0;
 let prK='g';/* partita aperta: g = cripta normale, gd = Cripta del giorno */
 const prG=()=>prS()[prK],prDf=g=>g.day?PR_DAY:PR_D[g.d];
 /* le quattro guardiane: per ogni classe la prima della squadra, altrimenti la più forte, altrimenti l'eroina iniziale */
@@ -9163,9 +9176,9 @@ function prGift(){const L=[prPiece];if(owned(PR_HERO)){L.push(()=>{const s=1+(Ma
   if(CARD['v:ossidiana']&&!(ensureC().cards['v:ossidiana']>0))L.push(()=>{const g=cosGrant('v:ossidiana');return{t:'Ossidiana · Variante 1',card:CARD['v:ossidiana'],isNew:g.isNew}})
   if(CARD['a:ossidiana']&&!(ensureC().cards['a:ossidiana']>0))L.push(()=>{const g=cosGrant('a:ossidiana');return{t:'Ossidiana · Veneziana',card:CARD['a:ossidiana'],isNew:g.isNew}})}return L[Math.random()*L.length|0]()}
 /* chiude la partita vinta: stelle, premi, Pietra del Sigillo; restituisce cosa mostrare */
-function prWin(g){const P=prS(),D=prDf(g),err=g.h.filter(x=>!x[1]).length,R={err,st:err===0?3:err===1?2:1,rws:[],cards:[],day:!!g.day,t:Math.round(g.t),pay:false,cr0:P.cr,D};
- if(g.day){P.dw++;R.pay=true}else{const b=P.best[g.d];R.rec=!b||R.t<b;if(R.rec)P.best[g.d]=R.t;P.wins[g.d]++;if(P.n<PR_MAX){P.n++;R.pay=true}if(g.d===1&&P.wins[1]===1)R.open=2;if(g.d===0&&P.wins[0]===1)R.open=1}
- if(R.pay){R.rws.push({k:'fic',v:D.fi+(err?0:D.cl)},{k:'dia',v:D.di});if(g.day)R.rws.push({k:'hg',v:1});P.cr++;if(P.cr>=PR_CR){P.cr=0;R.gift=1;R.cards.push(prGift())}}
+function prWin(g){const P=prS(),D=prDf(g),err=g.h.filter(x=>!x[1]).length,R={err,st:err===0?3:err===1?2:1,rws:[],cards:[],day:!!g.day,t:Math.round(g.t),D};
+ if(g.day)P.dw++;else{const b=P.best[g.d];R.rec=!b||R.t<b;if(R.rec)P.best[g.d]=R.t;P.wins[g.d]++;if(!err&&Math.random()<PR_BACK){prEarn(1);R.back=1}if(g.d===1&&P.wins[1]===1)R.open=2;if(g.d===0&&P.wins[0]===1)R.open=1}
+ R.rws.push({k:'fic',v:D.fi+(err?0:D.cl)},{k:'dia',v:D.di});if(g.day)R.rws.push({k:'hg',v:1});P.cr+=g.day?PR_W:1;if(P.cr>=PR_SEAL){P.cr-=PR_SEAL;R.gift=1;R.cards.push(prGift())}
  if(!g.day&&g.d===2&&P.wins[2]===1){R.join=1;const nw=!owned(PR_HERO);R.cards.unshift({t:prJoin(),card:CARD['h:ossidiana'],isNew:nw},prPiece())}
  P[prK]=null;save();return R}
 /* ---- disegni della cripta (SVG nelle variabili CSS, una volta sola): lastre a smussi con lo spessore già dentro, rune, Pietre, golem, torcia.
@@ -9185,6 +9198,8 @@ function prWin(g){const P=prS(),D=prDf(g),err=g.h.filter(x=>!x[1]).length,R={err
  R.setProperty('--pgo',prArt('cr_golem.webp')?'url(img/cr_golem.webp)':U(gol(ey('#ff3ad8'),"<path d='M33 73h34l-4 15H37z' fill='#ff3ad8' stroke='#0a0818' stroke-width='3'/><path d='M42 73v15M50 73v15M58 73v15' stroke='#0a0818' stroke-width='3'/>",'#ff3ad8'),'0 0 100 100'));
  R.setProperty('--pga',prArt('cr_golem_amico.webp')?'url(img/cr_golem_amico.webp)':U(gol("<g stroke='#0a0818' stroke-width='3'><circle cx='36' cy='47' r='9' fill='#6af4ff'/><circle cx='64' cy='47' r='9' fill='#6af4ff'/></g><circle cx='38' cy='45' r='3.500' fill='#fff'/><circle cx='66' cy='45' r='3.500' fill='#fff'/>","<path d='M36 76q14 12 28 0' stroke='#0a0818' stroke-width='5' stroke-linecap='round' fill='none'/>",'#4af0ff'),'0 0 100 100'));
  R.setProperty('--pfl',prArt('cr_torcia.webp')?'url(img/cr_torcia.webp)':U("<defs><radialGradient id='a'><stop stop-color='#ffb03a' stop-opacity='.85'/><stop offset='1' stop-color='#ff7a1a' stop-opacity='0'/></radialGradient></defs><circle cx='50' cy='34' r='46' fill='url(#a)'/><path d='M50 2C34 20 30 30 34 42c2 7 8 11 16 11s14-4 16-11c4-12-4-16-6-24-4 4-6 8-6 12-6-6-6-16-4-28z' fill='#ff8a1a' stroke='#3a1204' stroke-width='3'/><path d='M50 24c-7 9-9 14-7 20 1 4 4 6 7 6s6-2 7-6c2-6-3-10-7-20z' fill='#ffe66a'/><path d='M34 52h32l-6 12H40z' fill='#ffd23a' stroke='#3a1204' stroke-width='4' stroke-linejoin='round'/><path d='M43 64h14l-4 34h-6z' fill='#8a5228' stroke='#3a1204' stroke-width='4' stroke-linejoin='round'/>"));
+ /* ingresso: chiave di pietra con una gemma */
+ R.setProperty('--pin',U("<g stroke='#0a0818' stroke-width='5' stroke-linejoin='round'><path d='M43 52h14v26h13v11H57v7H43z' fill='#a49ed2'/><path d='M50 4l25 14v28L50 60 25 46V18z' fill='#c8c2ee'/><path d='M50 4l25 14v28L50 60z' fill='#8680b8'/><path d='M50 18l13 7v14l-13 7-13-7V25z' fill='#3ae8ff'/></g><path d='M50 20l11 6-11 6-11-6z' fill='#fff' opacity='.75'/>",'0 0 100 100'));
  /* cerchio di rune che gira dietro alla cripta */
  const RN=['M-3-6v12M-3-5l6 4-6 4','M0-6V6M-5-3l5 4 5-4','M-4-6L4 6M4-6L-4 6','M-4-6V6M4-6V6M-4-2l8 4','M0-6l5 6-5 6-5-6z'];
  R.setProperty('--pcc',U(`<g fill='none' stroke='#8af4ff' stroke-width='1.600'><circle cx='150' cy='150' r='146'/><circle cx='150' cy='150' r='120'/><circle cx='150' cy='150' r='58'/><path d='M150 32L252 209H48z'/><path d='M150 268L48 91h204z'/></g><g fill='none' stroke='#d4fdff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'>${[...Array(18)].map((_,i)=>`<path transform='rotate(${i*20} 150 150) translate(150 17) scale(1.25)' d='${RN[i%5]}'/>`).join('')}</g>`,'0 0 300 300'))}
@@ -9205,24 +9220,25 @@ function prTick(){if(prRun)return;prRun=1;const f=()=>{const cv=$('prCv');if(!cv
   x.save();x.translate(p.x,p.y);x.rotate(p.r);x.globalAlpha=Math.min(1,p.l*1.7);x.fillStyle=p.c;x.beginPath();if(p.k){const s=p.s*(.5+p.l*.7);for(let j=0;j<8;j++){const q=j%2?s*.28:s,a=j*Math.PI/4;x.lineTo(Math.cos(a)*q,Math.sin(a)*q)}}else{x.moveTo(-p.s,-p.s*.4);x.lineTo(p.s*.3,-p.s*.8);x.lineTo(p.s,p.s*.3);x.lineTo(-p.s*.2,p.s*.8)}x.fill();x.restore()}requestAnimationFrame(f)};requestAnimationFrame(f)}
 /* ---- schermata di scelta ---- */
 const prT=s=>Math.floor(s/60)+':'+String(Math.round(s)%60).padStart(2,'0');
-const prCrown=(n,add)=>`<span class="prcr" aria-label="Sigillo delle Pietre: ${n} su ${PR_CR}">${[...Array(PR_CR)].map((_,i)=>`<i class="${i<n?'on':''}${add&&i===n-1?' new':''}" style="background-image:var(--pf${i})"></i>`).join('')}</span>`;
+const prCrown=(n,add)=>{const k=Math.floor(n/PR_W);return`<span class="prcr" aria-label="Sigillo delle Pietre: ${k} su ${PR_CR}">${[...Array(PR_CR)].map((_,i)=>`<i class="${i<k?'on':i===k&&n%PR_W?'pz':''}${add&&i===Math.ceil(n/PR_W)-1?' new':''}" style="background-image:var(--pf${i});--z:${n%PR_W/PR_W}"></i>`).join('')}</span>`};
+const prSealT=n=>{const m=PR_SEAL-n;return m===1?'Manca 1 vittoria':'Mancano '+m+' vittorie'};
 const prBg=()=>prArt('cr_sfondo.jpg')?'img/cr_sfondo.jpg':'img/bg_team.jpg';
 const prTtl=()=>prArt('cr_titolo.webp')?'<h2 class="ntttl logo"><img src="img/cr_titolo.webp" alt="La Cripta dei Golem"></h2>':'<h2 class="ntttl prtt"><span>La Cripta dei Golem</span></h2>';
 const prAmb=()=>`<div class="pramb" aria-hidden="true"><s></s><u></u>${[...Array(12)].map((_,i)=>`<i style="--q:${i};--x:${(i*37+11)%100}"></i>`).join('')}</div>`;
-function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),L=prLeft();ov.onclick=ov.onpointerdown=ov.onpointerup=null;prStop();
+function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),bo=prBuyOk();ov.onclick=ov.onpointerdown=ov.onpointerup=null;prStop();
  const mini=D=>`<span class="prmini">${[...Array(25)].map((_,i)=>{const o=[2,5,9,12,16,18].includes((i+D.M)%25);return`<i class="${o?'o':''}" style="--k:${i};${o?`--b:var(--pf${(i+D.M)%6})`:`--b:var(--ps${i%4})`}"></i>`}).join('')}</span>`;
- const card=(D,i)=>{const ok=prOpen(i),run=P.g&&P.g.d===i;return`<button type="button" class="prcd${ok?'':' lk'}" data-d="${i}" style="--c:${D.c};--i:${i}">${mini(D)}<span class="prct"><b>${D.n}</b><small>${ok?esc(D.s):`Vinci prima su ${PR_D[i-1].n}`}</small><span class="prcp"><u>${D.W*D.H} lastre</u><u>${D.M} golem</u>${P.best[i]?`<u class="r">record ${prT(P.best[i])}</u>`:''}</span></span><span class="prcv">${ok?`<b>${ntI('fic')}${D.fi}</b><b>${ntI('dia')}${D.di}</b>`:arnImg('lucchetto')||'🔒'}${run?'<em>Continua</em>':''}</span></button>`};
- ov.innerHTML=`<div class="ntw prw home" style="--bg:url(${prBg()})">${prAmb()}<div class="nth"><div class="ntlanci"><i>${ntI('fic')}</i><b>${ntS().fi||0}</b><small>fiches</small></div>${prTtl()}<button type="button" class="ntclose" id="prX" aria-label="Chiudi">✕</button></div>
+ const card=(D,i)=>{const ok=prOpen(i),run=P.g&&P.g.d===i;return`<button type="button" class="prcd${ok?'':' lk'}" data-d="${i}" style="--c:${D.c};--i:${i}">${mini(D)}<span class="prct"><b>${D.n}</b><small>${ok?esc(D.s):`Vinci prima su ${PR_D[i-1].n}`}</small><span class="prcp"><u>${D.W*D.H} lastre</u><u>${D.M} golem</u>${P.best[i]?`<u class="r">record ${prT(P.best[i])}</u>`:''}</span></span><span class="prcv">${ok?`<b>${ntI('fic')}${D.fi}</b><b>${ntI('dia')}${D.di}</b>`:arnImg('lucchetto')||'🔒'}${run?'<em>Continua</em>':ok?'<em class="in"><i class="pring"></i>1</em>':''}</span></button>`};
+ ov.innerHTML=`<div class="ntw prw home" style="--bg:url(${prBg()})">${prAmb()}<div class="nth"><div class="ntlanci" title="${esc(prNext())}"><i class="pring"></i><b>${P.l}</b><small>${esc(prNext())}</small></div>${prTtl()}<button type="button" class="ntclose" id="prX" aria-label="Chiudi">✕</button></div>
  <div class="prhm"><div class="prhero"><i class="prhg"></i><p>Sotto le lastre riposano i golem. Trovali tutti senza svegliarli. I numeri dicono quanti ne dormono accanto.</p></div>
- <div class="prcrw"><div><b>Sigillo delle Pietre</b><small>${PR_CR-P.cr===1?'Manca una Pietra':'Mancano '+(PR_CR-P.cr)+' Pietre'} al dono: carte di Ossidiana o pezzi del suo set</small></div>${prCrown(P.cr)}</div>
+ <div class="prcrw"><div><b>Sigillo delle Pietre</b><small>${prSealT(P.cr)} al dono: carte di Ossidiana o pezzi del suo set</small></div>${prCrown(P.cr)}</div>
  <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
- <div class="prlf"><b>${L?`Vittorie con premio oggi: ${L===1?'ancora 1':'ancora '+L}`:'Premi di oggi già presi'}</b><small>${L?'poi si gioca per il record':'Puoi continuare a giocare per il record'}</small></div>
+ <div class="prlf"><b>${P.l?'Hai '+prIng(P.l):'Ingressi finiti'}</b><small>${P.l?'Ogni cripta ne spende uno, vinta o persa':esc(prNext())+(bo?', oppure prendili con i diamanti':'')}</small></div>
  ${PR_D.map(card).join('')}</div>
- <div class="ntfoot prft"><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button><button type="button" class="ntbig gold" id="prSh"><i>${ntI('fic')}</i><span><b>Negozio</b><small>Set della Runa Desta</small></span></button></div></div>`;
- ov.classList.add('on');$('prX').onclick=casOpen;$('prRl').onclick=()=>prRules(prHome);$('prSh').onclick=()=>{ntShopBack=prHome;ntShop()};
+ <div class="ntfoot prft"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${PR_BUY[0]} ingressi`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button><button type="button" class="ntbig gold" id="prSh"><i>${ntI('fic')}</i><span><b>Negozio</b><small>${ntS().fi||0} fiches</small></span></button></div></div>`;
+ ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);$('prSh').onclick=()=>{ntShopBack=prHome;ntShop()};
  $('prDay').onclick=()=>{if(!prDayOk()){toast('Cripta del giorno già giocata: torna domani');return}prK='gd';if(!P.gd){P.gd=prNew(1,1);save()}prPlay(1)};
  ov.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!prOpen(d)){toast('Vinci prima su '+PR_D[d-1].n);return}prK='g';
-  const go=()=>{P.g=prNew(d);save();prPlay(1)};if(P.g&&P.g.d===d)return prPlay(1);if(P.g&&P.g.m){prAsk('Hai una cripta '+PR_D[P.g.d].n+' in corso. Vuoi lasciarla e cominciarne una nuova?','Comincia',go);return}go()})}
+  if(P.g&&P.g.d===d)return prPlay(1);if(P.g&&P.g.m&&P.l>0){prAsk('Hai una cripta '+PR_D[P.g.d].n+' in corso. Se la lasci perdi il suo ingresso e ne spendi un altro. Vuoi cominciarne una nuova?','Comincia',()=>prStart(d));return}prStart(d)})}
 function prAsk(t,y,go){$('modalBox').innerHTML=`<h2>La Cripta dei Golem</h2><p>${esc(t)}</p><div class="row2"><button type="button" class="btn2" id="prNo">Annulla</button><button type="button" class="btn" id="prSi">${y}</button></div>`;$('modal').classList.add('on');$('prNo').onclick=closeModal;$('prSi').onclick=()=>{closeModal();go()}}
 /* ---- partita ---- */
 let prMode='dig',prAim=0,prBusy=false,prTm=0;
@@ -9305,14 +9321,14 @@ async function prEnd(){const g=prG();if(!g||!g.m)return;const D=prDf(g),left=D.W
  const G=g.m.slice().sort((a,z)=>a-z);for(const c of G){const e=b&&b.children[c];if(e){e.classList.remove('f');e.classList.add('h','pop','fe');prBurst(...prAt(c),7,{v:3,s:6,c:PR_CG,k:1})}await prWait(90)}
  for(let i=0;i<8;i++)setTimeout(()=>{const W=w.clientWidth;prBurst(Math.random()*W,w.clientHeight*(.45+Math.random()*.3),14,{v:1.6,up:2.6,d:.009,s:8,c:PR_CG,k:1,g:-.02})},window.__NTFAST?0:i*170);await prWait(900);return prResult(R)}
 async function prLose(){const g=prG(),w=document.querySelector('.prw'),b=$('prB'),P=prS();prStop();w.classList.add('lose');for(const c of g.m){const e=b.children[c];e.classList.remove('f');e.classList.add('h','pop');await prWait(55)}if(g.day)P.dl=dToday();const d=g.d,day=!!g.day;P[prK]=null;save();ntBadge();await prWait(700);prBusy=false;
- const o=document.createElement('div');o.className='prrs lose';o.innerHTML=`<div class="prrb"><h3>Colossi in piedi!</h3><i class="prgb"></i><p>I golem sono tutti in piedi e hanno una gran voglia di sgranchirsi le gambe. Meglio uscire. ${day?'La Cripta del giorno torna domani.':'Non hai perso premi: riprova quando vuoi.'}</p><div class="casbtns"><button type="button" class="ntbig ghost" id="prMn"><span><b>Cripte</b></span></button><button type="button" class="ntbig gold" id="prAg"><span><b>${day?'Un\'altra cripta':'Riprova'}</b></span></button></div></div>`;w.appendChild(o);$('prMn').onclick=prHome;$('prAg').onclick=()=>{if(day)return prHome();P.g=prNew(d);save();prPlay(1)}}
+ const o=document.createElement('div');o.className='prrs lose';o.innerHTML=`<div class="prrb"><h3>Colossi in piedi!</h3><i class="prgb"></i><p>I golem sono tutti in piedi e hanno una gran voglia di sgranchirsi le gambe. Meglio uscire. ${day?'La Cripta del giorno torna domani.':P.l?'Hai ancora '+prIng(P.l)+'.':'Ingressi finiti: '+prNext()+'.'}</p><div class="casbtns"><button type="button" class="ntbig ghost" id="prMn"><span><b>Cripte</b></span></button><button type="button" class="ntbig gold" id="prAg"><span><b>${day||!P.l?'Torna alle cripte':'Riprova'}</b>${day||!P.l?'':'<small>usa 1 ingresso</small>'}</span></button></div></div>`;w.appendChild(o);$('prMn').onclick=prHome;$('prAg').onclick=()=>{if(day||!prS().l)return prHome();prStart(d)}}
 async function prResult(R){const P=prS(),w=document.querySelector('.prw');if(R.day)P.dl=dToday();for(const r of R.rws)await giveRw(r);save();setGold();ntBadge();prBusy=false;if(!w)return;
- const o=document.createElement('div'),n1=R.gift?PR_CR:P.cr;o.className='prrs';o.innerHTML=`<div class="prrb"><span class="pdray" aria-hidden="true"></span><h3>Cripta illuminata!</h3><div class="prst">${[1,2,3].map(i=>`<i class="${i<=R.st?'on':''}" style="--i:${i}"></i>`).join('')}</div>
+ const o=document.createElement('div'),n1=R.gift?PR_SEAL:P.cr;o.className='prrs';o.innerHTML=`<div class="prrb"><span class="pdray" aria-hidden="true"></span><h3>Cripta illuminata!</h3><div class="prst">${[1,2,3].map(i=>`<i class="${i<=R.st?'on':''}" style="--i:${i}"></i>`).join('')}</div>
   <p>${R.err?`${R.err===1?'Un golem svegliato':R.err+' golem svegliati'}`:'Nemmeno un golem svegliato'} · ${prT(R.t)}${R.rec?' <em>nuovo record</em>':''}</p>
-  ${R.pay?`<div class="prrw">${R.rws.map((r,i)=>`<span style="--i:${i}">${ntI(r.k)}<b>+${r.v}</b></span>`).join('')}</div><div class="prcrw"><div><b>Sigillo delle Pietre</b><small>${R.gift?'Completo: ecco il dono!':PR_CR-P.cr===1?'Manca una Pietra al dono':'Mancano '+(PR_CR-P.cr)+' Pietre al dono'}</small></div>${prCrown(n1,1)}</div>`:'<p>I premi di oggi li hai già presi: questa è per la gloria.</p>'}
-  ${R.open?`<p class="prnw">Sbloccata la cripta ${PR_D[R.open].n}</p>`:''}<div class="casbtns"><button type="button" class="ntbig ghost" id="prMn"><span><b>Cripte</b></span></button><button type="button" class="ntbig gold" id="prAg"><span><b>${R.cards.length?'Apri il dono':'Un\'altra cripta'}</b></span></button></div></div>`;w.appendChild(o);
+  <div class="prrw">${R.rws.map((r,i)=>`<span style="--i:${i}">${ntI(r.k)}<b>+${r.v}</b></span>`).join('')}${R.back?`<span style="--i:${R.rws.length}"><i class="pring"></i><b>+1</b></span>`:''}</div>${R.back?'<p>Passo perfetto: recuperi l\'ingresso!</p>':''}<div class="prcrw"><div><b>Sigillo delle Pietre</b><small>${R.gift?'Completo: ecco il dono!':prSealT(P.cr)+' al dono'}</small></div>${prCrown(n1,1)}</div>
+  ${R.open?`<p class="prnw">Sbloccata la cripta ${PR_D[R.open].n}</p>`:''}<div class="casbtns"><button type="button" class="ntbig ghost" id="prMn"><span><b>Cripte</b></span></button><button type="button" class="ntbig gold" id="prAg"><span><b>${R.cards.length?'Apri il dono':P.l&&!R.day?'Un\'altra cripta':'Torna alle cripte'}</b>${R.cards.length||R.day||!P.l?'':'<small>usa 1 ingresso</small>'}</span></button></div></div>`;w.appendChild(o);
  const gift=async()=>{if(!R.cards.length)return;const C=R.cards;R.cards=[];if(R.join){$('pkov').classList.remove('on');await playDialog([['ossidiana','Dormono ancora tutti. Nella sala grande. Non era mai riuscito a nessuno.'],[S.team[0]||'brace','Abbiamo camminato in punta di piedi.'],['ossidiana','Allora ai golem posso dare un turno di riposo. Vengo con voi: dove andate serve qualcuno che sappia fare silenzio.']])}$('pkov').classList.add('on');await cardReveal(C,{title:C.map(c=>c.t).join(' · '),chest:1})};
- $('prMn').onclick=async()=>{await gift();prHome()};$('prAg').onclick=async()=>{const c=R.cards.length;await gift();if(c||R.day)return prHome();P.g=prNew(PR_D.indexOf(R.D));save();prPlay(1)}}
+ $('prMn').onclick=async()=>{await gift();prHome()};$('prAg').onclick=async()=>{const c=R.cards.length;await gift();if(c||R.day||!prS().l)return prHome();prStart(PR_D.indexOf(R.D))}}
 /* ---- regole ---- */
 const prRulesHTML=()=>`<ul class="ntrl prrl">
  <li>Sotto le lastre dormono i golem. Alza tutte le lastre <b>senza golem</b> e la cripta si illumina.</li>
@@ -9322,18 +9338,23 @@ const prRulesHTML=()=>`<ul class="ntrl prrl">
  <li><b>Le quattro guardiane</b>, una per classe, sono le tue vite: se svegli un golem, una di loro lo riaddormenta e poi si riposa. Quando riposano tutte, il prossimo errore chiude la partita.</li>
  <li><b>Abilità</b>, una volta a cripta: ${PR_CL.map(c=>`<span class="prrc" style="--c:${CLSC[c]}">${prIc(c)}<b>${CLS[c]}, ${PR_AB[c].n}</b></span> ${['alza una lastra senza rischi','rivela una zona di 7 lastre','alza una lastra sicura','segna un golem sicuro'][c-1]}`).join('; ')}. Chi si riposa perde l'abilità non usata.</li>
  <li><b>Cripte:</b> ${PR_D.map(d=>`${d.n} (${d.W*d.H} lastre, ${d.M} golem): ${d.fi} fiches e ${d.di} 💎`).join('; ')}. Senza svegliare nessuno: ${PR_D.map(d=>'+'+d.cl).join(', ')} fiches.</li>
- <li>I premi valgono per le prime <b>${PR_MAX} vittorie del giorno</b>. Poi si gioca per il record. Chi perde non consuma nulla.</li>
- <li><b>Cripta del giorno:</b> uguale per tutti, un solo tentativo: ${PR_DAY.fi} fiches (+${PR_DAY.cl} senza errori), ${PR_DAY.di} 💎 e una clessidra d'oro.</li>
- <li><b>Sigillo delle Pietre:</b> ogni vittoria con premio incastona una Pietra. Alla quinta si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
+ <li><b>Ingressi:</b> ogni cripta ne spende 1 all'inizio, anche se perdi; se esci riprendi da dove eri. Ne arriva 1 ogni 2 ore (la ricarica si ferma a ${PR_MAX}), 1 da ogni forziere delle Missioni, e ${PR_BUY[0]} con i diamanti al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎). Se vinci senza svegliare nessuno, una volta su tre recuperi l'ingresso.</li>
+ <li><b>Cripta del giorno:</b> uguale per tutti, gratis, un solo tentativo: ${PR_DAY.fi} fiches (+${PR_DAY.cl} senza errori), ${PR_DAY.di} 💎 e una clessidra d'oro.</li>
+ <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla quinta si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
  <li><b>Ossidiana</b> si unisce alla squadra alla prima vittoria su Difficile, con un pezzo del suo set. Il resto si compra nel Negozio del Casinò.</li></ul>`;
 function prRules(back){prStop();const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${prRulesHTML()}<button type="button" class="ntbig gold wide" id="prRb"><span><b>Indietro</b></span></button></div>`;ov.classList.add('on');$('prRb').onclick=back||casOpen}
 async function openPr(){const P=prS(),ov=$('pkov');if(!P.seen){P.seen=1;save();ov.classList.remove('on');const a=(S.team||[]).find(id=>HERO[id])||'brace';
   await playDialog([['ossidiana','Ferme. Un altro passo e me li svegliate tutti.'],[a,'Svegliare chi? Qui ci sono solo pietre.'],['ossidiana','Appunto. Sotto le lastre dormono i golem. Sei tonnellate l\'uno, e un pessimo carattere appena alzati.'],
    [a,'Sotto un Casinò?'],['ossidiana','Il Casinò è arrivato dopo. Con la musica. Non ne vogliono parlare.'],['ossidiana','Ogni runa vi dice quanti ne avete vicino. Chi sa contare fino a sei attraversa la cripta. Chi non sa contare corre.']])}prHome()}
+/* ---- ingressi dai forzieri delle missioni e premi 'ing' ---- */
+QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'ing',v:1}])});
+{const q=qRw;qRw=function(r){return r.k==='ing'?{...r,t:prIng(r.v)+' (Cripta)',ic:'ing'}:q(r)}}
+{const gr=giveRw;giveRw=async function(rw){if(rw.k==='ing'){prEarn(rw.v);return null}return gr(rw)}}
+{const ri=rwIc;rwIc=rw=>rw.ic==='ing'?'<span class="dic dien"><i class="pring"></i></span>':ri(rw)}
 /* ---- novità (il numero rosso del Casinò è in mulinello.js, casTodo) ---- */
 try{ntBadge()}catch(e){}
-{const nn=newsNow;newsNow=function(){const l=nn();try{if(prDayOk())l.push('🗿 La Cripta dei Golem: la Cripta del giorno ti aspetta al Casinò')}catch(e){}return l}}
-NEWS.unshift('Nuovo gioco al Casinò: La Cripta dei Golem, con Ossidiana e il Set della Runa Desta');
+{const nn=newsNow;newsNow=function(){const l=nn();try{const n=prS().l;if(n>=1)l.push('🗿 La Cripta dei Golem: hai '+prIng(n)+' da usare');if(prDayOk())l.push('🗿 La Cripta dei Golem: la Cripta del giorno ti aspetta al Casinò')}catch(e){}return l}}
+NEWS.unshift('Cripta dei Golem: ora si gioca con gli ingressi, come lanci e pescate. Ogni vittoria ha un premio','Nuovo gioco al Casinò: La Cripta dei Golem, con Ossidiana e il Set della Runa Desta');
 
 /* ================= DIARIO DI GIOCO ed ESPORTAZIONE DEL SALVATAGGIO =================
    S.diario = {b:[...ultime 300 battaglie], d:{numero del giorno (dToday): istantanea}}

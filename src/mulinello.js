@@ -341,10 +341,10 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'pes',v:1}])});
 /* ======================= IL CASINÒ: pagina con una tendina per gioco ======================= */
 let casOpenTab='';
 /* cosa c'è da giocare adesso in ogni gioco: n = numero rosso (la somma è quella sull'icona della home), t = etichetta sul banner.
-   Le vittorie con premio della Cripta NON contano: si può sempre giocare, quindi restano un'etichetta dorata senza numero. */
-function casTodo(){const N=ntS(),M=mlS(),L=prLeft(),D=prDayOk(),pl=(n,a,b)=>n+' '+(n===1?a:b);
+   Per la Cripta contano gli ingressi e la Cripta del giorno, che è gratis e a parte. */
+function casTodo(){const N=ntS(),M=mlS(),L=prS().l,D=prDayOk()?1:0,pl=(n,a,b)=>n+' '+(n===1?a:b);
  return{nt:N.l>0?{n:N.l,t:pl(N.l,'lancio','lanci')}:N.g&&N.g.dice?{n:1,t:'Mossa in sospeso'}:null,ml:M.l>0?{n:M.l,t:pl(M.l,'pescata','pescate')}:M.g&&M.g.card?{n:1,t:'Carta da giocare'}:null,
-  pr:D?{n:1,t:'Cripta del giorno'}:L?{n:0,t:pl(L,'premio','premi')+' oggi'}:null}}
+  pr:L+D>0?{n:L+D,t:L?pl(L+D,'partita','partite'):'Cripta del giorno'}:null}}
 function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,fi=N.fi||0;
  const tab=(id,ban,title,stat,body)=>`<details class="castab" data-t="${id}"${casOpenTab===id?' open':''}><summary>${T[id]?`<em class="casp${T[id].n?'':' or'}">${T[id].n?'<i></i>':''}${T[id].t}</em>`:''}${mlArt(ban)?`<img src="img/${ban}" alt="">`:''}<span><b>${title}</b><small>${stat}</small></span></summary><div class="casbody">${body}</div></details>`;
  const ntStat=(ng?'Partita in corso · '+ntLeftTxt(ng)+' alla fine':'Nessuna partita in corso')+' · '+N.l+' lanci',mlStat=(mg?'Scalata in corso · '+mlLeftTxt(mg)+' alla fine':'Nessuna scalata in corso')+' · '+M.l+' pescate';
@@ -354,8 +354,8 @@ function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,fi=N.fi||0;
   <div class="casbtns"><button type="button" class="ntbig gold" id="casNt"><i>${ntI('roll')}</i><span><b>${ng?'Continua':'Gioca'}</b><small>${N.l} lanci</small></span></button><button type="button" class="ntbig info" id="casNtR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
  ${tab('ml','cas_banner_ml.jpg','La Scalata del Mulinello',mlStat,`<p>Corsa in vetta con le carte: due tue eroine contro due cordate rivali, e il Mulinello che scende dal monte a buttare giù chi incontra. Alla prima vittoria Mulinello si unisce alla squadra.</p>
   <div class="casbtns"><button type="button" class="ntbig gold" id="casMl"><i>${mlI('pes')}</i><span><b>${mg?'Continua':'Gioca'}</b><small>${M.l} pescate</small></span></button><button type="button" class="ntbig info" id="casMlR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
- ${tab('pr','cas_banner_cr.jpg','La Cripta dei Golem',(prLeft()?prLeft()+(prLeft()===1?' vittoria':' vittorie')+' con premio oggi':'Premi di oggi già presi')+(prDayOk()?' · Cripta del giorno da giocare':''),`<p>Sotto il Casinò c'è una cripta piena di rune, e sotto le lastre dormono i golem. I numeri dicono quanti ne riposano lì accanto: trovali tutti senza svegliarli. Se vinci la cripta Difficile, Ossidiana si unisce alla squadra.</p>
-  <div class="casbtns"><button type="button" class="ntbig gold" id="casPr"><i class="prcf"></i><span><b>${prS().g||prS().gd?'Continua':'Gioca'}</b><small>sempre libero</small></span></button><button type="button" class="ntbig info" id="casPrR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
+ ${tab('pr','cas_banner_cr.jpg','La Cripta dei Golem',(prS().g?'Cripta in corso':'Nessuna cripta in corso')+' · '+prIng(prS().l)+(prDayOk()?' · Cripta del giorno da giocare':''),`<p>Sotto il Casinò c'è una cripta piena di rune, e sotto le lastre dormono i golem. I numeri dicono quanti ne riposano lì accanto: trovali tutti senza svegliarli. Se vinci la cripta Difficile, Ossidiana si unisce alla squadra.</p>
+  <div class="casbtns"><button type="button" class="ntbig gold" id="casPr"><i class="pring"></i><span><b>${prS().g||prS().gd?'Continua':'Gioca'}</b><small>${prIng(prS().l)}</small></span></button><button type="button" class="ntbig info" id="casPrR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
  ${tab('shop','','Negozio del Casinò',fi+' fiches',`<p>Con le fiches vinte nei tre giochi compri i set della Dama dei Dadi, del Vortisauro e della Runa Desta, le carte di Rubina, Mulinello e Ossidiana e le Veneziane.</p>
   <div class="casbtns one"><button type="button" class="ntbig gold" id="casShop"><i>${ntI('fic')}</i><span><b>Apri il negozio</b><small>${fi} fiches</small></span></button></div>`)}
  </div></div>`}
@@ -366,7 +366,7 @@ function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('o
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
  $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
-/* numero rosso sull'icona della home: lanci, pescate e Cripta del giorno */
+/* numero rosso sull'icona della home: lanci, pescate, ingressi e Cripta del giorno */
 ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
