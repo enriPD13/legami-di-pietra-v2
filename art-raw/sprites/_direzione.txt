@@ -1,2 +1,4 @@
 spr_rc_mulinello.webp
 spr_rc_mulinello_v1.webp
+spr_rc_ossidiana.webp
+spr_rc_ossidiana_v1.webp

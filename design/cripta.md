@@ -21,5 +21,5 @@ Premi per le prime 3 vittorie al giorno più la Cripta del giorno: al massimo 29
 Ogni 5 vittorie con premio il Sigillo delle Pietre si completa e dà un dono. Vite: 4 eroine, una per classe; abilità una volta a cripta.
 
 ## Immagini
-Per ora: disegni SVG nel codice, sfondo `bg_team`, banner `cas_banner_cr.jpg` ricavato dalla grafica del gioco, Ossidiana con la lettera iniziale.
-Prompt in `design/prompt-cripta-perchance.txt`, importazione con `tools/grafica/importa_cripta.py`: appena ci sono, il gioco le usa da solo.
+Tutte dai prompt di `design/prompt-cripta-perchance.txt`, generate da Enrico il 30/12/2026 e importate con `tools/grafica/importa_cripta.py` (originali in `art-raw/cr/`; dell'arco c'è anche una seconda versione scartata).
+Restano disegnate nel codice (SVG): lastre, rune, Pietre e cerchio magico.
