@@ -76,4 +76,4 @@ voci di classifica e l'account). Prima della pubblicazione: pagina dell'informat
   limite di mosse per partita, 3 tentativi al giorno, premi di gruppo a tappe e premi di classifica migliori se il boss muore.
 - **VS**: squadra di difesa salvata nel cloud, l'avversario è guidato dal computer; **tabellone in comune a turni alternati**
   (il computer sceglie le mosse sul tabellone), 4 personaggi, 5 tentativi al giorno, punti da vittorie/sconfitte e danni, squadre fantasma finché i giocatori sono pochi.
-- Premi per fascia percentuale. Guide: Ermes (sinistra) e Nike (destra), prompt in `design/prompt-arena-perchance.txt`.
+- Premi per fascia percentuale. Guide: Milone di Crotone (sinistra) e Cinisca di Sparta (destra), prompt in `design/prompt-arena-perchance.txt`.
