@@ -2018,3 +2018,8 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .arfi .aric{width:42px;height:42px;max-width:none;margin:0;display:block}.arrg h3 .aric{height:32px;max-width:36px;margin:0}.ffr .aric{height:24px;margin:0;vertical-align:middle}
 .aren{font:900 14px/1 Nunito;color:#fff;white-space:nowrap}
 .arpr i .aric{height:18px;max-width:22px;margin:0 4px 0 -2px;vertical-align:-5px}.arfn img.emo{height:1.3em}
+/* classifiche: medaglie disegnate per i primi tre, il numero sta sul disco */
+.olrow b.md{width:27px;height:44px;margin:-4px 0;border-radius:0;padding-top:18px;box-sizing:border-box;font-size:12.5px;text-shadow:0 1px 0 #fff8}
+.olrow b.m1{background:url(img/ic_oro.webp) center/contain no-repeat}.olrow b.m2{background:url(img/ic_argento.webp) center/contain no-repeat}.olrow b.m3{background:url(img/ic_bronzo.webp) center/contain no-repeat}
+.olrow b .aric{height:22px;margin:0;vertical-align:middle}.linkb .aric{height:17px;margin-right:4px;vertical-align:-3px}.arsv .aric{height:18px;margin-right:5px;vertical-align:-4px}
+.arpr>b .aric{height:24px;margin-right:7px}
