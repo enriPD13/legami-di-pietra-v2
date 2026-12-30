@@ -1,3 +1,7 @@
 Ultimo import automatico
 
-DIREZIONE: 2 sprite nuovi da verificare (python3 tools/grafica/rev_direzione.py)
+nt_veneziana_mulinello_carta.png -> Non t'arrabbiare (veneziana_mulinello_carta)
+nt_veneziana_mulinello_chibi.png -> Non t'arrabbiare (veneziana_mulinello_chibi)
+nt_veneziana_ossidiana_carta.png -> Non t'arrabbiare (veneziana_ossidiana_carta)
+nt_veneziana_ossidiana_chibi.png -> Non t'arrabbiare (veneziana_ossidiana_chibi)
+DIREZIONE: 6 sprite nuovi da verificare (python3 tools/grafica/rev_direzione.py)

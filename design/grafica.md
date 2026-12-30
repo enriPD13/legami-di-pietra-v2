@@ -281,3 +281,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Il Prato dei Goblin diventa **La Cripta dei Golem** (`src/cripta.js`, `design/cripta.md`): lastre di rune, Pietre, golem, torce, cerchio magico; Ossidiana al posto di Primula, Set della Runa Desta, traguardo «Passo di piuma».
 - 30/12/2026 · Cripta dei Golem: importate 22 immagini di Enrico (Ossidiana con variante e Suprema, golem, torcia, sfondo, titolo, banner, Macigno, traguardo, Set della Runa Desta).
 - 30/12/2026 · Arco della Runa Desta: Enrico ha scelto la seconda versione (verticale); la prima resta in art-raw/cr/item_90300_scartato.jpg.
+- 30/12/2026 · Veneziane di Mulinello e Ossidiana importate (carta e chibi). La chibi di Ossidiana ritoccata: calze coprenti e scollatura chiusa (regola sui chibi); l'originale resta in art-raw/nt.
