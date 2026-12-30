@@ -1913,10 +1913,10 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1098 · aggiornato il 30/12/2026 01:59</div>
+<div id="verTag">v2.1099 · aggiornato il 30/12/2026 02:12</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230015937';if(location.protocol==='file:')return;
+(function(){var B='20261230021239';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6868,7 +6868,7 @@ function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
   <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
   <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
 let ntSel=null,ntMsg='';
-function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=ntHTML();if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
+function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');domMorph(ov,ntHTML());/* ritocchi, non ridisegno: vedi carica.js */if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
  document.querySelectorAll('.ntp.me').forEach(b=>b.classList.toggle('can',ms.some(m=>m.i===+b.dataset.i)))}
 function ntBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
@@ -8352,7 +8352,7 @@ function mlSeen(x,y){const vp=$('mlVp'),b=$('mlB');if(!vp||!b)return true;const 
  return px>vp.scrollLeft+m&&px<vp.scrollLeft+vp.clientWidth-m&&py>vp.scrollTop+m&&py<vp.scrollTop+vp.clientHeight-m}
 const mlKeep=(x,y,smooth)=>{if(!mlSeen(x,y))mlFocus(x,y,smooth)};
 function mlLead(){const g=mlS().g,x=g.h[0].reduce((a,b)=>b.p<ML_END&&(a.p>=ML_END||b.p>a.p)?b:a);return x.cv>=0?ML_CAVES[x.cv][1]:ML_PTS[x.p]}
-function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay'),vp0=$('mlVp');if(vp0)mlScroll=[vp0.scrollLeft,vp0.scrollTop];ov.innerHTML=mlHTML();
+function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay'),vp0=$('mlVp');if(vp0)mlScroll=[vp0.scrollLeft,vp0.scrollTop];domMorph(ov,mlHTML());/* ritocchi, non ridisegno: vedi carica.js */
 if(say){const w=ov.querySelector('.mlw');if(w)w.appendChild(say)}ov.classList.add('on');
  {const vp=$('mlVp');if(vp){if(mlScroll)vp.scrollTo(mlScroll[0],mlScroll[1]);else{const[x,y]=mlLead();mlFocus(x,y)}}}
  mlBind();mlGlow();
@@ -9065,6 +9065,25 @@ function ldShops(){if(ldShopDone||window.__NODRAGON)return;ldShopDone=true;const
  try{for(const t of['h','i']){shopTab=t;renderShop();ldScan(el.innerHTML)}}catch(e){}finally{shopTab=keep;el.innerHTML=html0;try{if(document.getElementById('v-shop').classList.contains('on'))renderShop()}catch(e){}}}
 {const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='lobby')setTimeout(()=>ldIdle(ldShops),2500);return r}}
 {const co=casOpen;casOpen=function(){const r=co.apply(this,arguments);ldIdle(()=>{try{ntShopList().forEach(o=>{if(o.img)ldUrl(o.img);if(o.id[0]==='i'&&ITEM_ART.has(+o.id.slice(1)))ldUrl('img/item_'+o.id.slice(1)+'.jpg')})}catch(e){}});return r}}
+/* Ridisegno «a ritocchi» (30/12/2026): i giochi del Casinò rifacevano tutta la finestra (innerHTML) a ogni mossa, così il browser
+   ricaricava e ridecodificava sfondi e immagini e ricalcolava le misure: immagini che lampeggiavano, sfondi che cambiavano misura
+   per un attimo, pedine che saltavano. domMorph confronta il nuovo HTML con quello già in pagina e cambia solo ciò che è diverso:
+   gli elementi uguali restano gli stessi (immagini comprese), le pedine si spostano con la loro transizione.
+   Gli elementi con un'animazione d'ingresso (carta pescata, dadi) si sostituiscono interi quando cambiano, così l'animazione riparte. */
+const DM_FRESH=/(^|\s)(mlcard|ntd|ntdice|rwpop)(\s|$)/;
+function domMorph(dst,html){const t=document.createElement('template');t.innerHTML=html;
+ try{if(typeof emoSwap==='function')emoSwap(t.content)}catch(e){}dmKids(dst,t.content)}
+function dmSame(a,b){if(a.nodeType!==b.nodeType)return false;if(a.nodeType!==1)return true;
+ if(a.tagName!==b.tagName||(a.id||'')!==(b.id||''))return false;
+ if(DM_FRESH.test(b.className&&b.className.baseVal==null?b.className:'')&&a.outerHTML!==b.outerHTML)return false;return true}
+function dmKids(a,b){const ac=[...a.childNodes],bc=[...b.childNodes];
+ bc.forEach((n,i)=>{const o=ac[i];if(!o)a.appendChild(n);else if(dmSame(o,n))dmPatch(o,n);else a.replaceChild(n,o)});
+ for(let i=bc.length;i<ac.length;i++)if(ac[i].parentNode===a)a.removeChild(ac[i])}
+function dmPatch(a,b){if(a.nodeType===3||a.nodeType===8){if(a.nodeValue!==b.nodeValue)a.nodeValue=b.nodeValue;return}if(a.nodeType!==1)return;
+ for(const at of[...a.attributes])if(!b.hasAttribute(at.name))a.removeAttribute(at.name);
+ for(const at of[...b.attributes])if(a.getAttribute(at.name)!==at.value)a.setAttribute(at.name,at.value);
+ if(a.tagName==='INPUT'&&a.value!==b.value)a.value=b.value;
+ if(a.innerHTML!==b.innerHTML)dmKids(a,b)}
 
 /* ================= SCHERMO SU IPHONE (dic 2026) =================
    Due difetti di Safari quando il gioco è aperto dall'icona sulla schermata Home (modalità standalone):

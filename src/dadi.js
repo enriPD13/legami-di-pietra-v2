@@ -217,7 +217,7 @@ function ntHTML(){const N=ntS(),g=N.g,d=g.dice,bn=N.bn||0,buyOk=bn<NT_BUYN;
   <div class="nttime"><i>${ntI('time')}</i><b>${ntLeftTxt(g)}</b><small>alla fine</small></div>
   <button type="button" class="ntbig info" id="ntRules"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`}
 let ntSel=null,ntMsg='';
-function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');ov.innerHTML=ntHTML();if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
+function ntDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay');domMorph(ov,ntHTML());/* ritocchi, non ridisegno: vedi carica.js */if(say){const w=ov.querySelector('.ntw');if(w)w.appendChild(say)}ov.classList.add('on');ntBind();ntGlow()}
 function ntGlow(){const g=ntS().g;if(!g||!g.dice)return;const ms=ntMoves(g).filter(m=>!ntSel||m.use===ntSel);
  document.querySelectorAll('.ntp.me').forEach(b=>b.classList.toggle('can',ms.some(m=>m.i===+b.dataset.i)))}
 function ntBind(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;

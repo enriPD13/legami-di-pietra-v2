@@ -205,7 +205,7 @@ function mlSeen(x,y){const vp=$('mlVp'),b=$('mlB');if(!vp||!b)return true;const 
  return px>vp.scrollLeft+m&&px<vp.scrollLeft+vp.clientWidth-m&&py>vp.scrollTop+m&&py<vp.scrollTop+vp.clientHeight-m}
 const mlKeep=(x,y,smooth)=>{if(!mlSeen(x,y))mlFocus(x,y,smooth)};
 function mlLead(){const g=mlS().g,x=g.h[0].reduce((a,b)=>b.p<ML_END&&(a.p>=ML_END||b.p>a.p)?b:a);return x.cv>=0?ML_CAVES[x.cv][1]:ML_PTS[x.p]}
-function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay'),vp0=$('mlVp');if(vp0)mlScroll=[vp0.scrollLeft,vp0.scrollTop];ov.innerHTML=mlHTML();
+function mlDraw(){const ov=$('pkov'),say=ov.querySelector('.ntsay'),vp0=$('mlVp');if(vp0)mlScroll=[vp0.scrollLeft,vp0.scrollTop];domMorph(ov,mlHTML());/* ritocchi, non ridisegno: vedi carica.js */
 if(say){const w=ov.querySelector('.mlw');if(w)w.appendChild(say)}ov.classList.add('on');
  {const vp=$('mlVp');if(vp){if(mlScroll)vp.scrollTo(mlScroll[0],mlScroll[1]);else{const[x,y]=mlLead();mlFocus(x,y)}}}
  mlBind();mlGlow();

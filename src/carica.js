@@ -51,3 +51,22 @@ function ldShops(){if(ldShopDone||window.__NODRAGON)return;ldShopDone=true;const
  try{for(const t of['h','i']){shopTab=t;renderShop();ldScan(el.innerHTML)}}catch(e){}finally{shopTab=keep;el.innerHTML=html0;try{if(document.getElementById('v-shop').classList.contains('on'))renderShop()}catch(e){}}}
 {const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='lobby')setTimeout(()=>ldIdle(ldShops),2500);return r}}
 {const co=casOpen;casOpen=function(){const r=co.apply(this,arguments);ldIdle(()=>{try{ntShopList().forEach(o=>{if(o.img)ldUrl(o.img);if(o.id[0]==='i'&&ITEM_ART.has(+o.id.slice(1)))ldUrl('img/item_'+o.id.slice(1)+'.jpg')})}catch(e){}});return r}}
+/* Ridisegno «a ritocchi» (30/12/2026): i giochi del Casinò rifacevano tutta la finestra (innerHTML) a ogni mossa, così il browser
+   ricaricava e ridecodificava sfondi e immagini e ricalcolava le misure: immagini che lampeggiavano, sfondi che cambiavano misura
+   per un attimo, pedine che saltavano. domMorph confronta il nuovo HTML con quello già in pagina e cambia solo ciò che è diverso:
+   gli elementi uguali restano gli stessi (immagini comprese), le pedine si spostano con la loro transizione.
+   Gli elementi con un'animazione d'ingresso (carta pescata, dadi) si sostituiscono interi quando cambiano, così l'animazione riparte. */
+const DM_FRESH=/(^|\s)(mlcard|ntd|ntdice|rwpop)(\s|$)/;
+function domMorph(dst,html){const t=document.createElement('template');t.innerHTML=html;
+ try{if(typeof emoSwap==='function')emoSwap(t.content)}catch(e){}dmKids(dst,t.content)}
+function dmSame(a,b){if(a.nodeType!==b.nodeType)return false;if(a.nodeType!==1)return true;
+ if(a.tagName!==b.tagName||(a.id||'')!==(b.id||''))return false;
+ if(DM_FRESH.test(b.className&&b.className.baseVal==null?b.className:'')&&a.outerHTML!==b.outerHTML)return false;return true}
+function dmKids(a,b){const ac=[...a.childNodes],bc=[...b.childNodes];
+ bc.forEach((n,i)=>{const o=ac[i];if(!o)a.appendChild(n);else if(dmSame(o,n))dmPatch(o,n);else a.replaceChild(n,o)});
+ for(let i=bc.length;i<ac.length;i++)if(ac[i].parentNode===a)a.removeChild(ac[i])}
+function dmPatch(a,b){if(a.nodeType===3||a.nodeType===8){if(a.nodeValue!==b.nodeValue)a.nodeValue=b.nodeValue;return}if(a.nodeType!==1)return;
+ for(const at of[...a.attributes])if(!b.hasAttribute(at.name))a.removeAttribute(at.name);
+ for(const at of[...b.attributes])if(a.getAttribute(at.name)!==at.value)a.setAttribute(at.name,at.value);
+ if(a.tagName==='INPUT'&&a.value!==b.value)a.value=b.value;
+ if(a.innerHTML!==b.innerHTML)dmKids(a,b)}
