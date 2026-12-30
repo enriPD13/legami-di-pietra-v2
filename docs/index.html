@@ -1234,7 +1234,7 @@ body:not(.nottl) header .engy .enclk{display:none}
 .altpv.lk{filter:grayscale(1) brightness(.5)}
 /* ---- Non t'arrabbiare (dadi.js) ---- */
 .side button em{position:absolute;bottom:-4px;left:-4px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#d8203a;color:#fff;font:900 12px/18px Nunito;font-style:normal;border:1.5px solid #fff}
-.side button em:empty{display:none}
+.dic .pring{width:72%;height:72%}.side button.dot:has(em:not(:empty))::after{display:none}.side button em{top:-6px;bottom:auto;left:auto;right:-4px}.side button em:empty{display:none}
 .ntb{position:relative;width:min(100%,calc(100dvh - 230px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));aspect-ratio:1;margin:0 auto;flex:none;border-radius:14px;border:3px solid #8a6a3a;background:radial-gradient(circle at 50% 45%,#5a4a3a,#2e241c 75%);box-shadow:inset 0 0 30px #000a,0 4px 12px #0008;overflow:hidden}
 .ntb.art{background:url(img/nt_board.jpg) center/cover}
 .ntc{position:absolute;width:7.9%;height:7.9%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6ead2,#c9b48e);box-shadow:inset 0 -2px 3px #0006,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
@@ -2270,10 +2270,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1166 · aggiornato il 31/12/2026 00:06</div>
+<div id="verTag">v2.1167 · aggiornato il 31/12/2026 00:11</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231000637';if(location.protocol==='file:')return;
+(function(){var B='20261231001148';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
