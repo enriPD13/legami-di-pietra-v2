@@ -1912,16 +1912,21 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 
 /* testi delle schedine adattati da fitRow (schermo.js): su due righe quando non entrano in una */
 .hrow .hin>.fit2{white-space:normal!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.08;overflow:hidden;overflow-wrap:break-word}
-.hrow .hf em{display:block;margin-top:2px;font:800 8.5px/1 Nunito,sans-serif;font-style:normal;text-transform:none;-webkit-text-stroke-width:0;letter-spacing:0;color:#fff;opacity:.85;text-shadow:0 1px 2px #000}
+.hellp .hrow:not(.hfin) .hf{display:flex;flex-direction:column;align-items:center;line-height:1;font-size:clamp(16px,3.4vh,24px)}
+.hrow .hf em{display:block;margin-top:3px;font:800 8.5px/1 Nunito,sans-serif;font-style:normal;text-transform:none;-webkit-text-stroke-width:0;letter-spacing:0;color:#fff;opacity:.85;text-shadow:0 1px 2px #000}
 .hellp .hdiff+.sub>span{display:block}
+/* schermi bassi (iPhone SE e simili): le schedine non entrano tutte senza schiacciare i testi, quindi l'elenco scorre */
+@media (max-height:760px){.hellp .hlad{overflow-y:auto;grid-template-rows:96px;grid-auto-rows:46px;-webkit-overflow-scrolling:touch}
+ .bonp .hlad{grid-template-rows:none;grid-auto-rows:60px}.hellp .hdiff+.sub{height:auto!important;font-size:11px}}
+.hellp .hdiff+.sub{height:4.2em;flex:none}.hrow .hin>*{padding-right:3px;box-sizing:border-box}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.0 · aggiornato il 30/12/2026 09:34</div>
+<div id="verTag">v2.0 · aggiornato il 30/12/2026 09:41</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230093437';if(location.protocol==='file:')return;
+(function(){var B='20261230094125';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
