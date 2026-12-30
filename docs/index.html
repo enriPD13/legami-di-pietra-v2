@@ -2045,10 +2045,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1128 · aggiornato il 30/12/2026 13:14</div>
+<div id="verTag">v2.1129 · aggiornato il 30/12/2026 13:22</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230131411';if(location.protocol==='file:')return;
+(function(){var B='20261230132252';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -9010,10 +9010,11 @@ const FB_CFG={apiKey:'AIzaSyAm92FJGI_06W-bBLGtQJ7fZ78JV59hUqg',authDomain:'legam
  storageBucket:'legami-di-pietra.firebasestorage.app',messagingSenderId:'287292688903',appId:'1:287292688903:web:e926b77307706c6d1e78a2'};
 const FB_VER='13.5.1',OL_UP_MS=120000,OL_LB_MS=300000;
 const olOn=()=>!!(window.__CLMOCK||FB_CFG.apiKey);
+/* hid: raccolte dal server ma non mostrate ai giocatori (decisione di Enrico, 30/12/2026): si vedono solo le classifiche dell'Arena */
 const OL_BOARDS={
- torre:{n:'Porta degli Inferi',sub:'record della settimana',id:d=>`torre-${hellWeek()}-${d}`,ds:['Facile','Intermedio','Difficile']},
- storia:{n:'Storia',sub:'capitolo più avanzato e stelle',id:()=>'storia'},
- livello:{n:'Livello giocatore',sub:'livello e punti esperienza',id:()=>'livello'}};
+ torre:{hid:1,n:'Porta degli Inferi',sub:'record della settimana',id:d=>`torre-${hellWeek()}-${d}`,ds:['Facile','Intermedio','Difficile']},
+ storia:{hid:1,n:'Storia',sub:'capitolo più avanzato e stelle',id:()=>'storia'},
+ livello:{hid:1,n:'Livello giocatore',sub:'livello e punti esperienza',id:()=>'livello'}};
 const olS=()=>{if(!S.cloud)S.cloud={};return S.cloud};
 let OL=null,OLU=null,olDirty=false,olTimer=0,olLb={};
 /* ---- adattatore Firebase (caricato solo se serve) ---- */
@@ -9099,11 +9100,11 @@ if(typeof hellPay==='function'){const hp=hellPay;hellPay=function(f){const H=hel
 async function olBoard(tab){const c=olLb[tab];if(c&&Date.now()-c.t<OL_LB_MS)return c;const top=await OL.top(tab,50);let me=null;const C=olS();
  if(OLU&&C.sc&&C.sc[tab]){const i=top.findIndex(x=>x.uid===OLU.uid);me=i>=0?i+1:await OL.rank(tab,C.sc[tab]).catch(()=>null)}
  return olLb[tab]={t:Date.now(),top,me}}
-async function olBoards(k,d){k=k||'torre';d=d!=null?d:(typeof hellDsel==='function'?hellDsel():0);const B=OL_BOARDS[k],tab=B.id(d);
+async function olBoards(k,d){k=k||'raid';d=d!=null?d:(typeof hellDsel==='function'?hellDsel():0);const B=OL_BOARDS[k],tab=B.id(d);
  const box=$('modalBox');box.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Classifiche</h2>
- <div class="tabs oltabs">${Object.entries(OL_BOARDS).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
+ <div class="tabs oltabs">${Object.entries(OL_BOARDS).filter(([,b])=>!b.hid).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
  ${B.ds?`<div class="tabs oltabs old">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}
- <p class="note">${esc(B.sub)}${k==='torre'||B.arn?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
+ <p class="note">${esc(B.sub)}${B.arn||k==='torre'?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;
  box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>olBoards(b.dataset.k,0));box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>olBoards(k,+b.dataset.d));
  if(!OLU||!olS().nome){$('olList').innerHTML='<p class="note">Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p>';return}
@@ -9120,7 +9121,7 @@ async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
  try{await OL.delUser()}catch(e){toast('Per eliminare l\'account Google dal gioco serve un nuovo accesso: esci, rientra e riprova');return}
  S.cloud={};save0();toast('Account e dati online eliminati: i progressi restano su questo telefono');olRender()}
 function olHTML(){if(!olOn())return'';const C=olS();
- if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai e i tuoi punteggi; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="gsi-btn" id="olIn" aria-label="Accedi con Google"><svg class="gsi-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Accedi con Google</span></button></div>`;
+ if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai, i tuoi punteggi e i progressi (storia, livello, Inferi), che ci aiutano a migliorare il gioco; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="gsi-btn" id="olIn" aria-label="Accedi con Google"><svg class="gsi-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Accedi con Google</span></button></div>`;
  const ok=C.ok?new Date(C.ok).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'non ancora';
  return`<div class="olbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
   <div class="row2"><button type="button" class="btn2" id="olLb">Classifiche</button><button type="button" class="btn2" id="olUp">Salva ora</button></div>
@@ -9136,8 +9137,6 @@ function olBind(){const on=(id,f)=>{const b=$(id);if(b)b.onclick=f};
  on('olDel',()=>{if(confirm('Eliminare account, salvataggio online, nome e punteggi? I progressi su questo telefono restano.'))olDelete()})}
 function olRender(){const b=document.querySelector('.olbox');if(b){b.outerHTML=olHTML();olBind()}}
 {const po=plOpen;plOpen=function(){const r=po.apply(this,arguments);const h=olHTML();if(h){const c=$('modalBox').querySelector('h2');c.insertAdjacentHTML('afterend',h);olBind()}/* in cima, sotto il titolo */return r}}
-/* classifica della settimana dalla Porta degli Inferi */
-{const oh=openHell;openHell=async function(){const r=await oh.apply(this,arguments);const p=document.querySelector('.hellp .row2');if(olOn()&&p&&!p.querySelector('#hLb')){p.insertAdjacentHTML('afterbegin','<button class="btn2" type="button" id="hLb">Classifica</button>');$('hLb').onclick=()=>{$('pkov').classList.remove('on');olBoards('torre',hellDsel())}}return r}}
 if(olOn())setTimeout(()=>{if(!window.__NODRAGON||window.__CLMOCK)olInit()},1500);/* nella build di test (__NODRAGON) Firebase non si carica: si usa __CLMOCK */
 
 /* ================= PROFILO GIOCATORE (dic 2026) =================
