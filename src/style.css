@@ -2056,3 +2056,6 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .gtbox{width:min(420px,100%);background:#1a1130f2;border:2px solid #e8b85a;border-radius:20px;padding:18px;color:#fff;text-align:center;font:600 15.5px/1.45 Nunito}.gtbox h2{margin:0 0 6px}.gtbox p{margin:0 0 12px}.gtbox .gsi-btn{height:48px;font-size:16px}.gterr{min-height:1.4em;margin:10px 0 4px!important;color:#ffd36b}
 .gtbox details{text-align:left;font-size:14px;color:#e4d8ff}.gtbox summary{min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:underline}
 .ngi img.emo{height:34px;width:34px;object-fit:contain;vertical-align:0}.ngi img[src*="/sk_"]{transform:scale(1.7)}.ngi img[src*="nt_ico_energia"]{transform:scale(1.55)}
+
+/* menu Trama: scena di Splendore da rivedere */
+.trdr{border-top:1px solid #e8b85a44;margin-top:4px;padding-top:6px}.trdr span{display:flex;align-items:center;gap:7px}.trdr img{width:34px;height:38px;object-fit:contain}.trdr b{color:#ffd36b}

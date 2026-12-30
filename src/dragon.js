@@ -146,12 +146,12 @@ const DRAGON_ANY=['Sì, la luce divina la emano io. No, non ci sono riflettori. 
 const wishSay=ch=>DRAGON_WISH[ch]||[DRAGON_ANY[(ch*3)%10],DRAGON_ANY[(ch*3+1+ch%7)%10]].filter((t,i,L)=>L.indexOf(t)===i);
 const chFull=ch=>STAGES.filter(s=>s.ch===ch&&!s.world).every(s=>(S.stars[s.id]||0)>=3);
 const dragonStars=ch=>{const a=STAGES.filter(s=>s.ch===ch&&!s.world);return[a.reduce((t,s)=>t+Math.min(3,S.stars[s.id]||0),0),a.length*3]};
-function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[wishIntro(ch),...wishSay(ch)];let i=0;
+function dragonDivine(ch,re){/* re: rivista dal menu Trama, senza desiderio */return new Promise(res=>{const ov=$('pkov'),lines=[wishIntro(ch),...wishSay(ch)];let i=0;
  ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="divine"><div class="drays"></div><div class="dimg" style="background-image:url(img/dragon_divine.jpg)"></div>
   <div class="dstars">${Array.from({length:7},(_,k)=>`<i style="--a:${k*360/7}deg">★</i>`).join('')}</div>
   <div class="dbox"><b>Splendore · il Drago dei Desideri</b><p id="dtx"></p><span class="nx" id="dnx"></span></div></div>`;
- ov.classList.add('on');const dv=ov.querySelector('.divine'),step=()=>{if(i>=lines.length){dv.onclick=null;res();return}$('dtx').textContent=lines[i++];$('dnx').textContent=i<lines.length?'Tocca per continuare ▸':'Tocca per esprimere il desiderio ✦'};
+ ov.classList.add('on');const dv=ov.querySelector('.divine'),step=()=>{if(i>=lines.length){dv.onclick=null;res();return}$('dtx').textContent=lines[i++];$('dnx').textContent=i<lines.length?'Tocca per continuare ▸':re?'Tocca per tornare alla Trama':'Tocca per esprimere il desiderio ✦'};
  setTimeout(()=>{step();dv.onclick=step},900)})}
 /* premi del desiderio: rari e rarissimi, scalati sul capitolo */
 function wishPool(ch){ch=ch||1;const own=HEROES.filter(owned),c=ensureC(),pick=a=>a[Math.random()*a.length|0],out=[];

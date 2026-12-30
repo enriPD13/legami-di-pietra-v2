@@ -34,6 +34,11 @@ async def m():
   import re as _r;ok(not _r.search(r'(?<!k)weapon ?x|wolverine|sabretooth|madripoor',open(R+'/docs/index.html',encoding='utf-8').read(),_r.I),'nomi protetti nel gioco')
   # Splendore: capitoli senza testi propri, frasi diverse da un capitolo all'altro
   ok(await ev("[...Array(60)].every((_,i)=>wishSay(12+i).length===2&&wishSay(12+i).join()!==wishSay(13+i).join()&&(S.wish={1:1},wishIntro(12+i)!==wishIntro(13+i)))"),'Splendore si ripete');ok(await ev("[...Array(101)].every((_,i)=>DRAGON_WISH[4+i]&&DRAGON_WISH[4+i].length===2)"),'Splendore: capitoli senza frasi')
+  _t=0
+  # Trama: la scena delle sette stelle si rivede e si torna al capitolo giusto
+  await ev("closeModal();S.wish={2:1};show('lobby');openTrama();0");ok(await pg.locator('[data-wi]').count()==1,'Trama: Splendore');await pg.evaluate("document.querySelector('.tram[data-c=\"2\"]').open=true");await pg.click('[data-wi="2"]');await pg.wait_for_timeout(1100)
+  while await pg.locator('.divine').count() and _t<9:await pg.click('.divine');await pg.wait_for_timeout(80);_t+=1
+  await pg.wait_for_timeout(300);ok(await pg.evaluate("(document.querySelector('.tram[open]')||{dataset:{}}).dataset.c")=='2','Trama: ritorno');await ev("$('pkov').classList.remove('on');0")
   # guida: nessuna immagine rotta
   bad=[]
   for k in await ev("GUIDE.map(g=>g.k)"):
