@@ -1223,7 +1223,7 @@ body:not(.nottl) header .engy .enclk{display:none}
 .ntc.st{background:radial-gradient(circle at 40% 35%,#fff,var(--pc));box-shadow:0 0 0 2px var(--pc),inset 0 -2px 3px #0006}
 .ntc.ln{background:radial-gradient(circle at 40% 35%,#fff8,var(--pc));opacity:.9}
 .ntc.yd{background:#0005;box-shadow:inset 0 0 0 2px var(--pc)}
-.ntc b{font-size:clamp(11px,3.6vw,17px);line-height:1;filter:drop-shadow(0 1px 1px #0008)}
+.ntc b{font-size:clamp(11px,3.6vw,17px);line-height:1;text-shadow:0 1px 1px #0008}
 .ntc b.sp{opacity:.9}
 .ntmid{position:absolute;left:50%;top:50%;width:8.6%;height:8.6%;transform:translate(-50%,-50%) rotate(45deg);background:conic-gradient(#f2c230 0 25%,#3a7bff 0 50%,#3fbf5c 0 75%,#d8203a 0);border-radius:3px;box-shadow:0 0 8px #000a}
 .ntp{position:absolute;width:10%;height:10%;transform:translate(-50%,-62%);border:0;padding:0;background:none;transition:left .1s linear,top .1s linear;z-index:2;cursor:default}
@@ -1688,7 +1688,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .mls{position:absolute;width:3.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff3d6,#c9a46e);box-shadow:0 0 0 1px #0009,0 1px 2px #000a;display:flex;align-items:center;justify-content:center}
 .mls.ten{width:4.6%;background:radial-gradient(circle at 40% 35%,#fff,#f2c46a)}
 .mls em{font:900 8px/1 Nunito;color:#4a2400;font-style:normal}
-.mls b{position:absolute;width:230%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3vw,15px);filter:drop-shadow(0 1px 1px #000)}
+.mls b{position:absolute;width:230%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3vw,15px);text-shadow:0 1px 1px #000,0 0 2px #000}
 .mls b .nti{width:100%;height:100%}
 .mlcv{position:absolute;width:9%;aspect-ratio:1;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font-size:18px;opacity:.95}
 .mlcv .nti{width:100%;height:100%}
@@ -1878,3 +1878,16 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 .gsi-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:320px;height:40px;margin:6px auto 0;padding:0 12px;
  border:1px solid #747775;border-radius:20px;background:#fff;color:#1f1f1f;font:500 14px/20px Roboto,Arial,sans-serif;letter-spacing:.25px;cursor:pointer;-webkit-text-stroke:0;text-transform:none}
 .gsi-btn:active{background:#f2f2f2}.gsi-btn .gsi-g{width:20px;height:20px;flex:none}
+/* ---- casinò più leggero (30/12/2026) ----
+   - le pedine «toccabili» e il pulsante Lancia brillavano animando box-shadow (ridisegno a ogni fotogramma): ora brilla un alone fisso
+     di cui si anima solo l'opacità (lavoro della scheda grafica, non del processore);
+   - sotto il casinò la pagina principale si ferma (neve, palline, cerchi: vedi anche xmSnowCanvas in eventi.js);
+   - il tabellone si ridisegna in un livello a parte (contain). */
+.ntp.can span,.mlp.can span{animation:none;box-shadow:0 0 0 2px #fff,0 3px 4px #000a}
+.ntp.can::after,.mlp.can::after{content:'';position:absolute;inset:-2px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 16px 5px #ffd23a;opacity:.35;animation:cankpulse .7s ease-in-out infinite alternate;pointer-events:none;will-change:opacity}
+@keyframes cankpulse{to{opacity:1}}
+.ntroll:not(:disabled){animation:none;position:relative}
+.ntroll:not(:disabled)::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 22px 4px #ffd23aaa;opacity:0;animation:cankpulse 1.6s ease-in-out infinite alternate;pointer-events:none;will-change:opacity}
+.ntb,.mlb{contain:layout paint}
+body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.ntp.can::after,.mlp.can::after,.ntroll::after{animation:none;opacity:1}}

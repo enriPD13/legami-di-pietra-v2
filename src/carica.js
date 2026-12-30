@@ -42,3 +42,12 @@ function ldSpinner(on){let el=document.getElementById('ldgem');if(on&&!el){el=do
 {const fi=finish;finish=function(win){const r=fi.apply(this,arguments);try{if(win&&typeof stageIdx==='number')ldIdle(()=>ldStage(stageIdx+1))}catch(e){}return r}}
 /* memoria permanente delle immagini (sw.js); non nella build di test, non nell'anteprima su Claude */
 if('serviceWorker' in navigator&&location.protocol==='https:'&&/github\.io$/.test(location.hostname)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+/* Negozi (30/12/2026): le immagini degli articoli arrivavano una alla volta all'apertura. Ora, a gioco fermo:
+   - Bottega: si preparano le schede Eroi e Oggetti fuori schermo e se ne caricano le immagini (non Decori e Ricordi: troppe e grandi);
+   - Casinò: all'apertura si caricano le immagini del suo negozio (set, carte, costumi). */
+function ldScan(html){const U=new Set();String(html).replace(/url\((['"]?)([^'")]+)\1\)|src="([^"]+)"/g,(m,q,a,b)=>{const u=a||b;if(u&&/img\//.test(u))U.add(u.replace(/&amp;/g,'&'));return m});U.forEach(ldUrl);return U.size}
+let ldShopDone=false;
+function ldShops(){if(ldShopDone||window.__NODRAGON)return;ldShopDone=true;const el=$('shop');if(!el)return;const keep=shopTab,html0=el.innerHTML;
+ try{for(const t of['h','i']){shopTab=t;renderShop();ldScan(el.innerHTML)}}catch(e){}finally{shopTab=keep;el.innerHTML=html0;try{if(document.getElementById('v-shop').classList.contains('on'))renderShop()}catch(e){}}}
+{const sh=show;show=function(v){const r=sh.apply(this,arguments);if(v==='lobby')setTimeout(()=>ldIdle(ldShops),2500);return r}}
+{const co=casOpen;casOpen=function(){const r=co.apply(this,arguments);ldIdle(()=>{try{ntShopList().forEach(o=>{if(o.img)ldUrl(o.img);if(o.id[0]==='i'&&ITEM_ART.has(+o.id.slice(1)))ldUrl('img/item_'+o.id.slice(1)+'.jpg')})}catch(e){}});return r}}

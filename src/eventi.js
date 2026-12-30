@@ -278,7 +278,7 @@ function xmPlace(sn){const nw=document.querySelector('#v-lobby .news'),lob=sn.pa
 function xmSnowCanvas(host){const cv=document.createElement('canvas');cv.className='xsnowc';host.appendChild(cv);const c=cv.getContext('2d');let W=0,H=0,dpr=1;
  const N=XM_RM?22:60,sp=XM_RM?.4:1,F=Array.from({length:N},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2.6,v:.25+Math.random()*.6,w:Math.random()*6.28,a:.45+Math.random()*.5}));
  const size=()=>{const b=host.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=b.width;H=b.height;cv.width=Math.max(1,W*dpr);cv.height=Math.max(1,H*dpr);c.setTransform(dpr,0,0,dpr,0,0)};
- let last=0;const tick=ts=>{if(!cv.isConnected)return;requestAnimationFrame(tick);if(document.hidden||!host.offsetParent)return;
+ let last=0;const tick=ts=>{if(!cv.isConnected)return;requestAnimationFrame(tick);if(document.hidden||!host.offsetParent||document.querySelector('#pkov.on,#modal.on'))return;/* coperta da una finestra (casinò ecc.): niente neve */
   if(!W||Math.abs(host.getBoundingClientRect().width-W)>2)size();const dt=Math.min(50,ts-(last||ts));last=ts;c.clearRect(0,0,W,H);
   for(const f of F){f.y+=f.v*sp*dt/1000*60/H*1.6;f.w+=dt/1000*sp;if(f.y>1.03){f.y=-.03;f.x=Math.random()}const x=f.x*W+Math.sin(f.w)*10,y=f.y*H;
    c.globalAlpha=f.a;c.fillStyle='#fff';c.beginPath();c.arc(x,y,f.r,0,6.283);c.fill()}c.globalAlpha=1};
