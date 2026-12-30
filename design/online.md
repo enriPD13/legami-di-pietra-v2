@@ -66,3 +66,14 @@ voci di classifica e l'account). Prima della pubblicazione: pagina dell'informat
 - 28/12/2026: prima prova su iPhone riuscita (accesso). Corretto: la classifica non cerca più la lista se la finestra è stata chiusa durante il caricamento; i propri punteggi salgono in parallelo alla lettura; l'errore mostra il codice.
 - 29/12/2026: niente più «Due salvataggi diversi» a ogni apertura. Causa: il caricamento alla chiusura dell'app (iPhone) si interrompeva ma il telefono lo segnava come fatto. Ora il segno si registra solo a caricamento riuscito (con «pu» per i caricamenti interrotti ma arrivati); se il cloud è cambiato su un altro dispositivo si prende il cloud senza chiedere; si chiede solo collegando un telefono con progressi suoi. La copia sostituita resta come copia di riserva (localStorage legami-di-pietra-v2-riserva), ripristinabile dal profilo.
 - 29/12/2026: «Accedi con Google» con l'aspetto ufficiale di Google (sfondo bianco, logo G a colori, Roboto Medium 14, bordo #747775, pillola alta 40).
+
+## Arena (decisa il 30/12/2026, da sviluppare)
+- Tre modalità settimanali con classifica e premi (oro, diamanti, carte esclusive) + missioni giornaliere online. Piano gratuito.
+- **Fast & Furious** (prima da fare): un boss normale a rotazione, 3 difficoltà, iscrizione a una sola a settimana, 4 personaggi,
+  stesso seme per tutti, cronometro che non conta le animazioni, classifica sul tempo, 5 tentativi al giorno.
+- **Boss settimanale**: boss esistente ingrandito e infuriato a fasi (75/50/25%), vita in comune che si somma partita dopo partita,
+  8 personaggi (due squadre da 4 che si danno il cambio; da valutare tutti e 8 in campo rimpiccioliti, come Spirit Stones),
+  limite di mosse per partita, 3 tentativi al giorno, premi di gruppo a tappe e premi di classifica migliori se il boss muore.
+- **VS**: squadra di difesa salvata nel cloud, l'avversario è guidato dal computer; **tabellone in comune a turni alternati**
+  (il computer sceglie le mosse sul tabellone), 4 personaggi, 5 tentativi al giorno, punti da vittorie/sconfitte e danni, squadre fantasma finché i giocatori sono pochi.
+- Premi per fascia percentuale. Guide: Ermes (sinistra) e Nike (destra), prompt in `design/prompt-arena-perchance.txt`.

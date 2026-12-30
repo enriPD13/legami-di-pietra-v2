@@ -1,0 +1,25 @@
+Arena online (dic 2026): guide, icona della home e sfondi delle tre modalità (Boss settimanale, VS, Fast & Furious).
+Guide: Ermes e Nike, dalla mitologia greca (pubblico dominio). Ermes, messaggero veloce degli dèi, collega i giocatori ed è di casa
+nella corsa contro il tempo. Nike, la Vittoria alata, tiene le classifiche e assegna i premi.
+Come Dante e Virgilio: ritratto scontornato per i dialoghi + immagine intera come carta Speciale.
+Nei dialoghi Ermes sta a sinistra (guarda a destra), Nike a destra (guarda a sinistra).
+
+=== GUIDE (formato verticale 2:3) — nomi: arena_ermes, arena_nike ===
+
+arena_ermes, Hermes the swift messenger god as a guide character, adult man around 25, slim athletic build, tousled light brown hair, bright mischievous grin, quick clever eyes, wearing a short white and sky-blue chiton with a golden belt, a dark blue travelling cloak pinned at the shoulder, a round petasos traveller hat with two small white wings, white winged sandals, holding a golden caduceus staff with two silver snakes and small wings, fully clothed, motion streaks of light and floating glowing messages around him, setting: a radiant arena in the clouds with marble columns and golden banners, anime fantasy game card art, half body, detailed, vibrant colors, soft rim light, portrait format 2:3, facing right, no text
+
+arena_nike, Nike the winged goddess of victory as a guide character, adult woman around 28, glamorous and confident, long wavy golden hair with a laurel wreath, warm proud smile, large white feathered wings spread behind her, wearing an elegant white and gold peplos dress with golden shoulder armor and a golden breastplate, long flowing skirt, fully covered, golden arm bracelets, holding a laurel crown in one raised hand and a small golden trophy in the other, setting: a radiant arena in the clouds with marble columns and golden banners, confetti of golden light, anime fantasy game card art, half body, detailed, vibrant colors, soft rim light, portrait format 2:3, facing left, no text
+
+=== ICONA DELLA HOME (quadrata, da scontornare) — nome: orb_arena ===
+Stesso stile delle icone già presenti (teschio degli Inferi, spade e scudo di Battaglia, nave).
+
+orb_arena, a single cartoon game icon of a golden victory trophy with two small white wings, wrapped in a green laurel wreath, two crossed swords behind it, a glowing blue gem in the center of the trophy, thick dark outlines, bold saturated colors, cel shading, glossy highlights, centered, isolated on a plain flat dark purple background, no shadow on the background, mobile game UI icon, square format, no text
+
+=== SFONDI DI BATTAGLIA (quadrati 1:1, terzo inferiore libero) — nomi: arena_bg_raid, arena_bg_vs, arena_bg_ff ===
+Il terzo inferiore resta libero: lì combattono la squadra (a sinistra) e i nemici (a destra).
+
+arena_bg_raid (Boss settimanale), an immense ruined colosseum torn open to a blood red stormy sky, a gigantic crack in the earth glowing with molten light in the middle of the arena floor, broken columns and fallen statues, burning braziers, thousands of tiny spectral lights in the stands like a cheering crowd of spirits, lightning and swirling embers, sense of a colossal threat arriving, epic scale, ominous, wide fantasy anime background painting, empty open stone arena floor in the lower third, no people, dramatic lighting, cinematic, high detail, square format, no text
+
+arena_bg_vs (VS), a majestic crystal colosseum floating above the clouds at sunset, the arena split in two halves, the left half lit in warm gold and the right half lit in cool violet, a glowing circle in the center of the floor, tall marble statues of winged warriors facing each other, banners of two colors, crowd of small lights in the stands, festive and tense duel atmosphere, epic scale, wide fantasy anime background painting, empty open polished arena floor in the lower third, no people, dramatic lighting, cinematic, high detail, square format, no text
+
+arena_bg_ff (Fast & Furious), a spectacular racetrack of light spiraling through the sky among floating islands, a colossal golden hourglass with glowing sand standing in the background, speed lines and streaks of wind, giant clock gears half hidden in the clouds, bright dawn colors, sense of speed and urgency, epic scale, wide fantasy anime background painting, empty open flat stone platform in the lower third, no people, dramatic lighting, cinematic, high detail, square format, no text
