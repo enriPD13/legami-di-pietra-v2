@@ -40,5 +40,9 @@ async def main():
   await ev("(()=>{S.heroes.primula={...S.heroes.ossidiana,own:1,lv:33};delete S.heroes.ossidiana;const C=ensureC().cards;C['h:primula']=4;delete C['h:ossidiana'];S.team=['brace','nerea','primula','aurea'];save()})();0");await pg.reload();await pg.wait_for_timeout(900)
   ok(await ev("S.heroes.ossidiana.lv===33&&!S.heroes.primula&&ensureC().cards['h:ossidiana']===4&&S.team[2]==='ossidiana'&&owned(HERO.ossidiana)"),'migrazione di Primula')
   await ev("(()=>{['mulinello','rubina'].forEach(k=>S.heroes[k].own=1);S.team=['brace','mulinello','rubina','aurea'];save()})();0");await pg.reload();await pg.wait_for_timeout(900);ok(await ev("S.team.join()")=='brace,mulinello,rubina,aurea','squadra persa alla riapertura')
+  # numero rosso del Casinò: solo ciò che si può giocare davvero, uguale alla somma delle etichette
+  bd="(document.querySelector('[data-side=dadi] em').textContent||'0')"
+  await ev("S.nt.l=0;S.nt.t=Date.now();S.nt.g=null;S.ml.l=0;S.ml.t=Date.now();S.ml.g=null;S.pr.dl=dToday();S.pr.n=0;ntBadge();casOpen();0");ok(await ev(bd)=='0' and await pg.locator('.casp').all_text_contents()==['3 premi oggi'],'badge senza partite')
+  await ev("S.nt.l=2;S.ml.l=1;S.pr.dl=0;ntBadge();casOpen();0");ok(await ev(bd)=='4' and await pg.locator('.casp').all_text_contents()==['2 lanci','1 pescata','Cripta del giorno'],'badge: somma')
   print('err',e);await b.close()
 asyncio.run(main())

@@ -246,3 +246,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 30/12/2026 · Nuovo gioco del Casinò: Il Prato dei Goblin (poi rifatto come La Cripta dei Golem), con Primula, il Set del Prato in Fiore, missioni, traguardo «Pollice verde», negozio e busta del Casinò.
 - 30/12/2026 · Il Prato dei Goblin diventa **La Cripta dei Golem** (`src/cripta.js`, `design/cripta.md`): lastre di rune, Pietre, golem, torce, cerchio magico; Ossidiana al posto di Primula, Set della Runa Desta, traguardo «Passo di piuma».
 - 30/12/2026 · Corretto: con in squadra un'eroina aggiunta dopo il nucleo (Rubina, Mulinello, Nave…) a ogni apertura la squadra tornava quella iniziale (`TEAM0` in game.js, ripristino in accesso.js).
+- 30/12/2026 · Casinò: il numero rosso conta solo lanci, pescate e Cripta del giorno (`casTodo`); dentro, un'etichetta su ogni banner dice cosa si può giocare. Le vittorie con premio della Cripta sono un'etichetta dorata e non contano.

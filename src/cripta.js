@@ -141,7 +141,7 @@ function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),L=prLeft();ov.onclick=
  ov.innerHTML=`<div class="ntw prw home" style="--bg:url(${prBg()})">${prAmb()}<div class="nth"><div class="ntlanci"><i>${ntI('fic')}</i><b>${ntS().fi||0}</b><small>fiches</small></div>${prTtl()}<button type="button" class="ntclose" id="prX" aria-label="Chiudi">✕</button></div>
  <div class="prhm"><div class="prhero"><i class="prhg"></i><p>Sotto le lastre riposano i golem. Trovali tutti senza svegliarli. I numeri dicono quanti ne dormono accanto.</p></div>
  <div class="prcrw"><div><b>Sigillo delle Pietre</b><small>${PR_CR-P.cr===1?'Manca una Pietra':'Mancano '+(PR_CR-P.cr)+' Pietre'} al dono: carte di Ossidiana o pezzi del suo set</small></div>${prCrown(P.cr)}</div>
- <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
+ <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
  <div class="prlf"><b>${L?`Vittorie con premio oggi: ${L===1?'ancora 1':'ancora '+L}`:'Premi di oggi già presi'}</b><small>${L?'poi si gioca per il record':'Puoi continuare a giocare per il record'}</small></div>
  ${PR_D.map(card).join('')}</div>
  <div class="ntfoot prft"><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button><button type="button" class="ntbig gold" id="prSh"><i>${ntI('fic')}</i><span><b>Negozio</b><small>Set della Runa Desta</small></span></button></div></div>`;
@@ -256,8 +256,7 @@ function prRules(back){prStop();const ov=$('pkov');ov.innerHTML=`<div class="pkb
 async function openPr(){const P=prS(),ov=$('pkov');if(!P.seen){P.seen=1;save();ov.classList.remove('on');const a=(S.team||[]).find(id=>HERO[id])||'brace';
   await playDialog([['ossidiana','Ferme. Un altro passo e me li svegliate tutti.'],[a,'Svegliare chi? Qui ci sono solo pietre.'],['ossidiana','Appunto. Sotto le lastre dormono i golem. Sei tonnellate l\'uno, e un pessimo carattere appena alzati.'],
    [a,'Sotto un Casinò?'],['ossidiana','Il Casinò è arrivato dopo. Con la musica. Non ne vogliono parlare.'],['ossidiana','Ogni runa vi dice quanti ne avete vicino. Chi sa contare fino a sei attraversa la cripta. Chi non sa contare corre.']])}prHome()}
-/* ---- pallino, novità ---- */
-{const nb=ntBadge;ntBadge=function(){nb();const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=ntS().l+mlS().l+prLeft()+(prDayOk()?1:0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:''}}
+/* ---- novità (il numero rosso del Casinò è in mulinello.js, casTodo) ---- */
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{if(prDayOk())l.push('🗿 La Cripta dei Golem: la Cripta del giorno ti aspetta al Casinò')}catch(e){}return l}}
 NEWS.unshift('Nuovo gioco al Casinò: La Cripta dei Golem, con Ossidiana e il Set della Runa Desta');
