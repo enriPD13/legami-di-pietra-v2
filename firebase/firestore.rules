@@ -8,6 +8,11 @@ service cloud.firestore {
     function blocked() { return exists(/databases/$(database)/documents/bloccati/$(request.auth.uid)); }
     function onlyKeys(ks) { return request.resource.data.keys().hasOnly(ks); }
     function nowTs() { return request.resource.data.ts == request.time; }
+    // giorni dal 1970 + 3: la settimana del gioco va da lunedì a lunedì (ora UTC), come hellWeek() nel gioco
+    function days3() { return int(math.floor(request.time.toMillis() / 86400000)) + 3; }
+    function week() { return int(math.floor(days3() / 7)); }
+    // partite possibili finora questa settimana: limite al giorno × giorni passati, più un giorno di margine per i fusi orari
+    function maxRuns(lim) { return lim * (days3() - week() * 7 + 2); }
 
     // salvataggio privato: solo il proprietario, al massimo ~900 KB
     match /salvataggi/{uid} {
@@ -37,23 +42,59 @@ service cloud.firestore {
         && nowTs();
     }
 
-    // classifiche: una voce per giocatore e per tabella, solo a salire, una scrittura ogni 20 s
+    // classifiche: una voce per giocatore e per tabella, solo a salire, una scrittura ogni 20 s.
+    // Tabelle dell'Arena (raid, vs, ff): si scrivono solo nella settimana in corso; n = partite giocate, limitate al giorno.
     match /classifiche/{tab}/voci/{uid} {
+      function arena() { return tab.matches('^(raid-[0-9]+|vs-[0-9]+|ff-[0-9]+-[0-2])$'); }
       function maxScore() {
         return tab.matches('^torre-[0-9]+-[0-2]$') ? 10604800
           : tab == 'storia' ? 20000000
           : tab == 'livello' ? 2010000000
+          : tab.matches('^raid-[0-9]+$') ? 5000000000
+          : tab.matches('^vs-[0-9]+$') ? 3000
+          : tab.matches('^ff-[0-9]+-[0-2]$') ? 3595000
           : 0;
+      }
+      function arenaOk() {
+        return tab.split('-')[1] == string(week())
+          && request.resource.data.n is int && request.resource.data.n >= 0
+          && request.resource.data.n <= maxRuns(tab.matches('^raid.*') ? 3 : 5)
+          && request.resource.data.e is string && request.resource.data.e.size() <= 30;
       }
       allow read: if signed();
       allow delete: if me(uid);
-      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','score','v','ts','ver'])
+      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','score','v','ts','ver','n','e'])
         && request.resource.data.score is int && request.resource.data.score > 0 && request.resource.data.score <= maxScore()
         && request.resource.data.v is string && request.resource.data.v.size() <= 40
         && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome
         && nowTs()
+        && (!arena() || arenaOk())
         && (resource == null || (request.resource.data.score >= resource.data.score
             && request.time > resource.data.ts + duration.value(20, 's')));
+    }
+
+    // Arena, VS: squadra di difesa di ogni giocatore (una per settimana) e registro delle sfide subite
+    match /arena/{w}/squadre/{uid} {
+      allow read: if signed();
+      allow delete: if me(uid);
+      allow create, update: if me(uid) && !blocked() && w == string(week())
+        && onlyKeys(['nome','e','lv','pow','team','ts'])
+        && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome
+        && request.resource.data.e is string && request.resource.data.e.size() <= 30
+        && request.resource.data.lv is int && request.resource.data.lv >= 1 && request.resource.data.lv <= 200
+        && request.resource.data.pow is int && request.resource.data.pow > 0 && request.resource.data.pow < 50000000
+        && request.resource.data.team is string && request.resource.data.team.size() < 12000
+        && nowTs();
+      // lo sfidante scrive l'esito (id = suo uid + giorno + numero della sfida), solo il difensore legge e cancella
+      match /difese/{did} {
+        allow read, delete: if me(uid);
+        allow create: if signed() && request.auth.uid != uid && !blocked()
+          && did.matches('^' + request.auth.uid + '_[0-9]+_[1-9]$')
+          && onlyKeys(['nome','e','win','ts'])
+          && request.resource.data.nome is string && request.resource.data.nome.size() <= 16
+          && request.resource.data.e is string && request.resource.data.e.size() <= 30
+          && request.resource.data.win is bool && nowTs();
+      }
     }
 
     // tabelle (documento padre): sola lettura; bloccati: solo da console

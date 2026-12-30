@@ -82,7 +82,7 @@ function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.l
  <div class="dlbody">
  <div class="qtop"><span><b>${n}/${QN}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
  <div class="qtrack"><div class="qline"><i style="width:${pct}%"></i></div>${chests}</div>
- <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali della Nave e dei Dadi sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
+ <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali di Nave, Casinò e Arena sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
  <ul class="qlist">${rows}</ul>${xrows}
  <button type="button" class="btn2 wide" id="qstars">Stelle dei capitoli</button></div></div>`}
 function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;bind()};
@@ -104,7 +104,7 @@ let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(
 
 /* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, non contano per i forzieri e non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
-const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello']];
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['arn','🏛️ Arena online']];
 const QX=[
  {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
  {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
@@ -125,9 +125,15 @@ const QX=[
  {k:'ml_tor',x:'ml',t:'Libera il Mulinello',n:1,rw:{k:'pes',v:1}},
  {k:'ml_cave',x:'ml',t:'Porta un\'eroina in una grotta',n:1,rw:{k:'fic',v:10}},
  {k:'ml_climb',x:'ml',t:'Sali di {n} caselle sul sentiero',n:30,rw:{k:'fic',v:20}},
+ {k:'ar_gio',x:'arn',t:'Gioca {n} sfide nell\'Arena',n:3,rw:{k:'dia',v:15}},
+ {k:'ar_raid',x:'arn',t:'Affronta il boss settimanale',n:1,rw:{k:'hg',v:3}},
+ {k:'ar_vsw',x:'arn',t:'Vinci una sfida VS',n:1,rw:{k:'dia',v:20}},
+ {k:'ar_vs',x:'arn',t:'Gioca {n} sfide VS',n:2,rw:{k:'gold',m:2}},
+ {k:'ar_ff',x:'arn',t:'Completa una corsa di Fast & Furious',n:1,rw:{k:'en',v:20}},
+ {k:'ar_rec',x:'arn',t:'Gioca {n} corse di Fast & Furious',n:2,rw:{k:'whg',v:3}},
  {k:'ml_vetta',x:'ml',t:'Porta un\'eroina in Vetta',n:1,rw:{k:'pes',v:2}}];
 QX.forEach(q=>{const id=q.k+'#x';QBY[id]={...q,id,g:1}});
-const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':typeof ntS==='function';
-{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
-  [['nave',4],['nt',3],['ml',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':g==='arn'?typeof arnOk==='function'&&arnOk():typeof ntS==='function';
+{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml'],['arn']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
+  [['nave',4],['nt',3],['ml',3],['arn',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
    L.slice(0,n).forEach(id=>s.list.push({id,k:QBY[id].k,p:0,c:0,x:g}))});s.xd=s.day;save()}return s}}

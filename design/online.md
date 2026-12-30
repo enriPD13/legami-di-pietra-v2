@@ -67,13 +67,26 @@ voci di classifica e l'account). Prima della pubblicazione: pagina dell'informat
 - 29/12/2026: niente più «Due salvataggi diversi» a ogni apertura. Causa: il caricamento alla chiusura dell'app (iPhone) si interrompeva ma il telefono lo segnava come fatto. Ora il segno si registra solo a caricamento riuscito (con «pu» per i caricamenti interrotti ma arrivati); se il cloud è cambiato su un altro dispositivo si prende il cloud senza chiedere; si chiede solo collegando un telefono con progressi suoi. La copia sostituita resta come copia di riserva (localStorage legami-di-pietra-v2-riserva), ripristinabile dal profilo.
 - 29/12/2026: «Accedi con Google» con l'aspetto ufficiale di Google (sfondo bianco, logo G a colori, Roboto Medium 14, bordo #747775, pillola alta 40).
 
-## Arena (decisa il 30/12/2026, da sviluppare)
-- Tre modalità settimanali con classifica e premi (oro, diamanti, carte esclusive) + missioni giornaliere online. Piano gratuito.
-- **Fast & Furious** (prima da fare): un boss normale a rotazione, 3 difficoltà, iscrizione a una sola a settimana, 4 personaggi,
-  stesso seme per tutti, cronometro che non conta le animazioni, classifica sul tempo, 5 tentativi al giorno.
-- **Boss settimanale**: boss esistente ingrandito e infuriato a fasi (75/50/25%), vita in comune che si somma partita dopo partita,
-  8 personaggi (due squadre da 4 che si danno il cambio; da valutare tutti e 8 in campo rimpiccioliti, come Spirit Stones),
-  limite di mosse per partita, 3 tentativi al giorno, premi di gruppo a tappe e premi di classifica migliori se il boss muore.
-- **VS**: squadra di difesa salvata nel cloud, l'avversario è guidato dal computer; **tabellone in comune a turni alternati**
-  (il computer sceglie le mosse sul tabellone), 4 personaggi, 5 tentativi al giorno, punti da vittorie/sconfitte e danni, squadre fantasma finché i giocatori sono pochi.
-- Premi per fascia percentuale. Guide: Milone di Crotone (sinistra) e Cinisca di Sparta (destra), prompt in `design/prompt-arena-perchance.txt`.
+## Arena (30/12/2026)
+Pulsante «Arena» nella pagina principale, aperta dopo il boss del capitolo 4 (`ARN_CH`). Codice: `src/arena_dati.js` (numeri, premi, testi),
+`src/arena.js` (stato, invii, Fast & Furious, boss), `src/arena_vs.js` (VS, computer, disegno in battaglia), `src/arena_ui.js` (schermate, fine partita, premi).
+Settimana = `hellWeek()` (lunedì 00:00 UTC). Per giocare servono accesso e nome; senza, si vedono le pagine e c'è l'allenamento VS. Niente energia.
+
+| Modalità | Regole | Tabella | Punteggio |
+|---|---|---|---|
+| Boss settimanale | 8 personaggi tutti in campo (scala 0,76), 15 mosse, 3 partite al giorno; +20% attacco e debolezza nuova ogni 5 mosse; furia a 75/50/25% | `raid-<w>` | danni totali |
+| VS | 4 contro 4, tabellone in comune, un turno a testa, 5 al giorno; danni ×0,36, dal round 9 +15% a round, massimo 15 round; elemento della settimana +50% | `vs-<w>` | punti: vittoria 18-50 (secondo la forza) + fino a 10 per la vita, sconfitta 5-15, difesa respinta 8 (max 10 al giorno) |
+| Fast & Furious | 4 personaggi, boss a rotazione, 5 al giorno, una difficoltà a settimana, stesso seme (`RND` in battle.js), tetto di potenza | `ff-<w>-<d>` | 3.600.000 − ms |
+
+- **Vita del boss**: somma dei punteggi della tabella (`getAggregateFromServer`), nessun contatore. Partenza: 30 milioni la prima settimana, poi i danni di
+  tutti della settimana prima +10% (minimo 5 milioni). Se cade si rialza con vita ×1,5; i premi di classifica valgono ×2,5.
+- **Cronometro**: conta solo quando si può muovere, +1,5 s a mossa e +1 s ad abilità (altrimenti si penserebbe gratis durante le animazioni).
+- **VS**: `arena/<w>/squadre/<uid>` = copia della squadra (valori di battaglia già calcolati, `vsSnap`; in lettura `vsClean` scarta i dati non validi), `…/difese/<sfidante_giorno_n>` =
+  esiti. Avversari in tre fasce di potenza; dove mancano giocatori, squadre fantasma. Il computer cerca le catene e pesa la mossa che lascia (`VS_Q` = bravura).
+- **Premi**: fasce in `ARN_T`, si ritirano dal lunedì aprendo l'Arena. Podio: cornice, titolo (motto del profilo), carta esclusiva. Boss abbattuto: trofeo a chi ha partecipato.
+- **Invii**: `S.arn.pend` tiene i punteggi finché il server non li accetta (limite 20 s, rete, regole).
+- **Guide**: Milone (sinistra) e Cinisca (destra). Immagini ancora da caricare, si attivano da sole con questi nomi in `docs/img`: `pt_milone.png`, `pt_cinisca.png`,
+  `arena_milone_carta.jpg`, `arena_cinisca_carta.jpg`, `orb_arena.png`, `bg_arn_raid.jpg`, `bg_arn_vs.jpg`, `bg_arn_ff.jpg` (questi tre diventano anche carte del podio).
+- **Bilanciamento** (prove con i bot, 30/12): VS con un bot alla pari vince circa 50% contro il più debole, 38% alla pari, 19% contro il più forte, prima di un piccolo ritocco a favore del giocatore;
+  sfide di 8-15 round; Fast & Furious 9-15 mosse con squadra adatta; boss a furia massima: squadra a terra tra 8 e 15 mosse. Da ritarare con i dati veri.
+- **Da fare**: controlli lato server (Blaze) prima di aprire a tanti giocatori; App Check.

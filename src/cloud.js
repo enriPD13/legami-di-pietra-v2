@@ -30,6 +30,10 @@ async function olReal(){const b=`https://www.gstatic.com/firebasejs/${FB_VER}/`;
   claim:(nameLc,uid,old)=>F.runTransaction(db,async t=>{const r=R('nomi/'+nameLc),s=await t.get(r);if(s.exists()&&s.data().uid!==uid)throw new Error('preso');
    if(!s.exists())t.set(r,{uid});if(old&&old!==nameLc)t.delete(R('nomi/'+old))}),
   top:async(tab,n)=>{const q=F.query(F.collection(db,'classifiche',tab,'voci'),F.orderBy('score','desc'),F.limit(n));return(await F.getDocs(q)).docs.map(d=>({uid:d.id,...d.data()}))},
+  /* Arena: somma e numero dei punteggi (vita del boss in comune), squadre vicine per potenza, elenco di una raccolta */
+  agg:async tab=>{const r=(await F.getAggregateFromServer(F.collection(db,'classifiche',tab,'voci'),{n:F.count(),s:F.sum('score')})).data();return{n:r.n||0,s:r.s||0}},
+  near:async(path,pow)=>{const c=F.collection(db,...path.split('/')),q=[F.query(c,F.where('pow','>=',pow),F.orderBy('pow'),F.limit(12)),F.query(c,F.where('pow','<',pow),F.orderBy('pow','desc'),F.limit(12))];return(await Promise.all(q.map(x=>F.getDocs(x)))).flatMap(s=>s.docs.map(d=>({uid:d.id,...d.data()})))},
+  list:async(path,n)=>(await F.getDocs(F.query(F.collection(db,...path.split('/')),F.limit(n)))).docs.map(d=>({id:d.id,...d.data()})),
   rank:async(tab,score)=>{const q=F.query(F.collection(db,'classifiche',tab,'voci'),F.where('score','>',score));return(await F.getCountFromServer(q)).data().count+1}}}
 async function olInit(){if(OL||!olOn())return OL;try{OL=window.__CLMOCK||await olReal();OL.onUser(u=>{OLU=u;olOnUser()})}catch(e){OL=null;console.warn('cloud',e)}return OL}
 /* ---- salvataggio ---- */
@@ -100,14 +104,14 @@ async function olBoards(k,d){k=k||'torre';d=d!=null?d:(typeof hellDsel==='functi
  const box=$('modalBox');box.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Classifiche</h2>
  <div class="tabs oltabs">${Object.entries(OL_BOARDS).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
  ${B.ds?`<div class="tabs oltabs old">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}
- <p class="note">${esc(B.sub)}${k==='torre'?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
+ <p class="note">${esc(B.sub)}${k==='torre'||B.arn?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;
  box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>olBoards(b.dataset.k,0));box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>olBoards(k,+b.dataset.d));
  if(!OLU||!olS().nome){$('olList').innerHTML='<p class="note">Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p>';return}
  olScores();/* i propri punteggi salgono in parallelo: la lettura non li aspetta */
  const put=h=>{const el=$('olList');if(el&&el.dataset.tab===tab)el.innerHTML=h};$('olList').dataset.tab=tab;/* la finestra può essere stata chiusa o cambiata nel frattempo */
  try{const L=await olBoard(tab),me=OLU.uid;
-  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
+  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${B.arn&&typeof arnAva==='function'?arnAva(x.e):''}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
    +(L.me&&L.me>L.top.length?`<div class="olrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
  catch(e){console.warn('classifica',e);put('<p class="note">Classifica non raggiungibile in questo momento ('+esc(String(e&&e.code||e))+').</p>')}}
 /* ---- account ---- */

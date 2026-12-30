@@ -5,6 +5,8 @@
    Il badge della pagina principale mostra la stessa immagine accanto al livello. Dati: S.prof = {av, nome, motto}. */
 const PF_MOTTI=['Piacere!','Pronta all\'avventura','Una gemma alla volta','Collezionista di pietre','Nessun boss mi spaventa','Amo le catene lunghe',
  'Anello chiuso o niente','Cerco compagni di viaggio','Squadra che vince non si cambia','Viaggio nel tempo per hobby','Oggi si scende agli Inferi','Fusione dopo fusione'];
+/* i titoli vinti nell'Arena (S.arn.tit) si aggiungono ai motti */
+const pfMotti=()=>[...(S.arn&&S.arn.tit||[]),...PF_MOTTI];
 const pfS=()=>{if(!S.prof)S.prof={av:'',nome:'',motto:PF_MOTTI[0]};return S.prof};
 /* immagine di un'eroina o recluta: ritratto dei dialoghi se c'è, altrimenti la carta */
 function pfImg(id){const s=SPK[id];if(s){if(s.cut)return`img/${s.img}.png?v=3`;if(s.img)return`img/${s.img}.jpg`;if(s.hero&&A[s.hero])return A[s.hero]}
@@ -41,9 +43,9 @@ function pfPickAv(){const L=pfAvList(),av=pfAv();
  $('modalBox').querySelectorAll('[data-av]').forEach(b=>b.onclick=()=>{pfS().av=b.dataset.av;save();const o=document.querySelector('#plbadge .plav');if(o)o.remove();plDraw();if(typeof olProfile==='function')olProfile();plOpen()})}
 function pfPickMotto(){const P=pfS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Il tuo motto</h2>
- <div class="pfmots">${PF_MOTTI.map((m,i)=>`<button type="button" class="pfpill${m===P.motto?' on':''}" data-m="${i}">${esc(m)}</button>`).join('')}</div>`;
+ <div class="pfmots">${pfMotti().map((m,i)=>`<button type="button" class="pfpill${m===P.motto?' on':''}${S.arn&&S.arn.tit&&S.arn.tit.includes(m)?' tit':''}" data-m="${i}">${esc(m)}</button>`).join('')}</div>`;
  $('modal').classList.add('on');$('cls').onclick=plOpen;
- $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=PF_MOTTI[+b.dataset.m];save();plOpen()})}
+ $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=pfMotti()[+b.dataset.m];save();plOpen()})}
 function pfLocalName(){const P=pfS();
  $('modalBox').innerHTML=`<h2>Il tuo nome</h2><p class="note">Da 3 a 16 caratteri. Per comparire nelle classifiche serve l'accesso con Google: lì sceglierai il nome pubblico.</p>
  <input id="pfN" class="olin" maxlength="16" value="${esc(P.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="pfNe"></p>

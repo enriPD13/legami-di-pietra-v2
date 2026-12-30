@@ -1,0 +1,72 @@
+"""Arena online (arena*.js) con un finto Firebase: boss settimanale, VS a turni alternati, Fast & Furious, premi della settimana, missioni."""
+import asyncio,os,json
+from playwright.async_api import async_playwright
+URL='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../build/test.html'))
+MOCK=r"""(()=>{const db={},U={cb:null,u:null};window.__DB=db;const kids=p=>Object.entries(db).filter(([k])=>k.startsWith(p+'/')&&!k.slice(p.length+1).includes('/'));const id=k=>k.split('/').pop();
+ window.__CLMOCK={onUser:cb=>{U.cb=cb;cb(U.u)},signIn:async()=>{U.u={uid:'u1'};U.cb(U.u)},signOut:async()=>{},delUser:async()=>{},
+  get:async p=>db[p]?JSON.parse(JSON.stringify(db[p])):null,set:async(p,d)=>{if(window.__DENY)throw{code:'permission-denied'};db[p]={...d,ts:Date.now()}},del:async p=>{delete db[p]},claim:async(n,uid)=>{db['nomi/'+n]={uid}},
+  top:async(t,n)=>kids('classifiche/'+t+'/voci').map(([k,v])=>({uid:id(k),...v})).sort((a,b)=>b.score-a.score).slice(0,n),
+  rank:async(t,s)=>kids('classifiche/'+t+'/voci').filter(([k,v])=>v.score>s).length+1,
+  agg:async t=>{const L=kids('classifiche/'+t+'/voci');return{n:L.length,s:L.reduce((a,[k,v])=>a+v.score,0)}},
+  near:async p=>kids(p).map(([k,v])=>({uid:id(k),...v})),list:async p=>kids(p).map(([k,v])=>({id:id(k),...v}))}})()"""
+async def m():
+ async with async_playwright() as p:
+  b=await p.chromium.launch();pg=await b.new_page(viewport={'width':390,'height':844});e=[];pg.on('pageerror',lambda x:e.append(str(x)))
+  await pg.goto(URL);await pg.wait_for_timeout(900);await pg.evaluate(MOCK)
+  await pg.evaluate("(()=>{const st=setTimeout;window.setTimeout=(f,ms,...a)=>st(f,(ms||0)/12,...a)})()")  # animazioni veloci
+  ev=lambda c:pg.evaluate("c=>{const r=__ev(c);return r instanceof Promise?null:r}",c)
+  ok=lambda c,t:None if c else e.append(t)
+  await ev("window.__NOSUPCUT=1;S.nfxSeen=new Proxy({},{get:()=>1});STAGES.filter(s=>typeof s.ch==='number'&&s.ch<=30).forEach(s=>S.stars[s.id]=3);HEROES.filter(h=>h.start||(h.rc&&h.ch<24)).forEach(h=>{const s=S.heroes[h.id];if(s){s.own=1;s.lv=60;s.rk=[0,0,0,0,1,0,0,0]}});save();0")
+  await ev("olInit();0");await pg.wait_for_timeout(100);await pg.evaluate("__CLMOCK.signIn()");await pg.wait_for_timeout(100)
+  await ev("OL.claim('enrico','u1');S.cloud.nome='Enrico';save();olProfile();closeModal();S.seen=new Proxy({},{get:()=>1,set:()=>true});0")
+  over=lambda:ev("$('over').classList.contains('on')")
+  async def play(n,mv="()=>{const s=document.querySelector('#dlg.on .skip');if(s)s.click();if(__g().busy)return;const c=__best();if(c.length)__play(c)}"):
+    for i in range(n):
+      if await over():return True
+      await pg.evaluate(mv)
+      for _ in range(300):
+        await pg.wait_for_timeout(25)
+        await pg.evaluate("(()=>{const s=document.querySelector('#dlg.on .skip');if(s)s.click()})()")
+        if await ev("!busy||$('over').classList.contains('on')"):break
+    return await over()
+  # squadra vera di un altro giocatore, con dati sporchi da ripulire
+  await ev("(()=>{const w=hellWeek(),sn=vsSnap(arnTeam('vs'));sn.T[0].a='<img>';sn.T[1].im='../x.png';sn.T.push({id:'falso'});__DB[`arena/${w}/squadre/u9`]={nome:'<b>Rivale</b>',e:'nerea',lv:9,pow:5,team:JSON.stringify(sn)};__DB[`arena/${w}/squadre/u8`]={nome:'Rotto',team:'{'};__DB[`classifiche/raid-${w}/voci/u9`]={nome:'Rivale',score:4e6,v:'4 Mln',e:'nerea'}})();0")
+  # boss
+  await ev("arnMode('raid');0");await pg.wait_for_timeout(300);await ev("$('arGo').click();0");await pg.wait_for_timeout(100)
+  n8=await ev("TEAM.length");h0=await ev("foes[0].hp");ok(n8==8 and h0==26e6,'boss: squadra o vita sbagliate %s %s'%(n8,h0))
+  ok(await play(20),'boss: partita non finita');r=json.loads(await ev("JSON.stringify([S.arn.wk.raid,RDI.sum,__DB['classifiche/raid-'+hellWeek()+'/voci/u1'].score,moves])"));print('boss:',r)
+  ok(r[0]['dmg']==r[2]>0 and r[1]==4e6+r[2] and r[3]<=15,'boss: danni non registrati')
+  # partita interrotta: i danni si recuperano
+  await ev("show('lobby');S.arn.run={w:hellWeek(),dmg:1000};rdRecover();0");ok(await ev("S.arn.wk.raid.dmg")==r[0]['dmg']+1000,'boss: recupero')
+  # VS contro la squadra salvata: turni alternati fino alla fine
+  await ev("VSO=null;arnMode('vs');0");await pg.wait_for_timeout(500);L=json.loads(await ev("JSON.stringify(VSO.L.map(o=>[o.nome,!!o.ghost,o.sn.T.length]))"));print('avversari:',L)
+  await ev("(async()=>{const x=(await OL.near('arena/'+hellWeek()+'/squadre')).find(q=>q.uid==='u9'),sn=vsClean(JSON.parse(x.team));vsStart({uid:'u9',nome:'Rivale',e:'nerea',pow:vsPow(sn),sn,q:0});VS.mp=vsPow(sn)})();0");await pg.wait_for_timeout(300)
+  ok(await ev("VS.s[1].T.length===4&&VS.s[1].T[0].atk===100"),'VS: pulizia dei dati')
+  ok(await play(20),'VS: sfida non finita');v=json.loads(await ev("JSON.stringify([S.arn.wk.vs,VS.round,VS.dmg,Object.keys(__DB).filter(k=>k.includes('/difese/')).length])"));print('VS:',v)
+  ok(v[0]['pts']>0 and v[2][0]>0 and v[2][1]>0 and v[3]==1,'VS: punti, danni o registro')
+  ok(await ev("!TEAM.some(u=>u.opp)||VS.side===1"),'VS: squadre scambiate')
+  # difesa riuscita: +8
+  await ev("show('lobby');VS=null;__DB[vsPath()+'/difese/u9_1_1']={nome:'Rivale',e:'nerea',win:true};vsDef();0");await pg.wait_for_timeout(200);ok(await ev("S.arn.wk.vs.pts")==v[0]['pts']+8,'VS: punti di difesa')
+  # Fast & Furious: stesso tabellone per tutti, tempo in classifica
+  g=[]
+  for _ in range(2):
+    await ev("show('lobby');ffStart(0);0");await pg.wait_for_timeout(100);g.append(await ev("CELLS.map(p=>G(p).t+(G(p).el||G(p).k||'')).join()"))
+  ok(g[0]==g[1],'FF: tabellone diverso');ok(await play(40),'FF: corsa non finita')
+  f=json.loads(await ev("JSON.stringify([S.arn.wk.ff,FT.t,moves])"));print('FF:',f);ok(f[0]['best']>=f[2]*1500>0,'FF: tempo')
+  # server che rifiuta: il punteggio resta in attesa, poi parte
+  await ev("window.__DENY=1;arnPush('vs-'+hellWeek(),999,'x',1);0");await pg.wait_for_timeout(100);a=await ev("Object.keys(S.arn.pend).length");await ev("window.__DENY=0;arnFlush();0");await pg.wait_for_timeout(100);ok(a==1 and await ev("Object.keys(S.arn.pend).length")==0,'invio in attesa')
+  # limiti del giorno
+  await ev("S.arn.day.ff=5;0");ok(await ev("arnLeft('ff')")==0,'limite del giorno')
+  # fine settimana: boss abbattuto, primo posto, premi e ricompense esclusive
+  d0=await ev("dia()");await ev("(()=>{const W=S.arn.wk;W.w--;const w=W.w;W.raid.h0=1000;['raid-'+w,'vs-'+w].forEach((t,i)=>{__DB['classifiche/'+t+'/voci/u1']={score:i?W.vs.pts:W.raid.dmg}});arnS();show('lobby');arnOpen()})();0");await pg.wait_for_timeout(500)
+  ok(await pg.locator('#arRit').count()==1,'premi: finestra');await pg.screenshot(path='/tmp/ar_premi.png');await pg.evaluate("document.querySelector('#arRit').click()");await pg.wait_for_timeout(300)
+  await pg.evaluate("document.querySelector('#dpok')&&document.querySelector('#dpok').click()");await pg.wait_for_timeout(600)
+  for _ in range(40):
+    if await ev("S.arn.tit.length"):break
+    await pg.evaluate("document.querySelectorAll('.crv .btn,.crv button,#pkov .btn').forEach(b=>b.click());document.querySelector('.crv')&&document.querySelector('.crv').click()");await pg.wait_for_timeout(120)
+  w=json.loads(await ev("JSON.stringify([dia(),S.arn.tit,S.spx.own,S.arn.prev.length,Object.keys(S.cs.cards).filter(k=>k.startsWith('arn:'))])"));print('premi:',w)
+  ok(w[0]>d0+1500 and len(w[1])>=2 and w[2].get('titano') and w[3]==0 and w[4],'premi non consegnati')
+  # missioni online
+  await ev("S.qd.xd=0;qState();0");ok(await ev("qState().list.filter(m=>m.x==='arn').length")==3,'missioni online')
+  print('err',e);await b.close()
+asyncio.run(m())
