@@ -2023,3 +2023,35 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .olrow b.m1{background:url(img/ic_oro.webp) center/contain no-repeat}.olrow b.m2{background:url(img/ic_argento.webp) center/contain no-repeat}.olrow b.m3{background:url(img/ic_bronzo.webp) center/contain no-repeat}
 .olrow b .aric{height:22px;margin:0;vertical-align:middle}.linkb .aric{height:17px;margin-right:4px;vertical-align:-3px}.arsv .aric{height:18px;margin-right:5px;vertical-align:-4px}
 .arpr>b .aric{height:24px;margin-right:7px}
+
+/* ================= AMICI E SCHEDA DEL GIOCATORE (amici.js) ================= */
+.ar-home .arf .btn2{flex-direction:column;gap:3px;min-height:60px;font-size:12.5px;border-radius:18px;position:relative}.ar-home .arf .aric{margin:0}
+.arf .btn2.dot::after{content:'';position:absolute;top:-3px;right:4px;width:13px;height:13px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
+.frc{position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;min-height:148px;padding:11px 12px 6px;border-radius:18px;border:2px solid #e8b85a;overflow:hidden;color:#fff;text-align:left;cursor:pointer;font-family:Nunito;background:linear-gradient(180deg,#0a0618d9 0,#0a06188c 42%,#0a061400 70%),var(--bg) center/cover #2a1d4f;box-shadow:0 5px 14px #0009}
+.frc.big{min-height:188px;cursor:default;margin:2px 0 8px}
+.frtop{display:flex;gap:11px;align-items:center}.frin{display:flex;flex-direction:column;min-width:0;text-shadow:0 1px 3px #000,0 0 8px #000}.frin b{font:900 18px/1.15 Nunito}.frin small{font:700 12.5px/1.3 Nunito;color:#f3e9ff}.frin .fra{color:#ffe7a8}
+.frav{position:relative;flex:none;width:58px;height:58px;border-radius:50%;padding:3px;background:var(--fc);box-shadow:0 0 0 2px #1a0f2e,0 0 12px var(--fc)}.frav.arc{background:conic-gradient(#ff5a5a,#ffd23a,#5be07a,#3aa8ff,#c07aff,#ff5a5a)}
+.frav i{display:block;width:100%;height:100%;border-radius:50%;background:#2a1d4a center 12%/cover}.frav em{position:absolute;right:-7px;bottom:-5px;min-width:26px;padding:2px 5px;border-radius:10px;background:linear-gradient(#ffe08a,#e0912a);color:#2a1405;font:900 13px/1.2 Nunito;text-align:center;border:2px solid #1a0f2e}
+.frsp{display:flex;justify-content:flex-end;gap:2px;margin-top:4px}.frsp i{width:62px;height:66px;background:center bottom/contain no-repeat;filter:drop-shadow(0 3px 3px #000c)}.frc.big .frsp i{width:76px;height:88px}
+.frme{border-radius:20px;background:#ffffff0d;padding:8px}.frmi{display:flex;align-items:center;gap:7px;padding:8px 4px 2px}.frmi span{flex:1;min-width:0}.frmi small{display:block;font:700 12px Nunito;color:#cdb8ff}.frmi b{font:900 14px Nunito;font-variant-numeric:tabular-nums;white-space:nowrap}.frmi .btn2{min-height:44px;padding:0 13px;font-size:14px}
+.frse{display:flex;gap:8px;margin:12px 0 10px}.frse .olin{flex:1;min-width:0;margin:0;font-size:16px}.frse .btn{padding:0 18px}
+.frtabs{margin-bottom:10px}.frtabs em{font-style:normal;background:#ff3b3b;color:#fff;border-radius:9px;padding:1px 7px;margin-left:4px;font-size:12px}
+.frl1{display:flex;flex-direction:column;gap:11px}.frno{text-align:center;padding:18px 10px}
+.frr{display:flex;align-items:center;gap:8px;padding:6px 8px;margin-bottom:7px;border-radius:14px;background:#ffffff12}.frrn{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;color:#fff;text-align:left;cursor:pointer;font-family:Nunito}.frrn b{display:block;font:900 15px Nunito}.frrn small{font:700 12px Nunito;color:#cdb8ff}.frr .btn2{min-height:44px;font-size:13px}
+.frx{width:48px;height:48px;border:0;background:none;cursor:pointer;padding:3px}.frx .aric{height:40px;max-width:none;margin:0}.frx:disabled{opacity:.4}
+.frask{margin:10px auto 4px;display:flex;align-items:center;justify-content:center}.olrow[data-u]{cursor:pointer}
+.frst{display:grid;grid-auto-columns:1fr;grid-auto-flow:column}.frst .aric{height:24px;margin:0 auto 2px;display:block}.frst.tre{grid-auto-flow:row;grid-template-columns:repeat(3,1fr)}#modalBox .frc.big~.arh3{margin:18px 0 8px}#modalBox .qbar+.frst{margin-top:9px}.frch{margin:0 0 6px;font:800 14.5px/1.3 Nunito}.frl{margin:10px 0 5px;font:800 13px Nunito;color:#cdb8ff}
+.frtp{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.frtp span{text-align:center}.frtp small{font:700 12px Nunito}
+.frmb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.frmb .tgmf{width:58px;height:58px}
+.frft{list-style:none;margin:8px 0 0;padding:8px 12px;border-radius:12px;background:#ffffff0d}.frft li{display:flex;justify-content:space-between;font:700 14px/1.7 Nunito}
+.frbt{margin-top:14px;position:sticky;bottom:-16px;padding:10px 0 14px;background:linear-gradient(#1a113000,#1a1130 30%)}.frbt .note{width:100%;text-align:center;margin:0}
+.schg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.schb{position:relative;border-radius:14px;overflow:hidden;border:2px solid #e8b85a88;background:#1a1030;display:flex;flex-direction:column}.schb.on{border-color:#5be07a;box-shadow:0 0 12px #5be07a88}.schb>img{display:block;width:100%;height:92px;object-fit:cover}.schb.no>img{filter:brightness(.62)}
+.schb>span{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:7px 8px 8px;text-align:center}.schb b{font:900 13.5px/1.2 Nunito;color:#fff}.schb small{font:700 12px/1.3 Nunito;color:#ffd9a0}.schb small .aric{height:18px;margin:0 5px 0 0;vertical-align:-4px}.schb .btn2{min-height:44px;padding:0 6px;font-size:13.5px;width:100%}
+
+.ngi img.gui{width:34px;height:34px;object-fit:contain;display:block;margin:auto}.ngtabs img.gui{width:22px;height:22px;object-fit:contain;display:block}
+
+/* accesso obbligatorio (accesso.js) */
+#gate{position:fixed;inset:0;z-index:19;overflow-y:auto;background:linear-gradient(#0a0618b0,#0a0618e8 60%),url(img/bg_menu.jpg) center/cover #120b22;padding:calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 18px)}
+.gtin{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.gtlogo{width:min(82%,340px);height:auto;filter:drop-shadow(0 6px 10px #0009)}
+.gtbox{width:min(420px,100%);background:#1a1130f2;border:2px solid #e8b85a;border-radius:20px;padding:18px;color:#fff;text-align:center;font:600 15.5px/1.45 Nunito}.gtbox h2{margin:0 0 6px}.gtbox p{margin:0 0 12px}.gtbox .gsi-btn{height:48px;font-size:16px}.gterr{min-height:1.4em;margin:10px 0 4px!important;color:#ffd36b}
+.gtbox details{text-align:left;font-size:14px;color:#e4d8ff}.gtbox summary{min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:underline}

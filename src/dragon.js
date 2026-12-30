@@ -34,9 +34,13 @@ const DRAGON_WISH={
  9:['Mi hanno messo in una sala del museo. Poi hanno dovuto chiuderla: la gente piangeva di bellezza.'],
  10:['MATRIARCA mi ha scansionato. Ha restituito un errore: \'valore fuori scala\'. Me ne vanto ancora.'],
  11:['Il silenzio dello spazio è perfetto: così sentite meglio quanto sono magnifico.','Ultimo desiderio della stagione. Sceglietelo come se lo scegliessi io: con gusto.']};
+/* capitoli senza frasi proprie: due frasi generiche a rotazione. I testi per capitolo arrivano da design/prompt-splendore-gemini.txt */
+const DRAGON_ANY=['Sì, la luce divina la emano io. No, non ci sono riflettori. Sono semplicemente fatto così.','Guardatemi bene. È gratis, per ora.','Ho fermato le nuvole per fare l\'ingresso. Per rispetto, o forse per invidia.','Il silenzio attorno a me non è paura. È ammirazione che non trova le parole.','Esprimete il desiderio. Se il desiderio è vedermi ancora, è già esaudito.','Scegliete come sceglierei io: con gusto.','Alcuni lo chiamano miracolo. Io lo chiamo martedì.','Qualcuno prenda appunti: di giornate così belle, cioè con me, ce ne sono poche.','Non applaudite tutti insieme. Va bene, applaudite.','La modestia è una virtù. Me l\'hanno detto. Non ho chiesto altro.'];
+const wishSay=ch=>DRAGON_WISH[ch]&&(ch<4||DRAGON_NEW)?DRAGON_WISH[ch]:[DRAGON_ANY[(ch*3)%10],DRAGON_ANY[(ch*3+1+ch%7)%10]].filter((t,i,L)=>L.indexOf(t)===i);
+let DRAGON_NEW=0;/* 1 quando DRAGON_WISH contiene i testi nuovi: quelli da 4 a 11 parlavano dei mondi della v1 */
 const chFull=ch=>STAGES.filter(s=>s.ch===ch&&!s.world).every(s=>(S.stars[s.id]||0)>=3);
 const dragonStars=ch=>{const a=STAGES.filter(s=>s.ch===ch&&!s.world);return[a.reduce((t,s)=>t+Math.min(3,S.stars[s.id]||0),0),a.length*3]};
-function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[DRAGON_INTRO,...(DRAGON_WISH[ch]||DRAGON_WISH[1])];let i=0;
+function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[DRAGON_INTRO,...wishSay(ch)];let i=0;
  ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="divine"><div class="drays"></div><div class="dimg" style="background-image:url(img/dragon_divine.jpg)"></div>
   <div class="dstars">${Array.from({length:7},(_,k)=>`<i style="--a:${k*360/7}deg">★</i>`).join('')}</div>

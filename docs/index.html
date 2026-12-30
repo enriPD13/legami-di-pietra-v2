@@ -2042,13 +2042,45 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .olrow b .aric{height:22px;margin:0;vertical-align:middle}.linkb .aric{height:17px;margin-right:4px;vertical-align:-3px}.arsv .aric{height:18px;margin-right:5px;vertical-align:-4px}
 .arpr>b .aric{height:24px;margin-right:7px}
 
+/* ================= AMICI E SCHEDA DEL GIOCATORE (amici.js) ================= */
+.ar-home .arf .btn2{flex-direction:column;gap:3px;min-height:60px;font-size:12.5px;border-radius:18px;position:relative}.ar-home .arf .aric{margin:0}
+.arf .btn2.dot::after{content:'';position:absolute;top:-3px;right:4px;width:13px;height:13px;border-radius:50%;background:#ff3b3b;border:2px solid #fff}
+.frc{position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;min-height:148px;padding:11px 12px 6px;border-radius:18px;border:2px solid #e8b85a;overflow:hidden;color:#fff;text-align:left;cursor:pointer;font-family:Nunito;background:linear-gradient(180deg,#0a0618d9 0,#0a06188c 42%,#0a061400 70%),var(--bg) center/cover #2a1d4f;box-shadow:0 5px 14px #0009}
+.frc.big{min-height:188px;cursor:default;margin:2px 0 8px}
+.frtop{display:flex;gap:11px;align-items:center}.frin{display:flex;flex-direction:column;min-width:0;text-shadow:0 1px 3px #000,0 0 8px #000}.frin b{font:900 18px/1.15 Nunito}.frin small{font:700 12.5px/1.3 Nunito;color:#f3e9ff}.frin .fra{color:#ffe7a8}
+.frav{position:relative;flex:none;width:58px;height:58px;border-radius:50%;padding:3px;background:var(--fc);box-shadow:0 0 0 2px #1a0f2e,0 0 12px var(--fc)}.frav.arc{background:conic-gradient(#ff5a5a,#ffd23a,#5be07a,#3aa8ff,#c07aff,#ff5a5a)}
+.frav i{display:block;width:100%;height:100%;border-radius:50%;background:#2a1d4a center 12%/cover}.frav em{position:absolute;right:-7px;bottom:-5px;min-width:26px;padding:2px 5px;border-radius:10px;background:linear-gradient(#ffe08a,#e0912a);color:#2a1405;font:900 13px/1.2 Nunito;text-align:center;border:2px solid #1a0f2e}
+.frsp{display:flex;justify-content:flex-end;gap:2px;margin-top:4px}.frsp i{width:62px;height:66px;background:center bottom/contain no-repeat;filter:drop-shadow(0 3px 3px #000c)}.frc.big .frsp i{width:76px;height:88px}
+.frme{border-radius:20px;background:#ffffff0d;padding:8px}.frmi{display:flex;align-items:center;gap:7px;padding:8px 4px 2px}.frmi span{flex:1;min-width:0}.frmi small{display:block;font:700 12px Nunito;color:#cdb8ff}.frmi b{font:900 14px Nunito;font-variant-numeric:tabular-nums;white-space:nowrap}.frmi .btn2{min-height:44px;padding:0 13px;font-size:14px}
+.frse{display:flex;gap:8px;margin:12px 0 10px}.frse .olin{flex:1;min-width:0;margin:0;font-size:16px}.frse .btn{padding:0 18px}
+.frtabs{margin-bottom:10px}.frtabs em{font-style:normal;background:#ff3b3b;color:#fff;border-radius:9px;padding:1px 7px;margin-left:4px;font-size:12px}
+.frl1{display:flex;flex-direction:column;gap:11px}.frno{text-align:center;padding:18px 10px}
+.frr{display:flex;align-items:center;gap:8px;padding:6px 8px;margin-bottom:7px;border-radius:14px;background:#ffffff12}.frrn{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;color:#fff;text-align:left;cursor:pointer;font-family:Nunito}.frrn b{display:block;font:900 15px Nunito}.frrn small{font:700 12px Nunito;color:#cdb8ff}.frr .btn2{min-height:44px;font-size:13px}
+.frx{width:48px;height:48px;border:0;background:none;cursor:pointer;padding:3px}.frx .aric{height:40px;max-width:none;margin:0}.frx:disabled{opacity:.4}
+.frask{margin:10px auto 4px;display:flex;align-items:center;justify-content:center}.olrow[data-u]{cursor:pointer}
+.frst{display:grid;grid-auto-columns:1fr;grid-auto-flow:column}.frst .aric{height:24px;margin:0 auto 2px;display:block}.frst.tre{grid-auto-flow:row;grid-template-columns:repeat(3,1fr)}#modalBox .frc.big~.arh3{margin:18px 0 8px}#modalBox .qbar+.frst{margin-top:9px}.frch{margin:0 0 6px;font:800 14.5px/1.3 Nunito}.frl{margin:10px 0 5px;font:800 13px Nunito;color:#cdb8ff}
+.frtp{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.frtp span{text-align:center}.frtp small{font:700 12px Nunito}
+.frmb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.frmb .tgmf{width:58px;height:58px}
+.frft{list-style:none;margin:8px 0 0;padding:8px 12px;border-radius:12px;background:#ffffff0d}.frft li{display:flex;justify-content:space-between;font:700 14px/1.7 Nunito}
+.frbt{margin-top:14px;position:sticky;bottom:-16px;padding:10px 0 14px;background:linear-gradient(#1a113000,#1a1130 30%)}.frbt .note{width:100%;text-align:center;margin:0}
+.schg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.schb{position:relative;border-radius:14px;overflow:hidden;border:2px solid #e8b85a88;background:#1a1030;display:flex;flex-direction:column}.schb.on{border-color:#5be07a;box-shadow:0 0 12px #5be07a88}.schb>img{display:block;width:100%;height:92px;object-fit:cover}.schb.no>img{filter:brightness(.62)}
+.schb>span{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:7px 8px 8px;text-align:center}.schb b{font:900 13.5px/1.2 Nunito;color:#fff}.schb small{font:700 12px/1.3 Nunito;color:#ffd9a0}.schb small .aric{height:18px;margin:0 5px 0 0;vertical-align:-4px}.schb .btn2{min-height:44px;padding:0 6px;font-size:13.5px;width:100%}
+
+.ngi img.gui{width:34px;height:34px;object-fit:contain;display:block;margin:auto}.ngtabs img.gui{width:22px;height:22px;object-fit:contain;display:block}
+
+/* accesso obbligatorio (accesso.js) */
+#gate{position:fixed;inset:0;z-index:19;overflow-y:auto;background:linear-gradient(#0a0618b0,#0a0618e8 60%),url(img/bg_menu.jpg) center/cover #120b22;padding:calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 18px)}
+.gtin{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.gtlogo{width:min(82%,340px);height:auto;filter:drop-shadow(0 6px 10px #0009)}
+.gtbox{width:min(420px,100%);background:#1a1130f2;border:2px solid #e8b85a;border-radius:20px;padding:18px;color:#fff;text-align:center;font:600 15.5px/1.45 Nunito}.gtbox h2{margin:0 0 6px}.gtbox p{margin:0 0 12px}.gtbox .gsi-btn{height:48px;font-size:16px}.gterr{min-height:1.4em;margin:10px 0 4px!important;color:#ffd36b}
+.gtbox details{text-align:left;font-size:14px;color:#e4d8ff}.gtbox summary{min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:underline}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1129 · aggiornato il 30/12/2026 13:22</div>
+<div id="verTag">v2.1130 · aggiornato il 30/12/2026 13:45</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230132252';if(location.protocol==='file:')return;
+(function(){var B='20261230134535';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5204,9 +5236,13 @@ const DRAGON_WISH={
  9:['Mi hanno messo in una sala del museo. Poi hanno dovuto chiuderla: la gente piangeva di bellezza.'],
  10:['MATRIARCA mi ha scansionato. Ha restituito un errore: \'valore fuori scala\'. Me ne vanto ancora.'],
  11:['Il silenzio dello spazio è perfetto: così sentite meglio quanto sono magnifico.','Ultimo desiderio della stagione. Sceglietelo come se lo scegliessi io: con gusto.']};
+/* capitoli senza frasi proprie: due frasi generiche a rotazione. I testi per capitolo arrivano da design/prompt-splendore-gemini.txt */
+const DRAGON_ANY=['Sì, la luce divina la emano io. No, non ci sono riflettori. Sono semplicemente fatto così.','Guardatemi bene. È gratis, per ora.','Ho fermato le nuvole per fare l\'ingresso. Per rispetto, o forse per invidia.','Il silenzio attorno a me non è paura. È ammirazione che non trova le parole.','Esprimete il desiderio. Se il desiderio è vedermi ancora, è già esaudito.','Scegliete come sceglierei io: con gusto.','Alcuni lo chiamano miracolo. Io lo chiamo martedì.','Qualcuno prenda appunti: di giornate così belle, cioè con me, ce ne sono poche.','Non applaudite tutti insieme. Va bene, applaudite.','La modestia è una virtù. Me l\'hanno detto. Non ho chiesto altro.'];
+const wishSay=ch=>DRAGON_WISH[ch]&&(ch<4||DRAGON_NEW)?DRAGON_WISH[ch]:[DRAGON_ANY[(ch*3)%10],DRAGON_ANY[(ch*3+1+ch%7)%10]].filter((t,i,L)=>L.indexOf(t)===i);
+let DRAGON_NEW=0;/* 1 quando DRAGON_WISH contiene i testi nuovi: quelli da 4 a 11 parlavano dei mondi della v1 */
 const chFull=ch=>STAGES.filter(s=>s.ch===ch&&!s.world).every(s=>(S.stars[s.id]||0)>=3);
 const dragonStars=ch=>{const a=STAGES.filter(s=>s.ch===ch&&!s.world);return[a.reduce((t,s)=>t+Math.min(3,S.stars[s.id]||0),0),a.length*3]};
-function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[DRAGON_INTRO,...(DRAGON_WISH[ch]||DRAGON_WISH[1])];let i=0;
+function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[DRAGON_INTRO,...wishSay(ch)];let i=0;
  ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="divine"><div class="drays"></div><div class="dimg" style="background-image:url(img/dragon_divine.jpg)"></div>
   <div class="dstars">${Array.from({length:7},(_,k)=>`<i style="--a:${k*360/7}deg">★</i>`).join('')}</div>
@@ -7195,7 +7231,7 @@ cosSync();
 const EMO_ICO=Object.entries({'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diamanti.webp'],'⌛':['nt_ico_clessidra.webp'],'⏳':['nt_ico_clessidra_oro.webp'],
  /* le altre: prima il pacchetto ic_<nome>.webp, poi un'immagine già presente nel gioco */
  '🏆':['ic_trofeo.webp','orb_arena.png'],'🎁':['ic_dono.webp'],'👹':['ic_boss.webp'],'⚔':['ic_duello.webp','orb_battle.png'],'⏱':['ic_cronometro.webp','nt_ico_tempo.webp'],'📜':['nt_ico_regole.webp'],
- '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
+ '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🤝':['nave_ico_alleato.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
  '🥇':['ic_oro.webp'],'🥈':['ic_argento.webp'],'🥉':['ic_bronzo.webp'],'👑':['ic_corona.webp']}).map(([e,L])=>[e,L.find(f=>ARTF.has(f))]).filter(([,f])=>f);
 const EMO_RE=EMO_ICO.length?new RegExp('('+EMO_ICO.map(([e])=>e).join('|')+')\uFE0F?','g'):null;
 const EMO_SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','OPTION','SELECT','TITLE','CANVAS']);
@@ -7881,17 +7917,27 @@ const GUIDE=[
   ['🎄','Eventi','Eventi a tempo dal pulsante «Eventi», come Natale al Polo Nord (dicembre-gennaio): livelli propri, valuta, negozio e premi esclusivi.']]},
  {k:'pre',n:'Premi e progressi',ic:'🏆',rows:[
   ['📅','Premi di accesso','Calendario di 7 giorni: ogni settimana completata alza i premi (fino alla 4ª). Saltare un giorno fa ricominciare dal Giorno 1.'],
-  ['📝','Missioni giornaliere','30 missioni al giorno (una si può cambiare). Ogni missione dà un piccolo premio; i forzieri si aprono a 6, 9, 15, 18 e 24 missioni. A mezzanotte tutto si rinnova.'],
+  ['📝','Missioni giornaliere','30 missioni al giorno, più quelle speciali di Nave, Casinò e Arena (una si può cambiare). Contano le battaglie di ogni modalità. Ogni missione dà un piccolo premio; i forzieri si aprono a 6, 9, 15, 18 e 24 missioni. A mezzanotte tutto si rinnova.'],
   ['🏅','Livello giocatore','Sale con l\'esperienza; ogni livello dà premi e alza il tetto di allenamento delle eroine. Ogni 10 livelli, un premio grande.'],
-  ['🏆','Traguardi','18 traguardi con 8 gradi colorati come le rarità: ogni grado dà un premio. La Sfida del mese, fatta di missioni giornaliere, regala il badge del mese.'],
+  ['🏆','Traguardi','23 traguardi con 8 gradi colorati come le rarità: ogni grado dà un premio. La Sfida del mese, fatta di missioni giornaliere, regala il badge del mese.'],
   ['🏪','Bottega','Carte eroe e oggetti in vendita con l\'oro, Zaino, offerte in diamanti (energia, clessidre, forziere mitico) e il negozio dei Ricordi.']]}];
-function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+/* icone della guida: per ogni voce la prima immagine esistente (ic_* = pacchetti di Gemini, poi quelle già nel gioco); se manca tutto resta l'emoji */
+const GUI_IMG={'@tab':['ic_catena','sk_bomb'],'@bat':['ic_duello'],'@nem':['ic_boss'],'@fx':['nb_web'],'@ero':['nt_ico_carta'],'@eq':['ic_scudo'],'@car':['ic_espansioni','ml_ico_carte'],'@val':['nt_ico_oro'],'@mod':['nave_ico_mappa'],'@arn':['orb_arena.png'],'@pre':['ic_trofeo'],
+ 'Catena':['ic_catena'],'Gemma arcobaleno':['ic_arcobaleno'],'Anello chiuso':['ic_anello'],'Blocco Spada':['sk_sword'],'Blocco Bomba':['sk_bomb'],'Blocco Freccia':['sk_arrow'],'Blocco Pozione':['sk_potion'],'Combo':['ic_combo'],'Ostacoli dei capitoli':['ov_lock'],'Rimescolamento':['nt_ico_scambio'],
+ 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
+ 'Nemici comuni':['ic_goblin'],'Seconda fase dei boss':['ic_fiamma'],'Forme alfa':['ic_alfa'],'Annunci':['ic_campana'],'Rarità':['ic_rarita'],'Fusione':['ic_ricambio'],'Fusione degli oggetti':['ic_ricambio'],'Livello':['ic_allenamento'],'Costumi':['ic_costume'],'Squadra':['ic_squadra'],
+ '8 posti':['ic_zaino','nave_ico_stiva'],'Arma':['ic_spada'],'Difesa':['ic_armatura'],'Altra classe':['ic_attenzione'],'Set':['ic_frammento'],'Frammenti di ricordo':['ic_frammento'],'Poteri degli oggetti':['nt_ico_oggetto'],
+ 'Espansioni':['ic_espansioni','ml_ico_carte'],'Busta Jolly':['ic_jolly','nt_ico_carta'],'Sbusto ×10':['ic_x10'],'Borsa premi':['ic_borsa'],'Scelta del Destino':['ic_destino'],'Album':['ic_album'],'Carte speciali':['ic_speciale'],
+ 'Fiches e Fiocchi di neve':['nt_ico_fiche'],'Esperienza giocatore':['ic_esperienza'],'Esperienza (PE)':['ic_esperienza'],'Livello giocatore':['ic_oro'],'Storia':['orb_quest.png'],'Nuovo ciclo':['ic_ricambio'],'Mondi bonus':['ic_mondo','orb_battle.png'],'Porta degli Inferi':['orb_hell.png'],
+ 'Il drago Splendore':['dlg_splendore.png'],'Eventi':['orb_guild.png'],'Premi di accesso':['ic_calendario'],'Missioni giornaliere':['ic_missioni'],'Bottega':['ic_bottega','nave_ico_mercante'],'Account':['ic_lucchetto']};
+const guiIc=(n,ic)=>{const L=(GUI_IMG[n]||[]).map(f=>/\./.test(f)?f:f+'.webp'),f=L.find(f=>ARTF.has(f)||f==='dlg_splendore.png');return f?`<img class="gui" src="img/${f}" alt="" loading="lazy">`:ic};
+function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
  const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
  if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([nfxIcH(k),NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
   body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([nfxIcH('crys'),NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
  else body=C.rows.map(row).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida</h2>
- <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${g.ic}</i>${esc(g.n)}</button>`).join('')}</div>
+ <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${guiIc('@'+g.k,g.ic)}</i>${esc(g.n)}</button>`).join('')}</div>
  <div class="ngbody">${body}</div>`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  $('modalBox').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{nfxGuide(b.dataset.g);const bx=$('modalBox');bx.scrollTop=0});
@@ -9034,6 +9080,7 @@ async function olReal(){const b=`https://www.gstatic.com/firebasejs/${FB_VER}/`;
   agg:async tab=>{const r=(await F.getAggregateFromServer(F.collection(db,'classifiche',tab,'voci'),{n:F.count(),s:F.sum('score')})).data();return{n:r.n||0,s:r.s||0}},
   near:async(path,pow)=>{const c=F.collection(db,...path.split('/')),q=[F.query(c,F.where('pow','>=',pow),F.orderBy('pow'),F.limit(12)),F.query(c,F.where('pow','<',pow),F.orderBy('pow','desc'),F.limit(12))];return(await Promise.all(q.map(x=>F.getDocs(x)))).flatMap(s=>s.docs.map(d=>({uid:d.id,...d.data()})))},
   list:async(path,n)=>(await F.getDocs(F.query(F.collection(db,...path.split('/')),F.limit(n)))).docs.map(d=>({id:d.id,...d.data()})),
+  find:async(path,k,v,n)=>(await F.getDocs(F.query(F.collection(db,...path.split('/')),F.where(k,'==',v),F.limit(n)))).docs.map(d=>({...d.data(),id:d.id})),
   rank:async(tab,score)=>{const q=F.query(F.collection(db,'classifiche',tab,'voci'),F.where('score','>',score));return(await F.getCountFromServer(q)).data().count+1}}}
 async function olInit(){if(OL||!olOn())return OL;try{OL=window.__CLMOCK||await olReal();OL.onUser(u=>{OLU=u;olOnUser()})}catch(e){OL=null;console.warn('cloud',e)}return OL}
 /* ---- salvataggio ---- */
@@ -9111,7 +9158,7 @@ async function olBoards(k,d){k=k||'raid';d=d!=null?d:(typeof hellDsel==='functio
  olScores();/* i propri punteggi salgono in parallelo: la lettura non li aspetta */
  const put=h=>{const el=$('olList');if(el&&el.dataset.tab===tab)el.innerHTML=h};$('olList').dataset.tab=tab;/* la finestra può essere stata chiusa o cambiata nel frattempo */
  try{const L=await olBoard(tab),me=OLU.uid;
-  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${B.arn&&typeof arnAva==='function'?arnAva(x.e):''}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
+  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${B.arn&&typeof arnAva==='function'?arnAva(x.e):''}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
    +(L.me&&L.me>L.top.length?`<div class="olrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
  catch(e){console.warn('classifica',e);put('<p class="note">Classifica non raggiungibile in questo momento ('+esc(String(e&&e.code||e))+').</p>')}}
 /* ---- account ---- */
@@ -9121,7 +9168,7 @@ async function olDelete(){if(!OLU)return;const uid=OLU.uid,C=olS();
  try{await OL.delUser()}catch(e){toast('Per eliminare l\'account Google dal gioco serve un nuovo accesso: esci, rientra e riprova');return}
  S.cloud={};save0();toast('Account e dati online eliminati: i progressi restano su questo telefono');olRender()}
 function olHTML(){if(!olOn())return'';const C=olS();
- if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai, i tuoi punteggi e i progressi (storia, livello, Inferi), che ci aiutano a migliorare il gioco; l'email di Google non viene mostrata a nessuno.</p><button type="button" class="gsi-btn" id="olIn" aria-label="Accedi con Google"><svg class="gsi-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Accedi con Google</span></button></div>`;
+ if(!OLU)return`<div class="olbox"><b>Gioca online</b><p class="note">Accedi con Google per salvare i progressi nel tuo account, ritrovarli su un altro dispositivo e comparire nelle classifiche. Salveremo il tuo salvataggio, il nome che sceglierai, i tuoi punteggi e i progressi, che ci aiutano a migliorare il gioco; gli altri giocatori possono vedere la tua scheda (nome, squadra, collezione, risultati); l'email di Google non viene mostrata a nessuno.</p><button type="button" class="gsi-btn" id="olIn" aria-label="Accedi con Google"><svg class="gsi-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Accedi con Google</span></button></div>`;
  const ok=C.ok?new Date(C.ok).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'non ancora';
  return`<div class="olbox"><b>Account: ${esc(C.nome||'(scegli un nome)')}</b><p class="note">Ultimo salvataggio nel cloud: ${ok}</p>
   <div class="row2"><button type="button" class="btn2" id="olLb">Classifiche</button><button type="button" class="btn2" id="olUp">Salva ora</button></div>
@@ -9155,7 +9202,7 @@ function pfImg(id){const s=SPK[id];if(s){if(s.cut)return`img/${s.img}.png?v=3`;i
 const pfAvList=()=>HEROES.filter(h=>owned(h)&&pfImg(h.id));
 const pfAv=()=>{const P=pfS(),L=pfAvList();return L.some(h=>h.id===P.av)?P.av:(S.team&&S.team.find(id=>L.some(h=>h.id===id)))||(L[0]&&L[0].id)||''};
 const pfName=()=>(S.cloud&&S.cloud.nome)||pfS().nome||'Viaggiatore';
-const pfId=()=>{const u=typeof OLU!=='undefined'&&OLU&&OLU.uid;if(!u)return'';let h=0n;for(const c of u)h=(h*131n+BigInt(c.charCodeAt(0)))%10000000000000000n;return String(h).padStart(16,'0').replace(/(\d{4})(?=\d)/g,'$1-')};
+const pfId=()=>typeof OLU!=='undefined'&&OLU?pfIdOf(OLU.uid):'';/* pfIdOf: amici.js */
 /* badge della pagina principale: immagine scelta accanto al livello */
 {const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);const b=document.getElementById('plbadge'),av=pfAv();
  if(b&&av&&!b.querySelector('.plav'))b.insertAdjacentHTML('afterbegin',`<span class="plav" style="background-image:url('${pfImg(av)}')"></span>`);return r}}
@@ -9719,7 +9766,7 @@ function botWrap(){if(!OL||OL.raw||botOff())return;const R=OL;OL={...R,raw:R,
 async function botAttacks(){if(botOff()||!arnOn())return[];const A=arnS(),W=A.wk.vs,w=A.wk.w,n=await botCount(w),now=Date.now(),from=Math.max(W.bt||W.en0||now,(w*7-3)*864e5),out=[];if(!W.bt){W.bt=now;save();return out}
  const mp=vsPow(vsSnap(arnTeam('vs'))),L=BOTS.slice(0,n).filter(b=>{const p=vsPow(botSnap(b,w))/mp;return p>.6&&p<1.7});W.bt=now;if(!L.length)return out;
  for(let d=Math.floor(from/864e5);d<=Math.floor(now/864e5);d++)for(let k=0;k<3;k++){const r=botRng(d*37+k*911+(OLU.uid.length?[...OLU.uid].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7):1)%1e6);r();if(r()>.42)continue;const t=(d+(7+r()*14)/24)*864e5;if(t<=from||t>now)continue;
-  const b=L[Math.floor(r()*L.length)],p=vsPow(botSnap(b,w))/mp;out.push({nome:b.nome,e:botTeam(b,w).e,win:r()<Math.max(.2,Math.min(.85,.55-(p-1)*.8)),bot:1})}
+  const b=L[Math.floor(r()*L.length)],p=vsPow(botSnap(b,w))/mp;out.push({nome:b.nome,e:botTeam(b,w).e,win:r()<Math.max(.2,Math.min(.85,.55-(p-1)*.8)),bot:1,uid:b.uid})}
  save();return out}
 
 /* ================= ARENA: schermate (30/12/2026) =================
@@ -9731,7 +9778,7 @@ const arnChi=(id,cls)=>{const h=HERO[id];return h?`<i class="archi${cls?' '+cls:
 const arnAva=e=>{const u=HERO[e]&&pfImg(e);return`<i class="arava"${u?` style="background-image:url('${u}')"`:''}></i>`};
 const arnPips=m=>{if(ARN_EN[m])return`<span class="aren" aria-label="Costa ${ARN_EN[m]} energia">${ARN_EN[m]} ⚡</span>`;const n=ARN_LIM[m],l=arnLeft(m);return`<span class="arpip" aria-label="Tentativi rimasti oggi: ${l} su ${n}">${[...Array(n)].map((_,i)=>`<i class="${i<l?'on':''}"></i>`).join('')}</span>`};
 /* icone dell'Arena: prima quelle del pacchetto (ic_<nome>.webp, tools/grafica/importa_pacchetto.py), poi quelle che il gioco ha già, infine i disegni SVG */
-const arnImg=n=>{const f=['ic_'+n+'.webp',{duello:'orb_battle.png',diamanti:'nt_ico_diamanti.webp',monete:'nt_ico_oro.webp',cl:'nt_ico_clessidra.webp',clo:'nt_ico_clessidra_oro.webp',carta:'nt_ico_carta.webp',copie:'ml_ico_carte.webp',oggetto:'nt_ico_oggetto.webp',cronometro:'nt_ico_tempo.webp',trofeo:'orb_arena.png',dono:'nave_ico_tesoro.webp',regole:'nt_ico_regole.webp'}[n]].find(x=>x&&ARTF.has(x));return f?`<img class="aric" src="img/${f}" alt="">`:''};
+const arnImg=n=>{const f=['ic_'+n+'.webp',{duello:'orb_battle.png',diamanti:'nt_ico_diamanti.webp',monete:'nt_ico_oro.webp',cl:'nt_ico_clessidra.webp',clo:'nt_ico_clessidra_oro.webp',carta:'nt_ico_carta.webp',copie:'ml_ico_carte.webp',oggetto:'nt_ico_oggetto.webp',cronometro:'nt_ico_tempo.webp',trofeo:'orb_arena.png',dono:'nave_ico_tesoro.webp',regole:'nt_ico_regole.webp',amici:'nave_ico_alleato.webp',inferi:'orb_hell.png'}[n]].find(x=>x&&ARTF.has(x));return f?`<img class="aric" src="img/${f}" alt="">`:''};
 const arnIc=(m)=>arnImg({raid:'boss',vs:'duello',ff:'cronometro'}[m])||({raid:'<svg viewBox="0 0 40 40"><path d="M8 6c0 7 3 9 6 11M32 6c0 7-3 9-6 11" stroke="#ffd9a0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M9 20c0-8 5-11 11-11s11 3 11 11c0 5-2 8-5 10v5H14v-5c-3-2-5-5-5-10z" fill="#ff5a3a" stroke="#3a0a08" stroke-width="2"/><path d="M13 19l6 3-5 3zM27 19l-6 3 5 3z" fill="#ffe14a"/><path d="M15 31v4M20 31v4M25 31v4" stroke="#3a0a08" stroke-width="2"/></svg>',
  vs:'<svg viewBox="0 0 40 40"><g stroke="#1a0a30" stroke-width="1.6"><path d="M6 6l4-1 18 18-4 4L6 10z" fill="#ffd36b"/><path d="M34 6l-4-1L12 23l4 4 18-17z" fill="#c07aff"/><path d="M22 29l7-7 3 3-3 1 5 5-3 3-5-5-1 3z" fill="#8a5a10"/><path d="M18 29l-7-7-3 3 3 1-5 5 3 3 5-5 1 3z" fill="#5a2a9a"/></g></svg>',
  ff:'<svg viewBox="0 0 40 40"><path d="M16 3h8v4h-8z" fill="#ffe14a" stroke="#0a2a4a" stroke-width="1.6"/><circle cx="20" cy="22" r="14" fill="#1fa8ff" stroke="#0a2a4a" stroke-width="2"/><circle cx="20" cy="22" r="10" fill="#eaf8ff"/><path d="M22 14l-6 9h4l-2 7 7-10h-4z" fill="#ff9a1a" stroke="#0a2a4a" stroke-width="1.2" stroke-linejoin="round"/></svg>'})[m];
@@ -9780,7 +9827,7 @@ function arnPick(m){const n=arnN(m),P=arnPool();let T=arnTeam(m).slice(),fil='';
   $('modalBox').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{fil=fil===b.dataset.e?'':b.dataset.e;draw()});
   $('arAu').onclick=()=>{T=arnAuto(m);draw()};$('arOk').onclick=()=>{arnS().team[m]=T;save();closeModal();if(m==='vs')vsEnroll();back()}};draw()}
 /* ---- mini classifica dentro le pagine ---- */
-const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
+const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
 async function arnMini(tab,k,d){const el=()=>document.getElementById('arMini');if(!el())return;if(!arnOn()){el().innerHTML='<p class="note">Accedi per vedere la classifica.</p>';return}
  try{const L=await olBoard(tab);const e=el();if(!e||e.dataset.tab!==tab)return;const me=OLU.uid,i=L.top.findIndex(x=>x.uid===me);
   e.innerHTML=(L.top.length?L.top.slice(0,5).map((x,j)=>arnRow(x,j,me)).join('')+(i>=5?arnRow(L.top[i],i,me):''):'<p class="note">Ancora nessuno: il primo posto è libero.</p>')+(L.top.length>5?`<button type="button" class="linkb" id="arAll">Classifica completa</button>`:'');if($('arAll'))$('arAll').onclick=()=>olBoards(k,d||0)}
@@ -9818,7 +9865,7 @@ async function vsFind(force){const w=hellWeek(),W=arnS().wk.vs;if(!force&&VSO&&V
  L.forEach((o,i)=>o.q=i);save();VSO={w,L,mp};return L}
 /* sfide subite: ognuna respinta vale 8 punti (al massimo 10 al giorno) */
 async function vsDef(){if(!arnOn()||!OL.list)return;const A=arnS(),W=A.wk.vs;try{const D=(await OL.list(vsPath()+'/difese',40).catch(()=>[])).concat(await botAttacks());if(!D.length)return;let add=0;W.log=W.log||[];
-  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now()});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}if(!x.bot)OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
+  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now(),u:x.uid||String(x.id||'').replace(/_\d+_\d+$/,'')});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}if(!x.bot)OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
   W.log=W.log.slice(0,8);if(add){W.pts+=add;vsPush()}save();if(add)toast(`La tua difesa ha retto: +${add} punti`);if(arnIs('vs'))vsPage(1)}catch(e){console.warn('difese',e)}}
 const vsPush=()=>{const W=arnS().wk.vs;return arnPush(arnTab.vs(hellWeek()),W.pts,`${W.pts} punti · ${W.w} vinte`,W.n)};
 async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),en=enS().v;
@@ -9827,7 +9874,7 @@ async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),en=e
    <div class="vsel" style="--c:${EL[vsWeak()].c}"><i></i>Questa settimana le <b>${CLS_GEM[vsWeak()]}</b> fanno il 50% di danni in più, a tutti</div>
    ${arnStrip('vs','Attacco e difesa')}<h3 class="arh3">Scegli l'avversario<button type="button" class="linkb" id="vsRf">${arnImg('ricambio')||'↻ '}Cambia (${Math.max(0,3-arnS().day.rf)})</button></h3>
    <div class="vsos">${VSO?VSO.L.map(opp).join(''):'<p class="note">Cerco avversari…</p>'}</div><button type="button" class="linkb vsfr" id="vsFr">Allenamento: sfida la tua stessa squadra, senza punti</button>
-   ${W.log&&W.log.length?`<h3 class="arh3">Chi ti ha sfidato</h3><div class="armini">${W.log.map(x=>`<div class="olrow"><b class="${x.w?'vw':'vl'}">${arnImg(x.w?'spunta':'croce')||(x.w?'✔':'✖')}</b>${arnAva(x.e)}<span>${esc(x.n)}</span><em>${x.w?'respinto, +8':'ha vinto lui'}</em></div>`).join('')}</div>`:''}
+   ${W.log&&W.log.length?`<h3 class="arh3">Chi ti ha sfidato</h3><div class="armini">${W.log.map(x=>`<div class="olrow"${x.u?` data-u="${esc(x.u)}" data-n="${esc(x.n)}"`:''}><b class="${x.w?'vw':'vl'}">${arnImg(x.w?'spunta':'croce')||(x.w?'✔':'✖')}</b>${arnAva(x.e)}<span>${esc(x.n)}</span><em>${x.w?'respinto, +8':'ha vinto lui'}</em></div>`).join('')}</div>`:''}
    ${arnMiniBox(tab)}`,`<div class="arfn"><span>${arnOn()?`Tocca un avversario per sfidarlo<br>Ogni sfida costa ${ARN_EN.vs} ⚡ · ne hai ${en}`:'Accedi per sfidare gli altri giocatori'}</span></div>`);arnBindPick();
   $('pkov').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(!arnNeed())return;const o=VSO.L[+b.dataset.o];arnPay('vs',()=>vsIntro(o))});
   $('vsRf').onclick=async()=>{const A=arnS();if(A.day.rf>=3){toast('Puoi cambiare avversari 3 volte: poi gioca una sfida');return}A.day.rf++;save();await vsFind(1);if(arnIs('vs'))draw()};
@@ -9883,6 +9930,7 @@ async function arnClaim(){const A=arnS();if(!A.prev.length)return;const W=A.prev
  catch(e){arnClaim.b=0;toast('Server non raggiungibile: i premi restano qui');return}
  await botCount(W.w);A.prev.shift();const tot=[],ext=[];
  for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
+  if(o.r<=3)A.car.pod++;if(o.r===1)A.car.win++;if(o.kill)A.car.kill++;
   if(o.kill)ext.push(['card','t-'+arnRB(W.w).k]);if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
  /* somma delle valute uguali */
  const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});const list=[...Object.values(sum).map(qRw),...L];
@@ -9899,7 +9947,7 @@ function arnPrizes(m){const x=ARN_M[m];$('modalBox').innerHTML=`<button type="bu
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;$('modalBox').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k))}
 function arnRules(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Regole dell'Arena</h2><div class="arrg">
  <h3>${arnIc('raid')}Boss settimanale</h3><p>Fino a 8 personaggi insieme, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita del boss è la stessa per tutti e i danni restano. A 75, 50 e 25% di vita si infuria; ogni 5 mosse in battaglia attacca più forte. Se cade, si rialza più forte e i premi di classifica di tutti salgono.</p>
- <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa: la squadra avversaria è di un altro giocatore, ma la guida il computer. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
+ <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa contro la squadra di un altro giocatore. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
  <h3>${arnIc('ff')}Fast & Furious</h3><p>4 personaggi contro un boss, corse senza limiti da ${ARN_EN.ff} ⚡ l'una, una sola difficoltà a settimana. Conta solo il tempo migliore: il cronometro corre mentre decidi, più 1,5 secondi per mossa e 1 per abilità. Il tabellone è uguale per tutti e la forza della squadra ha un tetto.</p>
  <p class="note">Gli attacchi al boss tornano a mezzanotte. La settimana finisce lunedì all'una di notte (alle due con l'ora legale).</p></div>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal}
 /* ================= CLASSIFICHE CON IMMAGINI, PULSANTE DELLA HOME, GUIDA ================= */
@@ -9914,7 +9962,7 @@ function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!
 {const od=olDelete;olDelete=async function(){if(OLU)await OL.del(vsPath()).catch(()=>{});return od.apply(this,arguments)}}
 {const G=GUIDE.find(g=>g.k==='pre')||GUIDE[0],i=GUIDE.indexOf(G);GUIDE.splice(i,0,{k:'arn',n:'Arena online',ic:'🏛️',rows:[
  ['👹','Boss settimanale',`Fino a 8 personaggi, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita è in comune con tutti i giocatori: i danni restano. Forzieri di gruppo a ogni quarto di vita. Se cade, i premi di classifica valgono ×2,5.`],
- ['⚔️','VS',`4 contro 4 su un tabellone in comune, un turno a testa, contro la squadra di un altro giocatore guidata dal computer. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Quello che lasci sul tabellone lo usa l'avversario.`],
+ ['⚔️','VS',`4 contro 4 su un tabellone in comune, un turno a testa contro la squadra di un altro giocatore. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Quello che lasci sul tabellone lo usa l'avversario.`],
  ['⏱️','Fast & Furious',`Un boss contro il tempo, corse senza limiti da ${ARN_EN.ff} ⚡ l'una, una difficoltà a settimana. Il cronometro corre solo mentre decidi: +1,5 s a mossa, +1 s ad abilità. Stesso tabellone per tutti.`],
  ['🏆','Classifiche e premi','Tre classifiche che ripartono ogni lunedì. I premi dipendono dalla posizione: oro, diamanti, copie, carte; sul podio anche cornici, titoli e carte esclusive.'],
  ['🔐','Account','Per giocare nell\'Arena serve l\'accesso con Google e un nome pubblico. Gli altri vedono solo nome, immagine e squadra.']]})}
@@ -9928,6 +9976,204 @@ NEWS.unshift('Arena online: boss settimanale, sfide VS e Fast & Furious, con cla
   const n1=Math.round((BS.skill||0)*k),n2=Math.round((BS.weak||0)*k);if(n1)qEv('skill',n1);if(n2)qEv('weak',n2);qEv('bonus');
   if(w){qEv('win');if(st.boss||F.some(q=>EN[q.k]&&EN[q.k].boss))qEv('boss');if(st.par&&moves<=st.par)qEv('par');if(hp>.5)qEv('hp50');if(!vs&&(BS.chain||0)>=6)qEv('chain6');qEv('kill',vs?4:Math.max(1,F.length))}}catch(e){console.warn('missioni',e)}}
  return fi.apply(this,arguments)}}
+
+/* ================= ARENA: AMICI E SCHEDA DEL GIOCATORE (30/12/2026) =================
+   Scheda pubblica: documento schede/{uid} con i campi nome, id (ID amico senza trattini), lv, ch e «data» (JSON piccolo, vedi schMake).
+   Si aggiorna da sola a ogni salvataggio nel cloud, solo se è cambiata o se sono passate 6 ore («attivo oggi»).
+   Amicizie: amici/{uid}/richieste/{chi chiede} e amici/{uid}/lista/{amico} (copia da tutt'e due le parti, scritta da chi accetta).
+   Giocatori simulati: tutto in locale (S.fr.bot); il 70% accetta dopo qualche ora, gli altri non rispondono. Mai su Firebase.
+   Sfondi della scheda (SCH_BG): oro, risultati nell'Arena, traguardi e badge mensili. Stato in S.sch = {bg, own}. */
+const FR_MAX=50,FR_DAYS=7;
+const frS=()=>{if(!S.fr)S.fr={};const F=S.fr;F.sent=F.sent||{};F.bot=F.bot||{};F.known=F.known||{};return F};
+const schS=()=>{if(!S.sch)S.sch={bg:'valle',own:{}};return S.sch};
+/* ---- risultati di sempre nell'Arena: somma delle settimane chiuse (S.arn.car) + settimana in corso ---- */
+const arnCar0=()=>({vw:0,vn:0,dw:0,rd:0,rn:0,rb:0,fo:0,ft:[0,0,0],kill:0,pod:0,win:0});
+function arnCarAdd(C,o){C.vw+=o.vs.w||0;C.vn+=o.vs.n||0;C.dw+=o.vs.dw||0;C.rd+=o.raid.dmg||0;C.rn+=o.raid.n||0;C.rb=Math.max(C.rb,o.raid.best||0);C.fo+=o.ff.ok||0;if(o.ff.best&&o.ff.d>=0)C.ft[o.ff.d]=C.ft[o.ff.d]?Math.min(C.ft[o.ff.d],o.ff.best):o.ff.best;return C}
+{const f=arnS;arnS=function(){const o=S.arn&&S.arn.wk,A=f();if(!A.car)A.car=arnCar0();if(o&&o!==A.wk)arnCarAdd(A.car,o);return A}}
+const arnCar=()=>{const A=arnS();return arnCarAdd({...A.car,ft:[...A.car.ft]},A.wk)};
+/* ---- sfondi: g = prezzo in oro, r = [condizione, testo] ---- */
+const frTg=()=>TG.reduce((x,a)=>x+tgTier(a),0),frMb=()=>Object.keys(tgMo().mb).length;
+const SCH_BG=[
+ ['valle','La Valle','bg_menu'],['bottega','La Bottega','bg_shop'],
+ ['kyoto','Autunno a Kyoto','bg_sengoku',{g:80000}],['ciliegi','Ciliegi in fiore','bg_anime',{g:80000}],['egeo','Tempio sull\'Egeo','bg_grecia',{g:80000}],['piramidi','Oro delle piramidi','bg_egitto',{g:100000}],
+ ['colosseo','L\'arena di Roma','bg_roma',{g:100000}],['metropoli','La metropoli','bg_heroes',{g:120000}],['neve','Villaggio nella neve','bg_xm_v',{g:120000}],['neon','Notte al neon','bg_neon',{g:180000}],
+ ['orbita','Ponte dell\'astronave','bg_orbit',{g:200000}],['porto','Porto al tramonto','nave_porto',{g:250000}],['grotta','Grotta marina','nave_bg6',{g:250000}],['casino','Il gran Casinò','cas_sfondo',{g:400000}],
+ ['duelli','Teatro dei duelli','bg_arn_vs',{r:[()=>arnCar().vw>=10,'Vinci 10 sfide VS']}],['pista','La pista del tempo','bg_arn_ff',{r:[()=>arnCar().fo>=5,'Completa 5 corse di Fast & Furious']}],
+ ['tana','La tana del boss','bg_arn_raid',{r:[()=>arnCar().rn>=10,'Attacca 10 volte il boss settimanale']}],['luce','Castello di luce','bg_inf_2',{r:[()=>arnCar().vw>=50,'Vinci 50 sfide VS']}],
+ ['cristalli','Mare di cristallo','nave_bg7',{r:[()=>arnCar().pod>=1,'Arriva sul podio di una classifica dell\'Arena']}],['vortice','Il grande vortice','bg_inf_3',{r:[()=>arnCar().win>=1,'Arriva primo in una classifica dell\'Arena']}],
+ ['meduse','Meduse lucenti','nave_bg4',{r:[()=>frMb()>=1,'Ottieni un badge mensile']}],['tempesta','Rotta nella notte','nave_bg5',{r:[()=>frMb()>=3,'Ottieni 3 badge mensili']}],
+ ['dite','Le mura di Dite','bg_inf_7',{r:[()=>frTg()>=40,'Raggiungi 40 gradi nei Traguardi']}],['fiume','Il fiume di fuoco','bg_inf_8',{r:[()=>frTg()>=90,'Raggiungi 90 gradi nei Traguardi']}],['cocito','I ghiacci di Cocito','bg_inf_10',{r:[()=>frTg()>=140,'Raggiungi 140 gradi nei Traguardi']}]
+ ].map(([k,n,f,o])=>({k,n,f:'img/'+f+'.jpg',...(o||{})}));
+const schBg=k=>SCH_BG.find(b=>b.k===k)||SCH_BG[0];
+const schHas=b=>!b.g&&!b.r||!!schS().own[b.k];
+/* sfondi vinti: diventano tuoi appena raggiungi il risultato */
+function schCheck(){let n=0;SCH_BG.forEach(b=>{if(b.r&&!schS().own[b.k])try{if(b.r[0]()){schS().own[b.k]=1;n++;toast('Nuovo sfondo per la tua scheda: '+b.n)}}catch(e){}});if(n)save();return n}
+function schTile(b){const own=schHas(b),on=schS().bg===b.k;return`<div class="schb${on?' on':''}${own?'':' no'}"><img src="${b.f}" alt="" loading="lazy"><span><b>${esc(b.n)}</b>${own?`<button type="button" class="btn2" data-sch="${b.k}"${on?' disabled':''}>${on?'In uso':'Usa'}</button>`
+ :b.g?`<button type="button" class="btn2" data-sch="${b.k}"${S.gold<b.g?' disabled':''}>${fmt(b.g)} oro</button>`:`<small>${arnImg('lucchetto')}${esc(b.r[1])}</small>`}</span></div>`}
+function schBind(root,again){root.querySelectorAll('[data-sch]').forEach(b=>b.onclick=()=>{const x=schBg(b.dataset.sch);if(!schHas(x)){if(!x.g||S.gold<x.g)return;S.gold-=x.g;schS().own[x.k]=1;setGold();toast('Sfondo acquistato: '+x.n)}schS().bg=x.k;save();schUp();again()})}
+function schPick(){schCheck();const draw=()=>{const c=$('modalBox'),y=c.scrollTop;c.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Sfondo della scheda</h2><p class="note">Lo vedono i tuoi amici. Si comprano con l'oro o si vincono con Arena, Traguardi e badge mensili.</p><div class="schg">${SCH_BG.map(schTile).join('')}</div>`;
+ $('modal').classList.add('on','big');c.scrollTop=y;$('cls').onclick=closeModal;schBind(c,()=>{draw();if(arnIs('amici'))frPage()})};draw()}
+/* gli stessi sfondi anche in Bottega › Decori */
+{const dh=decoHTML;decoHTML=function(){schCheck();return dh.apply(this,arguments)+`<h3 class="shh spxh">Sfondi della scheda giocatore</h3><p class="note shn">Per la scheda che vedono i tuoi amici nell'Arena.</p><div class="schg shn">${SCH_BG.map(schTile).join('')}</div>`}
+ const bd=bindDeco;bindDeco=function(){bd.apply(this,arguments);schBind($('shop'),renderShop)}}
+/* ---- la mia scheda ---- */
+const schAlbum=()=>CARDS.filter(x=>x.cat!=='off'),schStars=()=>Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0);
+function schMake(){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&owned(HERO[id])).slice(0,4),W=arnS().wk,H=typeof hellAll==='function'?Math.max(0,...hellAll().d.map(d=>d.best||0)):0;
+ return{v:1,e:pfAv(),bg:schS().bg,fr:S.spx&&S.spx.cf||'',mo:pfS().motto||'',t:vsSnap(ids).T.map(u=>({id:u.id,im:u.im||'',lv:u.lv,rk:u.rk})),st:schStars(),h:HEROES.filter(owned).length,al:schAlbum().filter(hasCard).length,
+  tp:arnPool().slice(0,8).map(h=>[h.id,S.heroes[h.id].lv]),tg:frTg(),mb:Object.keys(tgMo().mb).slice(-12),to:H,ca:arnCar(),
+  wk:{w:W.w,r:W.raid.dmg,p:W.vs.pts,v:W.vs.w,f:W.ff.best,d:W.ff.d}}}
+let schLast='',schT=0;
+async function schUp(){if(!arnOn())return;try{const m=olMeta(S),data=JSON.stringify(schMake());if(data===schLast&&Date.now()-schT<6*36e5)return;
+ await OL.set('schede/'+OLU.uid,{nome:olS().nome,id:pfIdOf(OLU.uid).replace(/-/g,''),lv:m.lv,ch:m.ch,data,ts:1});schLast=data;schT=Date.now()}catch(e){console.warn('scheda',e)}}
+{const op=olProfile;olProfile=async function(){const r=await op.apply(this,arguments);await schUp();return r}}
+/* ---- lettura di una scheda: i dati arrivano da altri, quindi si ripulisce tutto ---- */
+const frN=(x,a,b)=>{x=+x;return isFinite(x)?Math.max(a,Math.min(b,x)):a},frMs=t=>t&&t.toMillis?t.toMillis():+t||0;
+function schClean(uid,d){let j={};try{j=JSON.parse(d.data||'{}')||{}}catch(e){}const c=j.ca||{},w=j.wk||{},sn=vsClean({T:(Array.isArray(j.t)?j.t:[]).map(u=>({...u,a:1,h:1})),G:{}});
+ return{uid,nome:String(d.nome||'?').slice(0,16),lv:frN(d.lv,1,200),ch:frN(d.ch,0,200),ts:frMs(d.ts),e:HERO[j.e]||SPK[j.e]?j.e:HERO[d.eroe]?d.eroe:'aurea',bg:schBg(j.bg).k,fr:SPX_FR.some(f=>f[0]===j.fr)?j.fr:'',mo:String(j.mo||'').slice(0,40),
+  t:sn?sn.T.map((u,i)=>({...u,lv:frN((j.t[i]||{}).lv,1,200)})):[],st:frN(j.st,0,99999),h:frN(j.h,0,999),al:frN(j.al,0,9999),tp:(Array.isArray(j.tp)?j.tp:[]).filter(x=>x&&HERO[x[0]]).slice(0,8).map(x=>[x[0],frN(x[1],1,200)]),
+  tg:frN(j.tg,0,TG.length*8),mb:(Array.isArray(j.mb)?j.mb:[]).filter(k=>/^20\d\d-(0[1-9]|1[0-2])$/.test(k)).slice(-12),to:frN(j.to,0,10),
+  ca:{...Object.fromEntries(['vw','vn','dw','rd','rn','rb','fo','kill','pod','win'].map(k=>[k,frN(c[k],0,1e13)])),ft:[0,1,2].map(i=>frN((c.ft||[])[i],0,36e5))},wk:{w:frN(w.w,0,1e5),r:frN(w.r,0,1e13),p:frN(w.p,0,1e6),v:frN(w.v,0,1e5),f:frN(w.f,0,36e5),d:frN(w.d,-1,2)},ok:!!d.data}}
+/* ---- ID amico: ricavato dall'uid; per i simulati da dati fissi, così ha lo stesso aspetto ---- */
+function pfIdOf(u){if(!u)return'';const B=/^bot(\d+)$/.exec(u);if(B){const b=BOTS[+B[1]];u=('q'+b.sd+b.nome+b.sd*7+'KmZt9rLwXv3').slice(0,28)}
+ let h=0n;for(const c of u)h=(h*131n+BigInt(c.charCodeAt(0)))%10000000000000000n;return String(h).padStart(16,'0').replace(/(\d{4})(?=\d)/g,'$1-')}
+/* ---- giocatori simulati ---- */
+const frBot=u=>{const m=/^bot(\d+)$/.exec(u||'');return m?BOTS[+m[1]]:null};
+function botCard(b){const w=hellWeek(),x=botX(b,w),now=Date.now(),a=botAt(b,w,now),r=botRng(b.sd+909),t=botSnap(b,w).T,xx=x+b.gr*(((now/864e5+3)/7)%1),c=Math.floor(xx),ca=arnCar0(),L=botWeek(b,w).filter(s=>s.t<=now),G=SCH_BG.filter(q=>q.g&&q.g<=60000+x*5000),
+  rec=HEROES.filter(h=>!h.guest&&(h.start||h.rc&&typeof h.ch==='number'&&h.ch<x));
+ for(let k=Math.max(ARN_W0,w-12);k<=w;k++){const q=k===w?a:botAt(b,k,now);ca.vw+=q.win;ca.vn+=q.vn;ca.rd+=q.raid;ca.rn+=q.rn;if(q.best){const d=botFd(b,k);ca.ft[d]=ca.ft[d]?Math.min(ca.ft[d],q.best):q.best;ca.fo+=q.fn}}
+ ca.dw=Math.round(ca.vn*.3);const g=r(),h=Math.max(4,Math.round(rec.length*(.55+.4*r()))),lv=Math.max(3,Math.round(pwI(PW.L,xx)*1.25+(b.sd%9)-3)),bg=ca.vw>=10&&g<.2?'duelli':ca.fo>=5&&g<.35?'pista':G.length&&g>.45?G[Math.floor(r()*G.length)].k:g>.25?'valle':'bottega';
+ return{uid:b.uid,nome:b.nome,lv,ch:c,ts:L.length?L[L.length-1].t:now-(1+r()*3)*864e5,e:botTeam(b,w).e,bg,fr:r()<.3?['oro','brace','gelo','bosco'][Math.floor(r()*4)]:'',mo:PF_MOTTI[Math.floor(r()*PF_MOTTI.length)],t,st:Math.round(c*21*(.72+.27*((b.sd%100)/100))),h,
+  al:Math.round(18+x*(2.2+2.4*r())),tp:[...t.map(u=>[u.id,u.lv])],tg:Math.min(TG.length*8,Math.round(14+x*(.9+.6*r()))),mb:b.act>.82?['2026-12']:[],to:Math.max(0,Math.min(10,Math.round(x/9+r()*3-1))),ca,wk:{w,r:a.raid,p:a.pts,v:a.win,f:a.best,d:botFd(b,w)},ok:true}}
+/* una richiesta a un simulato: esito e ora della risposta sono fissi, la risposta arriva quando di solito gioca */
+function frBotAsk(b){const r=botRng(b.sd+4242),yes=r()<.7,d=new Date(Date.now()+(.4+r()*16)*36e5);if(d.getHours()<b.h||d.getHours()>=23)d.setHours(d.getHours()>=23?b.h+24:b.h,Math.floor(r()*60));frS().bot[b.i]={t:Date.now(),at:yes?d.getTime():0,ok:0}}
+/* ---- elenco amici e richieste ---- */
+let FRC={t:0,L:[],R:[],err:''};const frCards={};
+async function frCard(uid,force){const b=frBot(uid);if(b)return botCard(b);if(OLU&&uid===OLU.uid)return schClean(uid,{nome:pfName(),lv:plS().lv,ch:olMeta(S).ch,data:JSON.stringify(schMake()),ts:Date.now()});
+ const c=frCards[uid];if(c&&!force&&Date.now()-c.t<3e5)return c.c;let d=await OL.get('schede/'+uid);if(!d)d=await OL.get('profili/'+uid);if(!d)return null;const r=schClean(uid,d);frCards[uid]={t:Date.now(),c:r};return r}
+async function frLoad(force){if(!arnOn()||!OL.list)return FRC;if(!force&&Date.now()-FRC.t<6e4)return FRC;const F=frS(),me=OLU.uid,now=Date.now();let L=[],R=[],err='';
+ try{[L,R]=await Promise.all([OL.list(`amici/${me}/lista`,FR_MAX+10),OL.list(`amici/${me}/richieste`,40)])}catch(e){err=String(e&&e.code||e);console.warn('amici',e)}
+ L=L.map(x=>({uid:x.id,nome:String(x.nome||'?').slice(0,16),ts:frMs(x.ts)}));R=R.map(x=>({uid:x.id,nome:String(x.nome||'?').slice(0,16),e:x.e,lv:frN(x.lv,1,200),ts:frMs(x.ts)})).filter(x=>!L.some(y=>y.uid===x.uid));
+ Object.entries(F.bot).forEach(([i,q])=>{if(!BOTS[i])return;if(!q.ok&&q.at&&now>=q.at)q.ok=1;if(q.ok)L.push({uid:'bot'+i,nome:BOTS[i].nome,ts:q.at});else if(!q.at&&now-q.t>FR_DAYS*864e5)delete F.bot[i]});
+ if(!err){const nw=L.filter(x=>!F.known[x.uid]);if(nw.length&&F.init)toast(nw.length>1?`${nw.length} nuovi amici nell'Arena`:`${nw[0].nome} è ora tra i tuoi amici`);F.known=Object.fromEntries(L.map(x=>[x.uid,1]));F.init=1;
+  Object.entries(F.sent).forEach(([u,q])=>{if(F.known[u]||now-q.t>FR_DAYS*864e5)delete F.sent[u]})}
+ FRC={t:now,L,R,err};save0();arnBadge();return FRC}
+const frIs=u=>FRC.L.some(x=>x.uid===u),frSent=u=>{const b=frBot(u);return b?!!(frS().bot[b.i]&&!frS().bot[b.i].ok):!!frS().sent[u]};
+const frErr=e=>{console.warn('amici',e);toast(/permission/.test(String(e&&e.code||e))?'Il server non accetta ancora le amicizie: riprova più tardi':'Server non raggiungibile, riprova')};
+async function frAsk(uid,nome){if(!arnNeed())return false;if(uid===OLU.uid){toast('Questa è la tua scheda');return false}await frLoad();if(frIs(uid)){toast(nome+' è già tra i tuoi amici');return false}if(frSent(uid)){toast('Richiesta già inviata a '+nome);return false}
+ if(FRC.L.length>=FR_MAX){toast(`Hai già ${FR_MAX} amici: è il massimo`);return false}const b=frBot(uid);
+ try{if(b)frBotAsk(b);else{const r=FRC.R.find(x=>x.uid===uid);if(r)return frAccept(r);await OL.set(`amici/${uid}/richieste/${OLU.uid}`,{nome:olS().nome,e:pfAv(),lv:plS().lv,ts:1});frS().sent[uid]={n:nome,t:Date.now()}}}catch(e){frErr(e);return false}
+ save();toast('Richiesta di amicizia inviata a '+nome);return true}
+async function frAccept(r){if(FRC.L.length>=FR_MAX){toast(`Hai già ${FR_MAX} amici: è il massimo`);return false}const me=OLU.uid;
+ try{await OL.set(`amici/${r.uid}/lista/${me}`,{nome:olS().nome,ts:1});await OL.set(`amici/${me}/lista/${r.uid}`,{nome:r.nome,ts:1});await OL.del(`amici/${me}/richieste/${r.uid}`)}catch(e){frErr(e);return false}
+ delete frS().sent[r.uid];await frLoad(1);return true}
+async function frRefuse(r){try{await OL.del(`amici/${OLU.uid}/richieste/${r.uid}`)}catch(e){frErr(e);return}FRC.R=FRC.R.filter(x=>x.uid!==r.uid);arnBadge()}
+async function frCancel(uid){const b=frBot(uid);if(b)delete frS().bot[b.i];else{try{await OL.del(`amici/${uid}/richieste/${OLU.uid}`)}catch(e){frErr(e);return}delete frS().sent[uid]}save()}
+async function frRemove(uid){const b=frBot(uid);if(b)delete frS().bot[b.i];else try{await OL.del(`amici/${uid}/lista/${OLU.uid}`);await OL.del(`amici/${OLU.uid}/lista/${uid}`)}catch(e){frErr(e);return}delete frS().known[uid];save();await frLoad(1)}
+/* ricerca per nome esatto o per ID amico */
+async function frFind(q){q=q.trim().replace(/\s+/g,' ');const id=q.replace(/[^0-9]/g,'');if(/^[\d\s-]+$/.test(q)&&id.length===16){if(OL.find)for(const x of await OL.find('schede','id',id,5))if(pfIdOf(x.id).replace(/-/g,'')===id)return x.id;const n=await botCount(hellWeek()),b=BOTS.slice(0,n).find(b=>pfIdOf(b.uid).replace(/-/g,'')===id);return b?b.uid:null}
+ const lc=q.toLowerCase();if(/^[a-z0-9àèéìòù _]{3,16}$/.test(lc)){const r=await OL.get('nomi/'+lc);if(r&&r.uid)return r.uid}const n=await botCount(hellWeek()),b=BOTS.slice(0,n).find(b=>b.nome.toLowerCase()===lc);return b?b.uid:null}
+/* ---- disegno della scheda ---- */
+const frAgo=t=>{if(!t)return'';const m=(Date.now()-t)/6e4;return m<30?'attivo ora':m<1440&&new Date(t).getDate()===new Date().getDate()?'attivo oggi':m<2880?'attivo ieri':`attivo ${Math.round(m/1440)} giorni fa`};
+const frFace=(e,fr,lv)=>{const f=SPX_FR.find(q=>q[0]===fr);return`<span class="frav${fr==='arc'?' arc':''}" style="--fc:${f&&f[3]||'#e8b85a'}"><i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i><em>${lv}</em></span>`};
+const frTop=(c,big)=>`<span class="frtop">${frFace(c.e,c.fr,c.lv)}<span class="frin"><b>${esc(c.nome)}</b>${c.mo?`<small>«${esc(c.mo)}»</small>`:''}<small class="fra">Livello ${c.lv} · ${frAgo(c.ts)}</small></span></span><span class="frsp">${c.t.map(u=>`<i style="background-image:url('${vsChibi(u)}')"></i>`).join('')}</span>`;
+const frCardHTML=(c,at)=>`<button type="button" class="frc" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${frTop(c)}</button>`;
+/* scheda completa */
+async function frView(uid,nome){if(!arnNeed())return;const bx=$('modalBox');bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${esc(nome||'Giocatore')}</h2><p class="note">Caricamento…</p>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal;const tk=frView.k=(frView.k||0)+1;
+ let c=null;try{await frLoad();c=await frCard(uid,1)}catch(e){console.warn('scheda',e)}if(tk!==frView.k||!$('modal').classList.contains('on'))return;
+ if(!c){bx.querySelector('.note').textContent='Scheda non raggiungibile in questo momento.';return}
+ const me=uid===OLU.uid,A=c.ca,C=CHAPTERS[c.ch]||{},tile=(v,t,i)=>`<div>${i?arnImg(i):''}<b>${v}</b><small>${t}</small></div>`,sameW=c.wk.w===hellWeek(),max=Math.max(...Object.keys(CHAPTERS).map(Number).filter(n=>n>0)),ft=A.ft.map((t,i)=>t?`<li><b>${ARN_FD[i].n}</b><span>${arnTime(t)}</span></li>`:'').join('');
+ bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2 class="vh">Scheda di ${esc(c.nome)}</h2><div class="frc big" style="--bg:url('${schBg(c.bg).f}')">${frTop(c,1)}</div>
+ ${!c.ok?'<p class="note">Questo giocatore non ha ancora aggiornato il gioco: la scheda completa arriverà al suo prossimo accesso.</p>':`
+ <h3 class="arh3">Storia</h3><p class="frch">${c.ch?`Capitolo ${c.ch}${C.n?' · '+esc(chNameOnly(C)):''}`:'All\'inizio del viaggio'}</p><div class="qbar"><i style="width:${Math.min(100,c.ch/max*100)}%"></i><span>${c.ch} / ${max}</span></div>
+ <div class="arst frst">${tile(fmt(c.st),'stelle','stella')}${tile(c.to?c.to+'/10':'—','piano degli Inferi','inferi')}</div>
+ <h3 class="arh3">Collezione</h3><div class="arst frst">${tile(c.h,'personaggi','amici')}${tile(fmt(c.al),'carte diverse','carta')}${tile(`${c.tg}<u>/${TG.length*8}</u>`,'traguardi','trofeo')}${tile(c.mb.length,'badge del mese','oro')}</div>
+ ${c.mb.length?`<div class="frmb">${c.mb.map(k=>tgMFig(k,'on')).join('')}</div>`:''}
+ ${c.tp.length?`<p class="frl">I più forti</p><div class="frtp">${c.tp.map(([id,lv])=>`<span>${arnChi(id)}<small>Liv. ${lv}</small></span>`).join('')}</div>`:''}
+ <h3 class="arh3">Arena, questa settimana</h3><div class="arst frst">${tile(sameW&&c.wk.r?arnBig(c.wk.r):'—','danni al boss','boss')}${tile(sameW&&c.wk.p?fmt(c.wk.p):'—','punti VS','duello')}${tile(sameW&&c.wk.f?arnTime(c.wk.f):'—',sameW&&c.wk.f&&c.wk.d>=0?ARN_FD[c.wk.d].n:'Fast & Furious','cronometro')}</div>
+ <h3 class="arh3">Arena, da sempre</h3><div class="arst frst tre">${tile(`${fmt(A.vw)}<u>/${fmt(A.vn)}</u>`,'sfide VS vinte','duello')}${tile(fmt(A.dw),'difese riuscite','scudo')}${tile(arnBig(A.rd),'danni ai boss','stella')}${tile(fmt(A.kill),'boss abbattuti','boss')}${tile(fmt(A.pod),'podi','podio')}${tile(fmt(A.win),'primi posti','corona')}</div>
+ ${ft?`<ul class="frft">${ft}</ul>`:''}`}
+ <div class="row2 frbt" id="frBt"></div>`;$('cls').onclick=closeModal;
+ const bt=()=>{const e=$('frBt');if(!e)return;const req=FRC.R.find(x=>x.uid===uid);
+  if(me){e.innerHTML='<button type="button" class="btn" id="fB">Cambia sfondo</button>';$('fB').onclick=schPick;return}
+  if(frIs(uid)){e.innerHTML='<button type="button" class="btn2" id="fD">Rimuovi dagli amici</button>';$('fD').onclick=()=>{e.innerHTML=`<p class="note">Rimuovere ${esc(c.nome)} dagli amici?</p><button type="button" class="btn2" id="fN">Annulla</button><button type="button" class="btn" id="fY">Rimuovi</button>`;$('fN').onclick=bt;$('fY').onclick=async()=>{await frRemove(uid);closeModal();if(arnIs('amici'))frPage()}};return}
+  if(req){e.innerHTML='<button type="button" class="btn2" id="fN">Rifiuta</button><button type="button" class="btn" id="fY">Accetta l\'amicizia</button>';$('fN').onclick=async()=>{await frRefuse(req);closeModal();if(arnIs('amici'))frPage()};$('fY').onclick=async()=>{await frAccept(req);bt();if(arnIs('amici'))frPage()};return}
+  if(frSent(uid)){e.innerHTML='<button type="button" class="btn2" id="fN">Richiesta inviata · annulla</button>';$('fN').onclick=async()=>{await frCancel(uid);bt();if(arnIs('amici'))frPage()};return}
+  e.innerHTML='<button type="button" class="btn" id="fY">Chiedi amicizia</button>';$('fY').onclick=async()=>{$('fY').disabled=true;await frAsk(uid,c.nome);bt();if(arnIs('amici'))frPage()}};bt()}
+/* ---- pagina Amici ---- */
+let frTab='a';
+async function frPage(){schCheck();const on=arnOn(),F=frS();let CC=null;
+ const draw=()=>{const old=$('frQ'),q=old?old.value:'',foc=old&&document.activeElement===old,sent=[...Object.entries(F.sent).map(([u,x])=>({uid:u,nome:x.n})),...Object.entries(F.bot).filter(([,x])=>!x.ok).map(([i])=>({uid:'bot'+i,nome:BOTS[i]&&BOTS[i].nome||'?'}))],
+   mine=on?schClean(OLU.uid,{nome:pfName(),lv:plS().lv,ch:olMeta(S).ch,data:JSON.stringify(schMake()),ts:Date.now()}):null;
+  arnShell('amici','Amici',!on?`<button type="button" class="arlog" id="arIn"><b>Accedi per giocare</b><small>Le amicizie sono legate al tuo account Google</small></button>`:`
+   <div class="frme">${frCardHTML(mine,'data-fv="me"')}<div class="frmi"><span><small>Il tuo ID amico</small><b>${pfIdOf(OLU.uid)}</b></span><button type="button" class="btn2" id="frCp">Copia</button><button type="button" class="btn2" id="frBg">Sfondo</button></div></div>
+   <form class="frse" id="frF"><input id="frQ" class="olin" maxlength="22" autocomplete="off" autocapitalize="off" enterkeyhint="search" placeholder="Nome o ID amico" aria-label="Nome o ID amico"><button type="submit" class="btn" id="frGo">Cerca</button></form>
+   <div class="tabs oltabs frtabs"><button type="button" data-ft="a" aria-pressed="${frTab==='a'}">Amici ${CC?FRC.L.length+'/'+FR_MAX:''}</button><button type="button" data-ft="r" aria-pressed="${frTab==='r'}">Richieste${FRC.R.length?` <em>${FRC.R.length}</em>`:''}</button></div>
+   ${FRC.err?`<p class="note arwn">${/permission/.test(FRC.err)?'Il server non accetta ancora le amicizie: tra poco funzioneranno.':'Server non raggiungibile: riprova tra poco.'}</p>`:''}
+   ${frTab==='a'?(!CC?'<p class="note">Caricamento…</p>':CC.length?`<div class="frl1">${CC.map(c=>frCardHTML(c,`data-fv="${c.uid}"`)).join('')}</div>`:'<p class="note frno">Ancora nessun amico. Cerca qualcuno per nome o ID, oppure chiedi l\'amicizia a chi hai sfidato in VS.</p>')
+    :`<h3 class="arh3">Ricevute</h3>${FRC.R.length?FRC.R.map((r,i)=>`<div class="frr"><button type="button" class="frrn" data-fv="${esc(r.uid)}">${arnAva(r.e)}<span><b>${esc(r.nome)}</b><small>Livello ${r.lv}</small></span></button><button type="button" class="frx" data-no="${i}" aria-label="Rifiuta">${arnImg('croce')||'✖'}</button><button type="button" class="frx" data-si="${i}" aria-label="Accetta">${arnImg('spunta')||'✔'}</button></div>`).join(''):'<p class="note">Nessuna richiesta da leggere.</p>'}
+     <h3 class="arh3">Inviate</h3>${sent.length?sent.map(r=>`<div class="frr"><button type="button" class="frrn" data-fv="${esc(r.uid)}"><span><b>${esc(r.nome)}</b><small>in attesa di risposta</small></span></button><button type="button" class="btn2" data-an="${esc(r.uid)}">Annulla</button></div>`).join(''):'<p class="note">Nessuna richiesta in attesa.</p>'}`}`);
+  const pk=$('pkov');if($('arIn')){$('arIn').onclick=arnNeed;return}
+  $('frQ').value=q;if(foc)$('frQ').focus();
+  $('frCp').onclick=async()=>{const t=pfIdOf(OLU.uid);try{await navigator.clipboard.writeText(t);toast('ID amico copiato')}catch(e){toast('ID amico: '+t)}};$('frBg').onclick=schPick;
+  $('frF').onsubmit=async e=>{e.preventDefault();const v=$('frQ').value;if(v.trim().length<3){toast('Scrivi almeno 3 caratteri');return}$('frGo').disabled=true;let u=null,er=null;try{u=await frFind(v)}catch(x){er=x}if($('frGo'))$('frGo').disabled=false;if(er){frErr(er);return}if(!u){toast('Nessun giocatore con questo nome o ID');return}$('frQ').blur();frView(u,v.trim())};
+  pk.querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{frTab=b.dataset.ft;draw()});pk.querySelectorAll('[data-fv]').forEach(b=>b.onclick=()=>frView(b.dataset.fv==='me'?OLU.uid:b.dataset.fv));
+  pk.querySelectorAll('[data-si]').forEach(b=>b.onclick=async()=>{b.disabled=true;const r=FRC.R[+b.dataset.si];if(r&&await frAccept(r))await load();draw()});pk.querySelectorAll('[data-no]').forEach(b=>b.onclick=async()=>{b.disabled=true;const r=FRC.R[+b.dataset.no];if(r)await frRefuse(r);draw()});
+  pk.querySelectorAll('[data-an]').forEach(b=>b.onclick=async()=>{await frCancel(b.dataset.an);draw()})};
+ const load=async()=>{CC=(await Promise.all(FRC.L.map(x=>frCard(x.uid).catch(()=>null).then(c=>c||schClean(x.uid,{nome:x.nome,lv:1,ch:0}))))).sort((a,b)=>b.ts-a.ts)};
+ draw();if(!on)return;await frLoad(Date.now()-FRC.t>5000);if(!arnIs('amici'))return;if(FRC.R.length&&!FRC.L.length)frTab='r';await load();if(arnIs('amici'))draw()}
+/* ---- agganci: pulsante nella pagina dell'Arena, avvisi, righe delle classifiche, fine sfida, account ---- */
+{const h=arnHome;arnHome=function(){const r=h.apply(this,arguments);schCheck();const lb=$('arLb');if(lb&&!$('arFr')){lb.insertAdjacentHTML('beforebegin',`<button type="button" class="btn2" id="arFr">${arnImg('amici')}Amici</button>`);$('arFr').onclick=frPage;$('arFr').classList.toggle('dot',!!FRC.R.length);
+  if(arnOn())frLoad().then(()=>{const b=$('arFr');if(b)b.classList.toggle('dot',!!FRC.R.length)})}return r}}
+{const f=arnBadge;arnBadge=function(){f.apply(this,arguments);const b=$('orbArena');if(b&&arnOk()&&FRC.R.length)b.classList.add('dot')}}
+{const ou=olOnUser;olOnUser=async function(){FRC={t:0,L:[],R:[],err:''};const r=await ou.apply(this,arguments);if(arnOn()&&arnOk())frLoad(1);return r}}
+document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('.olrow[data-u]');if(t&&t.dataset.u&&arnOn())frView(t.dataset.u,t.dataset.n)});
+{const f=arnFinish;arnFinish=function(){const o=stage&&stage.arena==='vs'&&VS&&!VS.fr&&!VS.op.ghost?VS.op:null,r=f.apply(this,arguments);if(o&&arnOn()&&!frIs(o.uid)&&!frSent(o.uid)){const p=$('arSv');if(p){p.insertAdjacentHTML('beforebegin',`<button type="button" class="btn2 frask" id="frAs">${arnImg('amici')}Chiedi amicizia a ${esc(o.nome)}</button>`);
+  $('frAs').onclick=async()=>{const b=$('frAs');b.disabled=true;if(await frAsk(o.uid,o.nome))b.innerHTML=(arnImg('spunta')||'✔ ')+'Richiesta inviata';else b.disabled=false}}}return r}}
+{const od=olDelete;olDelete=async function(){if(OLU)await OL.del('schede/'+OLU.uid).catch(()=>{});if(OLU&&OL.list){const u=OLU.uid;try{for(const x of await OL.list(`amici/${u}/lista`,80)){await OL.del(`amici/${x.id}/lista/${u}`).catch(()=>{});await OL.del(`amici/${u}/lista/${x.id}`).catch(()=>{})}
+ for(const x of await OL.list(`amici/${u}/richieste`,80))await OL.del(`amici/${u}/richieste/${x.id}`).catch(()=>{});for(const k of Object.keys(frS().sent))await OL.del(`amici/${k}/richieste/${u}`).catch(()=>{})}catch(e){}S.fr={};FRC={t:0,L:[],R:[],err:''}}return od.apply(this,arguments)}}
+GUIDE.find(g=>g.k==='arn').rows.push(['🤝','Amici','Cerca un giocatore per nome o ID, oppure chiedi l\'amicizia dopo una sfida VS. Toccando una scheda, anche dalle classifiche, vedi squadra, collezione, storia e risultati. Lo sfondo della tua scheda si sceglie da Arena › Amici o da Bottega › Decori.']);
+NEWS.unshift('Arena › Amici: richieste di amicizia, schede dei giocatori e sfondi da collezionare');
+
+/* ================= ACCESSO CON GOOGLE OBBLIGATORIO e DATI PER MIGLIORARE IL GIOCO (30/12/2026) =================
+   Sul sito pubblico si gioca solo con l'account Google e un nome (decisione di Enrico). Chi è già entrato una volta può giocare anche
+   senza rete: il blocco compare solo se non c'è mai stato un accesso o se si esce dall'account.
+   Fuori dal sito (anteprima, test) il blocco è spento, salvo window.__GATE.
+   I dati non hanno una raccolta a parte: stanno nel diario del salvataggio (diario.js), che sale già su salvataggi/{uid}.
+   Qui si aggiungono le partite di Arena e Nave, la durata, le partite abbandonate, gli errori del gioco e gli accessi.
+   Si leggono da statistiche.html (solo chi ha un documento admin/{uid} in Firestore). */
+const GT_ON=()=>!!window.__GATE||/(^|\.)github\.io$/.test(location.hostname);
+const gtOk=()=>!!(S.cloud&&S.cloud.uid&&S.cloud.nome);
+const GT_TXT='Salviamo i tuoi progressi, i punteggi, la scheda che vedono gli altri giocatori e come vanno le partite: livelli giocati, esiti, durata, squadra usata, tempo di gioco, errori del gioco. Ci servono per tenere al sicuro il salvataggio e per migliorare il gioco. Nome ed email di Google non vengono mostrati agli altri giocatori. Puoi eliminare tutto quando vuoi dal tuo profilo.';
+function gtShow(){if(!GT_ON()||$('gate'))return;const g=document.createElement('div');g.id='gate';g.setAttribute('role','dialog');g.setAttribute('aria-label','Accesso');document.body.appendChild(g);gtDraw()}
+const gtHide=()=>{const g=$('gate');if(g)g.remove()};
+function gtDraw(err){const g=$('gate');if(!g)return;const b=(/<button type="button" class="gsi-btn"[^]*?<\/button>/.exec(OLU?'':olHTML())||[''])[0].replace('id="olIn"','id="gtIn"');
+ g.innerHTML=`<div class="gtin"><img class="gtlogo" src="img/logo_titolo.webp" alt="Legami di Pietra"><div class="gtbox">${OLU?`<h2>Quasi fatto</h2><p>Scegli il nome che vedranno gli altri giocatori.</p><button type="button" class="btn wide" id="gtNm">Scegli il nome</button>`
+  :`<h2>Accedi per giocare</h2><p>Ti basta l'account Google. I tuoi progressi restano al sicuro e li ritrovi su ogni dispositivo.</p>${b}`}
+  <p class="gterr" id="gtEr" role="status">${err||''}</p><details><summary>Quali dati salviamo e perché</summary><p>${GT_TXT}</p><p>Se hai meno di 14 anni, chiedi a un genitore prima di accedere.</p></details></div></div>`;
+ if($('gtNm'))$('gtNm').onclick=olName;
+ if($('gtIn'))$('gtIn').onclick=async()=>{/* Safari: la finestra di Google va aperta subito, senza attese prima */const er=t=>{const e=$('gtEr');if(e)e.textContent=t};
+  if(!OL){er('Collegamento in corso…');await olInit();er(OL?'Pronto: tocca di nuovo il pulsante.':'Nessuna connessione: controlla la rete e riprova.');return}
+  er('');try{await OL.signIn();er('Accesso riuscito, carico i progressi…')}catch(e){const c=String(e&&e.code||e&&e.message||e);if(!/cancel|closed/i.test(c)){console.warn('accesso',e);er('Accesso non riuscito: '+(OL_ERR[c]||c))}}}}
+/* al cambio di stato dell'account */
+{const ou=olOnUser;olOnUser=async function(){if(GT_ON()&&!OLU){gtShow();gtDraw()}const r=await ou.apply(this,arguments);if(GT_ON()){if(OLU&&gtOk()){gtHide();gtNote()}else if(OLU){gtShow();gtDraw()}}return r}}
+/* con l'accesso obbligatorio il nome non si può rimandare */
+{const f=olName;olName=function(){f.apply(this,arguments);if(GT_ON()&&!gtOk()){const x=$('olNx');if(x)x.textContent='Indietro'}}}
+/* chi giocava già online viene avvisato una volta di che cosa registriamo */
+function gtNote(){const C=olS();if(C.inf===1||window.__NODRAGON&&!window.__GATE)return;if($('modal').classList.contains('on')||document.body.classList.contains('inbattle')){setTimeout(gtNote,8000);return}
+ $('modalBox').innerHTML=`<h2>I tuoi dati nel gioco</h2><p>${GT_TXT}</p><button type="button" class="btn wide" id="cls">Ho capito</button>`;$('modal').classList.add('on');$('cls').onclick=()=>{C.inf=1;save();closeModal()}}
+if(GT_ON()){if(!gtOk())gtShow();if(!window.__CLMOCK)setTimeout(olInit,60)}
+/* ---- diario: durata, abbandoni, Arena e Nave, errori, accessi ---- */
+let diaT0=0;
+const diaVr=()=>+((olVer().match(/\d+\.(\d+)/)||[])[1]||0);
+{const D=diaS();if(D.cur){D.b.push({t:D.cur.t,s:D.cur.s,ch:D.cur.ch,w:0,ab:1,tm:D.cur.tm,vr:D.cur.vr});delete D.cur}const o=diaDay();o.op=(o.op||0)+1}
+{const ss=startStage;startStage=function(){const r=ss.apply(this,arguments);try{if(stage){diaT0=Date.now();diaS().cur={t:Math.round(diaT0/1000),s:stage.id,ch:stage.ch,tm:S.team.join(','),vr:diaVr()};save0()}}catch(e){}return r}}
+{const fi=finish;finish=function(win,retired){const D=diaS(),st=stage,open=!!D.cur,n0=D.b.length?D.b[D.b.length-1]:null,mv=moves,wv=wave,hp=team&&team.max?Math.round(100*Math.max(0,team.hp)/team.max):0,B={...BS};
+ const r=fi.apply(this,arguments);try{if(open&&st){let x=D.b[D.b.length-1];if(x===n0||!x){/* Arena e Nave non passano dal «finish» comune */const n=st.waves?st.waves.length:0;
+   x={t:Math.round(Date.now()/1000),s:st.id,ch:st.ch,w:win?1:0,r:retired?1:0,mv,wv:(win?n:wv)+'/'+n,hp,pw:diaPow(),lv:diaLv(),tm:(st.ids||S.team).join(','),cb:B.combo||0,sk:B.skill||0,ch2:B.chain||0};if(st.arena){x.ar=st.arena;if(st.fd!=null)x.fd=st.fd}
+   D.b.push(x);if(D.b.length>DIA_MAX)D.b.splice(0,D.b.length-DIA_MAX);diaDay()[win?'bw':'bl']++}
+  x.du=Math.min(3600,Math.round((Date.now()-diaT0)/1000));x.vr=diaVr();delete D.cur;save()}}catch(e){console.warn('diario',e)}return r}}
+{const er=(m,w)=>{try{m=String(m||'').slice(0,160);if(!m||/ResizeObserver|Script error/.test(m))return;const D=diaS();D.e=D.e||[];const o=D.e.find(q=>q.m===m&&q.v===diaVr());if(o){o.n++;o.t=Math.round(Date.now()/1000)}else D.e.push({m,w:String(w||'').slice(0,80),v:diaVr(),n:1,t:Math.round(Date.now()/1000)});D.e=D.e.slice(-20);save0()}catch(e){}};
+ addEventListener('error',e=>{if(e.message)er(e.message,(e.filename||'').split('/').pop()+':'+e.lineno)});addEventListener('unhandledrejection',e=>er('Promessa: '+(e.reason&&(e.reason.message||e.reason.code)||e.reason),stage&&stage.id))}
 
 show('home');
 }

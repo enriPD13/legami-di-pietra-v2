@@ -101,3 +101,12 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 - 30/12/2026 · Arena: VS e Fast & Furious senza limite al giorno, 5 energia a partita (ARN_EN, arnPay); boss sempre 3 al giorno. Cambio avversari: 3 per ogni sfida. I giocatori simulati giocano di più dalla settimana 2975. Regole Firestore aggiornate (n fino a 120 al giorno, punti VS fino a 50.000): VANNO RIPUBBLICATE.
 - 30/12/2026 · DECISO da Enrico: la classifica VS resta la somma di tutti i punti della settimana (è giusto premiare chi gioca di più). Non proporre più il conteggio delle sole sfide migliori.
 - 30/12/2026 · Classifiche visibili: solo Arena (boss, VS, Fast & Furious). Torre, storia e livello hanno hid:1 in OL_BOARDS: i dati continuano a salire a ogni salvataggio (olScores) per le nostre statistiche, ma i giocatori non li vedono.
+
+## Amici e scheda del giocatore (`src/amici.js`, 30/12/2026)
+- **Scheda pubblica** `schede/{uid}`: `nome`, `id` (ID amico, 16 cifre ricavate dall'uid), `lv`, `ch`, `data` (JSON < 5 KB: avatar, sfondo, cornice, motto, squadra, stelle, personaggi, carte, traguardi, badge, risultati Arena). Si riscrive solo se cambia o dopo 6 ore.
+- **Amicizie** `amici/{uid}/richieste/{chi chiede}` e `amici/{uid}/lista/{amico}`: chi accetta scrive entrambi gli elenchi (le regole controllano che la richiesta esista). Massimo 50 amici; una richiesta senza risposta scade dopo 7 giorni; chi viene rifiutato non riceve avvisi.
+- **Dove si chiede**: Arena › Amici (nome o ID), fine di una sfida VS, qualsiasi riga delle classifiche o di «Chi ti ha sfidato».
+- **Simulati**: scelta di Enrico: il 70% accetta dopo alcune ore, gli altri non rispondono. Solo in locale (`S.fr.bot`), mai su Firebase.
+- **Con gli amici** per ora si vedono solo le schede (niente sfide amichevoli, regali, classifica o prestiti: decisione di Enrico).
+- **Sfondi** `SCH_BG`: 25, solo immagini già nel gioco: 2 gratis, 12 con l'oro (80.000-400.000), 11 con Arena, Traguardi e badge mensili. In Arena › Amici › Sfondo e in Bottega › Decori.
+- **Regole Firestore da ripubblicare** (nuove sezioni `schede` e `amici`).

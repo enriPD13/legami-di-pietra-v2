@@ -6,6 +6,8 @@ service cloud.firestore {
     function signed() { return request.auth != null; }
     function me(uid) { return signed() && request.auth.uid == uid; }
     function blocked() { return exists(/databases/$(database)/documents/bloccati/$(request.auth.uid)); }
+    // chi può leggere i dati di tutti (statistiche.html): documenti admin/{uid} creati a mano dalla console
+    function admin() { return signed() && exists(/databases/$(database)/documents/admin/$(request.auth.uid)); }
     function onlyKeys(ks) { return request.resource.data.keys().hasOnly(ks); }
     function nowTs() { return request.resource.data.ts == request.time; }
     // giorni dal 1970 + 3: la settimana del gioco va da lunedì a lunedì (ora UTC), come hellWeek() nel gioco
@@ -17,7 +19,8 @@ service cloud.firestore {
 
     // salvataggio privato: solo il proprietario, al massimo ~900 KB
     match /salvataggi/{uid} {
-      allow read, delete: if me(uid);
+      allow read: if me(uid) || admin();
+      allow delete: if me(uid);
       allow create, update: if me(uid) && onlyKeys(['data','ts','ver','ch','lv'])
         && request.resource.data.data is string && request.resource.data.data.size() < 900000
         && nowTs();
@@ -99,8 +102,43 @@ service cloud.firestore {
       }
     }
 
+    // scheda pubblica del giocatore (Arena › Amici)
+    match /schede/{uid} {
+      allow read: if signed();
+      allow delete: if me(uid);
+      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','id','lv','ch','data','ts'])
+        && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome
+        && request.resource.data.id is string && request.resource.data.id.matches('^[0-9]{16}$')
+        && request.resource.data.lv is int && request.resource.data.lv >= 1 && request.resource.data.lv <= 200
+        && request.resource.data.ch is int && request.resource.data.ch >= 0 && request.resource.data.ch <= 200
+        && request.resource.data.data is string && request.resource.data.data.size() < 5000
+        && nowTs();
+    }
+
+    // amicizie: le richieste le scrive chi chiede; accetta solo chi le ha ricevute, scrivendo tutt'e due gli elenchi
+    match /amici/{uid} {
+      function asked(chi, da) { return exists(/databases/$(database)/documents/amici/$(chi)/richieste/$(da)); }
+      match /richieste/{da} {
+        allow read: if me(uid) || me(da);
+        allow delete: if me(uid) || me(da);
+        allow create, update: if me(da) && uid != da && !blocked() && onlyKeys(['nome','e','lv','ts'])
+          && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome
+          && request.resource.data.e is string && request.resource.data.e.size() <= 30
+          && request.resource.data.lv is int && request.resource.data.lv >= 1 && request.resource.data.lv <= 200
+          && nowTs();
+      }
+      match /lista/{altro} {
+        allow read: if me(uid);
+        allow delete: if me(uid) || me(altro);
+        allow create, update: if uid != altro && onlyKeys(['nome','ts'])
+          && request.resource.data.nome is string && request.resource.data.nome.size() <= 16 && nowTs()
+          && ((me(uid) && asked(uid, altro)) || (me(altro) && asked(altro, uid)));
+      }
+    }
+
     // tabelle (documento padre): sola lettura; bloccati: solo da console
     match /classifiche/{tab} { allow read: if signed(); }
+    match /admin/{uid} { allow read: if me(uid); }
     match /bloccati/{uid} { allow read: if me(uid); }
   }
 }

@@ -14,7 +14,7 @@ function pfImg(id){const s=SPK[id];if(s){if(s.cut)return`img/${s.img}.png?v=3`;i
 const pfAvList=()=>HEROES.filter(h=>owned(h)&&pfImg(h.id));
 const pfAv=()=>{const P=pfS(),L=pfAvList();return L.some(h=>h.id===P.av)?P.av:(S.team&&S.team.find(id=>L.some(h=>h.id===id)))||(L[0]&&L[0].id)||''};
 const pfName=()=>(S.cloud&&S.cloud.nome)||pfS().nome||'Viaggiatore';
-const pfId=()=>{const u=typeof OLU!=='undefined'&&OLU&&OLU.uid;if(!u)return'';let h=0n;for(const c of u)h=(h*131n+BigInt(c.charCodeAt(0)))%10000000000000000n;return String(h).padStart(16,'0').replace(/(\d{4})(?=\d)/g,'$1-')};
+const pfId=()=>typeof OLU!=='undefined'&&OLU?pfIdOf(OLU.uid):'';/* pfIdOf: amici.js */
 /* badge della pagina principale: immagine scelta accanto al livello */
 {const pd=plDraw;plDraw=function(){const r=pd.apply(this,arguments);const b=document.getElementById('plbadge'),av=pfAv();
  if(b&&av&&!b.querySelector('.plav'))b.insertAdjacentHTML('afterbegin',`<span class="plav" style="background-image:url('${pfImg(av)}')"></span>`);return r}}

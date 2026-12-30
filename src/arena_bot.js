@@ -66,5 +66,5 @@ function botWrap(){if(!OL||OL.raw||botOff())return;const R=OL;OL={...R,raw:R,
 async function botAttacks(){if(botOff()||!arnOn())return[];const A=arnS(),W=A.wk.vs,w=A.wk.w,n=await botCount(w),now=Date.now(),from=Math.max(W.bt||W.en0||now,(w*7-3)*864e5),out=[];if(!W.bt){W.bt=now;save();return out}
  const mp=vsPow(vsSnap(arnTeam('vs'))),L=BOTS.slice(0,n).filter(b=>{const p=vsPow(botSnap(b,w))/mp;return p>.6&&p<1.7});W.bt=now;if(!L.length)return out;
  for(let d=Math.floor(from/864e5);d<=Math.floor(now/864e5);d++)for(let k=0;k<3;k++){const r=botRng(d*37+k*911+(OLU.uid.length?[...OLU.uid].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7):1)%1e6);r();if(r()>.42)continue;const t=(d+(7+r()*14)/24)*864e5;if(t<=from||t>now)continue;
-  const b=L[Math.floor(r()*L.length)],p=vsPow(botSnap(b,w))/mp;out.push({nome:b.nome,e:botTeam(b,w).e,win:r()<Math.max(.2,Math.min(.85,.55-(p-1)*.8)),bot:1})}
+  const b=L[Math.floor(r()*L.length)],p=vsPow(botSnap(b,w))/mp;out.push({nome:b.nome,e:botTeam(b,w).e,win:r()<Math.max(.2,Math.min(.85,.55-(p-1)*.8)),bot:1,uid:b.uid})}
  save();return out}

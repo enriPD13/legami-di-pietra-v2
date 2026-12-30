@@ -276,17 +276,27 @@ const GUIDE=[
   ['🎄','Eventi','Eventi a tempo dal pulsante «Eventi», come Natale al Polo Nord (dicembre-gennaio): livelli propri, valuta, negozio e premi esclusivi.']]},
  {k:'pre',n:'Premi e progressi',ic:'🏆',rows:[
   ['📅','Premi di accesso','Calendario di 7 giorni: ogni settimana completata alza i premi (fino alla 4ª). Saltare un giorno fa ricominciare dal Giorno 1.'],
-  ['📝','Missioni giornaliere','30 missioni al giorno (una si può cambiare). Ogni missione dà un piccolo premio; i forzieri si aprono a 6, 9, 15, 18 e 24 missioni. A mezzanotte tutto si rinnova.'],
+  ['📝','Missioni giornaliere','30 missioni al giorno, più quelle speciali di Nave, Casinò e Arena (una si può cambiare). Contano le battaglie di ogni modalità. Ogni missione dà un piccolo premio; i forzieri si aprono a 6, 9, 15, 18 e 24 missioni. A mezzanotte tutto si rinnova.'],
   ['🏅','Livello giocatore','Sale con l\'esperienza; ogni livello dà premi e alza il tetto di allenamento delle eroine. Ogni 10 livelli, un premio grande.'],
-  ['🏆','Traguardi','18 traguardi con 8 gradi colorati come le rarità: ogni grado dà un premio. La Sfida del mese, fatta di missioni giornaliere, regala il badge del mese.'],
+  ['🏆','Traguardi','23 traguardi con 8 gradi colorati come le rarità: ogni grado dà un premio. La Sfida del mese, fatta di missioni giornaliere, regala il badge del mese.'],
   ['🏪','Bottega','Carte eroe e oggetti in vendita con l\'oro, Zaino, offerte in diamanti (energia, clessidre, forziere mitico) e il negozio dei Ricordi.']]}];
-function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${ic}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+/* icone della guida: per ogni voce la prima immagine esistente (ic_* = pacchetti di Gemini, poi quelle già nel gioco); se manca tutto resta l'emoji */
+const GUI_IMG={'@tab':['ic_catena','sk_bomb'],'@bat':['ic_duello'],'@nem':['ic_boss'],'@fx':['nb_web'],'@ero':['nt_ico_carta'],'@eq':['ic_scudo'],'@car':['ic_espansioni','ml_ico_carte'],'@val':['nt_ico_oro'],'@mod':['nave_ico_mappa'],'@arn':['orb_arena.png'],'@pre':['ic_trofeo'],
+ 'Catena':['ic_catena'],'Gemma arcobaleno':['ic_arcobaleno'],'Anello chiuso':['ic_anello'],'Blocco Spada':['sk_sword'],'Blocco Bomba':['sk_bomb'],'Blocco Freccia':['sk_arrow'],'Blocco Pozione':['sk_potion'],'Combo':['ic_combo'],'Ostacoli dei capitoli':['ov_lock'],'Rimescolamento':['nt_ico_scambio'],
+ 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
+ 'Nemici comuni':['ic_goblin'],'Seconda fase dei boss':['ic_fiamma'],'Forme alfa':['ic_alfa'],'Annunci':['ic_campana'],'Rarità':['ic_rarita'],'Fusione':['ic_ricambio'],'Fusione degli oggetti':['ic_ricambio'],'Livello':['ic_allenamento'],'Costumi':['ic_costume'],'Squadra':['ic_squadra'],
+ '8 posti':['ic_zaino','nave_ico_stiva'],'Arma':['ic_spada'],'Difesa':['ic_armatura'],'Altra classe':['ic_attenzione'],'Set':['ic_frammento'],'Frammenti di ricordo':['ic_frammento'],'Poteri degli oggetti':['nt_ico_oggetto'],
+ 'Espansioni':['ic_espansioni','ml_ico_carte'],'Busta Jolly':['ic_jolly','nt_ico_carta'],'Sbusto ×10':['ic_x10'],'Borsa premi':['ic_borsa'],'Scelta del Destino':['ic_destino'],'Album':['ic_album'],'Carte speciali':['ic_speciale'],
+ 'Fiches e Fiocchi di neve':['nt_ico_fiche'],'Esperienza giocatore':['ic_esperienza'],'Esperienza (PE)':['ic_esperienza'],'Livello giocatore':['ic_oro'],'Storia':['orb_quest.png'],'Nuovo ciclo':['ic_ricambio'],'Mondi bonus':['ic_mondo','orb_battle.png'],'Porta degli Inferi':['orb_hell.png'],
+ 'Il drago Splendore':['dlg_splendore.png'],'Eventi':['orb_guild.png'],'Premi di accesso':['ic_calendario'],'Missioni giornaliere':['ic_missioni'],'Bottega':['ic_bottega','nave_ico_mercante'],'Account':['ic_lucchetto']};
+const guiIc=(n,ic)=>{const L=(GUI_IMG[n]||[]).map(f=>/\./.test(f)?f:f+'.webp'),f=L.find(f=>ARTF.has(f)||f==='dlg_splendore.png');return f?`<img class="gui" src="img/${f}" alt="" loading="lazy">`:ic};
+function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
  const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
  if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([nfxIcH(k),NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
   body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([nfxIcH('crys'),NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
  else body=C.rows.map(row).join('');
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Guida</h2>
- <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${g.ic}</i>${esc(g.n)}</button>`).join('')}</div>
+ <div class="ngtabs" role="tablist">${GUIDE.map(g=>`<button type="button" role="tab" aria-selected="${g.k===cat}" data-g="${g.k}"><i>${guiIc('@'+g.k,g.ic)}</i>${esc(g.n)}</button>`).join('')}</div>
  <div class="ngbody">${body}</div>`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  $('modalBox').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{nfxGuide(b.dataset.g);const bx=$('modalBox');bx.scrollTop=0});

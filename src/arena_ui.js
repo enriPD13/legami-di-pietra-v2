@@ -7,7 +7,7 @@ const arnChi=(id,cls)=>{const h=HERO[id];return h?`<i class="archi${cls?' '+cls:
 const arnAva=e=>{const u=HERO[e]&&pfImg(e);return`<i class="arava"${u?` style="background-image:url('${u}')"`:''}></i>`};
 const arnPips=m=>{if(ARN_EN[m])return`<span class="aren" aria-label="Costa ${ARN_EN[m]} energia">${ARN_EN[m]} ⚡</span>`;const n=ARN_LIM[m],l=arnLeft(m);return`<span class="arpip" aria-label="Tentativi rimasti oggi: ${l} su ${n}">${[...Array(n)].map((_,i)=>`<i class="${i<l?'on':''}"></i>`).join('')}</span>`};
 /* icone dell'Arena: prima quelle del pacchetto (ic_<nome>.webp, tools/grafica/importa_pacchetto.py), poi quelle che il gioco ha già, infine i disegni SVG */
-const arnImg=n=>{const f=['ic_'+n+'.webp',{duello:'orb_battle.png',diamanti:'nt_ico_diamanti.webp',monete:'nt_ico_oro.webp',cl:'nt_ico_clessidra.webp',clo:'nt_ico_clessidra_oro.webp',carta:'nt_ico_carta.webp',copie:'ml_ico_carte.webp',oggetto:'nt_ico_oggetto.webp',cronometro:'nt_ico_tempo.webp',trofeo:'orb_arena.png',dono:'nave_ico_tesoro.webp',regole:'nt_ico_regole.webp'}[n]].find(x=>x&&ARTF.has(x));return f?`<img class="aric" src="img/${f}" alt="">`:''};
+const arnImg=n=>{const f=['ic_'+n+'.webp',{duello:'orb_battle.png',diamanti:'nt_ico_diamanti.webp',monete:'nt_ico_oro.webp',cl:'nt_ico_clessidra.webp',clo:'nt_ico_clessidra_oro.webp',carta:'nt_ico_carta.webp',copie:'ml_ico_carte.webp',oggetto:'nt_ico_oggetto.webp',cronometro:'nt_ico_tempo.webp',trofeo:'orb_arena.png',dono:'nave_ico_tesoro.webp',regole:'nt_ico_regole.webp',amici:'nave_ico_alleato.webp',inferi:'orb_hell.png'}[n]].find(x=>x&&ARTF.has(x));return f?`<img class="aric" src="img/${f}" alt="">`:''};
 const arnIc=(m)=>arnImg({raid:'boss',vs:'duello',ff:'cronometro'}[m])||({raid:'<svg viewBox="0 0 40 40"><path d="M8 6c0 7 3 9 6 11M32 6c0 7-3 9-6 11" stroke="#ffd9a0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M9 20c0-8 5-11 11-11s11 3 11 11c0 5-2 8-5 10v5H14v-5c-3-2-5-5-5-10z" fill="#ff5a3a" stroke="#3a0a08" stroke-width="2"/><path d="M13 19l6 3-5 3zM27 19l-6 3 5 3z" fill="#ffe14a"/><path d="M15 31v4M20 31v4M25 31v4" stroke="#3a0a08" stroke-width="2"/></svg>',
  vs:'<svg viewBox="0 0 40 40"><g stroke="#1a0a30" stroke-width="1.6"><path d="M6 6l4-1 18 18-4 4L6 10z" fill="#ffd36b"/><path d="M34 6l-4-1L12 23l4 4 18-17z" fill="#c07aff"/><path d="M22 29l7-7 3 3-3 1 5 5-3 3-5-5-1 3z" fill="#8a5a10"/><path d="M18 29l-7-7-3 3 3 1-5 5 3 3 5-5 1 3z" fill="#5a2a9a"/></g></svg>',
  ff:'<svg viewBox="0 0 40 40"><path d="M16 3h8v4h-8z" fill="#ffe14a" stroke="#0a2a4a" stroke-width="1.6"/><circle cx="20" cy="22" r="14" fill="#1fa8ff" stroke="#0a2a4a" stroke-width="2"/><circle cx="20" cy="22" r="10" fill="#eaf8ff"/><path d="M22 14l-6 9h4l-2 7 7-10h-4z" fill="#ff9a1a" stroke="#0a2a4a" stroke-width="1.2" stroke-linejoin="round"/></svg>'})[m];
@@ -56,7 +56,7 @@ function arnPick(m){const n=arnN(m),P=arnPool();let T=arnTeam(m).slice(),fil='';
   $('modalBox').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{fil=fil===b.dataset.e?'':b.dataset.e;draw()});
   $('arAu').onclick=()=>{T=arnAuto(m);draw()};$('arOk').onclick=()=>{arnS().team[m]=T;save();closeModal();if(m==='vs')vsEnroll();back()}};draw()}
 /* ---- mini classifica dentro le pagine ---- */
-const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
+const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
 async function arnMini(tab,k,d){const el=()=>document.getElementById('arMini');if(!el())return;if(!arnOn()){el().innerHTML='<p class="note">Accedi per vedere la classifica.</p>';return}
  try{const L=await olBoard(tab);const e=el();if(!e||e.dataset.tab!==tab)return;const me=OLU.uid,i=L.top.findIndex(x=>x.uid===me);
   e.innerHTML=(L.top.length?L.top.slice(0,5).map((x,j)=>arnRow(x,j,me)).join('')+(i>=5?arnRow(L.top[i],i,me):''):'<p class="note">Ancora nessuno: il primo posto è libero.</p>')+(L.top.length>5?`<button type="button" class="linkb" id="arAll">Classifica completa</button>`:'');if($('arAll'))$('arAll').onclick=()=>olBoards(k,d||0)}
@@ -94,7 +94,7 @@ async function vsFind(force){const w=hellWeek(),W=arnS().wk.vs;if(!force&&VSO&&V
  L.forEach((o,i)=>o.q=i);save();VSO={w,L,mp};return L}
 /* sfide subite: ognuna respinta vale 8 punti (al massimo 10 al giorno) */
 async function vsDef(){if(!arnOn()||!OL.list)return;const A=arnS(),W=A.wk.vs;try{const D=(await OL.list(vsPath()+'/difese',40).catch(()=>[])).concat(await botAttacks());if(!D.length)return;let add=0;W.log=W.log||[];
-  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now()});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}if(!x.bot)OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
+  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now(),u:x.uid||String(x.id||'').replace(/_\d+_\d+$/,'')});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}if(!x.bot)OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
   W.log=W.log.slice(0,8);if(add){W.pts+=add;vsPush()}save();if(add)toast(`La tua difesa ha retto: +${add} punti`);if(arnIs('vs'))vsPage(1)}catch(e){console.warn('difese',e)}}
 const vsPush=()=>{const W=arnS().wk.vs;return arnPush(arnTab.vs(hellWeek()),W.pts,`${W.pts} punti · ${W.w} vinte`,W.n)};
 async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),en=enS().v;
@@ -103,7 +103,7 @@ async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),en=e
    <div class="vsel" style="--c:${EL[vsWeak()].c}"><i></i>Questa settimana le <b>${CLS_GEM[vsWeak()]}</b> fanno il 50% di danni in più, a tutti</div>
    ${arnStrip('vs','Attacco e difesa')}<h3 class="arh3">Scegli l'avversario<button type="button" class="linkb" id="vsRf">${arnImg('ricambio')||'↻ '}Cambia (${Math.max(0,3-arnS().day.rf)})</button></h3>
    <div class="vsos">${VSO?VSO.L.map(opp).join(''):'<p class="note">Cerco avversari…</p>'}</div><button type="button" class="linkb vsfr" id="vsFr">Allenamento: sfida la tua stessa squadra, senza punti</button>
-   ${W.log&&W.log.length?`<h3 class="arh3">Chi ti ha sfidato</h3><div class="armini">${W.log.map(x=>`<div class="olrow"><b class="${x.w?'vw':'vl'}">${arnImg(x.w?'spunta':'croce')||(x.w?'✔':'✖')}</b>${arnAva(x.e)}<span>${esc(x.n)}</span><em>${x.w?'respinto, +8':'ha vinto lui'}</em></div>`).join('')}</div>`:''}
+   ${W.log&&W.log.length?`<h3 class="arh3">Chi ti ha sfidato</h3><div class="armini">${W.log.map(x=>`<div class="olrow"${x.u?` data-u="${esc(x.u)}" data-n="${esc(x.n)}"`:''}><b class="${x.w?'vw':'vl'}">${arnImg(x.w?'spunta':'croce')||(x.w?'✔':'✖')}</b>${arnAva(x.e)}<span>${esc(x.n)}</span><em>${x.w?'respinto, +8':'ha vinto lui'}</em></div>`).join('')}</div>`:''}
    ${arnMiniBox(tab)}`,`<div class="arfn"><span>${arnOn()?`Tocca un avversario per sfidarlo<br>Ogni sfida costa ${ARN_EN.vs} ⚡ · ne hai ${en}`:'Accedi per sfidare gli altri giocatori'}</span></div>`);arnBindPick();
   $('pkov').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(!arnNeed())return;const o=VSO.L[+b.dataset.o];arnPay('vs',()=>vsIntro(o))});
   $('vsRf').onclick=async()=>{const A=arnS();if(A.day.rf>=3){toast('Puoi cambiare avversari 3 volte: poi gioca una sfida');return}A.day.rf++;save();await vsFind(1);if(arnIs('vs'))draw()};
@@ -159,6 +159,7 @@ async function arnClaim(){const A=arnS();if(!A.prev.length)return;const W=A.prev
  catch(e){arnClaim.b=0;toast('Server non raggiungibile: i premi restano qui');return}
  await botCount(W.w);A.prev.shift();const tot=[],ext=[];
  for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
+  if(o.r<=3)A.car.pod++;if(o.r===1)A.car.win++;if(o.kill)A.car.kill++;
   if(o.kill)ext.push(['card','t-'+arnRB(W.w).k]);if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
  /* somma delle valute uguali */
  const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});const list=[...Object.values(sum).map(qRw),...L];
@@ -175,7 +176,7 @@ function arnPrizes(m){const x=ARN_M[m];$('modalBox').innerHTML=`<button type="bu
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;$('modalBox').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k))}
 function arnRules(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Regole dell'Arena</h2><div class="arrg">
  <h3>${arnIc('raid')}Boss settimanale</h3><p>Fino a 8 personaggi insieme, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita del boss è la stessa per tutti e i danni restano. A 75, 50 e 25% di vita si infuria; ogni 5 mosse in battaglia attacca più forte. Se cade, si rialza più forte e i premi di classifica di tutti salgono.</p>
- <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa: la squadra avversaria è di un altro giocatore, ma la guida il computer. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
+ <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa contro la squadra di un altro giocatore. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
  <h3>${arnIc('ff')}Fast & Furious</h3><p>4 personaggi contro un boss, corse senza limiti da ${ARN_EN.ff} ⚡ l'una, una sola difficoltà a settimana. Conta solo il tempo migliore: il cronometro corre mentre decidi, più 1,5 secondi per mossa e 1 per abilità. Il tabellone è uguale per tutti e la forza della squadra ha un tetto.</p>
  <p class="note">Gli attacchi al boss tornano a mezzanotte. La settimana finisce lunedì all'una di notte (alle due con l'ora legale).</p></div>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal}
 /* ================= CLASSIFICHE CON IMMAGINI, PULSANTE DELLA HOME, GUIDA ================= */
@@ -190,7 +191,7 @@ function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!
 {const od=olDelete;olDelete=async function(){if(OLU)await OL.del(vsPath()).catch(()=>{});return od.apply(this,arguments)}}
 {const G=GUIDE.find(g=>g.k==='pre')||GUIDE[0],i=GUIDE.indexOf(G);GUIDE.splice(i,0,{k:'arn',n:'Arena online',ic:'🏛️',rows:[
  ['👹','Boss settimanale',`Fino a 8 personaggi, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita è in comune con tutti i giocatori: i danni restano. Forzieri di gruppo a ogni quarto di vita. Se cade, i premi di classifica valgono ×2,5.`],
- ['⚔️','VS',`4 contro 4 su un tabellone in comune, un turno a testa, contro la squadra di un altro giocatore guidata dal computer. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Quello che lasci sul tabellone lo usa l'avversario.`],
+ ['⚔️','VS',`4 contro 4 su un tabellone in comune, un turno a testa contro la squadra di un altro giocatore. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Quello che lasci sul tabellone lo usa l'avversario.`],
  ['⏱️','Fast & Furious',`Un boss contro il tempo, corse senza limiti da ${ARN_EN.ff} ⚡ l'una, una difficoltà a settimana. Il cronometro corre solo mentre decidi: +1,5 s a mossa, +1 s ad abilità. Stesso tabellone per tutti.`],
  ['🏆','Classifiche e premi','Tre classifiche che ripartono ogni lunedì. I premi dipendono dalla posizione: oro, diamanti, copie, carte; sul podio anche cornici, titoli e carte esclusive.'],
  ['🔐','Account','Per giocare nell\'Arena serve l\'accesso con Google e un nome pubblico. Gli altri vedono solo nome, immagine e squadra.']]})}

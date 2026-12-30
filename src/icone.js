@@ -5,7 +5,7 @@
 const EMO_ICO=Object.entries({'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diamanti.webp'],'⌛':['nt_ico_clessidra.webp'],'⏳':['nt_ico_clessidra_oro.webp'],
  /* le altre: prima il pacchetto ic_<nome>.webp, poi un'immagine già presente nel gioco */
  '🏆':['ic_trofeo.webp','orb_arena.png'],'🎁':['ic_dono.webp'],'👹':['ic_boss.webp'],'⚔':['ic_duello.webp','orb_battle.png'],'⏱':['ic_cronometro.webp','nt_ico_tempo.webp'],'📜':['nt_ico_regole.webp'],
- '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
+ '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🤝':['nave_ico_alleato.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
  '🥇':['ic_oro.webp'],'🥈':['ic_argento.webp'],'🥉':['ic_bronzo.webp'],'👑':['ic_corona.webp']}).map(([e,L])=>[e,L.find(f=>ARTF.has(f))]).filter(([,f])=>f);
 const EMO_RE=EMO_ICO.length?new RegExp('('+EMO_ICO.map(([e])=>e).join('|')+')\uFE0F?','g'):null;
 const EMO_SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','OPTION','SELECT','TITLE','CANVAS']);
