@@ -269,3 +269,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Arena: pagine a schermo intero (.arw), boss gigante con alone di furia, scena VS a due squadre, sei cerchi nella pagina principale (icona Arena provvisoria in SVG finché manca orb_arena.png). drawTeam in battle.js disegna squadre in scala e specchiate.
 - 30/12/2026 · Arena: ritratti scontornati di Milone e Cinisca (cavalli tolti), icona del trofeo, tre sfondi di battaglia, 5 carte nuove (2 guide, 3 podi).
 - 30/12/2026 · Pagina principale: sei cerchi su tre colonne sfalsate (Missione e Arena al centro, due coppie ai lati), quelli grandi ridotti, icone al 90% del cerchio; prompt per rifare 4 icone in design/prompt-icone-home-gemini.txt.
+- 30/12/2026 · Pagina principale: nuove icone di Missione, Battaglia, Eventi (clessidra e calendario, fondo magenta) e Inferi (porta) nello stile di Nave e Arena; originali in art-raw/icons/home, tools/grafica/importa_icone_home.py.

@@ -2004,3 +2004,5 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .spxfr.fr-alloro{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#2f8a3a,#c6ff9a,#2f8a3a,#c6ff9a,#2f8a3a)!important}.spxfr.fr-fulmine{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ffe14a,#22b8ff,#ffe14a,#22b8ff,#ffe14a)!important}.spxfr.fr-titano{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ff4a3a,#5a0a10,#ffb07a,#5a0a10,#ff4a3a)!important}
 @media (max-height:700px){.arc{min-height:112px}.arline .pt{width:50px;height:56px}.arcin small{font-size:12px}}
 @media (prefers-reduced-motion:reduce){.arc.raid .arboss,.rdh .rdb,.arflm,.ffl,.vsa,.vsd,.vsx,.arcount b{animation:none}}
+/* Eventi: fondo magenta, perché la nuova icona (clessidra dorata) spariva sul cerchio dorato */
+.orbs .o-guild{--g:radial-gradient(circle at 35% 28%,#ffe6f6 0,#ff9ad4 18%,#c8327e 55%,#560a36 100%)}
