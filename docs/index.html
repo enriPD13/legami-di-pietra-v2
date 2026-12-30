@@ -2078,13 +2078,101 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 /* menu Trama: scena di Splendore da rivedere */
 .trdr{border-top:1px solid #e8b85a44;margin-top:4px;padding-top:6px}.trdr span{display:flex;align-items:center;gap:7px}.trdr img{width:34px;height:38px;object-fit:contain}.trdr b{color:#ffd36b}
 
+/* ================= CLASSIFICHE E AURE (classifiche.js) ================= */
+.au-luce{--a1:#fff3b0;--a2:#ffc21a}.au-natura{--a1:#a8ff8a;--a2:#1f9d4a}.au-onde{--a1:#a8f4ff;--a2:#1a7fe0}.au-gelo{--a1:#fff;--a2:#5cc8ff}.au-magia{--a1:#ffa6f7;--a2:#7a3aff}.au-fiamme{--a1:#ffe14a;--a2:#ff3a0a}.au-fulmini{--a1:#fff;--a2:#3a7bff}.au-ombra{--a1:#ff4a6a;--a2:#4a1a6a}.au-stelle{--a1:#fff;--a2:#ff8ad8}
+/* bordo di luce che gira intorno a banner e schede */
+.bnr{position:absolute;inset:0;border-radius:inherit;padding:3px;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);z-index:3}
+.bnr::before{content:'';position:absolute;left:50%;top:50%;width:140%;aspect-ratio:1;margin:-70% 0 0 -70%;background:conic-gradient(var(--a2),var(--a1) 12%,var(--a2) 26%,#0000 40%,var(--a2) 52%,var(--a1) 64%,var(--a2) 78%,#0000 90%,var(--a2));animation:augira 4.5s linear infinite}
+@keyframes augira{to{transform:rotate(1turn)}}
+.bn.au,.frc.au,.pdb .bnr{border-color:var(--a2)!important}.bn.au,.frc.au{box-shadow:0 0 16px color-mix(in srgb,var(--a2) 65%,transparent),0 5px 14px #0009}
+/* icona: anello animato, alone, cornice disegnata */
+.frav s{position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--a2,var(--fc)),var(--a1,#fff),var(--a2,var(--fc)),#0003,var(--a2,var(--fc)),var(--a1,#fff),var(--a2,var(--fc)));animation:augira 3s linear infinite;filter:drop-shadow(0 0 6px var(--a2,var(--fc)))}
+.frav.au{background:var(--a2);box-shadow:none}.frav>i,.frav>em,.frav>.avf{z-index:1}.frav>i{position:relative}.frav>em{z-index:3}.frav.pos1 em{background:linear-gradient(#fff0a0,#ffb800)}
+.frav .avf{position:absolute;inset:-24%;width:148%;height:148%;max-width:none;z-index:2;pointer-events:none}.frav.cor s{inset:-10%;opacity:.8;filter:blur(5px)}
+/* particelle: nove elementi, forma e moto secondo l'aura */
+.aup{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:1}
+.aup i{position:absolute;left:calc(var(--x)*1%);bottom:-14px;width:12px;height:12px;opacity:0;animation:ausu 2.6s ease-in infinite;animation-delay:calc(var(--k)*-.31s)}
+.aup i:nth-child(1){--x:4;--k:0}.aup i:nth-child(2){--x:16;--k:5}.aup i:nth-child(3){--x:27;--k:2}.aup i:nth-child(4){--x:39;--k:7}.aup i:nth-child(5){--x:50;--k:3}.aup i:nth-child(6){--x:62;--k:8}.aup i:nth-child(7){--x:73;--k:1}.aup i:nth-child(8){--x:85;--k:6}.aup i:nth-child(9){--x:95;--k:4}
+@keyframes ausu{0%{transform:translateY(0) scale(.5);opacity:0}25%{opacity:.95}100%{transform:translateY(-104px) translateX(8px) scale(.9);opacity:0}}
+@keyframes augiu{0%{transform:translate(0,-14px) rotate(0);opacity:0}15%{opacity:.95}85%{opacity:.8}100%{transform:translate(-22px,112px) rotate(260deg);opacity:0}}
+@keyframes aulamp{0%,100%{transform:scale(.2) rotate(0);opacity:0}50%{transform:scale(1.15) rotate(45deg);opacity:1}}
+@keyframes aufol{0%,7%,14%,100%{opacity:0}3%,10%{opacity:1}}
+@keyframes auonda{0%,100%{transform:translateX(-6%) translateY(3px)}50%{transform:translateX(6%) translateY(-2px)}}
+.au-luce .aup i,.au-magia .aup i{border-radius:50%;background:radial-gradient(circle,#fff,var(--a2) 45%,#0000 70%)}.au-magia .aup i{clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);background:var(--a1)}
+.au-natura .aup i{width:15px;height:10px;bottom:auto;top:0;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#b6ff8a,#1f9d4a);animation-name:augiu;animation-duration:4.4s;animation-timing-function:linear}
+.au-gelo .aup i{bottom:auto;top:0;width:11px;height:11px;background:#fff;clip-path:polygon(50% 0,58% 36%,93% 25%,66% 50%,93% 75%,58% 64%,50% 100%,42% 64%,7% 75%,34% 50%,7% 25%,42% 36%);animation-name:augiu;animation-duration:4s;animation-timing-function:linear}
+.au-fulmini .aup i{width:20px;height:64px;bottom:auto;top:-2px;background:linear-gradient(#fff,#9fc4ff 60%,#3a7bff);clip-path:polygon(58% 0,20% 48%,46% 48%,30% 100%,84% 38%,54% 38%,78% 0);animation:aufol 2.7s linear infinite;animation-delay:calc(var(--k)*-.93s);filter:drop-shadow(0 0 6px #3a7bff)}
+.au-stelle .aup i{top:calc((var(--k)*11%) + 2%);bottom:auto;width:15px;height:15px;background:#fff;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:aulamp 2.1s ease-in-out infinite;animation-delay:calc(var(--k)*-.23s)}.au-stelle .aup i:nth-child(2n){background:#ffb3ea}
+/* fuoco: tre strisce di lingue di fiamma e qualche scintilla */
+.aup.x{}.au-fiamme .aup i:nth-child(-n+3){left:-120px;right:-120px;width:auto;height:62%;max-height:58px;bottom:-3px;opacity:1;background:var(--sf1) 0 100%/auto 100% repeat-x;transform-origin:50% 100%;animation:aufo 1.5s ease-in-out infinite,auscx 5s linear infinite}
+.au-fiamme .aup i:nth-child(2){height:46%!important;max-height:43px!important;background-image:var(--sf2)!important;animation-duration:1.15s,3.6s!important;animation-direction:normal,reverse!important}.au-fiamme .aup i:nth-child(3){height:29%!important;max-height:27px!important;background-image:var(--sf3)!important;animation-duration:.85s,3s!important}
+@keyframes aufo{0%,100%{transform:scaleY(.86)}35%{transform:scaleY(1.12) skewX(3deg)}70%{transform:scaleY(.95) skewX(-3deg)}}@keyframes auscx{to{background-position-x:120px}}
+.au-fiamme .aup i:nth-child(n+4){width:5px;height:5px;border-radius:50%;background:#ffe14a;box-shadow:0 0 7px #ff7a0a}
+/* mare: onde che si incrociano, con la schiuma */
+.au-onde .aup i:nth-child(-n+3){left:-96px;right:-96px;width:auto;height:34px;bottom:-4px;opacity:.95;background:var(--sw1) 0 0/96px 34px repeat-x;animation:auon 4.2s linear infinite}.au-onde .aup i:nth-child(1){bottom:8px;opacity:.75}.au-onde .aup i:nth-child(2){animation-direction:reverse;animation-duration:3.3s;bottom:2px;opacity:.85}.au-onde .aup i:nth-child(3){background-image:var(--sw2);bottom:-9px;animation-duration:2.6s}@keyframes auon{to{transform:translateX(96px)}}
+.au-onde .aup i:nth-child(n+4){width:8px;height:8px;border-radius:50%;border:1.5px solid #d6f6ff;background:#8ff0ff44;animation-duration:3.2s}
+/* ombra: fumo denso e braci */
+.au-ombra .aup i:nth-child(-n+3){left:-130px;right:-130px;width:auto;height:52px;bottom:-12px;opacity:.9;background:var(--sm2) 0 0/130px 46px repeat-x;animation:auom 7s linear infinite}.au-ombra .aup i:nth-child(2){animation-direction:reverse;animation-duration:9s;bottom:-19px;background-image:var(--sm1)}.au-ombra .aup i:nth-child(3){top:-28px;bottom:auto;background-image:var(--sm1);animation-duration:11s;rotate:180deg}@keyframes auom{to{transform:translateX(130px)}}
+.au-ombra .aup i:nth-child(n+4){width:5px;height:5px;border-radius:50%;background:#ff4a6a;box-shadow:0 0 9px 2px #ff2a4a;animation-duration:3s}
+/* edera sui bordi, ghiaccioli, raggi di luce, cerchio magico, lampo */
+.au-natura .aup::before,.au-natura .aup::after,.au-gelo .aup::before{content:'';position:absolute;left:0;right:0;height:26px;top:0;background:var(--sv) 0 0/140px 26px repeat-x}.au-natura .aup::after{top:auto;bottom:-3px;transform:scaleY(-1);background-position:70px 0}.au-gelo .aup::before{background:var(--si) 0 0/110px 26px repeat-x;filter:drop-shadow(0 0 4px #5cc8ff)}.au-gelo .aup::after{content:'';position:absolute;inset:0;background:linear-gradient(#bfeaff55,#0000 45%)}
+.au-luce .aup::before{content:'';position:absolute;inset:-40% -60%;background:repeating-linear-gradient(108deg,#0000 0 34px,#ffe68a3d 46px 60px,#0000 76px 104px);animation:aural 5s linear infinite}@keyframes aural{to{transform:translateX(109px)}}.au-luce .aup::after{content:'';position:absolute;inset:0;background:linear-gradient(#ffd23a4d,#0000 60%)}
+.au-magia .aup::before{content:'';position:absolute;right:6%;top:50%;width:150px;height:150px;margin-top:-75px;background:var(--sc) center/contain no-repeat;opacity:.5;animation:augira 12s linear infinite;filter:drop-shadow(0 0 6px #c04bff)}
+.au-fulmini .aup::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0,#bcd6ffb0,#3a7bff40 55%,#0000);animation:aufol 2.7s linear infinite}
+.au-luce .aup i,.au-magia .aup i{width:15px;height:15px}
+/* un banner */
+.bn{position:relative;display:grid;grid-template-columns:38px 58px 1fr auto;align-items:center;gap:13px;width:100%;min-height:86px;padding:9px 14px 9px 8px;border-radius:18px;border:2px solid #ffffff2e;overflow:hidden;color:#fff;text-align:left;cursor:pointer;font-family:Nunito;isolation:isolate;
+ background:linear-gradient(90deg,#0a0618f2 0,#0a0618c4 42%,#0a061870 72%,#0a0618c9 100%),var(--bg) center/cover #2a1d4f;box-shadow:0 5px 14px #0009;content-visibility:auto;contain-intrinsic-size:auto 86px;animation:bnin .5s cubic-bezier(.2,1,.3,1) both;animation-delay:calc(var(--i)*45ms)}
+.fermo .bn,.fermo .pdc,.shop .bn,#shop .bn{animation:none}@keyframes bnin{from{transform:translateX(46px);opacity:0}}
+.bn>*{position:relative}.bn>.aup,.bn>.bnr{position:absolute}.bn>.bnp,.bn>.frav,.bn>.bnt,.bn>.bnv{z-index:2}.bn:active{transform:scale(.985)}
+.bnp{display:grid;place-items:center;justify-self:center}.bnp b{font:400 21px/1 Metamorphous,Nunito,sans-serif;text-shadow:0 2px 3px #000}
+.bnt{min-width:0;text-shadow:0 1px 3px #000,0 0 8px #000}.bnt b{display:block;font:900 17px/1.15 Nunito;overflow-wrap:anywhere}.bnt small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:700 12.5px/1.25 Nunito;color:#efe4ff;margin-top:2px}.bnt em{display:inline-block;margin-top:3px;font:900 11px/1.4 Nunito;padding:0 8px;border-radius:8px;background:#5be07a;color:#06240f}
+.bnv{text-align:right;text-shadow:0 1px 3px #000,0 0 8px #000}.bnv b{display:block;font:900 19px/1.1 Nunito;color:#ffe7a8;font-variant-numeric:tabular-nums;white-space:nowrap}.bnv small{display:block;font:700 12px/1.25 Nunito;color:#efe4ff;white-space:nowrap}
+.bn.me{border-color:#5be07a;box-shadow:0 0 0 1px #5be07a,0 0 18px #5be07a66,0 5px 14px #0009}
+.bn.sm{grid-template-columns:30px 40px 1fr auto;gap:11px;min-height:60px;padding:6px 12px 6px 6px;border-radius:14px;margin-bottom:6px;contain-intrinsic-size:auto 60px}.bn.sm .frav{width:40px;height:40px;padding:2px}.bn.sm .frav em{font-size:10.5px;min-width:20px;padding:1px 3px}.bn.sm .bnt b{font-size:15px}.bn.sm .bnv b{font-size:15.5px}.bn.sm .bnp b{font-size:17px}
+.bn .bnp .aric{height:42px;max-width:none;margin:0}.bn .bnp:has(.aric) b{position:absolute;bottom:4px;font:900 13px/1 Nunito;color:#2a1405;text-shadow:0 1px 0 #fff8}.bn.sm .bnp .aric{height:36px}
+.bnsk{height:86px;border-radius:18px;margin-bottom:10px;background:linear-gradient(100deg,#ffffff10 30%,#ffffff2b 50%,#ffffff10 70%) 0 0/220% 100%;animation:bnsk 1.1s linear infinite}@keyframes bnsk{to{background-position:-220% 0}}
+/* pagina */
+.ar-lb{background:linear-gradient(#0a061466,#120b22e8 46%,#0a0614 80%),var(--lb) center top/auto 60% no-repeat #0a0614!important}
+.lbt{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:8px}.lbt button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:50px;padding:4px;border-radius:15px;border:2px solid #ffffff2b;background:#0a0618b8;color:#e8dcff;font-family:Nunito;cursor:pointer}.lbt b{font:900 13.5px/1.05 Nunito}.lbt .aric{height:26px;margin:0}
+.lbt [aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 38%,#0a0618);color:#fff;box-shadow:0 0 16px color-mix(in srgb,var(--c) 60%,transparent)}
+.lbd{display:flex;gap:6px;margin-bottom:6px}.lbd button{flex:1;min-height:44px;border-radius:12px;border:1.5px solid #ffffff2b;background:#0a0618b8;color:#e8dcff;font:800 13.5px Nunito;cursor:pointer}.lbd [aria-pressed=true]{background:var(--ac2);color:#1a0f2e;border-color:#fff}
+.lbl{display:flex;flex-direction:column;gap:10px}.lbn{text-align:center;margin:14px 0 6px}.lbno{text-align:center;padding:50px 20px;font:700 16px/1.5 Nunito}
+.lbs{display:flex;align-items:center;gap:9px;width:100%;min-height:44px;padding:0 4px;margin:8px 0 -2px;background:none;border:0;color:#fff;cursor:pointer;text-align:left}.lbs b{font:900 15px Nunito;color:var(--c);white-space:nowrap}.lbs span{font:700 12px/1.2 Nunito;color:#e4d8ff}.lbs::after{content:'';flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),#0000)}
+.lbme{display:flex;align-items:center;gap:11px;width:100%;padding:9px 11px;border-radius:18px;background:#1b1132;border:2px solid #5be07a;box-shadow:0 0 18px #5be07a55}.lbmt{flex:1;min-width:0}.lbmt b{display:block;font:900 15px/1.2 Nunito}.lbmt small{display:block;font:700 12.5px/1.25 Nunito;color:#e4d8ff}.lbme .btn2{flex:none;padding:0 11px;font-size:13px}
+.lbmr{flex:none;min-width:54px;min-height:50px;border-radius:14px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 26%,#120b22);color:#fff;cursor:pointer;padding:3px 7px}.lbmr b{display:block;font:900 21px/1 Nunito}.lbmr i,.arpo i{font:900 12px/1.2 Nunito;font-style:normal}.lbmr .su,.arpo i{color:#7dff9a}.lbmr .giu{color:#ff9a8a}
+/* podio */
+.pdw{position:relative;margin:0 -4px 14px;padding:12px 0 0;overflow:hidden}.pd{position:relative;display:grid;grid-template-columns:1fr 1.16fr 1fr;align-items:end;gap:7px}
+.pdray{position:absolute;left:50%;top:-60px;width:520px;height:520px;margin-left:-260px;background:repeating-conic-gradient(#ffd21a30 0 9deg,#0000 9deg 24deg);-webkit-mask:radial-gradient(circle,#000 12%,#0000 64%);mask:radial-gradient(circle,#000 12%,#0000 64%);animation:augira 26s linear infinite}
+.pdc{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;padding:0;border:0;background:none;color:#fff;font-family:Nunito;cursor:pointer;animation:pdin .7s cubic-bezier(.2,1.3,.4,1) both}.pdc.p3{animation-delay:.05s}.pdc.p2{animation-delay:.2s}.pdc.p1{animation-delay:.42s}@keyframes pdin{from{transform:translateY(90px);opacity:0}}
+.pdc>.aric{height:38px;max-width:none;margin:0 0 4px;animation:pdcor 2.6s ease-in-out infinite;filter:drop-shadow(0 0 10px #ffd21a)}@keyframes pdcor{50%{transform:translateY(-4px) rotate(-3deg)}}
+.pdc .frav{width:64px;height:64px;margin:12px 0 11px}.pdc.p1 .frav{width:84px;height:84px;margin:9px 0 13px}
+.pdn{max-width:100%;font:900 14.5px/1.12 Nunito;text-align:center;overflow-wrap:anywhere;text-shadow:0 2px 4px #000}.pdc.p1 .pdn{font-size:17px;color:#ffe7a8}.pdm{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:700 11.5px/1.2 Nunito;color:#efe4ff;text-align:center;padding:1px 4px 0;text-shadow:0 1px 3px #000}
+.pdb{position:relative;display:block;width:100%;height:112px;margin-top:7px;border-radius:16px 16px 0 0;border:3px solid var(--pc);border-bottom:0;overflow:hidden;background:linear-gradient(#0a061833,#0a0618d9 88%),var(--bg) center/cover #2a1d4f;box-shadow:0 0 22px color-mix(in srgb,var(--pc) 55%,transparent)}
+.p1{--pc:#ffd21a}.p2{--pc:#d6e2f2}.p3{--pc:#e8955a}.p1 .pdb{height:156px}.p2 .pdb{height:130px}.pdb>i{position:absolute;left:50%;bottom:26px;width:104px;height:78%;transform:translateX(-50%);background:center bottom/contain no-repeat;filter:drop-shadow(0 4px 4px #000c);z-index:2;animation:pdres 2.8s ease-in-out infinite}.pdb .aup{z-index:1}@keyframes pdres{50%{transform:translateX(-50%) translateY(-3px) scale(1.02)}}
+.pdb>b{position:absolute;left:7px;top:5px;z-index:3;min-width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--pc);color:#1a0f2e;font:900 16px/1 Nunito;box-shadow:0 2px 5px #000a}.pdb>em{position:absolute;left:0;right:0;bottom:3px;z-index:3;font:900 17px/1 Nunito;font-style:normal;text-align:center;text-shadow:0 1px 4px #000,0 0 8px #000;white-space:nowrap}.pdb>em small{font:800 11.5px/1 Nunito;margin-left:4px}.p1 .pdb>em{font-size:20px;color:#ffe7a8}
+.pdc.me .pdn::after{content:'tu';margin-left:5px;font:900 11px/1.3 Nunito;padding:0 7px;border-radius:8px;background:#5be07a;color:#06240f}.pdc.vu{opacity:.55;cursor:default}
+.pdcf i{position:absolute;top:-10px;left:calc(var(--x)*1%);width:7px;height:11px;background:hsl(calc(var(--x)*7),95%,62%);animation:pdcf 5s linear infinite;animation-delay:calc(var(--x)*-.13s);opacity:.9}@keyframes pdcf{to{transform:translateY(340px) rotate(720deg);opacity:0}}
+.pdcf i:nth-child(1){--x:3}.pdcf i:nth-child(2){--x:11}.pdcf i:nth-child(3){--x:18}.pdcf i:nth-child(4){--x:25}.pdcf i:nth-child(5){--x:33}.pdcf i:nth-child(6){--x:41}.pdcf i:nth-child(7){--x:48}.pdcf i:nth-child(8){--x:55}.pdcf i:nth-child(9){--x:62}.pdcf i:nth-child(10){--x:70}.pdcf i:nth-child(11){--x:77}.pdcf i:nth-child(12){--x:84}.pdcf i:nth-child(13){--x:91}.pdcf i:nth-child(14){--x:97}
+.arpo{font:900 19px/1.2 Nunito;margin:12px 0 2px;color:#ffe7a8}.arpo b{font-size:30px}.arpo i{margin-left:9px;font-size:15px}.arpo.su{animation:arcn .5s cubic-bezier(.2,1.4,.4,1)}
+/* schede amici con aura */
+.frc>.frtop,.frc>.frsp{position:relative;z-index:2}
+/* Bottega › Online */
+.shtabs{grid-template-columns:repeat(4,1fr)!important}
+.onpv{position:sticky;top:0;z-index:6;padding:8px;border-radius:20px;background:#120b22f2;border:1.5px solid #e8b85a88;box-shadow:0 8px 20px #000a}.onpv>small{display:block;text-align:center;font:800 13px Nunito;color:#ffe7a8;margin-bottom:6px}.onpv .bn{cursor:default}
+.ong{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.ont{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 6px 9px;border-radius:16px;border:2px solid #e8b85a55;background:radial-gradient(circle at 50% 28%,#3a2866,#150d28 70%);text-align:center;cursor:pointer;min-width:0}.ont .frav{width:62px;height:62px;margin-bottom:10px}.ont b{font:900 13.5px/1.15 Nunito;color:#fff}.ont small{font:800 13px Nunito;color:#ffe7a8}.ont .btn,.ont .btn2{width:100%;min-height:44px;padding:0 4px;font-size:14px;margin-top:auto}
+.ont.pv,.schb.pv{border-color:#ffe14a;box-shadow:0 0 14px #ffe14a77}.ont.on,.schb.on{border-color:#5be07a;box-shadow:0 0 12px #5be07a88}.schb{cursor:pointer}.schb .btn{min-height:44px;width:100%;padding:0 6px;font-size:13.5px}.schb small.ok{color:#7dff9a;min-height:44px;display:grid;place-items:center}
+@media (prefers-reduced-motion:reduce){.bnr::before,.frav s,.aup i,.pdray,.pdcf i,.pdb>i,.pdc>.aric,.bn,.pdc{animation:none!important}.aup i{opacity:.6}.pdcf{display:none}}
+.onh{grid-column:1/-1;margin:12px 0 0;padding:10px 13px;border-radius:14px;background:#120b22e0;border-left:4px solid #e8b85a}.onh h3{margin:0;font:400 19px/1.1 Metamorphous,Nunito,sans-serif;text-transform:uppercase;color:#ffd36b}.onh p{margin:3px 0 0;font:600 13.5px/1.35 Nunito;color:#efe4ff}
+.pdc .frav.cor{margin:22px 0 20px}.pdc.p1 .frav.cor{margin:22px 0 24px}.ont .frav.cor{margin:10px 0 20px}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1143 · aggiornato il 30/12/2026 14:27</div>
+<div id="verTag">v2.1145 · aggiornato il 30/12/2026 15:24</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230142724';if(location.protocol==='file:')return;
+(function(){var B='20261230152439';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -9600,7 +9688,7 @@ function arnPush(tab,score,v,n){const P=arnS().pend;P[tab]={score:Math.round(sco
 let arnFl=null,arnFt=0;
 function arnFlush(){if(arnFl)return arnFl;const P=arnS().pend,L=Object.keys(P);if(!L.length||!arnOn())return Promise.resolve(false);
  arnFl=(async()=>{let ok=true;for(const tab of L){const p=P[tab];if(!p)continue;const w=+tab.split('-')[1];if(w!==hellWeek()){delete P[tab];continue}/* settimana chiusa: la tabella non si tocca più */
-   try{await OL.set(arnVoce(tab),{nome:olS().nome,score:p.score,v:p.v,ts:1,ver:olVer(),n:p.n,e:p.e});if(P[tab]&&P[tab].score===p.score)delete P[tab];const C=olS();C.sc=C.sc||{};C.sc[tab]=p.score;delete olLb[tab]}
+   try{await bnSet(arnVoce(tab),{nome:olS().nome,score:p.score,v:p.v,ts:1,ver:olVer(),n:p.n,e:p.e});const Q=arnS();Q.sent=Q.sent||{};Q.sent[tab]={score:p.score,v:p.v,n:p.n};if(P[tab]&&P[tab].score===p.score)delete P[tab];const C=olS();C.sc=C.sc||{};C.sc[tab]=p.score;delete olLb[tab]}
    catch(e){ok=false;arnErr=String(e&&e.code||e);console.warn('arena',tab,e)}}
   save();if(!ok){clearTimeout(arnFt);arnFt=setTimeout(arnFlush,25000)}/* limite di una scrittura ogni 20 s: si riprova */return ok})().finally(()=>{arnFl=null});return arnFl}
 let arnErr='';
@@ -9949,7 +10037,7 @@ function arnPick(m){const n=arnN(m),P=arnPool();let T=arnTeam(m).slice(),fil='';
   $('modalBox').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{fil=fil===b.dataset.e?'':b.dataset.e;draw()});
   $('arAu').onclick=()=>{T=arnAuto(m);draw()};$('arOk').onclick=()=>{arnS().team[m]=T;save();closeModal();if(m==='vs')vsEnroll();back()}};draw()}
 /* ---- mini classifica dentro le pagine ---- */
-const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
+let arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
 async function arnMini(tab,k,d){const el=()=>document.getElementById('arMini');if(!el())return;if(!arnOn()){el().innerHTML='<p class="note">Accedi per vedere la classifica.</p>';return}
  try{const L=await olBoard(tab);const e=el();if(!e||e.dataset.tab!==tab)return;const me=OLU.uid,i=L.top.findIndex(x=>x.uid===me);
   e.innerHTML=(L.top.length?L.top.slice(0,5).map((x,j)=>arnRow(x,j,me)).join('')+(i>=5?arnRow(L.top[i],i,me):''):'<p class="note">Ancora nessuno: il primo posto è libero.</p>')+(L.top.length>5?`<button type="button" class="linkb" id="arAll">Classifica completa</button>`:'');if($('arAll'))$('arAll').onclick=()=>olBoards(k,d||0)}
@@ -10133,11 +10221,8 @@ function schCheck(){let n=0;SCH_BG.forEach(b=>{if(b.r&&!schS().own[b.k])try{if(b
 function schTile(b){const own=schHas(b),on=schS().bg===b.k;return`<div class="schb${on?' on':''}${own?'':' no'}"><img src="${b.f}" alt="" loading="lazy"><span><b>${esc(b.n)}</b>${own?`<button type="button" class="btn2" data-sch="${b.k}"${on?' disabled':''}>${on?'In uso':'Usa'}</button>`
  :b.g?`<button type="button" class="btn2" data-sch="${b.k}"${S.gold<b.g?' disabled':''}>${fmt(b.g)} oro</button>`:`<small>${arnImg('lucchetto')}${esc(b.r[1])}</small>`}</span></div>`}
 function schBind(root,again){root.querySelectorAll('[data-sch]').forEach(b=>b.onclick=()=>{const x=schBg(b.dataset.sch);if(!schHas(x)){if(!x.g||S.gold<x.g)return;S.gold-=x.g;schS().own[x.k]=1;setGold();toast('Sfondo acquistato: '+x.n)}schS().bg=x.k;save();schUp();again()})}
-function schPick(){schCheck();const draw=()=>{const c=$('modalBox'),y=c.scrollTop;c.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Sfondo della scheda</h2><p class="note">Lo vedono i tuoi amici. Si comprano con l'oro o si vincono con Arena, Traguardi e badge mensili.</p><div class="schg">${SCH_BG.map(schTile).join('')}</div>`;
+let schPick=function(){schCheck();const draw=()=>{const c=$('modalBox'),y=c.scrollTop;c.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Sfondo della scheda</h2><p class="note">Lo vedono i tuoi amici. Si comprano con l'oro o si vincono con Arena, Traguardi e badge mensili.</p><div class="schg">${SCH_BG.map(schTile).join('')}</div>`;
  $('modal').classList.add('on','big');c.scrollTop=y;$('cls').onclick=closeModal;schBind(c,()=>{draw();if(arnIs('amici'))frPage()})};draw()}
-/* gli stessi sfondi anche in Bottega › Decori */
-{const dh=decoHTML;decoHTML=function(){schCheck();return dh.apply(this,arguments)+`<h3 class="shh spxh">Sfondi della scheda giocatore</h3><p class="note shn">Per la scheda che vedono i tuoi amici nell'Arena.</p><div class="schg shn">${SCH_BG.map(schTile).join('')}</div>`}
- const bd=bindDeco;bindDeco=function(){bd.apply(this,arguments);schBind($('shop'),renderShop)}}
 /* ---- la mia scheda ---- */
 const schAlbum=()=>CARDS.filter(x=>x.cat!=='off'),schStars=()=>Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0);
 function schMake(){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&owned(HERO[id])).slice(0,4),W=arnS().wk,H=typeof hellAll==='function'?Math.max(0,...hellAll().d.map(d=>d.best||0)):0;
@@ -10196,15 +10281,15 @@ async function frFind(q){q=q.trim().replace(/\s+/g,' ');const id=q.replace(/[^0-
  const lc=q.toLowerCase();if(/^[a-z0-9àèéìòù _]{3,16}$/.test(lc)){const r=await OL.get('nomi/'+lc);if(r&&r.uid)return r.uid}const n=await botCount(hellWeek()),b=BOTS.slice(0,n).find(b=>b.nome.toLowerCase()===lc);return b?b.uid:null}
 /* ---- disegno della scheda ---- */
 const frAgo=t=>{if(!t)return'';const m=(Date.now()-t)/6e4;return m<30?'attivo ora':m<1440&&new Date(t).getDate()===new Date().getDate()?'attivo oggi':m<2880?'attivo ieri':`attivo ${Math.round(m/1440)} giorni fa`};
-const frFace=(e,fr,lv)=>{const f=SPX_FR.find(q=>q[0]===fr);return`<span class="frav${fr==='arc'?' arc':''}" style="--fc:${f&&f[3]||'#e8b85a'}"><i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i><em>${lv}</em></span>`};
-const frTop=(c,big)=>`<span class="frtop">${frFace(c.e,c.fr,c.lv)}<span class="frin"><b>${esc(c.nome)}</b>${c.mo?`<small>«${esc(c.mo)}»</small>`:''}<small class="fra">Livello ${c.lv} · ${frAgo(c.ts)}</small></span></span><span class="frsp">${c.t.map(u=>`<i style="background-image:url('${vsChibi(u)}')"></i>`).join('')}</span>`;
-const frCardHTML=(c,at)=>`<button type="button" class="frc" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${frTop(c)}</button>`;
+let frFace=(e,fr,lv)=>{const f=SPX_FR.find(q=>q[0]===fr);return`<span class="frav${fr==='arc'?' arc':''}" style="--fc:${f&&f[3]||'#e8b85a'}"><i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i><em>${lv}</em></span>`};
+let frTop=(c,big)=>`<span class="frtop">${frFace(c.e,c.fr,c.lv)}<span class="frin"><b>${esc(c.nome)}</b>${c.mo?`<small>«${esc(c.mo)}»</small>`:''}<small class="fra">Livello ${c.lv} · ${frAgo(c.ts)}</small></span></span><span class="frsp">${c.t.map(u=>`<i style="background-image:url('${vsChibi(u)}')"></i>`).join('')}</span>`;
+let frCardHTML=(c,at)=>`<button type="button" class="frc" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${frTop(c)}</button>`;
 /* scheda completa */
 async function frView(uid,nome){if(!arnNeed())return;const bx=$('modalBox');bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${esc(nome||'Giocatore')}</h2><p class="note">Caricamento…</p>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal;const tk=frView.k=(frView.k||0)+1;
  let c=null;try{await frLoad();c=await frCard(uid,1)}catch(e){console.warn('scheda',e)}if(tk!==frView.k||!$('modal').classList.contains('on'))return;
  if(!c){bx.querySelector('.note').textContent='Scheda non raggiungibile in questo momento.';return}
  const me=uid===OLU.uid,A=c.ca,C=CHAPTERS[c.ch]||{},tile=(v,t,i)=>`<div>${i?arnImg(i):''}<b>${v}</b><small>${t}</small></div>`,sameW=c.wk.w===hellWeek(),max=Math.max(...Object.keys(CHAPTERS).map(Number).filter(n=>n>0)),ft=A.ft.map((t,i)=>t?`<li><b>${ARN_FD[i].n}</b><span>${arnTime(t)}</span></li>`:'').join('');
- bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2 class="vh">Scheda di ${esc(c.nome)}</h2><div class="frc big" style="--bg:url('${schBg(c.bg).f}')">${frTop(c,1)}</div>
+ bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2 class="vh">Scheda di ${esc(c.nome)}</h2><div class="frc big${auC(c.au)}" style="--bg:url('${schBg(c.bg).f}')">${auP(c.au)}${frTop(c,1)}${auR(c.au)}</div>
  ${!c.ok?'<p class="note">Questo giocatore non ha ancora aggiornato il gioco: la scheda completa arriverà al suo prossimo accesso.</p>':`
  <h3 class="arh3">Storia</h3><p class="frch">${c.ch?`Capitolo ${c.ch}${C.n?' · '+esc(chNameOnly(C)):''}`:'All\'inizio del viaggio'}</p><div class="qbar"><i style="width:${Math.min(100,c.ch/max*100)}%"></i><span>${c.ch} / ${max}</span></div>
  <div class="arst frst">${tile(fmt(c.st),'stelle','stella')}${tile(c.to?c.to+'/10':'—','piano degli Inferi','inferi')}</div>
@@ -10216,7 +10301,7 @@ async function frView(uid,nome){if(!arnNeed())return;const bx=$('modalBox');bx.i
  ${ft?`<ul class="frft">${ft}</ul>`:''}`}
  <div class="row2 frbt" id="frBt"></div>`;$('cls').onclick=closeModal;
  const bt=()=>{const e=$('frBt');if(!e)return;const req=FRC.R.find(x=>x.uid===uid);
-  if(me){e.innerHTML='<button type="button" class="btn" id="fB">Cambia sfondo</button>';$('fB').onclick=schPick;return}
+  if(me){e.innerHTML='<button type="button" class="btn" id="fB">Personalizza</button>';$('fB').onclick=schPick;return}
   if(frIs(uid)){e.innerHTML='<button type="button" class="btn2" id="fD">Rimuovi dagli amici</button>';$('fD').onclick=()=>{e.innerHTML=`<p class="note">Rimuovere ${esc(c.nome)} dagli amici?</p><button type="button" class="btn2" id="fN">Annulla</button><button type="button" class="btn" id="fY">Rimuovi</button>`;$('fN').onclick=bt;$('fY').onclick=async()=>{await frRemove(uid);closeModal();if(arnIs('amici'))frPage()}};return}
   if(req){e.innerHTML='<button type="button" class="btn2" id="fN">Rifiuta</button><button type="button" class="btn" id="fY">Accetta l\'amicizia</button>';$('fN').onclick=async()=>{await frRefuse(req);closeModal();if(arnIs('amici'))frPage()};$('fY').onclick=async()=>{await frAccept(req);bt();if(arnIs('amici'))frPage()};return}
   if(frSent(uid)){e.innerHTML='<button type="button" class="btn2" id="fN">Richiesta inviata · annulla</button>';$('fN').onclick=async()=>{await frCancel(uid);bt();if(arnIs('amici'))frPage()};return}
@@ -10227,7 +10312,7 @@ async function frPage(){schCheck();const on=arnOn(),F=frS();let CC=null;
  const draw=()=>{const old=$('frQ'),q=old?old.value:'',foc=old&&document.activeElement===old,sent=[...Object.entries(F.sent).map(([u,x])=>({uid:u,nome:x.n})),...Object.entries(F.bot).filter(([,x])=>!x.ok).map(([i])=>({uid:'bot'+i,nome:BOTS[i]&&BOTS[i].nome||'?'}))],
    mine=on?schClean(OLU.uid,{nome:pfName(),lv:plS().lv,ch:olMeta(S).ch,data:JSON.stringify(schMake()),ts:Date.now()}):null;
   arnShell('amici','Amici',!on?`<button type="button" class="arlog" id="arIn"><b>Accedi per giocare</b><small>Le amicizie sono legate al tuo account Google</small></button>`:`
-   <div class="frme">${frCardHTML(mine,'data-fv="me"')}<div class="frmi"><span><small>Il tuo ID amico</small><b>${pfIdOf(OLU.uid)}</b></span><button type="button" class="btn2" id="frCp">Copia</button><button type="button" class="btn2" id="frBg">Sfondo</button></div></div>
+   <div class="frme">${frCardHTML(mine,'data-fv="me"')}<div class="frmi"><span><small>Il tuo ID amico</small><b>${pfIdOf(OLU.uid)}</b></span><button type="button" class="btn2" id="frCp">Copia</button><button type="button" class="btn2" id="frBg">Personalizza</button></div></div>
    <form class="frse" id="frF"><input id="frQ" class="olin" maxlength="22" autocomplete="off" autocapitalize="off" enterkeyhint="search" placeholder="Nome o ID amico" aria-label="Nome o ID amico"><button type="submit" class="btn" id="frGo">Cerca</button></form>
    <div class="tabs oltabs frtabs"><button type="button" data-ft="a" aria-pressed="${frTab==='a'}">Amici ${CC?FRC.L.length+'/'+FR_MAX:''}</button><button type="button" data-ft="r" aria-pressed="${frTab==='r'}">Richieste${FRC.R.length?` <em>${FRC.R.length}</em>`:''}</button></div>
    ${FRC.err?`<p class="note arwn">${/permission/.test(FRC.err)?'Il server non accetta ancora le amicizie: tra poco funzioneranno.':'Server non raggiungibile: riprova tra poco.'}</p>`:''}
@@ -10253,8 +10338,125 @@ document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.clos
   $('frAs').onclick=async()=>{const b=$('frAs');b.disabled=true;if(await frAsk(o.uid,o.nome))b.innerHTML=(arnImg('spunta')||'✔ ')+'Richiesta inviata';else b.disabled=false}}}return r}}
 {const od=olDelete;olDelete=async function(){if(OLU)await OL.del('schede/'+OLU.uid).catch(()=>{});if(OLU&&OL.list){const u=OLU.uid;try{for(const x of await OL.list(`amici/${u}/lista`,80)){await OL.del(`amici/${x.id}/lista/${u}`).catch(()=>{});await OL.del(`amici/${u}/lista/${x.id}`).catch(()=>{})}
  for(const x of await OL.list(`amici/${u}/richieste`,80))await OL.del(`amici/${u}/richieste/${x.id}`).catch(()=>{});for(const k of Object.keys(frS().sent))await OL.del(`amici/${k}/richieste/${u}`).catch(()=>{})}catch(e){}S.fr={};FRC={t:0,L:[],R:[],err:''}}return od.apply(this,arguments)}}
-GUIDE.find(g=>g.k==='arn').rows.push(['🤝','Amici','Cerca un giocatore per nome o ID, oppure chiedi l\'amicizia dopo una sfida VS. Toccando una scheda, anche dalle classifiche, vedi squadra, collezione, storia e risultati. Lo sfondo della tua scheda si sceglie da Arena › Amici o da Bottega › Decori.']);
+GUIDE.find(g=>g.k==='arn').rows.push(['🤝','Amici','Cerca un giocatore per nome o ID, oppure chiedi l\'amicizia dopo una sfida VS. Toccando una scheda, anche dalle classifiche, vedi squadra, collezione, storia e risultati. Sfondo e aura della tua scheda si scelgono in Bottega › Online.']);
 NEWS.unshift('Arena › Amici: richieste di amicizia, schede dei giocatori e sfondi da collezionare');
+
+/* ================= CLASSIFICHE DELL'ARENA, BANNER DEI GIOCATORI, AURE, BOTTEGA › ONLINE (30/12/2026) =================
+   Pagina a tutto schermo: podio animato per i primi tre, poi un banner personale per ogni giocatore (icona, livello, motto, sfondo, aura),
+   separatori con le fasce dei premi e, sempre in basso, la mia posizione con quanto manca per superare chi sta sopra.
+   L'aspetto viaggia nella voce della classifica: campo b = «livello~sfondo~cornice~aura~motto» (bnStr); chi non lo manda ancora
+   viene completato leggendo la sua scheda. Le aure sono animate in CSS (solo transform e opacità); se esistono le immagini
+   fr_<aura>.webp e fr_podio1-3.webp (tools/grafica/importa_cornici.py) la cornice disegnata si appoggia sopra.
+   Aure in S.sch.au (in uso) e S.sch.oa (comprate). Le cornici del podio non si comprano: compaiono da sole finché si è tra i primi tre. */
+const AURE=[['luce','Luce sacra',400,'#fff3b0','#ffd23a'],['natura','Edera viva',400,'#8dff7a','#1f9d4a'],['onde','Alta marea',400,'#8ff0ff','#1a7fe0'],
+ ['gelo','Gelo eterno',500,'#ffffff','#6fd0ff'],['magia','Arcano',500,'#ff9af5','#7a3aff'],['fiamme','Fiamme',600,'#ffe14a','#ff3a0a'],['fulmini','Tempesta',600,'#ffffff','#3a7bff'],
+ ['ombra','Ombra viva',800,'#ff4a6a','#2a0a3a'],['stelle','Polvere di stelle',1200,'#ffffff','#ff8ad8']].map(([k,n,p,a,b])=>({k,n,p,a,b}));
+const auOf=k=>AURE.find(a=>a.k===k),auHas=k=>!!(schS().oa&&schS().oa[k]);
+const auP=k=>auOf(k)?`<span class="aup" aria-hidden="true">${'<i></i>'.repeat(9)}</span>`:'',auR=k=>auOf(k)?'<span class="bnr" aria-hidden="true"></span>':'';
+const auC=k=>auOf(k)?' au au-'+k:'';
+/* icona del giocatore: anello, aura, cornice disegnata, livello. pos = 1-3 → cornice del podio */
+frFace=function(e,fr,lv,au,pos){const f=SPX_FR.find(q=>q[0]===fr),a=auOf(au),im=[pos?'fr_podio'+pos+'.webp':'',a?'fr_'+a.k+'.webp':''].find(x=>x&&ARTF.has(x));
+ return`<span class="frav${a?auC(au):fr==='arc'?' arc':''}${pos?' pos'+pos:''}${im?' cor':''}" style="--fc:${pos?['','#ffd21a','#d6e2f2','#e8955a'][pos]:f&&f[3]||'#e8b85a'}">${a||pos?'<s></s>':''}<i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i>${im?`<img class="avf" src="img/${im}" alt="">`:''}${lv?`<em>${lv}</em>`:''}</span>`};
+/* strisce disegnate delle aure (SVG ripetuti in orizzontale), messe una volta sola nelle variabili CSS */
+{const U=(w,h,b)=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}' viewBox='0 0 ${w} ${h}'>${b}</svg>`)}")`,R=document.documentElement.style;
+ const fl=c=>U(120,46,`<path fill='${c}' d='M0 46V31C5 29 7 22 5 14c7 4 10 10 10 16 4-6 4-15 0-26 11 7 17 17 17 27 3-3 4-7 3-12 6 4 9 9 9 14 4-7 5-15 2-24 10 6 16 15 16 25 3-4 4-9 2-17 8 5 12 11 12 18 5-8 6-18 1-31 12 8 19 20 18 32 4-4 5-10 3-16 7 4 11 8 12 14 2 3 5 5 10 7V46z'/>`);
+ const wv=(c,f)=>U(96,34,`<path fill='${c}' d='M0 12C12 12 14 2 28 2c12 0 14 12 26 14 10 1 14-4 20-4 9 0 12 0 22 0V34H0z'/><path fill='none' stroke='${f}' stroke-width='2.4' stroke-linecap='round' d='M0 12C12 12 14 2 28 2c12 0 14 12 26 14 10 1 14-4 20-4 9 0 12 0 22 0'/>`);
+ const sm=c=>U(130,46,`<g fill='${c}'><circle cx='12' cy='34' r='16'/><circle cx='36' cy='26' r='19'/><circle cx='62' cy='34' r='15'/><circle cx='84' cy='24' r='20'/><circle cx='112' cy='32' r='17'/><circle cx='130' cy='36' r='13'/><circle cx='0' cy='36' r='13'/><rect y='34' width='130' height='12'/></g>`);
+ const lf=(x,y,r,s=1)=>`<path transform='translate(${x} ${y}) rotate(${r}) scale(${s})' d='M0 0C4-9 13-11 19-8 18 0 11 6 0 0z' fill='#4fd05a' stroke='#14602c' stroke-width='1.2'/>`;
+ R.setProperty('--sf1',fl('#e0200a'));R.setProperty('--sf2',fl('#ff7a12'));R.setProperty('--sf3',fl('#ffe36a'));R.setProperty('--sw1',wv('#0d4fa8','#5cc8ff'));R.setProperty('--sw2',wv('#1f86dd','#d6f6ff'));R.setProperty('--sm1',sm('#1c0a2c'));R.setProperty('--sm2',sm('#3d1258'));
+ R.setProperty('--sv',U(140,26,`<path d='M0 8C24-2 44 18 70 8s46-10 70 0' fill='none' stroke='#2a7a34' stroke-width='3.4'/>`+lf(14,5,20)+lf(34,8,-60,.8)+lf(52,11,35,.9)+lf(76,7,-35)+lf(98,3,50,.85)+lf(120,4,10)));
+ R.setProperty('--si',U(110,30,`<g fill='#dff6ff' stroke='#7fd4ff' stroke-width='1'><path d='M0-2h14L8 22z'/><path d='M13-2h12l-5 13z'/><path d='M24-2h15l-7 30z'/><path d='M39-2h12l-6 15z'/><path d='M50-2h14l-6 21z'/><path d='M63-2h12l-5 11z'/><path d='M74-2h16l-8 27z'/><path d='M89-2h11l-5 14z'/><path d='M99-2h12l-6 19z'/></g>`));
+ R.setProperty('--sc',U(160,160,`<g fill='none' stroke='#ffb8fa' stroke-width='2.4'><circle cx='80' cy='80' r='74'/><circle cx='80' cy='80' r='62'/><path d='M80.0 18.0L106.9 135.9L31.5 41.3L140.4 93.8L19.6 93.8L128.5 41.3L53.1 135.9z'/><circle cx='80' cy='80' r='20'/></g><g fill='#ffb8fa'><circle cx='80' cy='6' r='5'/><circle cx='80' cy='154' r='5'/><circle cx='6' cy='80' r='5'/><circle cx='154' cy='80' r='5'/></g>`))}
+/* ---- dati del banner ---- */
+const myBan=()=>({lv:plS().lv,bg:schS().bg,fr:S.spx&&S.spx.cf||'',au:schS().au||'',mo:pfS().motto||''});
+const bnStr=c=>[c.lv,c.bg,c.fr,c.au||'',c.mo].join('~').slice(0,120);
+function bnParse(s){const[lv,bg,fr,au,...mo]=String(s).split('~');return{lv:frN(lv,1,200),bg:schBg(bg).k,fr:SPX_FR.some(f=>f[0]===fr)?fr:'',au:auOf(au)?au:'',mo:mo.join('~').slice(0,40)}}
+const bnOf=x=>x.uid===(OLU&&OLU.uid)?myBan():x.b?bnParse(x.b):x.c||null;
+/* aure anche nella scheda pubblica e nei giocatori simulati */
+{const f=schMake;schMake=function(){return{...f(),au:schS().au||''}}}
+{const f=schClean;schClean=function(u,d){const r=f(u,d);let j={};try{j=JSON.parse(d.data||'{}')||{}}catch(e){}r.au=auOf(j.au)?j.au:'';return r}}
+{const f=botCard;botCard=function(b){const r=f(b),q=botRng(b.sd+3131),L=AURE.filter(a=>a.p<=200+r.lv*12);q();r.au=r.lv>14&&L.length&&q()<.42?L[Math.floor(q()*L.length)].k:'';return r}}
+const botBn={};{const f=botRows;botRows=async function(tab){const R=await f(tab),h=Math.floor(Date.now()/36e5);R.forEach(x=>{const k=x.uid+h;x.b=botBn[k]=botBn[k]||bnStr(botCard(frBot(x.uid)))});return R}}
+frCardHTML=(c,at)=>`<button type="button" class="frc${auC(c.au)}" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${auP(c.au)}${frTop(c)}${auR(c.au)}</button>`;
+{const f=frTop;frTop=(c,big)=>f(c,big).replace(/<span class="frav[^]*?<\/span>(?=<span class="frin")/,frFace(c.e,c.fr,c.lv,c.au))}
+/* ---- invio: la voce porta con sé l'aspetto. Se le regole del server sono ancora quelle vecchie si manda senza ---- */
+async function bnSet(path,d){try{await OL.set(path,{...d,b:bnStr(myBan())})}catch(e){if(!/permission/.test(String(e&&e.code||e)))throw e;await OL.set(path,d)}}
+let bnT=0;/* cambio d'aspetto: si aggiornano le voci di questa settimana */
+function bnSync(){clearTimeout(bnT);bnT=setTimeout(()=>{const A=arnS(),L=A.sent||{};let n=0;Object.entries(L).forEach(([t,x])=>{if(+t.split('-')[1]!==hellWeek()){delete L[t];return}if(!A.pend[t]){A.pend[t]={...x,e:pfAv()};n++}});if(n)arnFlush()},4000)}
+/* ---- un banner ---- */
+function bnVal(v){const m=/^([\d.,:]+)\s*(Mln|Mrd|s)?\s*(.*)$/.exec(String(v||''));if(!m)return[String(v||''),'',''];const[a,b]=(m[3]||'').split(' · ');return[m[1]+(m[2]?' '+m[2]:''),a||(m[2]==='s'?'tempo':''),b||'']}
+function bnHTML(x,i,me,sm){const c=bnOf(x)||{lv:'',bg:'valle',fr:'',au:'',mo:''},[big,un,sub]=bnVal(x.v),mine=x.uid===me;
+ return`<button type="button" class="bn${sm?' sm':''}${mine?' me':''}${i<3?' top'+(i+1):''}${auC(c.au)}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}" style="--i:${Math.min(i,14)};--bg:url('${schBg(c.bg).f}')" aria-label="${i+1}°, ${esc(x.nome)}, ${esc(x.v)}">${auP(c.au)}
+  <span class="bnp">${i<3&&arnImg(['oro','argento','bronzo'][i])||''}<b>${i+1}</b></span>${frFace(x.e,c.fr,c.lv,c.au,i<3&&!sm?i+1:0)}
+  <span class="bnt"><b>${esc(x.nome)}</b>${c.mo&&!sm?`<small>${esc(c.mo)}</small>`:''}${mine?'<em>tu</em>':''}</span><span class="bnv"><b>${esc(big)}</b><small>${esc(un)}</small>${sub&&!sm?`<small>${esc(sub)}</small>`:''}</span>${auR(c.au)}</button>`}
+arnRow=(x,i,me)=>bnHTML(x,i,me,1);
+/* ---- podio ---- */
+function pdHTML(L,me){return`<div class="pdw"><span class="pdray" aria-hidden="true"></span><span class="pdcf" aria-hidden="true">${'<i></i>'.repeat(14)}</span><div class="pd">${[1,0,2].map(i=>{const x=L[i];
+  if(!x)return`<div class="pdc p${i+1} vu"><span class="pdn">posto libero</span><span class="pdb"><b>${i+1}</b></span></div>`;const c=bnOf(x)||{lv:'',bg:'valle',fr:'',au:'',mo:''},[big,un]=bnVal(x.v),h=HERO[x.e];
+  return`<button type="button" class="pdc p${i+1}${x.uid===me?' me':''}${auC(c.au)}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}" aria-label="${i+1}°, ${esc(x.nome)}, ${esc(x.v)}">${i?'':arnImg('corona')}${frFace(x.e,c.fr,c.lv,c.au,i+1)}<span class="pdn">${esc(x.nome)}</span>${c.mo?`<small class="pdm">${esc(c.mo)}</small>`:''}
+   <span class="pdb" style="--bg:url('${schBg(c.bg).f}')">${auP(c.au)}${h?`<i style="background-image:url('${heroChibi(h)}')"></i>`:''}<b>${i+1}</b><em>${esc(big)}<small>${esc(un)}</small></em>${auR(c.au)}</span></button>`}).join('')}</div></div>`}
+/* ---- pagina ---- */
+const LB={k:'raid',d:0,back:null};
+const lbDiff=(k,d)=>k==='raid'?arnBig(d+1)+' danni':k==='ff'?arnTime(Math.max(10,d)):fmt(d+1)+(d?' punti':' punto');
+const lbMine=(k,d)=>{const W=arnS().wk;return k==='raid'?W.raid.dmg:k==='vs'?W.vs.pts:W.ff.d===d&&W.ff.best?ffScore(W.ff.best):0};
+async function lbPage(k,d,keep){const B=OL_BOARDS[k];if(!keep){LB.back=$('pkov').classList.contains('on')&&$('pkov').querySelector('.arw')?arPg:null;LB.n=50}
+ if(k==='ff'&&d==null)d=Math.max(0,arnS().wk.ff.d>=0?arnS().wk.ff.d:1);LB.k=k;LB.d=d=d||0;const tab=B.id(d),tk=LB.t=(LB.t||0)+1,M=ARN_M[k];
+ const back=()=>{const b=LB.back;if(b==='vs')vsPage(1);else if(b==='raid')rdPage();else if(b==='ff')ffPage();else if(b==='amici')frPage();else if(b&&arnOk())arnHome();else arnClose()};
+ closeModal();arnShell('lb','Classifiche',`<div class="lbt" role="tablist">${['raid','vs','ff'].map(q=>`<button type="button" role="tab" data-k="${q}" aria-selected="${q===k}" style="--c:${ARN_M[q].c}">${arnIc(q)}<b>${ARN_M[q].n.replace(' settimanale','')}</b></button>`).join('')}</div>
+  ${B.ds?`<div class="lbd">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}<div id="lbL">${'<div class="bnsk"></div>'.repeat(6)}</div>`,'<div class="lbme" id="lbMe"></div>');
+ const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',M.c);w.style.setProperty('--ac2',M.c2);w.style.setProperty('--lb',`url('${arnBgUrl(k)}')`);$('arBk').onclick=back;$('arBk').textContent=LB.back||arnOk()&&LB.back?'‹':'✕';
+ pk.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>lbPage(b.dataset.k,null,1));pk.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>lbPage(k,+b.dataset.d,1));
+ if(!keep)pk.querySelector('.arb').scrollTop=0;
+ if(!arnOn()){$('lbL').innerHTML='<div class="lbno"><p>Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p><button type="button" class="btn" id="lbIn">Accedi</button></div>';$('lbIn').onclick=arnNeed;return}
+ const live=()=>LB.t===tk&&arnIs('lb'),me=OLU.uid;let L,G;
+ try{const c=olLb[tab];if(LB.n>50){L=await OL.top(tab,LB.n)}else L=(await olBoard(tab)).top;G=await arnAgg(tab)}catch(e){console.warn('classifica',e);if(live())$('lbL').innerHTML='<div class="lbno"><p>Classifica non raggiungibile in questo momento.</p><button type="button" class="btn" id="lbIn">Riprova</button></div>',$('lbIn').onclick=()=>lbPage(k,d,1);return}
+ if(!live())return;const n=Math.max(G.n||0,L.length),idx=L.findIndex(x=>x.uid===me),mine=lbMine(k,d);
+ const list=()=>{let last=null;return L.slice(3).map((x,j)=>{const i=j+3,T=arnTier(i+1,n),h=T!==last?`<button type="button" class="lbs" style="--c:${T.c}" data-pz="1"><b>${T.n}</b><span>${T.rw.slice(0,2).map(qRw).map(r=>esc(r.t)).join(' · ')}</span></button>`:'';last=T;return h+bnHTML(x,i,me)}).join('')};
+ const draw=()=>{$('lbL').innerHTML=L.length?pdHTML(L,me)+`<div class="lbl">${list()}</div>${n>L.length&&L.length>=LB.n?'<button type="button" class="btn2 wide" id="lbMo">Mostra altri giocatori</button>':''}<p class="note lbn">${fmt(n)} ${n===1?'giocatore':'giocatori'} questa settimana · tocca un banner per aprire la scheda</p>`
+   :'<div class="lbno"><p>Ancora nessuno in classifica.<br>Il primo posto è libero.</p><button type="button" class="btn" id="lbIn">Gioca</button></div>';
+  if($('lbIn'))$('lbIn').onclick=()=>arnMode(k);if($('lbMo'))$('lbMo').onclick=()=>{LB.n+=50;const y=pk.querySelector('.arb').scrollTop;lbPage(k,d,1).then(()=>{const a=pk.querySelector('.arb');if(a)a.scrollTop=y})};
+  pk.querySelectorAll('[data-pz]').forEach(b=>b.onclick=()=>arnPrizes(k))};draw();
+ /* la mia posizione, sempre in vista */
+ const foot=async()=>{const e=$('lbMe');if(!mine&&idx<0){e.innerHTML=`<span class="lbmt"><b>Non sei ancora in classifica</b><small>Gioca una partita per entrare</small></span><button type="button" class="btn" id="lbGo">Gioca</button>`;$('lbGo').onclick=()=>arnMode(k);return}
+  let r=idx>=0?idx+1:await OL.rank(tab,mine).catch(()=>0);if(!live()||!r)return;const A=arnS(),R=A.rk=A.rk||{},was=R[tab],T=arnTier(r,n),up=r>1&&L[r-2]&&L[r-2].uid!==me?L[r-2]:null,sc=idx>=0?L[idx].score:mine;Object.keys(R).forEach(t=>{if(+t.split('-')[1]!==hellWeek())delete R[t]});R[tab]=r;save0();
+  const ch=was&&was!==r?`<i class="${r<was?'su':'giu'}">${r<was?'▲ +'+(was-r):'▼ '+(r-was)}</i>`:'';
+  e.innerHTML=`<button type="button" class="lbmr" id="lbTo" style="--c:${T.c}"><b>${r}°</b>${ch}</button><span class="lbmt"><b>${r===1?'Sei in testa a tutti':r<=3?'Sei sul podio':T.n}</b><small>${up?`Ti ${k==='ff'?'manca un tempo più basso di '+lbDiff(k,up.score-sc):'mancano '+lbDiff(k,up.score-sc)} per superare ${esc(up.nome)}`:r===1?(L[1]?`${esc(L[1].nome)} ti insegue: vantaggio di ${lbDiff(k,sc-L[1].score-1)}`:'Difendi il primo posto fino a lunedì'):`su ${fmt(n)} giocatori`}</small></span><button type="button" class="btn2" id="lbPe">Personalizza</button>`;
+  $('lbTo').onclick=()=>{const m=pk.querySelector('#lbL .me');if(m)m.scrollIntoView({block:'center',behavior:'smooth'})};$('lbPe').onclick=onlOpen;
+  if(r<=3&&!LB.fx){LB.fx=1;const m=pk.querySelector('.pdc.me');if(m&&typeof burstFx==='function')setTimeout(()=>live()&&burstFx(pk,m.getBoundingClientRect(),T.c,34,.5),700)}};
+ foot();
+ /* chi non manda ancora l'aspetto: si legge dalla scheda */
+ const miss=L.filter(x=>!x.b&&!x.c&&x.uid!==me).slice(0,50);if(miss.length){await Promise.all(miss.map(async x=>{try{x.c=await frCard(x.uid)}catch(e){}}));if(live()&&miss.some(x=>x.c)){const a=pk.querySelector('.arb'),y=a.scrollTop;w.classList.add('fermo');draw();a.scrollTop=y}}}
+/* le classifiche dell'Arena si aprono nella pagina nuova; le tabelle nascoste restano nella vecchia finestra (solo test) */
+{const f=olBoards;olBoards=function(k,d){k=k||'raid';if(!OL_BOARDS[k].arn)return f.apply(this,arguments);return lbPage(k,k==='ff'?d:0)}}
+document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('.bn[data-u],.pdc[data-u]');if(t&&arnOn()&&!t.closest('.onpv'))frView(t.dataset.u,t.dataset.n)});
+/* fine partita: posizione raggiunta e quanti posti guadagnati */
+{const f=arnFinish;arnFinish=function(){const m=stage.arena,fr=m==='vs'&&VS&&VS.fr,A=arnS(),d=A.wk.ff.d,tab=m==='ff'?arnTab.ff(hellWeek(),Math.max(0,d)):arnTab[m](hellWeek()),r=f.apply(this,arguments),sc=lbMine(m,d);
+ if(!fr&&arnOn()&&sc)Promise.resolve(arnFlush()).then(async()=>{if(A.pend[tab])return;const p=await OL.rank(tab,sc).catch(()=>0),e=$('arSv');if(!p||!e)return;const R=A.rk=A.rk||{},was=R[tab];R[tab]=p;save();
+  e.insertAdjacentHTML('beforebegin',`<p class="arpo${was&&p<was?' su':''}"><b>${p}°</b> in classifica${was&&p<was?`<i>▲ +${was-p} ${was-p===1?'posto':'posti'}</i>`:''}</p>`)});return r}}
+/* ================= BOTTEGA › ONLINE ================= */
+let onPv=null;/* aspetto in prova: {au,bg} */
+function onlOpen(){closeModal();$('pkov').classList.remove('on');$('pkov').innerHTML='';arPg=null;shopTab='onl';show('shop');renderShop();appEl().scrollTop=0}
+function onlHTML(){schCheck();const X=schS(),P={au:X.au||'',bg:X.bg,...(onPv||{})},c={...myBan(),...P},x={uid:'pv',nome:pfName(),e:pfAv(),v:arnS().wk.vs.pts?arnS().wk.vs.pts+' punti · '+arnS().wk.vs.w+' vinte':'128 punti · 4 vinte',b:bnStr(c)};
+ const b=(id,own,on,pv,lab,no)=>own?`<button type="button" class="btn2" data-on="${id}">${on?'Togli':'Usa'}</button>`:`<button type="button" class="${pv?'btn':'btn2'}" data-on="${id}"${pv&&no?' disabled':''}>${pv?'Compra':'Prova'}</button>`;
+ return`<div class="onpv shn"><small>${onPv?'Anteprima: così ti vedranno gli altri':'Così ti vedono gli altri giocatori'}</small>${bnHTML(x,3,'')}</div>
+ <div class="onh"><h3>Aure</h3><p>Animano icona, banner e scheda in tutto l'online. Toccane una per provarla.</p></div>
+ <div class="ong shn">${AURE.map(a=>{const own=auHas(a.k),on=X.au===a.k,pv=P.au===a.k;return`<div class="ont${on?' on':''}${pv?' pv':''}" data-try="au:${a.k}">${frFace(pfAv(),'',plS().lv,a.k)}<b>${a.n}</b><small>${own?(on?'In uso':'Tua'):fmt(a.p)+' 💎'}</small>${b('au:'+a.k,own,on,pv,'',dia()<a.p)}</div>`}).join('')}</div>
+ <div class="onh"><h3>Sfondi</h3><p>Per il banner delle classifiche e la scheda che vedono gli amici.</p></div>
+ <div class="schg shn">${SCH_BG.map(g=>{const own=schHas(g),on=X.bg===g.k,pv=P.bg===g.k;return`<div class="schb${on?' on':''}${own?'':' no'}${pv?' pv':''}" data-try="bg:${g.k}"><img src="${g.f}" alt="" loading="lazy"><span><b>${esc(g.n)}</b>${own?(on?'<small class="ok">In uso</small>':b('bg:'+g.k,1,0,pv)):g.g?`<small>${fmt(g.g)} oro</small>${b('bg:'+g.k,0,0,pv,'',S.gold<g.g)}`:`<small>${arnImg('lucchetto')}${esc(g.r[1])}</small>`}</span></div>`}).join('')}</div>
+ <div class="onh"><h3>Cornici del podio</h3><p>Non si comprano: compaiono da sole sulla tua icona finché sei tra i primi tre di una classifica dell'Arena.</p></div>
+ <div class="ong shn">${[1,2,3].map(i=>`<div class="ont">${frFace(pfAv(),'',plS().lv,'',i)}<b>${['Primo','Secondo','Terzo'][i-1]} posto</b></div>`).join('')}</div>`}
+function onlBind(){const X=schS(),R=$('shop'),again=()=>{const y=appEl().scrollTop;renderShop();appEl().scrollTop=y},done=()=>{save();schUp();bnSync();again()};
+ R.querySelectorAll('[data-try]').forEach(t=>t.onclick=e=>{if(e.target.closest('[data-on]'))return;const[k,v]=t.dataset.try.split(':');onPv={...(onPv||{}),[k]:v};again()});
+ R.querySelectorAll('[data-on]').forEach(b=>b.onclick=()=>{const[k,v]=b.dataset.on.split(':'),P={au:X.au||'',bg:X.bg,...(onPv||{})};
+  if(k==='au'){if(!auHas(v)){const a=auOf(v);if(P.au!==v){onPv={...(onPv||{}),au:v};again();return}if(!spendDia(a.p)){toast('Diamanti insufficienti');return}X.oa=X.oa||{};X.oa[v]=1;X.au=v;if(onPv)delete onPv.au;toast('Aura acquistata: '+a.n);setGold();done();const p=R.querySelector('.onpv');if(p&&typeof burstFx==='function')burstFx(document.body,p.getBoundingClientRect(),a.a,30,.5);return}
+   X.au=X.au===v?'':v;if(onPv)delete onPv.au;done();return}
+  const g=schBg(v);if(!schHas(g)){if(P.bg!==v){onPv={...(onPv||{}),bg:v};again();return}if(!g.g||S.gold<g.g)return;S.gold-=g.g;X.own[v]=1;setGold();toast('Sfondo acquistato: '+g.n)}X.bg=v;if(onPv)delete onPv.bg;done()})}
+UIC.onl='<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="5.2" fill="currentColor" fill-opacity=".28"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3L7 7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg>';
+{const tb=document.querySelector('.shtabs');if(tb&&!tb.querySelector('[data-t=onl]')){const b=document.createElement('button');b.type='button';b.dataset.t='onl';b.setAttribute('aria-pressed','false');b.innerHTML='<i>'+UIC.onl+'</i>Online';tb.insertBefore(b,tb.querySelector('[data-t=dia]'));
+ b.onclick=()=>{shopTab='onl';onPv=null;appEl().scrollTop=0;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()}}}
+{const rs=renderShop;renderShop=function(){if(shopTab==='onl'){$('shop').innerHTML=onlHTML();onlBind();return}onPv=null;return rs.apply(this,arguments)}}
+schPick=onlOpen;/* «Personalizza» da Amici e dalla scheda porta qui */
+NEWS.unshift('Classifiche nuove: podio, banner personali e aure in Bottega › Online');
 
 /* ================= ACCESSO CON GOOGLE OBBLIGATORIO e DATI PER MIGLIORARE IL GIOCO (30/12/2026) =================
    Sul sito pubblico si gioca solo con l'account Google e un nome (decisione di Enrico). Chi è già entrato una volta può giocare anche
