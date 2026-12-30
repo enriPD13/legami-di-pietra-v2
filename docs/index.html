@@ -1913,10 +1913,10 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1097 · aggiornato il 30/12/2026 01:56</div>
+<div id="verTag">v2.1098 · aggiornato il 30/12/2026 01:59</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230015631';if(location.protocol==='file:')return;
+(function(){var B='20261230015937';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
