@@ -1925,11 +1925,11 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 .o-arena .orbic{width:78%;height:78%}.o-arena.lk{filter:saturate(.35) brightness(.7)}.o-arena.lk::after{content:"🔒";position:absolute;right:-2px;top:-4px;font-size:20px;filter:drop-shadow(0 2px 2px #000)}
 .o-arena.dot::before{content:"";position:absolute;right:6px;top:4px;width:18px;height:18px;border-radius:50%;background:#ff2a4a;border:2px solid #fff;box-shadow:0 0 8px #ff2a4a;z-index:2}
 /* tre colonne sfalsate: al centro Missione (la più grande) e Arena, ai lati due coppie allineate; icone grandi quanto il cerchio */
-.orbs{bottom:34px;height:min(420px,calc(100cqh - 205px))!important;--os:min(90px,21cqh);--x1:18%;--x2:50%;--x3:82%}
+.orbs{bottom:34px;height:min(540px,calc(100cqh - 255px))!important;--os:min(90px,21cqh);--x1:18%;--x2:50%;--x3:82%}
 .orbs .orb{width:var(--os)!important;height:var(--os)!important}
-.orbs .o-quest{--os:min(122px,28cqh);left:43%;top:15%}.orbs .o-arena{--os:min(98px,22cqh);left:var(--x2);top:68%}
-.orbs .o-battle{left:var(--x1);top:49%}.orbs .o-ship{left:69%;top:45%}
-.orbs .o-guild{left:var(--x1);top:84%}.orbs .o-hell{left:var(--x3);top:84%}
+.orbs .o-quest{--os:min(122px,28cqh);left:38%;top:17.5%}.orbs .o-arena{--os:min(98px,22cqh);left:var(--x2);top:70%}
+.orbs .o-battle{left:var(--x1);top:51.5%}.orbs .o-ship{left:67.5%;top:38%}
+.orbs .o-guild{left:var(--x1);top:85.5%}.orbs .o-hell{left:var(--x3);top:85.5%}
 .orbs .orb span{font-size:16px;transform:translate(-50%,9px)}.orbs .o-quest span{font-size:19px}
 .orbs .orbic{position:absolute;inset:5%;width:90%;height:90%}
 @container (max-height:770px){.side{gap:6px}.side button{min-height:49px;height:49px}.side svg{width:23px;height:23px}}
@@ -2045,10 +2045,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1125 · aggiornato il 30/12/2026 13:07</div>
+<div id="verTag">v2.1127 · aggiornato il 30/12/2026 13:12</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230130749';if(location.protocol==='file:')return;
+(function(){var B='20261230131253';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
