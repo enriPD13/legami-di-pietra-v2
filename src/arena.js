@@ -10,7 +10,10 @@ function arnS(){if(!S.arn)S.arn={};const A=S.arn,w=hellWeek(),d=dToday();A.team=
  if(A.wk.w!==w){const o=A.wk;if(o.raid.n||o.ff.best||o.vs.n){A.prev.push(o);A.prev=A.prev.slice(-3)}A.wk=arnWeekNew(w)}
  if(!A.day||A.day.d!==d)A.day={d,raid:0,vs:0,ff:0,rf:0,df:0};
  return A}
-const arnLeft=m=>Math.max(0,ARN_LIM[m]-arnS().day[m]);
+const arnLeft=m=>ARN_LIM[m]?Math.max(0,ARN_LIM[m]-arnS().day[m]):Infinity;
+/* paga l'energia e parte; se non basta apre la ricarica e poi riprova */
+function arnPay(m,go){const c=ARN_EN[m]||0;if(!c||window.__NOENERGY)return go();const e=enS();if(e.v<c){openEnergy(c,()=>arnPay(m,go));return}
+ const w=e.v;e.v-=c;if(e.v<EN_MAX&&w>=EN_MAX)e.t=Date.now();save();enDraw();go()}
 const arnEnd=()=>((hellWeek()+1)*7-3)*864e5;
 function arnLeftTxt(){const m=Math.max(0,Math.round((arnEnd()-Date.now())/6e4)),g=Math.floor(m/1440),h=Math.floor(m%1440/60);return g?`${g} g ${h} h`:h?`${h} h ${m%60} min`:`${m} min`}
 const arnRot=(L,w)=>L[(((w-ARN_W0)%L.length)+L.length)%L.length];
@@ -120,5 +123,5 @@ const arnCard=k=>{if(CARD['arn:'+k]&&!hasCard(CARD['arn:'+k]))spxGet('arn:'+k,1)
 /* «Ritirati» nell'Arena consuma il tentativo: si chiede conferma */
 {const b=$('retire'),o=b.onclick;b.onclick=function(){if(!stage||!stage.arena)return o.apply(this,arguments);if(busy&&!$('over').classList.contains('on'))return;
  const m=stage.arena,fr=m==='vs'&&VS.fr;if(fr||$('over').classList.contains('on'))return o.apply(this,arguments);
- $('modalBox').innerHTML=`<h2>Ti ritiri?</h2><p>${m==='raid'?`I ${arnBig(RD.dmg)} danni fatti finora restano. Il tentativo è usato.`:m==='ff'?'Senza vittoria il tempo non vale. Il tentativo è usato e il cronometro sta correndo!':'La sfida conta come persa, senza punti. Il tentativo è usato.'}</p><div class="row2"><button type="button" class="btn2" id="arSi">Ritirati</button><button type="button" class="btn" id="arNo">Continua</button></div>`;
+ $('modalBox').innerHTML=`<h2>Ti ritiri?</h2><p>${m==='raid'?`I ${arnBig(RD.dmg)} danni fatti finora restano. Il tentativo è usato.`:m==='ff'?'Senza vittoria il tempo non vale. L\'energia è spesa e il cronometro sta correndo!':'La sfida conta come persa, senza punti, e l\'energia è spesa.'}</p><div class="row2"><button type="button" class="btn2" id="arSi">Ritirati</button><button type="button" class="btn" id="arNo">Continua</button></div>`;
  $('modal').classList.add('on');$('arNo').onclick=closeModal;$('arSi').onclick=()=>{closeModal();if(!busy)finish(0,true)}}}

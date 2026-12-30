@@ -75,8 +75,8 @@ Settimana = `hellWeek()` (lunedì 00:00 UTC). Per giocare servono accesso e nome
 | Modalità | Regole | Tabella | Punteggio |
 |---|---|---|---|
 | Boss settimanale | 8 personaggi tutti in campo (scala 0,76), 15 mosse, 3 partite al giorno; +20% attacco e debolezza nuova ogni 5 mosse; furia a 75/50/25% | `raid-<w>` | danni totali |
-| VS | 4 contro 4, tabellone in comune, un turno a testa, 5 al giorno; danni ×0,36, dal round 9 +15% a round, massimo 15 round; elemento della settimana +50% | `vs-<w>` | punti: vittoria 18-50 (secondo la forza) + fino a 10 per la vita, sconfitta 5-15, difesa respinta 8 (max 10 al giorno) |
-| Fast & Furious | 4 personaggi, boss a rotazione, 5 al giorno, una difficoltà a settimana, stesso seme (`RND` in battle.js), tetto di potenza | `ff-<w>-<d>` | 3.600.000 − ms |
+| VS | 4 contro 4, tabellone in comune, un turno a testa, senza limiti, 5 energia; danni ×0,36, dal round 9 +15% a round, massimo 15 round; elemento della settimana +50% | `vs-<w>` | punti: vittoria 18-50 (secondo la forza) + fino a 10 per la vita, sconfitta 5-15, difesa respinta 8 (max 10 al giorno) |
+| Fast & Furious | 4 personaggi, boss a rotazione, senza limiti, 5 energia, una difficoltà a settimana, stesso seme (`RND` in battle.js), tetto di potenza | `ff-<w>-<d>` | 3.600.000 − ms |
 
 - **Vita del boss**: somma dei punteggi della tabella (`getAggregateFromServer`), nessun contatore. Partenza: 30 milioni la prima settimana, poi i danni di
   tutti della settimana prima +10% (minimo 5 milioni). Se cade si rialza con vita ×1,5; i premi di classifica valgono ×2,5.
@@ -98,3 +98,4 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 
 > ⚠️ **PRIMA DI APRIRE IL GIOCO AL PUBBLICO** (Enrico ha chiesto di ricordarglielo): decidere se renderli riconoscibili (simbolo + riga nelle regole) e se calcolare
 > i premi solo tra i giocatori veri. Ora sono senza simbolo perché il gioco è riservato a pochi amici.
+- 30/12/2026 · Arena: VS e Fast & Furious senza limite al giorno, 5 energia a partita (ARN_EN, arnPay); boss sempre 3 al giorno. Cambio avversari: 3 per ogni sfida. I giocatori simulati giocano di più dalla settimana 2975. Regole Firestore aggiornate (n fino a 120 al giorno, punti VS fino a 50.000): VANNO RIPUBBLICATE.

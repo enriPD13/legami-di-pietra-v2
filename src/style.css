@@ -2013,3 +2013,8 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .hellp .row2{flex-wrap:nowrap;gap:7px}.hellp .row2 .btn2{padding:0 13px;font-size:14px}.hellp .row2 .btn{flex:1;padding:0 10px}
 .hellp .hrow:not(.hfin) .hf{font-size:clamp(16px,2.5vh,24px)}.hellp .hrow:not(.hfin) .hf em{margin-top:1px}
 .hellp .hrow.ok:not(.hfin) .hch{padding-right:24px}.hellp .hrow.ok:not(.hfin) .hok{top:50%;transform:translateY(-50%)}
+/* Arena: icone disegnate al posto delle emoji, costo in energia */
+.aric{height:26px;width:auto;max-width:32px;object-fit:contain;vertical-align:-7px;margin-right:6px;filter:drop-shadow(0 1px 1px #0008)}.arf .btn2{display:flex;align-items:center;justify-content:center}
+.arfi .aric{width:42px;height:42px;max-width:none;margin:0;display:block}.arrg h3 .aric{height:32px;max-width:36px;margin:0}.ffr .aric{height:24px;margin:0;vertical-align:middle}
+.aren{font:900 14px/1 Nunito;color:#fff;white-space:nowrap}
+.arpr i .aric{height:18px;max-width:22px;margin:0 4px 0 -2px;vertical-align:-5px}.arfn img.emo{height:1.3em}

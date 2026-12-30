@@ -1,8 +1,12 @@
 /* ================= ICONE DISEGNATE AL POSTO DELLE EMOJI (in tutto il gioco) =================
-   ⚡ energia, 💎 diamanti, ⌛ clessidre (argento, sabbia blu), ⏳ clessidra d'oro: se l'immagine docs/img/nt_ico_<nome>.webp
+   ⚡ energia, 💎 diamanti, ⌛ clessidre (argento, sabbia blu), ⏳ clessidra d'oro, trofei, doni, lucchetti e altre: se l'immagine docs/img/nt_ico_<nome>.webp
    esiste, ogni emoji scritta nell'interfaccia (testi, pulsanti, popup) viene sostituita da un'icona alta come il testo.
    I testi disegnati sul canvas della battaglia restano emoji. Per escludere un elemento: classe "noemo". */
-const EMO_ICO=Object.entries({'⚡':'energia','💎':'diamanti','⌛':'clessidra','⏳':'clessidra_oro'}).filter(([,n])=>ARTF.has('nt_ico_'+n+'.webp'));
+const EMO_ICO=Object.entries({'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diamanti.webp'],'⌛':['nt_ico_clessidra.webp'],'⏳':['nt_ico_clessidra_oro.webp'],
+ /* le altre: prima il pacchetto ic_<nome>.webp, poi un'immagine già presente nel gioco */
+ '🏆':['ic_trofeo.webp','orb_arena.png'],'🎁':['ic_dono.webp'],'👹':['ic_boss.webp'],'⚔':['ic_duello.webp','orb_battle.png'],'⏱':['ic_cronometro.webp','nt_ico_tempo.webp'],'📜':['nt_ico_regole.webp'],
+ '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
+ '🥇':['ic_oro.webp'],'🥈':['ic_argento.webp'],'🥉':['ic_bronzo.webp'],'👑':['ic_corona.webp']}).map(([e,L])=>[e,L.find(f=>ARTF.has(f))]).filter(([,f])=>f);
 const EMO_RE=EMO_ICO.length?new RegExp('('+EMO_ICO.map(([e])=>e).join('|')+')\uFE0F?','g'):null;
 const EMO_SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','OPTION','SELECT','TITLE','CANVAS']);
 function emoSwap(root){if(!EMO_RE||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:t=>{const p=t.parentNode;
@@ -10,7 +14,7 @@ function emoSwap(root){if(!EMO_RE||!root)return;const w=document.createTreeWalke
  const L=[];while(w.nextNode())L.push(w.currentNode);
  L.forEach(t=>{const f=document.createDocumentFragment();let last=0;const s=t.nodeValue;EMO_RE.lastIndex=0;let m;
   while((m=EMO_RE.exec(s))){if(m.index>last)f.appendChild(document.createTextNode(s.slice(last,m.index)));const im=document.createElement('img');
-   im.className='emo';im.src='img/nt_ico_'+EMO_ICO.find(([e])=>e===m[1])[1]+'.webp';im.alt=m[1];im.draggable=false;f.appendChild(im);last=m.index+m[0].length}
+   im.className='emo';im.src='img/'+EMO_ICO.find(([e])=>e===m[1])[1];im.alt=m[1];im.draggable=false;f.appendChild(im);last=m.index+m[0].length}
   if(last<s.length)f.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(f,t)})}
 if(EMO_RE&&typeof MutationObserver!=='undefined'){let q=new Set(),sch=false;
  const run=()=>{sch=false;const L=[...q];q.clear();L.forEach(n=>{if(n.isConnected)emoSwap(n.nodeType===3?n.parentNode:n)})};

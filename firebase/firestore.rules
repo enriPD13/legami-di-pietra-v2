@@ -11,7 +11,8 @@ service cloud.firestore {
     // giorni dal 1970 + 3: la settimana del gioco va da lunedì a lunedì (ora UTC), come hellWeek() nel gioco
     function days3() { return int(math.floor(request.time.toMillis() / 86400000)) + 3; }
     function week() { return int(math.floor(days3() / 7)); }
-    // partite possibili finora questa settimana: limite al giorno × giorni passati, più un giorno di margine per i fusi orari
+    // partite possibili finora questa settimana: massimo al giorno × giorni passati, più un giorno di margine per i fusi orari
+    // (boss: 3 al giorno; VS e Fast & Furious costano energia: 120 è più di quanto si possa giocare davvero)
     function maxRuns(lim) { return lim * (days3() - week() * 7 + 2); }
 
     // salvataggio privato: solo il proprietario, al massimo ~900 KB
@@ -51,14 +52,15 @@ service cloud.firestore {
           : tab == 'storia' ? 20000000
           : tab == 'livello' ? 2010000000
           : tab.matches('^raid-[0-9]+$') ? 5000000000
-          : tab.matches('^vs-[0-9]+$') ? 3000
+          : tab.matches('^vs-[0-9]+$') ? 50000
           : tab.matches('^ff-[0-9]+-[0-2]$') ? 3595000
           : 0;
       }
       function arenaOk() {
         return tab.split('-')[1] == string(week())
           && request.resource.data.n is int && request.resource.data.n >= 0
-          && request.resource.data.n <= maxRuns(tab.matches('^raid.*') ? 3 : 5)
+          && request.resource.data.n <= maxRuns(tab.matches('^raid.*') ? 3 : 120)
+          && (!tab.matches('^vs.*') || request.resource.data.score <= request.resource.data.n * 60 + 700)
           && request.resource.data.e is string && request.resource.data.e.size() <= 30;
       }
       allow read: if signed();
@@ -89,7 +91,7 @@ service cloud.firestore {
       match /difese/{did} {
         allow read, delete: if me(uid);
         allow create: if signed() && request.auth.uid != uid && !blocked()
-          && did.matches('^' + request.auth.uid + '_[0-9]+_[1-9]$')
+          && did.matches('^' + request.auth.uid + '_[0-9]+_[1-9][0-9]{0,2}$')
           && onlyKeys(['nome','e','win','ts'])
           && request.resource.data.nome is string && request.resource.data.nome.size() <= 16
           && request.resource.data.e is string && request.resource.data.e.size() <= 30

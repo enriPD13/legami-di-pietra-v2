@@ -31,7 +31,7 @@ function vsGhost(seed,pow){const rn=seeded(seed>>>0);for(let i=0;i<6;i++)rn();co
 /* ---- punti ---- */
 const vsPts=(me,op)=>Math.max(18,Math.min(50,Math.round(30+(op/Math.max(1,me)-1)*50)));
 /* ---- avvio ---- */
-function vsStart(op,fr){const A=arnS();if(!fr){A.day.vs++;A.wk.vs.n++;A.wk.vs.seen[op.uid]=1;save()}
+function vsStart(op,fr){const A=arnS();if(!fr){A.day.vs++;A.day.rf=0;A.wk.vs.n++;A.wk.vs.seen[op.uid]=1;save()}
  VS={op,fr,s:[],side:0,round:1,dmg:[0,0],max:[0,0],over:0,hot:1};arnGo(arnStage({arena:'vs',ids:arnTeam('vs'),hs:.82,pos:VS_P0,waves:[[]]}))}
 const vsF=(o,x)=>{const f={k:'vs',n:'',x,y:336,h:104,max:o.team.max,atk:0,turns:99,cd:99,def:0,weak:vsWeak(),hit:0,atkA:0,in:1,dead:0,ph:0,s:1,col:'#fff'};Object.defineProperty(f,'hp',{get:()=>o.team.hp,set:v=>{o.team.hp=v},enumerable:true});return f};
 /* chiamata da startStage quando la mia squadra è pronta: costruisce l'avversaria */

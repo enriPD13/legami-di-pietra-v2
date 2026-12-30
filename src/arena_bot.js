@@ -28,7 +28,7 @@ function botSnap(b,w){const x=botX(b,w),R=pwTeam(x),t=botTeam(b,w),r=botRng(b.sd
 const botWk={};
 function botWeek(b,w){const k=b.i+'-'+w;if(botWk[k])return botWk[k];const r=botRng(b.sd+w*101+7),x=botX(b,w),R=pwTeam(x),S0=(w*7-3)*864e5,out=[],d=botFd(b,w);for(let q=0;q<3;q++)r();
  const mood=.75+.5*r(),wild=()=>Math.exp((r()+r()+r()-1.5)*.55),nMv=[7,8.5,10][d];
- for(let g=0;g<7;g++){const act=Math.min(.97,b.act*mood*(g>4?1.12:1));if(r()>act)continue;const full=b.act>.75,two=r()<.35,lim={raid:3,vs:5,ff:5};
+ for(let g=0;g<7;g++){const act=Math.min(.97,b.act*mood*(g>4?1.12:1));if(r()>act)continue;const full=b.act>.75,two=r()<.35,L2=w>ARN_W0?botRng(b.sd+w*31+g):null,/* dalla settimana dopo il lancio VS e FF costano energia, senza limite al giorno */lim={raid:3,vs:L2?Math.round(3+b.act*9*L2()):5,ff:L2?Math.round(2+b.act*8*L2()):5};
   for(let s=0;s<(two?2:1);s++){const hr=Math.max(0,Math.min(22.9,b.h-1+(s?3+r()*5:0)+(r()-.5)*4)),t=S0+(g+hr/24)*864e5,o={t,raid:[],vs:[],ff:[]};
    const n=(m,p)=>{let c=0;while(lim[m]>0&&r()<p){lim[m]--;c++}return c},base=full?.9:.45+.4*b.act;
    for(let c=n('raid',base);c--;)o.raid.push(Math.round(R.atk*430*b.sk*wild()*(r()<.12?.45:1)));

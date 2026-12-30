@@ -55,8 +55,9 @@ async def m():
   f=json.loads(await ev("JSON.stringify([S.arn.wk.ff,FT.t,moves])"));print('FF:',f);ok(f[0]['best']>=f[2]*1500>0,'FF: tempo')
   # server che rifiuta: il punteggio resta in attesa, poi parte
   await ev("window.__DENY=1;arnPush('vs-'+hellWeek(),999,'x',1);0");await pg.wait_for_timeout(100);a=await ev("Object.keys(S.arn.pend).length");await ev("window.__DENY=0;arnFlush();0");await pg.wait_for_timeout(100);ok(a==1 and await ev("Object.keys(S.arn.pend).length")==0,'invio in attesa')
-  # limiti del giorno
-  await ev("S.arn.day.ff=5;0");ok(await ev("arnLeft('ff')")==0,'limite del giorno')
+  # boss: 3 al giorno; VS e FF: senza limiti ma con l'energia
+  await ev("S.arn.day.raid=3;S.arn.day.ff=50;0");ok(await ev("arnLeft('raid')")==0,'limite del boss');ok(await ev("arnLeft('ff')>100"),'FF senza limiti')
+  en=await ev("(()=>{const o=window.__NOENERGY;window.__NOENERGY=0;let n=0;enS().v=7;arnPay('vs',()=>n++);const a=enS().v;arnPay('vs',()=>n++);const m=$('modal').classList.contains('on');closeModal();enS().v=150;window.__NOENERGY=o;return n+'-'+a+'-'+m})()");ok(en=='1-2-true','energia: '+en)
   # fine settimana: boss abbattuto, primo posto, premi e ricompense esclusive
   d0=await ev("dia()");await ev("(()=>{const W=S.arn.wk;W.w--;const w=W.w;W.raid.h0=1000;['raid-'+w,'vs-'+w].forEach((t,i)=>{__DB['classifiche/'+t+'/voci/u1']={score:i?W.vs.pts:W.raid.dmg}});arnS();show('lobby');arnOpen()})();0");await pg.wait_for_timeout(500)
   ok(await pg.locator('#arRit').count()==1,'premi: finestra');await pg.screenshot(path='/tmp/ar_premi.png');await pg.evaluate("document.querySelector('#arRit').click()");await pg.wait_for_timeout(300)
