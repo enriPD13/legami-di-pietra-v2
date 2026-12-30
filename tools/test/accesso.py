@@ -33,7 +33,7 @@ async def m():
    const a=[!S.heroes.kweaponxr,!S.stars['Kweaponx-3'],!S.cs.cards['h:kweaponxr'],S.arn.team.raid.length===1,!BCH.Kweaponx,!CARDS.some(c=>/weaponx/i.test(c.id))],n=NASC.splice(0);nascS();const b=[S.heroes.kweaponxr&&S.heroes.kweaponxr.lv===22,S.stars['Kweaponx-3']===3,S.cs.cards['h:kweaponxr']===2,S.arn.team.raid.length===2,!S.nasc];NASC.push(...n);nascS();S.team=['aurea','nerea','brace','silvana'];save();return JSON.stringify({a,b})})()"""));ok(all(h['a']) and all(h['b']),'mondo nascosto: '+str(h))
   import re as _r;ok(not _r.search(r'(?<!k)weapon ?x|wolverine|sabretooth|madripoor',open(R+'/docs/index.html',encoding='utf-8').read(),_r.I),'nomi protetti nel gioco')
   # Splendore: capitoli senza testi propri, frasi diverse da un capitolo all'altro
-  ok(await ev("[...Array(60)].every((_,i)=>wishSay(12+i).length===2&&wishSay(12+i).join()!==wishSay(13+i).join())"),'Splendore si ripete')
+  ok(await ev("[...Array(60)].every((_,i)=>wishSay(12+i).length===2&&wishSay(12+i).join()!==wishSay(13+i).join()&&(S.wish={1:1},wishIntro(12+i)!==wishIntro(13+i)))"),'Splendore si ripete')
   # guida: nessuna immagine rotta
   bad=[]
   for k in await ev("GUIDE.map(g=>g.k)"):

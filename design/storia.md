@@ -135,3 +135,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 
 - 30/12/2026 · Splendore: le frasi del desiderio esistevano solo per i capitoli 1-11 (e 4-11 parlavano dei mondi della v1). Ora frasi generiche a rotazione; testi per capitolo da generare con design/prompt-splendore-gemini.txt, poi in DRAGON_WISH con DRAGON_NEW=1.
 - 30/12/2026 · «La Neve di Madripoor» nascosta (Nascosto: sì), niente cancellato; i progressi di chi l'aveva giocata restano in S.nasc.
+- 30/12/2026 · Splendore: anche la frase d'apertura delle sette stelle cambia a ogni capitolo (DRAGON_INTROS, 11 varianti; la prima volta resta quella che spiega la regola).

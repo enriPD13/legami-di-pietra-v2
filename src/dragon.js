@@ -22,6 +22,19 @@ const DRAGON_TALK={
 Object.entries(DRAGON_TALK).forEach(([c,l])=>{const id=c+(c%2?'-3':'-4'),st=STORY[id]=STORY[id]||{};if(c%2)st.post=[...(st.post||[]),...l];else st.pre=[...l,...(st.pre||[])]});
 /* apparizione divina: sette tappe, tre stelle ciascuna = le sette stelle del dragone */
 const DRAGON_INTRO='Sette tappe, tre stelle ciascuna. Avete raccolto le sette stelle del dragone: per antica legge, avete diritto a un desiderio.';
+/* la prima volta si spiega la regola, poi l'apertura cambia a ogni capitolo */
+const DRAGON_INTROS=['Sette stelle, tutte vostre. Le ho contate due volte: la seconda solo per farmi ammirare più a lungo.',
+ 'Le sette stelle del dragone, di nuovo riunite. Brillano quasi quanto me. Ho detto quasi.',
+ 'Sette tappe perfette. Mi avete costretto ad apparire. Che fatica essere così richiesto.',
+ 'Ho visto sette stelle allinearsi e ho pensato: finalmente qualcuno prepara il palco come si deve.',
+ 'Sette su sette. La perfezione mi commuove sempre: mi ricorda qualcuno.',
+ 'L\'antica legge è chiara: sette stelle, un desiderio. L\'antica legge l\'ho scritta io, in bella calligrafia.',
+ 'Avete chiamato? No? Le sette stelle dicono di sì, e io non deludo mai il mio pubblico.',
+ 'Sette stelle complete. Ero nel mezzo di un bagno di luce, ma per voi faccio un\'eccezione.',
+ 'Nessun errore in sette tappe. Comincio a sospettare che stiate imparando da me.',
+ 'Eccole, le mie sette stelle. Sì, mie: ve le avevo prestate. Le avete lucidate benissimo.',
+ 'Il cielo si apre, la luce scende, voi restate senza fiato. Sette stelle, e il copione è sempre splendido.'];
+const wishIntro=ch=>!Object.keys(S.wish||{}).length?DRAGON_INTRO:DRAGON_INTROS[(+ch||0)%DRAGON_INTROS.length];
 const DRAGON_WISH={
  1:['Sì, la luce divina la emano io. No, non ci sono riflettori. Sono semplicemente fatto così.','Guardatemi bene. È gratis, per ora.'],
  2:['Il vulcano ha smesso di eruttare per guardarmi arrivare. Succede spesso. Anche alle stelle cadenti.'],
@@ -40,7 +53,7 @@ const wishSay=ch=>DRAGON_WISH[ch]&&(ch<4||DRAGON_NEW)?DRAGON_WISH[ch]:[DRAGON_AN
 let DRAGON_NEW=0;/* 1 quando DRAGON_WISH contiene i testi nuovi: quelli da 4 a 11 parlavano dei mondi della v1 */
 const chFull=ch=>STAGES.filter(s=>s.ch===ch&&!s.world).every(s=>(S.stars[s.id]||0)>=3);
 const dragonStars=ch=>{const a=STAGES.filter(s=>s.ch===ch&&!s.world);return[a.reduce((t,s)=>t+Math.min(3,S.stars[s.id]||0),0),a.length*3]};
-function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[DRAGON_INTRO,...wishSay(ch)];let i=0;
+function dragonDivine(ch){return new Promise(res=>{const ov=$('pkov'),lines=[wishIntro(ch),...wishSay(ch)];let i=0;
  ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="divine"><div class="drays"></div><div class="dimg" style="background-image:url(img/dragon_divine.jpg)"></div>
   <div class="dstars">${Array.from({length:7},(_,k)=>`<i style="--a:${k*360/7}deg">★</i>`).join('')}</div>
