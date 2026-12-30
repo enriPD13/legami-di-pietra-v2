@@ -37,12 +37,12 @@ async def m():
   r=json.loads(await aw("""(async()=>{for(let i=0;i<40;i++)frBotAsk(BOTS[i]);const F=frS(),q=Object.values(F.bot),si=q.filter(x=>x.at).length,min=Math.min(...q.filter(x=>x.at).map(x=>x.at-Date.now()));await frLoad(1);const a=FRC.L.length;q.forEach(x=>{if(x.at)x.at=Date.now()-1});await frLoad(1);const b=FRC.L.length;const cs=BOTS.map(botCard),bad=cs.filter(c=>!c.t.length||!(c.h>=4)||isNaN(c.st)||isNaN(c.al)||!SCH_BG.some(s=>s.k===c.bg)).length;return JSON.stringify({si,ore:min/36e5,a,b,bad,mx:Math.max(...cs.map(c=>c.al))})})()"""));print('simulati:',r)
   ok(20<=r['si']<=36 and r['ore']>.3 and r['a']==0 and r['b']==r['si'] and r['bad']==0,'simulati');ok(r['mx']<=await ev("schAlbum().length"),'album dei simulati')
   # sfondi: acquisto e risultati
-  await ev("S.fr.bot={};schPick();0");await pg.click('[data-sch="kyoto"]');ok(await ev("S.sch.bg==='kyoto'&&S.gold===920000"),'sfondo comprato');ok(await ev("!schHas(schBg('duelli'))"),'sfondo chiuso');await ev("arnS().wk.vs.w=10;schCheck();0");ok(await ev("schHas(schBg('duelli'))"),'sfondo vinto');await ev("closeModal();0")
+  await ev("S.fr.bot={};schPick();0");await pg.click('[data-on="bg:kyoto"]');ok(await ev("S.sch.bg==='valle'"),'prova senza comprare');await pg.click('[data-on="bg:kyoto"]');ok(await ev("S.sch.bg==='kyoto'&&S.gold===920000"),'sfondo comprato');ok(await ev("!schHas(schBg('duelli'))"),'sfondo chiuso');await ev("arnS().wk.vs.w=10;schCheck();0");ok(await ev("schHas(schBg('duelli'))"),'sfondo vinto');await ev("closeModal();0")
   miss=await ev("SCH_BG.map(b=>b.f).join()");d=os.path.join(os.path.dirname(__file__),'../../docs');ok(all(os.path.exists(os.path.join(d,f)) for f in miss.split(',')),'immagini degli sfondi')
-  await ev("show('shop');shopTab='deco';renderShop();0");ok(await pg.locator('#shop .schb').count()==await ev("SCH_BG.length"),'sfondi in Bottega')
+  await ev("S.dia=1000;show('shop');shopTab='onl';renderShop();0");await pg.click('[data-on="au:fiamme"]');ok(await ev("dia()===1000&&!S.sch.au"),'aura in prova');await pg.click('[data-on="au:fiamme"]');ok(await ev("dia()===400&&S.sch.au==='fiamme'"),'aura comprata');ok(await ev("JSON.parse(JSON.stringify(schMake())).au==='fiamme'"),'aura nella scheda');ok(await pg.locator('#shop .schb').count()==await ev("SCH_BG.length"),'sfondi in Bottega')
   # riga della classifica: apre la scheda
-  await ev("show('lobby');olBoards('vs',0);0");await pg.wait_for_timeout(500);n=await pg.locator('.olrow[data-u]').count()
-  if n:await pg.locator('.olrow[data-u]').first.click();await pg.wait_for_timeout(400);ok(await pg.locator('#modalBox .frc.big').count()==1,'classifica: scheda')
+  await ev("show('lobby');olBoards('vs',0);0");await pg.wait_for_timeout(500);n=await pg.locator('.bn[data-u],.pdc[data-u]').count();ok(n>=3 and await pg.locator('.pdc').count()==3 and await pg.locator('#lbMe').inner_text()!='','pagina classifica')
+  if n:await pg.locator('.pdc[data-u]').first.click();await pg.wait_for_timeout(400);ok(await pg.locator('#modalBox .frc.big').count()==1,'classifica: scheda')
   # il risultato di sempre si somma al cambio di settimana
   ok(await ev("(()=>{const A=arnS();A.wk.vs.w=7;const c=arnCar().vw;A.wk.w--;arnS();const d=arnCar().vw;return c===d})()"),'carriera')
   print('err',e);await b.close()

@@ -32,11 +32,8 @@ function schCheck(){let n=0;SCH_BG.forEach(b=>{if(b.r&&!schS().own[b.k])try{if(b
 function schTile(b){const own=schHas(b),on=schS().bg===b.k;return`<div class="schb${on?' on':''}${own?'':' no'}"><img src="${b.f}" alt="" loading="lazy"><span><b>${esc(b.n)}</b>${own?`<button type="button" class="btn2" data-sch="${b.k}"${on?' disabled':''}>${on?'In uso':'Usa'}</button>`
  :b.g?`<button type="button" class="btn2" data-sch="${b.k}"${S.gold<b.g?' disabled':''}>${fmt(b.g)} oro</button>`:`<small>${arnImg('lucchetto')}${esc(b.r[1])}</small>`}</span></div>`}
 function schBind(root,again){root.querySelectorAll('[data-sch]').forEach(b=>b.onclick=()=>{const x=schBg(b.dataset.sch);if(!schHas(x)){if(!x.g||S.gold<x.g)return;S.gold-=x.g;schS().own[x.k]=1;setGold();toast('Sfondo acquistato: '+x.n)}schS().bg=x.k;save();schUp();again()})}
-function schPick(){schCheck();const draw=()=>{const c=$('modalBox'),y=c.scrollTop;c.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Sfondo della scheda</h2><p class="note">Lo vedono i tuoi amici. Si comprano con l'oro o si vincono con Arena, Traguardi e badge mensili.</p><div class="schg">${SCH_BG.map(schTile).join('')}</div>`;
+let schPick=function(){schCheck();const draw=()=>{const c=$('modalBox'),y=c.scrollTop;c.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Sfondo della scheda</h2><p class="note">Lo vedono i tuoi amici. Si comprano con l'oro o si vincono con Arena, Traguardi e badge mensili.</p><div class="schg">${SCH_BG.map(schTile).join('')}</div>`;
  $('modal').classList.add('on','big');c.scrollTop=y;$('cls').onclick=closeModal;schBind(c,()=>{draw();if(arnIs('amici'))frPage()})};draw()}
-/* gli stessi sfondi anche in Bottega › Decori */
-{const dh=decoHTML;decoHTML=function(){schCheck();return dh.apply(this,arguments)+`<h3 class="shh spxh">Sfondi della scheda giocatore</h3><p class="note shn">Per la scheda che vedono i tuoi amici nell'Arena.</p><div class="schg shn">${SCH_BG.map(schTile).join('')}</div>`}
- const bd=bindDeco;bindDeco=function(){bd.apply(this,arguments);schBind($('shop'),renderShop)}}
 /* ---- la mia scheda ---- */
 const schAlbum=()=>CARDS.filter(x=>x.cat!=='off'),schStars=()=>Object.values(S.stars||{}).reduce((a,b)=>a+(+b||0),0);
 function schMake(){const ids=[...new Set(S.team)].filter(id=>HERO[id]&&owned(HERO[id])).slice(0,4),W=arnS().wk,H=typeof hellAll==='function'?Math.max(0,...hellAll().d.map(d=>d.best||0)):0;
@@ -95,15 +92,15 @@ async function frFind(q){q=q.trim().replace(/\s+/g,' ');const id=q.replace(/[^0-
  const lc=q.toLowerCase();if(/^[a-z0-9àèéìòù _]{3,16}$/.test(lc)){const r=await OL.get('nomi/'+lc);if(r&&r.uid)return r.uid}const n=await botCount(hellWeek()),b=BOTS.slice(0,n).find(b=>b.nome.toLowerCase()===lc);return b?b.uid:null}
 /* ---- disegno della scheda ---- */
 const frAgo=t=>{if(!t)return'';const m=(Date.now()-t)/6e4;return m<30?'attivo ora':m<1440&&new Date(t).getDate()===new Date().getDate()?'attivo oggi':m<2880?'attivo ieri':`attivo ${Math.round(m/1440)} giorni fa`};
-const frFace=(e,fr,lv)=>{const f=SPX_FR.find(q=>q[0]===fr);return`<span class="frav${fr==='arc'?' arc':''}" style="--fc:${f&&f[3]||'#e8b85a'}"><i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i><em>${lv}</em></span>`};
-const frTop=(c,big)=>`<span class="frtop">${frFace(c.e,c.fr,c.lv)}<span class="frin"><b>${esc(c.nome)}</b>${c.mo?`<small>«${esc(c.mo)}»</small>`:''}<small class="fra">Livello ${c.lv} · ${frAgo(c.ts)}</small></span></span><span class="frsp">${c.t.map(u=>`<i style="background-image:url('${vsChibi(u)}')"></i>`).join('')}</span>`;
-const frCardHTML=(c,at)=>`<button type="button" class="frc" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${frTop(c)}</button>`;
+let frFace=(e,fr,lv)=>{const f=SPX_FR.find(q=>q[0]===fr);return`<span class="frav${fr==='arc'?' arc':''}" style="--fc:${f&&f[3]||'#e8b85a'}"><i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i><em>${lv}</em></span>`};
+let frTop=(c,big)=>`<span class="frtop">${frFace(c.e,c.fr,c.lv)}<span class="frin"><b>${esc(c.nome)}</b>${c.mo?`<small>«${esc(c.mo)}»</small>`:''}<small class="fra">Livello ${c.lv} · ${frAgo(c.ts)}</small></span></span><span class="frsp">${c.t.map(u=>`<i style="background-image:url('${vsChibi(u)}')"></i>`).join('')}</span>`;
+let frCardHTML=(c,at)=>`<button type="button" class="frc" ${at} style="--bg:url('${schBg(c.bg).f}')" aria-label="Scheda di ${esc(c.nome)}">${frTop(c)}</button>`;
 /* scheda completa */
 async function frView(uid,nome){if(!arnNeed())return;const bx=$('modalBox');bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${esc(nome||'Giocatore')}</h2><p class="note">Caricamento…</p>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal;const tk=frView.k=(frView.k||0)+1;
  let c=null;try{await frLoad();c=await frCard(uid,1)}catch(e){console.warn('scheda',e)}if(tk!==frView.k||!$('modal').classList.contains('on'))return;
  if(!c){bx.querySelector('.note').textContent='Scheda non raggiungibile in questo momento.';return}
  const me=uid===OLU.uid,A=c.ca,C=CHAPTERS[c.ch]||{},tile=(v,t,i)=>`<div>${i?arnImg(i):''}<b>${v}</b><small>${t}</small></div>`,sameW=c.wk.w===hellWeek(),max=Math.max(...Object.keys(CHAPTERS).map(Number).filter(n=>n>0)),ft=A.ft.map((t,i)=>t?`<li><b>${ARN_FD[i].n}</b><span>${arnTime(t)}</span></li>`:'').join('');
- bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2 class="vh">Scheda di ${esc(c.nome)}</h2><div class="frc big" style="--bg:url('${schBg(c.bg).f}')">${frTop(c,1)}</div>
+ bx.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2 class="vh">Scheda di ${esc(c.nome)}</h2><div class="frc big${auC(c.au)}" style="--bg:url('${schBg(c.bg).f}')">${auP(c.au)}${frTop(c,1)}${auR(c.au)}</div>
  ${!c.ok?'<p class="note">Questo giocatore non ha ancora aggiornato il gioco: la scheda completa arriverà al suo prossimo accesso.</p>':`
  <h3 class="arh3">Storia</h3><p class="frch">${c.ch?`Capitolo ${c.ch}${C.n?' · '+esc(chNameOnly(C)):''}`:'All\'inizio del viaggio'}</p><div class="qbar"><i style="width:${Math.min(100,c.ch/max*100)}%"></i><span>${c.ch} / ${max}</span></div>
  <div class="arst frst">${tile(fmt(c.st),'stelle','stella')}${tile(c.to?c.to+'/10':'—','piano degli Inferi','inferi')}</div>
@@ -115,7 +112,7 @@ async function frView(uid,nome){if(!arnNeed())return;const bx=$('modalBox');bx.i
  ${ft?`<ul class="frft">${ft}</ul>`:''}`}
  <div class="row2 frbt" id="frBt"></div>`;$('cls').onclick=closeModal;
  const bt=()=>{const e=$('frBt');if(!e)return;const req=FRC.R.find(x=>x.uid===uid);
-  if(me){e.innerHTML='<button type="button" class="btn" id="fB">Cambia sfondo</button>';$('fB').onclick=schPick;return}
+  if(me){e.innerHTML='<button type="button" class="btn" id="fB">Personalizza</button>';$('fB').onclick=schPick;return}
   if(frIs(uid)){e.innerHTML='<button type="button" class="btn2" id="fD">Rimuovi dagli amici</button>';$('fD').onclick=()=>{e.innerHTML=`<p class="note">Rimuovere ${esc(c.nome)} dagli amici?</p><button type="button" class="btn2" id="fN">Annulla</button><button type="button" class="btn" id="fY">Rimuovi</button>`;$('fN').onclick=bt;$('fY').onclick=async()=>{await frRemove(uid);closeModal();if(arnIs('amici'))frPage()}};return}
   if(req){e.innerHTML='<button type="button" class="btn2" id="fN">Rifiuta</button><button type="button" class="btn" id="fY">Accetta l\'amicizia</button>';$('fN').onclick=async()=>{await frRefuse(req);closeModal();if(arnIs('amici'))frPage()};$('fY').onclick=async()=>{await frAccept(req);bt();if(arnIs('amici'))frPage()};return}
   if(frSent(uid)){e.innerHTML='<button type="button" class="btn2" id="fN">Richiesta inviata · annulla</button>';$('fN').onclick=async()=>{await frCancel(uid);bt();if(arnIs('amici'))frPage()};return}
@@ -126,7 +123,7 @@ async function frPage(){schCheck();const on=arnOn(),F=frS();let CC=null;
  const draw=()=>{const old=$('frQ'),q=old?old.value:'',foc=old&&document.activeElement===old,sent=[...Object.entries(F.sent).map(([u,x])=>({uid:u,nome:x.n})),...Object.entries(F.bot).filter(([,x])=>!x.ok).map(([i])=>({uid:'bot'+i,nome:BOTS[i]&&BOTS[i].nome||'?'}))],
    mine=on?schClean(OLU.uid,{nome:pfName(),lv:plS().lv,ch:olMeta(S).ch,data:JSON.stringify(schMake()),ts:Date.now()}):null;
   arnShell('amici','Amici',!on?`<button type="button" class="arlog" id="arIn"><b>Accedi per giocare</b><small>Le amicizie sono legate al tuo account Google</small></button>`:`
-   <div class="frme">${frCardHTML(mine,'data-fv="me"')}<div class="frmi"><span><small>Il tuo ID amico</small><b>${pfIdOf(OLU.uid)}</b></span><button type="button" class="btn2" id="frCp">Copia</button><button type="button" class="btn2" id="frBg">Sfondo</button></div></div>
+   <div class="frme">${frCardHTML(mine,'data-fv="me"')}<div class="frmi"><span><small>Il tuo ID amico</small><b>${pfIdOf(OLU.uid)}</b></span><button type="button" class="btn2" id="frCp">Copia</button><button type="button" class="btn2" id="frBg">Personalizza</button></div></div>
    <form class="frse" id="frF"><input id="frQ" class="olin" maxlength="22" autocomplete="off" autocapitalize="off" enterkeyhint="search" placeholder="Nome o ID amico" aria-label="Nome o ID amico"><button type="submit" class="btn" id="frGo">Cerca</button></form>
    <div class="tabs oltabs frtabs"><button type="button" data-ft="a" aria-pressed="${frTab==='a'}">Amici ${CC?FRC.L.length+'/'+FR_MAX:''}</button><button type="button" data-ft="r" aria-pressed="${frTab==='r'}">Richieste${FRC.R.length?` <em>${FRC.R.length}</em>`:''}</button></div>
    ${FRC.err?`<p class="note arwn">${/permission/.test(FRC.err)?'Il server non accetta ancora le amicizie: tra poco funzioneranno.':'Server non raggiungibile: riprova tra poco.'}</p>`:''}
@@ -152,5 +149,5 @@ document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.clos
   $('frAs').onclick=async()=>{const b=$('frAs');b.disabled=true;if(await frAsk(o.uid,o.nome))b.innerHTML=(arnImg('spunta')||'✔ ')+'Richiesta inviata';else b.disabled=false}}}return r}}
 {const od=olDelete;olDelete=async function(){if(OLU)await OL.del('schede/'+OLU.uid).catch(()=>{});if(OLU&&OL.list){const u=OLU.uid;try{for(const x of await OL.list(`amici/${u}/lista`,80)){await OL.del(`amici/${x.id}/lista/${u}`).catch(()=>{});await OL.del(`amici/${u}/lista/${x.id}`).catch(()=>{})}
  for(const x of await OL.list(`amici/${u}/richieste`,80))await OL.del(`amici/${u}/richieste/${x.id}`).catch(()=>{});for(const k of Object.keys(frS().sent))await OL.del(`amici/${k}/richieste/${u}`).catch(()=>{})}catch(e){}S.fr={};FRC={t:0,L:[],R:[],err:''}}return od.apply(this,arguments)}}
-GUIDE.find(g=>g.k==='arn').rows.push(['🤝','Amici','Cerca un giocatore per nome o ID, oppure chiedi l\'amicizia dopo una sfida VS. Toccando una scheda, anche dalle classifiche, vedi squadra, collezione, storia e risultati. Lo sfondo della tua scheda si sceglie da Arena › Amici o da Bottega › Decori.']);
+GUIDE.find(g=>g.k==='arn').rows.push(['🤝','Amici','Cerca un giocatore per nome o ID, oppure chiedi l\'amicizia dopo una sfida VS. Toccando una scheda, anche dalle classifiche, vedi squadra, collezione, storia e risultati. Sfondo e aura della tua scheda si scelgono in Bottega › Online.']);
 NEWS.unshift('Arena › Amici: richieste di amicizia, schede dei giocatori e sfondi da collezionare');

@@ -117,3 +117,10 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 - **Lettura**: `statistiche.html` sul sito, solo per chi ha un documento `admin/{uid}` creato a mano in Firestore. «Esporta per Claude» produce un file senza nomi da analizzare.
 - L'avviso sui dati compare all'accesso e una volta a chi era già registrato (`S.cloud.inf`). **Prima dell'apertura al pubblico**: informativa privacy completa e verifica dell'età (consultare un esperto).
 - La lettura scarica tutti i salvataggi: va bene per decine di giocatori; oltre qualche centinaio serve un riassunto a parte.
+
+## Classifiche, banner e aure (`src/classifiche.js`, 30/12/2026)
+- Pagina a tutto schermo `lbPage(k,d)`: podio animato (chibi, icona, sfondo personale), un banner per giocatore, separatori con le fasce premio, barra fissa con posizione, posti guadagnati (`S.arn.rk`) e distacco da chi sta sopra. A fine partita si vede la posizione raggiunta.
+- L'aspetto viaggia nella voce della classifica: campo `b` = `livello~sfondo~cornice~aura~motto` (max 120). **Regole Firestore da ripubblicare**; con le regole vecchie il gioco manda la voce senza `b` e legge le schede.
+- **Aure** (`AURE`, 9, da 400 a 1200 diamanti): solo estetiche, valgono in banner, podio, schede. `S.sch.au` in uso, `S.sch.oa` comprate. Bottega › Online: anteprima dal vivo, primo tocco prova, secondo compra. Gli sfondi della scheda sono stati spostati lì da Decori.
+- **Cornici del podio**: non in vendita, compaiono finché si è tra i primi tre.
+- Immagini ancora da fare: 3 cornici podio + 9 aure (`design/prompt-cornici-gemini.txt`, importa_cornici.py). Senza, si vedono gli anelli animati in CSS.

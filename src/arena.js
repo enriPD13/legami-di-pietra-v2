@@ -39,7 +39,7 @@ function arnPush(tab,score,v,n){const P=arnS().pend;P[tab]={score:Math.round(sco
 let arnFl=null,arnFt=0;
 function arnFlush(){if(arnFl)return arnFl;const P=arnS().pend,L=Object.keys(P);if(!L.length||!arnOn())return Promise.resolve(false);
  arnFl=(async()=>{let ok=true;for(const tab of L){const p=P[tab];if(!p)continue;const w=+tab.split('-')[1];if(w!==hellWeek()){delete P[tab];continue}/* settimana chiusa: la tabella non si tocca più */
-   try{await OL.set(arnVoce(tab),{nome:olS().nome,score:p.score,v:p.v,ts:1,ver:olVer(),n:p.n,e:p.e});if(P[tab]&&P[tab].score===p.score)delete P[tab];const C=olS();C.sc=C.sc||{};C.sc[tab]=p.score;delete olLb[tab]}
+   try{await bnSet(arnVoce(tab),{nome:olS().nome,score:p.score,v:p.v,ts:1,ver:olVer(),n:p.n,e:p.e});const Q=arnS();Q.sent=Q.sent||{};Q.sent[tab]={score:p.score,v:p.v,n:p.n};if(P[tab]&&P[tab].score===p.score)delete P[tab];const C=olS();C.sc=C.sc||{};C.sc[tab]=p.score;delete olLb[tab]}
    catch(e){ok=false;arnErr=String(e&&e.code||e);console.warn('arena',tab,e)}}
   save();if(!ok){clearTimeout(arnFt);arnFt=setTimeout(arnFlush,25000)}/* limite di una scrittura ogni 20 s: si riprova */return ok})().finally(()=>{arnFl=null});return arnFl}
 let arnErr='';

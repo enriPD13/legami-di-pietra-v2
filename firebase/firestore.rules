@@ -68,7 +68,9 @@ service cloud.firestore {
       }
       allow read: if signed();
       allow delete: if me(uid);
-      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','score','v','ts','ver','n','e'])
+      allow create, update: if me(uid) && !blocked() && onlyKeys(['nome','score','v','ts','ver','n','e','b'])
+        // b = aspetto del banner (livello, sfondo, cornice, aura, motto)
+        && (!('b' in request.resource.data) || (request.resource.data.b is string && request.resource.data.b.size() <= 120))
         && request.resource.data.score is int && request.resource.data.score > 0 && request.resource.data.score <= maxScore()
         && request.resource.data.v is string && request.resource.data.v.size() <= 40
         && request.resource.data.nome == get(/databases/$(database)/documents/profili/$(request.auth.uid)).data.nome

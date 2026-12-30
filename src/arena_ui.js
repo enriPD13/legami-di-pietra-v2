@@ -56,7 +56,7 @@ function arnPick(m){const n=arnN(m),P=arnPool();let T=arnTeam(m).slice(),fil='';
   $('modalBox').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{fil=fil===b.dataset.e?'':b.dataset.e;draw()});
   $('arAu').onclick=()=>{T=arnAuto(m);draw()};$('arOk').onclick=()=>{arnS().team[m]=T;save();closeModal();if(m==='vs')vsEnroll();back()}};draw()}
 /* ---- mini classifica dentro le pagine ---- */
-const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
+let arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}" data-u="${esc(x.uid)}" data-n="${esc(x.nome)}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
 async function arnMini(tab,k,d){const el=()=>document.getElementById('arMini');if(!el())return;if(!arnOn()){el().innerHTML='<p class="note">Accedi per vedere la classifica.</p>';return}
  try{const L=await olBoard(tab);const e=el();if(!e||e.dataset.tab!==tab)return;const me=OLU.uid,i=L.top.findIndex(x=>x.uid===me);
   e.innerHTML=(L.top.length?L.top.slice(0,5).map((x,j)=>arnRow(x,j,me)).join('')+(i>=5?arnRow(L.top[i],i,me):''):'<p class="note">Ancora nessuno: il primo posto è libero.</p>')+(L.top.length>5?`<button type="button" class="linkb" id="arAll">Classifica completa</button>`:'');if($('arAll'))$('arAll').onclick=()=>olBoards(k,d||0)}
