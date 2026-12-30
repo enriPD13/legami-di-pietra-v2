@@ -12,9 +12,9 @@ Il 30/12/2026 era uscito come «Il Prato dei Goblin», con i fiori: Enrico ha sc
 ## Numeri
 | Cripta | Lastre | Golem | Fiches | Senza errori | Diamanti |
 |---|---|---|---|---|---|
-| Facile | 7×8 | 9 | 4 | +1 | 1 |
-| Medio | 8×10 | 15 | 7 | +2 | 1 |
-| Difficile | 8×12 | 20 | 12 | +3 | 2 |
+| Facile | 7×8 | 9 | 8 | +2 | 1 |
+| Medio | 8×10 | 15 | 15 | +4 | 1 |
+| Difficile | 8×12 | 20 | 24 | +6 | 2 |
 | Del giorno | 8×10 | 16 | 40 | +15 | 20 e 1 clessidra d'oro |
 
 ### Ingressi (Enrico, 30/12/2026: come lanci e pescate)
@@ -24,7 +24,7 @@ Il 30/12/2026 era uscito come «Il Prato dei Goblin», con i fiori: Enrico ha sc
 - La Cripta del giorno è gratis e a parte.
 - Senza ingressi non si gioca (niente allenamento senza premi).
 
-Tutte le vittorie danno premi. Con circa 17 ingressi gratis al giorno (12 + 5 forzieri), tutti vinti su Difficile senza errori e con i recuperi, si arriva a circa 380 fiches più 55 del giorno; prima il massimo era 295. Il set completo ne costa 4.700.
+Tutte le vittorie danno premi. **Le prime 3 vittorie del giorno valgono fiches ×3** (Enrico: deve invogliare anche chi gioca poco). Con 3 vittorie su Difficile senza errori: 270 fiches, più 55 del giorno (prima degli ingressi il massimo era 295). Tetto teorico, circa 25 vittorie perfette al giorno: circa 1.000. Il set completo costa 4.700.
 I diamanti vinti con 5 ingressi (10) restano sotto il prezzo per comprarli (50).
 Sigillo: 4 vittorie = 1 Pietra, 5 Pietre = 1 dono (20 vittorie); la Cripta del giorno vale una Pietra intera. Vite: 4 eroine, una per classe; abilità una volta a cripta.
 
