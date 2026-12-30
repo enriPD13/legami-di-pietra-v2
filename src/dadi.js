@@ -129,7 +129,7 @@ const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
 /* ---- Fiches e Negozio del Casinò ---- */
 const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
 const NT_COST={w:1200,p:500,copy:300,v1:900,v2:900,ven:700};
-const NT_VEN=new Set(['rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
+const NT_VEN=new Set(['mulinello','ossidiana','rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
  NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:(it.atk?'ATK +'+it.atk:'HP +'+it.hp)+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
@@ -137,15 +137,15 @@ function ntShopList(){const L=[];
  L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',img:A.rubinaCard,art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
  if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Veneziana',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
- NT_VEN4.forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
+ [...NT_VEN4,'mulinello','ossidiana'].forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
 let ntShopBack=null;/* da dove si è aperto il negozio (Casinò o tavolo) */
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id==='prv1'||o.id.startsWith('ven:'),
  it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.pr?3:o.ml?1:4,price:o.c,done:o.done}};
  evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
   note:'Spendi le fiches vinte nei giochi del Casinò. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. I tre set e i loro personaggi si vincono anche giocando: Rubina ai dadi, Mulinello sul monte, Ossidiana nella cripta.',
-  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i'&&!o.ml&&!o.pr).map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.ml&&!o.pr&&!o.id.startsWith('ven:')).map(it)},
-   ...(L.some(o=>o.ml)?[{h:'Set del Vortisauro',sub:'Guerriero · set completo: Occhio del ciclone (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.ml&&o.id[0]==='i').map(it)},{h:'Carte di Mulinello',items:L.filter(o=>o.ml&&o.id[0]!=='i').map(it)}]:[]),...(L.some(o=>o.pr)?[{h:'Set della Runa Desta',sub:'Arciere · set completo: Peso della pietra (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.pr&&o.id[0]==='i').map(it)},{h:'Carte di Ossidiana',items:L.filter(o=>o.pr&&o.id[0]!=='i').map(it)}]:[]),{h:'Variante Veneziana',sub:'costumi del Carnevale per le eroine della Valle',items:L.filter(o=>o.id.startsWith('ven:')).map(it)}],
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i'&&!o.ml&&!o.pr).map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.ml&&!o.pr&&o.id!=='v2'&&!o.id.startsWith('ven:')).map(it)},
+   ...(L.some(o=>o.ml)?[{h:'Set del Vortisauro',sub:'Guerriero · set completo: Occhio del ciclone (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.ml&&o.id[0]==='i').map(it)},{h:'Carte di Mulinello',items:L.filter(o=>o.ml&&o.id[0]!=='i').map(it)}]:[]),...(L.some(o=>o.pr)?[{h:'Set della Runa Desta',sub:'Arciere · set completo: Peso della pietra (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.pr&&o.id[0]==='i').map(it)},{h:'Carte di Ossidiana',items:L.filter(o=>o.pr&&o.id[0]!=='i').map(it)}]:[]),{h:'Variante Veneziana',sub:'costumi del Carnevale, tutti insieme',items:L.filter(o=>o.id==='v2'||o.id.startsWith('ven:')).map(it)}],
   buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
    N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
    if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.card?o.card:o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':o.id.startsWith('ven:')?'a:'+o.id.slice(4):'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}

@@ -62,6 +62,8 @@ if(!S.heroes.ossidiana)S.heroes.ossidiana={lv:1,exp:0,eq:[null,null],dup:0,ev:0}
 addCard({id:'h:ossidiana',t:'hero',r:7,n:'Ossidiana',hero:'ossidiana',img:A.ossidianaCard,pack:[],cat:'hero'});
 if(RC_ART.ossidiana.v1)addCard({id:'v:ossidiana',t:'hero',r:9,n:'Ossidiana · Variante 1',hero:'ossidiana',img:v1Card(PR_HERO),pack:[],cat:'v1',fx:'v1'});
 addCard({id:'m:macigno',t:'boss',r:3,n:'Macigno, il Golem di guardia',img:prArt('cr_bestiario.jpg')?'img/cr_bestiario.jpg':'img/ill_mudA.jpg',pack:[],ch:'NT',cat:'best'});
+/* Veneziane di Mulinello e Ossidiana (alt_<id>Card.jpg + spr_alt_<id>.webp): compaiono da sole quando ci sono le immagini */
+['mulinello','ossidiana'].forEach(id=>{const h=HERO[id];if(h&&altHas(h)&&!CARD['a:'+id])addCard({id:'a:'+id,t:'hero',r:7,n:h.name+' · Veneziana',hero:id,img:'img/alt_'+id+'Card.jpg',pack:[],cat:'cos',fx:'holo'})});
 SUP.ossidiana={n:'Il Risveglio dei Colossi',k:'el',el:'earth',need:15,c:['#2fd88a','#8af0ff'],p:'light',d:'Riempi con 15 gemme verdi. I golem colpiscono tutti (ATK ×4) e dimezzano i 2 attacchi successivi.'};
 {const sd=supDo;supDo=async function(u){if(u.id!=='ossidiana')return sd(u);if(typeof qEv==='function')qEv('sup');const a=u.atk*supAtkM()*4;u.lunge=1;flash=1;
  for(const q of alive()){shake=16;fx.push({t:'slash',x:q.x,y:q.y-q.h*.5,l:1});hitFoe(q,dmgVs(q,a,u.el),u.el,1);burst(q.x,q.y-q.h*.5,'#8af0ff',14,4);await sleep(110)}
@@ -87,7 +89,8 @@ function prJoin(){const st=S.heroes.ossidiana,ca=ensureC().cards;ca['h:ossidiana
 /* ---- premi ---- */
 const prPiece=()=>{const it=PR_SET_ITEMS[Math.random()*PR_SET_ITEMS.length|0],s=1+(Math.random()*3|0),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}};
 function prGift(){const L=[prPiece];if(owned(PR_HERO)){L.push(()=>{const s=1+(Math.random()*3|0),a=rkCounts(PR_HERO,'h');rkSet(PR_HERO,'h',s,a[s]+1);return{t:'Ossidiana '+RK[s].k,card:CARD['h:ossidiana'],isNew:false}});
-  if(CARD['v:ossidiana']&&!(ensureC().cards['v:ossidiana']>0))L.push(()=>{const g=cosGrant('v:ossidiana');return{t:'Ossidiana · Variante 1',card:CARD['v:ossidiana'],isNew:g.isNew}})}return L[Math.random()*L.length|0]()}
+  if(CARD['v:ossidiana']&&!(ensureC().cards['v:ossidiana']>0))L.push(()=>{const g=cosGrant('v:ossidiana');return{t:'Ossidiana · Variante 1',card:CARD['v:ossidiana'],isNew:g.isNew}})
+  if(CARD['a:ossidiana']&&!(ensureC().cards['a:ossidiana']>0))L.push(()=>{const g=cosGrant('a:ossidiana');return{t:'Ossidiana · Veneziana',card:CARD['a:ossidiana'],isNew:g.isNew}})}return L[Math.random()*L.length|0]()}
 /* chiude la partita vinta: stelle, premi, Pietra del Sigillo; restituisce cosa mostrare */
 function prWin(g){const P=prS(),D=prDf(g),err=g.h.filter(x=>!x[1]).length,R={err,st:err===0?3:err===1?2:1,rws:[],cards:[],day:!!g.day,t:Math.round(g.t),pay:false,cr0:P.cr,D};
  if(g.day){P.dw++;R.pay=true}else{const b=P.best[g.d];R.rec=!b||R.t<b;if(R.rec)P.best[g.d]=R.t;P.wins[g.d]++;if(P.n<PR_MAX){P.n++;R.pay=true}if(g.d===1&&P.wins[1]===1)R.open=2;if(g.d===0&&P.wins[0]===1)R.open=1}
