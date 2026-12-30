@@ -138,3 +138,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 30/12/2026 · Splendore: anche la frase d'apertura delle sette stelle cambia a ogni capitolo (DRAGON_INTROS, 11 varianti; la prima volta resta quella che spiega la regola).
 - 30/12/2026 · Splendore: 202 battute proprie per i capitoli 4-104 (testi Gemini scelti da Enrico, 9 correzioni di italiano) nella scena delle sette stelle.
 - 30/12/2026 · Menu Trama: in ogni capitolo «Splendore · Le sette stelle» per rivedere la scena (senza nuovo desiderio); dopo una scena si torna al capitolo da cui si era partiti.
+- 30/12/2026 · Nuovo gioco del Casinò: Il Prato dei Goblin (`src/prato.js`, vedi `design/prato.md`), con Primula, il Set del Prato in Fiore, missioni, traguardo «Pollice verde», negozio e busta del Casinò.

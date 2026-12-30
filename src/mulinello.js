@@ -348,7 +348,9 @@ function casHTML(){const N=ntS(),M=mlS(),ng=N.g,mg=M.g,fi=N.fi||0;
   <div class="casbtns"><button type="button" class="ntbig gold" id="casNt"><i>${ntI('roll')}</i><span><b>${ng?'Continua':'Gioca'}</b><small>${N.l} lanci</small></span></button><button type="button" class="ntbig info" id="casNtR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
  ${tab('ml','cas_banner_ml.jpg','La Scalata del Mulinello',mlStat,`<p>Corsa in vetta con le carte: due tue eroine contro due cordate rivali, e il Mulinello che scende dal monte a buttare giù chi incontra. Alla prima vittoria Mulinello si unisce alla squadra.</p>
   <div class="casbtns"><button type="button" class="ntbig gold" id="casMl"><i>${mlI('pes')}</i><span><b>${mg?'Continua':'Gioca'}</b><small>${M.l} pescate</small></span></button><button type="button" class="ntbig info" id="casMlR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
- ${tab('shop','','Negozio del Casinò',fi+' fiches',`<p>Con le fiches vinte nei due giochi compri i pezzi del Set della Dama dei Dadi e del Set del Vortisauro, le carte di Rubina e di Mulinello e le Veneziane.</p>
+ ${tab('pr','cas_banner_pr.jpg','Il Prato dei Goblin',(prLeft()?prLeft()+(prLeft()===1?' vittoria':' vittorie')+' con premio oggi':'Premi di oggi già presi')+(prDayOk()?' · Prato del giorno da giocare':''),`<p>Un prato a esagoni e tanti goblin addormentati sotto l'erba. I numeri dicono quanti dormono lì accanto: trovali tutti senza svegliarli. Se vinci sul prato Difficile, Primula si unisce alla squadra.</p>
+  <div class="casbtns"><button type="button" class="ntbig gold" id="casPr"><i class="prcf"></i><span><b>${prS().g||prS().gd?'Continua':'Gioca'}</b><small>sempre libero</small></span></button><button type="button" class="ntbig info" id="casPrR"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div>`)}
+ ${tab('shop','','Negozio del Casinò',fi+' fiches',`<p>Con le fiches vinte nei tre giochi compri i set della Dama dei Dadi, del Vortisauro e del Prato in Fiore, le carte di Rubina, Mulinello e Primula e le Veneziane.</p>
   <div class="casbtns one"><button type="button" class="ntbig gold" id="casShop"><i>${ntI('fic')}</i><span><b>Apri il negozio</b><small>${fi} fiches</small></span></button></div>`)}
  </div></div>`}
 function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
@@ -356,6 +358,7 @@ function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('o
  $('casX').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';ntBadge()};
  $('casNt').onclick=()=>openDadi();$('casNtR').onclick=()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen};
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
+ $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
 /* pallino sull'icona dadi: lanci o pescate disponibili */
 ntBadge=function(){const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=ntS().l+mlS().l;b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};

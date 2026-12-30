@@ -12,7 +12,7 @@ Ogni sessione lavora su **una sola area**. All'inizio leggi questo file e poi il
 |---|---|---|
 | 1. Storia | `design/storia.md` | `src/story.js`, testi in `src/dragon.js`, `src/guest.js`, frasi `q` e `NEWS` in `src/game.js` |
 | 2. Grafica | `design/grafica.md` | `src/style.css`, `src/icons.js`, `src/fx.js`, `docs/img/`, `art-raw/`, `tools/make_*.py`, `tools/cut_*.py` |
-| 3. Meccaniche | `design/meccaniche.md` | `src/game.js`, `src/battle.js`, `src/gear.js`, `src/sets.js`, `src/reclute.js`, `src/evo.js`, `src/energy.js`, `src/hell.js`, `src/daily.js`, `src/supreme.js`, `src/eventi.js`, `src/dadi.js`, `src/costumi.js`, `src/icone.js`, `src/speciali.js`, `src/buste2.js`, `src/attacchi.js`, `src/nemici_fx.js`, `src/nave.js`, `src/nave_testi.js`, `src/missioni.js`, `src/giocatore.js`, `src/traguardi.js`, `src/arena*.js` (Arena online), `src/amici.js` (amici e scheda del giocatore), `src/classifiche.js` (pagina classifiche, banner, aure, Bottega › Online), `src/premi.js` (pagina dei premi e fine settimana), `src/accesso.js` (accesso obbligatorio e diario), `src/statistiche.html` (pagina privata dei dati), `src/cloud.js`, `src/balance.js`, `src/curves.json`, `tools/sim/` |
+| 3. Meccaniche | `design/meccaniche.md` | `src/game.js`, `src/battle.js`, `src/gear.js`, `src/sets.js`, `src/reclute.js`, `src/evo.js`, `src/energy.js`, `src/hell.js`, `src/daily.js`, `src/supreme.js`, `src/eventi.js`, `src/dadi.js`, `src/prato.js` (Il Prato dei Goblin), `src/costumi.js`, `src/icone.js`, `src/speciali.js`, `src/buste2.js`, `src/attacchi.js`, `src/nemici_fx.js`, `src/nave.js`, `src/nave_testi.js`, `src/missioni.js`, `src/giocatore.js`, `src/traguardi.js`, `src/arena*.js` (Arena online), `src/amici.js` (amici e scheda del giocatore), `src/classifiche.js` (pagina classifiche, banner, aure, Bottega › Online), `src/premi.js` (pagina dei premi e fine settimana), `src/accesso.js` (accesso obbligatorio e diario), `src/statistiche.html` (pagina privata dei dati), `src/cloud.js`, `src/balance.js`, `src/curves.json`, `tools/sim/` |
 
 Se una richiesta tocca un'altra area, falla pure, ma annotalo nel documento di quell'area (sezione "Registro").
 Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con fonti).
@@ -29,7 +29,7 @@ Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con font
 ## Flusso di lavoro dopo ogni modifica
 1. `git pull` prima di iniziare (altre sessioni possono aver lavorato su altre aree).
 2. Modifica i file in `src/` (mai `docs/index.html` a mano).
-3. `python3 tools/build.py` e `tools/test/run.sh` (test automatici con Playwright: tutte le righe «err []», oggi 14).
+3. `python3 tools/build.py` e `tools/test/run.sh` (test automatici con Playwright: tutte le righe «err []», oggi 15).
 4. Commit e push su `main` (repo `enriPD13/legami-di-pietra-v2`), poi di nuovo `python3 tools/build.py` e commit "build" perché il numero di versione dipende dal numero di commit.
 5. Pubblica l'anteprima su Claude: artifact "Legami di Pietra v2" (slug in `design/README.md`) con `publish_files`, di solito solo `index.html`. Limite 512 file: se si aggiungono immagini, toglierne di obsolete.
 6. Aggiorna il documento dell'area: stato, backlog e una riga nel Registro.

@@ -104,7 +104,7 @@ let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(
 
 /* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, contano per i forzieri e per il badge del mese, non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
-const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['arn','🏛️ Arena online']];
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['pr','🌼 Il Prato dei Goblin'],['arn','🏛️ Arena online']];
 const QX=[
  {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
  {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
@@ -125,6 +125,11 @@ const QX=[
  {k:'ml_tor',x:'ml',t:'Libera il Mulinello',n:1,rw:{k:'pes',v:1}},
  {k:'ml_cave',x:'ml',t:'Porta un\'eroina in una grotta',n:1,rw:{k:'fic',v:10}},
  {k:'ml_climb',x:'ml',t:'Sali di {n} caselle sul sentiero',n:30,rw:{k:'fic',v:20}},
+ {k:'pr_win',x:'pr',t:'Fai fiorire un prato',n:1,rw:{k:'fic',v:15}},
+ {k:'pr_open',x:'pr',t:'Scopri {n} caselle del prato',n:60,rw:{k:'dia',v:10}},
+ {k:'pr_flag',x:'pr',t:'Segna {n} goblin con la bandierina',n:8,rw:{k:'fic',v:10}},
+ {k:'pr_ab',x:'pr',t:'Usa {n} abilità nel prato',n:2,rw:{k:'en',v:10}},
+ {k:'pr_clean',x:'pr',t:'Fai fiorire un prato senza svegliare goblin',n:1,rw:{k:'fic',v:25}},
  {k:'ar_gio',x:'arn',t:'Gioca {n} sfide nell\'Arena',n:3,rw:{k:'dia',v:15}},
  {k:'ar_raid',x:'arn',t:'Affronta il boss settimanale',n:1,rw:{k:'hg',v:3}},
  {k:'ar_vsw',x:'arn',t:'Vinci una sfida VS',n:1,rw:{k:'dia',v:20}},
@@ -133,7 +138,7 @@ const QX=[
  {k:'ar_rec',x:'arn',t:'Gioca {n} corse di Fast & Furious',n:2,rw:{k:'whg',v:3}},
  {k:'ml_vetta',x:'ml',t:'Porta un\'eroina in Vetta',n:1,rw:{k:'pes',v:2}}];
 QX.forEach(q=>{const id=q.k+'#x';QBY[id]={...q,id,g:1}});
-const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':g==='arn'?typeof arnOk==='function'&&arnOk():typeof ntS==='function';
-{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml'],['arn']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
-  [['nave',4],['nt',3],['ml',3],['arn',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':g==='pr'?typeof prS==='function':g==='arn'?typeof arnOk==='function'&&arnOk():typeof ntS==='function';
+{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml'],['pr'],['arn']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
+  [['nave',4],['nt',3],['ml',3],['pr',3],['arn',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
    L.slice(0,n).forEach(id=>s.list.push({id,k:QBY[id].k,p:0,c:0,x:g}))});s.xd=s.day;save()}return s}}
