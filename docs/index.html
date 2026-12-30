@@ -2022,14 +2022,16 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .spxfr.fr-alloro{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#2f8a3a,#c6ff9a,#2f8a3a,#c6ff9a,#2f8a3a)!important}.spxfr.fr-fulmine{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ffe14a,#22b8ff,#ffe14a,#22b8ff,#ffe14a)!important}.spxfr.fr-titano{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ff4a3a,#5a0a10,#ffb07a,#5a0a10,#ff4a3a)!important}
 @media (max-height:700px){.arc{min-height:112px}.arline .pt{width:50px;height:56px}.arcin small{font-size:12px}}
 @media (prefers-reduced-motion:reduce){.arc.raid .arboss,.rdh .rdb,.arflm,.ffl,.vsa,.vsd,.vsx,.arcount b{animation:none}}
+/* Eventi: fondo magenta, perché la nuova icona (clessidra dorata) spariva sul cerchio dorato */
+.orbs .o-guild{--g:radial-gradient(circle at 35% 28%,#ffe6f6 0,#ff9ad4 18%,#c8327e 55%,#560a36 100%)}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1116 · aggiornato il 30/12/2026 12:07</div>
+<div id="verTag">v2.1118 · aggiornato il 30/12/2026 12:20</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230120708';if(location.protocol==='file:')return;
+(function(){var B='20261230122005';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2044,10 +2046,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
  <div class="news"><b>Novità</b><span id="newsTxt"></span></div></div>
  <div class="side"><button type="button" data-side="missions"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z" fill="#f3dfb0"/><path d="M8 9h8M8 13h8M8 17h5" stroke="#7a4a10" stroke-width="2"/></svg><span>Missioni</span></button><button type="button" data-side="login"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="1.5" fill="#f3dfb0"/><rect x="2" y="6" width="20" height="4" rx="1" fill="#ffd36b"/><path d="M12 6v15" stroke="#c0392b" stroke-width="3"/><path d="M12 6C9 1 5 3 8 6M12 6c3-5 7-3 4 0" stroke="#c0392b" stroke-width="2" fill="none"/></svg><span>Premi</span></button></div>
  <div class="orbs">
-  <button type="button" class="orb o-battle" id="orbBattle" aria-label="Battaglia: sfide speciali"><img class="orbic" src="img/orb_battle.png" alt=""><span>Battaglia</span></button>
-  <button type="button" class="orb o-quest" id="oQuest" aria-label="Missione"><img class="orbic" src="img/orb_quest.png" alt=""><span>Missione</span></button>
-  <button type="button" class="orb o-guild soon" data-soon="1" aria-label="Gilda, prossimamente"><img class="orbic" src="img/orb_guild.png" alt=""><span>Gilda</span></button>
-  <button type="button" class="orb o-hell" aria-label="Porta degli Inferi, prossimamente"><img class="orbic" src="img/orb_hell.png" alt=""><span>Inferi</span></button>
+  <button type="button" class="orb o-battle" id="orbBattle" aria-label="Battaglia: sfide speciali"><img class="orbic" src="img/orb_battle.png?v=2" alt=""><span>Battaglia</span></button>
+  <button type="button" class="orb o-quest" id="oQuest" aria-label="Missione"><img class="orbic" src="img/orb_quest.png?v=2" alt=""><span>Missione</span></button>
+  <button type="button" class="orb o-guild soon" data-soon="1" aria-label="Gilda, prossimamente"><img class="orbic" src="img/orb_guild.png?v=2" alt=""><span>Gilda</span></button>
+  <button type="button" class="orb o-hell" aria-label="Porta degli Inferi, prossimamente"><img class="orbic" src="img/orb_hell.png?v=2" alt=""><span>Inferi</span></button>
  </div></div></section>
 
 <section id="v-map">
