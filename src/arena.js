@@ -13,7 +13,7 @@ function arnS(){if(!S.arn)S.arn={};const A=S.arn,w=hellWeek(),d=dToday();A.team=
 const arnLeft=m=>ARN_LIM[m]?Math.max(0,ARN_LIM[m]-arnS().day[m]):Infinity;
 /* paga l'energia e parte; se non basta apre la ricarica e poi riprova */
 function arnPay(m,go){const c=ARN_EN[m]||0;if(!c||window.__NOENERGY)return go();const e=enS();if(e.v<c){openEnergy(c,()=>arnPay(m,go));return}
- const w=e.v;e.v-=c;if(e.v<EN_MAX&&w>=EN_MAX)e.t=Date.now();save();enDraw();go()}
+ const w=e.v;e.v-=c;if(e.v<EN_MAX&&w>=EN_MAX)e.t=Date.now();save();enDraw();qEv('energy',c);go()}
 const arnEnd=()=>((hellWeek()+1)*7-3)*864e5;
 function arnLeftTxt(){const m=Math.max(0,Math.round((arnEnd()-Date.now())/6e4)),g=Math.floor(m/1440),h=Math.floor(m%1440/60);return g?`${g} g ${h} h`:h?`${h} h ${m%60} min`:`${m} min`}
 const arnRot=(L,w)=>L[(((w-ARN_W0)%L.length)+L.length)%L.length];

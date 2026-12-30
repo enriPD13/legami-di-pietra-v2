@@ -26,7 +26,7 @@ const QBASE=[
  {k:'equip',t:'Equipaggia {n} oggetti',n:3,rw:{k:'gold',m:.4}},
  {k:'buy',t:'Compra {n} oggetti nel Negozio',t1:'Compra un oggetto nel Negozio',n:1,rw:{k:'dia',v:5}},
  {k:'spend',t:'Spendi {n} oro',n:2000,rw:{k:'en',v:10}},
- {k:'bonus',t:'Gioca {n} battaglie speciali (mondi bonus, ospiti, drago)',t1:'Gioca una battaglia speciale (mondi bonus, ospiti, drago)',n:1,rw:{k:'dia',v:5}},
+ {k:'bonus',t:'Gioca {n} battaglie speciali (mondi bonus, Inferi, Nave, Arena)',t1:'Gioca una battaglia speciale (mondi bonus, Inferi, Nave, Arena)',n:1,rw:{k:'dia',v:5}},
  {k:'claim',t:'Ritira il premio di accesso',n:1,rw:{k:'gold',m:.4},one:1}];
 /* ogni missione esiste in 3 gradi (obiettivo ×1, ×2, ×3, premio in proporzione); tutti i premi sono triplicati */
 const QRWX=3,QPOOL=QBASE.flatMap(b=>(b.one?[1]:[1,2,3]).map(g=>{const n=b.n*g,rw={...b.rw};if(rw.v)rw.v*=g*QRWX;if(rw.m)rw.m*=g*QRWX;return{...b,id:b.k+'#'+g,g,n,rw,t:n===1&&b.t1?b.t1:b.t}}));
@@ -47,7 +47,7 @@ function qState(){const t=dToday();if(!S.qd||S.qd.day!==t||S.qd.v!==2){const rng
   for(let i=rest.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]]}
   S.qd={day:t,v:2,list:['login#1',...rest.slice(0,QN-1)].map(id=>({id,k:QBY[id].k,p:0,c:0})),ch:[0,0,0,0,0],sw:0};save()}
  return S.qd}
-const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(m=>!m.x&&qDone(m)).length;
+const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(qDone).length;
 const qReady=()=>{const s=qState();return s.list.some(m=>qDone(m)&&!m.c)||QCH.some((n,i)=>qCount()>=n&&!s.ch[i])};
 function qBadge(){document.querySelectorAll('[data-side=missions]').forEach(b=>b.classList.toggle('dot',qReady()))}
 function qEv(k,n=1){if(!S||!S.heroes)return;const s=qState();let any=0;
@@ -80,9 +80,9 @@ function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.l
   xrows=QXG.map(([g,h])=>{const r=s.list.map((m,i)=>m.x===g?rowOf(m,i):'').join('');return r?`<h4 class="qxh">${h}</h4><ul class="qlist">${r}</ul>`:''}).join('');
  return`<div class="dlw qw"><div class="clh dlh"><b>Missioni del giorno</b><button type="button" class="clx" id="qx" aria-label="Chiudi">✕</button></div>
  <div class="dlbody">
- <div class="qtop"><span><b>${n}/${QN}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
+ <div class="qtop"><span><b>${n}/${s.list.length}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
  <div class="qtrack"><div class="qline"><i style="width:${pct}%"></i></div>${chests}</div>
- <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali di Nave, Casinò e Arena sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
+ <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${s.list.length} per aprirli tutti, scegli tu quali fare. Contano anche le missioni speciali di Nave, Casinò e Arena, in fondo alla lista. Le battaglie valgono in ogni modalità, Inferi compresi. Puoi cambiare una missione al giorno (↻).</p>
  <ul class="qlist">${rows}</ul>${xrows}
  <button type="button" class="btn2 wide" id="qstars">Stelle dei capitoli</button></div></div>`}
 function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;bind()};
@@ -102,7 +102,7 @@ function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML(
 let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(b=>{qOldMissions=b.onclick;b.onclick=()=>openQuests()});
 {const rl=renderLobby;renderLobby=function(){rl();qState();qEv('login');qBadge()}}
 
-/* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, non contano per i forzieri e non si possono cambiare) ----
+/* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, contano per i forzieri e per il badge del mese, non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
 const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['arn','🏛️ Arena online']];
 const QX=[

@@ -42,7 +42,7 @@ function tgRw(g){const L=[[{k:'dia',v:10},{k:'gold',m:1}],[{k:'dia',v:20},{k:'go
  [{k:'dia',v:50},{k:'card',v:[5,5]},{k:'item',v:2}],[{k:'dia',v:80},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'item',v:3}],
  [{k:'dia',v:120},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'item',v:4},{k:'whg',v:3}],[{k:'dia',v:200},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'item',v:5}],
  [{k:'dia',v:300},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'card',v:[5,5]},{k:'item',v:5},{k:'whg',v:5}]][g-1];return L.map(qRw)}
-const tgReady=()=>TG.some(a=>tgTier(a)>tgGot(a))||(()=>{const T=tgMo(),k=tgMk();return!T.mb[k]&&(T.mo[k]||0)>=TGM_GOAL})();
+const tgReady=()=>TG.some(a=>tgTier(a)>tgGot(a))||(()=>{const T=tgMo(),k=tgPk();return!T.mb[k]&&(T.mo[k]||0)>=TGM_GOAL})();
 /* badge: esagono del colore dell'ultimo grado raggiunto (grigio spento se nessuno) */
 function tgBadge(a,big){const g=tgTier(a),c=g===8?'#ff2a6a':g?RK[g-1].c:'#4a4560';
  return`<svg class="tgb${g?'':' off'}${g===8?' rb':''}${big?' big':''}" viewBox="0 0 48 52"><polygon points="24,2 45,14 45,38 24,50 3,38 3,14" fill="${c}" stroke="#000" stroke-width="2"/><polygon points="24,8 40,17 40,35 24,44 8,35 8,17" fill="#0006"/>
@@ -56,6 +56,8 @@ let tgTab='p';/* pagina aperta: p = Premi, m = Badge mensili */
 const TGM_GOAL=300,TGM_FROM='2026-12';/* primo badge mensile *//* missioni giornaliere da completare nel mese per il badge mensile */
 const tgMk=()=>{const d=new Date(dToday()*864e5);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')};
 function tgMo(){const t=tgS();if(!t.mo)t.mo={};if(!t.mb)t.mb={};return t}
+/* mese da mostrare: uno completato e non ancora ritirato (anche se il mese è finito), altrimenti quello in corso */
+const tgPk=()=>{const T=tgMo();return Object.keys(T.mo).sort().find(k=>T.mo[k]>=TGM_GOAL&&!T.mb[k])||tgMk()};
 const tgMRw=()=>[{k:'dia',v:150},{k:'card',v:[5,5]},{k:'item',v:4}].map(qRw);
 const tgArt=f=>typeof ARTF!=='undefined'&&ARTF.has(f)?'img/'+f:null;
 /* figura del badge: illustrazione tg_<id>.webp in una cornice del colore del grado; senza immagine, il simbolo */
@@ -63,14 +65,14 @@ function tgFig(a){const g=tgTier(a),c=g===8?'#ff2a6a':g?RK[g-1].c:'#6a6580',im=t
  return`<span class="tgf${g?'':' tgoff'}${g===8?' rb':''}" style="--tc:${c}"><span class="tgfr"></span>${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${a.ic}</i>`}<em>${(g?a.t[g-1]:nx).toLocaleString('it-IT')}</em></span>`}
 function tgMFig(k,st){const m=+k.slice(5)-1,im=tgArt('tg_m'+k.replace('-','')+'.webp')||tgArt('tg_m'+String(m+1).padStart(2,'0')+'.webp');/* tg_m202612 = dicembre 2026, poi tg_m12 generico */
  return`<span class="tgmf ${st}${im?' hasimg':''}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i>${TG_MESI[m].slice(0,3)}</i>`}</span>`}
-function tgHTML(){const T=tgMo(),mk=tgMk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=TG.reduce((x,a)=>x+tgTier(a),0),yr=+mk.slice(0,4);
+function tgHTML(){const T=tgMo(),mk=tgPk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=TG.reduce((x,a)=>x+tgTier(a),0),yr=+mk.slice(0,4);
  const years=[...new Set([yr,...Object.keys(T.mb).map(k=>+k.slice(0,4))])].sort((a,b)=>b-a);
  const cell=a=>{const g=tgTier(a);return`<button type="button" class="tga${tgGot(a)<g?' rdy':''}" data-tgo="${a.id}">${tgFig(a)}<b>${esc(a.n)}</b><small>${g} di 8</small></button>`};
  const mcell=(y,m)=>{const k=y+'-'+String(m+1).padStart(2,'0'),own=!!T.mb[k],cur=k===mk;return`<div class="tgm${cur?' cur':''}">${tgMFig(k,own?'on':'tgoff')}<b>${TG_MESI[m]}</b></div>`};
  const mrdy=mok&&!T.mb[mk],prdy=TG.some(a=>tgTier(a)>tgGot(a));
  return`<div class="tgpage"><div class="tgh"><button type="button" class="ntclose" id="tgx" aria-label="Chiudi">‹</button><h2>Traguardi</h2><span class="tgtot">🏆 ${tot}/${TG.length*8}</span></div>
  <div class="tgtabs" role="tablist">${[['p','Premi',prdy],['m','Badge mensili',mrdy]].map(([k,n,d])=>`<button type="button" role="tab" aria-selected="${tgTab===k}" class="${tgTab===k?'on':''}${d?' dot':''}" data-tgt="${k}">${n}</button>`).join('')}</div>
- ${tgTab==='m'?`<section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere entro fine mese per il badge del mese e un premio.</small>
+ ${tgTab==='m'?`<section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere, di qualsiasi modalità, entro fine mese per il badge del mese e un premio.</small>
   <div class="qbar"><i style="width:${Math.min(100,mv/TGM_GOAL*100)}%"></i><span>${Math.min(mv,TGM_GOAL)} / ${TGM_GOAL}</span></div>
   ${mrdy?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔</span>':''}</div></section>
  ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>y+'-'+String(m+1).padStart(2,'0')>=TGM_FROM?mcell(y,m):'').join('')}</div>`).join('')}`
@@ -90,7 +92,7 @@ async function tgClaim(ids){const list=[],cards=[];for(const id of ids){const a=
 function tgOpen(){const ov=$('pkov');let sc=0;const draw=(det)=>{const pg=ov.querySelector('.tgpage');if(pg)sc=pg.scrollTop;ov.innerHTML=tgHTML()+(det?tgDet(TGB[det]):'');ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.tgpage').scrollTop=sc;
   $('tgx').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';tgDraw()};
   if($('tgall'))$('tgall').onclick=async()=>{await tgClaim(TG.filter(a=>tgGot(a)<tgTier(a)).map(a=>a.id));draw()};
-  if($('tgmgo'))$('tgmgo').onclick=async()=>{const T=tgMo(),k=tgMk();if(T.mb[k]||(T.mo[k]||0)<TGM_GOAL)return;T.mb[k]=1;save();const L=tgMRw(),cards=[];for(const r of L){const c=await giveRw(r);if(c)cards.push(c)}save();setGold();await rwPop(L,'Badge di '+TG_MESI[+k.slice(5)-1]+'!');if(cards.length)await cardReveal(cards,{title:'Premio del mese',chest:1});draw()};
+  if($('tgmgo'))$('tgmgo').onclick=async()=>{const T=tgMo(),k=tgPk();if(T.mb[k]||(T.mo[k]||0)<TGM_GOAL)return;T.mb[k]=1;save();const L=tgMRw(),cards=[];for(const r of L){const c=await giveRw(r);if(c)cards.push(c)}save();setGold();await rwPop(L,'Badge di '+TG_MESI[+k.slice(5)-1]+'!');if(cards.length)await cardReveal(cards,{title:'Premio del mese',chest:1});draw()};
   ov.querySelectorAll('[data-tgt]').forEach(b=>b.onclick=()=>{tgTab=b.dataset.tgt;sc=0;const pg=ov.querySelector('.tgpage');if(pg)pg.scrollTop=0;draw()});
   ov.querySelectorAll('[data-tgo]').forEach(b=>b.onclick=()=>draw(b.dataset.tgo));
   if($('tgdx'))$('tgdx').onclick=()=>draw();
@@ -102,3 +104,11 @@ function tgCheck(){TG.forEach(a=>{const g=tgTier(a);if(g>(tgNote[a.id]??tgGot(a)
 {const hp=hellPay;hellPay=function(f){const r=hp(f);const st=tgS().st;st.hell=Math.max(st.hell||0,f);save();tgCheck();return r}}
 {const p=plXP;plXP=function(n,w){p(n,w);tgCheck()}}
 {const rl=renderLobby;renderLobby=function(){rl();tgS();TG.forEach(a=>{if(tgNote[a.id]==null)tgNote[a.id]=tgTier(a)});tgDraw()}}
+/* regalo una tantum: Inferi, Nave e Arena non facevano avanzare le missioni, quindi chi giocava già riceve i punti che mancano al badge di dicembre 2026 */
+function tgGift(){const T=tgMo(),k='2026-12';if(T.g2612)return T.g2612===1;const mk=tgMk(),v=T.mo[k]||0;
+ if(!(tgS().st.mis>0)||mk>'2027-01'||T.mb[k]||v>=TGM_GOAL){T.g2612=2;save();return false}
+ T.g2612=1;T.gn=TGM_GOAL-v;T.mo[k]=TGM_GOAL;save();return true}
+{const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{if(!window.__NODRAGON&&tgGift())setTimeout(()=>{const T=tgMo();
+ if(T.g2612!==1||!$('v-lobby').classList.contains('on')||$('modal').classList.contains('on')||$('pkov').classList.contains('on')||document.body.classList.contains('inbattle'))return;/* riprova al prossimo passaggio dalla Principale */
+ T.g2612=2;save();$('modalBox').innerHTML=`<h2>Un regalo per te</h2><p>Le battaglie di Inferi, Nave e Arena non facevano avanzare le missioni del giorno. Ora contano tutte.</p><p>Per scusarci ricevi <b>${T.gn} punti missione</b>: il badge di dicembre è completo.</p><div class="row2"><button type="button" class="btn2" id="cls">Più tardi</button><button type="button" class="btn" id="tgGo">Ritira il badge</button></div>`;
+ $('modal').classList.add('on');$('cls').onclick=closeModal;$('tgGo').onclick=()=>{closeModal();tgTab='m';tgOpen()}},900)}catch(e){}return r}}

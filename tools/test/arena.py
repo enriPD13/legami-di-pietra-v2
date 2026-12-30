@@ -55,6 +55,11 @@ async def m():
   f=json.loads(await ev("JSON.stringify([S.arn.wk.ff,FT.t,moves])"));print('FF:',f);ok(f[0]['best']>=f[2]*1500>0,'FF: tempo')
   # server che rifiuta: il punteggio resta in attesa, poi parte
   await ev("window.__DENY=1;arnPush('vs-'+hellWeek(),999,'x',1);0");await pg.wait_for_timeout(100);a=await ev("Object.keys(S.arn.pend).length");await ev("window.__DENY=0;arnFlush();0");await pg.wait_for_timeout(100);ok(a==1 and await ev("Object.keys(S.arn.pend).length")==0,'invio in attesa')
+  # missioni del giorno: contano anche Inferi, Nave e Arena; le speciali valgono per i forzieri; regalo del badge
+  q=json.loads(await ev("""(()=>{const s=qState(),o=JSON.stringify(s.list);const mk=k=>({id:k+'#3',k,p:0,c:0});s.list=['win','kill','bonus','skill'].map(mk).concat({id:'ar_ff#x',k:'ar_ff',p:1,c:0,x:'arn'});
+   hellBuild();HR={f:1,hp:null,d:0};hellGo(1);BS.skill=5;finish(true,false);const a=s.list.map(m=>m.p),n=qCount();$('over').classList.remove('on');HR=null;show('lobby');
+   const T=tgMo();tgS().st.mis=5;T.mo['2026-12']=40;delete T.g2612;delete T.mb['2026-12'];const g=tgGift(),v=T.mo['2026-12'],p=tgPk();T.g2612=2;s.list=JSON.parse(o);save();return JSON.stringify({a,n,g,v,p})})()"""));print('missioni:',q)
+  ok(q['a'][0]==1 and q['a'][1]>0 and q['a'][2]==1 and q['a'][3]==5 and q['n']==1,'missioni dagli Inferi');ok(q['g'] and q['v']==300 and q['p']=='2026-12','regalo badge')
   # boss: 3 al giorno; VS e FF: senza limiti ma con l'energia
   await ev("S.arn.day.raid=3;S.arn.day.ff=50;0");ok(await ev("arnLeft('raid')")==0,'limite del boss');ok(await ev("arnLeft('ff')>100"),'FF senza limiti')
   en=await ev("(()=>{const o=window.__NOENERGY;window.__NOENERGY=0;let n=0;enS().v=7;arnPay('vs',()=>n++);const a=enS().v;arnPay('vs',()=>n++);const m=$('modal').classList.contains('on');closeModal();enS().v=150;window.__NOENERGY=o;return n+'-'+a+'-'+m})()");ok(en=='1-2-true','energia: '+en)

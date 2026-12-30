@@ -129,7 +129,7 @@ function ffPage(){const F=arnFB(),W=arnS().wk.ff,T=arnTeam('ff');let sel=W.d>=0?
 /* ================= FINE PARTITA ================= */
 function arnFinish(win,retired){const m=stage.arena,box=$('overIn'),A=arnS(),W=A.wk;let h='',say=null,again=null;$('splash').classList.remove('on');
  const fr=m==='vs'&&VS.fr;if(!fr){qEv('ar_gio');plXP(15)}
- if(m==='ff'){const ms=Math.round(FT.t),D=ARN_FD[FT.d],old=W.ff.best;qEv('ar_rec');if(win){W.ff.ok++;qEv('ar_ff');qEv('win');qEv('boss');const rec=!old||ms<old;if(rec){W.ff.best=ms;arnPush(arnTab.ff(hellWeek(),FT.d),ffScore(ms),arnTime(ms),W.ff.n)}
+ if(m==='ff'){const ms=Math.round(FT.t),D=ARN_FD[FT.d],old=W.ff.best;qEv('ar_rec');if(win){W.ff.ok++;qEv('ar_ff');const rec=!old||ms<old;if(rec){W.ff.best=ms;arnPush(arnTab.ff(hellWeek(),FT.d),ffScore(ms),arnTime(ms),W.ff.n)}
    const g=Math.round(goldRw(.8*D.rw)/50)*50;S.gold+=g;setGold();h=`<h2>${rec?'Nuovo record!':'Traguardo!'}</h2><div class="artm${rec?' rec':''}">${arnTime(ms)}</div>${old?`<p class="note">${rec?`Hai tolto ${arnTime(old-ms)} al tuo record`:`Il tuo record resta ${arnTime(old)}: +${arnTime(ms-old)}`}</p>`:'<p class="note">Il tuo primo tempo della settimana è in classifica.</p>'}
    <ul class="rew"><li>Tempo per decidere<b>${arnTime(Math.max(0,ms-moves*ARN_COST.move-BS.skill*ARN_COST.skill))}</b></li><li>${moves} mosse<b>+${arnTime(moves*ARN_COST.move)}</b></li>${BS.skill?`<li>${BS.skill} abilità<b>+${arnTime(BS.skill*ARN_COST.skill)}</b></li>`:''}<li>Oro<b>+${fmt(g)}</b></li></ul>`;say=ARN_WIN}
   else{h=`<h2>${retired?'Ritirata':'Fuori pista'}</h2><p class="note">Senza vittoria il tempo non vale. ${old?`Il tuo record resta ${arnTime(old)}.`:''}</p>`;say=ARN_LOSE}again=()=>ffStart(FT.d)}
@@ -139,7 +139,7 @@ function arnFinish(win,retired){const m=stage.arena,box=$('overIn'),A=arnS(),W=A
    <ul class="rew"><li>Totale della settimana<b>${arnBig(W.raid.dmg)}</b></li><li>Vita tolta al boss<b>${(d/R0.h*100).toLocaleString('it-IT',{maximumFractionDigits:2})}%</b></li><li>Oro<b>+${fmt(g)}</b></li></ul>${kill?ARN_KILL.map(arnLine).join(''):''}`;
   if(!kill)say=win||d>best?ARN_WIN:ARN_LOSE;again=rdStart;if(kill)burst(240,200,'#ffd36b',60,10)}
  if(m==='vs'){const o=VS.op,p=VS.s.map(q=>Math.max(0,q.team.hp)/q.team.max),dn=1-p[1];let pts=0;
-  if(!fr){pts=win?vsPts(VS.mp,o.pow)+Math.round(10*p[0]):retired?0:5+Math.round(10*dn);W.vs.pts+=pts;if(win)W.vs.w++;else W.vs.l++;vsPush();qEv('ar_vs');if(win){qEv('ar_vsw');qEv('win');arnCard('cinisca')}
+  if(!fr){pts=win?vsPts(VS.mp,o.pow)+Math.round(10*p[0]):retired?0:5+Math.round(10*dn);W.vs.pts+=pts;if(win)W.vs.w++;else W.vs.l++;vsPush();qEv('ar_vs');if(win){qEv('ar_vsw');arnCard('cinisca')}
    if(!o.ghost&&!/^bot/.test(o.uid)&&arnOn()&&OL.set){OL.set(`arena/${hellWeek()}/squadre/${o.uid}/difese/${OLU.uid}_${dToday()}_${Math.min(999,A.day.vs)}`,{nome:olS().nome,e:pfAv(),win:!win,ts:1}).catch(e=>console.warn('difesa',e))}
    vsFind(1)}
   h=`<h2>${win?'Vittoria!':retired?'Ritirata':'Sconfitta'}</h2><p class="note">${esc(o.nome)} · round ${Math.min(VS.round,VS_MAX)}</p>${fr?'':`<div class="artm">+${pts}<small> punti</small></div>`}
@@ -195,3 +195,12 @@ function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!
  ['🏆','Classifiche e premi','Tre classifiche che ripartono ogni lunedì. I premi dipendono dalla posizione: oro, diamanti, copie, carte; sul podio anche cornici, titoli e carte esclusive.'],
  ['🔐','Account','Per giocare nell\'Arena serve l\'accesso con Google e un nome pubblico. Gli altri vedono solo nome, immagine e squadra.']]})}
 NEWS.unshift('Arena online: boss settimanale, sfide VS e Fast & Furious, con classifiche e premi');
+/* ================= MISSIONI DEL GIORNO: contano le battaglie di TUTTE le modalità (30/12/2026) =================
+   Inferi, Nave (rotte e taglie) e Arena chiudono la partita con un «finish» proprio e saltavano finishShow, dove missioni.js registra
+   i risultati. Questo gancio sta fuori da tutti gli altri. Allenamento VS e ritirate non contano. */
+{const fi=finish;finish=function(win,retired){const st=stage;
+ if(st&&(st.hell||st.nv||st.nvt||st.arena)&&qTok&&!retired&&!(st.arena==='vs'&&VS&&VS.fr)){qTok=0;try{
+  const vs=st.arena==='vs',F=st.waves.flat(),k=vs?.5:1,/* in VS metà delle mosse sono dell'avversario */w=win&&(st.arena!=='raid'||!!(RD&&RD.kill)),hp=team&&team.max?team.hp/team.max:0;
+  const n1=Math.round((BS.skill||0)*k),n2=Math.round((BS.weak||0)*k);if(n1)qEv('skill',n1);if(n2)qEv('weak',n2);qEv('bonus');
+  if(w){qEv('win');if(st.boss||F.some(q=>EN[q.k]&&EN[q.k].boss))qEv('boss');if(st.par&&moves<=st.par)qEv('par');if(hp>.5)qEv('hp50');if(!vs&&(BS.chain||0)>=6)qEv('chain6');qEv('kill',vs?4:Math.max(1,F.length))}}catch(e){console.warn('missioni',e)}}
+ return fi.apply(this,arguments)}}

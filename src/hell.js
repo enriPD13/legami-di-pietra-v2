@@ -51,7 +51,7 @@ function hellChance(d,f){const R=hellRef2(),P=pwTeam(hellX(d,f)),r=Math.sqrt((R.
 const hellChanceTxt=p=>p>=.85?'Molto alta':p>=.6?'Alta':p>=.35?'Media':p>=.15?'Bassa':'Molto bassa';
 function hellGo(f){const i=STAGES.findIndex(s=>s.id==='hell-'+HR.d+'-'+f);const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
 function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){openEnergy(HELL_COST,hellStartRun);return}
- if(!window.__NOENERGY){e.v-=HELL_COST;if(e.v<EN_MAX&&e.v+HELL_COST>=EN_MAX)e.t=Date.now();save();enDraw()}
+ if(!window.__NOENERGY){e.v-=HELL_COST;if(e.v<EN_MAX&&e.v+HELL_COST>=EN_MAX)e.t=Date.now();save();enDraw();qEv('energy',HELL_COST)}
  hellBuild();HR={f:1,hp:null,d:hellDsel()};$('pkov').classList.remove('on');hellGo(1)}
 /* la vita si conserva tra i piani */
 {const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
