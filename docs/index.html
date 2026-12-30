@@ -1919,14 +1919,111 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 @media (max-height:760px){.hellp .hlad{overflow-y:auto;grid-template-rows:96px;grid-auto-rows:46px;-webkit-overflow-scrolling:touch}
  .bonp .hlad{grid-template-rows:none;grid-auto-rows:60px}.hellp .hdiff+.sub{height:auto!important;font-size:11px}}
 .hellp .hdiff+.sub{height:4.2em;flex:none}.hrow .hin>*{padding-right:3px;box-sizing:border-box}
+/* ================= ARENA ONLINE (arena*.js) ================= */
+/* home: sei cerchi (Battaglia, Missione, Eventi, Arena, Nave, Inferi) */
+.o-arena{--g:radial-gradient(circle at 35% 28%,#eafff0 0,#8af0a8 18%,#1f9a5a 55%,#06381f 100%);left:47%;top:64%;width:min(104px,21cqh);height:min(104px,21cqh)}
+.o-arena .orbic{width:78%;height:78%}.o-arena.lk{filter:saturate(.35) brightness(.7)}.o-arena.lk::after{content:"🔒";position:absolute;right:-2px;top:-4px;font-size:20px;filter:drop-shadow(0 2px 2px #000)}
+.o-arena.dot::before{content:"";position:absolute;right:6px;top:4px;width:18px;height:18px;border-radius:50%;background:#ff2a4a;border:2px solid #fff;box-shadow:0 0 8px #ff2a4a;z-index:2}
+.orbs{height:min(436px,calc(100cqh - 205px))!important}
+.orbs .o-battle{top:17%;left:20%}.orbs .o-quest{top:20%;left:57%}.orbs .o-guild{top:57%;left:16%}.orbs .o-ship{top:54%;left:83%}.orbs .o-arena{top:63%;left:49%}.orbs .o-hell{top:83%;left:80%}.orbs .o-hell span{font-size:17px}
+.orbs .o-guild{width:min(88px,18cqh)!important;height:min(88px,18cqh)!important}.orbs .o-hell{width:min(84px,17cqh)!important;height:min(84px,17cqh)!important}
+/* schermi bassi (iPhone SE): Inferi a sinistra sotto Eventi, Nave sotto la colonna dei pulsanti */
+@container (max-height:640px){.orbs .o-guild{top:50%}.orbs .o-hell{top:82%;left:16%}.orbs .o-arena{top:68%;left:48%}.orbs .o-ship{top:86%;left:82%}}
+/* pagina a schermo intero */
+.pkov.on:has(.arw){display:block}.pkov:has(.arw){padding:0;overflow:hidden;touch-action:auto;background:#0c0718}
+.arw{--ac:#ffd36b;--ac2:#fff0c4;position:absolute;inset:0;margin:0 auto;max-width:560px;display:flex;flex-direction:column;color:#f3ecff;background:radial-gradient(120% 46% at 50% 0%,color-mix(in srgb,var(--ac) 30%,#1a1034),#120b22 70%,#0a0614)}
+.arw button{touch-action:manipulation}
+.arh{flex:none;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 8px) 12px 6px}
+.arh h2{margin:0;font:400 clamp(17px,5.2vw,23px)/1.1 Metamorphous,Nunito,sans-serif;text-transform:uppercase;font-synthesis:none;-webkit-text-stroke-width:.03em;color:var(--ac2);text-align:left}
+.arbk{width:44px;height:44px;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--ac) 60%,transparent);background:#0006;color:#fff;font:900 26px/1 Nunito;cursor:pointer;padding:0}.arw:not(.ar-home) .arbk{font-size:38px;padding-bottom:6px}
+.arcd{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;padding:5px 10px;border-radius:12px;background:#0007;white-space:nowrap}.arcd small{font:700 11px Nunito;color:#cdb8ff}.arcd b{font:900 15px Nunito;color:#fff}
+.arb{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:4px 12px 16px;display:flex;flex-direction:column;gap:12px}
+.arb>*{flex:none}
+.arf{flex:none;display:flex;gap:8px;padding:10px 12px calc(12px + env(safe-area-inset-bottom) + var(--sb,0px)*.4);background:linear-gradient(#0a061400,#0a0614e0 30%)}
+.arf .btn2{flex:1;padding:0 6px;font-size:14px}.argo{flex:1;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;font-size:18px}.argo small{font:700 12px Nunito;opacity:.8}
+.arfn{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;font:700 13px/1.25 Nunito;text-align:center;color:#e4d8ff}
+.arline{display:flex;gap:10px;align-items:center;text-align:left}.arline.r{flex-direction:row-reverse}
+.arline .pt{flex:none;width:62px;height:70px;border-radius:12px;margin:0;position:static}.arline .pt.cut{background-color:transparent}.arline .pt.svg svg{width:100%;height:100%}
+.arline p{position:relative;flex:1;margin:0;padding:9px 12px;border-radius:14px;background:#fff;color:#241640;font:700 13.5px/1.32 Nunito}
+.arline p b{display:block;font:900 11.5px Nunito;color:#8a3a10}.arline .cit{color:#6a2a9a}
+.arline p::before{content:"";position:absolute;top:50%;left:-7px;margin-top:-7px;border:7px solid transparent;border-right-color:#fff;border-left:0}.arline.r p::before{left:auto;right:-7px;border:7px solid transparent;border-left-color:#fff;border-right:0}
+.arlog{display:flex;flex-direction:column;gap:2px;width:100%;padding:11px 14px;border-radius:14px;border:1.5px solid #6ad0ff;background:#0d2a44;color:#fff;text-align:left;cursor:pointer}.arlog b{font:900 16px Nunito;color:#bfe9ff}.arlog small{font:600 12.5px/1.3 Nunito}
+.arlog.win{border-color:#ffd36b;background:#4a3208}.arlog.win b{color:#ffe7a8}
+/* tre schede */
+.arcs{display:flex;flex-direction:column;gap:12px;flex:1 1 auto;min-height:0}
+.arc{position:relative;flex:1 1 150px;min-height:136px;max-height:220px;border-radius:20px;overflow:hidden;border:2.5px solid var(--ac);cursor:pointer;text-align:left;color:#fff;padding:0;
+ background:linear-gradient(90deg,color-mix(in srgb,var(--ac) 45%,#0a0414) 0%,color-mix(in srgb,var(--ac) 30%,#0a041499) 40%,#0000 74%),var(--bg) center 60%/cover;box-shadow:0 6px 18px #000a,0 0 16px color-mix(in srgb,var(--ac) 45%,transparent)}
+.arc:active{transform:scale(.985)}.arc.vs .arcin{width:52%}
+/* le finestre (squadra, premi, regole, classifiche) stanno sopra la pagina dell'Arena */
+body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{position:relative}
+.arcin{position:absolute;left:16px;top:0;bottom:0;width:62%;display:flex;flex-direction:column;justify-content:center;gap:3px;text-shadow:0 2px 4px #000,0 0 10px #000a;z-index:2}
+.arcin em{font:800 12.5px Nunito;color:var(--ac2)}.arcin b{font:400 clamp(19px,5.9vw,26px)/1.08 Metamorphous,Nunito,sans-serif;font-synthesis:none;-webkit-text-stroke-width:.03em;text-transform:uppercase}
+.arcin small{font:700 13px/1.25 Nunito}.arcr{margin-top:5px;font:800 13px/1.2 Nunito;color:#ffe7a8}.arcr .arpos{display:inline;font:900 15px Nunito;color:#fff;-webkit-text-stroke-width:0;background:#0008;padding:1px 7px;border-radius:9px;margin-right:3px}
+.arcart{position:absolute;inset:0;pointer-events:none}.arcart .arboss{position:absolute;right:2%;bottom:-3%;width:44%;height:104%;background:center bottom/contain no-repeat;filter:drop-shadow(0 4px 6px #000)}
+.arc.raid .arboss{filter:drop-shadow(0 0 7px #ff3a1a) drop-shadow(0 0 16px #ff2a1a) contrast(1.1) saturate(1.15);animation:arrage 2.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes arrage{50%{transform:scale(1.045)}}
+.arc.vs .archi{position:absolute;bottom:2%;width:28%;height:88%;border:0;background-color:transparent;background-size:contain;background-position:center bottom;border-radius:0;box-shadow:none;filter:drop-shadow(0 4px 5px #000)}.arc.vs .archi.a{right:25%}.arc.vs .archi.b{right:1%;transform:scaleX(-1)}
+.arcp{position:absolute;right:10px;top:9px;z-index:2;background:#0009;border-radius:10px;padding:6px 7px}.arpip{display:inline-flex;gap:5px}.arpip i{width:11px;height:11px;transform:rotate(45deg);border-radius:2px;background:#ffffff26;border:1px solid #ffffff55}.arpip i.on{background:var(--ac2);border-color:#fff;box-shadow:0 0 6px var(--ac2)}
+.arflm{position:absolute;inset:auto 0 0 0;height:70%;background:radial-gradient(60% 80% at 75% 100%,#ff4a1a99,#ff2a0a33 55%,#0000 75%);animation:arflm 1.7s ease-in-out infinite alternate}@keyframes arflm{to{opacity:.55}}
+/* chibi e squadra */
+.archi{display:block;width:100%;aspect-ratio:1;border-radius:12px;border:2px solid var(--c,#fff3);background:color-mix(in srgb,var(--c,#888) 24%,#140c26) center/86% no-repeat;background-size:contain}
+.arava{width:28px;height:28px;border-radius:50%;background:#2a1d4f center top/cover;border:1.5px solid #ffd36b88}
+.arteam{padding:10px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff1f}.artt{display:flex;align-items:center;gap:10px;margin-bottom:8px}.artt b{font:900 15px Nunito}.artt small{flex:1;font:700 12.5px Nunito;color:#d6c8f4}.artt .btn2{min-height:40px;font-size:13px;padding:0 14px}
+.arts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.arts span{display:flex;flex-direction:column;gap:2px;min-width:0}.arts small{font:700 11px/1.15 Nunito;text-align:center;overflow-wrap:anywhere}.arts:not(.n8) .archi{aspect-ratio:1.15}.arts .vu{opacity:.4}
+.spedh{position:relative}.spedh em{position:absolute;left:4px;top:4px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#120b22;font:900 12px Nunito}
+.arfil{display:flex;gap:6px;margin:6px 0}.arfil button{flex:1;min-height:40px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--c,#e8b85a) 60%,transparent);background:#0005;color:#fff;font:800 14px Nunito;display:flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;padding:0 4px}.arfil i{width:14px;height:16px;background:var(--c);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.arfil button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 40%,#0006)}.arfil .arau{flex:1.7;font-size:13px;color:#ffe7a8}
+.arwn{color:#ffb07a!important}
+/* titoletti, statistiche, mini classifica */
+.arh3{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 2px -4px;font:900 16px Nunito;color:var(--ac2)}.arh3 .linkb,.vsfr{font-size:13px;min-height:36px;color:#e4d8ff}
+.arst{display:flex;gap:6px}.arst>div{flex:1;display:flex;flex-direction:column;align-items:center;padding:8px 2px;border-radius:12px;background:#0006;min-width:0}.arst b{font:900 17px Nunito;color:#fff;white-space:nowrap}.arst b u{text-decoration:none;font-size:13px;opacity:.7}.arst small{font:700 11.5px/1.15 Nunito;color:#d6c8f4;text-align:center}
+.armini{display:flex;flex-direction:column;gap:4px}.armini .note{margin:4px 0}
+.olrow:has(.arava){grid-template-columns:30px 28px 1fr auto}.olrow span{min-width:0;overflow-wrap:anywhere;line-height:1.1;text-align:left}
+.armini .olrow b,.ollist .olrow b{color:#cdb8ff}.olrow b.md{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#2a1a05!important;font-size:13px;-webkit-text-stroke-width:0;justify-self:center}.olrow b.m1{background:#ffd21a}.olrow b.m2{background:#d6dde8}.olrow b.m3{background:#e0915a}.olrow b.vw{color:#7dff9a}.olrow b.vl{color:#ff8a8a}
+.oltabs{flex-wrap:wrap}#modalBox .oltabs:not(.old) button{flex:1 1 30%;min-height:40px;line-height:1.1}
+/* boss settimanale */
+.rdh,.ffh{position:relative;height:clamp(230px,36vh,330px);margin:0 -12px;overflow:hidden;background:linear-gradient(180deg,#0000 55%,#150a1f 98%),var(--bg) center 65%/cover}
+.rdb{position:absolute;right:2%;bottom:0;width:64%;height:98%;background:center bottom/contain no-repeat;filter:drop-shadow(0 6px 8px #000)}
+.rdh .rdb{filter:drop-shadow(0 0 8px #ff3a1a) drop-shadow(0 0 20px #ff2a1a) contrast(1.08);animation:arrage 2.6s ease-in-out infinite;transform-origin:50% 100%}.rdh .rdb.f2,.rdh .rdb.f3{animation-duration:1.3s;filter:drop-shadow(0 0 12px #ff2a0a) drop-shadow(0 0 30px #ff0a0a) contrast(1.2) saturate(1.3)}
+.rdn,.ffn{position:absolute;left:14px;bottom:12px;width:52%;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-shadow:0 2px 4px #000,0 0 12px #000}.rdn b,.ffn b{font:400 clamp(21px,6.6vw,30px)/1.05 Metamorphous,Nunito,sans-serif;font-synthesis:none;-webkit-text-stroke-width:.03em;text-transform:uppercase;color:#fff}.rdn small,.ffn small{font:800 13.5px Nunito;color:var(--ac2)}
+.rdf{padding:3px 10px;border-radius:9px;background:#8a1a10;font:900 12.5px Nunito;text-shadow:none}.rdf.f1{background:#a8200e}.rdf.f2{background:#c8102a}.rdf.f3{background:#7a0a8a}
+.rdbar>small{display:block;margin-top:5px;text-align:center;font:700 12.5px Nunito;color:#ffd9c8}
+.rdbi{position:relative;height:28px;border-radius:14px;background:#000a;border:2px solid #ffb07a;overflow:hidden}.rdbi i{position:absolute;inset:0 auto 0 0;background:linear-gradient(#ff9a6a,#e8202a 55%,#8a0a18);transition:width .8s cubic-bezier(.2,.8,.2,1)}.rdbi u{position:absolute;top:0;bottom:0;width:2px;background:#fff6}.rdbi span{position:absolute;inset:0;display:grid;place-items:center;font:900 13.5px Nunito;text-shadow:0 1px 3px #000}
+.rdms{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.rdm{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:12px;border:1.5px solid #ffffff22;background:#0005;color:#fff;cursor:pointer;min-height:64px}.rdm svg{width:40px;height:34px;filter:grayscale(.5) brightness(.75)}.rdm small{font:800 11.5px Nunito}.rdm.rdy{border-color:#ffd36b;background:#4a3208;box-shadow:0 0 12px #ffd36b88}.rdm.rdy svg,.rdm.got svg{filter:none}.rdm.got{opacity:.65}
+/* VS */
+.vsel{display:block;padding:9px 12px;border-radius:12px;background:color-mix(in srgb,var(--c) 22%,#0006);font:600 13px/1.35 Nunito}.vsel i{display:inline-block;width:14px;height:16px;margin-right:7px;vertical-align:-3px;background:var(--c);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.vsos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.vso{--vc:#39d06a;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 5px 10px;border-radius:16px;border:2px solid var(--vc);background:linear-gradient(color-mix(in srgb,var(--vc) 30%,#140c26),#140c26 60%);color:#fff;cursor:pointer;min-width:0}.vso.v1{--vc:#ffb21a}.vso.v2{--vc:#ff3a5a}.vso:disabled{opacity:.5}.vso:active{transform:scale(.97)}
+.vsot{font:900 12px Nunito;color:var(--vc)}.vsoc{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}.vso b{font:900 13px/1.12 Nunito;min-height:2.24em;display:grid;place-items:center;overflow-wrap:anywhere}.vso small{font:600 11px/1.2 Nunito;color:#d6c8f4;text-align:center}.vso em{font:900 17px Nunito;font-style:normal;color:#ffe27a}
+.vsin{position:fixed;inset:0;z-index:60;display:grid;grid-template-rows:1fr auto 1fr;background:#0a0614;overflow:hidden}
+.vsa,.vsd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-content:center;padding:20px 18px;text-align:center;color:#fff}.vsa{background:linear-gradient(170deg,#7a5208,#2a1a05);clip-path:polygon(0 0,100% 0,100% 88%,0 100%);animation:vsl .5s cubic-bezier(.2,.9,.2,1)}.vsd{background:linear-gradient(-10deg,#5a2a9a,#1a0a34);clip-path:polygon(0 12%,100% 0,100% 100%,0 100%);animation:vsr .5s cubic-bezier(.2,.9,.2,1)}.vsd .archi{transform:scaleX(-1)}
+.vsa b,.vsd b{grid-column:1/-1;font:400 25px/1.1 Metamorphous,Nunito,sans-serif;text-transform:uppercase;margin-top:6px}.vsa small,.vsd small{grid-column:1/-1;font:700 14px Nunito}
+.vsx{justify-self:center;margin:-34px 0;z-index:2;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:#120b22;border:4px solid #ffd36b;font:400 34px Metamorphous,Nunito,sans-serif;color:#ffd36b;box-shadow:0 0 30px #ffd36b;animation:vsx .6s .35s both cubic-bezier(.2,1.7,.4,1)}
+@keyframes vsl{from{transform:translateX(-100%)}}@keyframes vsr{from{transform:translateX(100%)}}@keyframes vsx{from{transform:scale(3);opacity:0}}
+.vsres{display:grid;gap:10px;margin:10px 0;text-align:left}.vsres b{font:900 14px Nunito}.vsres small{font:700 12px Nunito;opacity:.8}.vsres i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--c) var(--p),#ffffff1f var(--p));margin:3px 0}
+/* Fast & Furious */
+.ffh{background:linear-gradient(180deg,#0000 55%,#0f1226 98%),linear-gradient(90deg,#0a2a6a88,#0000 60%),var(--bg) center 60%/cover}
+.ffl{position:absolute;inset:0;background:repeating-linear-gradient(100deg,#0000 0 42px,#ffffff14 42px 45px,#0000 45px 96px,#7be0ff22 96px 98px);animation:ffl .9s linear infinite}@keyframes ffl{to{background-position:-198px 0}}
+.fft{font:900 clamp(31px,10vw,42px)/1.05 Nunito;font-variant-numeric:tabular-nums;color:#ffe14a}
+.ffd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ffd button{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:58px;justify-content:center;border-radius:14px;border:2px solid color-mix(in srgb,var(--dc) 55%,transparent);background:#0b0a1e;color:#fff;cursor:pointer;padding:6px 2px}.ffd b{font:900 14.5px Nunito;color:var(--dc)}.ffd small{font:700 11.5px Nunito}.ffd em{font:900 11px Nunito;font-style:normal;color:#fff}.ffd button[aria-pressed=true]{border-color:var(--dc);background:color-mix(in srgb,var(--dc) 26%,#0b0a1e);box-shadow:0 0 12px color-mix(in srgb,var(--dc) 60%,transparent)}.ffd button:disabled{opacity:.4}
+.ffi{margin:0}.ffr{list-style:none;margin:0;padding:10px 12px;border-radius:14px;background:#0006;display:grid;grid-template-columns:1fr;gap:6px;font:600 13px/1.3 Nunito}.ffr li{display:grid;grid-template-columns:54px 1fr;align-items:center}.ffr b{color:#ffe14a;font:900 14px Nunito}
+.arcount{position:fixed;inset:0;z-index:60;display:grid;place-items:center;pointer-events:none}.arcount b{font:900 150px/1 Nunito;color:#fff;-webkit-text-stroke:5px #0a2a6a;paint-order:stroke fill;text-shadow:0 0 40px #22b8ff;animation:arcn .62s cubic-bezier(.2,1.4,.4,1)}.arcount b.go{color:#ffe14a;font-size:96px}@keyframes arcn{from{transform:scale(2.2);opacity:0}}
+/* fine partita, premi */
+.arend{text-align:center}.artm{font:900 clamp(36px,12vw,52px)/1.1 Nunito;font-variant-numeric:tabular-nums;color:var(--ac2);text-shadow:0 0 24px var(--ac);margin:4px 0}.artm small{font-size:.45em}.artm.rec{animation:arcn .5s cubic-bezier(.2,1.4,.4,1)}.arend .arline{margin:10px 0}.arsv{min-height:1.3em}
+.arfin{display:flex;flex-direction:column;gap:8px;margin:12px 0}.arfr{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:10px;border-radius:14px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 14%,#140c26);text-align:left}.arfi svg{width:40px;height:40px;display:block}.arfr b{display:block;font:900 15px Nunito}.arfr small{font:700 12px Nunito;color:#e4d8ff}.arfr em{font:900 26px/1 Nunito;font-style:normal;color:var(--c);text-align:center}.arfr em small{display:block;font-size:11px}
+.arpz{display:flex;flex-direction:column;gap:8px;text-align:left}.arpr{padding:9px 11px;border-radius:12px;border-left:5px solid var(--c);background:#ffffff0d}.arpr>b{font:900 15px Nunito;color:var(--c)}.arpr span{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.arpr i{font:700 12px Nunito;font-style:normal;padding:3px 8px;border-radius:8px;background:#0007}.arpr i.ex{background:#5a3a08;color:#ffe7a8}
+.arrg{text-align:left}.arrg h3{display:flex;align-items:center;gap:8px;font:900 16px Nunito;color:#ffe7a8;margin:14px 0 4px}.arrg h3 svg{width:28px;height:28px}.arrg p{margin:0;font:600 14px/1.45 Nunito}
+.pfpill.tit{border-color:#ffd36b;color:#ffe7a8;background:#4a3208}
+.plb.fr-alloro{border:2px solid #7be07a;box-shadow:0 0 10px #7be07a99}.plb.fr-fulmine{border:2px solid #ffe14a;box-shadow:0 0 12px #22b8ff}.plb.fr-titano{border:2px solid #ff4a3a;box-shadow:0 0 12px #ff2a1a}
+.spxfr.fr-alloro{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#2f8a3a,#c6ff9a,#2f8a3a,#c6ff9a,#2f8a3a)!important}.spxfr.fr-fulmine{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ffe14a,#22b8ff,#ffe14a,#22b8ff,#ffe14a)!important}.spxfr.fr-titano{background:radial-gradient(circle,#2a1d4a 38%,transparent 40%),conic-gradient(#ff4a3a,#5a0a10,#ffb07a,#5a0a10,#ff4a3a)!important}
+@media (max-height:700px){.arc{min-height:112px}.arline .pt{width:50px;height:56px}.arcin small{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.arc.raid .arboss,.rdh .rdb,.arflm,.ffl,.vsa,.vsd,.vsx,.arcount b{animation:none}}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.0 · aggiornato il 30/12/2026 10:00</div>
+<div id="verTag">v2.1110 · aggiornato il 30/12/2026 11:29</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230100051';if(location.protocol==='file:')return;
+(function(){var B='20261230112907';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6096,14 +6193,16 @@ const RAILS=['AB4CDABCAD5DCACACACA','CDBD4C5BD4BDCADCCDAC','AAA5BCA4ACCDCAAACADA
 const START=[[12,9,4,6,1,0],[10,8,7,6,1,0],[10,8,6,5,2,1],[10,9,6,5,2,0],[8,8,6,6,3,1]];
 const BAG={sword:5,potion:3,arrow:3,bomb:5};
 const COMBO_BONUS=[.1,.2,.25,.3,.35,.4,.42,.44,.46,.48];
-const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-function drawSkill(){if(!bag.length){for(const k in BAG)for(let i=0;i<BAG[k];i++)bag.push(k);shuffle(bag)}return bag.pop()}
+/* RND: caso usato SOLO per riempire il tabellone; in Fast & Furious è un seme uguale per tutti (arena.js) */
+let RND=Math.random;
+const shuffle=(a,rn=Math.random)=>{for(let i=a.length-1;i>0;i--){const j=rn()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function drawSkill(){if(!bag.length){for(const k in BAG)for(let i=0;i<BAG[k];i++)bag.push(k);shuffle(bag,RND)}return bag.pop()}
 function fromCode(ch){if(ch==='4')return{t:'s',k:drawSkill(),sup:0,y:0,s:1};if(ch==='5')return{t:'r',y:0,s:1};return{t:'n',el:PERM['ABCD'.indexOf(ch)],y:0,s:1}}
 function pickRail(){let sk=0,rb=0;CELLS.forEach(([c,r])=>{const g=grid[c][r];if(g.s>0){if(g.t==='s')sk++;if(g.t==='r')rb++}});
  const cnt=x=>[...x].filter(ch=>ch==='4').length,cr=x=>[...x].filter(ch=>ch==='5').length;
  let pool=RAILS.filter(x=>sk===0?cnt(x)===2:sk<=2?cnt(x)===1:cnt(x)===0);if(rb>=2)pool=pool.filter(x=>cr(x)===0);if(!pool.length)pool=RAILS;
- rail=pool[Math.random()*pool.length|0];railPos=0}
-function newGem(){if(railPos>19)railPos=0;const g=fromCode(rail[railPos++]);const b=TEAM.find(u=>u.ps==='bias');if(b&&g.t==='n'&&Math.random()<.2)g.el=b.h.ps.el;return g}
+ rail=pool[RND()*pool.length|0];railPos=0}
+function newGem(){if(railPos>19)railPos=0;const g=fromCode(rail[railPos++]);const b=TEAM.find(u=>u.ps==='bias');if(b&&g.t==='n'&&RND()<.2)g.el=b.h.ps.el;return g}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const SLOTS={1:[[372,1,348]],2:[[322,.86,350],[420,.86,338]],3:[[300,.74,352],[372,.74,332],[444,.74,352]]};
 const BG=new Image();BG.src='img/bg_battle.jpg';
@@ -6114,15 +6213,15 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=21" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
-function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);S.team.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice());bag=[];
- const p=START[Math.random()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes);
+function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];const ids=stage.ids||S.team;if(stage.arena)arnSeed();else RND=Math.random;stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);ids.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice(),RND);bag=[];
+ const p=START[RND()*START.length|0],codes=[];'ABCD45'.split('').forEach((ch,k)=>{for(let q=0;q<p[k];q++)codes.push(ch)});shuffle(codes,RND);
  grid=[...Array(COLS)].map(()=>[]);CELLS.forEach(([c,r],k)=>{grid[c][r]={...fromCode(codes[k]),y:cy(c,r)-420-r*24}});
- TEAM=S.team.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:POS[i],img:ldI(HIMG[id]),lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
+ TEAM=ids.map((id,i)=>{const h=HERO[id],s=stats(h);return{h,id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:s.atk,hp:s.hp,cd:h.sk.cd,pos:(stage.pos||POS)[i],img:ldI(HIMG[id]),lunge:0,hit:0,fc:0,say:null}});if(typeof teamFilter==='function')TEAM=teamFilter(TEAM);
  {const b=1+.1*hasPs('atkbuf');TEAM.forEach(u=>u.atk=Math.round(u.atk*b))}if(typeof bondApply==='function')bondApply();guard=0;
  TEAM.forEach(u=>{const g=gearStats(u.h);u.crit=g.crit;u.cx=1.5;u.ab=g.ab.filter(a=>a.t==='a').map(a=>({...a,c:a.cd}));u.pf={};g.ab.filter(a=>a.t==='p').forEach(a=>u.pf[a.fx]=(u.pf[a.fx]||0)+(a.v||1));if(u.pf.deadly)u.cx=u.pf.deadly;u.cd=Math.max(0,u.cd-g.rapid)});
- GT={...teamGear(S.team),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
- const mx=TEAM.reduce((a,u)=>a+u.hp,0);team={hp:mx,max:mx};wave=0;moves=0;BS={combo:0,chain:0,skill:0,weak:0,hp:100};supReset();combo=-1;chain=[];parts=[];texts=[];fx=[];loadWave();
- $('over').classList.remove('on');busy=false;if(stage.gim&&stage.gim.start)applyGim(...stage.gim.start);ensureMove();float(240,200,'Ondata 1 / '+stage.waves.length,'#fff',1);if(!running){running=true;lastTs=0;fAcc=0;requestAnimationFrame(loop)}
+ GT={...teamGear(ids),guard:1,regen:0,evade:0,revive:0,used:0};TEAM.forEach(u=>{if(u.pf.guard)GT.guard*=1-u.pf.guard;if(u.pf.regen)GT.regen+=u.pf.regen;if(u.pf.evade)GT.evade+=u.pf.evade;if(u.pf.revive)GT.revive=Math.max(GT.revive,u.pf.revive)});
+ const mx=TEAM.reduce((a,u)=>a+u.hp,0);team={hp:mx,max:mx};wave=0;moves=0;BS={combo:0,chain:0,skill:0,weak:0,hp:100};supReset();combo=-1;chain=[];parts=[];texts=[];fx=[];if(stage.arena)arnReady();loadWave();
+ $('over').classList.remove('on');busy=false;if(stage.gim&&stage.gim.start)applyGim(...stage.gim.start);ensureMove();if(!stage.arena)float(240,200,'Ondata 1 / '+stage.waves.length,'#fff',1);if(!running){running=true;lastTs=0;fAcc=0;requestAnimationFrame(loop)}
  const quip=()=>{const u=TEAM[Math.random()*TEAM.length|0];if(u&&u.h.q)say(u,u.h.q[Math.random()*u.h.q.length|0])};const st=STORY[stage.id];if(st&&st.pre&&!S.seen[stage.id+'p']){busy=true;playDialog(st.pre).then(()=>{S.seen[stage.id+'p']=1;save();busy=false;quip()})}else setTimeout(quip,600)}
 const DIRS={even:{N:[0,-1],S:[0,1],NE:[1,-1],SE:[1,0],NW:[-1,-1],SW:[-1,0]},odd:{N:[0,-1],S:[0,1],NE:[1,0],SE:[1,1],NW:[-1,0],SW:[-1,1]}};
 const inB=(c,r)=>c>=0&&c<COLS&&r>=0&&r<rowsOf(c);
@@ -6136,7 +6235,7 @@ function canAdd(p){const L=chain[chain.length-1];if(!nb(...L).some(q=>same(q,p))
  if(g.t==='s'){const sk=chain.map(G).filter(q=>q.t==='s');return!sk.length||sk.every(q=>q.k===g.k)}if(g.t==='r'||lg.t==='r')return true;const col=chainColor(chain);return col===null||col===g.el}
 cv.addEventListener('pointerdown',ev=>{if(busy)return;const[x,y]=pos(ev);
  if(y<400){const fi=foes.findIndex(f=>!f.dead&&Math.abs(x-f.x)<f.h*.35&&y>f.y-f.h&&y<f.y+10);if(fi>=0){target=fi;burst(foes[fi].x,foes[fi].y-foes[fi].h/2,'#fff',10,3);return}
-  const h=TEAM.find(h=>Math.abs(x-h.pos[0])<38&&y>h.pos[1]-105&&y<h.pos[1]+8);if(h){if(h.cd>0)float(h.pos[0],h.pos[1]-110,'Pronta tra '+h.cd,'#fff');else useSkill(h)}return}
+  const hk=stage.hs||1,h=TEAM.slice().sort((a,b)=>b.pos[1]-a.pos[1]).find(h=>Math.abs(x-h.pos[0])<38*hk&&y>h.pos[1]-105*hk&&y<h.pos[1]+8);if(h){if(h.cd>0)float(h.pos[0],h.pos[1]-110*hk,'Pronta tra '+h.cd,'#fff');else useSkill(h)}return}
  const p=pick(x,y);if(p){const g0=G(p);if(g0.t==='x'||g0.lk>0||(typeof nfxBlock==='function'&&nfxBlock(g0))){burst(cx(p[0]),cy(...p),'#fff',6,2);return}drag=true;chain=[p];cv.setPointerCapture(ev.pointerId)}});
 cv.addEventListener('pointermove',ev=>{if(!drag)return;const p=pick(...pos(ev));if(!p)return;const L=chain[chain.length-1];if(same(p,L))return;
  if(chain.length>1&&same(chain[chain.length-2],p)){chain.pop();return}if(canAdd(p))chain.push(p)});
@@ -6152,7 +6251,7 @@ cv.addEventListener('pointercancel',()=>{drag=false;chain=[]});
 $('retire').onclick=()=>{if(busy&&!$('over').classList.contains('on'))return;finish(0,true)};
 function burst(x,y,col,n=14,sp=5){for(let i=0;i<n;i++){const a=Math.random()*7,v=Math.random()*sp+1;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,l:1,col,s:Math.random()*4+2})}}
 function float(x,y,s,col,big){texts.push({x,y,s,col,l:1,big})}
-function hitFoe(f,dmg,el,big){f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
+function hitFoe(f,dmg,el,big){if(stage&&stage.arena)dmg=arnHit(f,dmg);f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
 /* danno originale (Unit::getDamage): ATK x blocchi x (1 + bonus combo) - DIF; classe debole x1.5 */
 function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);return d}
 /* abilità attive delle carte (useSkill_*) */
@@ -6278,6 +6377,17 @@ function sprite(f,x,y,k){const im=spriteOf(f);if(!im)return;const br=Math.sin(t/
  ctx.translate(x,y);ctx.scale(1-br,(1+br)*k+(1-k)*.2);ctx.drawImage(im,-w/2,-h,w,h);if(f.hit>0){ctx.globalAlpha=k*Math.min(.75,f.hit*.9);ctx.globalCompositeOperation='lighter';ctx.drawImage(im,-w/2,-h,w,h)}ctx.restore()}
 function bar(x,y,w,h,v,col,lbl){ctx.fillStyle='#000a';ctx.beginPath();ctx.roundRect(x-2,y-2,w+4,h+4,6);ctx.fill();ctx.fillStyle=col;ctx.beginPath();ctx.roundRect(x,y,Math.max(0,w*v),h,4);ctx.fill();ctx.fillStyle='#ffffff55';ctx.fillRect(x+2,y+1,Math.max(0,w*v-4),h/3);
  if(lbl){ctx.font='800 13px Nunito';ctx.fillStyle='#fff';ctx.textAlign='center';ctx.fillText(lbl,x+w/2,y+h-2)}}
+/* disegna una squadra: k = scala (8 personaggi nel boss settimanale, 4 contro 4 nel VS), dr = verso (−1: guarda a sinistra) */
+function drawTeam(T,k,dr){const kb=k<1?Math.max(.78,k):1;
+ T.map((h,i)=>i).sort((a,b)=>T[a].pos[1]-T[b].pos[1]).forEach(i=>{const h=T[i],[x,y]=h.pos;h.lunge=Math.max(0,h.lunge-.06);h.hit=Math.max(0,h.hit-.05);const L=Math.sin(h.lunge*Math.PI)*dr;
+  ctx.fillStyle='#0007';ctx.beginPath();ctx.ellipse(x+L*60,y+2,30*k,7*k,0,0,7);ctx.fill();if(k===1)supRing(h,x+L*60,y);else{ctx.save();ctx.translate(x+L*60,y);ctx.scale(k,k);supRing(h,0,0);ctx.restore()}
+  if(h.img.complete&&h.img.naturalWidth){const s=Math.min(100/h.img.naturalHeight,150/h.img.naturalWidth)*(HSZ[h.id]||1)*chibiSc(h.img)*k,br=1+Math.sin(t/14+i)*.02;ctx.save();ctx.translate(x+L*60+(h.hit?Math.sin(t)*4:0),y);ctx.scale(dr*s*(1/br),s*br);ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight);if(h.hit>0){ctx.globalAlpha=Math.min(.8,h.hit);ctx.globalCompositeOperation='lighter';ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight)}ctx.restore()}
+  if(h.ab&&h.ab.length){const q=h.ab.reduce((m,v)=>v.c<m.c?v:m),rd=q.c<=1;ctx.save();ctx.beginPath();ctx.arc(x-30*k*dr,y-98*k,10*kb,0,7);ctx.fillStyle=rd?'#ffe27a':'#000b';ctx.fill();ctx.strokeStyle='#ffe27a';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle=rd?'#2a1a05':'#ffe27a';ctx.font=`900 ${11*kb}px Nunito`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(rd?'⚡':q.c,x-30*k*dr,y-98*k+1);ctx.restore()}
+  const bx=x+30*k*dr,by=y-98*k,ready=h.cd===0;ctx.beginPath();ctx.arc(bx,by,12*kb,0,7);ctx.fillStyle=ready?`hsl(45 100% ${60+10*Math.sin(t/6)}%)`:'#000b';ctx.fill();ctx.strokeStyle=ready?'#fff':EL[h.el].c;ctx.lineWidth=2;ctx.stroke();
+  ctx.fillStyle=ready?'#3a2400':'#fff';ctx.font=`900 ${13*kb}px Nunito`;ctx.textAlign='center';ctx.fillText(ready?'!':h.cd,bx,by+5*kb);
+  if(h.say){h.say.l-=.006;if(h.say.l<=0)h.say=null;else{ctx.save();ctx.globalAlpha=Math.min(1,h.say.l*4);ctx.font='800 13px Nunito';const lines=[];let ln='';h.say.s.split(' ').forEach(w=>{if(ctx.measureText(ln+' '+w).width>170&&ln){lines.push(ln);ln=w}else ln=ln?ln+' '+w:w});lines.push(ln);
+   const bw=Math.max(...lines.map(l=>ctx.measureText(l).width))+18,bh=lines.length*16+10,bx2=Math.max(6,Math.min(W-bw-6,x-bw/2)),by2=y-118*k-bh;ctx.fillStyle='#fff';ctx.strokeStyle='#1a1030';ctx.lineWidth=2;ctx.beginPath();ctx.roundRect(bx2,by2,bw,bh,10);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(x-6,by2+bh);ctx.lineTo(x,by2+bh+8);ctx.lineTo(x+6,by2+bh);ctx.fill();
+   ctx.fillStyle='#1a1030';ctx.textAlign='left';lines.forEach((l,k)=>ctx.fillText(l,bx2+9,by2+19+k*16));ctx.restore()}}})}
 function draw(){t++;ctx.save();ctx.translate(0,DYT);if(shake>0){ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);shake*=.85;if(shake<.5)shake=0}
  scene();
 /* etichette dei nemici (nome, barra della vita, turni, debolezza) disegnate dopo tutti i nemici, così nessun corpo le copre.
@@ -6305,20 +6415,12 @@ function foeLabels(list){const L=list.map(f=>{const bw=Math.min(128,Math.max(74,
  foes.slice().sort((a,b)=>a.y-b.y).forEach(f=>{f.hit=Math.max(0,f.hit-.06);if(f.dead>0&&f.dead<1)f.dead+=.05;f.in=Math.min(1,f.in+.04);const ea=f.atkA;f.atkA=Math.max(0,ea-.05);if(f.dead>=1)return;
   const k=f.dead>0?1-f.dead:1,x=f.x-Math.sin(ea*Math.PI)*80;
   if(f===tf&&!f.dead&&alive().length>1){ctx.save();ctx.translate(f.x,f.y);ctx.strokeStyle='#ff5a6a';ctx.lineWidth=3;ctx.setLineDash([10,8]);ctx.lineDashOffset=-t*.5;ctx.beginPath();ctx.ellipse(0,0,f.h*.36,12,0,0,7);ctx.stroke();ctx.restore()/* l'anello gira sul terreno: scorrono i tratti, l'ellisse resta piatta */}
-  sprite(f,x,f.y,k);
+  if(stage.arena&&arnFoe(f,x,k))return;sprite(f,x,f.y,k);
   });
- foeLabels(foes.filter(f=>!f.dead));
- TEAM.map((h,i)=>i).sort((a,b)=>TEAM[a].pos[1]-TEAM[b].pos[1]).forEach(i=>{const h=TEAM[i],[x,y]=h.pos;h.lunge=Math.max(0,h.lunge-.06);h.hit=Math.max(0,h.hit-.05);const L=Math.sin(h.lunge*Math.PI);
-  ctx.fillStyle='#0007';ctx.beginPath();ctx.ellipse(x+L*60,y+2,30,7,0,0,7);ctx.fill();supRing(h,x+L*60,y);
-  if(h.img.complete&&h.img.naturalWidth){const s=Math.min(100/h.img.naturalHeight,150/h.img.naturalWidth)*(HSZ[h.id]||1)*chibiSc(h.img),br=1+Math.sin(t/14+i)*.02;ctx.save();ctx.translate(x+L*60+(h.hit?Math.sin(t)*4:0),y);ctx.scale(s*(1/br),s*br);ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight);if(h.hit>0){ctx.globalAlpha=Math.min(.8,h.hit);ctx.globalCompositeOperation='lighter';ctx.drawImage(h.img,-h.img.naturalWidth/2,-h.img.naturalHeight)}ctx.restore()}
-  if(h.ab&&h.ab.length){const q=h.ab.reduce((m,v)=>v.c<m.c?v:m),rd=q.c<=1;ctx.save();ctx.beginPath();ctx.arc(x-30,y-98,10,0,7);ctx.fillStyle=rd?'#ffe27a':'#000b';ctx.fill();ctx.strokeStyle='#ffe27a';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle=rd?'#2a1a05':'#ffe27a';ctx.font='900 11px Nunito';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(rd?'⚡':q.c,x-30,y-97);ctx.restore()}
-  const bx=x+30,by=y-98,ready=h.cd===0;ctx.beginPath();ctx.arc(bx,by,12,0,7);ctx.fillStyle=ready?`hsl(45 100% ${60+10*Math.sin(t/6)}%)`:'#000b';ctx.fill();ctx.strokeStyle=ready?'#fff':EL[h.el].c;ctx.lineWidth=2;ctx.stroke();
-  ctx.fillStyle=ready?'#3a2400':'#fff';ctx.font='900 13px Nunito';ctx.textAlign='center';ctx.fillText(ready?'!':h.cd,bx,by+5);
-  if(h.say){h.say.l-=.006;if(h.say.l<=0)h.say=null;else{ctx.save();ctx.globalAlpha=Math.min(1,h.say.l*4);ctx.font='800 13px Nunito';const lines=[];let ln='';h.say.s.split(' ').forEach(w=>{if(ctx.measureText(ln+' '+w).width>170&&ln){lines.push(ln);ln=w}else ln=ln?ln+' '+w:w});lines.push(ln);
-   const bw=Math.max(...lines.map(l=>ctx.measureText(l).width))+18,bh=lines.length*16+10,bx2=Math.max(6,Math.min(W-bw-6,x-bw/2)),by2=y-118-bh;ctx.fillStyle='#fff';ctx.strokeStyle='#1a1030';ctx.lineWidth=2;ctx.beginPath();ctx.roundRect(bx2,by2,bw,bh,10);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(x-6,by2+bh);ctx.lineTo(x,by2+bh+8);ctx.lineTo(x+6,by2+bh);ctx.fill();
-   ctx.fillStyle='#1a1030';ctx.textAlign='left';lines.forEach((l,k)=>ctx.fillText(l,bx2+9,by2+19+k*16));ctx.restore()}}});
- bar(16,380,448,16,team.hp/team.max,'#5be07a',`${team.hp} / ${team.max}`);
- ctx.font='800 14px Nunito';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.lineWidth=4;ctx.strokeStyle='#000b';ctx.strokeText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);ctx.fillText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);
+ if(!stage.arena||stage.arena==='ff')foeLabels(foes.filter(f=>!f.dead));
+ if(stage.arena==='vs')arnVsTeams();else drawTeam(TEAM,stage.hs||1,1);
+ if(stage.arena!=='vs')bar(16,380,448,16,team.hp/team.max,'#5be07a',`${team.hp} / ${team.max}`);
+ if(stage.arena)arnHud();else{ctx.font='800 14px Nunito';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.lineWidth=4;ctx.strokeStyle='#000b';ctx.strokeText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);ctx.fillText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT)}
  if(typeof hudObj==='function')hudObj();
  const bg=ctx.createLinearGradient(0,410,0,H-DYT);bg.addColorStop(0,'#1d1440e8');bg.addColorStop(1,'#0e0a1cf5');ctx.fillStyle=bg;ctx.fillRect(0,408,W,H-408);ctx.fillStyle='#e8b85a';ctx.fillRect(0,406,W,3);
  for(const[c,r]of CELLS){ctx.fillStyle='#ffffff0d';hexPath(ctx,cx(c),cy(c,r),R-2);ctx.fill()}
@@ -6442,7 +6544,7 @@ function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.l
  <div class="dlbody">
  <div class="qtop"><span><b>${n}/${QN}</b> fatte</span><small>Nuove tra ${qLeft()}</small></div>${s.list.some(m=>qDone(m)&&!m.c)?`<button type="button" class="btn wide" id="qall">Ritira tutti i premi (${s.list.filter(m=>qDone(m)&&!m.c).length})</button>`:''}
  <div class="qtrack"><div class="qline"><i style="width:${pct}%"></i></div>${chests}</div>
- <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali della Nave e dei Dadi sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
+ <p class="dnote">Ogni missione completata ti avvicina ai forzieri: ne bastano ${QCH[4]} su ${QN} per aprirli tutti, scegli tu quali fare. Le missioni speciali di Nave, Casinò e Arena sono in fondo, con premi propri. Puoi cambiare una missione al giorno (↻).</p>
  <ul class="qlist">${rows}</ul>${xrows}
  <button type="button" class="btn2 wide" id="qstars">Stelle dei capitoli</button></div></div>`}
 function openQuests(){const ov=$('pkov');const draw=()=>{ov.innerHTML=questHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;bind()};
@@ -6464,7 +6566,7 @@ let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(
 
 /* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, non contano per i forzieri e non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
-const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello']];
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['arn','🏛️ Arena online']];
 const QX=[
  {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
  {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
@@ -6485,11 +6587,17 @@ const QX=[
  {k:'ml_tor',x:'ml',t:'Libera il Mulinello',n:1,rw:{k:'pes',v:1}},
  {k:'ml_cave',x:'ml',t:'Porta un\'eroina in una grotta',n:1,rw:{k:'fic',v:10}},
  {k:'ml_climb',x:'ml',t:'Sali di {n} caselle sul sentiero',n:30,rw:{k:'fic',v:20}},
+ {k:'ar_gio',x:'arn',t:'Gioca {n} sfide nell\'Arena',n:3,rw:{k:'dia',v:15}},
+ {k:'ar_raid',x:'arn',t:'Affronta il boss settimanale',n:1,rw:{k:'hg',v:3}},
+ {k:'ar_vsw',x:'arn',t:'Vinci una sfida VS',n:1,rw:{k:'dia',v:20}},
+ {k:'ar_vs',x:'arn',t:'Gioca {n} sfide VS',n:2,rw:{k:'gold',m:2}},
+ {k:'ar_ff',x:'arn',t:'Completa una corsa di Fast & Furious',n:1,rw:{k:'en',v:20}},
+ {k:'ar_rec',x:'arn',t:'Gioca {n} corse di Fast & Furious',n:2,rw:{k:'whg',v:3}},
  {k:'ml_vetta',x:'ml',t:'Porta un\'eroina in Vetta',n:1,rw:{k:'pes',v:2}}];
 QX.forEach(q=>{const id=q.k+'#x';QBY[id]={...q,id,g:1}});
-const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':typeof ntS==='function';
-{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
-  [['nave',4],['nt',3],['ml',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
+const qxOpen=g=>g==='nave'?typeof navOpen==='function'&&navOpen():g==='ml'?typeof mlS==='function':g==='arn'?typeof arnOk==='function'&&arnOk():typeof ntS==='function';
+{const qs=qState;qState=function(){const s=qs();if(s.xd!==s.day)s.list=s.list.filter(m=>!m.x);if(s.xd!==s.day||[['nave'],['nt'],['ml'],['arn']].some(([g])=>qxOpen(g)&&!s.list.some(m=>m.x===g))){const rng=seeded(s.day*131+7);
+  [['nave',4],['nt',3],['ml',3],['arn',3]].forEach(([g,n])=>{if(!qxOpen(g)||s.list.some(m=>m.x===g))return;const L=QX.filter(q=>q.x===g).map(q=>q.k+'#x');for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]]}
    L.slice(0,n).forEach(id=>s.list.push({id,k:QBY[id].k,p:0,c:0,x:g}))});s.xd=s.day;save()}return s}}
 
 /* ================= LIVELLO GIOCATORE =================
@@ -7079,7 +7187,9 @@ UIC.abil=UIC.abil||'<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="cur
    e le cornici del badge giocatore. Galleria: la carta a tutto schermo con didascalia; «Usa come sfondo» cambia la home.
    Bonus di collezione (scheda Abilità della squadra): ogni 10 Boss furiosi +1% danni ai boss; ogni 10 Paesaggi +1% oro dai
    livelli; Suprema alternativa di un'eroina: la sua Suprema si carica il 5% più in fretta. */
-const SPX_DUP=3,SPX_COST=60,SPX_FR=[['oro',"Cornice d'oro",60,'#ffd36b'],['brace','Cornice di brace',90,'#ff5a2a'],['gelo','Cornice di gelo',90,'#7fd4ff'],['bosco','Cornice del bosco',90,'#3bd46a'],['arc','Cornice arcobaleno',225,'']];
+const SPX_DUP=3,SPX_COST=60,SPX_FR=[['oro',"Cornice d'oro",60,'#ffd36b'],['brace','Cornice di brace',90,'#ff5a2a'],['gelo','Cornice di gelo',90,'#7fd4ff'],['bosco','Cornice del bosco',90,'#3bd46a'],['arc','Cornice arcobaleno',225,''],
+ /* cornici dell'Arena: 5° campo = si vincono, non si comprano (compaiono solo se possedute) */
+ ['alloro','Cornice d\'alloro',0,'#7be07a',1],['fulmine','Cornice del fulmine',0,'#ffe14a',1],['titano','Cornice del titano',0,'#ff4a3a',1]];
 const SPX_SUPN={"agnese": "Sabba di Benevento", "albane": "Pioggia di sassi di Roche", "alessandro": "Falange di Gaugamela", "antarah": "Il canto del cavaliere nero", "arendt": "Banalità infranta", "artu": "Excalibur risorta", "augusto": "Pax Augusta", "aurore": "Colpo della dama di Valmont", "bradamante": "Carica dell'ippogrifo", "caterina": "Fiamma di Siena", "cavour": "L'Italia è fatta", "cerulario": "Scisma dei cieli", "clelia": "Il ponte crolla", "cole": "Mezzogiorno di fuoco", "colombo": "Rotta delle tre caravelle", "crisanto": "Tessera d'oceano", "cristinabelgiojoso": "Barricate di Milano", "curie": "Luce del radio", "dartagnan": "Tutti per uno", "dhuoda": "Lezione della madre", "dihya": "Fuoco dell'Aurès", "elenaflavia": "La Vera Croce", "elizabethfry": "Le porte di Newgate", "elizabethlavenza": "Tempesta sul Lemano", "eracle": "Tredicesima fatica", "fioccogiada": "Bufera di giada", "galileo": "Il cannocchiale di Giove", "gandhi": "La forza della verità", "giustiniani": "Difesa del Bosforo", "gorbaciov": "Caduta del muro", "guanyu": "Il dio della guerra", "gulliver": "Il gigante si sveglia", "harriet": "La ferrovia sotterranea", "ichabod": "Il cavaliere senza testa", "ida": "Notte in trincea", "ilse": "Fuga sui tetti", "ipazia": "Geometria delle stelle", "jackcalloway": "Il tempio perduto", "jeanvaljean": "I candelabri del vescovo", "katharina": "La porta di Wittenberg", "kennedy": "Siamo andati sulla Luna", "khwarizmi": "L'equazione perfetta", "kollontaj": "Ottobre rosso", "lagertha": "Lo scudo di Kattegat", "leif": "Terra oltre il mare", "leonardo": "La macchina volante", "linchong": "Rivolta di Liangshan", "liqingzhao": "Ci dei fiori caduti", "luigixiv": "Il Re Sole", "maitreyi": "L'immortalità di Yajnavalkya", "malika": "Inchiostro del deserto", "malinche": "Il ponte delle lingue", "mara": "La sultana di pace", "margot": "Doppio gioco", "matilde": "Il perdono di Canossa", "munchhausen": "Sulla palla di cannone", "nancywake": "Il volo del Topo bianco", "nayeli": "Sole di mezzogiorno", "nemo": "Ventimila leghe", "nia": "Sciame dorato", "odoacre": "Ultimo imperatore", "okuni": "Il palcoscenico del fiume", "olympe": "Dichiarazione delle donne", "pericle": "L'età d'oro di Atene", "ramiro": "La grande truffa", "rashid": "Lama del silenzio", "rexvalentine": "Missione atomica", "richelieu": "L'eminenza rossa", "rosalia": "Il valzer del ventaglio", "saladino": "La riconquista di Gerusalemme", "sherazade": "Mille e una notte", "simplicius": "La ruota della fortuna", "sofonisba": "Il calice di Cirta", "sohayato": "Kamikaze", "sorghaghtani": "La madre dei khan", "talestri": "Regina delle Amazzoni", "tancredi": "Raffica della balestra", "teodolinda": "La corona di ferro", "teodora": "La porpora è il miglior sudario", "teofano": "Il codice purpureo", "titocallido": "Pollice verso", "vedovaqing": "La flotta di cinabro", "vera": "Il treno della neve", "voltaire": "Il migliore dei mondi possibili", "washington": "Il Delaware ghiacciato", "wilson": "La Società delle Nazioni", "wukong": "Il bastone del mare", "zero": "Sistema violato", "zhangqian": "Oltre le montagne celesti"};/* nomi della seconda Suprema per chi non ha una Mossa Suprema */
 const accOpen={best:new Set(),item:new Set(),spec:new Set()};
 const SPX_G=[['old','Carte speciali'],['sb','Boss furiosi'],['ss','Suprema alternativa'],['sp','Paesaggi']];
@@ -7105,8 +7215,8 @@ let spxBoss=new Set();
   const g=Math.round((st.gold||0)*spxBon().gold);if(g>0){S.gold+=g;setGold()}
   st.waves.flat().forEach(f=>{const d=EN[f.k];if(d&&d.boss&&!ARTF.has('spr_'+d.img+'_v.webp'))spxBoss.add(d.img)});/* boss senza seconda fase: basta batterlo */
   spxBoss.forEach(b=>spxGet('sb:'+b,.25));if(st.bgv)spxGet('sp:'+st.bgv.replace(/_v$/,''),.25);spxBoss=new Set()}}catch(e){}return r}}
-{const sd=supDo;supDo=async function(u){try{if(u&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
-{const us=useSkill;useSkill=async function(h){try{if(h&&!SUP[h.id]&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
+{const sd=supDo;supDo=async function(u){try{if(u&&!u.opp&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
+{const us=useSkill;useSkill=async function(h){try{if(h&&!h.opp&&!SUP[h.id]&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
 {const sa=supAdd;supAdd=function(u,v){return sa(u,u&&hasCard(CARD['ss:'+u.id]||{})?v*1.05:v)}}
 /* bonus di collezione */
 function spxBon(){const n=g=>CARDS.filter(x=>x.grp===g&&hasCard(x)).length,nb=n('sb'),np=n('sp');return{nb,np,boss:Math.floor(nb/10)/100,gold:Math.floor(np/10)/100,ss:CARDS.filter(x=>x.grp==='ss'&&hasCard(x)).map(x=>HERO[x.hero])}}
@@ -7146,7 +7256,7 @@ function spxShopHTML(){const X=spxS(),L=CARDS.filter(x=>x.cat==='spec'&&x.grp!==
  const fr=([k,n,p,c])=>{const own=X.own[k],on=X.cf===k;return`<div class="shi spxf" style="--nc:${c||'#fff'}"><span class="shbg spxfr fr-${k}"></span><div class="shbot"><b>${esc(n)}</b><small>${own?(on?'Indossata':'Tua'):'cornice del badge giocatore'}</small><button type="button" class="btn2" data-spf="${k}"${!own&&X.fr<p?' disabled':''}>${own?(on?'Togli':'Indossa'):UIC.ric+' '+p}</button></div></div>`};
  return`<p class="note shn">I Frammenti di ricordo arrivano dalle buste aperte (5 ciascuna) e dai doppioni di Speciali e Bestiario. Qui compri le Speciali che ti mancano (solo dei capitoli già raggiunti) e le cornici del tuo badge giocatore.</p>
  <div class="spxban">${UIC.ric}<span><b>${X.fr}</b><small>Frammenti di ricordo</small></span></div>
- <h3 class="shh spxh">Cornici</h3>${SPX_FR.map(fr).join('')}
+ <h3 class="shh spxh">Cornici</h3>${SPX_FR.filter(q=>!q[4]||X.own[q[0]]).map(fr).join('')}
  <h3 class="shh spxh">Speciali mancanti</h3>${L.length?L.map(x=>`<div class="shi" style="--nc:#e8b85a;--sbg:url(${x.img})"><span class="shbg"></span><div class="shbot"><b>${esc(x.n)}</b><small>${esc(x.cap||'')}</small><button type="button" class="btn2" data-sps="${x.id}"${X.fr<SPX_COST?' disabled':''}>${UIC.ric} ${SPX_COST}</button></div></div>`).join(''):'<p class="note shn">Nessuna Speciale da comprare per ora: avanza nella storia per sbloccarne altre.</p>'}`}
 {const rs=renderShop;renderShop=function(){if(shopTab!=='ric')return rs.apply(this,arguments);const X=spxS();$('shop').innerHTML=spxShopHTML();
  $('shop').querySelectorAll('[data-sps]').forEach(b=>b.onclick=()=>{const x=CARD[b.dataset.sps];if(!x||hasCard(x)||X.fr<SPX_COST)return;X.fr-=SPX_COST;grant(x);save();toast(x.n+' nell\'album');renderShop()});
@@ -7386,12 +7496,12 @@ function drawAtkFx(){if(!AFX.length)return;const rm=afxRM();if(AFX_SLOW>0)AFX_SL
    case'aura':{const q=Math.sin(p*Math.PI);ctx.fillStyle=a.c;ctx.globalAlpha=al*.35*q;ctx.beginPath();ctx.ellipse(tx,ty,48*S,70*S,0,0,7);ctx.fill();ctx.strokeStyle=a.l;ctx.lineWidth=4*S;ctx.globalAlpha=al*q;ctx.beginPath();ctx.ellipse(tx,ty,(48+10*p)*S,(70+14*p)*S,0,0,7);ctx.stroke();for(let i=0;i<6;i++){const g=a.r+i*1.05,yy=ty+40*S-90*S*((p+i/6)%1);ctx.fillStyle=a.l;ctx.fillRect(tx+Math.cos(g)*38*S,yy,4*S,10*S)}break}
    case'heal':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*1.5-i*.2));ctx.strokeStyle=i%2?'#8dffb0':'#d4ffd0';ctx.lineWidth=4*S*(1-q);ctx.globalAlpha=al*(1-q);ctx.save();ctx.translate(tx,ty+40*S-90*S*q);ctx.scale(1,.35);ctx.beginPath();ctx.arc(0,0,40*S,0,7);ctx.stroke();ctx.restore()}ctx.globalAlpha=al;ctx.fillStyle='#8dffb0';ctx.font=`900 ${22*S|0}px Nunito`;ctx.fillText('+',tx+20*S,ty-30*S-40*S*p);break}
    case'dome':{const q=ease(Math.min(1,p/.4));ctx.strokeStyle=a.l;ctx.lineWidth=6*S*(1-p*.6);ctx.fillStyle=a.c;ctx.globalAlpha=al*.18;ctx.beginPath();ctx.ellipse(tx,ty+40,170*S*q,130*S*q,0,Math.PI,0);ctx.fill();ctx.globalAlpha=al;ctx.beginPath();ctx.ellipse(tx,ty+40,170*S*q,130*S*q,0,Math.PI,0);ctx.stroke();break}
-   case'beam':{const q=ease(Math.min(1,p/.35)),x0=sx,len=(tx-sx+260)*q;ctx.save();ctx.translate(x0,ty);ctx.rotate(a.ang);ctx.fillStyle=a.c;ctx.globalAlpha=al*.55;ctx.fillRect(0,-22*S*(1-p*.5),len,44*S*(1-p*.5));ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(0,-8*S*(1-p*.5),len,16*S*(1-p*.5));ctx.restore();break}
+   case'beam':{const q=ease(Math.min(1,p/.35)),x0=sx,dr=tx<sx?-1:1,len=(Math.abs(tx-sx)+260)*q;ctx.save();ctx.translate(x0,ty);ctx.scale(dr,1);ctx.rotate(a.ang);ctx.fillStyle=a.c;ctx.globalAlpha=al*.55;ctx.fillRect(0,-22*S*(1-p*.5),len,44*S*(1-p*.5));ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(0,-8*S*(1-p*.5),len,16*S*(1-p*.5));ctx.restore();break}
    case'pillar':{const q=ease(Math.min(1,p/.3)),w=34*S*(1-p*.6);ctx.fillStyle=a.c;ctx.globalAlpha=al*.6;ctx.fillRect(tx-w,ty+50*S-320*S*q,w*2,320*S*q);ctx.fillStyle=a.l;ctx.globalAlpha=al;ctx.fillRect(tx-w*.35,ty+50*S-320*S*q,w*.7,320*S*q);break}
    case'meteor':{if(fly<1){const x=tx+140*S*(1-ease(fly)),y=ty-300*S*(1-ease(fly));ctx.fillStyle=a.c;ctx.globalAlpha=al*.5;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+90*S,y-160*S);ctx.lineTo(x+60*S,y-170*S);ctx.fill();ctx.globalAlpha=al;ctx.fillStyle=a.l;ctx.beginPath();ctx.arc(x,y,16*S,0,7);ctx.fill()}else impact(80,8);break}
    case'ring':{for(let i=0;i<3;i++){const q=Math.max(0,Math.min(1,p*1.4-i*.15));ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=(10-8*q)*S;ctx.globalAlpha=al*(1-q);ctx.beginPath();ctx.arc(tx,ty,110*S*ease(q),0,7);ctx.stroke()}break}
    case'spin':{ctx.save();ctx.translate(tx,ty);ctx.rotate(a.r+p*14);for(let i=0;i<4;i++){ctx.rotate(Math.PI/2);ctx.strokeStyle=i%2?a.c:a.l;ctx.lineWidth=7*S*(1-p);ctx.beginPath();ctx.arc(0,0,58*S,0,1.1);ctx.stroke()}ctx.restore();break}
-   case'wave':{const x=sx+(tx-sx+200)*ease(p);ctx.fillStyle=a.c;ctx.globalAlpha=al*.45;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,0,7);ctx.fill();ctx.strokeStyle=a.l;ctx.lineWidth=6*S;ctx.globalAlpha=al;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,-1.4,1.4);ctx.stroke();break}
+   case'wave':{const x=sx+(tx-sx+(tx<sx?-200:200))*ease(p);ctx.fillStyle=a.c;ctx.globalAlpha=al*.45;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,0,7);ctx.fill();ctx.strokeStyle=a.l;ctx.lineWidth=6*S;ctx.globalAlpha=al;ctx.beginPath();ctx.ellipse(x,ty+30*S,36*S,120*S*(1-p*.4),0,-1.4,1.4);ctx.stroke();break}
   }
   ctx.globalAlpha=1;ctx.shadowBlur=0;return true});
  ctx.restore()}
@@ -8879,6 +8989,10 @@ async function olReal(){const b=`https://www.gstatic.com/firebasejs/${FB_VER}/`;
   claim:(nameLc,uid,old)=>F.runTransaction(db,async t=>{const r=R('nomi/'+nameLc),s=await t.get(r);if(s.exists()&&s.data().uid!==uid)throw new Error('preso');
    if(!s.exists())t.set(r,{uid});if(old&&old!==nameLc)t.delete(R('nomi/'+old))}),
   top:async(tab,n)=>{const q=F.query(F.collection(db,'classifiche',tab,'voci'),F.orderBy('score','desc'),F.limit(n));return(await F.getDocs(q)).docs.map(d=>({uid:d.id,...d.data()}))},
+  /* Arena: somma e numero dei punteggi (vita del boss in comune), squadre vicine per potenza, elenco di una raccolta */
+  agg:async tab=>{const r=(await F.getAggregateFromServer(F.collection(db,'classifiche',tab,'voci'),{n:F.count(),s:F.sum('score')})).data();return{n:r.n||0,s:r.s||0}},
+  near:async(path,pow)=>{const c=F.collection(db,...path.split('/')),q=[F.query(c,F.where('pow','>=',pow),F.orderBy('pow'),F.limit(12)),F.query(c,F.where('pow','<',pow),F.orderBy('pow','desc'),F.limit(12))];return(await Promise.all(q.map(x=>F.getDocs(x)))).flatMap(s=>s.docs.map(d=>({uid:d.id,...d.data()})))},
+  list:async(path,n)=>(await F.getDocs(F.query(F.collection(db,...path.split('/')),F.limit(n)))).docs.map(d=>({id:d.id,...d.data()})),
   rank:async(tab,score)=>{const q=F.query(F.collection(db,'classifiche',tab,'voci'),F.where('score','>',score));return(await F.getCountFromServer(q)).data().count+1}}}
 async function olInit(){if(OL||!olOn())return OL;try{OL=window.__CLMOCK||await olReal();OL.onUser(u=>{OLU=u;olOnUser()})}catch(e){OL=null;console.warn('cloud',e)}return OL}
 /* ---- salvataggio ---- */
@@ -8949,14 +9063,14 @@ async function olBoards(k,d){k=k||'torre';d=d!=null?d:(typeof hellDsel==='functi
  const box=$('modalBox');box.innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Classifiche</h2>
  <div class="tabs oltabs">${Object.entries(OL_BOARDS).map(([q,b])=>`<button type="button" data-k="${q}" aria-pressed="${q===k}">${esc(b.n)}</button>`).join('')}</div>
  ${B.ds?`<div class="tabs oltabs old">${B.ds.map((n,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===d}">${n}</button>`).join('')}</div>`:''}
- <p class="note">${esc(B.sub)}${k==='torre'?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
+ <p class="note">${esc(B.sub)}${k==='torre'||B.arn?' · si azzera ogni lunedì':''}</p><div id="olList" class="ollist"><p class="note">Caricamento…</p></div>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal;
  box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>olBoards(b.dataset.k,0));box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>olBoards(k,+b.dataset.d));
  if(!OLU||!olS().nome){$('olList').innerHTML='<p class="note">Accedi con Google e scegli un nome per vedere le classifiche e comparirci.</p>';return}
  olScores();/* i propri punteggi salgono in parallelo: la lettura non li aspetta */
  const put=h=>{const el=$('olList');if(el&&el.dataset.tab===tab)el.innerHTML=h};$('olList').dataset.tab=tab;/* la finestra può essere stata chiusa o cambiata nel frattempo */
  try{const L=await olBoard(tab),me=OLU.uid;
-  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b>${i+1}</b><span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
+  put(L.top.length?L.top.map((x,i)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${B.arn&&typeof arnAva==='function'?arnAva(x.e):''}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`).join('')
    +(L.me&&L.me>L.top.length?`<div class="olrow me"><b>${L.me}</b><span>${esc(olS().nome)}</span><em>tu</em></div>`:''):'<p class="note">Ancora nessuno in questa classifica: sii il primo!</p>')}
  catch(e){console.warn('classifica',e);put('<p class="note">Classifica non raggiungibile in questo momento ('+esc(String(e&&e.code||e))+').</p>')}}
 /* ---- account ---- */
@@ -8993,6 +9107,8 @@ if(olOn())setTimeout(()=>{if(!window.__NODRAGON||window.__CLMOCK)olInit()},1500)
    Il badge della pagina principale mostra la stessa immagine accanto al livello. Dati: S.prof = {av, nome, motto}. */
 const PF_MOTTI=['Piacere!','Pronta all\'avventura','Una gemma alla volta','Collezionista di pietre','Nessun boss mi spaventa','Amo le catene lunghe',
  'Anello chiuso o niente','Cerco compagni di viaggio','Squadra che vince non si cambia','Viaggio nel tempo per hobby','Oggi si scende agli Inferi','Fusione dopo fusione'];
+/* i titoli vinti nell'Arena (S.arn.tit) si aggiungono ai motti */
+const pfMotti=()=>[...(S.arn&&S.arn.tit||[]),...PF_MOTTI];
 const pfS=()=>{if(!S.prof)S.prof={av:'',nome:'',motto:PF_MOTTI[0]};return S.prof};
 /* immagine di un'eroina o recluta: ritratto dei dialoghi se c'è, altrimenti la carta */
 function pfImg(id){const s=SPK[id];if(s){if(s.cut)return`img/${s.img}.png?v=3`;if(s.img)return`img/${s.img}.jpg`;if(s.hero&&A[s.hero])return A[s.hero]}
@@ -9029,9 +9145,9 @@ function pfPickAv(){const L=pfAvList(),av=pfAv();
  $('modalBox').querySelectorAll('[data-av]').forEach(b=>b.onclick=()=>{pfS().av=b.dataset.av;save();const o=document.querySelector('#plbadge .plav');if(o)o.remove();plDraw();if(typeof olProfile==='function')olProfile();plOpen()})}
 function pfPickMotto(){const P=pfS();
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Il tuo motto</h2>
- <div class="pfmots">${PF_MOTTI.map((m,i)=>`<button type="button" class="pfpill${m===P.motto?' on':''}" data-m="${i}">${esc(m)}</button>`).join('')}</div>`;
+ <div class="pfmots">${pfMotti().map((m,i)=>`<button type="button" class="pfpill${m===P.motto?' on':''}${S.arn&&S.arn.tit&&S.arn.tit.includes(m)?' tit':''}" data-m="${i}">${esc(m)}</button>`).join('')}</div>`;
  $('modal').classList.add('on');$('cls').onclick=plOpen;
- $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=PF_MOTTI[+b.dataset.m];save();plOpen()})}
+ $('modalBox').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{P.motto=pfMotti()[+b.dataset.m];save();plOpen()})}
 function pfLocalName(){const P=pfS();
  $('modalBox').innerHTML=`<h2>Il tuo nome</h2><p class="note">Da 3 a 16 caratteri. Per comparire nelle classifiche serve l'accesso con Google: lì sceglierai il nome pubblico.</p>
  <input id="pfN" class="olin" maxlength="16" value="${esc(P.nome||'')}" autocomplete="off" placeholder="Nome"><p class="note" id="pfNe"></p>
@@ -9166,6 +9282,527 @@ function fitRows(root){(root||document).querySelectorAll('.hrow').forEach(fitRow
   new MutationObserver(go).observe(ov,{childList:true,attributes:true,attributeFilter:['class']})};
  if(document.body)hook();else addEventListener('DOMContentLoaded',hook);
  window.addEventListener('resize',go);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)}
+
+/* ================= ARENA ONLINE: dati e testi (30/12/2026) =================
+   Tre modalità settimanali (progetto in design/online.md, codice in arena.js, arena_vs.js, arena_ui.js):
+     raid  Boss settimanale: 8 personaggi, vita in comune con tutti i giocatori
+     vs    Sfide 1 contro 1 su un tabellone in comune, a turni alternati, contro la squadra di un altro giocatore guidata dal computer
+     ff    Fast & Furious: un boss contro il tempo, stesso tabellone per tutti
+   Guide: Milone di Crotone (lottatore, VI sec. a.C.) e Cinisca di Sparta (prima donna olimpionica, 396 e 392 a.C.). */
+const ARN_LIM={raid:3,vs:5,ff:5};/* tentativi al giorno */
+const ARN_CH=4;/* si apre dopo il boss di questo capitolo */
+const ARN_W0=2974;/* settimana di apertura (28/12/2026): da qui partono le rotazioni */
+const ARN_M={
+ raid:{n:'Boss settimanale',s:'Tutti contro uno',c:'#ff5a3a',c2:'#ffb07a',ic:'👹',d:'Un boss furioso con una vita enorme, in comune tra tutti i giocatori. Ogni colpo resta: insieme si può abbattere.'},
+ vs:{n:'VS',s:'Uno contro uno',c:'#a86bff',c2:'#ffd36b',ic:'⚔️',d:'La tua squadra contro quella di un altro giocatore, sullo stesso tabellone, un turno a testa.'},
+ ff:{n:'Fast & Furious',s:'Contro il tempo',c:'#22b8ff',c2:'#ffe14a',ic:'⏱️',d:'Un boss, un cronometro e lo stesso tabellone per tutti. Vince chi decide più in fretta.'}};
+/* boss settimanale: i più grossi e cattivi, a rotazione (chiave di EN, soprannome) */
+const ARN_RB=[['dragon','la Bestia di Brace'],['grecia_b','il Toro del Labirinto'],['lucy','la Furia di Ghiaccio'],['anime_b','il Terrore Rosso'],['egitto_b','la Voce della Sabbia'],['qin','il Fuoco dell\'Impero'],
+ ['treantC','la Foresta che Cammina'],['ragnar','la Tempesta del Nord'],['sengoku_b','la Maschera Vuota'],['ashoka','la Montagna in Collera'],['roma_b','l\'Ombra dell\'Arena'],['neon_b','la Macchina Impazzita']];
+/* Fast & Furious: boss «normali» a rotazione */
+const ARN_FB=['hammurabi','roma_b','ulisse','melqart','sengoku_b','costantino','morgana','treant','carlomagno','grecia_b','orlando','sindbad','eritha','federico','spadavento','ishtar'];
+/* difficoltà di Fast & Furious: x = punto della storia (modello PW), T = colpi buoni che servono, rw = premi */
+const ARN_FD=[{n:'Facile',x:10,T:6,rw:.6,c:'#39d06a'},{n:'Intermedio',x:35,T:7,rw:1,c:'#ffb21a'},{n:'Difficile',x:70,T:8,rw:1.5,c:'#ff3a5a'}];
+const ARN_COST={move:1500,skill:1000};/* ms fissi aggiunti al cronometro */
+/* boss settimanale: vita della primissima settimana e minimo di sempre (poi si regola da sola sui danni di tutti: rdInfo), crescita dopo ogni
+   uccisione, mosse per partita, fasi di furia. Una partita di una squadra da capitolo 57 fa circa 1 milione di danni. */
+const ARN_H0=3e7,ARN_HMIN=5e6,ARN_HK=1.5,ARN_MV=15;
+const ARN_FURY=[{n:'Furioso',a:1,cd:3},{n:'Inferocito',a:1.2,cd:3},{n:'Indemoniato',a:1.35,cd:2},{n:'Apocalittico',a:1.6,cd:2}];
+/* ---- premi di fine settimana: fascia per posizione (con pochi giocatori conta il posto, con tanti la percentuale) ---- */
+const ARN_T=[
+ {k:'oro',n:'Primo posto',c:'#ffd21a',ok:(r)=>r===1,rw:[{k:'dia',v:500},{k:'gold',m:14},{k:'copy',m:.35},{k:'item',v:5},{k:'item',v:5},{k:'card',v:[6,7]},{k:'whg',v:8}]},
+ {k:'podio',n:'Podio',c:'#d6dde8',ok:(r)=>r<=3,rw:[{k:'dia',v:350},{k:'gold',m:11},{k:'copy',m:.25},{k:'item',v:5},{k:'card',v:[6,7]},{k:'whg',v:6}]},
+ {k:'d10',n:'Primo 10%',c:'#c04bff',ok:(r,n)=>r/n<=.1,rw:[{k:'dia',v:260},{k:'gold',m:9},{k:'copy',m:.18},{k:'item',v:4},{k:'card',v:[5,6]},{k:'whg',v:4}]},
+ {k:'d25',n:'Primo 25%',c:'#2fa8ff',ok:(r,n)=>r/n<=.25,rw:[{k:'dia',v:180},{k:'gold',m:7},{k:'item',v:4},{k:'card',v:[5,5]},{k:'hg',v:6}]},
+ {k:'d50',n:'Prima metà',c:'#39ff6a',ok:(r,n)=>r/n<=.5,rw:[{k:'dia',v:120},{k:'gold',m:5},{k:'item',v:3},{k:'hg',v:4}]},
+ {k:'part',n:'Partecipazione',c:'#b6a8d6',ok:()=>true,rw:[{k:'dia',v:60},{k:'gold',m:3},{k:'hg',v:3}]}];
+const arnTier=(r,n)=>ARN_T.find(t=>t.ok(r,Math.max(1,n)));
+const ARN_KILLX=2.5;/* boss abbattuto: diamanti, oro e copie della classifica ×2,5 */
+/* tappe di gruppo: quota di vita tolta al primo boss della settimana */
+const ARN_MS=[[.25,[{k:'dia',v:30},{k:'gold',m:1.5}]],[.5,[{k:'dia',v:50},{k:'hg',v:4}]],[.75,[{k:'dia',v:70},{k:'card',v:[5,5]}]],[1,[{k:'dia',v:150},{k:'card',v:[6,7]},{k:'whg',v:6}]]];
+const ARN_TIT={raid:'Ammazzagiganti',vs:'Campione dell\'Arena',ff:'Più veloce del vento'},ARN_TITP={raid:'Braccio destro di Milone',vs:'Duellante temibile',ff:'Piede sull\'acceleratore'},ARN_FRM={raid:'titano',vs:'alloro',ff:'fulmine'};
+/* ---- guide ---- */
+{const pt=k=>ARTF.has('pt_'+k+'.png')?{img:'pt_'+k,cut:1}:{};SPK.milone={n:'Milone di Crotone',side:'l',...pt('milone')};SPK.cinisca={n:'Cinisca di Sparta',side:'r',...pt('cinisca')}}
+const ARN_INTRO=[
+ ['milone','Ehilà! Benvenuti nell\'Arena! Io sono Milone, da Crotone. Il vitello sulle spalle? È per l\'allenamento. Il mese scorso pesava meno.'],
+ ['cinisca','Cinisca di Sparta. La prima donna a vincere a Olimpia, con il carro. L\'ho fatto scrivere sotto la mia statua, così nessuno lo dimentica.'],
+ ['cinisca','Qui non combatti da solo: ci sono gli altri giocatori. Tre gare, una settimana di tempo, tre classifiche.'],
+ ['milone','Il boss settimanale è mio! Grosso, furioso, e con una vita che non finisce mai. Da soli non ce la fate. Tutti insieme, sì.'],
+ ['cinisca','Nel VS sfidi la squadra di un altro giocatore, sullo stesso tabellone, una mossa a testa. In Fast & Furious corri contro il tempo.'],
+ ['milone','E ogni lunedì, premi! Chi arriva davanti prende di più, ma chi partecipa non torna mai a mani vuote.'],
+ ['lumen','Altre due guide. Ho chiesto al sindacato dei gufi, ma dicono che in Grecia ne siete pieni.']];
+const ARN_FIRST={
+ raid:b=>[['milone',`Eccolo: ${b}. Guardatelo bene, perché lui sta già guardando voi.`],['milone','Entrate in otto, quindici mosse, e tirate giù tutto quello che potete. I danni restano anche se cadete.'],['cinisca','A ogni quarto di vita perso si arrabbia di più. Ma ogni quarto dà anche un forziere a chi ha partecipato.'],['milone','Io da ragazzo portavo un vitello tutti i giorni. Un giorno era un toro. I boss si battono così: un po\' alla volta, senza saltare un giorno.']],
+ vs:()=>[['cinisca','Il VS è un duello di testa. Il tabellone è uno solo: quello che lasci lì, lo usa l\'avversario.'],['cinisca','Ogni gemma che non prendi è una gemma regalata. Pensa a due mosse: la tua e la sua.'],['milone','Io avrei detto «colpite forte».'],['cinisca','Anche.']],
+ ff:()=>[['cinisca','Il carro lo vince chi non esita. Qui il cronometro corre solo mentre pensi: le animazioni non contano.'],['cinisca','Però ogni mossa costa un secondo e mezzo, e ogni abilità un secondo. Poche mosse, grosse e veloci.'],['milone','Lo stesso tabellone per tutti! Così nessuno può dire «eh, ma le mie gemme».'],['cinisca','Scegli bene la difficoltà: per questa settimana sarà la tua corsia.']]};
+/* frase del giorno nella pagina principale dell'Arena */
+const ARN_SAY=[
+ ['milone','Avete mangiato? Io dieci chili di carne. Uno di voi me ne ha rubato un pezzo, ma non faccio nomi.'],
+ ['cinisca','«Di tutte le donne di Grecia, io sola ho preso questa corona.» La parola che preferisco è «sola». Ma va bene anche la seconda.'],
+ ['milone','Una volta ho tenuto su un tetto con la schiena. Il boss, al confronto, è un soffitto basso.'],
+ ['cinisca','La classifica si guarda la domenica. Gli altri giorni si corre.'],
+ ['milone','Se vi stringo la mano e fa male, è affetto.'],
+ ['cinisca','Un avversario battuto oggi domani si allena di più. Fai lo stesso.'],
+ ['milone','Il segreto? Alzarsi, combattere, dormire. E il vitello.']];
+const ARN_LOSE=[['milone','Si cade, ci si rialza, si riprova. Io alla lotta ho perso una volta sola, e me la ricordo ancora.'],['cinisca','Hai visto dove hai sbagliato? Allora non hai perso tempo.'],['milone','Su, su! Un sorso d\'acqua e si torna dentro.']];
+const ARN_WIN=[['cinisca','Pulito. Così si vince.'],['milone','Ahah! Questa la racconto a tavola!'],['cinisca','Bene. Adesso rifallo.']];
+const ARN_KILL=[['milone','È GIÙ! È andato giù! L\'abbiamo tirato giù tutti insieme!'],['cinisca','E adesso si rialza più forte. Ma i premi di tutti sono già cresciuti.']];
+/* squadre fantasma del VS (finché i giocatori sono pochi) */
+const ARN_GH=['Fantasma di Olimpia','Auriga perduto','Eco di Sparta','Ombra di Delfi','Lottatore senza volto','Spirito del Pireo','Atleta dimenticato','Statua di Corinto','Voce di Nemea','Corridore di marmo','Guardia di Micene','Sibilla distratta'];
+
+/* ================= ARENA ONLINE: motore comune, Fast & Furious, boss settimanale (30/12/2026) =================
+   Stato (S.arn): day = tentativi di oggi, wk = settimana in corso (danni, tempi, punti), prev = settimane finite con premi da ritirare,
+   team = squadre scelte per modalità, pend = punteggi non ancora arrivati al server, run = partita del boss in corso (i danni non si perdono
+   nemmeno chiudendo l'app). La settimana è quella degli Inferi (hellWeek: da lunedì a lunedì, ora UTC).
+   Il server (Firestore) tiene solo classifiche; la vita del boss è la SOMMA dei danni di tutti (nessun contatore da proteggere). */
+const arnOk=()=>hellRef()>=ARN_CH;
+const arnWeekNew=w=>({w,raid:{dmg:0,n:0,best:0,ms:{}},ff:{d:-1,best:0,n:0,ok:0},vs:{pts:0,n:0,w:0,l:0,dw:0,seen:{}}});
+function arnS(){if(!S.arn)S.arn={};const A=S.arn,w=hellWeek(),d=dToday();A.team=A.team||{};A.tit=A.tit||[];A.pend=A.pend||{};A.seen=A.seen||{};A.prev=A.prev||[];
+ if(!A.wk)A.wk=arnWeekNew(w);
+ if(A.wk.w!==w){const o=A.wk;if(o.raid.n||o.ff.best||o.vs.n){A.prev.push(o);A.prev=A.prev.slice(-3)}A.wk=arnWeekNew(w)}
+ if(!A.day||A.day.d!==d)A.day={d,raid:0,vs:0,ff:0,rf:0,df:0};
+ return A}
+const arnLeft=m=>Math.max(0,ARN_LIM[m]-arnS().day[m]);
+const arnEnd=()=>((hellWeek()+1)*7-3)*864e5;
+function arnLeftTxt(){const m=Math.max(0,Math.round((arnEnd()-Date.now())/6e4)),g=Math.floor(m/1440),h=Math.floor(m%1440/60);return g?`${g} g ${h} h`:h?`${h} h ${m%60} min`:`${m} min`}
+const arnRot=(L,w)=>L[(((w-ARN_W0)%L.length)+L.length)%L.length];
+const arnRB=w=>{const[k,s]=arnRot(ARN_RB,w==null?hellWeek():w);return{k,s,e:EN[k]}};
+const arnFB=w=>{const k=arnRot(ARN_FB,w==null?hellWeek():w);return{k,e:EN[k]}};
+const arnBig=n=>n>=1e9?(n/1e9).toLocaleString('it-IT',{maximumFractionDigits:2})+' Mrd':n>=1e6?(n/1e6).toLocaleString('it-IT',{maximumFractionDigits:n>=1e8?0:n>=1e7?1:2})+' Mln':Math.round(n).toLocaleString('it-IT');
+const arnTime=ms=>{const s=ms/1000,m=Math.floor(s/60);return(m?m+':'+String(Math.floor(s%60)).padStart(2,'0'):String(Math.floor(s)))+','+String(Math.floor(ms%1000/10)).padStart(2,'0')+(m?'':' s')};
+/* ---- squadre ---- */
+const arnN=m=>m==='raid'?8:4;
+const arnForce=h=>{const s=stats(h);return s.atk*6+s.hp/2};
+const arnPool=()=>HEROES.filter(h=>owned(h)&&!h.guest).sort((a,b)=>arnForce(b)-arnForce(a));
+/* squadra consigliata: le più forti, ma con tutti e quattro i colori */
+function arnAuto(m){const P=arnPool(),n=Math.min(arnN(m),P.length),out=[];ELS.forEach(e=>{const h=P.find(x=>x.el===e);if(h&&out.length<n)out.push(h.id)});P.forEach(h=>{if(out.length<n&&!out.includes(h.id))out.push(h.id)});return out}
+function arnTeam(m){const A=arnS(),t=(A.team[m]||[]).filter(id=>HERO[id]&&owned(HERO[id])).slice(0,arnN(m));if(t.length)return t;
+ if(m!=='raid'){const s=[...new Set(S.team)].filter(id=>HERO[id]&&owned(HERO[id]));if(s.length)return s}return arnAuto(m)}
+const arnPow=ids=>Math.round(ids.reduce((a,id)=>a+arnForce(HERO[id]),0));
+/* ---- collegamento ---- */
+const arnOn=()=>!!(OL&&OLU&&olS().nome);
+const arnVoce=tab=>`classifiche/${tab}/voci/${OLU.uid}`;
+const arnTab={raid:w=>'raid-'+w,vs:w=>'vs-'+w,ff:(w,d)=>'ff-'+w+'-'+d};
+/* un punteggio da mandare: resta in S.arn.pend finché il server non lo accetta */
+function arnPush(tab,score,v,n){const P=arnS().pend;P[tab]={score:Math.round(score),v,n,e:pfAv()};save();return arnFlush()}
+let arnFl=null,arnFt=0;
+function arnFlush(){if(arnFl)return arnFl;const P=arnS().pend,L=Object.keys(P);if(!L.length||!arnOn())return Promise.resolve(false);
+ arnFl=(async()=>{let ok=true;for(const tab of L){const p=P[tab];if(!p)continue;const w=+tab.split('-')[1];if(w!==hellWeek()){delete P[tab];continue}/* settimana chiusa: la tabella non si tocca più */
+   try{await OL.set(arnVoce(tab),{nome:olS().nome,score:p.score,v:p.v,ts:1,ver:olVer(),n:p.n,e:p.e});if(P[tab]&&P[tab].score===p.score)delete P[tab];const C=olS();C.sc=C.sc||{};C.sc[tab]=p.score;delete olLb[tab]}
+   catch(e){ok=false;arnErr=String(e&&e.code||e);console.warn('arena',tab,e)}}
+  save();if(!ok){clearTimeout(arnFt);arnFt=setTimeout(arnFlush,25000)}/* limite di una scrittura ogni 20 s: si riprova */return ok})().finally(()=>{arnFl=null});return arnFl}
+let arnErr='';
+const arnAgg=async tab=>OL.agg?OL.agg(tab):{n:0,s:0};
+/* ---- le tabelle dell'Arena nelle classifiche del gioco ---- */
+Object.assign(OL_BOARDS,{raid:{n:'Boss settimanale',sub:'danni totali della settimana',id:()=>arnTab.raid(hellWeek()),arn:1},vs:{n:'VS',sub:'punti delle sfide',id:()=>arnTab.vs(hellWeek()),arn:1},
+ ff:{n:'Fast & Furious',sub:'tempo migliore',id:d=>arnTab.ff(hellWeek(),d),ds:ARN_FD.map(d=>d.n),arn:1}});
+/* ---- livello dell'Arena: uno solo, ricostruito prima di ogni partita ---- */
+WCH.A={n:'Arena',bg:'roma'};
+const arnBg=(k,f)=>{const key=ARTF.has('bg_arn_'+k+'.jpg')?'arn_'+k:f;if(!WBG[key]){WBG[key]=new Image();WBG[key].dataset.src='img/bg_'+key+'.jpg'}return key};
+const ARN_BGF={raid:'inf_7',vs:'grecia',ff:'roma'};
+const arnBgUrl=m=>ARTF.has('bg_arn_'+m+'.jpg')?'img/bg_arn_'+m+'.jpg':'img/bg_'+ARN_BGF[m]+'.jpg';
+function arnStage(o){for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].arena)STAGES.splice(i,1);
+ const st={ch:'A',id:'arena-'+o.arena,world:'arena',wi:0,at:[50,50],n:ARN_M[o.arena].n,d:'',par:99,gold:0,exp:0,foe:'',boss:1,bgv:arnBg(o.arena,ARN_BGF[o.arena]),...o};STAGES.push(st);return STAGES.length-1}
+function arnGo(i){const o=window.__NOENERGY;window.__NOENERGY=1;$('pkov').classList.remove('on');LD_P.delete(i);try{startStage(i)}finally{window.__NOENERGY=o}}
+/* seme del tabellone: in Fast & Furious uguale per tutti e per tutta la settimana */
+function arnSeed(){RND=stage.arena==='ff'?seeded((hellWeek()*7919+stage.fd*131+17)>>>0):Math.random;if(stage.arena==='ff')for(let i=0;i<5;i++)RND()}
+/* ================= FAST & FURIOUS ================= */
+let FT=null;/* cronometro: conta solo mentre il giocatore può muovere (busy=false), più un costo fisso per mossa e abilità */
+function ffStart(d){const A=arnS(),k=arnFB().k,e=EN[k],D=ARN_FD[d],R=pwTeam(D.x);A.day.ff++;A.wk.ff.d=d;A.wk.ff.n++;save();
+ FT={t:0,last:0,on:false,d};
+ arnGo(arnStage({arena:'ff',fd:d,ids:arnTeam('ff'),waves:[[{k,weak:ELS[(hellWeek()*3+1)%4],hp:Math.round(D.T*EPB.K*R.atk/50)*50,atk:Math.round(R.hp*.16/10)*10,cd:3}]]}))}
+/* tetto di potenza: la squadra non può superare di molto il livello della difficoltà, così conta la mano */
+function ffCap(){const R=pwTeam(ARN_FD[stage.fd].x),n=TEAM.length||1,a=TEAM.reduce((s,u)=>s+u.atk,0)/n,ka=Math.min(1,R.atk*1.25/a),kh=Math.min(1,R.hp*1.4/team.max);
+ TEAM.forEach(u=>{u.atk=Math.max(1,Math.round(u.atk*ka));u.hp=Math.round(u.hp*kh)});team.max=team.hp=Math.max(1,Math.round(team.max*kh));FT.cap=ka<1||kh<1}
+function ffTick(){const n=performance.now();if(!FT)return;if(FT.on&&!busy&&!FT.end)FT.t+=n-FT.last;FT.last=n}
+{const rs=resolve;resolve=async function(ch){if(stage&&stage.arena==='ff'&&FT){ffTick();FT.t+=ARN_COST.move}return rs.call(this,ch)}}
+{const us=useSkill;useSkill=async function(h){if(stage&&stage.arena==='ff'&&FT){ffTick();FT.t+=ARN_COST.skill}return us.call(this,h)}}
+/* 3, 2, 1, VIA */
+function arnCount(cb){if(window.__NODRAGON){cb();return}const el=document.createElement('div');el.className='arcount';document.body.appendChild(el);let k=3;
+ const f=()=>{if(!document.body.classList.contains('inbattle')){el.remove();return}el.innerHTML=`<b class="${k?'':'go'}">${k||'VIA!'}</b>`;if(k--)setTimeout(f,650);else{cb();setTimeout(()=>el.remove(),500)}};f()}
+/* ================= BOSS SETTIMANALE ================= */
+let RDI=null,RD=null;/* RDI: situazione del boss letta dal server; RD: partita in corso */
+/* vita del boss n (0 = primo della settimana) e quanta ne resta, dai danni totali */
+function rdLv(total,h0){let k=0,h=h0,r=total;while(r>=h&&k<30){r-=h;k++;h=Math.round(h*ARN_HK)}return{k,h,left:h-r,p:(h-r)/h}}
+const rdFury=p=>p>.75?0:p>.5?1:p>.25?2:3;
+/* vita di partenza: quella minima, oppure il 10% in più dei danni fatti da tutti la settimana prima (si calcola una volta a settimana) */
+async function rdInfo(force){const w=hellWeek(),A=arnS();if(!force&&RDI&&RDI.w===w&&Date.now()-RDI.t<60000)return RDI;
+ if(!arnOn())return RDI=null;
+ if(!A.wk.raid.h0){const o=await arnAgg(arnTab.raid(w-1));A.wk.raid.h0=o.s?Math.max(ARN_HMIN,Math.round(o.s*1.1/1e5)*1e5):ARN_H0;save()}
+ const g=await arnAgg(arnTab.raid(w)),mine=olS().sc&&olS().sc[arnTab.raid(w)]||0,miss=Math.max(0,A.wk.raid.dmg-mine);/* danni miei non ancora arrivati */
+ RDI={w,t:Date.now(),sum:(g.s||0)+miss,n:Math.max(g.n||0,A.wk.raid.n?1:0),h0:A.wk.raid.h0};return RDI}
+const rdNow=()=>RDI?rdLv(RDI.sum,RDI.h0):null;
+const RD_POS=[[36,292],[98,286],[160,292],[222,286],[66,352],[130,346],[194,352],[256,346]];
+function rdStart(){const A=arnS(),L=rdNow();if(!L)return;const B=arnRB(),e=B.e,fu=rdFury(L.p),F=ARN_FURY[fu],R=pwTeam(Math.max(4,pwNow()));
+ A.day.raid++;A.wk.raid.n++;A.run={w:hellWeek(),dmg:0};save();RD={dmg:0,fu,L,kill:0,rage:0,max:0};
+ const ids=arnTeam('raid');
+ arnGo(arnStage({arena:'raid',ids,hs:.76,pos:RD_POS,waves:[[{k:B.k,weak:ELS[(hellWeek()*5+2)%4],hp:L.left,atk:Math.max(10,Math.round(R.hp*ids.length/4*.26*F.a/10)*10),cd:F.cd}]]}))}
+/* una partita lasciata a metà (app chiusa): i danni fatti contano lo stesso */
+function rdRecover(){const A=arnS();if(A.run&&!document.body.classList.contains('inbattle')){if(A.run.dmg>0&&A.run.w===A.wk.w){rdBank(A.run.dmg);toast('Partita interrotta recuperata: '+arnBig(A.run.dmg)+' danni')}delete A.run;save()}}
+function rdBank(d){const r=arnS().wk.raid;r.dmg+=d;r.best=Math.max(r.best,d);if(RDI)RDI.sum+=d;if(RDI&&!RDI.n)RDI.n=1;arnPush(arnTab.raid(hellWeek()),r.dmg,arnBig(r.dmg)+' danni',r.n)}
+/* ================= AGGANCI AL MOTORE ================= */
+/* con 8 personaggi i fumetti si coprirebbero: ne resta uno solo alla volta */
+{const sy=say;say=function(u,s){if(stage&&stage.arena==='vs')return;if(stage&&stage.arena)TEAM.forEach(q=>q.say=null);return sy(u,s)}}
+function arnReady(){if(stage.arena==='ff'){ffCap();busy=true;setTimeout(()=>{busy=true;arnCount(()=>{busy=false;FT.on=true;FT.last=performance.now()})},0)}
+ if(stage.arena==='vs')vsReady()}
+{const lw=loadWave;loadWave=function(){if(stage&&stage.arena==='vs'){BF={};vsWave();return}lw.apply(this,arguments);if(!stage||!stage.arena)return;$('splash').classList.remove('on');
+  if(stage.arena==='raid'){const f=foes[0];f.max=RD.L.h;f.x=374;f.y=352;f.boss=1;f.raid=1;f.n=EN[f.k].n;
+   if(ARTF.has('spr_'+f.img+'_v.webp'))f.img+='_v';f.ph2=1;f.turns=2;f.def=0;
+   f.nfx=(f.nfx||[]).filter(x=>x!=='vamp');if(!f.nfx.length)f.nfx=['quake'];if(RD.fu>=2)f.nfx.push(...['tint','rocks'].filter(x=>!f.nfx.includes(x)).slice(0,RD.fu-1));f.nf2=1;f.nxi=0;f.nx=f.nfx[0];
+   setTimeout(()=>float(240,250,ARN_FURY[RD.fu].n+'!','#ff7a5a',1),500)}}}
+/* ogni danno passa da qui (battle.js): il boss accumula, il VS applica difese e furia */
+function arnHit(f,d){d=Math.max(0,Math.round(d));if(stage.arena==='vs')return vsHit(f,d);if(stage.arena==='raid'&&RD){RD.dmg+=d;RD.hitT=t;arnS().run={w:hellWeek(),dmg:RD.dmg};if(d>=f.hp&&!f.dead)RD.kill=1}return d}
+/* fine mossa */
+{const cw=checkWave;checkWave=async function(et){if(!stage||!stage.arena)return cw.call(this,et);if(stage.arena==='vs')return vsCheck(et);
+  if(stage.arena==='raid'){save();
+   if(!alive().length){await sleep(900);finish(1);return}
+   if(et&&moves>=ARN_MV){float(240,250,'Tempo scaduto!','#ffe27a',1);await sleep(900);finish(1);return}
+   /* più si resta dentro, più si arrabbia: ogni 5 mosse +20% attacco */
+   if(et&&moves%5===0){RD.rage++;const f=foes[0];f.atk=Math.round(f.atk*1.2);float(f.x-40,f.y-f.h+30,'Si infuria!','#ff5a3a',1);f.weak=ELS[(ELS.indexOf(f.weak)+1)%4];setTimeout(()=>float(240,225,'Nuova debolezza: '+EL[f.weak].n,EL[f.weak].c,1),500);shake=14;SUPS.wave=-1;await sleep(400)}}
+  return cw.call(this,et)}}
+{const df=defeat;defeat=function(){if(stage&&stage.arena){finish(0);return}return df.apply(this,arguments)}}
+{const fi=finish;finish=function(win,retired){if(!(stage&&stage.arena))return fi.apply(this,arguments);busy=true;if(FT)FT.end=1;arnFinish(win,retired)}}
+/* carte Speciali dell'Arena e trofei: si vincono, non escono dalle buste (eccezione voluta: «carte esclusive» delle classifiche) */
+[['milone','Milone di Crotone','la guida del boss settimanale'],['cinisca','Cinisca di Sparta','la guida delle classifiche']].forEach(([k,n,c])=>{if(ARTF.has('arena_'+k+'_carta.jpg'))addCard({id:'arn:'+k,t:'npc',r:6,n,img:'img/arena_'+k+'_carta.jpg',pack:['valle'],cat:'spec',grp:'arn',cap:'Arena · '+c})});
+[['raid','L\'Arena spezzata','primi 3 del boss settimanale'],['vs','L\'Arena di cristallo','primi 3 del VS'],['ff','La pista del cielo','primi 3 di Fast & Furious']].forEach(([k,n,c])=>{if(ARTF.has('bg_arn_'+k+'.jpg'))addCard({id:'arn:pod-'+k,t:'npc',r:7,n,img:'img/bg_arn_'+k+'.jpg',pack:[],cat:'spec',grp:'arn',cap:'Arena · '+c,fx:'gold'})});
+ARN_RB.forEach(([k,s])=>{const e=EN[k];if(!e)return;const il=e.ill&&(ARTF.has('ill_'+e.ill+'_v.jpg')?e.ill+'_v':e.ill);addCard({id:'arn:t-'+k,t:il?'npc':'boss',r:7,n:e.n+', '+s,img:il?'img/ill_'+il+'.jpg':'img/spr_'+e.img+'.webp?v=21',pack:[],cat:'spec',grp:'arn',cap:'Trofeo · boss settimanale abbattuto',fx:'gold'})});
+if(!SPX_G.some(g=>g[0]==='arn'))SPX_G.push(['arn','Trofei dell\'Arena']);
+SPX_SRC.arn=x=>x.id.startsWith('arn:t-')?'Arena: partecipa alla settimana in cui il boss viene abbattuto':x.id.startsWith('arn:pod')?'Arena: '+x.cap.split(' · ')[1]:'Arena online';
+const arnCard=k=>{if(CARD['arn:'+k]&&!hasCard(CARD['arn:'+k]))spxGet('arn:'+k,1)};
+/* «Ritirati» nell'Arena consuma il tentativo: si chiede conferma */
+{const b=$('retire'),o=b.onclick;b.onclick=function(){if(!stage||!stage.arena)return o.apply(this,arguments);if(busy&&!$('over').classList.contains('on'))return;
+ const m=stage.arena,fr=m==='vs'&&VS.fr;if(fr||$('over').classList.contains('on'))return o.apply(this,arguments);
+ $('modalBox').innerHTML=`<h2>Ti ritiri?</h2><p>${m==='raid'?`I ${arnBig(RD.dmg)} danni fatti finora restano. Il tentativo è usato.`:m==='ff'?'Senza vittoria il tempo non vale. Il tentativo è usato e il cronometro sta correndo!':'La sfida conta come persa, senza punti. Il tentativo è usato.'}</p><div class="row2"><button type="button" class="btn2" id="arSi">Ritirati</button><button type="button" class="btn" id="arNo">Continua</button></div>`;
+ $('modal').classList.add('on');$('arNo').onclick=closeModal;$('arSi').onclick=()=>{closeModal();if(!busy)finish(0,true)}}}
+
+/* ================= ARENA: VS (30/12/2026) =================
+   Due squadre, un solo tabellone, un turno a testa. La squadra dell'avversario è una copia salvata nel cloud (o una squadra fantasma)
+   e la guida il computer. Il motore è quello normale: a ogni cambio di turno si scambiano le variabili globali della squadra
+   (TEAM, team, GT, guard, SUPS) e i «nemici» diventano un unico bersaglio finto (F) che ha la vita dell'altra squadra.
+   VS.s[0] = giocatore, VS.s[1] = avversario; VS.side = di chi è il turno. */
+let VS=null;
+const VS_K=.36,/* i danni tra squadre sono ridotti: una sfida dura 6-10 round */VS_MAX=15,VS_HOT=8;/* dal round 8 i danni crescono del 15% a round */
+const VS_P0=[[50,298],[146,298],[92,350],[190,350]],VS_P1=VS_P0.map(([x,y])=>[W-x,y]);
+/* elemento della settimana: quelle gemme fanno +50% (vale per tutti e due) */
+const vsWeak=()=>ELS[(hellWeek()*7+3)%ELS.length];
+/* ---- copia della squadra: valori di battaglia già calcolati (stesse formule di startStage in battle.js) ---- */
+function vsSnap(ids){const T=ids.map(id=>{const h=HERO[id],s=stats(h),g=gearStats(h),pf={};g.ab.filter(a=>a.t==='p').forEach(a=>pf[a.fx]=(pf[a.fx]||0)+(a.v||1));
+  return{id,a:s.atk,h:s.hp,cd:Math.max(0,h.sk.cd-g.rapid),cr:g.crit,cx:pf.deadly||1.5,ab:g.ab.filter(a=>a.t==='a').map(a=>({n:a.n,fx:a.fx,v:a.v,cd:a.cd})),pf,im:String(heroChibi(h)).split('/').pop(),s:supOk(h)?1:0,lv:S.heroes[id].lv,rk:hrk(h)}});
+ const bf=1+.1*T.filter(u=>HERO[u.id].ps&&HERO[u.id].ps.id==='atkbuf').length;T.forEach(u=>u.a=Math.round(u.a*bf));
+ bondGroups(ids).forEach(g=>T.filter(u=>g.ids.includes(u.id)).forEach(u=>u.a=Math.round(u.a*1.1)));
+ const G={...teamGear(ids),guard:1,regen:0,evade:0,revive:0};T.forEach(({pf})=>{if(pf.guard)G.guard*=1-pf.guard;if(pf.regen)G.regen+=pf.regen;if(pf.evade)G.evade+=pf.evade;if(pf.revive)G.revive=Math.max(G.revive,pf.revive)});
+ return{T,G}}
+/* dal cloud arriva testo di altri: si tiene solo ciò che è valido */
+const vsNum=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.max(a,Math.min(b,v)):d};
+function vsClean(o){if(!o||!Array.isArray(o.T))return null;const AB=['volley','nova','slow','heal','ward','haste'],T=o.T.slice(0,4).filter(u=>u&&HERO[u.id]).map(u=>({id:u.id,a:vsNum(u.a,1,5e6,100),h:vsNum(u.h,1,5e7,1000),cd:vsNum(u.cd,0,9,4),cr:vsNum(u.cr,0,100,0),cx:vsNum(u.cx,1,5,1.5),
+   ab:(Array.isArray(u.ab)?u.ab:[]).slice(0,8).filter(a=>a&&AB.includes(a.fx)).map(a=>({n:String(a.n||'Abilità').slice(0,30),fx:a.fx,v:vsNum(a.v,0,20,1),cd:vsNum(a.cd,1,20,5)})),
+   pf:Object.fromEntries(Object.entries(u.pf||{}).filter(([k])=>/^[a-z]{2,12}$/.test(k)).map(([k,v])=>[k,vsNum(v,0,10,0)])),im:/^[\w.-]+(\?v=\d+)?$/.test(u.im||'')?u.im:'',s:u.s?1:0,lv:vsNum(u.lv,1,100,1),rk:vsNum(u.rk,0,7,0)}));
+ if(!T.length)return null;const g=o.G||{};return{T,G:{def:vsNum(g.def,0,40,0),dodge:vsNum(g.dodge,0,25,0),cure:vsNum(g.cure,0,200,0),guard:vsNum(g.guard,.3,1,1),regen:vsNum(g.regen,0,.2,0),evade:vsNum(g.evade,0,.4,0),revive:vsNum(g.revive,0,1,0)}}}
+const vsChibi=u=>u.im?'img/'+u.im:A[HERO[u.id].chibi];
+const vsPow=o=>Math.round(o.T.reduce((a,u)=>a+u.a*6+u.h/2,0));
+/* ---- squadre fantasma: personaggi a caso con la forza richiesta ---- */
+function vsGhost(seed,pow){const rn=seeded(seed>>>0);for(let i=0;i<6;i++)rn();const P=HEROES.filter(h=>!h.guest&&A[h.chibi]&&(h.start||h.rc||h.ch)),out=[];const els=shuffle(ELS.slice(),rn);
+ els.forEach((e,i)=>{const L=P.filter(h=>h.el===(i<3?e:els[rn()*4|0])&&!out.includes(h.id));if(L.length)out.push(L[rn()*L.length|0].id)});
+ const per=pow/out.length,T=out.map(id=>{const k=.85+.3*rn(),a=per*k*.5/6,h=per*(2-k)*.5*2;return{id,a:Math.round(a),h:Math.round(h),cd:HERO[id].sk.cd,cr:8,cx:1.5,ab:[],pf:{},im:'',s:pow>2e4?1:0,lv:1,rk:0}});
+ return{ghost:1,uid:'g'+seed,nome:ARN_GH[rn()*ARN_GH.length|0],e:out[0],pow:Math.round(pow),sn:{T,G:{def:5,dodge:3,cure:0,guard:1,regen:0,evade:0,revive:0}}}}
+/* ---- punti ---- */
+const vsPts=(me,op)=>Math.max(18,Math.min(50,Math.round(30+(op/Math.max(1,me)-1)*50)));
+/* ---- avvio ---- */
+function vsStart(op,fr){const A=arnS();if(!fr){A.day.vs++;A.wk.vs.n++;A.wk.vs.seen[op.uid]=1;save()}
+ VS={op,fr,s:[],side:0,round:1,dmg:[0,0],max:[0,0],over:0,hot:1};arnGo(arnStage({arena:'vs',ids:arnTeam('vs'),hs:.82,pos:VS_P0,waves:[[]]}))}
+const vsF=(o,x)=>{const f={k:'vs',n:'',x,y:336,h:104,max:o.team.max,atk:0,turns:99,cd:99,def:0,weak:vsWeak(),hit:0,atkA:0,in:1,dead:0,ph:0,s:1,col:'#fff'};Object.defineProperty(f,'hp',{get:()=>o.team.hp,set:v=>{o.team.hp=v},enumerable:true});return f};
+/* chiamata da startStage quando la mia squadra è pronta: costruisce l'avversaria */
+function vsReady(){const me={T:TEAM,team,GT,guard:0,SUPS},sn=VS.op.sn,T=sn.T.map((u,i)=>{const h=HERO[u.id],im=new Image();im.src=vsChibi(u);
+  return{h,id:u.id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:u.a,hp:u.h,cd:u.cd,pos:VS_P1[i],img:im,lunge:0,hit:0,fc:0,say:null,crit:u.cr,cx:u.cx,ab:u.ab.map(a=>({...a,c:a.cd})),pf:u.pf,sp:0,spc:0,spCol:new Set(),spLow:0,spM:1,supOn:!!(u.s&&SUP[u.id]),opp:1}});
+ const mx=T.reduce((a,u)=>a+u.hp,0),op={T,team:{hp:mx,max:mx},GT:{...sn.G,used:0},guard:0,SUPS:{atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1}};
+ me.F=vsF(me,120);op.F=vsF(op,W-120);VS.s=[me,op]}
+function vsWave(){foes=[VS.s[1].F];target=0;VS.t0=t;setTimeout(()=>{float(240,220,'Tocca a te!','#ffe27a',1)},300)}
+function vsLoad(k){const o=VS.s[k];TEAM=o.T;team=o.team;GT=o.GT;guard=o.guard;SUPS=o.SUPS;foes=[VS.s[1-k].F];target=0;VS.side=k}
+function vsStore(){const o=VS.s[VS.side];o.guard=guard;o.SUPS=SUPS}
+/* ---- danni: riduzione generale, difese di chi subisce, furia dei round finali, prima mossa più leggera ---- */
+function vsHit(f,d){const D=VS.s[1-VS.side];if(D.T.length&&Math.random()<(D.GT.dodge||0)/100+(D.GT.evade||0)){float(f.x,f.y-f.h-10,'Schivato!','#9af0ff',1);return 0}
+ let m=VS_K*VS.hot*(1-(D.GT.def||0)/100)*(D.GT.guard||1)*Math.pow(.9,D.T.filter(u=>u.ps==='def').length);if(D.guard>0)m*=.5;if(VS.round===1&&VS.side===0)m*=.8;
+ d=Math.max(1,Math.round(d*m));if(D.SUPS.und>0)d=Math.min(d,Math.max(0,D.team.hp-1));VS.dmg[VS.side]+=Math.min(d,D.team.hp);VS.took=1;D.T.forEach(u=>u.hit=1);return d}
+/* ---- fine mossa o abilità ---- */
+async function vsCheck(et){if(VS.over)return;const O=VS.s[1-VS.side];
+ if(O.team.hp<=0){if(O.GT.revive&&!O.GT.used){O.GT.used=1;O.F.dead=0;O.team.hp=Math.round(O.team.max*O.GT.revive);float(O.F.x,280,'Rinascita!','#ffe27a',1);await sleep(500)}
+  else{VS.over=1;await sleep(900);finish(VS.side===0?1:0);return}}
+ if(!et){ensureMove();if(VS.side===0)busy=false;return}
+ /* «ritarda i nemici» nel VS allunga la ricarica delle abilità avversarie */
+ const dl=O.F.turns-99;if(dl>0){O.T.forEach(u=>u.cd+=dl);O.F.turns=99}if(O.guard>0&&VS.took)O.guard--;
+ vsStore();const hurt=VS.took;VS.took=0;
+ if(VS.side===1){VS.round++;if(VS.round>VS_MAX){VS.over=1;const r=VS.s.map(o=>o.team.hp/o.team.max);float(240,230,'Ultimo round!','#ffe27a',1);await sleep(1000);finish(r[0]>=r[1]?1:0);return}
+  VS.hot=VS.round>VS_HOT?1+.15*(VS.round-VS_HOT):1;if(VS.round===VS_HOT+1)float(240,230,'La folla si scalda: danni in aumento!','#ff9a5a',0);if(VS.round%4===0)VS.s.forEach(o=>o.SUPS.wave=-1)}
+ vsLoad(1-VS.side);if(hurt)supEv('hit');ensureMove();
+ if(VS.side===0){float(240,220,'Tocca a te!','#ffe27a',1);busy=false}else{busy=true;await sleep(450);if(!VS||VS.over||!document.body.classList.contains('inbattle'))return;await vsAI()}}
+/* i numeri di cura e simili hanno posizioni fisse a sinistra: nel turno dell'avversario si specchiano */
+{const fl=float;float=function(x,y,s,c,b){if(VS&&VS.side===1&&stage&&stage.arena==='vs'&&(x===150||x===200))x=W-x;return fl(x,y,s,c,b)}}
+/* ================= IL COMPUTER =================
+   1. usa le abilità pronte quando servono (cura se la vita scende, scudo se è sotto, attacchi subito);
+   2. cerca le catene possibili (ricerca in profondità con un tetto di passi) e ne stima il danno: gemme per colore × attacco di chi
+      le usa, elemento della settimana, anello chiuso, blocchi abilità, pozioni quando servono;
+   3. per le migliori guarda anche il tabellone che resta: toglie valore se lascia al giocatore una mossa forte. */
+const vsEl=o=>{const r={};o.T.forEach(u=>r[u.el]=(r[u.el]||0)+u.atk*(1+(u.crit||0)/200));const w=vsWeak();if(r[w])r[w]*=1.5;return r};
+const vsB=()=>grid.map(c=>c.map(g=>({t:g.t,el:g.el,k:g.k,sup:g.sup,no:g.lk>0||g.t==='x'})));
+function vsSearch(B,A,o){const best=[],av=Object.values(A).reduce((a,b)=>a+b,0)/4,lost=1-o.hp,maxL=o.len||12;let n=0;
+ const val=(ch,cnt,sk,ring)=>{let v=0;for(const e in cnt)v+=cnt[e]*(A[e]||0);let x=0;ch.forEach(([c,r])=>{const g=B[c][r];if(g.t==='s')x+=g.k==='potion'?lost*(g.sup?14:7):g.k==='sword'?(g.sup?8:4):g.k==='bomb'?(g.sup?12:5):g.sup?11:6});
+  v+=x*av;if(sk)v*=1.1;if(ring)v*=ch.length>=16?3:ch.length>=12?2:1.5;return v};
+ for(const[c0,r0]of CELLS){const g0=B[c0]&&B[c0][r0];if(!g0||g0.no||g0.t==='-')continue;n=0;const ch=[],cnt={};
+  const rec=(c,r,col,sk,last)=>{if(++n>o.bud)return;const g=B[c][r];ch.push([c,r]);let nc=col,ns=sk,nl=last,add=null;
+   if(g.t==='n'){nc=g.el;nl=g.el;add=g.el}else if(g.t==='r'){nc=null;add=last}else ns=g.k;if(add)cnt[add]=(cnt[add]||0)+1;
+   if(ch.length>=3&&nl){const ring=ch.length>=8&&nb(c,r).some(q=>q[0]===c0&&q[1]===r0),v=val(ch,cnt,ns,ring);if(best.length<o.top||v>best[best.length-1].v){best.push({v,ch:ch.slice()});best.sort((a,b)=>b.v-a.v);if(best.length>o.top)best.pop()}}
+   if(ch.length<maxL)for(const[q,w]of nb(c,r)){const h=B[q]&&B[q][w];if(!h||h.no||h.t==='-'||ch.some(p=>p[0]===q&&p[1]===w))continue;
+    if(h.t==='s'){if(ns&&h.k!==ns)continue}else if(h.t==='n'&&g.t!=='r'&&nc!=null&&nc!==h.el)continue;rec(q,w,nc,ns,nl)}
+   ch.pop();if(add)cnt[add]--};
+  rec(c0,r0,null,null,null)}
+ return best}
+/* tabellone dopo la catena: le gemme cadono, quelle nuove non si conoscono */
+function vsAfter(B,ch){const R=B.map(c=>c.slice());ch.forEach(([c,r])=>R[c][r]=null);return R.map((c,i)=>{const k=c.filter(Boolean);return[...Array(rowsOf(i)-k.length).fill({t:'-'}),...k]})}
+/* bravura per fascia di avversario (più debole, alla pari, più forte): passi di ricerca, lunghezza massima, peso della mossa lasciata, incertezza */
+const VS_Q=[{bud:140,len:7,la:.1,no:.35},{bud:280,len:8,la:.25,no:.22},{bud:700,len:10,la:.4,no:.1}];
+function vsPick(){const Q=VS_Q[VS.op.q==null?1:VS.op.q];const me=VS.s[VS.side],op=VS.s[1-VS.side],B=vsB(),L=vsSearch(B,vsEl(me),{bud:Q.bud,len:Q.len,top:14,hp:me.team.hp/me.team.max});if(!L.length)return null;const Ao=vsEl(op);
+ L.forEach(c=>{const o=vsSearch(vsAfter(B,c.ch),Ao,{bud:160,top:1,hp:op.team.hp/op.team.max,len:8})[0];c.s=c.v*(1-Q.no*Math.random())-Q.la*(o?o.v:0);if(c.v*VS_K*VS.hot>=op.team.hp)c.s+=1e12});
+ return L.sort((a,b)=>b.s-a.s)[0].ch}
+async function vsAI(){const o=VS.s[1];let k=0;
+ for(const u of o.T){if(u.cd>0||k>=2)continue;const p=o.team.hp/o.team.max,id=u.sk.id,use=id==='heal'?p<.75:id==='guard'?p<.85||VS.round>5:id==='smoke'?p<.92||VS.round>3:id==='aura'?p>.25:id==='hack'?CELLS.some(q=>{const g=G(q);return g.lk||g.bn||g.t==='x'})||VS.round>2:true;
+  if(!use)continue;k++;await sleep(350);await useSkill(u);if(!VS||VS.over||!document.body.classList.contains('inbattle'))return;busy=true;await sleep(300)}
+ await sleep(500);let ch=vsPick();if(!ch){ensureMove();ch=vsPick()}if(!ch){await vsCheck(true);return}
+ chain=[];for(const p of ch){chain.push(p);await sleep(ch.length>8?70:95)}await sleep(260);if(!VS||VS.over||!document.body.classList.contains('inbattle')){chain=[];return}
+ const c=chain.slice();chain=[];await resolve(c)}
+/* ================= DISEGNO ================= */
+function arnVsTeams(){const a=VS.side,glow=(x)=>{const p=.35+.15*Math.sin(t/12),g=ctx.createRadialGradient(x,340,10,x,340,130);g.addColorStop(0,`rgba(${a?'190,110,255':'255,210,90'},${p})`);g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(x-130,230,260,170)};
+ if(!VS.over)glow(a?W-120:120);drawTeam(VS.s[1].T,.82,-1);drawTeam(VS.s[0].T,.82,1)}
+/* boss gigante con alone di furia; nel VS il bersaglio finto non si disegna */
+const RD_T={};
+function rdTint(im){const k=im.src;if(RD_T[k])return RD_T[k];const w=Math.min(300,im.naturalWidth),h=Math.round(w*im.naturalHeight/im.naturalWidth),c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.drawImage(im,0,0,w,h);g.globalCompositeOperation='source-atop';const q=g.createLinearGradient(0,0,0,h);q.addColorStop(0,'#ff2a1a');q.addColorStop(1,'#7a0010');g.fillStyle=q;g.fillRect(0,0,w,h);return RD_T[k]=c}
+function arnFoe(f,x,k){if(stage.arena==='vs')return true;if(stage.arena!=='raid')return false;const im=spriteOf(f);if(!im)return true;
+ const fu=RD.fu+Math.min(2,RD.rage),ar=im.naturalHeight/im.naturalWidth,mw=236+6*fu;f.h=Math.min(DYT+215,340+12*fu,mw*ar);
+ const pul=.5+.5*Math.sin(t/(16-2*fu)),br=Math.sin(t/16+f.ph)*.02,h=f.h*f.in,w=h/ar,sh=RD.hitT&&t-RD.hitT<10?Math.sin(t*2)*5:0;
+ ctx.save();ctx.globalAlpha=k;const g=ctx.createRadialGradient(x,f.y-h*.45,20,x,f.y-h*.45,h*.62);g.addColorStop(0,`rgba(255,60,20,${.28+.1*fu+.12*pul})`);g.addColorStop(.6,`rgba(160,0,20,${.14+.05*fu})`);g.addColorStop(1,'rgba(80,0,20,0)');ctx.fillStyle=g;ctx.fillRect(x-h*.65,f.y-h*1.1,h*1.3,h*1.25);
+ ctx.fillStyle='#0009';ctx.beginPath();ctx.ellipse(x,f.y,w*.42,13,0,0,7);ctx.fill();
+ ctx.translate(x+sh,f.y);ctx.scale(1-br,1+br);const tn=rdTint(im),gl=5+2.5*fu;
+ ctx.globalAlpha=k*(.35+.3*pul);[[gl,0],[-gl,0],[0,-gl],[gl*.7,-gl*.7],[-gl*.7,-gl*.7]].forEach(([a,b])=>ctx.drawImage(tn,-w/2+a,-h+b,w,h));
+ ctx.globalAlpha=k;ctx.drawImage(im,-w/2,-h,w,h);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=k*(.08+.035*fu)*(.6+.4*pul);ctx.drawImage(tn,-w/2,-h,w,h);
+ if(f.hit>0){ctx.globalAlpha=k*Math.min(.6,f.hit*.8);ctx.globalCompositeOperation='lighter';ctx.drawImage(im,-w/2,-h,w,h)}ctx.restore();
+ if(ctx!==CSTUB&&t%Math.max(2,7-fu)===0)parts.push({x:x+(Math.random()-.5)*w,y:f.y-Math.random()*h*.8,vx:(Math.random()-.5)*1.2,vy:-2.5-Math.random()*2.5,l:.9,col:Math.random()<.5?'#ff7a2a':'#ffcf4a',s:3});return true}
+const arT=(s,x,y,fs,al,col,f)=>{ctx.font=(f||'800')+` ${fs}px ${f==='400'?'Metamorphous, Nunito':'Nunito'}`;ctx.textAlign=al;ctx.lineWidth=4;ctx.lineJoin='round';ctx.strokeStyle='#000c';ctx.strokeText(s,x,y);ctx.fillStyle=col||'#fff';ctx.fillText(s,x,y)};
+const arFit=(s,mx,fs,f)=>{do{ctx.font=(f||'800')+` ${fs}px ${f==='400'?'Metamorphous, Nunito':'Nunito'}`}while(ctx.measureText(s).width>mx&&(fs-=.5)>8);return fs};
+function arnHud(){const y0=-DYT;ctx.save();
+ if(stage.arena==='ff'){ffTick();const s=arnTime(FT?FT.t:0),b=arnS().wk.ff.best;ctx.fillStyle='#0b0614c8';ctx.beginPath();ctx.roundRect(12,y0+12,206,58,14);ctx.fill();ctx.strokeStyle=busy?'#7a8aa8':'#22b8ff';ctx.lineWidth=2;ctx.stroke();
+  arT(s,26,y0+46,31,'left',busy?'#c8d4e4':'#ffe14a','900');arT(busy?'fermo':'corre!',206,y0+28,11,'right',busy?'#9aa8c0':'#7be0ff');arT(`Mosse ${moves}`+(b?` · record ${arnTime(b)}`:''),26,y0+63,11.5,'left','#d6e8ff')}
+ if(stage.arena==='raid'){const f=foes[0],L=RD.L,p=f?Math.max(0,f.hp)/L.h:0,n=String(f?f.n:'').toUpperCase(),fs=arFit(n,300,19,'400');arT(n,16,y0+30,fs,'left','#ffd9c0','400');
+  const bx=16,bw=448,by=y0+66;ctx.fillStyle='#000b';ctx.beginPath();ctx.roundRect(bx-2,by-2,bw+4,22,9);ctx.fill();const g=ctx.createLinearGradient(0,by,0,by+18);g.addColorStop(0,'#ff8a5a');g.addColorStop(.5,'#e8202a');g.addColorStop(1,'#8a0a18');ctx.fillStyle=g;ctx.beginPath();ctx.roundRect(bx,by,Math.max(3,bw*p),18,7);ctx.fill();
+  [.25,.5,.75].forEach(q=>{ctx.fillStyle=p>q?'#0008':'#ffffff55';ctx.fillRect(bx+bw*q-1,by,2,18)});arT(`${arnBig(Math.max(0,f?f.hp:0))} / ${arnBig(L.h)}`,240,by+14,12.5,'center');
+  arT(`Mosse ${moves}/${ARN_MV}`,16,y0+55,14,'left',ARN_MV-moves<=3?'#ff9a7a':'#fff');arT('Danni '+arnBig(RD.dmg),130,y0+55,14,'left','#ffe27a');
+  if(f&&f.turns!=null&&!f.dead){const tx=464,ty=by+44;ctx.fillStyle='#0b0614d0';ctx.beginPath();ctx.roundRect(tx-128,ty-15,128,26,13);ctx.fill();arT(`attacca tra ${f.turns}`,tx-22-12,ty+3,12.5,'right',f.turns<=1?'#ff8a6a':'#ffd9c0');if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.strokeStyle='#fff';ctx.lineWidth=1.5;hexPath(ctx,tx-16,ty-2,8);ctx.fill();ctx.stroke()}}}
+ if(stage.arena==='vs'){const me=VS.s[0],op=VS.s[1];arT(`Round ${Math.min(VS.round,VS_MAX)}/${VS_MAX}`,16,y0+30,16,'left');const wk=vsWeak();ctx.fillStyle=EL[wk].c;ctx.strokeStyle='#fff';ctx.lineWidth=1.5;hexPath(ctx,24,y0+48,8);ctx.fill();ctx.stroke();arT('+50% danni questa settimana'+(VS.hot>1?` · folla ×${VS.hot.toFixed(2).replace('.',',')}`:''),38,y0+52,12,'left','#ffe7a8');
+  const pl=(x,al,nm,pw,on,c)=>{const w=212,px=al==='left'?x:x-w;ctx.fillStyle=on?'#1a1030e8':'#0b0614a8';ctx.beginPath();ctx.roundRect(px,168,w,38,12);ctx.fill();ctx.strokeStyle=on?c:'#ffffff30';ctx.lineWidth=on?2.5:1;ctx.stroke();const n=nm.toUpperCase(),fs=arFit(n,w-20,15,'400');arT(n,al==='left'?px+10:px+w-10,185,fs,al,'#fff','400');arT('Potenza '+fmt(pw),al==='left'?px+10:px+w-10,200,11,al,'#cdb8ff')};
+  pl(12,'left',pfName(),VS.mp||0,VS.side===0,'#ffd36b');pl(W-12,'right',VS.op.nome,VS.op.pow,VS.side===1,'#c07aff');
+  [[me,16,'#5be07a'],[op,254,'#c07aff']].forEach(([o,x,c])=>bar(x,380,210,16,Math.max(0,o.team.hp)/o.team.max,c,`${fmt(Math.max(0,o.team.hp))}`));
+  ctx.fillStyle='#1a1030';ctx.strokeStyle='#ffd36b';ctx.lineWidth=2;ctx.beginPath();ctx.arc(240,388,15,0,7);ctx.fill();ctx.stroke();arT('VS',240,393,12,'center','#ffd36b','900')}
+ ctx.restore()}
+/* cornice del tabellone: di chi è il turno (VS); bordo che batte quando mancano poche mosse (boss) */
+{const d=drawAtkFx;drawAtkFx=function(){d.apply(this,arguments);if(!stage||!stage.arena)return;ctx.save();ctx.globalAlpha=1;
+  if(stage.arena==='vs'){const a=VS.side,p=.55+.25*Math.sin(t/10);ctx.strokeStyle=a?`rgba(192,122,255,${p})`:`rgba(255,211,107,${p})`;ctx.lineWidth=5;ctx.beginPath();ctx.roundRect(4,414,W-8,H-DYT-420,18);ctx.stroke();
+   if(a&&!chain.length){ctx.fillStyle='#0b061470';ctx.beginPath();ctx.roundRect(4,414,W-8,H-DYT-420,18);ctx.fill()}
+   if(a)arT('Turno di '+VS.op.nome,240,436,13,'center','#e0c0ff')}
+  ctx.restore()}}
+
+/* ================= ARENA: schermate (30/12/2026) =================
+   Pagina principale (tre schede), una pagina per modalità, scelta della squadra, fine partita, premi della settimana.
+   Tutto dentro #pkov in una pagina a schermo intero (.arw). I dati del server arrivano dopo: la pagina si apre subito e si completa. */
+const arnTalk=l=>window.__NODRAGON?Promise.resolve():playDialog(l);
+let arPg=null;/* pagina aperta: home, raid, vs, ff, premi */
+const arnChi=(id,cls)=>{const h=HERO[id];return h?`<i class="archi${cls?' '+cls:''}" style="--c:${EL[h.el].c};background-image:url('${heroChibi(h)}')"></i>`:''};
+const arnAva=e=>{const u=HERO[e]&&pfImg(e);return`<i class="arava"${u?` style="background-image:url('${u}')"`:''}></i>`};
+const arnPips=m=>{const n=ARN_LIM[m],l=arnLeft(m);return`<span class="arpip" aria-label="Tentativi rimasti oggi: ${l} su ${n}">${[...Array(n)].map((_,i)=>`<i class="${i<l?'on':''}"></i>`).join('')}</span>`};
+const arnIc=(m)=>({raid:'<svg viewBox="0 0 40 40"><path d="M8 6c0 7 3 9 6 11M32 6c0 7-3 9-6 11" stroke="#ffd9a0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M9 20c0-8 5-11 11-11s11 3 11 11c0 5-2 8-5 10v5H14v-5c-3-2-5-5-5-10z" fill="#ff5a3a" stroke="#3a0a08" stroke-width="2"/><path d="M13 19l6 3-5 3zM27 19l-6 3 5 3z" fill="#ffe14a"/><path d="M15 31v4M20 31v4M25 31v4" stroke="#3a0a08" stroke-width="2"/></svg>',
+ vs:'<svg viewBox="0 0 40 40"><g stroke="#1a0a30" stroke-width="1.6"><path d="M6 6l4-1 18 18-4 4L6 10z" fill="#ffd36b"/><path d="M34 6l-4-1L12 23l4 4 18-17z" fill="#c07aff"/><path d="M22 29l7-7 3 3-3 1 5 5-3 3-5-5-1 3z" fill="#8a5a10"/><path d="M18 29l-7-7-3 3 3 1-5 5 3 3 5-5 1 3z" fill="#5a2a9a"/></g></svg>',
+ ff:'<svg viewBox="0 0 40 40"><path d="M16 3h8v4h-8z" fill="#ffe14a" stroke="#0a2a4a" stroke-width="1.6"/><circle cx="20" cy="22" r="14" fill="#1fa8ff" stroke="#0a2a4a" stroke-width="2"/><circle cx="20" cy="22" r="10" fill="#eaf8ff"/><path d="M22 14l-6 9h4l-2 7 7-10h-4z" fill="#ff9a1a" stroke="#0a2a4a" stroke-width="1.2" stroke-linejoin="round"/></svg>'})[m];
+function arnShell(m,title,html,foot){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;const M=ARN_M[m];const same=ov.querySelector('.arw')&&ov.dataset.ar===m,sc=same?ov.querySelector('.arb').scrollTop:0;ov.dataset.ar=m;
+ ov.innerHTML=`<div class="arw ar-${m}"${M?` style="--ac:${M.c};--ac2:${M.c2}"`:''}><div class="arh"><button type="button" class="arbk" id="arBk" aria-label="${m==='home'?'Chiudi':'Torna all\'Arena'}">${m==='home'?'✕':'‹'}</button><h2>${title}</h2><span class="arcd" title="Fine della settimana"><small>finisce tra</small><b>${arnLeftTxt()}</b></span></div><div class="arb">${html}</div>${foot?`<div class="arf">${foot}</div>`:''}</div>`;
+ ov.classList.add('on');arPg=m;ov.querySelector('.arb').scrollTop=sc;$('arBk').onclick=()=>m==='home'?arnClose():arnHome()}
+const arnClose=()=>{$('pkov').classList.remove('on');$('pkov').innerHTML='';arPg=null;arnBadge()};
+const arnIs=m=>arPg===m&&$('pkov').classList.contains('on')&&!!$('pkov').querySelector('.ar-'+m);
+/* frase della guida in cima alle pagine */
+const arnLine=([k,t])=>`<div class="arline ${SPK[k].side}">${portrait(k)}<p><b>${esc(SPK[k].n.split(' ')[0])}</b>${esc(t).replace(/«([^»]+)»/g,'<q class="cit">$1</q>')}</p></div>`;
+const arnDay=L=>L[dToday()%L.length];
+/* invito ad accedere */
+function arnNeed(){if(arnOn())return true;$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>L'Arena è online</h2>${typeof olHTML==='function'&&olOn()?olHTML():'<p class="note">Le funzioni online non sono disponibili qui.</p>'}`;
+ $('modal').classList.add('on');$('cls').onclick=closeModal;olBind();if(OLU&&!olS().nome)olName();return false}
+/* ================= PAGINA PRINCIPALE ================= */
+async function arnOpen(){if(!arnOk()){toast(`L'Arena si apre dopo il boss del capitolo ${ARN_CH}`);return}const A=arnS();
+ if(!A.seen.intro){A.seen.intro=1;save();await arnTalk(ARN_INTRO);arnCard('milone')}rdRecover();arnHome();arnFlush();if(A.prev.length&&arnOn())arnClaim()}
+function arnRankTxt(m){const W=arnS().wk;if(m==='raid')return W.raid.n?`${arnBig(W.raid.dmg)} danni`:'Nessun attacco ancora';if(m==='vs')return W.vs.n||W.vs.pts?`${W.vs.pts} punti · ${W.vs.w} vinte su ${W.vs.n}`:'Nessuna sfida ancora';return W.ff.best?`${ARN_FD[W.ff.d].n} · ${arnTime(W.ff.best)}`:W.ff.d>=0?`${ARN_FD[W.ff.d].n} · nessun tempo`:'Non ancora iscritto'}
+function arnHome(){const B=arnRB(),F=arnFB(),A=arnS();
+ const card=(m,art,sub)=>`<button type="button" class="arc ${m}" data-m="${m}" style="--bg:url('${arnBgUrl(m)}');--ac:${ARN_M[m].c};--ac2:${ARN_M[m].c2}"><span class="arcart">${art}</span><span class="arcin"><em>${ARN_M[m].s}</em><b>${ARN_M[m].n}</b><small>${sub}</small><span class="arcr" id="arR-${m}">${esc(arnRankTxt(m))}</span></span><span class="arcp">${arnPips(m)}</span></button>`;
+ const spr=e=>`<i class="arboss" style="background-image:url('img/spr_${ARTF.has('spr_'+e.img+'_v.webp')?e.img+'_v':e.img}.webp')"></i>`,tm=arnTeam('vs').slice(0,2);
+ arnShell('home','Arena',`${arnLine(arnDay(ARN_SAY))}${!arnOn()?`<button type="button" class="arlog" id="arIn"><b>Accedi per giocare</b><small>Serve l'account Google: così i tuoi risultati entrano nelle classifiche</small></button>`:''}
+  ${A.prev.length?`<button type="button" class="arlog win" id="arCl"><b>🎁 Premi da ritirare</b><small>La settimana scorsa è finita: guarda com'è andata</small></button>`:''}
+  <div class="arcs">${card('raid',`<i class="arflm"></i>${spr(B.e)}`,`${esc(B.e.n)}, ${esc(B.s)}`)}${card('vs',tm.map((id,i)=>arnChi(id,i?'b':'a')).join(''),`Elemento della settimana: ${CLS_GEM[vsWeak()]}`)}${card('ff',spr(F.e),`Questa settimana: ${esc(F.e.n)}`)}</div>`,
+  `<button type="button" class="btn2" id="arLb">🏆 Classifiche</button><button type="button" class="btn2" id="arPr">🎁 Premi</button><button type="button" class="btn2" id="arRg">📜 Regole</button>`);
+ $('pkov').querySelectorAll('.arc').forEach(b=>b.onclick=()=>arnMode(b.dataset.m));
+ if($('arIn'))$('arIn').onclick=arnNeed;if($('arCl'))$('arCl').onclick=()=>{if(arnNeed())arnClaim()};
+ $('arLb').onclick=()=>olBoards('raid',0);$('arPr').onclick=()=>arnPrizes('raid');$('arRg').onclick=arnRules;
+ /* posizione in classifica, appena il server risponde */
+ if(arnOn())['raid','vs','ff'].forEach(async m=>{const W=A.wk,s=m==='raid'?W.raid.dmg:m==='vs'?W.vs.pts:W.ff.best?ffScore(W.ff.best):0;if(!s)return;try{const r=await OL.rank(m==='ff'?arnTab.ff(W.w,W.ff.d):arnTab[m](W.w),s),e=$('arR-'+m);if(e&&arnIs('home'))e.innerHTML=`<b class="arpos">${r}°</b> ${esc(arnRankTxt(m))}`}catch(e){}})}
+const CLS_GEM={fire:'gemme rosse',water:'gemme blu',earth:'gemme verdi',light:'gemme gialle'};
+async function arnMode(m){const A=arnS();if(!A.seen[m]){A.seen[m]=1;save();await arnTalk(ARN_FIRST[m](arnRB().e.n))}({raid:rdPage,vs:vsPage,ff:ffPage})[m]()}
+/* ---- striscia con la squadra ---- */
+const arnStrip=(m,lab)=>{const T=arnTeam(m),n=arnN(m);return`<div class="arteam"><div class="artt"><b>${lab||'La tua squadra'}</b><small>Potenza ${fmt(arnPow(T))}</small><button type="button" class="btn2" data-pick="${m}">Cambia</button></div><div class="arts${n>4?' n8':''}">${T.map(id=>`<span>${arnChi(id)}<small>${esc(HERO[id].name.split(' ')[0])}</small></span>`).join('')}${[...Array(Math.max(0,n-T.length))].map(()=>'<span class="vu"><i class="archi"></i><small>libero</small></span>').join('')}</div></div>`};
+const arnBindPick=()=>$('pkov').querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>arnPick(b.dataset.pick));
+function arnPick(m){const n=arnN(m),P=arnPool();let T=arnTeam(m).slice(),fil='';
+ const back=()=>({raid:rdPage,vs:vsPage,ff:ffPage})[m]();
+ const draw=()=>{const sc=$('modalBox').querySelector('.spedl');const top=sc?sc.scrollTop:0,cnt=ELS.map(e=>T.filter(id=>HERO[id].el===e).length);
+  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Squadra · ${ARN_M[m].n}</h2><p class="note">Scegli fino a ${n} personaggi. Ne hai scelti <b>${T.length}</b> · potenza <b>${fmt(T.length?arnPow(T):0)}</b></p>
+  <div class="arfil">${ELS.map((e,i)=>`<button type="button" data-e="${e}" aria-pressed="${fil===e}" style="--c:${EL[e].c}"><i></i>${cnt[i]}</button>`).join('')}<button type="button" class="arau" id="arAu">Consigliata</button></div>
+  ${cnt.some(c=>!c)&&T.length>=Math.min(4,P.length)?`<p class="note arwn">Manca un colore: quelle gemme non faranno danni.</p>`:''}
+  <div class="spedl">${P.filter(h=>!fil||h.el===fil).map(h=>{const on=T.includes(h.id),i=T.indexOf(h.id);return`<button type="button" class="spedh${on?' on':''}" data-h="${h.id}" style="--c:${EL[h.el].c}">${on?`<em>${i+1}</em>`:''}<img src="${heroChibi(h)}" alt="" loading="lazy"><b>${esc(h.name)}</b><small>Liv. ${S.heroes[h.id].lv} · ${fmt(arnForce(h))}</small></button>`}).join('')}</div>
+  <button type="button" class="btn wide" id="arOk"${T.length?'':' disabled'}>Conferma squadra</button>`;
+  $('modal').classList.add('on','big');$('modalBox').querySelector('.spedl').scrollTop=top;$('cls').onclick=closeModal;
+  $('modalBox').querySelectorAll('.spedh').forEach(b=>b.onclick=()=>{const id=b.dataset.h,i=T.indexOf(id);if(i>=0)T.splice(i,1);else if(T.length<n)T.push(id);else{toast(`Massimo ${n}: togline uno prima`);return}draw()});
+  $('modalBox').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{fil=fil===b.dataset.e?'':b.dataset.e;draw()});
+  $('arAu').onclick=()=>{T=arnAuto(m);draw()};$('arOk').onclick=()=>{arnS().team[m]=T;save();closeModal();if(m==='vs')vsEnroll();back()}};draw()}
+/* ---- mini classifica dentro le pagine ---- */
+const arnRow=(x,i,me)=>`<div class="olrow${x.uid===me?' me':''}"><b class="${i<3?'md m'+(i+1):''}">${i+1}</b>${arnAva(x.e)}<span>${esc(x.nome)}</span><em>${esc(x.v)}</em></div>`;
+async function arnMini(tab,k,d){const el=()=>document.getElementById('arMini');if(!el())return;if(!arnOn()){el().innerHTML='<p class="note">Accedi per vedere la classifica.</p>';return}
+ try{const L=await olBoard(tab);const e=el();if(!e||e.dataset.tab!==tab)return;const me=OLU.uid,i=L.top.findIndex(x=>x.uid===me);
+  e.innerHTML=(L.top.length?L.top.slice(0,5).map((x,j)=>arnRow(x,j,me)).join('')+(i>=5?arnRow(L.top[i],i,me):''):'<p class="note">Ancora nessuno: il primo posto è libero.</p>')+(L.top.length>5?`<button type="button" class="linkb" id="arAll">Classifica completa</button>`:'');if($('arAll'))$('arAll').onclick=()=>olBoards(k,d||0)}
+ catch(x){const e=el();if(e)e.innerHTML='<p class="note">Classifica non raggiungibile. Riprova tra poco.</p>'}}
+const arnMiniBox=(tab,t)=>`<h3 class="arh3">${t||'Classifica'}</h3><div id="arMini" class="armini" data-tab="${tab}"><p class="note">Caricamento…</p></div>`;
+const arnGoBtn=(m,txt,off)=>{const l=arnLeft(m);return`<button type="button" class="btn argo" id="arGo"${off||!l?' disabled':''}>${l?txt:'Tentativi finiti: torna domani'}${l?`<small>${l} ${l===1?'tentativo':'tentativi'} oggi</small>`:''}</button>`};
+/* ================= BOSS SETTIMANALE ================= */
+async function rdPage(){const B=arnRB(),W=arnS().wk.raid,tab=arnTab.raid(hellWeek()),spr=ARTF.has('spr_'+B.e.img+'_v.webp')?B.e.img+'_v':B.e.img;
+ const body=()=>{const L=rdNow(),fu=L?rdFury(L.p):0,first=RDI?Math.min(1,RDI.sum/RDI.h0):0,pc=L?Math.max(.4,L.p*100):100;
+  return`<div class="rdh" style="--bg:url('${arnBgUrl('raid')}')"><i class="arflm"></i><i class="rdb f${fu}" style="background-image:url('img/spr_${spr}.webp?v=21')"></i><div class="rdn"><span class="rdf f${fu}">${ARN_FURY[fu].n}${L&&L.k?` · rialzato ${L.k} ${L.k===1?'volta':'volte'}`:''}</span><b>${esc(B.e.n)}</b><small>${esc(B.s)}</small></div></div>
+  <div class="rdbar"><div class="rdbi"><i style="width:${pc}%"></i>${[25,50,75].map(q=>`<u style="left:${q}%"></u>`).join('')}<span>${L?`${arnBig(L.left)} / ${arnBig(L.h)}`:arnOn()?'Lettura della vita…':'Accedi per vedere la vita del boss'}</span></div>${L?`<small>${RDI.sum?`${RDI.n} ${RDI.n===1?'giocatore ha':'giocatori hanno'} tolto ${arnBig(RDI.sum)} di vita questa settimana`:'Nessuno l\'ha ancora colpito: comincia tu'}</small>`:''}</div>
+  <div class="rdms">${ARN_MS.map(([q,rw],i)=>{const ok=first>=q-1e-9,got=W.ms[i];return`<button type="button" class="rdm${got?' got':ok&&W.n?' rdy':''}" data-ms="${i}">${qChestSVG(['#b07a45','#c8d4e4','#ffd21a','#ff5a3a'][i],got)}<small>${got?'✔ ritirato':q===1?'Abbattuto':'−'+q*100+'% vita'}</small></button>`}).join('')}</div>
+  <div class="arst"><div><b>${arnBig(W.dmg)}</b><small>i tuoi danni</small></div><div><b>${W.n?arnBig(W.best):'—'}</b><small>miglior partita</small></div><div><b id="arPos">—</b><small>posizione</small></div></div>
+  ${arnStrip('raid','I tuoi otto')}${arnMiniBox(tab,'Chi ha fatto più danni')}`};
+ const draw=()=>{arnShell('raid','Boss settimanale',body(),arnGoBtn('raid','Attacca',arnOn()&&!RDI));arnBindPick();
+  $('arGo').onclick=()=>{if(!arnNeed())return;if(!RDI){toast('Sto leggendo la vita del boss, un attimo');return}if(arnTeam('raid').length<2){toast('Servono almeno 2 personaggi');return}rdStart()};
+  $('pkov').querySelectorAll('[data-ms]').forEach(b=>b.onclick=()=>rdMs(+b.dataset.ms));arnMini(tab,'raid')};
+ draw();if(!arnOn())return;const pos=()=>{if(W.dmg)OL.rank(tab,W.dmg).then(r=>{if(arnIs('raid')&&$('arPos'))$('arPos').textContent=r+'°'}).catch(()=>{})};
+ if(RDI)pos();try{const had=RDI;await rdInfo(!had||Date.now()-had.t>15000);if(arnIs('raid')&&RDI!==had)draw();pos()}catch(e){console.warn('boss',e);if(arnIs('raid')){const s=$('pkov').querySelector('.rdbi span');if(s&&!RDI)s.textContent='Server non raggiungibile'}}}
+async function rdMs(i){const W=arnS().wk.raid,[q,rw]=ARN_MS[i];if(W.ms[i]){toast('Forziere già ritirato');return}const list=rw.map(qRw),txt=list.map(r=>r.t).join(' · ');
+ if(!RDI||RDI.sum/RDI.h0<q-1e-9){toast((q===1?'Quando il boss cade: ':`Quando la vita scende del ${q*100}%: `)+txt);return}if(!W.n){toast('Attacca almeno una volta per avere i forzieri');return}
+ W.ms[i]=1;save();await arnGive(list,q===1?'Boss abbattuto!':`Vita del boss −${q*100}%`);if(i===3)arnCard('t-'+arnRB().k);rdPage()}
+/* consegna: valute, poi carte */
+async function arnGive(list,title){const cards=[];for(const r of list){const c=await giveRw(r);if(c)cards.push(c)}save();setGold();await rwPop(list,title);if(cards.length){await cardReveal(cards,{title,chest:1});$('pkov').classList.add('on')}}
+/* ================= VS ================= */
+let VSO=null;/* avversari proposti: {w, L} */
+/* la mia squadra nel cloud: gli altri combattono contro questa copia */
+const vsPath=()=>`arena/${hellWeek()}/squadre/${OLU.uid}`;
+async function vsEnroll(){if(!arnOn())return;const ids=arnTeam('vs'),sn=vsSnap(ids);try{await OL.set(vsPath(),{nome:olS().nome,e:pfAv(),lv:plS().lv,pow:vsPow(sn),team:JSON.stringify(sn),ts:1});arnS().wk.vs.en=dToday();save()}catch(e){console.warn('squadra VS',e)}}
+async function vsFind(force){const w=hellWeek(),W=arnS().wk.vs;if(!force&&VSO&&VSO.w===w&&VSO.L.length)return VSO.L;const mp=vsPow(vsSnap(arnTeam('vs')));let R=[];
+ if(arnOn()&&OL.near)try{R=(await OL.near(`arena/${w}/squadre`,mp)).filter(x=>x.uid!==OLU.uid).map(x=>{let sn=null;try{sn=vsClean(JSON.parse(x.team))}catch(e){}return sn&&{uid:x.uid,nome:String(x.nome||'?').slice(0,16),e:x.e,pow:vsPow(sn),sn}}).filter(Boolean)}catch(e){console.warn('avversari',e)}
+ const fresh=R.filter(x=>!W.seen[x.uid]),L=[];/* tre fasce: più debole, alla pari, più forte; prima chi non ho ancora sfidato */
+ [[.0,.9,.78],[.9,1.1,.95],[1.1,99,1.15]].forEach(([a,b,g],i)=>{const q=x=>x.pow/mp>=a&&x.pow/mp<b&&x.pow/mp>.45&&x.pow/mp<2.2&&!L.includes(x),c=fresh.filter(q),o=c.length?c:[];
+  L.push(o.length?o[Math.random()*o.length|0]:vsGhost(w*1000+(W.gh=(W.gh||0)+1)*7+i,mp*(g-.04+.08*Math.random())))});
+ L.forEach((o,i)=>o.q=i);save();VSO={w,L,mp};return L}
+/* sfide subite: ognuna respinta vale 8 punti (al massimo 10 al giorno) */
+async function vsDef(){if(!arnOn()||!OL.list)return;const A=arnS(),W=A.wk.vs;try{const D=await OL.list(vsPath()+'/difese',40);if(!D.length)return;let add=0;W.log=W.log||[];
+  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now()});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
+  W.log=W.log.slice(0,8);if(add){W.pts+=add;vsPush()}save();if(add)toast(`La tua difesa ha retto: +${add} punti`);if(arnIs('vs'))vsPage(1)}catch(e){console.warn('difese',e)}}
+const vsPush=()=>{const W=arnS().wk.vs;return arnPush(arnTab.vs(hellWeek()),W.pts,`${W.pts} punti · ${W.w} vinte`,W.n)};
+async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),lim=arnLeft('vs');
+ const opp=(o,i)=>{const p=vsPts(VSO.mp,o.pow),lb=['Più debole','Alla pari','Più forte'][i];return`<button type="button" class="vso v${i}" data-o="${i}"${!lim&&arnOn()?' disabled':''}><span class="vsot">${lb}</span><span class="vsoc">${o.sn.T.map(u=>`<i class="archi" style="--c:${EL[HERO[u.id].el].c};background-image:url('${vsChibi(u)}')"></i>`).join('')}</span><b>${esc(o.nome)}</b><small>${o.ghost?'squadra fantasma':'giocatore'} · potenza ${fmt(o.pow)}</small><em>+${p}</em></button>`};
+ const draw=()=>{arnShell('vs','VS',`<div class="arst"><div><b>${W.pts}</b><small>punti</small></div><div><b>${W.w}<u>/${W.n}</u></b><small>vinte</small></div><div><b>${W.dw}</b><small>difese riuscite</small></div><div><b id="arPos">—</b><small>posizione</small></div></div>
+   <div class="vsel" style="--c:${EL[vsWeak()].c}"><i></i>Questa settimana le <b>${CLS_GEM[vsWeak()]}</b> fanno il 50% di danni in più, a tutti</div>
+   ${arnStrip('vs','Attacco e difesa')}<h3 class="arh3">Scegli l'avversario<button type="button" class="linkb" id="vsRf">↻ Cambia (${Math.max(0,3-arnS().day.rf)})</button></h3>
+   <div class="vsos">${VSO?VSO.L.map(opp).join(''):'<p class="note">Cerco avversari…</p>'}</div><button type="button" class="linkb vsfr" id="vsFr">Allenamento: sfida la tua stessa squadra, senza punti</button>
+   ${W.log&&W.log.length?`<h3 class="arh3">Chi ti ha sfidato</h3><div class="armini">${W.log.map(x=>`<div class="olrow"><b class="${x.w?'vw':'vl'}">${x.w?'✔':'✖'}</b>${arnAva(x.e)}<span>${esc(x.n)}</span><em>${x.w?'respinto, +8':'ha vinto lui'}</em></div>`).join('')}</div>`:''}
+   ${arnMiniBox(tab)}`,`<div class="arfn">${arnOn()?lim?`Tocca un avversario per sfidarlo · ${lim} ${lim===1?'sfida':'sfide'} oggi`:'Sfide finite per oggi: tornano a mezzanotte':'Accedi per sfidare gli altri giocatori'}${arnPips('vs')}</div>`);arnBindPick();
+  $('pkov').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(!arnNeed())return;if(!arnLeft('vs'))return;const o=VSO.L[+b.dataset.o];vsIntro(o)});
+  $('vsRf').onclick=async()=>{const A=arnS();if(A.day.rf>=3){toast('Puoi cambiare avversari 3 volte al giorno');return}A.day.rf++;save();await vsFind(1);if(arnIs('vs'))draw()};
+  $('vsFr').onclick=()=>{const sn=vsSnap(arnTeam('vs')),o={nome:'Il tuo riflesso',e:pfAv(),pow:vsPow(sn),sn,uid:'me'};vsIntro(o,1)};arnMini(tab,'vs')};
+ draw();if(!VSO||VSO.w!==hellWeek()){await vsFind();if(arnIs('vs'))draw()}
+ if(arnOn()){if(W.pts)OL.rank(tab,W.pts).then(r=>{if(arnIs('vs')&&$('arPos'))$('arPos').textContent=r+'°'}).catch(()=>{});if(!noDef){if(W.en!==dToday())vsEnroll();vsDef()}}}
+/* presentazione della sfida: le due squadre faccia a faccia, poi si comincia */
+function vsIntro(o,fr){const T=arnTeam('vs'),mp=vsPow(vsSnap(T)),go=()=>{el.remove();vsStart(o,fr);if(VS)VS.mp=mp};const el=document.createElement('div');el.className='vsin';
+ el.innerHTML=`<div class="vsa">${T.map(id=>arnChi(id)).join('')}<b>${esc(pfName())}</b><small>Potenza ${fmt(mp)}</small></div><span class="vsx">VS</span><div class="vsd">${o.sn.T.map(u=>`<i class="archi" style="--c:${EL[HERO[u.id].el].c};background-image:url('${vsChibi(u)}')"></i>`).join('')}<b>${esc(o.nome)}</b><small>Potenza ${fmt(o.pow)}</small></div>`;
+ document.body.appendChild(el);setTimeout(go,window.__NODRAGON?60:2100)}
+/* ================= FAST & FURIOUS ================= */
+const ffScore=ms=>Math.max(1,3600000-Math.round(ms));
+function ffPage(){const F=arnFB(),W=arnS().wk.ff,T=arnTeam('ff');let sel=W.d>=0?W.d:Math.max(0,Math.min(2,ffPage.s==null?(pwNow()>=60?2:pwNow()>=25?1:0):ffPage.s));
+ const cap=d=>{const R=pwTeam(ARN_FD[d].x),st=T.map(id=>stats(HERO[id])),a=st.reduce((x,s)=>x+s.atk,0)/Math.max(1,st.length);return a/(R.atk*1.25)};
+ const draw=()=>{const D=ARN_FD[sel],q=cap(sel),tab=arnTab.ff(hellWeek(),sel);
+  arnShell('ff','Fast & Furious',`<div class="ffh" style="--bg:url('${arnBgUrl('ff')}')"><i class="ffl"></i><i class="rdb" style="background-image:url('img/spr_${F.e.img}.webp?v=21')"></i><div class="ffn"><small>Boss della settimana</small><b>${esc(F.e.n)}</b><span class="fft">${W.best?arnTime(W.best):'--,-- s'}</span><small>${W.best?'il tuo tempo migliore':'nessun tempo ancora'}</small></div></div>
+   <div class="ffd">${ARN_FD.map((d,i)=>`<button type="button" data-d="${i}" style="--dc:${d.c}" aria-pressed="${i===sel}"${W.d>=0&&W.d!==i?' disabled':''}><b>${d.n}</b><small>premi ×${String(d.rw).replace('.',',')}</small>${W.d===i?'<em>iscritto</em>':''}</button>`).join('')}</div>
+   <p class="note ffi">${W.d>=0?`Questa settimana corri in <b>${D.n}</b>. Lunedì potrai cambiare.`:'Scegli bene: alla prima corsa ti iscrivi a questa difficoltà per tutta la settimana.'} ${q>=1?'La tua squadra supera il tetto di potenza: qui conta solo la velocità.':q<.55?'<span class="arwn">La tua squadra è debole per questa difficoltà.</span>':'La tua squadra è adatta.'}</p>
+   <ul class="ffr"><li><b>⏱</b>Il tempo corre solo mentre pensi, le animazioni non contano</li><li><b>+1,5 s</b>ogni mossa</li><li><b>+1 s</b>ogni abilità attiva</li><li><b>⬡</b>Stesso tabellone per tutti, tutta la settimana</li></ul>
+   ${arnStrip('ff')}${arnMiniBox(tab,'I più veloci · '+D.n)}`,arnGoBtn('ff',W.d>=0?'Corri':`Iscriviti in ${D.n} e corri`));arnBindPick();
+  $('pkov').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{sel=ffPage.s=+b.dataset.d;draw()});
+  $('arGo').onclick=()=>{if(!arnNeed()||!arnLeft('ff'))return;ffStart(sel)};arnMini(tab,'ff',sel)};draw()}
+/* ================= FINE PARTITA ================= */
+function arnFinish(win,retired){const m=stage.arena,box=$('overIn'),A=arnS(),W=A.wk;let h='',say=null,again=null;$('splash').classList.remove('on');
+ const fr=m==='vs'&&VS.fr;if(!fr){qEv('ar_gio');plXP(15)}
+ if(m==='ff'){const ms=Math.round(FT.t),D=ARN_FD[FT.d],old=W.ff.best;qEv('ar_rec');if(win){W.ff.ok++;qEv('ar_ff');qEv('win');qEv('boss');const rec=!old||ms<old;if(rec){W.ff.best=ms;arnPush(arnTab.ff(hellWeek(),FT.d),ffScore(ms),arnTime(ms),W.ff.n)}
+   const g=Math.round(goldRw(.8*D.rw)/50)*50;S.gold+=g;setGold();h=`<h2>${rec?'Nuovo record!':'Traguardo!'}</h2><div class="artm${rec?' rec':''}">${arnTime(ms)}</div>${old?`<p class="note">${rec?`Hai tolto ${arnTime(old-ms)} al tuo record`:`Il tuo record resta ${arnTime(old)}: +${arnTime(ms-old)}`}</p>`:'<p class="note">Il tuo primo tempo della settimana è in classifica.</p>'}
+   <ul class="rew"><li>Tempo per decidere<b>${arnTime(Math.max(0,ms-moves*ARN_COST.move-BS.skill*ARN_COST.skill))}</b></li><li>${moves} mosse<b>+${arnTime(moves*ARN_COST.move)}</b></li>${BS.skill?`<li>${BS.skill} abilità<b>+${arnTime(BS.skill*ARN_COST.skill)}</b></li>`:''}<li>Oro<b>+${fmt(g)}</b></li></ul>`;say=ARN_WIN}
+  else{h=`<h2>${retired?'Ritirata':'Fuori pista'}</h2><p class="note">Senza vittoria il tempo non vale. ${old?`Il tuo record resta ${arnTime(old)}.`:''}</p>`;say=ARN_LOSE}again=()=>ffStart(FT.d)}
+ if(m==='raid'){const d=RD.dmg,best=W.raid.best,kill=RD.kill;delete A.run;rdBank(d);qEv('ar_raid');const L=rdNow(),R0=RD.L,g=Math.round(goldRw(1)/50)*50;S.gold+=g;setGold();
+  h=`<h2>${kill?'Boss abbattuto!':win?'Tempo scaduto':retired?'Ritirata':'Squadra a terra'}</h2><div class="artm dmg">${arnBig(d)}</div><p class="note">danni in ${moves} mosse${d>best&&best?' · nuovo record personale!':''}</p>
+   <div class="rdbar"><div class="rdbi"><i style="width:${Math.max(.4,(L?L.p:0)*100)}%"></i><span>${L?arnBig(L.left)+' / '+arnBig(L.h):''}</span></div></div>
+   <ul class="rew"><li>Totale della settimana<b>${arnBig(W.raid.dmg)}</b></li><li>Vita tolta al boss<b>${(d/R0.h*100).toLocaleString('it-IT',{maximumFractionDigits:2})}%</b></li><li>Oro<b>+${fmt(g)}</b></li></ul>${kill?ARN_KILL.map(arnLine).join(''):''}`;
+  if(!kill)say=win||d>best?ARN_WIN:ARN_LOSE;again=rdStart;if(kill)burst(240,200,'#ffd36b',60,10)}
+ if(m==='vs'){const o=VS.op,p=VS.s.map(q=>Math.max(0,q.team.hp)/q.team.max),dn=1-p[1];let pts=0;
+  if(!fr){pts=win?vsPts(VS.mp,o.pow)+Math.round(10*p[0]):retired?0:5+Math.round(10*dn);W.vs.pts+=pts;if(win)W.vs.w++;else W.vs.l++;vsPush();qEv('ar_vs');if(win){qEv('ar_vsw');qEv('win');arnCard('cinisca')}
+   if(!o.ghost&&arnOn()&&OL.set){OL.set(`arena/${hellWeek()}/squadre/${o.uid}/difese/${OLU.uid}_${dToday()}_${Math.min(9,A.day.vs)}`,{nome:olS().nome,e:pfAv(),win:!win,ts:1}).catch(e=>console.warn('difesa',e))}
+   vsFind(1)}
+  h=`<h2>${win?'Vittoria!':retired?'Ritirata':'Sconfitta'}</h2><p class="note">${esc(o.nome)} · round ${Math.min(VS.round,VS_MAX)}</p>${fr?'':`<div class="artm">+${pts}<small> punti</small></div>`}
+   <div class="vsres"><div><b>${esc(pfName())}</b><i style="--p:${p[0]*100}%;--c:#5be07a"></i><small>${fmt(VS.dmg[0])} danni</small></div><div><b>${esc(o.nome)}</b><i style="--p:${p[1]*100}%;--c:#c07aff"></i><small>${fmt(VS.dmg[1])} danni</small></div></div>
+   ${fr?'<p class="note">Allenamento: nessun punto.</p>':`<ul class="rew"><li>Totale della settimana<b>${W.vs.pts} punti</b></li></ul>`}`;say=win?ARN_WIN:ARN_LOSE;again=null}
+ save();const l=arnLeft(m);
+ box.innerHTML=`<div class="arend" style="--ac:${ARN_M[m].c};--ac2:${ARN_M[m].c2}">${h}${say?arnLine(say[Math.random()*say.length|0]):''}<p class="note arsv" id="arSv"></p><div class="row2"><button type="button" class="btn2" id="arOut">Arena</button>${again&&l?`<button type="button" class="btn" id="arAg">Ancora (${l})</button>`:m==='vs'?'<button type="button" class="btn" id="arAg">Avversari</button>':''}</div></div>`;
+ $('over').classList.add('on');const back=pg=>{VS=null;show('lobby');pg()};$('arOut').onclick=()=>back(arnHome);
+ if($('arAg'))$('arAg').onclick=()=>{if(m==='vs')back(()=>vsPage(1));else{$('over').classList.remove('on');again()}};
+ /* esito dell'invio al server */
+ if(!fr)Promise.resolve(arnFlush()).then(()=>{const e=$('arSv');if(!e)return;const n=Object.keys(arnS().pend).length;e.textContent=n?(arnErr.includes('permission')?'Il server non ha accettato il risultato: resta sul telefono e riprovo.':'Risultato salvato sul telefono: lo mando appena possibile.'):'✔ Risultato in classifica'})}
+/* ================= PREMI DELLA SETTIMANA ================= */
+const arnRwScale=(rw,x,big)=>rw.map(r=>{const q={...r};if(big||r.k==='dia'||r.k==='gold'||r.k==='copy'){if(q.v&&['dia','hg','whg'].includes(q.k))q.v=Math.round(q.v*x/5)*5||5;if(q.m)q.m*=x}return q});
+async function arnClaim(){const A=arnS();if(!A.prev.length)return;const W=A.prev[0],out=[];if(arnClaim.b)return;arnClaim.b=1;
+ try{const one=async(m,tab,score)=>{const[r,g]=await Promise.all([OL.rank(tab,score),arnAgg(tab)]);return{m,r,n:Math.max(g.n||0,r),s:g.s||0,T:arnTier(r,Math.max(g.n||0,r))}};
+  if(W.raid.n&&W.raid.dmg)out.push(await one('raid',arnTab.raid(W.w),W.raid.dmg));if(W.vs.pts)out.push(await one('vs',arnTab.vs(W.w),W.vs.pts));if(W.ff.best)out.push(await one('ff',arnTab.ff(W.w,W.ff.d),ffScore(W.ff.best)))}
+ catch(e){arnClaim.b=0;toast('Server non raggiungibile: i premi restano qui');return}
+ A.prev.shift();const tot=[],ext=[];
+ for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
+  if(o.kill)ext.push(['card','t-'+arnRB(W.w).k]);if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
+ /* somma delle valute uguali */
+ const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});const list=[...Object.values(sum).map(qRw),...L];
+ save();arnClaim.b=0;if(!out.length)return;
+ $('modalBox').innerHTML=`<h2>Fine settimana</h2><p class="note">${arnLine(['cinisca',out.some(o=>o.r<=3)?'Sul podio. Tieni la testa alta: te la guardano tutti.':'La settimana è chiusa. Questi sono i tuoi premi, guadagnati.'])}</p><div class="arfin">${out.map(o=>`<div class="arfr" style="--c:${o.T.c}"><span class="arfi">${arnIc(o.m)}</span><span><b>${ARN_M[o.m].n}</b><small>${o.T.n}${o.kill?' · boss abbattuto: premi ×2,5':''}</small></span><em>${o.r}°<small>su ${o.n}</small></em></div>`).join('')}</div><button type="button" class="btn wide" id="arRit">Ritira i premi</button>`;
+ $('modal').classList.add('on');$('arRit').onclick=async()=>{closeModal();$('pkov').classList.add('on');await arnGive(list,'Premi dell\'Arena');
+  const nw=[];ext.forEach(([k,v])=>{if(k==='card')arnCard(v);if(k==='tit'&&!A.tit.includes(v)){A.tit.push(v);nw.push('titolo «'+v+'»')}if(k==='fr'){const X=spxS();if(!X.own[v]){X.own[v]=1;nw.push(SPX_FR.find(q=>q[0]===v)[1].toLowerCase())}}});save();
+  if(nw.length)$('modalBox').innerHTML=`<h2>Ricompense esclusive</h2><p>Hai vinto: ${esc(nw.join(', '))}.</p><p class="note">I titoli si scelgono dal tuo profilo toccando il motto, le cornici da Bottega › Ricordi.</p><button type="button" class="btn wide" id="cls">Magnifico</button>`,$('modal').classList.add('on'),$('cls').onclick=closeModal;
+  if(A.prev.length)arnClaim();else arnHome()}}
+/* tabella dei premi */
+function arnPrizes(m){const x=ARN_M[m];$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Premi della settimana</h2><div class="tabs oltabs">${Object.keys(ARN_M).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===m}">${ARN_M[k].n}</button>`).join('')}</div>
+ <p class="note">${m==='raid'?'Se il boss viene abbattuto, oro, diamanti e copie di tutti valgono ×2,5 e chi ha partecipato riceve il suo trofeo. In più i forzieri di gruppo durante la settimana.':m==='ff'?'Oro, diamanti e copie: Facile ×0,6, Intermedio ×1, Difficile ×1,5.':'Conta il totale dei punti: vittorie, danni fatti, difese respinte.'} Si ritirano dal lunedì.</p>
+ <div class="arpz">${ARN_T.map((t,i)=>`<div class="arpr" style="--c:${t.c}"><b>${t.n}</b><span>${t.rw.map(qRw).filter((r,j,L)=>L.findIndex(q=>q.t===r.t)===j).map(r=>{const n=t.rw.map(qRw).filter(q=>q.t===r.t).length;return`<i>${n>1?n+'× ':''}${esc(r.t)}</i>`}).join('')}${i<2?`<i class="ex">${CARD['arn:pod-'+m]?'Cornice e carta esclusive':'Cornice esclusiva'}</i><i class="ex">Titolo «${esc(i?ARN_TITP[m]:ARN_TIT[m])}»</i>`:''}</span></div>`).join('')}</div>`;
+ $('modal').classList.add('on','big');$('cls').onclick=closeModal;$('modalBox').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k))}
+function arnRules(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Regole dell'Arena</h2><div class="arrg">
+ <h3>${arnIc('raid')}Boss settimanale</h3><p>Fino a 8 personaggi insieme, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita del boss è la stessa per tutti e i danni restano. A 75, 50 e 25% di vita si infuria; ogni 5 mosse in battaglia attacca più forte. Se cade, si rialza più forte e i premi di classifica di tutti salgono.</p>
+ <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa: la squadra avversaria è di un altro giocatore, ma la guida il computer. ${ARN_LIM.vs} sfide al giorno. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
+ <h3>${arnIc('ff')}Fast & Furious</h3><p>4 personaggi contro un boss, ${ARN_LIM.ff} corse al giorno, una sola difficoltà a settimana. Conta solo il tempo migliore: il cronometro corre mentre decidi, più 1,5 secondi per mossa e 1 per abilità. Il tabellone è uguale per tutti e la forza della squadra ha un tetto.</p>
+ <p class="note">I tentativi tornano a mezzanotte. La settimana finisce lunedì all'una di notte (alle due con l'ora legale).</p></div>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal}
+/* ================= CLASSIFICHE CON IMMAGINI, PULSANTE DELLA HOME, GUIDA ================= */
+/* avviso sul pulsante: premi da ritirare o tentativi interi non ancora usati */
+function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!arnOk());if(!arnOk()){b.classList.remove('dot');return}const A=arnS();b.classList.toggle('dot',!!A.prev.length||(arnOn()&&A.day.raid+A.day.vs+A.day.ff===0))}
+{const orbs=document.querySelector('.orbs');if(orbs&&!$('orbArena')){const b=document.createElement('button');b.type='button';b.className='orb o-arena';b.id='orbArena';b.setAttribute('aria-label','Arena: sfide online');
+ b.innerHTML=(ARTF.has('orb_arena.png')?'<img class="orbic" src="img/orb_arena.png" alt="">':`<svg class="orbic" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#2a1405" stroke-width="2.4" stroke-linejoin="round"><path d="M14 26C6 38 10 50 24 56M50 26c8 12 4 24-10 30" fill="none" stroke="#2f8a3a" stroke-width="5"/><path d="M12 30l-6-1 5 7zM10 40l-6 2 7 4zM15 49l-4 5 8 0zM52 30l6-1-5 7zM54 40l6 2-7 4zM49 49l4 5-8 0z" fill="#5fd06a" stroke-width="1.4"/><path d="M19 12h26v11c0 9-5 15-13 15S19 32 19 23z" fill="#ffd23a"/><path d="M19 15h-7c0 8 3 12 9 13M45 15h7c0 8-3 12-9 13" fill="none" stroke="#e8a51a" stroke-width="4"/><path d="M28 38h8v6h-8z" fill="#e8a51a"/><path d="M22 44h20v7H22z" fill="#b8741a"/><path d="M32 16l5 6-5 8-5-8z" fill="#4ac8ff" stroke-width="1.8"/></g><path d="M23 15v8c0 4 1 7 3 9" stroke="#fff6c8" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`)+'<span>Arena</span>';b.onclick=()=>arnOpen();orbs.appendChild(b)}}
+{const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{arnBadge()}catch(e){}return r}}
+/* al collegamento: punteggi in sospeso, premi pronti */
+{const ou=olOnUser;olOnUser=async function(){const r=await ou.apply(this,arguments);try{if(arnOn()){rdRecover();arnFlush();arnBadge();if(arPg==='home')arnHome()}}catch(e){}return r}}
+/* eliminazione dell'account: anche la squadra di difesa */
+{const od=olDelete;olDelete=async function(){if(OLU)await OL.del(vsPath()).catch(()=>{});return od.apply(this,arguments)}}
+{const G=GUIDE.find(g=>g.k==='pre')||GUIDE[0],i=GUIDE.indexOf(G);GUIDE.splice(i,0,{k:'arn',n:'Arena online',ic:'🏛️',rows:[
+ ['👹','Boss settimanale',`Fino a 8 personaggi, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita è in comune con tutti i giocatori: i danni restano. Forzieri di gruppo a ogni quarto di vita. Se cade, i premi di classifica valgono ×2,5.`],
+ ['⚔️','VS',`4 contro 4 su un tabellone in comune, un turno a testa, contro la squadra di un altro giocatore guidata dal computer. ${ARN_LIM.vs} sfide al giorno. Quello che lasci sul tabellone lo usa l'avversario.`],
+ ['⏱️','Fast & Furious',`Un boss contro il tempo, ${ARN_LIM.ff} corse al giorno, una difficoltà a settimana. Il cronometro corre solo mentre decidi: +1,5 s a mossa, +1 s ad abilità. Stesso tabellone per tutti.`],
+ ['🏆','Classifiche e premi','Tre classifiche che ripartono ogni lunedì. I premi dipendono dalla posizione: oro, diamanti, copie, carte; sul podio anche cornici, titoli e carte esclusive.'],
+ ['🔐','Account','Per giocare nell\'Arena serve l\'accesso con Google e un nome pubblico. Gli altri vedono solo nome, immagine e squadra.']]})}
+NEWS.unshift('Arena online: boss settimanale, sfide VS e Fast & Furious, con classifiche e premi');
 
 show('home');
 }
