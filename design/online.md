@@ -85,8 +85,8 @@ Settimana = `hellWeek()` (lunedì 00:00 UTC). Per giocare servono accesso e nome
   esiti. Avversari in tre fasce di potenza; dove mancano giocatori, squadre fantasma. Il computer cerca le catene e pesa la mossa che lascia (`VS_Q` = bravura).
 - **Premi**: fasce in `ARN_T`, si ritirano dal lunedì aprendo l'Arena. Podio: cornice, titolo (motto del profilo), carta esclusiva. Boss abbattuto: trofeo a chi ha partecipato.
 - **Invii**: `S.arn.pend` tiene i punteggi finché il server non li accetta (limite 20 s, rete, regole).
-- **Guide**: Milone (sinistra) e Cinisca (destra). Immagini ancora da caricare, si attivano da sole con questi nomi in `docs/img`: `pt_milone.png`, `pt_cinisca.png`,
-  `arena_milone_carta.jpg`, `arena_cinisca_carta.jpg`, `orb_arena.png`, `bg_arn_raid.jpg`, `bg_arn_vs.jpg`, `bg_arn_ff.jpg` (questi tre diventano anche carte del podio).
+- **Guide**: Milone (sinistra) e Cinisca (destra). Immagini del 30/12 in `art-raw/arena`, importate con `tools/grafica/importa_guide.py`: ritratti, carte Speciali, icona `orb_arena.png`, sfondi `bg_arn_<raid|vs|ff>.jpg`
+  (anche carte esclusive del podio).
 - **Bilanciamento** (prove con i bot, 30/12): VS con un bot alla pari vince circa 50% contro il più debole, 38% alla pari, 19% contro il più forte, prima di un piccolo ritocco a favore del giocatore;
   sfide di 8-15 round; Fast & Furious 9-15 mosse con squadra adatta; boss a furia massima: squadra a terra tra 8 e 15 mosse. Da ritarare con i dati veri.
 - **Da fare**: controlli lato server (Blaze) prima di aprire a tanti giocatori; App Check.

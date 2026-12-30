@@ -267,3 +267,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Battaglia: nomi dei nemici sempre dentro lo schermo (foeName in battle.js: rimpicciolisce fino al 72%, poi due righe, centro spostato dai bordi).
 - 30/12/2026 · Battaglia: etichette dei nemici (nome, vita, turni, debolezza) disegnate dopo i corpi e senza sovrapposizioni (foeLabels: il nemico più indietro sale; evitano anche il tondo dell'abilità speciale e i tondi sopra gli eroi).
 - 30/12/2026 · Arena: pagine a schermo intero (.arw), boss gigante con alone di furia, scena VS a due squadre, sei cerchi nella pagina principale (icona Arena provvisoria in SVG finché manca orb_arena.png). drawTeam in battle.js disegna squadre in scala e specchiate.
+- 30/12/2026 · Arena: ritratti scontornati di Milone e Cinisca (cavalli tolti), icona del trofeo, tre sfondi di battaglia, 5 carte nuove (2 guide, 3 podi).
