@@ -125,3 +125,4 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 - **Cornici del podio**: non in vendita, compaiono finché si è tra i primi tre.
 - Immagini ancora da fare: 3 cornici podio + 9 aure (`design/prompt-cornici-gemini.txt`, importa_cornici.py). Senza, si vedono gli anelli animati in CSS.
 - 30/12/2026 · Cornici: 12 scelte fra gli 8 fogli Perchance di Enrico (art-raw/icons/cornici), ritagliate da importa_cornici.py (tabella SCELTE per cambiarne una).
+- 30/12/2026 · Pagina dei premi a tutto schermo e apertura del forziere di fine settimana (`src/premi.js`): forziere per fascia, scala con la propria posizione, interruttore ×2,5 del boss, difficoltà di Fast & Furious, esclusive, forzieri di gruppo. Il conto dei premi resta in `S.arn.due` finché non si ritira: prima, chiudendo la finestra senza toccare «Ritira», i premi andavano persi.

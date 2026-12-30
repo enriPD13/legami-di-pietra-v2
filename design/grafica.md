@@ -276,3 +276,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Home: i sei cerchi si distribuiscono su tutta l'altezza libera (fino a 540 px), Missione e Nave più in alto a sinistra.
 - 30/12/2026 · Guida: immagini al posto delle emoji (GUI_IMG in nemici_fx.js); mancano 36 icone, prompt in design/prompt-pacchetto2-guida-gemini.txt.
 - 30/12/2026 · Guida: 36 icone del pacchetto 2 importate (ic_*.webp).
+- 30/12/2026 · Pagina dei premi a tutto schermo e apertura del forziere di fine settimana (`src/premi.js`): forziere per fascia, scala con la propria posizione, interruttore ×2,5 del boss, difficoltà di Fast & Furious, esclusive, forzieri di gruppo. Il conto dei premi resta in `S.arn.due` finché non si ritira: prima, chiudendo la finestra senza toccare «Ritira», i premi andavano persi.

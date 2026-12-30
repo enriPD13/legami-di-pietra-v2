@@ -65,13 +65,22 @@ async def m():
   en=await ev("(()=>{const o=window.__NOENERGY;window.__NOENERGY=0;let n=0;enS().v=7;arnPay('vs',()=>n++);const a=enS().v;arnPay('vs',()=>n++);const m=$('modal').classList.contains('on');closeModal();enS().v=150;window.__NOENERGY=o;return n+'-'+a+'-'+m})()");ok(en=='1-2-true','energia: '+en)
   # fine settimana: boss abbattuto, primo posto, premi e ricompense esclusive
   d0=await ev("dia()");await ev("(()=>{const W=S.arn.wk;W.w--;const w=W.w;W.raid.h0=1000;['raid-'+w,'vs-'+w].forEach((t,i)=>{__DB['classifiche/'+t+'/voci/u1']={score:i?W.vs.pts:W.raid.dmg}});arnS();show('lobby');arnOpen()})();0");await pg.wait_for_timeout(500)
-  ok(await pg.locator('#arRit').count()==1,'premi: finestra');await pg.screenshot(path='/tmp/ar_premi.png');await pg.evaluate("document.querySelector('#arRit').click()");await pg.wait_for_timeout(300)
+  ok(await pg.locator('#arRit').count()==1,'premi: finestra');
+  # chiudere prima di aprire il forziere non fa perdere i premi
+  ok(await ev("!!S.arn.due&&!S.arn.prev.length&&JSON.parse(localStorage.getItem('legami-di-pietra-v2')||'{}').arn?.due?.list?.length>0"),'premi: conto non salvato');await ev("arnClose();arnOpen();0");await pg.wait_for_timeout(300);ok(await pg.locator('#arRit').count()==1,'premi: persi alla chiusura')
+  await pg.screenshot(path='/tmp/ar_premi.png');await pg.evaluate("document.querySelector('#arRit').click()");await pg.wait_for_timeout(300)
   await pg.evaluate("document.querySelector('#dpok')&&document.querySelector('#dpok').click()");await pg.wait_for_timeout(600)
   for _ in range(40):
     if await ev("S.arn.tit.length"):break
     await pg.evaluate("document.querySelectorAll('.crv .btn,.crv button,#pkov .btn').forEach(b=>b.click());document.querySelector('.crv')&&document.querySelector('.crv').click()");await pg.wait_for_timeout(120)
   w=json.loads(await ev("JSON.stringify([dia(),S.arn.tit,S.spx.own,S.arn.prev.length,Object.keys(S.cs.cards).filter(k=>k.startsWith('arn:'))])"));print('premi:',w)
   ok(w[0]>d0+1500 and len(w[1])>=2 and w[2].get('titano') and w[3]==0 and w[4],'premi non consegnati')
+  ok(await ev("!S.arn.due&&!arnDue()"),'premi: ritirabili due volte')
+  # pagina dei premi: tutte le modalità e tutte le fasce
+  for m in ('raid','vs','ff'):
+    await ev(f"arnPrizes('{m}');0");await pg.wait_for_timeout(150)
+    ok(await ev("(()=>{let k=0;for(let i=0;i<6;i++){PZ.t=i;pzDraw(PZ.num);k+=$('pzH').querySelectorAll('.pzi').length>=3}return k})()")==6,'premi: pagina '+m)
+  await ev("arnClose();0")
   # missioni online
   await ev("S.qd.xd=0;qState();0");ok(await ev("qState().list.filter(m=>m.x==='arn').length")==3,'missioni online')
   # giocatori simulati: uguali a ogni calcolo, avversari validi, mai nel database, uscita graduale
