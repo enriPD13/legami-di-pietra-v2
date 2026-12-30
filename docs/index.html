@@ -2169,14 +2169,52 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .bn .frav.cor{width:44px;height:44px;justify-self:center}.bn.sm .frav.cor{width:30px;height:30px}.bn.sm .frav.cor em{right:-11px;bottom:-9px}.frc .frav.cor{width:46px;height:46px;margin:9px 14px 9px 9px}.frc.big .frav.cor{width:52px;height:52px;margin:12px 18px 12px 12px}
 .pdc .frav.cor{width:58px;height:58px;margin:30px 0 24px}.pdc.p1 .frav.cor{width:78px;height:78px;margin:44px 0 30px}.pdc.p1:has(.cor)>.aric{display:none}
 .ont .frav.cor{width:52px;height:52px;margin:16px 0 26px}.ong .ont:has(.pos1) .frav.cor{margin-top:34px}.ong:has(.pos1) .ont{justify-content:flex-end}
+/* ================= PREMI DELL'ARENA (premi.js) ================= */
+.ar-pz{background:linear-gradient(#0a061466,#120b22e8 46%,#0a0614 80%),var(--lb) center top/auto 60% no-repeat #0a0614!important}
+.ar-pz .lbt{margin:0}.pzh{position:relative;overflow:hidden;isolation:isolate;padding:12px 10px 12px;border-radius:24px;border:2.5px solid var(--c);background:radial-gradient(circle at 50% 34%,color-mix(in srgb,var(--c) 36%,#0000),#0a0618d9 66%),linear-gradient(#0a061866,#0a0618),var(--bg) center/cover;box-shadow:0 0 26px color-mix(in srgb,var(--c) 45%,transparent),inset 0 0 30px color-mix(in srgb,var(--c) 26%,transparent)}
+.pzh .pdray,.pzbig .pdray{z-index:-1;top:-120px;background:repeating-conic-gradient(color-mix(in srgb,var(--c) 26%,transparent) 0 9deg,#0000 9deg 24deg)}.pzh .pdcf{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.pzt{display:flex;align-items:center;gap:10px;min-height:48px}.pzt>.aric{height:46px;max-width:54px;margin:0;filter:drop-shadow(0 0 8px var(--c))}.pzt span{flex:1;min-width:0}.pzt b{display:block;font:400 clamp(17px,5vw,20px)/1.15 Metamorphous,Nunito,sans-serif;text-transform:uppercase;color:color-mix(in srgb,var(--c) 55%,#fff);text-shadow:0 2px 5px #000}.pzt small{display:block;font:800 13.5px/1.25 Nunito;color:#fff;text-shadow:0 1px 3px #000}.pzt em{flex:none;font:900 13px/1 Nunito;padding:7px 11px;border-radius:12px;background:#5be07a;color:#06240f}
+.pzs{display:grid;grid-template-columns:44px 1fr 44px;align-items:center}.pza{width:44px;height:60px;border:0;background:none;color:#fff;font:900 44px/1 Nunito;cursor:pointer;text-shadow:0 2px 6px #000}.pza:disabled{opacity:.2}
+.pzo{position:relative;height:172px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:end center}
+.pzc{display:block;width:calc(186px*var(--s,1));animation:pzbob 3.4s ease-in-out infinite;transform-origin:50% 100%;filter:drop-shadow(0 0 16px color-mix(in srgb,var(--c) 70%,transparent))}.pzc svg{display:block;width:100%;overflow:visible}.pzc .pzl{transform-origin:26px 100px;transition:transform .5s cubic-bezier(.3,1.7,.5,1)}.pzc .pzg0{opacity:.25;transition:opacity .35s;transform-origin:110px 92px}.pzc.op .pzl{transform:translate(-8px,-34px) rotate(-17deg)}.pzc.op .pzg0{opacity:1}
+@keyframes pzbob{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.975)}}.pzc.sh{animation:pzsh .13s linear infinite}@keyframes pzsh{0%,100%{transform:rotate(-3.5deg) scale(1.05)}50%{transform:rotate(3.5deg) scale(1.09)}}
+/* icone che galleggiano intorno al forziere; escono quando si apre */
+.pzf{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px;display:grid;place-items:center;--x:0px;--y:0px;transform:translate(var(--x),var(--y));animation:pzfl 3s ease-in-out infinite;animation-delay:calc(var(--i)*-.5s);filter:drop-shadow(0 3px 5px #000b);transition:margin .4s}.pzf .aric{height:36px;max-width:40px;margin:0}
+.pzf:nth-of-type(1){--x:-96px;--y:-34px}.pzf:nth-of-type(2){--x:96px;--y:-34px}.pzf:nth-of-type(3){--x:-56px;--y:-70px}.pzf:nth-of-type(4){--x:56px;--y:-70px}.pzf:nth-of-type(5){--x:-104px;--y:26px}.pzf:nth-of-type(6){--x:104px;--y:26px}
+@keyframes pzfl{0%,100%{transform:translate(var(--x),var(--y)) rotate(-5deg)}50%{transform:translate(var(--x),calc(var(--y) - 9px)) rotate(6deg)}}.pzo.op .pzf{animation:pzes .7s cubic-bezier(.2,1.5,.4,1) both,pzfl 3s ease-in-out .7s infinite}@keyframes pzes{from{transform:translate(0,20px) scale(.1)}}
+.pzg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}.pzi{box-sizing:border-box;flex:0 0 calc(25% - 4.5px);min-width:0;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 4px;border-radius:15px;border:1.5px solid color-mix(in srgb,var(--c) 45%,transparent);background:linear-gradient(#ffffff1c,#0a0618b0);text-align:center;animation:pzin .45s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(var(--i)*55ms)}@keyframes pzin{from{transform:translateY(24px) scale(.7);opacity:0}}
+.pzi .aric{height:34px;max-width:42px;margin:0}.pzi b{font:900 18px/1.15 Nunito;color:#ffe7a8;font-variant-numeric:tabular-nums}.pzi small{font:700 12px/1.15 Nunito;color:#efe4ff}.pzi.ex{border-color:#ffd21a;background:linear-gradient(#ffd21a40,#3a1f06)}
+.pzh.dr .pzo{animation:pzdr .35s ease-out}.pzh.dl .pzo{animation:pzdl .35s ease-out}@keyframes pzdr{from{transform:translateX(90px);opacity:0}}@keyframes pzdl{from{transform:translateX(-90px);opacity:0}}
+.pzk{display:flex;align-items:center;gap:11px;width:100%;min-height:54px;margin-top:10px;padding:7px 12px;border-radius:16px;border:2px solid #ff7a3a77;background:#2a0c08d9;color:#fff;text-align:left;cursor:pointer;font-family:Nunito}.pzk span{flex:1}.pzk b{display:block;font:900 15px/1.15 Nunito}.pzk small{font:700 12.5px/1.2 Nunito;color:#ffd9c8}.pzk em{font:900 23px/1 Nunito;font-style:normal;color:#ff9a5a;transition:transform .3s}
+.pzk>i{flex:none;position:relative;width:48px;height:28px;border-radius:14px;background:#0008;border:2px solid #ffffff4a}.pzk>i::after{content:'';position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .25s}.pzk[aria-checked=true]{border-color:#ff7a3a;box-shadow:0 0 18px #ff5a1a88}.pzk[aria-checked=true]>i{background:#ff6a2a}.pzk[aria-checked=true]>i::after{transform:translateX(20px)}.pzk[aria-checked=true] em{transform:scale(1.25);color:#ffe14a}
+.pzd{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.pzd button{min-height:50px;border-radius:14px;border:2px solid color-mix(in srgb,var(--dc) 55%,transparent);background:#0a0618c4;color:#fff;font:800 13px/1.15 Nunito;cursor:pointer;padding:3px}.pzd b{display:block;font:900 16px/1.1 Nunito;color:var(--dc)}.pzd [aria-pressed=true]{background:color-mix(in srgb,var(--dc) 34%,#0a0618);border-color:var(--dc);box-shadow:0 0 14px color-mix(in srgb,var(--dc) 55%,transparent)}
+/* scala */
+.pzr{position:relative;display:flex;flex-direction:column;gap:7px;margin-top:10px}.pzr::before{content:'';position:absolute;left:33px;top:20px;bottom:20px;width:5px;margin-left:-2.5px;border-radius:3px;background:linear-gradient(#ffd21a,#c04bff 40%,#2fa8ff 60%,#39ff6a 80%,#b6a8d6);opacity:.75}
+.pzr button{position:relative;display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:10px;width:100%;min-height:60px;padding:6px 12px 6px 8px;border-radius:16px;border:2px solid color-mix(in srgb,var(--c) 40%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 26%,#0000),#0a061899 70%);color:#fff;text-align:left;cursor:pointer;font-family:Nunito}.pzr button:active{transform:scale(.985)}.pzr .on{border-color:var(--c);box-shadow:0 0 14px color-mix(in srgb,var(--c) 55%,transparent)}.pzr .me{border-color:#5be07a;box-shadow:0 0 16px #5be07a77}
+.pzn{display:grid;place-items:center}.pzn>i{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--c) 45%);border:3px solid #120b22}.pzn .aric{height:40px;max-width:46px;margin:0}.pzn .frav{width:40px;height:40px;padding:2px}.pzn .frav.cor{width:28px;height:28px}
+.pzw{min-width:0}.pzw b{display:block;font:900 16px/1.15 Nunito;color:color-mix(in srgb,var(--c) 45%,#fff)}.pzw small{display:block;font:700 12.5px/1.25 Nunito;color:#e4d8ff}.pzr .me .pzw small{color:#8dffa8;font-weight:900}.pzv{text-align:right;white-space:nowrap}.pzv b{display:block;font:900 16px/1.2 Nunito;color:#fff}.pzv small{font:800 12.5px/1.2 Nunito;color:#ffe7a8}.pzv .aric{height:19px;max-width:22px;margin:0 4px 0 0;vertical-align:-4px}.pzv small .aric{height:15px;vertical-align:-3px}
+/* esclusive */
+.pzxs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.pzx{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px 11px;border-radius:18px;border:2px solid #ffd21a88;background:radial-gradient(circle at 50% 25%,#5a3a08,#1a0f2e 72%);text-align:center}.pzx>b{font:900 14.5px/1.15 Nunito;color:#ffe7a8}.pzx>small{font:700 12.5px/1.2 Nunito;color:#efe4ff}.pzx>em{font:900 12px/1 Nunito;padding:5px 9px;border-radius:9px;background:#5be07a;color:#06240f;margin-top:3px}
+.pzcd{position:relative;overflow:hidden;width:92px;height:124px;border-radius:12px;border:3px solid #ffd21a;background:#2a1d4f center/cover no-repeat;box-shadow:0 0 18px #ffd21a77;animation:pztl 4.4s ease-in-out infinite;margin-bottom:5px}.pzcd.sp{background-size:contain}.pzcd::after,.pzrb::after{content:'';position:absolute;inset:-40%;background:linear-gradient(115deg,#0000 42%,#fff9 50%,#0000 58%);animation:pzlu 3.4s ease-in-out infinite}@keyframes pztl{0%,100%{transform:perspective(420px) rotateY(-14deg)}50%{transform:perspective(420px) rotateY(14deg)}}@keyframes pzlu{0%,35%{transform:translateX(-75%)}80%,100%{transform:translateX(75%)}}
+.pzx .frav{width:92px;height:92px;margin:14px 0 20px}.pzx .frav em{font-size:14px}.pzx.tt{justify-content:center}.pzrb{position:relative;overflow:hidden;width:100%;padding:13px 3px;border-radius:10px;background:linear-gradient(#b3261e,#6a0f12);border:2px solid #ffd21a;font:400 13.5px/1.35 Metamorphous,Nunito,sans-serif;color:#fff3c8;text-shadow:0 2px 2px #0008;box-sizing:border-box;overflow-wrap:break-word}
+.pznw .pzx{animation:pzin .6s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(var(--i)*.18s)}.pznw .pzx .btn,.pznw .pzx .btn2{width:100%;min-height:44px;margin-top:auto}.fermo .pzx{animation:none}
+/* forzieri di gruppo */
+.pzgr{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:10px;padding-top:18px}.pzgb{position:absolute;left:0;right:0;top:0;height:11px;border-radius:6px;background:#0008;border:1.5px solid #ffffff2e;overflow:hidden}.pzgb i{display:block;height:100%;background:linear-gradient(90deg,#ffb21a,#ff3a2a);transform-origin:0 50%;transition:transform .9s}
+.pzgr button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 3px;border-radius:14px;border:1.5px solid #ffffff2b;background:#0a0618a8;color:#fff;cursor:pointer;min-width:0}.pzgr .pzc{width:58px;animation:none;filter:none}.pzgr b{font:900 13px/1.1 Nunito}.pzgr span{display:block}.pzgr span i{display:block;font:800 12.5px/1.5 Nunito;font-style:normal;white-space:nowrap}.pzgr .aric{height:16px;max-width:20px;margin:0 3px 0 0;vertical-align:-3px}.pzgr .got{opacity:.55}.pzgr .rdy{border-color:#5be07a;box-shadow:0 0 14px #5be07a88}.pzgr .rdy .pzc{animation:pzbob 1s ease-in-out infinite}
+/* fine settimana */
+.pzfl0{display:flex;flex-direction:column;gap:9px}.pzfr0{display:grid;grid-template-columns:62px 1fr auto;align-items:center;gap:12px;min-height:84px;padding:8px 14px 8px 10px;border-radius:18px;border:2px solid var(--c);overflow:hidden;background:linear-gradient(90deg,#0a0618e6,#0a061899 60%,#0a0618cc),var(--bg) center/cover;box-shadow:0 0 18px color-mix(in srgb,var(--c) 50%,transparent);animation:bnin .55s cubic-bezier(.2,1,.3,1) both;animation-delay:calc(var(--i)*.45s)}.pzfr0 .frav{width:54px;height:54px;justify-self:center}.pzfr0 .frav.cor{width:42px;height:42px}.pzfi{display:grid;place-items:center}.pzfi .aric{height:48px;max-width:54px;margin:0}.pzfi svg{width:48px}.pzfr0 .pzw b{font-size:18px}.pzfr0 .pzw em{display:block;font:900 12.5px/1.25 Nunito;color:#ffb27a}
+.pzrk{text-align:right;text-shadow:0 2px 5px #000}.pzrk b{display:block;font:900 32px/1 Nunito;color:var(--c);font-variant-numeric:tabular-nums}.pzrk u{text-decoration:none}.pzrk small{font:800 12.5px Nunito}
+.pzbig{position:relative;overflow:hidden;isolation:isolate;flex:1 0 auto!important;min-height:min(236px,27vh);border:0;background:none;display:grid;place-items:center;cursor:pointer;animation:pzin .7s cubic-bezier(.2,1.5,.4,1) both;animation-delay:.25s}.ar-fin .arcd{visibility:hidden}.arw~.dpop .dpi b{font-size:13.5px;line-height:1.2}.pzbig .pzc{width:min(216px,25vh)}.pzbig .pdray{top:50%;margin-top:-260px}
+@media (prefers-reduced-motion:reduce){.pzc,.pzf,.pzi,.pzcd,.pzcd::after,.pzrb::after,.pzfr0,.pzbig,.pzx,.pzo{animation:none!important}}
+.pzxs>.pzx:last-child:nth-child(odd){grid-column:1/-1}.pznw .tt .pzrb{margin-top:auto}.arw~.dpop .dpi b{text-align:center}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1147 · aggiornato il 30/12/2026 15:39</div>
+<div id="verTag">v2.1149 · aggiornato il 30/12/2026 15:57</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230153928';if(location.protocol==='file:')return;
+(function(){var B='20261230155736';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -10009,13 +10047,13 @@ function arnNeed(){if(arnOn())return true;$('modalBox').innerHTML=`<button type=
  $('modal').classList.add('on');$('cls').onclick=closeModal;olBind();if(OLU&&!olS().nome)olName();return false}
 /* ================= PAGINA PRINCIPALE ================= */
 async function arnOpen(){if(!arnOk()){toast(`L'Arena si apre dopo il boss del capitolo ${ARN_CH}`);return}const A=arnS();
- if(!A.seen.intro){A.seen.intro=1;save();await arnTalk(ARN_INTRO);arnCard('milone')}rdRecover();arnHome();arnFlush();if(A.prev.length&&arnOn())arnClaim()}
+ if(!A.seen.intro){A.seen.intro=1;save();await arnTalk(ARN_INTRO);arnCard('milone')}rdRecover();arnHome();arnFlush();if(arnDue()&&arnOn())arnClaim()}
 function arnRankTxt(m){const W=arnS().wk;if(m==='raid')return W.raid.n?`${arnBig(W.raid.dmg)} danni`:'Nessun attacco ancora';if(m==='vs')return W.vs.n||W.vs.pts?`${W.vs.pts} punti · ${W.vs.w} vinte su ${W.vs.n}`:'Nessuna sfida ancora';return W.ff.best?`${ARN_FD[W.ff.d].n} · ${arnTime(W.ff.best)}`:W.ff.d>=0?`${ARN_FD[W.ff.d].n} · nessun tempo`:'Non ancora iscritto'}
 function arnHome(){const B=arnRB(),F=arnFB(),A=arnS();
  const card=(m,art,sub)=>`<button type="button" class="arc ${m}" data-m="${m}" style="--bg:url('${arnBgUrl(m)}');--ac:${ARN_M[m].c};--ac2:${ARN_M[m].c2}"><span class="arcart">${art}</span><span class="arcin"><em>${ARN_M[m].s}</em><b>${ARN_M[m].n}</b><small>${sub}</small><span class="arcr" id="arR-${m}">${esc(arnRankTxt(m))}</span></span><span class="arcp">${arnPips(m)}</span></button>`;
  const spr=e=>`<i class="arboss" style="background-image:url('img/spr_${ARTF.has('spr_'+e.img+'_v.webp')?e.img+'_v':e.img}.webp')"></i>`,tm=arnTeam('vs').slice(0,2);
  arnShell('home','Arena',`${arnLine(arnDay(ARN_SAY))}${!arnOn()?`<button type="button" class="arlog" id="arIn"><b>Accedi per giocare</b><small>Serve l'account Google: così i tuoi risultati entrano nelle classifiche</small></button>`:''}
-  ${A.prev.length?`<button type="button" class="arlog win" id="arCl"><b>${arnImg('dono')}Premi da ritirare</b><small>La settimana scorsa è finita: guarda com'è andata</small></button>`:''}
+  ${arnDue()?`<button type="button" class="arlog win" id="arCl"><b>${arnImg('dono')}Premi da ritirare</b><small>La settimana scorsa è finita: guarda com'è andata</small></button>`:''}
   <div class="arcs">${card('raid',`<i class="arflm"></i>${spr(B.e)}`,`${esc(B.e.n)}, ${esc(B.s)}`)}${card('vs',tm.map((id,i)=>arnChi(id,i?'b':'a')).join(''),`Elemento della settimana: ${CLS_GEM[vsWeak()]}`)}${card('ff',spr(F.e),`Questa settimana: ${esc(F.e.n)}`)}</div>`,
   `<button type="button" class="btn2" id="arLb">${arnImg('trofeo')}Classifiche</button><button type="button" class="btn2" id="arPr">${arnImg('dono')}Premi</button><button type="button" class="btn2" id="arRg">${arnImg('regole')}Regole</button>`);
  $('pkov').querySelectorAll('.arc').forEach(b=>b.onclick=()=>arnMode(b.dataset.m));
@@ -10136,29 +10174,7 @@ function arnFinish(win,retired){const m=stage.arena,box=$('overIn'),A=arnS(),W=A
  if($('arAg'))$('arAg').onclick=()=>{if(m==='vs')back(()=>vsPage(1));else arnPay(m,()=>{$('over').classList.remove('on');again()})};
  /* esito dell'invio al server */
  if(!fr)Promise.resolve(arnFlush()).then(()=>{const e=$('arSv');if(!e)return;const n=Object.keys(arnS().pend).length;e.textContent=n?(arnErr.includes('permission')?'Il server non ha accettato il risultato: resta sul telefono e riprovo.':'Risultato salvato sul telefono: lo mando appena possibile.'):'Risultato in classifica';if(!n)e.insertAdjacentHTML('afterbegin',arnImg('spunta')||'✔ ')})}
-/* ================= PREMI DELLA SETTIMANA ================= */
-const arnRwScale=(rw,x,big)=>rw.map(r=>{const q={...r};if(big||r.k==='dia'||r.k==='gold'||r.k==='copy'){if(q.v&&['dia','hg','whg'].includes(q.k))q.v=Math.round(q.v*x/5)*5||5;if(q.m)q.m*=x}return q});
-async function arnClaim(){const A=arnS();if(!A.prev.length)return;const W=A.prev[0],out=[];if(arnClaim.b)return;arnClaim.b=1;
- try{const one=async(m,tab,score)=>{const[r,g]=await Promise.all([OL.rank(tab,score),arnAgg(tab)]);return{m,r,n:Math.max(g.n||0,r),s:g.s||0,T:arnTier(r,Math.max(g.n||0,r))}};
-  if(W.raid.n&&W.raid.dmg)out.push(await one('raid',arnTab.raid(W.w),W.raid.dmg));if(W.vs.pts)out.push(await one('vs',arnTab.vs(W.w),W.vs.pts));if(W.ff.best)out.push(await one('ff',arnTab.ff(W.w,W.ff.d),ffScore(W.ff.best)))}
- catch(e){arnClaim.b=0;toast('Server non raggiungibile: i premi restano qui');return}
- await botCount(W.w);A.prev.shift();const tot=[],ext=[];
- for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
-  if(o.r<=3)A.car.pod++;if(o.r===1)A.car.win++;if(o.kill)A.car.kill++;
-  if(o.kill)ext.push(['card','t-'+arnRB(W.w).k]);if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
- /* somma delle valute uguali */
- const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});const list=[...Object.values(sum).map(qRw),...L];
- save();arnClaim.b=0;if(!out.length)return;
- $('modalBox').innerHTML=`<h2>Fine settimana</h2><p class="note">${arnLine(['cinisca',out.some(o=>o.r<=3)?'Sul podio. Tieni la testa alta: te la guardano tutti.':'La settimana è chiusa. Questi sono i tuoi premi, guadagnati.'])}</p><div class="arfin">${out.map(o=>`<div class="arfr" style="--c:${o.T.c}"><span class="arfi">${arnIc(o.m)}</span><span><b>${ARN_M[o.m].n}</b><small>${o.T.n}${o.kill?' · boss abbattuto: premi ×2,5':''}</small></span><em>${o.r}°<small>su ${o.n}</small></em></div>`).join('')}</div><button type="button" class="btn wide" id="arRit">Ritira i premi</button>`;
- $('modal').classList.add('on');$('arRit').onclick=async()=>{closeModal();$('pkov').classList.add('on');await arnGive(list,'Premi dell\'Arena');
-  const nw=[];ext.forEach(([k,v])=>{if(k==='card')arnCard(v);if(k==='tit'&&!A.tit.includes(v)){A.tit.push(v);nw.push('titolo «'+v+'»')}if(k==='fr'){const X=spxS();if(!X.own[v]){X.own[v]=1;nw.push(SPX_FR.find(q=>q[0]===v)[1].toLowerCase())}}});save();
-  if(nw.length)$('modalBox').innerHTML=`<h2>Ricompense esclusive</h2><p>Hai vinto: ${esc(nw.join(', '))}.</p><p class="note">I titoli si scelgono dal tuo profilo toccando il motto, le cornici da Bottega › Ricordi.</p><button type="button" class="btn wide" id="cls">Magnifico</button>`,$('modal').classList.add('on'),$('cls').onclick=closeModal;
-  if(A.prev.length)arnClaim();else arnHome()}}
-/* tabella dei premi */
-function arnPrizes(m){const x=ARN_M[m];$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Premi della settimana</h2><div class="tabs oltabs">${Object.keys(ARN_M).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===m}">${ARN_M[k].n}</button>`).join('')}</div>
- <p class="note">${m==='raid'?'Se il boss viene abbattuto, oro, diamanti e copie di tutti valgono ×2,5 e chi ha partecipato riceve il suo trofeo. In più i forzieri di gruppo durante la settimana.':m==='ff'?'Oro, diamanti e copie: Facile ×0,6, Intermedio ×1, Difficile ×1,5.':'Conta il totale dei punti: vittorie, danni fatti, difese respinte.'} Si ritirano dal lunedì.</p>
- <div class="arpz">${ARN_T.map((t,i)=>`<div class="arpr" style="--c:${t.c}"><b>${arnImg(['corona','podio'][i])}${t.n}</b><span>${t.rw.map(qRw).map(x=>({...x,ico:arnImg({dia:'diamanti',gold:'monete',hg:'clo',whg:'cl',card:'carta',copy:'copie',item:'oggetto'}[x.k])})).filter((r,j,L)=>L.findIndex(q=>q.t===r.t)===j).map(r=>{const n=t.rw.map(qRw).filter(q=>q.t===r.t).length;return`<i>${r.ico}${n>1?n+'× ':''}${esc(r.t)}</i>`}).join('')}${i<2?`<i class="ex">${CARD['arn:pod-'+m]?'Cornice e carta esclusive':'Cornice esclusiva'}</i><i class="ex">Titolo «${esc(i?ARN_TITP[m]:ARN_TIT[m])}»</i>`:''}</span></div>`).join('')}</div>`;
- $('modal').classList.add('on','big');$('cls').onclick=closeModal;$('modalBox').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k))}
+/* premi della settimana (pagina e consegna): vedi premi.js */
 function arnRules(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>Regole dell'Arena</h2><div class="arrg">
  <h3>${arnIc('raid')}Boss settimanale</h3><p>Fino a 8 personaggi insieme, ${ARN_MV} mosse, ${ARN_LIM.raid} partite al giorno. La vita del boss è la stessa per tutti e i danni restano. A 75, 50 e 25% di vita si infuria; ogni 5 mosse in battaglia attacca più forte. Se cade, si rialza più forte e i premi di classifica di tutti salgono.</p>
  <h3>${arnIc('vs')}VS</h3><p>4 contro 4 sullo stesso tabellone, un turno a testa contro la squadra di un altro giocatore. Ogni sfida costa ${ARN_EN.vs} ⚡, senza limiti. Vincere contro chi è più forte vale di più; anche una sconfitta dà qualche punto, secondo i danni fatti. Dal round ${VS_HOT+1} i danni crescono; dopo ${VS_MAX} round vince chi ha più vita. La tua squadra difende da sola: ogni attacco respinto vale 8 punti.</p>
@@ -10166,7 +10182,7 @@ function arnRules(){$('modalBox').innerHTML=`<button type="button" class="x" id=
  <p class="note">Gli attacchi al boss tornano a mezzanotte. La settimana finisce lunedì all'una di notte (alle due con l'ora legale).</p></div>`;$('modal').classList.add('on','big');$('cls').onclick=closeModal}
 /* ================= CLASSIFICHE CON IMMAGINI, PULSANTE DELLA HOME, GUIDA ================= */
 /* avviso sul pulsante: premi da ritirare o attacchi al boss non ancora fatti oggi */
-function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!arnOk());if(!arnOk()){b.classList.remove('dot');return}const A=arnS();b.classList.toggle('dot',!!A.prev.length||(arnOn()&&A.day.raid===0))}
+function arnBadge(){const b=$('orbArena');if(!b)return;b.classList.toggle('lk',!arnOk());if(!arnOk()){b.classList.remove('dot');return}const A=arnS();b.classList.toggle('dot',arnDue()||(arnOn()&&A.day.raid===0))}
 {const orbs=document.querySelector('.orbs');if(orbs&&!$('orbArena')){const b=document.createElement('button');b.type='button';b.className='orb o-arena';b.id='orbArena';b.setAttribute('aria-label','Arena: sfide online');
  b.innerHTML=(ARTF.has('orb_arena.png')?'<img class="orbic" src="img/orb_arena.png" alt="">':`<svg class="orbic" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#2a1405" stroke-width="2.4" stroke-linejoin="round"><path d="M14 26C6 38 10 50 24 56M50 26c8 12 4 24-10 30" fill="none" stroke="#2f8a3a" stroke-width="5"/><path d="M12 30l-6-1 5 7zM10 40l-6 2 7 4zM15 49l-4 5 8 0zM52 30l6-1-5 7zM54 40l6 2-7 4zM49 49l4 5-8 0z" fill="#5fd06a" stroke-width="1.4"/><path d="M19 12h26v11c0 9-5 15-13 15S19 32 19 23z" fill="#ffd23a"/><path d="M19 15h-7c0 8 3 12 9 13M45 15h7c0 8-3 12-9 13" fill="none" stroke="#e8a51a" stroke-width="4"/><path d="M28 38h8v6h-8z" fill="#e8a51a"/><path d="M22 44h20v7H22z" fill="#b8741a"/><path d="M32 16l5 6-5 8-5-8z" fill="#4ac8ff" stroke-width="1.8"/></g><path d="M23 15v8c0 4 1 7 3 9" stroke="#fff6c8" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`)+'<span>Arena</span>';b.onclick=()=>arnOpen();orbs.appendChild(b)}}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{arnBadge()}catch(e){}return r}}
@@ -10461,6 +10477,116 @@ UIC.onl='<svg class="uic" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 {const rs=renderShop;renderShop=function(){if(shopTab==='onl'){$('shop').innerHTML=onlHTML();onlBind();return}onPv=null;return rs.apply(this,arguments)}}
 schPick=onlOpen;/* «Personalizza» da Amici e dalla scheda porta qui */
 NEWS.unshift('Classifiche nuove: podio, banner personali e aure in Bottega › Online');
+
+/* ================= PREMI DELL'ARENA: pagina e consegna di fine settimana (30/12/2026) =================
+   arnPrizes(m): pagina a tutto schermo. In alto il forziere della fascia scelta (frecce, scorrimento o tocco sulla scala), con le quantità vere
+   per il giocatore; gli interruttori (boss abbattuto ×2,5, difficoltà di Fast & Furious) fanno correre i numeri. Sotto: la scala delle fasce con
+   «Sei qui», le ricompense esclusive del podio e, per il boss, i forzieri di gruppo. In basso la mia posizione e quanto manca alla fascia sopra.
+   arnClaim(): a settimana finita. Il conto si fa una volta sola e resta in S.arn.due finché non si apre il forziere: chiudere la pagina
+   prima di ritirare non fa perdere niente. Al tocco si consegna tutto e si salva, poi parte l'animazione. */
+const arnDue=()=>{const A=arnS();return!!(A.prev.length||A.due)};
+const arnRwScale=(rw,x,big)=>rw.map(r=>{const q={...r};if(big||r.k==='dia'||r.k==='gold'||r.k==='copy'){if(q.v&&['dia','hg','whg'].includes(q.k))q.v=Math.round(q.v*x/5)*5||5;if(q.m)q.m*=x}return q});
+const PZ={k:'raid',d:1,t:0,x:0,kill:0,back:null,n:0,r:0,num:{}};
+const PZ_IC={dia:'diamanti',gold:'monete',hg:'clo',whg:'cl',card:'carta',copy:'copie',item:'oggetto'};
+const PZ_SC=[1,.94,.88,.82,.76,.7];/* il forziere cresce con la fascia */
+/* premi raggruppati: {id,k,n,lab} */
+function pzList(rw){const G={};rw.map(qRw).forEach(r=>{const id=r.k+(r.k==='item'?r.v:''),one=['card','item'].includes(r.k);G[id]=G[id]||{id,k:r.k,n:0,lab:{dia:'Diamanti',gold:'Oro',copy:'Copie per i titolari',card:'Carta personaggio'}[r.k]||(one?r.t.replace('Equipaggiamento','Oggetto'):r.t.replace(/^\d+ /,''))};G[id].n+=one?1:r.v});
+ return Object.values(G).map(g=>g.k==='card'&&g.n>1?{...g,lab:'Carte personaggio'}:g.k==='copy'&&g.n===1?{...g,lab:'Copia per un titolare'}:g.k==='item'&&g.n>1?{...g,lab:g.lab.replace('Oggetto','Oggetti').replace(/e$/,'i').replace(/([^e])o$/,'$1i')}:g)}
+const pzMul=()=>PZ.k==='raid'?(PZ.kill?ARN_KILLX:1):PZ.k==='ff'?ARN_FD[PZ.d].rw:1;
+const pzMulTxt=x=>'×'+String(x).replace('.',',');
+/* posti di una fascia con n giocatori: [primo, ultimo] oppure null se è vuota */
+function pzRange(t,n){let a=0,b=0;for(let r=1;r<=Math.min(n,3000);r++)if(arnTier(r,n)===t){a=a||r;b=r}else if(a)break;return a?[a,b]:null}
+const pzPos=(t,n)=>{if(!n)return{oro:'1° posto',podio:'2° e 3° posto',d10:'nel primo 10% dei giocatori',d25:'nel primo 25% dei giocatori',d50:'nella prima metà',part:'basta una partita'}[t.k];const R=pzRange(t,n);return!R?'per ora nessun posto: servono più giocatori':R[0]===R[1]?R[0]+'° posto':R[1]===R[0]+1?`${R[0]}° e ${R[1]}° posto`:`dal ${R[0]}° al ${R[1]}° posto`};
+/* forziere disegnato: il coperchio si apre con la classe «op» */
+let pzId=0;const pzChest=(c,s=1)=>{const i='pz'+(++pzId),m=(p,w)=>`color-mix(in srgb,${c} ${p}%,${w})`;return`<span class="pzc" style="--c:${c};--s:${s}" aria-hidden="true"><svg viewBox="0 0 220 200"><defs>
+ <linearGradient id="${i}w" x2="0" y2="1"><stop stop-color="#a55d26"/><stop offset="1" stop-color="#54270d"/></linearGradient><linearGradient id="${i}m" x2="0" y2="1"><stop style="stop-color:${m(35,'#fff')}"/><stop offset=".45" style="stop-color:${c}"/><stop offset="1" style="stop-color:${m(55,'#1a0a20')}"/></linearGradient>
+ <radialGradient id="${i}g"><stop stop-color="#fff"/><stop offset=".35" stop-color="#fff3b8"/><stop offset="1" stop-color="#ffd23a" stop-opacity="0"/></radialGradient></defs>
+ <ellipse cx="110" cy="188" rx="88" ry="10" fill="#0008"/><g class="pzg0"><ellipse cx="110" cy="92" rx="104" ry="66" fill="url(#${i}g)"/></g>
+ <g stroke="#2a1206" stroke-width="5" stroke-linejoin="round"><path d="M30 94h160v14H30z" fill="#1c0a05"/>
+ <path d="M26 100h168l-6 80a8 8 0 0 1-8 7H40a8 8 0 0 1-8-7z" fill="url(#${i}w)"/><path d="M31 128h158M33 156h154" stroke-width="3" opacity=".5"/>
+ <path d="M46 100h24l3 87H51zM150 100h24l-5 87h-22z" fill="url(#${i}m)"/><path d="M26 100h168l-1 16H27z" fill="url(#${i}m)"/><path d="M31 172h158l-1 8a8 8 0 0 1-8 7H40a8 8 0 0 1-8-7z" fill="url(#${i}m)"/></g>
+ <g fill="#fff" opacity=".75"><circle cx="59" cy="108" r="3"/><circle cx="161" cy="108" r="3"/><circle cx="62" cy="179" r="3"/><circle cx="158" cy="179" r="3"/></g>
+ <g class="pzl" stroke="#2a1206" stroke-width="5" stroke-linejoin="round"><path d="M24 100c0-46 26-66 86-66s86 20 86 66z" fill="url(#${i}w)"/><path d="M36 74c20-6 128-6 148 0" fill="none" stroke-width="3" opacity=".5"/><path d="M44 100c0-36 6-52 20-60l20-5c-10 10-14 28-14 65zM176 100c0-36-6-52-20-60l-20-5c10 10 14 28 14 65z" fill="url(#${i}m)"/><path d="M22 88h176v14H22z" fill="url(#${i}m)"/><path d="M54 52c20-10 80-14 108-2" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".35"/>
+ <path d="M88 78h44v32l-22 20-22-20z" fill="url(#${i}m)"/><path d="M110 84l13 13-13 17-13-17z" style="fill:${c}" stroke-width="3.5"/><path d="M110 88l-8 9 8 2z" fill="#fff" stroke="none" opacity=".8"/></g></svg></span>`};
+/* numeri che corrono */
+function pzCount(el,a,b,ms=650){if(!el)return;if(a===b||matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=fmt(b);return}const t0=performance.now(),f=t=>{if(!el.isConnected)return;const p=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(a+(b-a)*e));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+/* ---- pagina ---- */
+function pzStage(){const T=ARN_T[PZ.t],L=pzList(arnRwScale(T.rw,pzMul())),me=PZ.r&&arnTier(PZ.r,PZ.n)===T,m=PZ.k;
+ return`<div class="pzh${PZ.dir?' d'+(PZ.dir>0?'r':'l'):''}" style="--c:${T.c};--bg:url('${arnBgUrl(m)}')"><span class="pdray" aria-hidden="true"></span>${PZ.t<2?`<span class="pdcf" aria-hidden="true">${'<i></i>'.repeat(14)}</span>`:''}
+  <div class="pzt">${arnImg(['corona','podio','trofeo','argento','bronzo','spunta'][PZ.t])}<span><b>${T.n}</b><small>${esc(pzPos(T,PZ.n))}</small></span>${me?'<em>Sei qui</em>':''}</div>
+  <div class="pzs"><button type="button" class="pza" data-go="-1" aria-label="Fascia più alta"${PZ.t?'':' disabled'}>‹</button><button type="button" class="pzo" id="pzOp" aria-label="Forziere: ${T.n}">${pzChest(T.c,PZ_SC[PZ.t])}${L.slice(0,6).map((r,i)=>`<i class="pzf" style="--i:${i}">${arnImg(PZ_IC[r.k])}</i>`).join('')}</button><button type="button" class="pza" data-go="1" aria-label="Fascia più bassa"${PZ.t<ARN_T.length-1?'':' disabled'}>›</button></div>
+  <div class="pzg">${L.map((r,i)=>`<div class="pzi" style="--i:${i}">${arnImg(PZ_IC[r.k])}<b data-n="${r.id}">${fmt(r.n)}</b><small>${esc(r.lab)}</small></div>`).join('')}${PZ.t<2?`<div class="pzi ex" style="--i:${L.length}">${arnImg('stella')}<b>${PZ.t?3:4}</b><small>Esclusive del podio</small></div>`:''}</div>
+  ${m==='raid'?`<button type="button" class="pzk" id="pzK" role="switch" aria-checked="${!!PZ.kill}"><i></i><span><b>Se abbattiamo il boss</b><small>oro, diamanti e copie di tutti</small></span><em>${pzMulTxt(ARN_KILLX)}</em></button>`
+   :m==='ff'?`<div class="pzd">${ARN_FD.map((d,i)=>`<button type="button" data-fd="${i}" aria-pressed="${i===PZ.d}" style="--dc:${d.c}">${d.n}<b>${pzMulTxt(d.rw)}</b></button>`).join('')}</div>`:''}</div>`}
+function pzStairs(){const mt=PZ.r?arnTier(PZ.r,PZ.n):null;return`<div class="arh3"><span>La scala dei premi</span></div><div class="pzr">${ARN_T.map((t,i)=>{const L=pzList(arnRwScale(t.rw,pzMul())),v=k=>L.find(r=>r.k===k);
+  return`<button type="button" data-t="${i}" class="${i===PZ.t?'on':''}${t===mt?' me':''}" style="--c:${t.c};--i:${i}"><span class="pzn">${t===mt?frFace(pfAv(),'',0,schS().au||'',PZ.r<=3?PZ.r:0):arnImg(['corona','podio'][i])||'<i></i>'}</span><span class="pzw"><b>${t.n}</b><small>${t===mt?`Sei qui: ${PZ.r}° posto`:esc(pzPos(t,PZ.n))}</small></span><span class="pzv"><b>${arnImg('diamanti')}${fmt(v('dia').n)}</b><small>${arnImg('monete')}${fmt(v('gold').n)}</small></span></button>`}).join('')}</div>`}
+function pzExcl(){const m=PZ.k,A=arnS(),X=spxS(),C=CARD['arn:pod-'+m],F=SPX_FR.find(f=>f[0]===ARN_FRM[m]),own=b=>b?'<em>Già tua</em>':'',tt=(n,s)=>`<div class="pzx tt"><span class="pzrb">${esc(n)}</span><b>Titolo</b><small>${s}</small>${A.tit.includes(n)?'<em>Già tuo</em>':''}</div>`,B=CARD['arn:t-'+arnRB().k];
+ return`<div class="arh3"><span>Solo per il podio</span></div><div class="pzxs">${C?`<div class="pzx"><span class="pzcd" style="background-image:url('${C.img}')"></span><b>${esc(C.n)}</b><small>Carta dei primi tre</small>${own(hasCard(C))}</div>`:''}
+  <div class="pzx">${frFace(pfAv(),F[0],plS().lv)}<b>${esc(F[1])}</b><small>Per la tua icona, ai primi tre</small>${own(X.own[F[0]])}</div>${tt(ARN_TIT[m],'Solo al primo posto')}${tt(ARN_TITP[m],'Ai primi tre')}
+  ${m==='raid'&&B?`<div class="pzx"><span class="pzcd${/spr_/.test(B.img)?' sp':''}" style="background-image:url('${B.img}')"></span><b>${esc(B.n.split(',')[0])}</b><small>Trofeo: a chi partecipa, se il boss cade</small>${own(hasCard(B))}</div>`:''}</div>`}
+function pzGroup(){if(PZ.k!=='raid')return'';const W=arnS().wk.raid,f=RDI?Math.min(1,RDI.sum/RDI.h0):0;return`<div class="arh3"><span>Forzieri di gruppo</span><small>${RDI?`vita tolta: ${Math.floor(f*100)}%`:''}</small></div><div class="pzgr"><div class="pzgb"><i style="transform:scaleX(${f})"></i></div>${ARN_MS.map(([q,rw],i)=>{const ok=f>=q-1e-9,got=W.ms[i];return`<button type="button" data-gm="${i}" class="${got?'got':ok&&W.n?'rdy':''}">${pzChest(['#c07a40','#c8d4e4','#ffd21a','#ff5a3a'][i],1)}<b>${got?'Ritirato':ok&&W.n?'Ritira':q===1?'Boss giù':'−'+q*100+'%'}</b><span>${pzList(rw).map(r=>`<i>${arnImg(PZ_IC[r.k])}${fmt(r.n)}</i>`).join('')}</span></button>`}).join('')}</div>`}
+const pzOn=()=>arnIs('pz');
+function pzDraw(from){const w=$('pkov').querySelector('.arw'),h=w&&w.querySelector('#pzH');if(!h)return;h.innerHTML=pzStage();$('pzS').innerHTML=pzStairs();
+ const L=pzList(arnRwScale(ARN_T[PZ.t].rw,pzMul())),N={};L.forEach(r=>{N[r.id]=r.n;pzCount(h.querySelector(`[data-n="${r.id}"]`),from?from[r.id]||0:0,r.n)});PZ.num=N;PZ.dir=0;
+ const go=i=>{if(i<0||i>=ARN_T.length||i===PZ.t)return;PZ.dir=i>PZ.t?1:-1;PZ.t=i;pzDraw(PZ.num)};
+ h.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(PZ.t+ +b.dataset.go));$('pzS').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{go(+b.dataset.t);w.querySelector('.arb').scrollTo({top:0,behavior:'smooth'})});
+ const o=$('pzOp');o.onclick=()=>{const c=o.querySelector('.pzc'),op=c.classList.toggle('op');o.classList.toggle('op',op);if(op)burstFx(w,o.getBoundingClientRect(),ARN_T[PZ.t].c,28,.45)};
+ const z=h.firstElementChild;let x0=null;z.onpointerdown=e=>{x0=e.clientX};z.onpointerup=e=>{if(x0!=null&&Math.abs(e.clientX-x0)>50)go(PZ.t+(e.clientX<x0?1:-1));x0=null};
+ if($('pzK'))$('pzK').onclick=()=>{PZ.kill=PZ.kill?0:1;const f=PZ.num;pzDraw(f);if(PZ.kill)burstFx(w,$('pzOp').getBoundingClientRect(),'#ff7a3a',26,.45)};
+ h.querySelectorAll('[data-fd]').forEach(b=>b.onclick=()=>{if(+b.dataset.fd===PZ.d)return;PZ.d=+b.dataset.fd;PZ.r=PZ.n=0;pzDraw(PZ.num);pzMine()})}
+function arnPrizes(k,keep){if(!keep){PZ.back=arPg==='lb'&&arnIs('lb')?'lb':null;PZ.d=arnS().wk.ff.d>=0?arnS().wk.ff.d:1;PZ.kill=0}PZ.k=k;PZ.t=0;PZ.r=PZ.n=0;PZ.dir=0;const M=ARN_M[k];closeModal();
+ arnShell('pz','Premi',`<div class="lbt" role="tablist">${['raid','vs','ff'].map(q=>`<button type="button" role="tab" data-k="${q}" aria-selected="${q===k}" style="--c:${ARN_M[q].c}">${arnIc(q)}<b>${ARN_M[q].n.replace(' settimanale','')}</b></button>`).join('')}</div>
+  <div id="pzH"></div><div id="pzS"></div><div>${pzExcl()}</div><div id="pzG">${pzGroup()}</div><p class="note lbn">La posizione conta a fine settimana. I premi si ritirano dal lunedì, qui nell'Arena.</p>`,'<div class="lbme" id="pzM"></div>');
+ const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',M.c);w.style.setProperty('--ac2',M.c2);w.style.setProperty('--lb',`url('${arnBgUrl(k)}')`);pk.querySelector('.arb').scrollTop=0;
+ $('arBk').onclick=()=>PZ.back==='lb'?lbPage(PZ.k,PZ.k==='ff'?PZ.d:0,1):arnHome();pk.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k,1));
+ const gm=()=>pk.querySelectorAll('[data-gm]').forEach(b=>b.onclick=()=>rdMs(+b.dataset.gm));gm();pzDraw();pzMine();
+ if(k==='raid'&&arnOn())rdInfo().then(()=>{if(pzOn()&&PZ.k==='raid'){$('pzG').innerHTML=pzGroup();gm()}}).catch(()=>{})}
+/* la mia posizione e la fascia sopra */
+async function pzMine(){const k=PZ.k,d=PZ.d,tk=PZ.tk=(PZ.tk||0)+1,e=$('pzM'),live=()=>PZ.tk===tk&&pzOn();if(!e)return;
+ const box=(b,s,t='Gioca')=>{e.innerHTML=`<span class="lbmt"><b>${b}</b><small>${s}</small></span><button type="button" class="btn" id="pzGo">${t}</button>`;$('pzGo').onclick=()=>arnOn()?arnMode(k):arnNeed()};
+ if(!arnOn()){box('Vuoi questi premi?','Accedi e gioca una partita: basta partecipare per riceverne','Accedi');return}
+ const mine=lbMine(k,d),W=arnS().wk;box(k==='ff'&&W.ff.d>=0&&W.ff.d!==d?`Questa settimana corri in ${ARN_FD[W.ff.d].n}`:mine?'Leggo la tua posizione…':'Il primo forziere è a una partita',mine?'Un attimo':'Basta partecipare per riceverne uno');
+ const tab=OL_BOARDS[k].id(d);let L,G,r;try{L=(await olBoard(tab)).top;G=await arnAgg(tab);r=L.findIndex(x=>x.uid===OLU.uid)+1||(mine?await OL.rank(tab,mine):0)}catch(x){if(live()&&mine)box('Posizione non disponibile','Il server non risponde: riprova tra poco');return}
+ if(!live())return;const n=PZ.n=Math.max(G.n||0,L.length,r);PZ.r=r;if(!r){pzDraw(PZ.num);return}
+ const T=arnTier(r,n),ti=ARN_T.indexOf(T);PZ.t=ti;pzDraw(PZ.num);
+ let u=ti-1;while(u>=0&&!pzRange(ARN_T[u],n))u--;const x=pzMul(),dv=t=>pzList(arnRwScale(t.rw,x)).find(q=>q.k==='dia').n;
+ if(u<0){box(`${r}° posto: ${T.n}`,r===1?'Se resti in testa fino a lunedì, il forziere d\'oro è tuo':'Continua così');return}
+ const U=ARN_T[u],last=pzRange(U,n)[1],S0=L[r-1]&&L[r-1].uid===OLU.uid?L[r-1].score:mine,tg=L[last-1],gp=tg?tg.score-S0:0;
+ box(`${r}° posto: ${T.n}`,`${tg?(k==='ff'?`Ti serve un tempo più basso di ${lbDiff(k,gp)}`:`Ti mancano ${lbDiff(k,gp)}`):`Sali di ${r-last} posti`} per «${U.n}»: +${fmt(dv(U)-dv(T))} diamanti`)}
+/* ================= FINE SETTIMANA ================= */
+/* conto dei premi: una volta sola, poi resta in A.due */
+async function pzSettle(){const A=arnS();while(!A.due&&A.prev.length){const W=A.prev[0],out=[];
+  const one=async(m,tab,score)=>{const[r,g]=await Promise.all([OL.rank(tab,score),arnAgg(tab)]),n=Math.max(g.n||0,r);return{m,r,n,s:g.s||0,T:arnTier(r,n)}};
+  if(W.raid.n&&W.raid.dmg)out.push(await one('raid',arnTab.raid(W.w),W.raid.dmg));if(W.vs.pts)out.push(await one('vs',arnTab.vs(W.w),W.vs.pts));if(W.ff.best)out.push(await one('ff',arnTab.ff(W.w,W.ff.d),ffScore(W.ff.best)));
+  await botCount(W.w);const tot=[],ext=[];
+  for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
+   if(o.r<=3)A.car.pod++;if(o.r===1)A.car.win++;if(o.kill){A.car.kill++;ext.push(['card','t-'+arnRB(W.w).k])}
+   if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
+  /* somma delle valute uguali */
+  const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});
+  A.prev.shift();if(out.length)A.due={out:out.map(o=>({m:o.m,r:o.r,n:o.n,t:ARN_T.indexOf(o.T),kill:o.kill||0})),list:[...Object.values(sum).map(qRw),...L],ext};save()}
+ return A.due||null}
+async function arnClaim(){if(!arnDue()||arnClaim.b)return;arnClaim.b=1;let D;try{D=await pzSettle()}catch(e){console.warn('premi',e);toast('Server non raggiungibile: i premi restano qui');return}finally{arnClaim.b=0}
+ if(!D){if(arnIs('home'))arnHome();return}const best=Math.min(...D.out.map(o=>o.t)),B=ARN_T[best],kill=D.out.some(o=>o.kill),A=arnS(),n=D.out.length;closeModal();
+ arnShell('fin','Fine settimana',`${arnLine(['cinisca',D.out.some(o=>o.r<=3)?'Sul podio. Tieni la testa alta: te la guardano tutti.':'La settimana è chiusa. Questi sono i tuoi premi, guadagnati.'])}
+  <div class="pzfl0">${D.out.map((o,i)=>{const T=ARN_T[o.t];return`<div class="pzfr0" style="--c:${T.c};--i:${i};--bg:url('${arnBgUrl(o.m)}')">${o.r<=3?frFace(pfAv(),'',0,schS().au||'',o.r):`<span class="pzfi">${arnIc(o.m)}</span>`}<span class="pzw"><small>${ARN_M[o.m].n}</small><b>${T.n}</b>${o.kill?`<em>Boss abbattuto: premi ${pzMulTxt(ARN_KILLX)}</em>`:''}</span><span class="pzrk"><b><u data-rk="${i}">${o.n}</u>°</b><small>su ${fmt(o.n)}</small></span></div>`}).join('')}</div>
+  <button type="button" class="pzbig" id="pzBg" style="--c:${B.c};--i:${n}" aria-label="Apri il forziere"><span class="pdray" aria-hidden="true"></span>${pzChest(B.c,1)}</button>`,'<button type="button" class="btn wide" id="arRit">Apri il forziere</button>');
+ const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',B.c);
+ D.out.forEach((o,i)=>setTimeout(()=>{const e=w.querySelector(`[data-rk="${i}"]`);if(!e)return;pzCount(e,Math.max(o.r,Math.min(o.n,o.r+80)),o.r,1100);if(o.r<=3)setTimeout(()=>e.isConnected&&burstFx(w,e.getBoundingClientRect(),ARN_T[o.t].c,26,.5),1100)},350+i*450));
+ let go=0;const open=async()=>{if(go||!A.due)return;go=1;$('arRit').disabled=true;
+  /* prima si consegna e si salva, poi si festeggia */
+  A.due=null;const cards=[],nw=[];for(const r of D.list){const c=await giveRw(r);if(c)cards.push(c)}
+  D.ext.forEach(([k,v])=>{if(k==='card'){const c=CARD['arn:'+v];if(c&&!hasCard(c)){arnCard(v);cards.push({card:c,isNew:true,note:'esclusiva dell\'Arena'})}}
+   if(k==='tit'&&!A.tit.includes(v)){A.tit.push(v);nw.push(['tit',v])}if(k==='fr'){const X=spxS();if(!X.own[v]){X.own[v]=1;nw.push(['fr',v])}}});save();setGold();
+  const c=w.querySelector('.pzbig .pzc');if(c){c.classList.add('sh');await new Promise(r=>setTimeout(r,650));c.classList.replace('sh','op');$('pzBg').classList.add('op');for(let i=0;i<3;i++)setTimeout(()=>c.isConnected&&burstFx(w,c.getBoundingClientRect(),[B.c,'#fff','#ffd23a'][i],26,.45),i*160);await new Promise(r=>setTimeout(r,850))}
+  pk.classList.add('on');await rwPop(pzList(D.list).map(g=>({t:g.k==='item'||g.k==='card'?g.n+' '+g.lab.toLowerCase():D.list.find(r=>r.k===g.k).t,ic:D.list.find(r=>r.k===g.k).ic})),'Premi dell\'Arena');if(cards.length){await cardReveal(cards,{title:'Premi dell\'Arena',chest:1});pk.classList.add('on')}
+  if(nw.length)await pzNew(nw);if(arnDue())arnClaim();else arnHome()};
+ $('arRit').onclick=$('pzBg').onclick=open}
+/* titoli e cornici appena vinti: si possono usare subito */
+function pzNew(nw){return new Promise(res=>{const tit=v=>pfS().motto===v,fr=v=>spxS().cf===v;
+ const draw=()=>{arnShell('fin','Solo per te',`<div class="pzxs pznw">${nw.map(([k,v],i)=>{const F=SPX_FR.find(f=>f[0]===v),on=k==='tit'?tit(v):fr(v);return`<div class="pzx${k==='tit'?' tt':''}" style="--i:${i}">${k==='tit'?`<span class="pzrb">${esc(v)}</span><b>Titolo</b>`:`${frFace(pfAv(),v,plS().lv)}<b>${esc(F[1])}</b>`}<button type="button" class="${on?'btn2':'btn'}" data-us="${i}"${on?' disabled':''}>${on?'In uso':'Usa ora'}</button></div>`}).join('')}</div><p class="note lbn">Si cambiano quando vuoi: i titoli dal profilo, toccando il motto; le cornici da Bottega › Ricordi.</p>`,'<button type="button" class="btn wide" id="pzOk">Magnifico</button>');
+  $('arBk').onclick=$('pzOk').onclick=res;$('pkov').querySelectorAll('[data-us]').forEach(b=>b.onclick=()=>{const[k,v]=nw[+b.dataset.us];if(k==='tit')pfS().motto=v;else spxS().cf=v;save();spxFrame();try{schUp();bnSync()}catch(e){}draw();$('pkov').querySelector('.arw').classList.add('fermo')})};draw()})}
+NEWS.unshift('Premi dell\'Arena: forzieri per ogni fascia, la tua posizione sulla scala e quanto manca al premio più ricco');
 
 /* ================= ACCESSO CON GOOGLE OBBLIGATORIO e DATI PER MIGLIORARE IL GIOCO (30/12/2026) =================
    Sul sito pubblico si gioca solo con l'account Google e un nome (decisione di Enrico). Chi è già entrato una volta può giocare anche
