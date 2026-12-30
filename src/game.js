@@ -393,8 +393,9 @@ function migItems(){if(S.it2)return;const pos=it=>['blade','staff','orb','bow','
   let best=null,bd=1e9;ITEMS.forEach(n=>{if(GSET_SLOTS.indexOf(n.k)!==p&&!(p<4&&n.cls===p+1))return;const d=Math.abs(Math.log(Math.max(1,n.k==='gloves'?n.hp/12:n.atk||n.hp/12)/v));if(d<bd){bd=d;best=n}});x.id=(best||ITEMS[0]).id});S.it2=1;save()}
 function mig7(){if(S.st7)return;S.st7=1;for(let c=1;c<=11;c++){const o=c+'-6',n=c+'-7';if(S.stars[o]!=null){S.stars[n]=S.stars[o];delete S.stars[o]}['p','o'].forEach(x=>{if(S.seen[o+x]){S.seen[n+x]=1;delete S.seen[o+x]}});if(S.bm&&S.bm[o]){S.bm[n]=S.bm[o];delete S.bm[o]}}save()}
 function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1104}],stars:{},seen:{},it2:1,it3:1,it4:1}}
+let TEAM0=null;/* squadra salvata con eroine che si aggiungono più avanti (Rubina, Mulinello, Ossidiana, Nave…): si rimette a posto a fine caricamento, in accesso.js */
 function migrate(){if(typeof rcSwap==='function')rcSwap();HEROES.forEach(h=>{const st=S.heroes[h.id]=S.heroes[h.id]||{lv:1,exp:0,eq:[null,null]};if(h.start)st.own=1;if(st.dup==null)st.dup=0;if(st.ev==null)st.ev=0});
- if(!Array.isArray(S.team)||S.team.length!==4||S.team.some(id=>!HERO[id]||!owned(HERO[id])))S.team=['aurea','nerea','brace','silvana']}
+ if(!Array.isArray(S.team)||S.team.length!==4||S.team.some(id=>!HERO[id]||!owned(HERO[id])))TEAM0=S.team,S.team=['aurea','nerea','brace','silvana']}
 function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(_){S=null}if(!S||S.v!==1)S=fresh();nascS()}
 /* mondi nascosti («Nascosto: sì» in bonus/<nome>/capitolo.txt): il gioco si monta senza di loro; qui i progressi legati a quei mondi si mettono
    da parte in S.nasc (percorso → valore) e tornano al loro posto quando il mondo riappare. Niente viene cancellato. */

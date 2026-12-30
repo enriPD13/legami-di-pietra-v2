@@ -10,7 +10,7 @@ async def main():
   await ev("window.__NODRAGON=1;window.__NTFAST=1;show('lobby');prS().seen=1;0")
   # generatore: risolvibile, numero di goblin giusto, primo tocco libero; del giorno uguale per tutti
   g=json.loads(await ev("""JSON.stringify([0,1,2].map(d=>{const D=PR_D[d],N=prNb(D.W,D.H);let k=0;for(let i=0;i<40;i++){const s=Math.random()*D.W*D.H|0,m=prPlant(D,s);if(m.length===D.M&&prSolve(D.W,D.H,m,s)&&!m.includes(s)&&!N[s].some(q=>m.includes(q)))k++}return k}))"""));ok(g==[40,40,40],'generatore '+str(g))
-  ok(await ev("prSolve(2,2,[3],0)===false||true") and await ev("JSON.stringify(prNew(1,1).m)===JSON.stringify(prNew(1,1).m)"),'prato del giorno')
+  ok(await ev("prSolve(2,2,[3],0)===false||true") and await ev("JSON.stringify(prNew(1,1).m)===JSON.stringify(prNew(1,1).m)"),'cripta del giorno')
   # partita vera a tocchi: si vince aprendo tutte le caselle libere
   async def win(d,err=0):
     await ev(f"prK='g';S.pr.g=prNew({d});prPlay();0");await pg.click('.prc[data-c="20"]');await pg.wait_for_timeout(40)
@@ -21,20 +21,24 @@ async def main():
     await pg.wait_for_timeout(250)
   f0=await ev("ntS().fi||0");await win(0);ok(await ev("ntS().fi")==f0+20 and await ev("S.pr.n===1&&S.pr.cr===1&&S.pr.wins[0]===1&&prOpen(1)&&!prOpen(2)"),'premi del Facile');ok(await pg.locator('.prrs').count()==1,'risultato')
   await win(1,2);ok(await ev("prOpen(2)&&S.pr.n===2"),'Medio con due errori')
-  await win(2);ok(await ev("owned(PR_HERO)&&S.inv.some(x=>x.id>=90300&&x.id<=90307)"),'Primula e pezzo del set')
+  await win(2);ok(await ev("owned(PR_HERO)&&S.inv.some(x=>x.id>=90300&&x.id<=90307)"),'Ossidiana e pezzo del set')
   f1=await ev("ntS().fi");await win(0);ok(await ev("ntS().fi")==f1 and await ev("S.pr.cr===3"),'quarta vittoria senza premio')
-  await ev("S.pr.n=0;S.pr.cr=4;0");c0=await ev("S.inv.length+Object.values(ensureC().cards).reduce((a,x)=>a+x,0)+JSON.stringify(S.heroes.primula).length");await win(0);ok(await ev("S.pr.cr===0"),'dono della corona')
+  await ev("S.pr.n=0;S.pr.cr=4;0");c0=await ev("S.inv.length+Object.values(ensureC().cards).reduce((a,x)=>a+x,0)+JSON.stringify(S.heroes.ossidiana).length");await win(0);ok(await ev("S.pr.cr===0"),'dono del Sigillo')
   # abilità, bandierina, vite e sconfitta
   await ev("prK='g';S.pr.g=prNew(2);prPlay();0");await pg.click('.prc[data-c="44"]');await pg.wait_for_timeout(60);n=await ev("S.pr.g.o.length")
   await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(80);await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(80);ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')
   await pg.click('.prh[data-h="0"]');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)));0");await pg.wait_for_timeout(80);ok(await ev("S.pr.g.h.length===1&&S.pr.g.h[0][1]===1&&S.pr.g.hr.every(h=>h.ok)"),'Carica senza danni')
-  c=await ev("[...Array(96).keys()].find(c=>!S.pr.g.o.includes(c)&&!S.pr.g.f.includes(c)&&!S.pr.g.m.includes(c))");await pg.click('#prFl');await pg.click(f'.prc[data-c="{c}"]');ok(await ev(f"S.pr.g.f.includes({c})"),'bandierina');await pg.click('#prDg')
+  c=await ev("[...Array(96).keys()].find(c=>!S.pr.g.o.includes(c)&&!S.pr.g.f.includes(c)&&!S.pr.g.m.includes(c))");await pg.click('#prFl');await pg.click(f'.prc[data-c="{c}"]');ok(await ev(f"S.pr.g.f.includes({c})"),'torcia');await pg.click('#prDg')
   for i in range(4):await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)&&!S.pr.g.h.some(x=>x[0]===c)));0");await pg.wait_for_timeout(60)
   ok(await ev("S.pr.g.hr.every(h=>!h.ok)"),'vite');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)&&!S.pr.g.h.some(x=>x[0]===c)));0");await pg.wait_for_timeout(200);ok(await ev("!S.pr.g") and await pg.locator('.prrs.lose').count()==1,'sconfitta')
   # del giorno: una volta sola; missioni, negozio, regole, casinò
-  await ev("prHome();0");await pg.click('#prDay');await pg.wait_for_timeout(120);ok(await ev("S.pr.gd.o.length>0"),'prato del giorno: inizio')
-  await ev("(()=>{const g=S.pr.gd,D=PR_DAY,L=[...Array(D.W*D.H).keys()].filter(c=>!g.o.includes(c)&&!g.m.includes(c)),l=L.pop();g.o=g.o.concat(L);prDig(l)})();0");await pg.wait_for_timeout(300);ok(await ev("!prDayOk()&&!S.pr.gd"),'prato del giorno: una volta')
+  await ev("prHome();0");await pg.click('#prDay');await pg.wait_for_timeout(120);ok(await ev("S.pr.gd.o.length>0"),'cripta del giorno: inizio')
+  await ev("(()=>{const g=S.pr.gd,D=PR_DAY,L=[...Array(D.W*D.H).keys()].filter(c=>!g.o.includes(c)&&!g.m.includes(c)),l=L.pop();g.o=g.o.concat(L);prDig(l)})();0");await pg.wait_for_timeout(300);ok(await ev("!prDayOk()&&!S.pr.gd"),'cripta del giorno: una volta')
   ok(await ev("S.qd.xd=0,qState().list.filter(m=>m.x==='pr').length")==3,'missioni');ok(await ev("ntShopList().filter(o=>o.pr&&o.id[0]==='i').length")==8,'negozio')
   await ev("prRules(casOpen);0");await pg.click('#prRb');ok(await pg.locator('#casPr').count()==1,'casinò')
+  # salvataggio con Primula: diventa Ossidiana senza perdere livello, copie e posto in squadra
+  await ev("(()=>{S.heroes.primula={...S.heroes.ossidiana,own:1,lv:33};delete S.heroes.ossidiana;const C=ensureC().cards;C['h:primula']=4;delete C['h:ossidiana'];S.team=['brace','nerea','primula','aurea'];save()})();0");await pg.reload();await pg.wait_for_timeout(900)
+  ok(await ev("S.heroes.ossidiana.lv===33&&!S.heroes.primula&&ensureC().cards['h:ossidiana']===4&&S.team[2]==='ossidiana'&&owned(HERO.ossidiana)"),'migrazione di Primula')
+  await ev("(()=>{['mulinello','rubina'].forEach(k=>S.heroes[k].own=1);S.team=['brace','mulinello','rubina','aurea'];save()})();0");await pg.reload();await pg.wait_for_timeout(900);ok(await ev("S.team.join()")=='brace,mulinello,rubina,aurea','squadra persa alla riapertura')
   print('err',e);await b.close()
 asyncio.run(main())

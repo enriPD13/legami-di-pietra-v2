@@ -104,7 +104,7 @@ let qOldMissions=null;document.querySelectorAll('[data-side=missions]').forEach(
 
 /* ---- missioni speciali dei minigiochi (in fondo alla lista, premi propri, contano per i forzieri e per il badge del mese, non si possono cambiare) ----
    La Nave dell'Avventura: 4 al giorno (dopo l'apertura della Nave); Non t'arrabbiare: 3 al giorno. */
-const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['pr','🌼 Il Prato dei Goblin'],['arn','🏛️ Arena online']];
+const QXG=[['nave','⛵ La Nave dell\'Avventura'],['nt','🎲 Non t\'arrabbiare'],['ml','🌪 La Scalata del Mulinello'],['pr','🗿 La Cripta dei Golem'],['arn','🏛️ Arena online']];
 const QX=[
  {k:'nv_tappa',x:'nave',t:'Supera {n} tappe di un viaggio in mare',n:4,rw:{k:'nvsh',v:30}},
  {k:'nv_bat',x:'nave',t:'Vinci {n} battaglie in mare',n:2,rw:{k:'nvmat',v:4}},
@@ -125,11 +125,11 @@ const QX=[
  {k:'ml_tor',x:'ml',t:'Libera il Mulinello',n:1,rw:{k:'pes',v:1}},
  {k:'ml_cave',x:'ml',t:'Porta un\'eroina in una grotta',n:1,rw:{k:'fic',v:10}},
  {k:'ml_climb',x:'ml',t:'Sali di {n} caselle sul sentiero',n:30,rw:{k:'fic',v:20}},
- {k:'pr_win',x:'pr',t:'Fai fiorire un prato',n:1,rw:{k:'fic',v:15}},
- {k:'pr_open',x:'pr',t:'Scopri {n} caselle del prato',n:60,rw:{k:'dia',v:10}},
- {k:'pr_flag',x:'pr',t:'Segna {n} goblin con la bandierina',n:8,rw:{k:'fic',v:10}},
- {k:'pr_ab',x:'pr',t:'Usa {n} abilità nel prato',n:2,rw:{k:'en',v:10}},
- {k:'pr_clean',x:'pr',t:'Fai fiorire un prato senza svegliare goblin',n:1,rw:{k:'fic',v:25}},
+ {k:'pr_win',x:'pr',t:'Illumina una cripta',n:1,rw:{k:'fic',v:15}},
+ {k:'pr_open',x:'pr',t:'Alza {n} lastre nella cripta',n:60,rw:{k:'dia',v:10}},
+ {k:'pr_flag',x:'pr',t:'Segna {n} golem con la torcia',n:8,rw:{k:'fic',v:10}},
+ {k:'pr_ab',x:'pr',t:'Usa {n} abilità nella cripta',n:2,rw:{k:'en',v:10}},
+ {k:'pr_clean',x:'pr',t:'Illumina una cripta senza svegliare golem',n:1,rw:{k:'fic',v:25}},
  {k:'ar_gio',x:'arn',t:'Gioca {n} sfide nell\'Arena',n:3,rw:{k:'dia',v:15}},
  {k:'ar_raid',x:'arn',t:'Affronta il boss settimanale',n:1,rw:{k:'hg',v:3}},
  {k:'ar_vsw',x:'arn',t:'Vinci una sfida VS',n:1,rw:{k:'dia',v:20}},

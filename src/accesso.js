@@ -38,3 +38,5 @@ const diaVr=()=>+((olVer().match(/\d+\.(\d+)/)||[])[1]||0);
   x.du=Math.min(3600,Math.round((Date.now()-diaT0)/1000));x.vr=diaVr();delete D.cur;save()}}catch(e){console.warn('diario',e)}return r}}
 {const er=(m,w)=>{try{m=String(m||'').slice(0,160);if(!m||/ResizeObserver|Script error/.test(m))return;const D=diaS();D.e=D.e||[];const o=D.e.find(q=>q.m===m&&q.v===diaVr());if(o){o.n++;o.t=Math.round(Date.now()/1000)}else D.e.push({m,w:String(w||'').slice(0,80),v:diaVr(),n:1,t:Math.round(Date.now()/1000)});D.e=D.e.slice(-20);save0()}catch(e){}};
  addEventListener('error',e=>{if(e.message)er(e.message,(e.filename||'').split('/').pop()+':'+e.lineno)});addEventListener('unhandledrejection',e=>er('Promessa: '+(e.reason&&(e.reason.message||e.reason.code)||e.reason),stage&&stage.id))}
+/* tutte le eroine ora esistono: torna la squadra salvata, se è valida (prima, con Rubina o Mulinello in squadra, a ogni apertura tornava quella iniziale) */
+if(Array.isArray(TEAM0)&&TEAM0.length===4&&TEAM0.every(id=>HERO[id]&&owned(HERO[id]))){S.team=TEAM0;save()}TEAM0=null;
