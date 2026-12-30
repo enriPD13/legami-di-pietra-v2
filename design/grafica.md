@@ -275,3 +275,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Pacchetto di 16 icone (Gemini) in docs/img/ic_*.webp: trofeo, dono, boss, duello, cronometro, corona, podio, scudo, medaglie, stella, spunta, croce, lucchetto, ricambio. Al posto delle emoji in tutto il gioco (icone.js); medaglie nelle classifiche. «stella» non ancora usata.
 - 30/12/2026 · Home: i sei cerchi si distribuiscono su tutta l'altezza libera (fino a 540 px), Missione e Nave più in alto a sinistra.
 - 30/12/2026 · Guida: immagini al posto delle emoji (GUI_IMG in nemici_fx.js); mancano 36 icone, prompt in design/prompt-pacchetto2-guida-gemini.txt.
+- 30/12/2026 · Guida: 36 icone del pacchetto 2 importate (ic_*.webp).
