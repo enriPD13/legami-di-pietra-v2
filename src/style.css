@@ -1035,11 +1035,11 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .hellp .hrow{box-sizing:border-box;width:100%;height:auto;min-height:0;grid-template-columns:42px 1fr 36%;margin:0}
 .hellp .hrow .hf{font-size:clamp(18px,4.2vh,28px)}
 .hellp .hrow .hin b{font-size:clamp(11px,1.9vh,14px)}.hellp .hrow .hin small{font-size:10px}.hellp .hrow .hr{font-size:clamp(10px,1.6vh,12px)}
-.hellp .hrow .hin small,.hellp .hrow .hr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hellp .hrow .hin small,.hellp .hrow .hr{white-space:nowrap;overflow:hidden}
 .hellp .hrow.hfin{height:auto}.hellp .hrow.hfin .hf{font-size:clamp(28px,6vh,42px)}.hellp .hrow.hfin .hin b{font-size:clamp(15px,2.6vh,20px)}
 .hellp .hrow .hok{width:18px;height:18px;font-size:11px;top:4px;right:5px}
 .hellp .row2{margin-top:4px}
-.hellp .hrow .hin b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hellp .hrow .hin b small{font:600 10px Nunito,sans-serif;color:#fff;opacity:.85}
+.hellp .hrow .hin b{white-space:nowrap;overflow:hidden}.hellp .hrow .hin b small{font:600 10px Nunito,sans-serif;color:#fff;opacity:.85}
 /* negozio della settimana */
 .items .shn,.items .shh{grid-column:1/-1;margin:2px 0 0}.items .shh{font:900 16px Nunito,sans-serif;color:#ffd36b;margin-top:6px;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 .shc{position:relative;flex:none;width:46px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;border:2px solid var(--nc,#e8b85a88);box-shadow:0 0 8px var(--nc,#0000)}
@@ -1891,3 +1891,13 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 .ntb,.mlb{contain:layout paint}
 body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.ntp.can::after,.mlp.can::after,.ntroll::after{animation:none;opacity:1}}
+
+/* testi delle schedine adattati da fitRow (schermo.js): su due righe quando non entrano in una */
+.hrow .hin>.fit2{white-space:normal!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.08;overflow:hidden;overflow-wrap:break-word}
+.hellp .hrow:not(.hfin) .hf{display:flex;flex-direction:column;align-items:center;line-height:1;font-size:clamp(16px,3.4vh,24px)}
+.hrow .hf em{display:block;margin-top:3px;font:800 8.5px/1 Nunito,sans-serif;font-style:normal;text-transform:none;-webkit-text-stroke-width:0;letter-spacing:0;color:#fff;opacity:.85;text-shadow:0 1px 2px #000}
+.hellp .hdiff+.sub>span{display:block}
+/* schermi bassi (iPhone SE e simili): le schedine non entrano tutte senza schiacciare i testi, quindi l'elenco scorre */
+@media (max-height:760px){.hellp .hlad{overflow-y:auto;grid-template-rows:96px;grid-auto-rows:46px;-webkit-overflow-scrolling:touch}
+ .bonp .hlad{grid-template-rows:none;grid-auto-rows:60px}.hellp .hdiff+.sub{height:auto!important;font-size:11px}}
+.hellp .hdiff+.sub{height:4.2em;flex:none}.hrow .hin>*{padding-right:3px;box-sizing:border-box}

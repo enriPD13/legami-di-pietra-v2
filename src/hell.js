@@ -80,7 +80,7 @@ function hellCard(f,H,d){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.
  const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
  const K=HELL_D[d].rw,mt=ms?ms.t.replace(/(\d+) 💎/g,(_,n)=>n*K+' 💎'):'',rw=ms?(H.got[f]?'✔ ':'★ ')+esc(mt):`${dfmt(hellGold(d,f))} oro${f>=6?' + '+5*(d+1)+' 💎':''}`;
  return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
-  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}${last?'':` <small>· ${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</small>`}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
+  <span class="hf">${f}${last?'':`<em>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</em>`}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
   <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
 function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
@@ -88,7 +88,7 @@ function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
  const d=hellDsel(),H=hellS(d),days=7-((new Date().getDay()+6)%7),bc=hellWeekCh(),p=hellChance(d,HELL_N);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2>
   <div class="hdiff">${HELL_D.map((D,k)=>`<button type="button" data-hd="${k}" style="--dc:${D.c}"${k===d?' aria-pressed="true"':''}><b>${D.n}</b><small>record ${hellS(k).best}/10</small></button>`).join('')}</div>
-  <p class="sub">Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di arrivare in cima: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></p>
+  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di arrivare in cima: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H,d)).join('')}</div>
   <p class="sub">10 piani di fila · +10% di vita tra un piano e l'altro · se perdi si riparte dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana per difficoltà</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra · ${HELL_D[d].n} (${HELL_COST} ⚡)</button></div></div>`;

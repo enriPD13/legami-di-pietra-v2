@@ -1053,11 +1053,11 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .hellp .hrow{box-sizing:border-box;width:100%;height:auto;min-height:0;grid-template-columns:42px 1fr 36%;margin:0}
 .hellp .hrow .hf{font-size:clamp(18px,4.2vh,28px)}
 .hellp .hrow .hin b{font-size:clamp(11px,1.9vh,14px)}.hellp .hrow .hin small{font-size:10px}.hellp .hrow .hr{font-size:clamp(10px,1.6vh,12px)}
-.hellp .hrow .hin small,.hellp .hrow .hr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hellp .hrow .hin small,.hellp .hrow .hr{white-space:nowrap;overflow:hidden}
 .hellp .hrow.hfin{height:auto}.hellp .hrow.hfin .hf{font-size:clamp(28px,6vh,42px)}.hellp .hrow.hfin .hin b{font-size:clamp(15px,2.6vh,20px)}
 .hellp .hrow .hok{width:18px;height:18px;font-size:11px;top:4px;right:5px}
 .hellp .row2{margin-top:4px}
-.hellp .hrow .hin b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hellp .hrow .hin b small{font:600 10px Nunito,sans-serif;color:#fff;opacity:.85}
+.hellp .hrow .hin b{white-space:nowrap;overflow:hidden}.hellp .hrow .hin b small{font:600 10px Nunito,sans-serif;color:#fff;opacity:.85}
 /* negozio della settimana */
 .items .shn,.items .shh{grid-column:1/-1;margin:2px 0 0}.items .shh{font:900 16px Nunito,sans-serif;color:#ffd36b;margin-top:6px;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 .shc{position:relative;flex:none;width:46px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;border:2px solid var(--nc,#e8b85a88);box-shadow:0 0 8px var(--nc,#0000)}
@@ -1910,13 +1910,18 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.ntp.can::after,.mlp.can::after,.ntroll::after{animation:none;opacity:1}}
 
+/* testi delle schedine adattati da fitRow (schermo.js): su due righe quando non entrano in una */
+.hrow .hin>.fit2{white-space:normal!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.08;overflow:hidden;overflow-wrap:break-word}
+.hrow .hf em{display:block;margin-top:2px;font:800 8.5px/1 Nunito,sans-serif;font-style:normal;text-transform:none;-webkit-text-stroke-width:0;letter-spacing:0;color:#fff;opacity:.85;text-shadow:0 1px 2px #000}
+.hellp .hdiff+.sub>span{display:block}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1100 · aggiornato il 30/12/2026 02:16</div>
+<div id="verTag">v2.0 · aggiornato il 30/12/2026 09:34</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230021633';if(location.protocol==='file:')return;
+(function(){var B='20261230093437';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5272,7 +5277,7 @@ function hellCard(f,H,d){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.
  const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
  const K=HELL_D[d].rw,mt=ms?ms.t.replace(/(\d+) 💎/g,(_,n)=>n*K+' 💎'):'',rw=ms?(H.got[f]?'✔ ':'★ ')+esc(mt):`${dfmt(hellGold(d,f))} oro${f>=6?' + '+5*(d+1)+' 💎':''}`;
  return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
-  <span class="hf">${f}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}${last?'':` <small>· ${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</small>`}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
+  <span class="hf">${f}${last?'':`<em>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</em>`}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
   <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp?v=21)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
 function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
@@ -5280,7 +5285,7 @@ function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
  const d=hellDsel(),H=hellS(d),days=7-((new Date().getDay()+6)%7),bc=hellWeekCh(),p=hellChance(d,HELL_N);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2>
   <div class="hdiff">${HELL_D.map((D,k)=>`<button type="button" data-hd="${k}" style="--dc:${D.c}"${k===d?' aria-pressed="true"':''}><b>${D.n}</b><small>record ${hellS(k).best}/10</small></button>`).join('')}</div>
-  <p class="sub">Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di arrivare in cima: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></p>
+  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di arrivare in cima: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H,d)).join('')}</div>
   <p class="sub">10 piani di fila · +10% di vita tra un piano e l'altro · se perdi si riparte dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana per difficoltà</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra · ${HELL_D[d].n} (${HELL_COST} ⚡)</button></div></div>`;
@@ -9114,6 +9119,28 @@ function dmPatch(a,b){if(a.nodeType===3||a.nodeType===8){if(a.nodeValue!==b.node
  document.addEventListener('focusout',e=>{if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName))setTimeout(refit,140)});
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(refit,140)});
  if(document.body)strip();else addEventListener('DOMContentLoaded',strip)}
+
+/* ================= TESTI DELLE SCHEDINE SEMPRE INTERI (dic 2026) =================
+   Nelle schedine di Torre degli Inferi, Mondi bonus ed Eventi (.hrow) i testi non si tagliano più coi tre puntini:
+   prima il testo si rimpicciolisce un poco (fino al 74%), se non basta va su due righe; infine, se la schedina non lo contiene
+   in altezza, i testi su due righe calano ancora (mai sotto 9px). Si rifà a ogni apertura del pannello, al cambio di
+   dimensione dello schermo e quando i caratteri finiscono di caricarsi. */
+function fitRow(r){const hin=r.querySelector('.hin');if(!hin||!r.clientHeight)return;
+ const els=[...hin.children].filter(e=>e.matches('b,small,.hr'));
+ els.forEach(e=>{e.style.fontSize='';e.classList.remove('fit2')});
+ const wide=e=>e.scrollWidth>e.clientWidth+1,H=r.clientHeight-4;
+ els.forEach(e=>{const f0=parseFloat(getComputedStyle(e).fontSize)||12,lo=Math.max(9,f0*.74);let f=f0;
+  while(wide(e)&&f>lo){f-=.5;e.style.fontSize=f+'px'}
+  if(wide(e)){e.classList.add('fit2');e.style.fontSize=Math.max(lo,f0*.86)+'px'}});
+ const tall=()=>hin.offsetHeight>H||els.some(e=>e.classList.contains('fit2')&&e.scrollHeight>e.clientHeight+1);
+ for(let g=0;g<24&&tall();g++){const w=els.filter(e=>(e.classList.contains('fit2')||hin.offsetHeight>H)&&parseFloat(getComputedStyle(e).fontSize)>9);
+  if(!w.length)break;w.forEach(e=>e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)-.5)+'px')}}
+function fitRows(root){(root||document).querySelectorAll('.hrow').forEach(fitRow)}
+{let t=0;const go=()=>{cancelAnimationFrame(t);t=requestAnimationFrame(()=>{const ov=document.getElementById('pkov');if(ov&&ov.classList.contains('on'))fitRows(ov)})};
+ const hook=()=>{const ov=document.getElementById('pkov');if(!ov||typeof MutationObserver==='undefined')return;
+  new MutationObserver(go).observe(ov,{childList:true,attributes:true,attributeFilter:['class']})};
+ if(document.body)hook();else addEventListener('DOMContentLoaded',hook);
+ window.addEventListener('resize',go);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)}
 
 show('home');
 }

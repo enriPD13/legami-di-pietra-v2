@@ -27,3 +27,25 @@
  document.addEventListener('focusout',e=>{if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName))setTimeout(refit,140)});
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(refit,140)});
  if(document.body)strip();else addEventListener('DOMContentLoaded',strip)}
+
+/* ================= TESTI DELLE SCHEDINE SEMPRE INTERI (dic 2026) =================
+   Nelle schedine di Torre degli Inferi, Mondi bonus ed Eventi (.hrow) i testi non si tagliano più coi tre puntini:
+   prima il testo si rimpicciolisce un poco (fino al 74%), se non basta va su due righe; infine, se la schedina non lo contiene
+   in altezza, i testi su due righe calano ancora (mai sotto 9px). Si rifà a ogni apertura del pannello, al cambio di
+   dimensione dello schermo e quando i caratteri finiscono di caricarsi. */
+function fitRow(r){const hin=r.querySelector('.hin');if(!hin||!r.clientHeight)return;
+ const els=[...hin.children].filter(e=>e.matches('b,small,.hr'));
+ els.forEach(e=>{e.style.fontSize='';e.classList.remove('fit2')});
+ const wide=e=>e.scrollWidth>e.clientWidth+1,H=r.clientHeight-4;
+ els.forEach(e=>{const f0=parseFloat(getComputedStyle(e).fontSize)||12,lo=Math.max(9,f0*.74);let f=f0;
+  while(wide(e)&&f>lo){f-=.5;e.style.fontSize=f+'px'}
+  if(wide(e)){e.classList.add('fit2');e.style.fontSize=Math.max(lo,f0*.86)+'px'}});
+ const tall=()=>hin.offsetHeight>H||els.some(e=>e.classList.contains('fit2')&&e.scrollHeight>e.clientHeight+1);
+ for(let g=0;g<24&&tall();g++){const w=els.filter(e=>(e.classList.contains('fit2')||hin.offsetHeight>H)&&parseFloat(getComputedStyle(e).fontSize)>9);
+  if(!w.length)break;w.forEach(e=>e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)-.5)+'px')}}
+function fitRows(root){(root||document).querySelectorAll('.hrow').forEach(fitRow)}
+{let t=0;const go=()=>{cancelAnimationFrame(t);t=requestAnimationFrame(()=>{const ov=document.getElementById('pkov');if(ov&&ov.classList.contains('on'))fitRows(ov)})};
+ const hook=()=>{const ov=document.getElementById('pkov');if(!ov||typeof MutationObserver==='undefined')return;
+  new MutationObserver(go).observe(ov,{childList:true,attributes:true,attributeFilter:['class']})};
+ if(document.body)hook();else addEventListener('DOMContentLoaded',hook);
+ window.addEventListener('resize',go);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)}
