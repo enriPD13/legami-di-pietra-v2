@@ -1909,8 +1909,8 @@ body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:p
 /* tre colonne sfalsate: al centro Missione (la più grande) e Arena, ai lati due coppie allineate; icone grandi quanto il cerchio */
 .orbs{bottom:34px;height:min(420px,calc(100cqh - 205px))!important;--os:min(90px,21cqh);--x1:18%;--x2:50%;--x3:82%}
 .orbs .orb{width:var(--os)!important;height:var(--os)!important}
-.orbs .o-quest{--os:min(122px,28cqh);left:var(--x2);top:19%}.orbs .o-arena{--os:min(98px,22cqh);left:var(--x2);top:68%}
-.orbs .o-battle{left:var(--x1);top:49%}.orbs .o-ship{left:var(--x3);top:52%}
+.orbs .o-quest{--os:min(122px,28cqh);left:43%;top:15%}.orbs .o-arena{--os:min(98px,22cqh);left:var(--x2);top:68%}
+.orbs .o-battle{left:var(--x1);top:49%}.orbs .o-ship{left:69%;top:45%}
 .orbs .o-guild{left:var(--x1);top:84%}.orbs .o-hell{left:var(--x3);top:84%}
 .orbs .orb span{font-size:16px;transform:translate(-50%,9px)}.orbs .o-quest span{font-size:19px}
 .orbs .orbic{position:absolute;inset:5%;width:90%;height:90%}
@@ -2006,3 +2006,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 @media (prefers-reduced-motion:reduce){.arc.raid .arboss,.rdh .rdb,.arflm,.ffl,.vsa,.vsd,.vsx,.arcount b{animation:none}}
 /* Eventi: fondo magenta, perché la nuova icona (clessidra dorata) spariva sul cerchio dorato */
 .orbs .o-guild{--g:radial-gradient(circle at 35% 28%,#ffe6f6 0,#ff9ad4 18%,#c8327e 55%,#560a36 100%)}
+/* Torre degli Inferi: anteprima dei gironi dagli sfondi di battaglia, pulsanti su una riga e testi più corti per dare altezza alle schedine */
+.hellp .hrow{background:linear-gradient(90deg,var(--hc) 0%,color-mix(in srgb,var(--hc) 55%,transparent) 30%,#0000 62%),var(--bg) center var(--bp,35%)/cover}
+.hellp .hrow.hfin{grid-template-columns:62px 1fr 30%;background:linear-gradient(90deg,#000c 0%,#0008 34%,#0000 62%),var(--bg) center var(--bp,30%)/cover}
+.hellp .hdiff+.sub{height:auto;min-height:2.6em}
+.hellp .row2{flex-wrap:nowrap;gap:7px}.hellp .row2 .btn2{padding:0 13px;font-size:14px}.hellp .row2 .btn{flex:1;padding:0 10px}
+.hellp .hrow:not(.hfin) .hf{font-size:clamp(16px,2.5vh,24px)}.hellp .hrow:not(.hfin) .hf em{margin-top:1px}
+.hellp .hrow.ok:not(.hfin) .hch{padding-right:24px}.hellp .hrow.ok:not(.hfin) .hok{top:50%;transform:translateY(-50%)}

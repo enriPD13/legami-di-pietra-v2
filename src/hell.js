@@ -75,11 +75,12 @@ function hellPay(f){const H=hellS(),out=[];const g=hellGold(HR.d,f);S.gold+=g;ou
 /* schedina di un piano: colore che scende dall'oro al viola, sfondo dall'archivio, anteprima dei chibi dei nemici a destra;
    l'ultimo piano è grande il doppio, con l'illustrazione del boss come sfondo e il suo chibi a destra */
 const HELL_BG=['bg_c05','bg_roma','bg_egitto','bg_sengoku','bg_c10','bg_battle','bg_neon','bg_team','bg_orbit'];
+const HELL_BP=[27,38,32,43,30,30,33,44,47,33];
 function hellCard(f,H,d){const ms=HELL_MS[f],done=H.best>=f,st=STAGES.find(s=>s.id==='hell-'+d+'-'+f),last=f===HELL_N;
  const ks=st?[...new Set(st.waves.flat().map(q=>q.k))].filter(k=>EN[k]):[],bk=ks.find(k=>EN[k].boss),hu=(405-(f-1)*12)%360;
- const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`;
+ const shown=last&&bk?[bk]:ks.filter(k=>!EN[k].boss).slice(0,3),bg=last&&bk&&EN[bk].ill?`img/ill_${EN[bk].ill}.jpg`:`img/${HELL_BG[(f-1)%HELL_BG.length]}.jpg`,ni=ARTF.has('bg_inf_'+f+'.jpg');/* anteprima = sfondo di battaglia del girone; HELL_BP: altezza da inquadrare */
  const K=HELL_D[d].rw,mt=ms?ms.t.replace(/(\d+) 💎/g,(_,n)=>n*K+' 💎'):'',rw=ms?(H.got[f]?'✔ ':'★ ')+esc(mt):`${dfmt(hellGold(d,f))} oro${f>=6?' + '+5*(d+1)+' 💎':''}`;
- return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${bg})">
+ return`<div class="hrow${done?' ok':''}${last?' hfin':''}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(${ni?'img/bg_inf_'+f+'.jpg':bg})${ni?';--bp:'+HELL_BP[f-1]+'%':''}">
   <span class="hf">${f}${last?'':`<em>${HELL_W(f)} ${HELL_W(f)>1?'ondate':'ondata'}</em>`}</span><span class="hin"><b>${last?'Piano finale':'Piano '+f}</b>${last?`<small>${bk?esc(EN[bk].n)+' · ':''}${HELL_W(f)} ondate</small>`:''}<span class="hr">${rw}</span></span>
   <span class="hch">${shown.map(k=>`<i style="background-image:url(img/spr_${EN[k].img}.webp)"></i>`).join('')}</span>${done?'<span class="hok">✔</span>':''}</div>`}
 function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
@@ -88,10 +89,10 @@ function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
  const d=hellDsel(),H=hellS(d),days=7-((new Date().getDay()+6)%7),bc=hellWeekCh(),p=hellChance(d,HELL_N);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2>
   <div class="hdiff">${HELL_D.map((D,k)=>`<button type="button" data-hd="${k}" style="--dc:${D.c}"${k===d?' aria-pressed="true"':''}><b>${D.n}</b><small>record ${hellS(k).best}/10</small></button>`).join('')}</div>
-  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di arrivare in cima: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
+  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di farcela: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H,d)).join('')}</div>
-  <p class="sub">10 piani di fila · +10% di vita tra un piano e l'altro · se perdi si riparte dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana per difficoltà</p>
-  <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo">Entra · ${HELL_D[d].n} (${HELL_COST} ⚡)</button></div></div>`;
+  <p class="sub hft">10 piani di fila · +10% di vita a ogni piano · se perdi riparti dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana</p>
+  <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo" aria-label="Entra, difficoltà ${HELL_D[d].n}, ${HELL_COST} energia">Entra (${HELL_COST} ⚡)</button></div></div>`;
  ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun;
  ov.querySelectorAll('[data-hd]').forEach(b=>b.onclick=()=>{S.hellD=+b.dataset.hd;save();openHell()})}
 {const b=document.querySelector('.o-hell');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Porta degli Inferi: torre settimanale');b.onclick=openHell}}
