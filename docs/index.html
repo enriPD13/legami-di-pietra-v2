@@ -1394,10 +1394,10 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 @keyframes xswing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
 .xsnow .xst{animation:xtw 1.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:reduce){.xsnow .xsw,.xsnow .xst{animation:none}}
-/* Non t'arrabbiare: piede a 4 pulsanti compatti */
-.ntfoot{grid-template-columns:repeat(4,1fr);gap:5px}
+/* piede di TUTTI i minigiochi del Casinò: acquisto | timer al centro | regole, con i due pulsanti larghi uguali */
+.ntfoot{grid-template-columns:minmax(0,1fr) minmax(96px,auto) minmax(0,1fr);gap:7px}
 .ntfoot .ntbig,.ntfoot .nttime{flex-direction:column;gap:1px;min-height:60px;padding:4px 3px;text-align:center}
-.ntfoot .ntbig span{align-items:center}.ntfoot .ntbig b{font-size:13px;white-space:nowrap}.ntfoot .ntbig small{font-size:10px;white-space:nowrap}
+.ntfoot .ntbig span{align-items:center}.ntfoot .ntbig b{font-size:15px;white-space:nowrap}.ntfoot .ntbig small{font-size:11.5px;white-space:nowrap}.ntfoot .nttime b{font-size:15px}.ntfoot .nttime small{font-size:11px;opacity:.85}
 .ntfoot .ntbig i .nti{width:26px;height:26px}.ntfoot .nttime .nti{width:22px;height:22px}
 /* Negozio del Casinò: come la Bottega, con il casinò di sfondo */
 .pkov:has(.ntcas){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 80% at 50% 0%,#5a1a2a,#1a0d16 60%,#0b0608)}
@@ -1906,7 +1906,7 @@ body.full:has(#v-home.on) #verTag{bottom:calc(6px + max(0px,env(safe-area-inset-
 @keyframes cankpulse{to{opacity:1}}
 .ntroll:not(:disabled){animation:none;position:relative}
 .ntroll:not(:disabled)::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 22px 4px #ffd23aaa;opacity:0;animation:cankpulse 1.6s ease-in-out infinite alternate;pointer-events:none;will-change:opacity}
-.ntb,.mlb{contain:layout paint}
+.ntb.art,.mlb.art{inset:auto}.ntb,.mlb{contain:layout paint}
 body:has(#pkov.on) #v-lobby,body:has(#pkov.on) #v-lobby *{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.ntp.can::after,.mlp.can::after,.ntroll::after{animation:none;opacity:1}}
 
@@ -2224,7 +2224,7 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 .prct b{display:block;font:900 20px/1.1 Nunito;text-shadow:0 2px 3px #0009}.prct small{display:block;font:700 13px/1.25 Nunito;color:#ece6ff;margin-top:2px}.prcp{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.prcp u{text-decoration:none;font:800 12px/1 Nunito;padding:4px 7px;border-radius:8px;background:#0007}.prcp .r{background:#ffd23a;color:#3a2400}.prcv{text-align:right}.prcv b{display:flex;align-items:center;justify-content:flex-end;gap:4px;font:900 17px/1.3 Nunito}.prcv .nti{width:22px;height:22px}.prcv .aric{height:36px}.prcv em,.prrb em{font:900 12px/1 Nunito;font-style:normal;display:inline-block;padding:5px 8px;border-radius:9px;background:#5be07a;color:#06240f}
 .prcd.day{grid-template-columns:62px 1fr auto;min-height:82px;background:linear-gradient(90deg,#6a3ac8,#2a1254 75%)}.prcd.day.dn{filter:saturate(.35) brightness(.75)}.prsun{width:56px;height:56px;border-radius:50%;background:var(--pcc) center/contain no-repeat;animation:augira 20s linear infinite}.prlf{padding:0 6px;text-align:center;text-shadow:0 1px 3px #000}.prlf b{font:900 15px/1.2 Nunito;color:#fff}.prlf small{display:block;font:700 12.5px/1.2 Nunito;color:#d8d0ff}
 .prmini{position:relative;display:block;width:96px;height:78px;overflow:hidden;border-radius:12px;background:#0a0818}.prmini i{--x:calc(mod(var(--k),5) + mod(round(down,var(--k)/5,1),2)*.5);position:absolute;left:calc(var(--x)*19px - 4px);top:calc(round(down,var(--k)/5,1)*16.5px - 1px);width:19px;height:23px;background:var(--b) center/100% 100% no-repeat}.prmini i.o{background-size:86%}
-.prx{display:inline-block;margin-left:7px;padding:4px 8px;border-radius:9px;background:#ffd23a;color:#3a2400;font:900 13px/1 Nunito;text-decoration:none;text-shadow:none}.prrw .prx{margin-left:0;padding:4px 6px}.prft{grid-template-columns:1.15fr 1fr 1.15fr!important}.pring{display:inline-block;width:32px;height:32px;background:var(--pin) center/contain no-repeat}.prcv em.in{display:inline-flex;align-items:center;gap:2px;background:#0008;color:#fff;padding:3px 7px 3px 4px;font-size:14px}.prcv .pring{width:20px;height:20px}.prcr i.pz{filter:grayscale(calc(1 - var(--z))) brightness(calc(.45 + var(--z)*.5));opacity:.85}.prcf{width:34px;height:34px;background:var(--pf1) center/contain no-repeat}
+.prx{display:inline-block;margin-left:7px;padding:4px 8px;border-radius:9px;background:#ffd23a;color:#3a2400;font:900 13px/1 Nunito;text-decoration:none;text-shadow:none}.prrw .prx{margin-left:0;padding:4px 6px}.pring{display:inline-block;width:32px;height:32px;background:var(--pin) center/contain no-repeat}.prcv em.in{display:inline-flex;align-items:center;gap:2px;background:#0008;color:#fff;padding:3px 7px 3px 4px;font-size:14px}.prcv .pring{width:20px;height:20px}.prcr i.pz{filter:grayscale(calc(1 - var(--z))) brightness(calc(.45 + var(--z)*.5));opacity:.85}.prcf{width:34px;height:34px;background:var(--pf1) center/contain no-repeat}
 /* partita */
 .prw.play .nth{grid-template-columns:auto 1fr auto auto;gap:7px;margin:0 2px 4px}.prw.play .ntclose{font-size:28px;padding-bottom:5px}.prhd b{display:block;font:900 17px/1.1 Nunito;color:#fff;text-shadow:0 2px 3px #000}.prpg{display:block;height:11px;margin-top:4px;border-radius:7px;background:#0009;border:1.5px solid #fff6;overflow:hidden}.prpg i{display:block;height:100%;background:linear-gradient(90deg,#7a5aff,#4ae8ff,#eaffff);transform:scaleX(0);transform-origin:0 50%;transition:transform .8s cubic-bezier(.2,1,.3,1)}
 .prcn{display:flex;align-items:center;gap:4px;min-height:42px;padding:2px 10px 2px 5px;border-radius:14px;background:linear-gradient(#2c2554,#120e26);border:2px solid #8af4ff}.prcn i{width:34px;height:34px;background:var(--pgs) center/contain no-repeat}.prcn b{font:900 20px/1 Nunito;color:#fff;font-variant-numeric:tabular-nums}.prcn.tm{padding:2px 9px;border-color:#fff7}.prcn.tm b{font-size:16px;min-width:36px;text-align:center}
@@ -2270,10 +2270,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1170 · aggiornato il 31/12/2026 00:24</div>
+<div id="verTag">v2.1171 · aggiornato il 31/12/2026 00:31</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231002414';if(location.protocol==='file:')return;
+(function(){var B='20261231003137';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -9235,8 +9235,8 @@ function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),bo=prBuyOk(),xl=prXL()
  <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
  <div class="prlf"><b>${P.l?'Hai '+prIng(P.l):'Ingressi finiti'}${xl?`<u class="prx">Fiches ×${PR_X}: ${xl===1?'ancora 1 vittoria':'ancora '+xl+' vittorie'}</u>`:''}</b><small>${P.l?'Ogni cripta ne spende uno, vinta o persa':esc(prNext())+(bo?', oppure prendili con i diamanti':'')}</small></div>
  ${PR_D.map(card).join('')}</div>
- <div class="ntfoot prft"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${PR_BUY[0]} ingressi`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button><button type="button" class="ntbig gold" id="prSh"><i>${ntI('fic')}</i><span><b>Negozio</b><small>${ntS().fi||0} fiches</small></span></button></div></div>`;
- ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);$('prSh').onclick=()=>{ntShopBack=prHome;ntShop()};
+ <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${PR_BUY[0]} ingressi`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><div class="nttime"><i>${ntI('time')}</i><b>${qLeft()}</b><small>al nuovo giorno</small></div><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
+ ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);
  $('prDay').onclick=()=>{if(!prDayOk()){toast('Cripta del giorno già giocata: torna domani');return}prK='gd';if(!P.gd){P.gd=prNew(1,1);save()}prPlay(1)};
  ov.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!prOpen(d)){toast('Vinci prima su '+PR_D[d-1].n);return}prK='g';
   if(P.g&&P.g.d===d)return prPlay(1);if(P.g&&P.g.m&&P.l>0){prAsk('Hai una cripta '+PR_D[P.g.d].n+' in corso. Se la lasci perdi il suo ingresso e ne spendi un altro. Vuoi cominciarne una nuova?','Comincia',()=>prStart(d));return}prStart(d)})}
