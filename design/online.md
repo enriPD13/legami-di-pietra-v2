@@ -124,3 +124,4 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 - **Aure** (`AURE`, 9, da 400 a 1200 diamanti): solo estetiche, valgono in banner, podio, schede. `S.sch.au` in uso, `S.sch.oa` comprate. Bottega › Online: anteprima dal vivo, primo tocco prova, secondo compra. Gli sfondi della scheda sono stati spostati lì da Decori.
 - **Cornici del podio**: non in vendita, compaiono finché si è tra i primi tre.
 - Immagini ancora da fare: 3 cornici podio + 9 aure (`design/prompt-cornici-gemini.txt`, importa_cornici.py). Senza, si vedono gli anelli animati in CSS.
+- 30/12/2026 · Cornici: 12 scelte fra gli 8 fogli Perchance di Enrico (art-raw/icons/cornici), ritagliate da importa_cornici.py (tabella SCELTE per cambiarne una).

@@ -2061,7 +2061,7 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .trdr{border-top:1px solid #e8b85a44;margin-top:4px;padding-top:6px}.trdr span{display:flex;align-items:center;gap:7px}.trdr img{width:34px;height:38px;object-fit:contain}.trdr b{color:#ffd36b}
 
 /* ================= CLASSIFICHE E AURE (classifiche.js) ================= */
-.au-luce{--a1:#fff3b0;--a2:#ffc21a}.au-natura{--a1:#a8ff8a;--a2:#1f9d4a}.au-onde{--a1:#a8f4ff;--a2:#1a7fe0}.au-gelo{--a1:#fff;--a2:#5cc8ff}.au-magia{--a1:#ffa6f7;--a2:#7a3aff}.au-fiamme{--a1:#ffe14a;--a2:#ff3a0a}.au-fulmini{--a1:#fff;--a2:#3a7bff}.au-ombra{--a1:#ff4a6a;--a2:#4a1a6a}.au-stelle{--a1:#fff;--a2:#ff8ad8}
+.au-luce{--a1:#fff3b0;--a2:#ffc21a}.au-natura{--a1:#a8ff8a;--a2:#1f9d4a}.au-onde{--a1:#a8f4ff;--a2:#1a7fe0}.au-gelo{--a1:#fff;--a2:#5cc8ff}.au-magia{--a1:#ffa6f7;--a2:#7a3aff}.au-fiamme{--a1:#ffe14a;--a2:#ff3a0a}.au-fulmini{--a1:#fff;--a2:#3a7bff}.au-ombra{--a1:#ff4a6a;--a2:#4a1a6a}.au-stelle{--a1:#ffe68a;--a2:#3f74ff}
 /* bordo di luce che gira intorno a banner e schede */
 .bnr{position:absolute;inset:0;border-radius:inherit;padding:3px;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);z-index:3}
 .bnr::before{content:'';position:absolute;left:50%;top:50%;width:140%;aspect-ratio:1;margin:-70% 0 0 -70%;background:conic-gradient(var(--a2),var(--a1) 12%,var(--a2) 26%,#0000 40%,var(--a2) 52%,var(--a1) 64%,var(--a2) 78%,#0000 90%,var(--a2));animation:augira 4.5s linear infinite}
@@ -2070,7 +2070,7 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 /* icona: anello animato, alone, cornice disegnata */
 .frav s{position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--a2,var(--fc)),var(--a1,#fff),var(--a2,var(--fc)),#0003,var(--a2,var(--fc)),var(--a1,#fff),var(--a2,var(--fc)));animation:augira 3s linear infinite;filter:drop-shadow(0 0 6px var(--a2,var(--fc)))}
 .frav.au{background:var(--a2);box-shadow:none}.frav>i,.frav>em,.frav>.avf{z-index:1}.frav>i{position:relative}.frav>em{z-index:3}.frav.pos1 em{background:linear-gradient(#fff0a0,#ffb800)}
-.frav .avf{position:absolute;inset:-24%;width:148%;height:148%;max-width:none;z-index:2;pointer-events:none}.frav.cor s{inset:-10%;opacity:.8;filter:blur(5px)}
+.frav .avf{position:absolute;left:-83.33%;top:-83.33%;width:266.67%;height:266.67%;max-width:none;z-index:2;pointer-events:none}.frav.cor s{inset:-10%;opacity:.8;filter:blur(5px)}
 /* particelle: nove elementi, forma e moto secondo l'aura */
 .aup{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:1}
 .aup i{position:absolute;left:calc(var(--x)*1%);bottom:-14px;width:12px;height:12px;opacity:0;animation:ausu 2.6s ease-in infinite;animation-delay:calc(var(--k)*-.31s)}
@@ -2084,7 +2084,7 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .au-natura .aup i{width:15px;height:10px;bottom:auto;top:0;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#b6ff8a,#1f9d4a);animation-name:augiu;animation-duration:4.4s;animation-timing-function:linear}
 .au-gelo .aup i{bottom:auto;top:0;width:11px;height:11px;background:#fff;clip-path:polygon(50% 0,58% 36%,93% 25%,66% 50%,93% 75%,58% 64%,50% 100%,42% 64%,7% 75%,34% 50%,7% 25%,42% 36%);animation-name:augiu;animation-duration:4s;animation-timing-function:linear}
 .au-fulmini .aup i{width:20px;height:64px;bottom:auto;top:-2px;background:linear-gradient(#fff,#9fc4ff 60%,#3a7bff);clip-path:polygon(58% 0,20% 48%,46% 48%,30% 100%,84% 38%,54% 38%,78% 0);animation:aufol 2.7s linear infinite;animation-delay:calc(var(--k)*-.93s);filter:drop-shadow(0 0 6px #3a7bff)}
-.au-stelle .aup i{top:calc((var(--k)*11%) + 2%);bottom:auto;width:15px;height:15px;background:#fff;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:aulamp 2.1s ease-in-out infinite;animation-delay:calc(var(--k)*-.23s)}.au-stelle .aup i:nth-child(2n){background:#ffb3ea}
+.au-stelle .aup i{top:calc((var(--k)*11%) + 2%);bottom:auto;width:15px;height:15px;background:#fff;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:aulamp 2.1s ease-in-out infinite;animation-delay:calc(var(--k)*-.23s)}.au-stelle .aup i:nth-child(2n){background:#ffe14a}
 /* fuoco: tre strisce di lingue di fiamma e qualche scintilla */
 .aup.x{}.au-fiamme .aup i:nth-child(-n+3){left:-120px;right:-120px;width:auto;height:62%;max-height:58px;bottom:-3px;opacity:1;background:var(--sf1) 0 100%/auto 100% repeat-x;transform-origin:50% 100%;animation:aufo 1.5s ease-in-out infinite,auscx 5s linear infinite}
 .au-fiamme .aup i:nth-child(2){height:46%!important;max-height:43px!important;background-image:var(--sf2)!important;animation-duration:1.15s,3.6s!important;animation-direction:normal,reverse!important}.au-fiamme .aup i:nth-child(3){height:29%!important;max-height:27px!important;background-image:var(--sf3)!important;animation-duration:.85s,3s!important}
@@ -2146,4 +2146,8 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 .ont.pv,.schb.pv{border-color:#ffe14a;box-shadow:0 0 14px #ffe14a77}.ont.on,.schb.on{border-color:#5be07a;box-shadow:0 0 12px #5be07a88}.schb{cursor:pointer}.schb .btn{min-height:44px;width:100%;padding:0 6px;font-size:13.5px}.schb small.ok{color:#7dff9a;min-height:44px;display:grid;place-items:center}
 @media (prefers-reduced-motion:reduce){.bnr::before,.frav s,.aup i,.pdray,.pdcf i,.pdb>i,.pdc>.aric,.bn,.pdc{animation:none!important}.aup i{opacity:.6}.pdcf{display:none}}
 .onh{grid-column:1/-1;margin:12px 0 0;padding:10px 13px;border-radius:14px;background:#120b22e0;border-left:4px solid #e8b85a}.onh h3{margin:0;font:400 19px/1.1 Metamorphous,Nunito,sans-serif;text-transform:uppercase;color:#ffd36b}.onh p{margin:3px 0 0;font:600 13.5px/1.35 Nunito;color:#efe4ff}
-.pdc .frav.cor{margin:22px 0 20px}.pdc.p1 .frav.cor{margin:22px 0 24px}.ont .frav.cor{margin:10px 0 20px}
+/* icona con cornice disegnata: più piccola, perché foglie, fiamme e corone sporgono */
+.frav.cor{background:none;box-shadow:none;padding:1px}.frav.cor s{inset:-34%;opacity:.55;filter:blur(7px)}.frav.cor em{right:-15px;bottom:-12px}
+.bn .frav.cor{width:44px;height:44px;justify-self:center}.bn.sm .frav.cor{width:30px;height:30px}.bn.sm .frav.cor em{right:-11px;bottom:-9px}.frc .frav.cor{width:46px;height:46px;margin:9px 14px 9px 9px}.frc.big .frav.cor{width:52px;height:52px;margin:12px 18px 12px 12px}
+.pdc .frav.cor{width:58px;height:58px;margin:30px 0 24px}.pdc.p1 .frav.cor{width:78px;height:78px;margin:44px 0 30px}.pdc.p1:has(.cor)>.aric{display:none}
+.ont .frav.cor{width:52px;height:52px;margin:16px 0 26px}.ong .ont:has(.pos1) .frav.cor{margin-top:34px}.ong:has(.pos1) .ont{justify-content:flex-end}

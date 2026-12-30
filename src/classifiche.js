@@ -7,7 +7,7 @@
    Aure in S.sch.au (in uso) e S.sch.oa (comprate). Le cornici del podio non si comprano: compaiono da sole finché si è tra i primi tre. */
 const AURE=[['luce','Luce sacra',400,'#fff3b0','#ffd23a'],['natura','Edera viva',400,'#8dff7a','#1f9d4a'],['onde','Alta marea',400,'#8ff0ff','#1a7fe0'],
  ['gelo','Gelo eterno',500,'#ffffff','#6fd0ff'],['magia','Arcano',500,'#ff9af5','#7a3aff'],['fiamme','Fiamme',600,'#ffe14a','#ff3a0a'],['fulmini','Tempesta',600,'#ffffff','#3a7bff'],
- ['ombra','Ombra viva',800,'#ff4a6a','#2a0a3a'],['stelle','Polvere di stelle',1200,'#ffffff','#ff8ad8']].map(([k,n,p,a,b])=>({k,n,p,a,b}));
+ ['ombra','Ombra viva',800,'#ff4a6a','#2a0a3a'],['stelle','Polvere di stelle',1200,'#ffe68a','#3f74ff']].map(([k,n,p,a,b])=>({k,n,p,a,b}));
 const auOf=k=>AURE.find(a=>a.k===k),auHas=k=>!!(schS().oa&&schS().oa[k]);
 const auP=k=>auOf(k)?`<span class="aup" aria-hidden="true">${'<i></i>'.repeat(9)}</span>`:'',auR=k=>auOf(k)?'<span class="bnr" aria-hidden="true"></span>':'';
 const auC=k=>auOf(k)?' au au-'+k:'';
