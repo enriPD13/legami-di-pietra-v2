@@ -2270,10 +2270,10 @@ body:has(.pkov.on .arw) #modal{z-index:45}body:has(.pkov.on .arw) #modal .box{po
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1160 · aggiornato il 30/12/2026 23:13</div>
+<div id="verTag">v2.1162 · aggiornato il 30/12/2026 23:23</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261230231339';if(location.protocol==='file:')return;
+(function(){var B='20261230232334';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -7309,7 +7309,7 @@ const NT_SETK='nt-4',NT_SET_ITEMS=[NT_ITEM];
 /* ---- Fiches e Negozio del Casinò ---- */
 const NT_FIC={sq:20,win:150,win3:220,home:25,lose:10};/* fiches: casella premio, 1ª-2ª vittoria, dalla 3ª, per pedina a casa, minimo */
 const NT_COST={w:1200,p:500,copy:300,v1:900,v2:900,ven:700};
-const NT_VEN=new Set(['rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
+const NT_VEN=new Set(['mulinello','ossidiana','rubina','brace','nerea','silvana','aurea']),NT_VEN4=['brace','nerea','silvana','aurea'];/* Veneziane: solo dal Casinò */
 function ntFicAdd(n){const N=ntS();N.fi=(N.fi||0)+n;save()}
 function ntShopList(){const L=[];
  NT_SET_ITEMS.forEach(it=>L.push({id:'i'+it.id,n:it.n,art:itemArt(it),c:it.id===NT_ITEM.id?NT_COST.w:NT_COST.p,sub:(it.atk?'ATK +'+it.atk:'HP +'+it.hp)+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),go:()=>grant(CARD['i:'+it.id])}));
@@ -7317,15 +7317,15 @@ function ntShopList(){const L=[];
  L.push({id:'copy',n:owned(NT_HERO)?'Rubina · copia':'Rubina',img:A.rubinaCard,art:img(A.rubinaCard),c:NT_COST.copy,sub:owned(NT_HERO)?'+1 copia per salire di rango':'si unisce alla squadra',go:()=>ntJoin()});
  if(CARD['v:rubina'])L.push({id:'v1',n:'Rubina · Variante 1',img:CARD['v:rubina'].img,art:img(CARD['v:rubina'].img),c:NT_COST.v1,done:(ca['v:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('v:rubina')});
  if(CARD['a:rubina'])L.push({id:'v2',n:'Rubina · Veneziana',img:CARD['a:rubina'].img,art:img(CARD['a:rubina'].img),c:NT_COST.v2,done:(ca['a:rubina']||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:rubina')});
- NT_VEN4.forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
+ [...NT_VEN4,'mulinello','ossidiana'].forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
 let ntShopBack=null;/* da dove si è aperto il negozio (Casinò o tavolo) */
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id==='prv1'||o.id.startsWith('ven:'),
  it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.pr?3:o.ml?1:4,price:o.c,done:o.done}};
  evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
   note:'Spendi le fiches vinte nei giochi del Casinò. Gli oggetti si comprano in versione Comune e più volte (fondili per farli salire); le Varianti una sola. I tre set e i loro personaggi si vincono anche giocando: Rubina ai dadi, Mulinello sul monte, Ossidiana nella cripta.',
-  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i'&&!o.ml&&!o.pr).map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.ml&&!o.pr&&!o.id.startsWith('ven:')).map(it)},
-   ...(L.some(o=>o.ml)?[{h:'Set del Vortisauro',sub:'Guerriero · set completo: Occhio del ciclone (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.ml&&o.id[0]==='i').map(it)},{h:'Carte di Mulinello',items:L.filter(o=>o.ml&&o.id[0]!=='i').map(it)}]:[]),...(L.some(o=>o.pr)?[{h:'Set della Runa Desta',sub:'Arciere · set completo: Peso della pietra (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.pr&&o.id[0]==='i').map(it)},{h:'Carte di Ossidiana',items:L.filter(o=>o.pr&&o.id[0]!=='i').map(it)}]:[]),{h:'Variante Veneziana',sub:'costumi del Carnevale per le eroine della Valle',items:L.filter(o=>o.id.startsWith('ven:')).map(it)}],
+  sections:[{h:'Set della Dama dei Dadi',sub:'Ladro · set completo: Il banco vince sempre (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.id[0]==='i'&&!o.ml&&!o.pr).map(it)},{h:'Carte di Rubina',items:L.filter(o=>o.id[0]!=='i'&&!o.ml&&!o.pr&&o.id!=='v2'&&!o.id.startsWith('ven:')).map(it)},
+   ...(L.some(o=>o.ml)?[{h:'Set del Vortisauro',sub:'Guerriero · set completo: Occhio del ciclone (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.ml&&o.id[0]==='i').map(it)},{h:'Carte di Mulinello',items:L.filter(o=>o.ml&&o.id[0]!=='i').map(it)}]:[]),...(L.some(o=>o.pr)?[{h:'Set della Runa Desta',sub:'Arciere · set completo: Peso della pietra (+45% danni ai nemici sotto il 30% di vita)',items:L.filter(o=>o.pr&&o.id[0]==='i').map(it)},{h:'Carte di Ossidiana',items:L.filter(o=>o.pr&&o.id[0]!=='i').map(it)}]:[]),{h:'Variante Veneziana',sub:'costumi del Carnevale, tutti insieme',items:L.filter(o=>o.id==='v2'||o.id.startsWith('ven:')).map(it)}],
   buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
    N.fi-=o.c;const r=o.go();save();setGold();toast(o.n+(o.id[0]==='i'?' nello zaino':' ottenuta'));
    if(o.id[0]!=='i'&&typeof cardReveal==='function')await cardReveal([{card:CARD[o.card?o.card:o.id==='copy'?'h:rubina':o.id==='v1'?'v:rubina':o.id.startsWith('ven:')?'a:'+o.id.slice(4):'a:rubina'],isNew:!!(r&&r.isNew)}],{title:o.n});ntShop()}})}
@@ -8830,6 +8830,7 @@ function mlJoin(){const st=S.heroes.mulinello,ca=ensureC().cards;if(owned(ML_HER
 function mlPrizePool(){const L=[],sr=()=>1+(Math.random()*3|0),ca=ensureC().cards;
  ML_SET_ITEMS.forEach(it=>L.push({it:1,go:()=>{const s=sr(),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}}}));
  L.push({go:()=>{const s=sr(),a=rkCounts(ML_HERO,'h');rkSet(ML_HERO,'h',s,a[s]+1);return{t:'Mulinello '+RK[s].k,card:CARD['h:mulinello'],isNew:false}}});
+ if(CARD['a:mulinello']&&!(ca['a:mulinello']>0))L.push({go:()=>{const g=cosGrant('a:mulinello');return{t:'Mulinello · Veneziana',card:CARD['a:mulinello'],isNew:g.isNew}}});
  if(CARD['v:mulinello']&&!(ca['v:mulinello']>0))L.push({go:()=>{const g=cosGrant('v:mulinello');return{t:'Mulinello · Variante 1',card:CARD['v:mulinello'],isNew:g.isNew}}});
  return L}
 function mlFinal(win){const M=mlS(),g=M.g,cards=[],lines=[],rws=[];
@@ -8998,7 +8999,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie e Variante 1) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie, Variante 1${CARD['a:mulinello']?' e Veneziana':''}) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}
@@ -9132,6 +9133,8 @@ if(!S.heroes.ossidiana)S.heroes.ossidiana={lv:1,exp:0,eq:[null,null],dup:0,ev:0}
 addCard({id:'h:ossidiana',t:'hero',r:7,n:'Ossidiana',hero:'ossidiana',img:A.ossidianaCard,pack:[],cat:'hero'});
 if(RC_ART.ossidiana.v1)addCard({id:'v:ossidiana',t:'hero',r:9,n:'Ossidiana · Variante 1',hero:'ossidiana',img:v1Card(PR_HERO),pack:[],cat:'v1',fx:'v1'});
 addCard({id:'m:macigno',t:'boss',r:3,n:'Macigno, il Golem di guardia',img:prArt('cr_bestiario.jpg')?'img/cr_bestiario.jpg':'img/ill_mudA.jpg',pack:[],ch:'NT',cat:'best'});
+/* Veneziane di Mulinello e Ossidiana (alt_<id>Card.jpg + spr_alt_<id>.webp): compaiono da sole quando ci sono le immagini */
+['mulinello','ossidiana'].forEach(id=>{const h=HERO[id];if(h&&altHas(h)&&!CARD['a:'+id])addCard({id:'a:'+id,t:'hero',r:7,n:h.name+' · Veneziana',hero:id,img:'img/alt_'+id+'Card.jpg',pack:[],cat:'cos',fx:'holo'})});
 SUP.ossidiana={n:'Il Risveglio dei Colossi',k:'el',el:'earth',need:15,c:['#2fd88a','#8af0ff'],p:'light',d:'Riempi con 15 gemme verdi. I golem colpiscono tutti (ATK ×4) e dimezzano i 2 attacchi successivi.'};
 {const sd=supDo;supDo=async function(u){if(u.id!=='ossidiana')return sd(u);if(typeof qEv==='function')qEv('sup');const a=u.atk*supAtkM()*4;u.lunge=1;flash=1;
  for(const q of alive()){shake=16;fx.push({t:'slash',x:q.x,y:q.y-q.h*.5,l:1});hitFoe(q,dmgVs(q,a,u.el),u.el,1);burst(q.x,q.y-q.h*.5,'#8af0ff',14,4);await sleep(110)}
@@ -9157,7 +9160,8 @@ function prJoin(){const st=S.heroes.ossidiana,ca=ensureC().cards;ca['h:ossidiana
 /* ---- premi ---- */
 const prPiece=()=>{const it=PR_SET_ITEMS[Math.random()*PR_SET_ITEMS.length|0],s=1+(Math.random()*3|0),gr=grant(CARD['i:'+it.id]),x=S.inv[S.inv.length-1];if(x&&x.id===it.id)x.s=s;return{t:it.n+' '+RK[s].k,card:CARD['i:'+it.id],isNew:gr.isNew}};
 function prGift(){const L=[prPiece];if(owned(PR_HERO)){L.push(()=>{const s=1+(Math.random()*3|0),a=rkCounts(PR_HERO,'h');rkSet(PR_HERO,'h',s,a[s]+1);return{t:'Ossidiana '+RK[s].k,card:CARD['h:ossidiana'],isNew:false}});
-  if(CARD['v:ossidiana']&&!(ensureC().cards['v:ossidiana']>0))L.push(()=>{const g=cosGrant('v:ossidiana');return{t:'Ossidiana · Variante 1',card:CARD['v:ossidiana'],isNew:g.isNew}})}return L[Math.random()*L.length|0]()}
+  if(CARD['v:ossidiana']&&!(ensureC().cards['v:ossidiana']>0))L.push(()=>{const g=cosGrant('v:ossidiana');return{t:'Ossidiana · Variante 1',card:CARD['v:ossidiana'],isNew:g.isNew}})
+  if(CARD['a:ossidiana']&&!(ensureC().cards['a:ossidiana']>0))L.push(()=>{const g=cosGrant('a:ossidiana');return{t:'Ossidiana · Veneziana',card:CARD['a:ossidiana'],isNew:g.isNew}})}return L[Math.random()*L.length|0]()}
 /* chiude la partita vinta: stelle, premi, Pietra del Sigillo; restituisce cosa mostrare */
 function prWin(g){const P=prS(),D=prDf(g),err=g.h.filter(x=>!x[1]).length,R={err,st:err===0?3:err===1?2:1,rws:[],cards:[],day:!!g.day,t:Math.round(g.t),pay:false,cr0:P.cr,D};
  if(g.day){P.dw++;R.pay=true}else{const b=P.best[g.d];R.rec=!b||R.t<b;if(R.rec)P.best[g.d]=R.t;P.wins[g.d]++;if(P.n<PR_MAX){P.n++;R.pay=true}if(g.d===1&&P.wins[1]===1)R.open=2;if(g.d===0&&P.wins[0]===1)R.open=1}
