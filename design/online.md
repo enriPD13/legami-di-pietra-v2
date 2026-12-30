@@ -90,3 +90,11 @@ Settimana = `hellWeek()` (lunedì 00:00 UTC). Per giocare servono accesso e nome
 - **Bilanciamento** (prove con i bot, 30/12): VS con un bot alla pari vince circa 50% contro il più debole, 38% alla pari, 19% contro il più forte, prima di un piccolo ritocco a favore del giocatore;
   sfide di 8-15 round; Fast & Furious 9-15 mosse con squadra adatta; boss a furia massima: squadra a terra tra 8 e 15 mosse. Da ritarare con i dati veri.
 - **Da fare**: controlli lato server (Blaze) prima di aprire a tanti giocatori; App Check.
+
+## Giocatori simulati (30/12/2026, `src/arena_bot.js`)
+100 giocatori simulati riempiono Arena e classifiche finché i veri sono pochi. Sono calcolati sul telefono con un seme uguale per tutti: **su Firebase ci sono solo
+giocatori veri**, quindi le statistiche lette dal database sono già pulite. Tutti e 100 fino a 100 veri, poi uno in meno per ogni nuovo giocatore, zero a 200.
+Contano in classifica e per i premi; la vita del boss comprende i loro danni previsti, così la parte dei veri resta indispensabile.
+
+> ⚠️ **PRIMA DI APRIRE IL GIOCO AL PUBBLICO** (Enrico ha chiesto di ricordarglielo): decidere se renderli riconoscibili (simbolo + riga nelle regole) e se calcolare
+> i premi solo tra i giocatori veri. Ora sono senza simbolo perché il gioco è riservato a pochi amici.

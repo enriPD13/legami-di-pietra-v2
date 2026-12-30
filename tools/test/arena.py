@@ -68,5 +68,10 @@ async def m():
   ok(w[0]>d0+1500 and len(w[1])>=2 and w[2].get('titano') and w[3]==0 and w[4],'premi non consegnati')
   # missioni online
   await ev("S.qd.xd=0;qState();0");ok(await ev("qState().list.filter(m=>m.x==='arn').length")==3,'missioni online')
+  # giocatori simulati: uguali a ogni calcolo, avversari validi, mai nel database, uscita graduale
+  await ev("window.__BOTS=1;botWrap();delete S.arn.wk.bots;0")
+  q=json.loads(await pg.evaluate("c=>__ev(c)","""(async()=>{const w=hellWeek()+1,t=(w*7-3+4)*864e5,f=()=>JSON.stringify(BOTS.map(b=>botAt(b,w,t))),a=f();for(const k in botWk)delete botWk[k];const L=await OL.near('arena/'+hellWeek()+'/squadre',vsPow(vsSnap(arnTeam('vs'))));
+   const n0=await botCount(hellWeek());delete S.arn.wk.bots;OL.raw.agg=async()=>({n:150,s:0});const n1=await botCount(hellWeek());return JSON.stringify([a===f(),L.filter(x=>x.uid.startsWith('bot')&&vsClean(JSON.parse(x.team)).T.length===4).length,n0,n1,Object.keys(__DB).filter(k=>/bot\\d/.test(k)).length,BOTS.reduce((s,b)=>s+botAt(b,w,t).rn,0)])})()"""));print('simulati:',q)
+  ok(q[0] and q[1]>=20 and q[2]==100 and q[3]==50 and q[4]==0 and q[5]>200,'giocatori simulati')
   print('err',e);await b.close()
 asyncio.run(m())

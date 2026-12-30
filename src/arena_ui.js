@@ -91,8 +91,8 @@ async function vsFind(force){const w=hellWeek(),W=arnS().wk.vs;if(!force&&VSO&&V
   L.push(o.length?o[Math.random()*o.length|0]:vsGhost(w*1000+(W.gh=(W.gh||0)+1)*7+i,mp*(g-.04+.08*Math.random())))});
  L.forEach((o,i)=>o.q=i);save();VSO={w,L,mp};return L}
 /* sfide subite: ognuna respinta vale 8 punti (al massimo 10 al giorno) */
-async function vsDef(){if(!arnOn()||!OL.list)return;const A=arnS(),W=A.wk.vs;try{const D=await OL.list(vsPath()+'/difese',40);if(!D.length)return;let add=0;W.log=W.log||[];
-  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now()});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
+async function vsDef(){if(!arnOn()||!OL.list)return;const A=arnS(),W=A.wk.vs;try{const D=(await OL.list(vsPath()+'/difese',40).catch(()=>[])).concat(await botAttacks());if(!D.length)return;let add=0;W.log=W.log||[];
+  for(const x of D){const w=!!x.win;W.log.unshift({n:String(x.nome||'?').slice(0,16),e:x.e,w,t:Date.now()});if(w&&A.day.df<10){A.day.df++;add+=8;W.dw++}if(!x.bot)OL.del(vsPath()+'/difese/'+x.id).catch(()=>{})}
   W.log=W.log.slice(0,8);if(add){W.pts+=add;vsPush()}save();if(add)toast(`La tua difesa ha retto: +${add} punti`);if(arnIs('vs'))vsPage(1)}catch(e){console.warn('difese',e)}}
 const vsPush=()=>{const W=arnS().wk.vs;return arnPush(arnTab.vs(hellWeek()),W.pts,`${W.pts} punti · ${W.w} vinte`,W.n)};
 async function vsPage(noDef){const W=arnS().wk.vs,tab=arnTab.vs(hellWeek()),lim=arnLeft('vs');
@@ -138,7 +138,7 @@ function arnFinish(win,retired){const m=stage.arena,box=$('overIn'),A=arnS(),W=A
   if(!kill)say=win||d>best?ARN_WIN:ARN_LOSE;again=rdStart;if(kill)burst(240,200,'#ffd36b',60,10)}
  if(m==='vs'){const o=VS.op,p=VS.s.map(q=>Math.max(0,q.team.hp)/q.team.max),dn=1-p[1];let pts=0;
   if(!fr){pts=win?vsPts(VS.mp,o.pow)+Math.round(10*p[0]):retired?0:5+Math.round(10*dn);W.vs.pts+=pts;if(win)W.vs.w++;else W.vs.l++;vsPush();qEv('ar_vs');if(win){qEv('ar_vsw');qEv('win');arnCard('cinisca')}
-   if(!o.ghost&&arnOn()&&OL.set){OL.set(`arena/${hellWeek()}/squadre/${o.uid}/difese/${OLU.uid}_${dToday()}_${Math.min(9,A.day.vs)}`,{nome:olS().nome,e:pfAv(),win:!win,ts:1}).catch(e=>console.warn('difesa',e))}
+   if(!o.ghost&&!/^bot/.test(o.uid)&&arnOn()&&OL.set){OL.set(`arena/${hellWeek()}/squadre/${o.uid}/difese/${OLU.uid}_${dToday()}_${Math.min(9,A.day.vs)}`,{nome:olS().nome,e:pfAv(),win:!win,ts:1}).catch(e=>console.warn('difesa',e))}
    vsFind(1)}
   h=`<h2>${win?'Vittoria!':retired?'Ritirata':'Sconfitta'}</h2><p class="note">${esc(o.nome)} · round ${Math.min(VS.round,VS_MAX)}</p>${fr?'':`<div class="artm">+${pts}<small> punti</small></div>`}
    <div class="vsres"><div><b>${esc(pfName())}</b><i style="--p:${p[0]*100}%;--c:#5be07a"></i><small>${fmt(VS.dmg[0])} danni</small></div><div><b>${esc(o.nome)}</b><i style="--p:${p[1]*100}%;--c:#c07aff"></i><small>${fmt(VS.dmg[1])} danni</small></div></div>
@@ -155,8 +155,8 @@ async function arnClaim(){const A=arnS();if(!A.prev.length)return;const W=A.prev
  try{const one=async(m,tab,score)=>{const[r,g]=await Promise.all([OL.rank(tab,score),arnAgg(tab)]);return{m,r,n:Math.max(g.n||0,r),s:g.s||0,T:arnTier(r,Math.max(g.n||0,r))}};
   if(W.raid.n&&W.raid.dmg)out.push(await one('raid',arnTab.raid(W.w),W.raid.dmg));if(W.vs.pts)out.push(await one('vs',arnTab.vs(W.w),W.vs.pts));if(W.ff.best)out.push(await one('ff',arnTab.ff(W.w,W.ff.d),ffScore(W.ff.best)))}
  catch(e){arnClaim.b=0;toast('Server non raggiungibile: i premi restano qui');return}
- A.prev.shift();const tot=[],ext=[];
- for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
+ await botCount(W.w);A.prev.shift();const tot=[],ext=[];
+ for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
   if(o.kill)ext.push(['card','t-'+arnRB(W.w).k]);if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
  /* somma delle valute uguali */
  const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});const list=[...Object.values(sum).map(qRw),...L];

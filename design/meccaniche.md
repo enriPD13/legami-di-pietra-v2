@@ -239,3 +239,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 29/12/2026: profilo: tolto il pulsante «Come si sale» (la spiegazione dei PE resta nella Guida).
 - 30/12/2026: negozi: le immagini degli articoli si caricano in anticipo (carica.js: Bottega schede Eroi e Oggetti preparate fuori schermo 2,5 s dopo la home; negozio del Casinò all'apertura del Casinò).
 - 30/12/2026 · Arena online: boss settimanale (8 personaggi, vita in comune), VS a turni alternati su un tabellone solo contro il computer, Fast & Furious a tempo; missioni giornaliere online. Dettagli in design/online.md, test tools/test/arena.py.
+- 30/12/2026 · Arena: 100 giocatori simulati (src/arena_bot.js), da rivedere prima dell'apertura al pubblico (design/online.md).

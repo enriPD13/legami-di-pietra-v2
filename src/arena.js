@@ -76,9 +76,9 @@ const rdFury=p=>p>.75?0:p>.5?1:p>.25?2:3;
 /* vita di partenza: quella minima, oppure il 10% in più dei danni fatti da tutti la settimana prima (si calcola una volta a settimana) */
 async function rdInfo(force){const w=hellWeek(),A=arnS();if(!force&&RDI&&RDI.w===w&&Date.now()-RDI.t<60000)return RDI;
  if(!arnOn())return RDI=null;
- if(!A.wk.raid.h0){const o=await arnAgg(arnTab.raid(w-1));A.wk.raid.h0=o.s?Math.max(ARN_HMIN,Math.round(o.s*1.1/1e5)*1e5):ARN_H0;save()}
+ if(!A.wk.raid.h0){const o=await (OL.raw&&OL.raw.agg?OL.raw.agg(arnTab.raid(w-1)):arnAgg(arnTab.raid(w-1)));/* solo danni dei giocatori veri */A.wk.raid.h0=o.s?Math.max(ARN_HMIN,Math.round(o.s*1.1/1e5)*1e5):ARN_H0;save()}
  const g=await arnAgg(arnTab.raid(w)),mine=olS().sc&&olS().sc[arnTab.raid(w)]||0,miss=Math.max(0,A.wk.raid.dmg-mine);/* danni miei non ancora arrivati */
- RDI={w,t:Date.now(),sum:(g.s||0)+miss,n:Math.max(g.n||0,A.wk.raid.n?1:0),h0:A.wk.raid.h0};return RDI}
+ RDI={w,t:Date.now(),sum:(g.s||0)+miss,n:Math.max(g.n||0,A.wk.raid.n?1:0),h0:A.wk.raid.h0+botRaid(await botCount(w),w)};/* parte dei veri + danni previsti dei simulati (arena_bot.js) */return RDI}
 const rdNow=()=>RDI?rdLv(RDI.sum,RDI.h0):null;
 const RD_POS=[[36,292],[98,286],[160,292],[222,286],[66,352],[130,346],[194,352],[256,346]];
 function rdStart(){const A=arnS(),L=rdNow();if(!L)return;const B=arnRB(),e=B.e,fu=rdFury(L.p),F=ARN_FURY[fu],R=pwTeam(Math.max(4,pwNow()));
