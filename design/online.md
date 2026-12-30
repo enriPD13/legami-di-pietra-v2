@@ -99,3 +99,4 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 > ⚠️ **PRIMA DI APRIRE IL GIOCO AL PUBBLICO** (Enrico ha chiesto di ricordarglielo): decidere se renderli riconoscibili (simbolo + riga nelle regole) e se calcolare
 > i premi solo tra i giocatori veri. Ora sono senza simbolo perché il gioco è riservato a pochi amici.
 - 30/12/2026 · Arena: VS e Fast & Furious senza limite al giorno, 5 energia a partita (ARN_EN, arnPay); boss sempre 3 al giorno. Cambio avversari: 3 per ogni sfida. I giocatori simulati giocano di più dalla settimana 2975. Regole Firestore aggiornate (n fino a 120 al giorno, punti VS fino a 50.000): VANNO RIPUBBLICATE.
+- 30/12/2026 · DECISO da Enrico: la classifica VS resta la somma di tutti i punti della settimana (è giusto premiare chi gioca di più). Non proporre più il conteggio delle sole sfide migliori.
