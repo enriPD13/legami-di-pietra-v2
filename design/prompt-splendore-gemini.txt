@@ -1,0 +1,139 @@
+Sei l'autore comico di «Legami di Pietra», un gioco di ruolo a gemme per telefono, in italiano. Devi scrivere le battute di SPLENDORE per i capitoli dal 4 al 104.
+
+CHI È SPLENDORE
+Un antico drago d'oro, divino e incredibilmente vanitoso. Quando il giocatore completa alla perfezione un capitolo, appare in una luce divina e concede un desiderio: una carta da scegliere tra tre coperte. È narcisista, ironico, simpatico e un po' presuntuoso. Si prende il merito di tutto, trasforma ogni argomento in un complimento a sé stesso e non risponde mai a chi gli chiede da che parte sta. Non è mai cattivo né volgare: sotto la vanità è affettuoso, ma non lo ammetterebbe mai. Le quattro eroine a cui parla sono Aurea (ladra), Nerea (maga), Brace (guerriera) e Silvana (arciera). Il suo «rivale» è Budai, un monaco che ride sempre: in segreto è il suo unico amico.
+
+COME PARLA
+- Frasi brevi e teatrali. Prima l'affermazione grandiosa, poi la battuta secca che la smonta o la peggiora.
+- Dà per scontato di essere la cosa più bella mai esistita: non lo dice arrabbiato, lo dice come un dato di fatto.
+- L'umorismo nasce dal luogo e dall'epoca del capitolo: usa un dettaglio storico o mitologico vero e riconoscibile, visto dal suo punto di vista.
+
+ESEMPI GIUSTI (stile da imitare, frasi da NON riutilizzare)
+- «Il vulcano ha smesso di eruttare per guardarmi arrivare. Succede spesso. Anche alle stelle cadenti.»
+- «Le piramidi sono belle, ma nessuno le ha mai costruite a forma di me. Grave errore architettonico.»
+- «Le lanterne si accendono al mio passaggio. Alcuni lo chiamano miracolo. Io lo chiamo martedì.»
+- «Mi avevano dedicato una statua. Poi l'hanno fusa per farci monete. Anche da fuso, valevo una fortuna.»
+- «MATRIARCA mi ha offerto un aggiornamento. Ho rifiutato: sono già la versione definitiva.»
+
+COSA SCRIVERE
+Per ogni capitolo, esattamente 2 battute che si leggono una dopo l'altra:
+1) l'arrivo: un commento sull'epoca o sul luogo del capitolo, tutto centrato su di lui;
+2) l'invito a esprimere il desiderio o a scegliere la carta, sempre legato al tema del capitolo.
+
+REGOLE
+- Ogni battuta tra 60 e 170 caratteri.
+- Nessuna battuta, struttura o chiusura ripetuta: varia sempre l'attacco e il tipo di scherzo. Non usare «martedì» né «grave errore architettonico».
+- I capitoli vicini parlano spesso della stessa epoca (uno storico, uno fantastico): usa dettagli diversi.
+- Nei capitoli drammatici (peste, crociate, conquiste, guerre mondiali, totalitarismi, caccia alle streghe, guerra di secessione) non scherzare mai sulle vittime o sul dolore: Splendore si fa un po' più gentile, scherza solo su sé stesso o prende in giro la superbia dei potenti.
+- Niente personaggi, marchi, film, canzoni o libri protetti da copyright. Niente politica attuale, niente offese a popoli o religioni. Niente emoji.
+- Italiano naturale e corretto, con gli accenti giusti.
+- Circa una volta ogni 12 capitoli, dal 14 in poi, può nominare Budai con finta indifferenza.
+- Capitoli 100-104: siamo alla fine del viaggio, può lasciar trapelare un filo di commozione, subito nascosta. Il 104 è l'addio.
+
+FORMATO DELLA RISPOSTA
+Solo un blocco di codice JSON valido, senza commenti, così:
+{"4":["prima battuta","seconda battuta"],"5":["…","…"]}
+Scrivi prima i capitoli da 4 a 54. Quando scrivo «continua», scrivi quelli da 55 a 104 nello stesso formato, senza ripetere scherzi già usati.
+
+I CAPITOLI
+4. Paleolitico
+5. Stonepunk, umani e dinosauri
+6. Rivoluzione Neolitica
+7. Età dell'Oro e Dea Madre
+8. Età del Bronzo e scrittura
+9. Sandalpunk mesopotamico
+10. Minoici e Micenei
+11. Mito egeo
+12. Età del Ferro, Fenici
+13. Thalassocracy fenicia
+14. Età Assiale
+15. Wuxia mitologico
+16. Grecia di Pericle
+17. Olimpo e tragedia
+18. Alessandro ed Ellenismo
+19. Romanzo di Alessandro
+20. Repubblica Romana
+21. Peplum repubblicano
+22. Dinastia Qin
+23. Xianxia imperiale
+24. Pax Romana
+25. Arena gladiatoria
+26. Tre Regni e Via della Seta
+27. Dinastia Han
+28. Tarda Antichità
+29. Dark Antiquity
+30. Caduta dell'Occidente
+31. Ciclo arturiano
+32. Bisanzio di Giustiniano
+33. Bisanzio fantastica
+34. Espansione islamica
+35. Epica delle sabbie
+36. Impero Carolingio
+37. Ciclo carolingio
+38. Età Vichinga
+39. Mitologia norrena
+40. Età d'oro islamica
+41. Dinastia Song
+42. Mille e una notte
+43. I briganti della palude
+44. Scisma d'Oriente
+45. Abbazie e manoscritti proibiti
+46. Crociate
+47. Templari e setta segreta
+48. Comuni e Repubbliche Marinare
+49. Comuni e giullari
+50. Impero Mongolo
+51. Steppe e Xanadu
+52. Peste Nera
+53. Plague Gothic
+54. Rinascimento
+55. Rinascimento clockpunk
+56. Caduta di Costantinopoli
+57. Assedio ottomano
+58. Età delle Scoperte
+59. Mito dell'Eldorado
+60. Conquista delle Americhe
+61. Imperi del sole
+62. Riforma e Controriforma
+63. Caccia alle streghe
+64. Rivoluzione Scientifica
+65. Clockpunk astronomico
+66. Giappone Edo
+67. Edo e yōkai
+68. Guerra dei Trent'anni
+69. Guerra dei Trent'anni
+70. Luigi XIV
+71. Cappa e spada
+72. Illuminismo
+73. Viaggi impossibili
+74. Prima Rivoluzione Industriale
+75. Gotico romantico
+76. Rivoluzione Americana
+77. Folklore coloniale
+78. Rivoluzione e Napoleone
+79. Napoleonic Fantasy
+80. Restaurazione e Moti
+81. Barricate di Parigi
+82. Risorgimento
+83. Decadenza aristocratica
+84. Guerra di Secessione
+85. Weird West
+86. Seconda Rivoluzione Industriale
+87. Viaggi straordinari
+88. Prima Guerra Mondiale
+89. Dieselpunk delle trincee
+90. Rivoluzione Russa
+91. Red Fantasy
+92. Depressione e Totalitarismi
+93. Pulp anni '30
+94. Seconda Guerra Mondiale
+95. Weird WWII
+96. Guerra Fredda
+97. Atompunk e spie
+98. Decolonizzazione
+99. Realismo magico
+100. Muro di Berlino
+101. Noir del Muro
+102. Rivoluzione Digitale
+103. Cyberpunk e simulazione
+104. Vespero

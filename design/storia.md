@@ -132,3 +132,6 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 28/12/2026: menu Battaglia con le guide (src/viaggi.js): Phileas Fogg e Passepartout (Verne, pubblico dominio). Presentazione al primo ingresso, scheda di ogni mondo bonus alla prima apertura (dove siamo + come si recluta), congedo a mondo completato; carte Speciali «Viaggiatori» (via_<k>_carta.jpg). Inferi: sfondi di battaglia per piano bg_inf_<N>.jpg (prompt in design/prompt-inferi-sfondi-perchance.txt), attivi appena caricati.
 - 29/12/2026: guide del menu Eventi (src/tempo.js): Kairos e Kronos. Presentazione al primo ingresso (con l'epigramma di Posidippo su Kairos), annuncio di Kairos all'inizio di ogni edizione di un evento, avviso di Kronos nell'ultima settimana; carte Speciali «Signori del Tempo».
 - 30/12/2026 · Arena: guide Milone di Crotone e Cinisca di Sparta, testi in src/arena_dati.js (presentazione, prima volta per modalità, frasi del giorno, fine partita).
+
+- 30/12/2026 · Splendore: le frasi del desiderio esistevano solo per i capitoli 1-11 (e 4-11 parlavano dei mondi della v1). Ora frasi generiche a rotazione; testi per capitolo da generare con design/prompt-splendore-gemini.txt, poi in DRAGON_WISH con DRAGON_NEW=1.
+- 30/12/2026 · «La Neve di Madripoor» nascosta (Nascosto: sì), niente cancellato; i progressi di chi l'aveva giocata restano in S.nasc.

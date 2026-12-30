@@ -110,3 +110,10 @@ Contano in classifica e per i premi; la vita del boss comprende i loro danni pre
 - **Con gli amici** per ora si vedono solo le schede (niente sfide amichevoli, regali, classifica o prestiti: decisione di Enrico).
 - **Sfondi** `SCH_BG`: 25, solo immagini già nel gioco: 2 gratis, 12 con l'oro (80.000-400.000), 11 con Arena, Traguardi e badge mensili. In Arena › Amici › Sfondo e in Bottega › Decori.
 - **Regole Firestore da ripubblicare** (nuove sezioni `schede` e `amici`).
+
+## Accesso obbligatorio e dati di gioco (`src/accesso.js`, `src/statistiche.html`, 30/12/2026)
+- Sul sito pubblico si gioca solo con l'account Google e un nome. Chi è già entrato una volta può giocare senza rete. Anteprima e test: blocco spento (`window.__GATE` lo accende).
+- I dati stanno nel diario dentro al salvataggio (`S.diario`, già caricato in `salvataggi/{uid}`): ultime 300 partite di tutte le modalità (esito, mosse, durata `du`, versione `vr`, abbandoni `ab`, Arena `ar`/`fd`), giornate, aperture `op`, errori `e`.
+- **Lettura**: `statistiche.html` sul sito, solo per chi ha un documento `admin/{uid}` creato a mano in Firestore. «Esporta per Claude» produce un file senza nomi da analizzare.
+- L'avviso sui dati compare all'accesso e una volta a chi era già registrato (`S.cloud.inf`). **Prima dell'apertura al pubblico**: informativa privacy completa e verifica dell'età (consultare un esperto).
+- La lettura scarica tutti i salvataggi: va bene per decine di giocatori; oltre qualche centinaio serve un riassunto a parte.

@@ -28,6 +28,10 @@ async def m():
   ok(d['a']['w']==1 and 'du' in d['a'],'diario storia');ok(d['f'].get('ar')=='ff' and d['f']['fd']==0 and d['c'],'diario Arena')
   await pg.wait_for_timeout(200);await pg.reload();await pg.wait_for_timeout(900);ok(await ev("diaS().b.slice(-1)[0].ab===1&&!diaS().cur"),'partita abbandonata')
   await ev("window.dispatchEvent(new ErrorEvent('error',{message:'prova'}));0");ok(await ev("diaS().e[0].m")=='prova','errori')
+  # mondo nascosto: sparisce dal gioco, i progressi restano da parte e tornano
+  h=json.loads(await ev("""(()=>{const x=S;S.heroes.kweaponxr={lv:22,own:1,eq:[1,null],exp:0};S.stars['Kweaponx-3']=3;ensureC().cards['h:kweaponxr']=2;S.team=['aurea','kweaponxr','brace','silvana'];S.arn.team.raid=['aurea','kweaponxr'];nascS();
+   const a=[!S.heroes.kweaponxr,!S.stars['Kweaponx-3'],!S.cs.cards['h:kweaponxr'],S.arn.team.raid.length===1,!BCH.Kweaponx,!CARDS.some(c=>/weaponx/i.test(c.id))],n=NASC.splice(0);nascS();const b=[S.heroes.kweaponxr&&S.heroes.kweaponxr.lv===22,S.stars['Kweaponx-3']===3,S.cs.cards['h:kweaponxr']===2,S.arn.team.raid.length===2,!S.nasc];NASC.push(...n);nascS();S.team=['aurea','nerea','brace','silvana'];save();return JSON.stringify({a,b})})()"""));ok(all(h['a']) and all(h['b']),'mondo nascosto: '+str(h))
+  import re as _r;ok(not _r.search(r'(?<!k)weapon ?x|wolverine|sabretooth|madripoor',open(R+'/docs/index.html',encoding='utf-8').read(),_r.I),'nomi protetti nel gioco')
   # Splendore: capitoli senza testi propri, frasi diverse da un capitolo all'altro
   ok(await ev("[...Array(60)].every((_,i)=>wishSay(12+i).length===2&&wishSay(12+i).join()!==wishSay(13+i).join())"),'Splendore si ripete')
   # guida: nessuna immagine rotta

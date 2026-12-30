@@ -395,7 +395,18 @@ function mig7(){if(S.st7)return;S.st7=1;for(let c=1;c<=11;c++){const o=c+'-6',n=
 function fresh(){return{v:1,gold:1500,uid:3,heroes:{},inv:[{u:1,id:1100},{u:2,id:1104}],stars:{},seen:{},it2:1,it3:1,it4:1}}
 function migrate(){if(typeof rcSwap==='function')rcSwap();HEROES.forEach(h=>{const st=S.heroes[h.id]=S.heroes[h.id]||{lv:1,exp:0,eq:[null,null]};if(h.start)st.own=1;if(st.dup==null)st.dup=0;if(st.ev==null)st.ev=0});
  if(!Array.isArray(S.team)||S.team.length!==4||S.team.some(id=>!HERO[id]||!owned(HERO[id])))S.team=['aurea','nerea','brace','silvana']}
-function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(_){S=null}if(!S||S.v!==1)S=fresh()}
+function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(_){S=null}if(!S||S.v!==1)S=fresh();nascS()}
+/* mondi nascosti («Nascosto: sì» in bonus/<nome>/capitolo.txt): il gioco si monta senza di loro; qui i progressi legati a quei mondi si mettono
+   da parte in S.nasc (percorso → valore) e tornano al loro posto quando il mondo riappare. Niente viene cancellato. */
+const NASC=/*@NASCOSTI*/[];
+function nascS(){const hid=k=>NASC.some(p=>String(k).toLowerCase().replace(/^[a-z]:/,'').startsWith(p)),N=S.nasc=S.nasc||{};
+ /* rimetti ciò che non è più nascosto */
+ Object.keys(N).forEach(p=>{const q=JSON.parse(p);if(q.some(hid)||N[p].l&&N[p].l.some(hid))return;let o=S;for(let i=0;i<(N[p].l?q.length:q.length-1);i++){if(o[q[i]]==null||typeof o[q[i]]!=='object')o[q[i]]={};o=o[q[i]]}
+  if(N[p].l){if(Array.isArray(o))N[p].l.forEach(x=>{if(!o.includes(x))o.push(x)})}else if(o[q[q.length-1]]==null||q[0]==='heroes')o[q[q.length-1]]=N[p].v;delete N[p]});
+ if(NASC.length)(function w(o,path){if(!o||typeof o!=='object')return;
+  if(Array.isArray(o)){const out=o.filter(x=>typeof x==='string'&&hid(x));if(out.length&&path[0]!=='team'){const k=JSON.stringify(path);N[k]={l:[...new Set([...(N[k]&&N[k].l||[]),...out])]};for(let i=o.length-1;i>=0;i--)if(out.includes(o[i]))o.splice(i,1)}o.forEach((x,i)=>w(x,[...path,i]));return}
+  Object.keys(o).forEach(k=>{if(!path.length&&(k==='nasc'||k==='diario'))return;if(hid(k)){let v=o[k];if(path[0]==='heroes'&&v&&v.eq)v={...v,eq:v.eq.map(()=>null)};/* gli oggetti che indossava tornano liberi nello zaino */N[JSON.stringify([...path,k])]={v};delete o[k]}else w(o[k],[...path,k])})})(S,[]);
+ if(!Object.keys(N).length)delete S.nasc}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
 /* set di una sola classe: le armi delle altre classi nei set dei mondi 1-11 non esistono più. Ogni arma tolta diventa
    l'arma della stessa classe più vicina per valore (prima nello stesso mondo, poi tra tutti i set). */

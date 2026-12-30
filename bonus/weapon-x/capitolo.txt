@@ -1,6 +1,10 @@
 # ESEMPIO DI CAPITOLO BONUS — copia questa cartella con un altro nome (senza _ davanti) e cambia i testi.
 # Le righe che cominciano con # sono note e vengono ignorate.
 
+# NASCOSTO dal gioco (30/12/2026, deciso da Enrico: personaggi protetti da copyright). Testi e immagini restano qui.
+# Per farlo tornare: cancella la riga qui sotto. I progressi di chi l'aveva giocato tornano da soli.
+Nascosto: sì
+
 Titolo: La Neve di Madripoor
 Descrizione: Un angolo gelido e dimenticato dove i ricordi cancellati prendono forma e i cacciatori braccano ciò che resta del passato.
 # Difficoltà = punto della storia a cui somigliano i nemici (da 1 a 104). 10 = facile, 40 = medio, 80 = difficile.

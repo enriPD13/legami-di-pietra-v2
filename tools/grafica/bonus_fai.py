@@ -87,6 +87,14 @@ def parse(cartella):
     if d.get('rec') and not (1 <= d['rec']['lvl'] <= len(d['lv'])): d['rec']['lvl'] = min(len(d['lv']), max(1, len(d['lv']) // 2 + 1))
     return d, W
 
+def nascosti():
+    """prefissi (k<nome>) dei capitoli con «Nascosto: sì»: il gioco si monta come se non esistessero, i file restano"""
+    out = []
+    for f in sorted(os.listdir(BON)):
+        c = os.path.join(BON, f, 'capitolo.txt')
+        if not f.startswith('_') and os.path.exists(c) and re.search(r'^\s*nascosto\s*:\s*s[iì]', open(c, encoding='utf-8-sig').read(), re.I | re.M): out.append(pre_of(os.path.join(BON, f)))
+    return out
+
 def tutti():
     out = []
     if not os.path.isdir(BON): return out
