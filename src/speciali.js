@@ -38,7 +38,7 @@ let spxBoss=new Set();
   st.waves.flat().forEach(f=>{const d=EN[f.k];if(d&&d.boss&&!ARTF.has('spr_'+d.img+'_v.webp'))spxBoss.add(d.img)});/* boss senza seconda fase: basta batterlo */
   spxBoss.forEach(b=>spxGet('sb:'+b,.25));if(st.bgv)spxGet('sp:'+st.bgv.replace(/_v$/,''),.25);spxBoss=new Set()}}catch(e){}return r}}
 {const sd=supDo;supDo=async function(u){try{if(u&&!u.opp&&CARD['ss:'+u.id])spxGet('ss:'+u.id,.1)}catch(e){}return sd.apply(this,arguments)}}
-{const us=useSkill;useSkill=async function(h){try{if(h&&!h.opp&&!SUP[h.id]&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
+{const us=useSkill;useSkill=async function(h){try{if(h&&!h.opp&&(!SUP[h.id]||SUP[h.id].g)&&CARD['ss:'+h.id])spxGet('ss:'+h.id,.1)}catch(e){}return us.apply(this,arguments)}}
 {const sa=supAdd;supAdd=function(u,v){return sa(u,u&&hasCard(CARD['ss:'+u.id]||{})?v*1.05:v)}}
 /* bonus di collezione */
 function spxBon(){const n=g=>CARDS.filter(x=>x.grp===g&&hasCard(x)).length,nb=n('sb'),np=n('sp');return{nb,np,boss:Math.floor(nb/10)/100,gold:Math.floor(np/10)/100,ss:CARDS.filter(x=>x.grp==='ss'&&hasCard(x)).map(x=>HERO[x.hero])}}

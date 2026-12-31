@@ -219,7 +219,7 @@ const GUIDE=[
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
   ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
   ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
-  ['✦','Mossa Suprema','Si sblocca quando la carta dell\'eroina arriva a Super rara (SR). L\'anello ai suoi piedi si riempie con una condizione sua (gemme di un colore, abilità usate, colpi subiti…); quando è pieno parte da sola a fine mossa.'],
+  ['✦','Mossa Suprema','Si sblocca quando la carta dell\'eroina arriva a Super rara (SR). L\'anello ai suoi piedi si riempie con una condizione sua (gemme di un colore, abilità usate, colpi subiti…); quando è pieno parte da sola a fine mossa, una per ondata. Contro il Boss settimanale non c\'è limite e ce l\'hanno tutti: partono appena sono cariche, si danno carica a vicenda e formano la Catena Suprema.'],
   ['⭐','Stelle','1 stella per la vittoria, 1 se vinci entro il numero di mosse indicato, 1 se completi l\'obiettivo del livello (vita, catena, combo, abilità o debolezze). Contro i boss l\'obiettivo è finire con abbastanza vita.'],
   ['🏳️','Sconfitta e ritirata','Se perdi consumi solo 1 energia, il resto torna indietro. Se ti ritiri prima della prima mossa riavrai tutta l\'energia.']]},
  {k:'nem',n:'Nemici',ic:'👹',rows:[

@@ -34,8 +34,9 @@ async def m():
   # boss
   await ev("arnMode('raid');0");await pg.wait_for_timeout(300);await ev("$('arGo').click();0");await pg.wait_for_timeout(100)
   n8=await ev("TEAM.length");h0=await ev("foes[0].hp");ok(n8==8 and h0==26e6,'boss: squadra o vita sbagliate %s %s'%(n8,h0))
-  ok(await play(20),'boss: partita non finita');r=json.loads(await ev("JSON.stringify([S.arn.wk.raid,RDI.sum,__DB['classifiche/raid-'+hellWeek()+'/voci/u1'].score,moves])"));print('boss:',r)
+  ok(await play(20),'boss: partita non finita');r=json.loads(await ev("JSON.stringify([S.arn.wk.raid,RDI.sum,__DB['classifiche/raid-'+hellWeek()+'/voci/u1'].score,moves,BS.supc||0])"));print('boss:',r)
   ok(r[0]['dmg']==r[2]>0 and r[1]==4e6+r[2] and r[3]<=15,'boss: danni non registrati')
+  ok(r[4]>=3,'boss: Catena Suprema mai partita');ok(await ev("HEROES.every(h=>h.guest||SUP[h.id])"),'boss: recluta senza Suprema')
   # partita interrotta: i danni si recuperano
   await ev("show('lobby');S.arn.run={w:hellWeek(),dmg:1000};rdRecover();0");ok(await ev("S.arn.wk.raid.dmg")==r[0]['dmg']+1000,'boss: recupero')
   # VS contro la squadra salvata: turni alternati fino alla fine
@@ -47,6 +48,8 @@ async def m():
   ok(await ev("!TEAM.some(u=>u.opp)||VS.side===1"),'VS: squadre scambiate')
   # difesa riuscita: +8
   await ev("show('lobby');VS=null;__DB[vsPath()+'/difese/u9_1_1']={nome:'Rivale',e:'nerea',win:true};vsDef();0");await pg.wait_for_timeout(200);ok(await ev("S.arn.wk.vs.pts")==v[0]['pts']+8,'VS: punti di difesa')
+  # fuori dal boss le Supreme restano come prima: quelle generate non valgono e ne parte una sola per ondata
+  await ev("__NODRAGON=1;(()=>{const g=HEROES.find(h=>h.rc&&SUP[h.id].g&&owned(h));S.team=['brace','silvana','nerea',g.id];stage=null;window.NG=supOk(g)+':'+vsSnap([g.id]).T[0].s;startStage(0);TEAM.forEach(u=>{if(u.supOn)u.sp=1});window.NQ=0;const d=supDo;supDo=function(u){NQ++;return d(u)};supAfterMove(1).then(()=>supDo=d)})();0");await pg.wait_for_timeout(700);ok(await ev("NG+','+NQ+','+TEAM.map(u=>+u.supOn).join('')")=='false:0,1,1110','Suprema fuori dal boss: '+str(await ev("NG+','+NQ+','+TEAM.map(u=>+u.supOn).join('')")))
   # Fast & Furious: stesso tabellone per tutti, tempo in classifica
   g=[]
   for _ in range(2):
@@ -61,7 +64,7 @@ async def m():
    const T=tgMo();tgS().st.mis=5;T.mo['2026-12']=40;delete T.g2612;delete T.mb['2026-12'];const g=tgGift(),v=T.mo['2026-12'],p=tgPk();T.g2612=2;s.list=JSON.parse(o);save();return JSON.stringify({a,n,g,v,p})})()"""));print('missioni:',q)
   ok(q['a'][0]==1 and q['a'][1]>0 and q['a'][2]==1 and q['a'][3]==5 and q['n']==1,'missioni dagli Inferi');ok(q['g'] and q['v']==300 and q['p']=='2026-12','regalo badge')
   # boss: 3 al giorno; VS e FF: senza limiti ma con l'energia
-  await ev("S.arn.day.raid=3;S.arn.day.ff=50;0");ok(await ev("arnLeft('raid')")==0,'limite del boss');ok(await ev("arnLeft('ff')>100"),'FF senza limiti')
+  await ev("S.arn.day.raid=5;S.arn.day.ff=50;0");ok(await ev("arnLeft('raid')")==0,'limite del boss');ok(await ev("arnLeft('ff')>100"),'FF senza limiti')
   en=await ev("(()=>{const o=window.__NOENERGY;window.__NOENERGY=0;let n=0;enS().v=7;arnPay('vs',()=>n++);const a=enS().v;arnPay('vs',()=>n++);const m=$('modal').classList.contains('on');closeModal();enS().v=150;window.__NOENERGY=o;return n+'-'+a+'-'+m})()");ok(en=='1-2-true','energia: '+en)
   # fine settimana: boss abbattuto, primo posto, premi e ricompense esclusive
   d0=await ev("dia()");await ev("(()=>{const W=S.arn.wk;W.w--;const w=W.w;W.raid.h0=1000;['raid-'+w,'vs-'+w].forEach((t,i)=>{__DB['classifiche/'+t+'/voci/u1']={score:i?W.vs.pts:W.raid.dmg}});arnS();show('lobby');arnOpen()})();0");await pg.wait_for_timeout(500)

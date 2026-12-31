@@ -4,7 +4,7 @@
      vs    Sfide 1 contro 1 su un tabellone in comune, a turni alternati, contro la squadra di un altro giocatore guidata dal computer
      ff    Fast & Furious: un boss contro il tempo, stesso tabellone per tutti
    Guide: Milone di Crotone (lottatore, VI sec. a.C.) e Cinisca di Sparta (prima donna olimpionica, 396 e 392 a.C.). */
-const ARN_LIM={raid:3};/* attacchi al boss al giorno; VS e Fast & Furious non hanno limiti, costano energia */
+const ARN_LIM={raid:5};/* attacchi al boss al giorno; VS e Fast & Furious non hanno limiti, costano energia */
 const ARN_EN={vs:5,ff:5};
 const ARN_CH=4;/* si apre dopo il boss di questo capitolo */
 const ARN_W0=2974;/* settimana di apertura (28/12/2026): da qui partono le rotazioni */

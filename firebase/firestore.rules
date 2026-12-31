@@ -62,7 +62,7 @@ service cloud.firestore {
       function arenaOk() {
         return tab.split('-')[1] == string(week())
           && request.resource.data.n is int && request.resource.data.n >= 0
-          && request.resource.data.n <= maxRuns(tab.matches('^raid.*') ? 3 : 120)
+          && request.resource.data.n <= maxRuns(tab.matches('^raid.*') ? 5 : 120)
           && (!tab.matches('^vs.*') || request.resource.data.score <= request.resource.data.n * 60 + 700)
           && request.resource.data.e is string && request.resource.data.e.size() <= 30;
       }
