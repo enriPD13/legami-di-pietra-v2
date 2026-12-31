@@ -145,14 +145,17 @@ const pwGold=c=>1500*Math.pow(7,(Math.max(4,c)-4)/100);
 /* un eroe tipico: parte eroe e parte oggetti (per eroe) */
 function pwHero(x){const m=pwLvM(pwI(PW.L,x))*pwRk(x),ha=PW.BA*m,hh=PW.BH*m,sh=pwI(PW.SH,x);return{ha,hh,ia:ha*sh/(1-sh),ih:hh}}
 /* squadra di riferimento (attacco medio e vita totale di 4 eroi) */
-function pwTeam(x){const h=pwHero(x);return{atk:h.ha+h.ia,hp:4*(h.hh+h.ih)}}
+/* 31/12/2026: tutti i personaggi hanno la curva più alta; HUP riporta il riferimento (e quindi i nemici) alla squadra tipica di oggi. Gli oggetti (pwSet) non cambiano.
+   old: il riferimento di prima, per le partite già giocate dai simulati */
+const HUP=1.36;
+function pwTeam(x,old){const h=pwHero(x),u=old?1:HUP;return{atk:h.ha*u+h.ia,hp:4*(h.hh*u+h.ih)}}
 /* statistiche base del set del capitolo c (pensate per essere usate nel capitolo successivo, al rango medio) */
 function pwSet(c){const x=c+1,h=pwHero(x),k=PW.TIER*pwIs(x);return{a:h.ia/1.15/k,h:h.ih/5.7/k}}
 const TEAM_POS=['1° · in alto a sinistra','2° · in alto a destra','3° · in basso a sinistra','4° · in basso a destra'];
 /* evoluzione: ogni grado usa la fascia di curve originale successiva (card_atk/card_hp) */
 const KEYS={1:1,2:51,3:101,4:201,5:301,6:401},EVO_COST={1:3000,2:8000,3:20000,4:60000,5:150000},RNAME={1:'Bronzo',2:'Argento',3:'Oro',4:'Platino',5:'Mitico',6:'Divino'},RMAX=6;
 [[301,1.45,1.3],[401,2.1,1.6]].forEach(([k,f,fe])=>{const b=CURVES[201];CURVES[k]={atk:b.atk.map(v=>Math.round(v*f)),hp:b.hp.map(v=>Math.round(v*f)),exp:b.exp.map(v=>Math.round(v*fe))}});
-const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[hr(h)];
+const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[4];/* 31/12/2026: una sola curva per tutti (prima KEYS[hr(h)]); la varietà la danno le indoli, indole.js */
 /* oggetti: valori originali di item.json (grado, classe, ATK, HP, prezzo); nomi riscritti */
 /* ---- equipaggiamento per mondo ----
    Ogni mondo ha due set completi con la stessa struttura (22 oggetti, 242 in tutto):
@@ -421,7 +424,7 @@ load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u,rt:x.rt}};
-function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
+function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);const im=indM(h);let atk=Math.round(c.atk[st.lv-1]*m*im[0]),hp=Math.round(c.hp[st.lv-1]*m*im[1]),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
 function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
@@ -477,8 +480,10 @@ function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano 
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
+/* resistenza di un nemico vista dalla scheda del livello (prima di giocare) */
+function sheetRes(s,f){const e=EN[f.k],o=stage;stage=s;try{return foeRes({...f,n:e.n,boss:e.boss,elite:e.elite,el:e.el})}finally{stage=o}}
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
- $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
+ $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}${(r=>r?` · resiste a ${EL[r].n}`:'')(sheetRes(s,f))}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
  $('sheetX').onclick=closeSheet;$('go').onclick=()=>{closeSheet();startStage(selStage)};if($('story'))$('story').onclick=()=>{const st=STORY[s.id];playDialog([...(S.seen[s.id+'p']?st.pre:[]),...(S.seen[s.id+'o']?st.post:[])])}}
 /* squadra */
 /* carta personaggio: bordo neon della rarità, sigla in alto a sinistra, esagono della classe in basso a sinistra,
@@ -501,7 +506,7 @@ Livello (esperienza e oro) · Rarità (da C a LMAX, si fondono copie: unica prog
    · Forza di base (h.r 1-4: curva di crescita, vedi KEYS) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
-function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
+function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>${indHTML(h)}`}
 function heroArt(h){return h.card?A[h.card]:A[h.chibi]}
 function renderTeam(){if(albCat!=='hero'&&albCat!=='guest'){$('team').innerHTML=renderAlbumTabs()+renderAlbumCards(albCat);bindAlb();return}$('team').innerHTML=renderAlbumTabs()+`<p class="note">Tocca una carta per vederla ed evolverla fondendo le copie. Il numero nell'angolo indica quante copie possiedi.</p>`+ELS.filter(el=>albCat!=='guest'||HEROES.some(h=>h.guest&&h.el===el)).map(el=>{const hs=HEROES.filter(h=>h.el===el),own=hs.filter(owned).length;
   return`<div class="alb"><h3 style="--c:${EL[el].c}"><i></i>${EL[el].n}<span>${own} / ${hs.length}</span></h3><div class="albgrid">${hs.map(h=>{const st=S.heroes[h.id];const mr=Math.max(rkOf(h,'h'),rkOf(h,'v'));/* bordo del colore della rarità più alta posseduta (linea base o Variante) */return owned(h)?`<button type="button" class="fig fnk${mr>=7?' fmax':''}${canEvolve(h)?' canev':''}" style="--nc:${RK[mr].c}" data-h="${h.id}" aria-label="${h.name}"><span class="fimg" style="background-image:url(${typeof baseArt==='function'?baseArt(h):heroArt(h)})"></span>${rkLabel(mr)}<span class="ccount" aria-label="copie possedute">×${ensureC().cards[hver(h)+':'+h.id]||0}</span>${canEvolve(h)?'<span class="evready">Evolvi!</span>':''}<b>${h.name}</b><small>Liv. ${st.lv} · ${RK[mr].n}</small></button>`:`<div class="fig empty"><span class="fimg lockimg" style="background-image:url(${A[h.chibi]})"></span><b>Da reclutare</b><small>${h.guest?'Sfida in Battaglia':'Cap. '+h.ch+' · '+h.need+'★'}</small></div>`}).join('')}</div></div>`}).join('');
@@ -524,7 +529,7 @@ function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:
 function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
  const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supRk(h);
   return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
-   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>
+   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>${indHTML(h)}
    <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
    ${ps?`<div class="abs pas"><span class="abt">Passiva</span><b>${esc(PSN[ps.id]||'Passiva')}</b><p>${esc(ps.d.replace(/^Passiva[^:]*: /,''))}</p></div>`:''}
    ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}

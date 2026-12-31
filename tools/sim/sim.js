@@ -11,7 +11,7 @@ const idle=()=>new Promise(res=>{const k=()=>{if(window.__R||!busy)res();else ST
 const tick=()=>new Promise(r=>ST(r,0));
 /* stima del danno di una catena */
 function est(ch){const g=ch.map(G);let col=null,n=0,sk=0,pot=0;for(const q of g){if(q.t==='n'){col=q.el;n++}else if(q.t==='r')n++;else{sk++;if(q.k==='potion')pot++}}
- if(!col)return-1;const f=curTarget();const hs=TEAM.filter(u=>u.el===col);let a=hs.reduce((s,u)=>s+u.atk,0);if(f&&f.weak===col)a*=1.5;
+ if(!col)return-1;const f=curTarget();const hs=TEAM.filter(u=>u.el===col);let a=hs.reduce((s,u)=>s+u.atk,0);if(f&&f.weak===col)a*=1.5;else if(typeof foeRes==='function'&&foeRes(f)===col)a*=.7;
  const avg=TEAM.reduce((s,u)=>s+u.atk,0)/4;return a*n+sk*avg*5+(pot&&team.hp<team.max*.55?team.max*.2*pot:0)+n*avg*.3}
 function allChains(maxL){const out=[];const rec=()=>{if(validChain(chain))out.push(chain.slice());if(chain.length>=maxL)return;const L=chain[chain.length-1];for(const q of nb(...L)){if(canAdd(q)){chain.push(q);rec();chain.pop()}}};
  for(const[c,r]of CELLS){const g=grid[c][r];if(!g||g.t==='x'||g.lk>0)continue;chain=[[c,r]];rec()}chain=[];return out}

@@ -13,6 +13,9 @@ async def m():
         await pg.click('.gsl.full >> nth=0');await pg.wait_for_timeout(400);await pg.screenshot(path='/tmp/sq3.png')
         await pg.evaluate("__close()");await pg.click('.garr.r');await pg.wait_for_timeout(300)
         print('schede:',await pg.evaluate("[...document.querySelectorAll('.gtabs [data-t]')].map(b=>b.dataset.t).join(',')"))
+        # indoli: tutti ne hanno una, forza pareggiata (stesso livello e rarità, radice di ATK×Vita entro il 12%, il resto lo danno i vantaggi), doppioni con indoli diverse, resistenze solo a élite e boss e fuori dall'Arena
+        q=await pg.evaluate("__ev(\"(()=>{const f=HEROES.map(h=>{const m=indM(h),s=CURVES[hkey(h)];return Math.sqrt(m[0]*m[1])*s.atk[9]}),g={};HEROES.forEach(h=>{const k=h.cls+h.sk.id.slice(0,9)+(h.ps&&h.ps.id)+IND_OF[h.id];(g[k]=g[k]||[]).push(h.id)});const o=stage,F=x=>({k:'z',n:'Prova',weak:'fire',...x});stage={ch:20};const r=[foeRes(F({})),foeRes(F({boss:1}))!=null&&foeRes(F({boss:1}))!=='fire'];stage={ch:20,arena:'raid'};r.push(foeRes(F({boss:1})));stage={ch:3};r.push(foeRes(F({boss:1})));stage=o;return JSON.stringify([Object.values(IND_L).join(' ').split(' ').every(i=>HERO[i]),Math.max(...f)/Math.min(...f)<1.12,Math.max(...Object.values(g).map(l=>l.length))<=3,r])})()\")")
+        if q!='[true,true,true,[null,true,null,null]]':e.append('indoli: '+q)
         # tutte le schede, anche con un legame d'epoca attivo (il 28/12 rompeva Abilità)
         tb=await pg.evaluate("[...document.querySelectorAll('.gtabs [data-t]')].map(b=>b.dataset.t)")
         for bond in (0,1):

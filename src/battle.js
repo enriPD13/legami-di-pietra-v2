@@ -58,7 +58,7 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  foes=w.map((f,i)=>{const d=EN[f.k],b=d.boss,p=big?(b?[398,1,344]:[[322,.66,358],[456,.62,360]][mi++]):SLOTS[w.length][i];const s=p[1];
   return{...f,...d,max:f.hp,turns:f.cd,x:p[0],y:p[2],s,h:(b?232:d.elite?185:150)*s,hit:0,atkA:0,in:0,dead:0,ph:Math.random()*7}});
  target=foes.findIndex(f=>f.boss);if(target<0)target=0;
- const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
+ const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}${foeRes(boss)?' · resiste a '+EL[foeRes(boss)].n:''}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
 function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];const ids=stage.ids||S.team;if(stage.arena)arnSeed();else RND=Math.random;stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);ids.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice(),RND);bag=[];
@@ -101,7 +101,7 @@ function burst(x,y,col,n=14,sp=5){for(let i=0;i<n;i++){const a=Math.random()*7,v
 function float(x,y,s,col,big){texts.push({x,y,s,col,l:1,big})}
 function hitFoe(f,dmg,el,big){if(stage&&stage.arena)dmg=arnHit(f,dmg);f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
 /* danno originale (Unit::getDamage): ATK x blocchi x (1 + bonus combo) - DIF; classe debole x1.5 */
-function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);return d}
+function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);else if(foeRes(f)===el)d=Math.round(d*RES_K);return d}
 /* abilità attive delle carte (useSkill_*) */
 async function useSkill(h){busy=true;h.cd=h.sk.cd;BS.skill++;supEv('skill');h.lunge=1;float(h.pos[0]+30,h.pos[1]-120,h.sk.n,'#ffe27a',1);await sleep(250);
  if(h.sk.id==='exec'){for(const f of alive()){fx.push({t:'slash',x:f.x,y:f.y-f.h*.5,l:1});hitFoe(f,dmgVs(f,h.atk*4,h.el),h.el,1)}shake=12}
@@ -163,7 +163,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
   P.forEach(u=>{u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,Math.max(counts[u.el],9))});if(typeof afxRing==='function')afxRing(P,f,RING);shake=Math.max(shake,14+RING.lv*4);await sleep(480)}
  {for(const u of order){const el=u.el,n=counts[el],inR=P.includes(u),mul=inR?RING.mul:1;const f=curTarget();if(!f)break;if(!inR){u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200)}
    let a=u.atk*supAtkM();if(u.ps==='lowhp'&&team.hp<team.max*.3)a*=1.5;if(u.ps==='firstcrit'&&!u.fc){a*=2;u.fc=1;float(f.x,f.y-f.h-40,'Colpo critico!','#ffe27a')}else if(supCritOn()||u.crit&&Math.random()*100<u.crit){a*=u.cx;float(f.x,f.y-f.h-40,'Critico!','#ffe27a')}if(u.pf.execute&&f.hp<f.max*.3)a*=1+u.pf.execute;const fd=u.pf.pierce?{...f,def:0}:f;
-   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;BS.wch=Math.max(BS.wch||0,n);supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
+   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;BS.wch=Math.max(BS.wch||0,n);supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}else if(foeRes(f)===el)float(f.x,f.y-f.h-20,'Resiste','#b8c0d0')
    if(u.ps==='multi'&&!f.dead){await sleep(140);hitFoe(f,dmgVs(fd,a*n*(1+bonus)*.4,el),el)}
    if(hasPs('stun')&&!f.dead&&Math.random()<.15){f.turns++;float(f.x,f.y-f.h-40,'Rallentato','#ffd0f6')}
    shake=Math.max(shake,n>5?12:6);await sleep(inR?70:170)}}
@@ -257,8 +257,9 @@ function foeLabels(list){const L=list.map(f=>{const bw=Math.min(128,Math.max(74,
  L.forEach(a=>{const f=a.f,top=a.top+a.dy,{gx,bw}=a,{ls,fs}=a.nm,hw=a.nm.w/2,cx=Math.max(8+hw,Math.min(W-8-hw,gx));
   ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000c';ctx.fillStyle='#fff';ctx.lineJoin='round';ctx.font=`400 ${fs}px Metamorphous, Nunito`;
   ls.forEach((l,i)=>{const yy=top-20-(ls.length-1-i)*(fs+2);ctx.strokeText(l,cx,yy);ctx.fillText(l,cx,yy)});
-  bar(gx-bw/2+10,top-14,bw-10,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(gx-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(f.turns,gx-bw/2-6,top-4);
-  if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const an=Math.PI/3*q;ctx.lineTo(gx+bw/2+12+7*Math.cos(an),top-9+7*Math.sin(an))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}})}
+  const rs=foeRes(f),sh=rs?19:0;/* con la resistenza la barra si accorcia: esagono e scudo restano nello schermo */bar(gx-bw/2+10,top-14,bw-10-sh,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(gx-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(f.turns,gx-bw/2-6,top-4);
+  if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const an=Math.PI/3*q;ctx.lineTo(gx+bw/2+12-sh+7*Math.cos(an),top-9+7*Math.sin(an))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}
+  if(rs){/* scudo: colore a cui resiste */const sx=gx+bw/2+13,sy=top-9;ctx.beginPath();ctx.moveTo(sx,sy-9);ctx.lineTo(sx+8,sy-6);ctx.quadraticCurveTo(sx+8,sy+5,sx,sy+10);ctx.quadraticCurveTo(sx-8,sy+5,sx-8,sy-6);ctx.closePath();ctx.fillStyle=EL[rs].c;ctx.fill();ctx.strokeStyle='#0c0a18';ctx.lineWidth=3.5;ctx.stroke();ctx.strokeStyle='#cfd6e6';ctx.lineWidth=1.8;ctx.stroke()}})}
  const tf=curTarget();
  foes.slice().sort((a,b)=>a.y-b.y).forEach(f=>{f.hit=Math.max(0,f.hit-.06);if(f.dead>0&&f.dead<1)f.dead+=.05;f.in=Math.min(1,f.in+.04);const ea=f.atkA;f.atkA=Math.max(0,ea-.05);if(f.dead>=1)return;
   const k=f.dead>0?1-f.dead:1,x=f.x-Math.sin(ea*Math.PI)*80;

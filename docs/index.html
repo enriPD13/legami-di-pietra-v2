@@ -516,7 +516,7 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 /* ---- pagina Squadra: vetrina dell'eroe con 8 slot (ispirata agli inventari dei giochi d'azione mobile) ---- */
 .gstage{--c:#e8b85a;position:relative;margin:-4px -2px 10px;padding:10px 8px 12px;border-radius:20px;overflow:hidden;
  background:radial-gradient(120% 70% at 50% 42%,color-mix(in srgb,var(--c) 30%,#3a2a5c) 0%,#2a1d4f 45%,#160e2c 100%);border:1.5px solid #e8b85a88;box-shadow:inset 0 0 0 3px #0003,0 6px 18px #0007}
-.ghrk{font-style:normal;font-weight:900}.ghead{display:flex;align-items:center;gap:8px;margin-bottom:6px}.ghead>div{flex:1;min-width:0;text-align:center}.ghead b{display:block;font:900 20px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #000a;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}.ghead small{color:#e9e3ffcc;font-size:11.5px}
+.indt{display:inline-flex;align-items:center;gap:3px;color:var(--c);font-weight:900;white-space:nowrap}.indt img{width:16px;height:16px;object-fit:contain}.indb{display:flex;align-items:center;gap:8px;margin:6px 0;padding:6px 9px;border-radius:10px;background:color-mix(in srgb,var(--c) 14%,#0b0618);border:1px solid color-mix(in srgb,var(--c) 45%,#0000);text-align:left}.indb .indt{font:900 14px Nunito}.indb .indt img{width:20px;height:20px}.indb small{font:700 12.5px/1.25 Nunito;color:#efe9ff}.ghrk{white-space:nowrap;font-style:normal;font-weight:900}.ghead{display:flex;align-items:center;gap:8px;margin-bottom:6px}.ghead>div{flex:1;min-width:0;text-align:center}.ghead b{display:block;font:900 20px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #000a;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}.ghead small{color:#e9e3ffcc;font-size:11.5px}
 .glv{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(#6fb6ff,#1f4fa8);border:2px solid #cfe6ff;font:900 16px Nunito;color:#fff;text-shadow:0 1px 0 #0008;box-shadow:0 2px 6px #0008}
 .gpos{flex:none;max-width:84px;font:800 10px/1.2 Nunito;color:#2a1a05;background:linear-gradient(#ffe7a8,#d99c32);padding:4px 7px;border-radius:10px;text-align:center}
 .gmain{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:6px;align-items:center}
@@ -2286,10 +2286,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1182 · aggiornato il 31/12/2026 11:42</div>
+<div id="verTag">v2.1183 · aggiornato il 31/12/2026 12:19</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231114254';if(location.protocol==='file:')return;
+(function(){var B='20261231121943';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2484,14 +2484,17 @@ const pwGold=c=>1500*Math.pow(7,(Math.max(4,c)-4)/100);
 /* un eroe tipico: parte eroe e parte oggetti (per eroe) */
 function pwHero(x){const m=pwLvM(pwI(PW.L,x))*pwRk(x),ha=PW.BA*m,hh=PW.BH*m,sh=pwI(PW.SH,x);return{ha,hh,ia:ha*sh/(1-sh),ih:hh}}
 /* squadra di riferimento (attacco medio e vita totale di 4 eroi) */
-function pwTeam(x){const h=pwHero(x);return{atk:h.ha+h.ia,hp:4*(h.hh+h.ih)}}
+/* 31/12/2026: tutti i personaggi hanno la curva più alta; HUP riporta il riferimento (e quindi i nemici) alla squadra tipica di oggi. Gli oggetti (pwSet) non cambiano.
+   old: il riferimento di prima, per le partite già giocate dai simulati */
+const HUP=1.36;
+function pwTeam(x,old){const h=pwHero(x),u=old?1:HUP;return{atk:h.ha*u+h.ia,hp:4*(h.hh*u+h.ih)}}
 /* statistiche base del set del capitolo c (pensate per essere usate nel capitolo successivo, al rango medio) */
 function pwSet(c){const x=c+1,h=pwHero(x),k=PW.TIER*pwIs(x);return{a:h.ia/1.15/k,h:h.ih/5.7/k}}
 const TEAM_POS=['1° · in alto a sinistra','2° · in alto a destra','3° · in basso a sinistra','4° · in basso a destra'];
 /* evoluzione: ogni grado usa la fascia di curve originale successiva (card_atk/card_hp) */
 const KEYS={1:1,2:51,3:101,4:201,5:301,6:401},EVO_COST={1:3000,2:8000,3:20000,4:60000,5:150000},RNAME={1:'Bronzo',2:'Argento',3:'Oro',4:'Platino',5:'Mitico',6:'Divino'},RMAX=6;
 [[301,1.45,1.3],[401,2.1,1.6]].forEach(([k,f,fe])=>{const b=CURVES[201];CURVES[k]={atk:b.atk.map(v=>Math.round(v*f)),hp:b.hp.map(v=>Math.round(v*f)),exp:b.exp.map(v=>Math.round(v*fe))}});
-const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[hr(h)];
+const hr=h=>(S.heroes[h.id]&&S.heroes[h.id].r)||h.r,hkey=h=>KEYS[4];/* 31/12/2026: una sola curva per tutti (prima KEYS[hr(h)]); la varietà la danno le indoli, indole.js */
 /* oggetti: valori originali di item.json (grado, classe, ATK, HP, prezzo); nomi riscritti */
 /* ---- equipaggiamento per mondo ----
    Ogni mondo ha due set completi con la stessa struttura (22 oggetti, 242 in tutto):
@@ -4123,7 +4126,7 @@ load();if(!S.seen)S.seen={};migrate();mig7();migItems();migSetCls();
 const clsM=(it,h)=>!it.cls||it.cls===h.cls?1:.5;
 const equippedBy=u=>HEROES.find(h=>S.heroes[h.id]&&S.heroes[h.id].eq.includes(u))||null;
 const invItem=u=>{const x=S.inv.find(i=>i.u===u);if(!x)return null;const b=ITEM[x.id],m=ISTAR[x.s||0];return{...b,atk:Math.round(b.atk*m),hp:Math.round(b.hp*m),s:x.s||0,u,rt:x.rt}};
-function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);let atk=Math.round(c.atk[st.lv-1]*m),hp=Math.round(c.hp[st.lv-1]*m),ea=0,eh=0;
+function stats(h){const st=S.heroes[h.id],c=CURVES[hkey(h)],m=RKM[hrk(h)]*(typeof cosM==='function'?cosM(h):1);const im=indM(h);let atk=Math.round(c.atk[st.lv-1]*m*im[0]),hp=Math.round(c.hp[st.lv-1]*m*im[1]),ea=0,eh=0;
  st.eq.forEach(u=>{const it=u&&invItem(u);if(!it)return;const m=clsM(it,h);ea+=Math.round(it.atk*m);eh+=Math.round(it.hp*m)});
  return{atk:atk+ea,hp:hp+eh,ea,eh,g:gearStats(h)}}
 function gainExp(h,x){const st=S.heroes[h.id],c=CURVES[hkey(h)];let up=0;st.exp+=x;const cap=lvCap(h);while(st.lv<cap&&st.exp>=c.exp[st.lv-1]){st.exp-=c.exp[st.lv-1];st.lv++;up++}if(st.lv>=cap)st.exp=st.lv>=RCAP[hrk(h)]?0:Math.min(st.exp,(c.exp[st.lv-1]||0)*3);/* fermo al livello giocatore: l'esperienza resta in serbo (fino a 3 livelli) */return up}
@@ -4179,8 +4182,10 @@ function pickCurrent(){if(mapKeep){mapKeep=0;return}/* Missione e Mappa portano 
  if(main(lp)){const c=STAGES[lp].ch,f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&&!S.stars[s.id]);selCh=c;selStage=f>=0?f:lp;return}
  const f=STAGES.findIndex((s,i)=>!s.world&&unlocked(i)&&!S.stars[s.id]);let last=-1;STAGES.forEach((s,i)=>{if(main(i)&&!STAGES[i].world)last=i});selStage=f<0?last:f;selCh=STAGES[selStage].ch}
 const tintCSS=f=>f&&f.hue!=null?` style="filter:hue-rotate(${f.hue}deg) saturate(${f.sat||1})"`:'';
+/* resistenza di un nemico vista dalla scheda del livello (prima di giocare) */
+function sheetRes(s,f){const e=EN[f.k],o=stage;stage=s;try{return foeRes({...f,n:e.n,boss:e.boss,elite:e.elite,el:e.el})}finally{stage=o}}
 function renderSheet(){const s=STAGES[selStage],foes={};s.waves.flat().forEach(f=>{foes[f.k]=f});const F=EN[s.foe];
- $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=21" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
+ $('sheet').innerHTML=`<button type="button" class="x" id="sheetX" aria-label="Chiudi">✕</button><div class="head">${F.ill?`<img src="img/ill_${F.ill}.jpg" alt="${esc(F.n)}"${tintCSS(F)}>`:`<img class="spr" src="img/spr_${F.img}.webp?v=21" alt="${esc(F.n)}">`}<div><div class="note">${esc(chInfo(s.ch).n)}</div><h2>${s.id} · ${esc(s.n)}</h2><p>${esc(s.d)}</p></div></div><div class="chips">${Object.values(foes).map(f=>`<span class="chip">${esc(EN[f.k].n)}${f.weak?` · debole a ${EL[f.weak].n}`:''}${(r=>r?` · resiste a ${EL[r].n}`:'')(sheetRes(s,f))}</span>`).join('')}<span class="chip">${s.waves.length} ondate</span><span class="chip">+${s.gold} oro</span><span class="chip">${typeof enCost==='function'&&enCost(selStage)?'⚡ '+enCost(selStage)+' energia':'⚡ gratis'}</span></div>${(()=>{const got=S.stars[s.id]||0;return`<ul class="sobj"><li>★ Vinci il livello</li><li>★ Vinci entro ${s.par} mosse</li>${s.obj?`<li>★ ${esc(objText(s))}</li>`:''}</ul>`})()}<div class="acts">${STORY[s.id]&&(S.seen[s.id+'p']||S.seen[s.id+'o'])?'<button class="btn2 story" id="story" type="button" aria-label="Rivedi la storia">📜</button>':''}<button class="btn" id="go" type="button">Combatti</button></div>`;
  $('sheetX').onclick=closeSheet;$('go').onclick=()=>{closeSheet();startStage(selStage)};if($('story'))$('story').onclick=()=>{const st=STORY[s.id];playDialog([...(S.seen[s.id+'p']?st.pre:[]),...(S.seen[s.id+'o']?st.post:[])])}}
 /* squadra */
 /* carta personaggio: bordo neon della rarità, sigla in alto a sinistra, esagono della classe in basso a sinistra,
@@ -4203,7 +4208,7 @@ Livello (esperienza e oro) · Rarità (da C a LMAX, si fondono copie: unica prog
    · Forza di base (h.r 1-4: curva di crescita, vedi KEYS) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
-function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
+function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>${indHTML(h)}`}
 function heroArt(h){return h.card?A[h.card]:A[h.chibi]}
 function renderTeam(){if(albCat!=='hero'&&albCat!=='guest'){$('team').innerHTML=renderAlbumTabs()+renderAlbumCards(albCat);bindAlb();return}$('team').innerHTML=renderAlbumTabs()+`<p class="note">Tocca una carta per vederla ed evolverla fondendo le copie. Il numero nell'angolo indica quante copie possiedi.</p>`+ELS.filter(el=>albCat!=='guest'||HEROES.some(h=>h.guest&&h.el===el)).map(el=>{const hs=HEROES.filter(h=>h.el===el),own=hs.filter(owned).length;
   return`<div class="alb"><h3 style="--c:${EL[el].c}"><i></i>${EL[el].n}<span>${own} / ${hs.length}</span></h3><div class="albgrid">${hs.map(h=>{const st=S.heroes[h.id];const mr=Math.max(rkOf(h,'h'),rkOf(h,'v'));/* bordo del colore della rarità più alta posseduta (linea base o Variante) */return owned(h)?`<button type="button" class="fig fnk${mr>=7?' fmax':''}${canEvolve(h)?' canev':''}" style="--nc:${RK[mr].c}" data-h="${h.id}" aria-label="${h.name}"><span class="fimg" style="background-image:url(${typeof baseArt==='function'?baseArt(h):heroArt(h)})"></span>${rkLabel(mr)}<span class="ccount" aria-label="copie possedute">×${ensureC().cards[hver(h)+':'+h.id]||0}</span>${canEvolve(h)?'<span class="evready">Evolvi!</span>':''}<b>${h.name}</b><small>Liv. ${st.lv} · ${RK[mr].n}</small></button>`:`<div class="fig empty"><span class="fimg lockimg" style="background-image:url(${A[h.chibi]})"></span><b>Da reclutare</b><small>${h.guest?'Sfida in Battaglia':'Cap. '+h.ch+' · '+h.need+'★'}</small></div>`}).join('')}</div></div>`}).join('');
@@ -4226,7 +4231,7 @@ function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:
 function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
  const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supRk(h);
   return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
-   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>
+   <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>${indHTML(h)}
    <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
    ${ps?`<div class="abs pas"><span class="abt">Passiva</span><b>${esc(PSN[ps.id]||'Passiva')}</b><p>${esc(ps.d.replace(/^Passiva[^:]*: /,''))}</p></div>`:''}
    ${sp?`<div class="abs sup${ok?'':' lk'}"><span class="abt">Mossa suprema${ok?'':' · si sblocca a SR'}</span><b>✦ ${esc(sp.n)}</b><p>${esc(sp.d)}</p></div>`:''}
@@ -4831,7 +4836,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage${mr>=7?' gsmax':''}" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
-  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
+  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${CLS[h.cls]} · <em class="ghrk" style="color:${indOf(h).c}">${indOf(h).n}</em> · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
     ${lst.length<=8?`<div class="gdots">${lst.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div>`:`<div class="gdots"><span class="gcount">${li+1} / ${lst.length}</span></div>`}</div>
@@ -6595,7 +6600,7 @@ function loadWave(){const w=stage.waves[wave],big=w.some(f=>EN[f.k].boss);let mi
  foes=w.map((f,i)=>{const d=EN[f.k],b=d.boss,p=big?(b?[398,1,344]:[[322,.66,358],[456,.62,360]][mi++]):SLOTS[w.length][i];const s=p[1];
   return{...f,...d,max:f.hp,turns:f.cd,x:p[0],y:p[2],s,h:(b?232:d.elite?185:150)*s,hit:0,atkA:0,in:0,dead:0,ph:Math.random()*7}});
  target=foes.findIndex(f=>f.boss);if(target<0)target=0;
- const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=21" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
+ const boss=foes.find(f=>f.boss);if(boss){const sp=$('splash');sp.innerHTML=`<div>${boss.ill?`<img src="img/ill_${boss.ill}.jpg" alt=""${tintCSS(boss)}>`:`<img src="img/spr_${boss.img}.webp?v=21" alt="" style="background:radial-gradient(#fff3,#0000 70%);object-fit:contain">`}<b>${esc(boss.n)}</b><div class="note">Boss · debole a ${EL[boss.weak].n}${foeRes(boss)?' · resiste a '+EL[foeRes(boss)].n:''}</div></div>`;sp.classList.add('on');setTimeout(()=>sp.classList.remove('on'),2200)}}
 const alive=()=>foes.filter(f=>!f.dead);
 function curTarget(){if(foes[target]&&!foes[target].dead)return foes[target];const a=foes.findIndex(f=>!f.dead);target=a;return foes[a]}
 function startStage(i){stageIdx=i;revived=false;stage=STAGES[i];const ids=stage.ids||S.team;if(stage.arena)arnSeed();else RND=Math.random;stage.waves.flat().forEach(f=>{const d=EN[f.k];if(d){ldI(IMG[d.img]);ldI(IMG[d.img+'_v'])}});ldI(WBG[stage.bgv||chInfo(stage.ch).bg]);ids.forEach(id=>ldI(HIMG[id]));show('battle');fit();$('ttl').textContent=chInfo(stage.ch).n;PERM=shuffle(ELS.slice(),RND);bag=[];
@@ -6638,7 +6643,7 @@ function burst(x,y,col,n=14,sp=5){for(let i=0;i<n;i++){const a=Math.random()*7,v
 function float(x,y,s,col,big){texts.push({x,y,s,col,l:1,big})}
 function hitFoe(f,dmg,el,big){if(stage&&stage.arena)dmg=arnHit(f,dmg);f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
 /* danno originale (Unit::getDamage): ATK x blocchi x (1 + bonus combo) - DIF; classe debole x1.5 */
-function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);return d}
+function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);else if(foeRes(f)===el)d=Math.round(d*RES_K);return d}
 /* abilità attive delle carte (useSkill_*) */
 async function useSkill(h){busy=true;h.cd=h.sk.cd;BS.skill++;supEv('skill');h.lunge=1;float(h.pos[0]+30,h.pos[1]-120,h.sk.n,'#ffe27a',1);await sleep(250);
  if(h.sk.id==='exec'){for(const f of alive()){fx.push({t:'slash',x:f.x,y:f.y-f.h*.5,l:1});hitFoe(f,dmgVs(f,h.atk*4,h.el),h.el,1)}shake=12}
@@ -6700,7 +6705,7 @@ async function resolveMove(ch){busy=true;moves++;BS.chain=Math.max(BS.chain,ch.l
   P.forEach(u=>{u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,Math.max(counts[u.el],9))});if(typeof afxRing==='function')afxRing(P,f,RING);shake=Math.max(shake,14+RING.lv*4);await sleep(480)}
  {for(const u of order){const el=u.el,n=counts[el],inR=P.includes(u),mul=inR?RING.mul:1;const f=curTarget();if(!f)break;if(!inR){u.lunge=1;if(typeof afxHero==='function')afxHero(u,f,n);await sleep(n>=9?260:200)}
    let a=u.atk*supAtkM();if(u.ps==='lowhp'&&team.hp<team.max*.3)a*=1.5;if(u.ps==='firstcrit'&&!u.fc){a*=2;u.fc=1;float(f.x,f.y-f.h-40,'Colpo critico!','#ffe27a')}else if(supCritOn()||u.crit&&Math.random()*100<u.crit){a*=u.cx;float(f.x,f.y-f.h-40,'Critico!','#ffe27a')}if(u.pf.execute&&f.hp<f.max*.3)a*=1+u.pf.execute;const fd=u.pf.pierce?{...f,def:0}:f;
-   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;BS.wch=Math.max(BS.wch||0,n);supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}
+   const d=dmgVs(fd,a*n*(1+bonus)*mul,el);if(u.pf.vamp)heal+=Math.round(d*u.pf.vamp);hitFoe(f,d,el,n>=6||f.weak===el);if(f.weak===el){BS.weak++;BS.wch=Math.max(BS.wch||0,n);supEv('weak');float(f.x,f.y-f.h-20,'Debolezza!','#fff')}else if(foeRes(f)===el)float(f.x,f.y-f.h-20,'Resiste','#b8c0d0')
    if(u.ps==='multi'&&!f.dead){await sleep(140);hitFoe(f,dmgVs(fd,a*n*(1+bonus)*.4,el),el)}
    if(hasPs('stun')&&!f.dead&&Math.random()<.15){f.turns++;float(f.x,f.y-f.h-40,'Rallentato','#ffd0f6')}
    shake=Math.max(shake,n>5?12:6);await sleep(inR?70:170)}}
@@ -6794,8 +6799,9 @@ function foeLabels(list){const L=list.map(f=>{const bw=Math.min(128,Math.max(74,
  L.forEach(a=>{const f=a.f,top=a.top+a.dy,{gx,bw}=a,{ls,fs}=a.nm,hw=a.nm.w/2,cx=Math.max(8+hw,Math.min(W-8-hw,gx));
   ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#000c';ctx.fillStyle='#fff';ctx.lineJoin='round';ctx.font=`400 ${fs}px Metamorphous, Nunito`;
   ls.forEach((l,i)=>{const yy=top-20-(ls.length-1-i)*(fs+2);ctx.strokeText(l,cx,yy);ctx.fillText(l,cx,yy)});
-  bar(gx-bw/2+10,top-14,bw-10,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(gx-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(f.turns,gx-bw/2-6,top-4);
-  if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const an=Math.PI/3*q;ctx.lineTo(gx+bw/2+12+7*Math.cos(an),top-9+7*Math.sin(an))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}})}
+  const rs=foeRes(f),sh=rs?19:0;/* con la resistenza la barra si accorcia: esagono e scudo restano nello schermo */bar(gx-bw/2+10,top-14,bw-10-sh,10,f.hp/f.max,'#ff5a6a');ctx.fillStyle='#000a';ctx.beginPath();ctx.arc(gx-bw/2-6,top-9,13,0,7);ctx.fill();ctx.strokeStyle='#ffd34d';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ffd34d';ctx.font='900 14px Nunito';ctx.textAlign='center';ctx.fillText(f.turns,gx-bw/2-6,top-4);
+  if(f.weak){ctx.fillStyle=EL[f.weak].c;ctx.beginPath();for(let q=0;q<6;q++){const an=Math.PI/3*q;ctx.lineTo(gx+bw/2+12-sh+7*Math.cos(an),top-9+7*Math.sin(an))}ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke()}
+  if(rs){/* scudo: colore a cui resiste */const sx=gx+bw/2+13,sy=top-9;ctx.beginPath();ctx.moveTo(sx,sy-9);ctx.lineTo(sx+8,sy-6);ctx.quadraticCurveTo(sx+8,sy+5,sx,sy+10);ctx.quadraticCurveTo(sx-8,sy+5,sx-8,sy-6);ctx.closePath();ctx.fillStyle=EL[rs].c;ctx.fill();ctx.strokeStyle='#0c0a18';ctx.lineWidth=3.5;ctx.stroke();ctx.strokeStyle='#cfd6e6';ctx.lineWidth=1.8;ctx.stroke()}})}
  const tf=curTarget();
  foes.slice().sort((a,b)=>a.y-b.y).forEach(f=>{f.hit=Math.max(0,f.hit-.06);if(f.dead>0&&f.dead<1)f.dead+=.05;f.in=Math.min(1,f.in+.04);const ea=f.atkA;f.atkA=Math.max(0,ea-.05);if(f.dead>=1)return;
   const k=f.dead>0?1-f.dead:1,x=f.x-Math.sin(ea*Math.PI)*80;
@@ -8185,7 +8191,8 @@ const GUIDE=[
   ['🎯','Bersaglio','Tocca un nemico per scegliere chi colpire. Gli attacchi normali vanno sul bersaglio.'],
   ['🧭','Ordine d\'attacco','Attaccano in ordine di formazione: in alto a sinistra, in alto a destra, in basso a sinistra, in basso a destra. Si cambia in Squadra › Formazione.'],
   ['⏱️','Turni dei nemici','Il numero accanto a ogni nemico è il conto alla rovescia: scende a ogni tua mossa e a zero il nemico attacca.'],
-  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica.'],
+  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, <b>resistono</b> anche a un colore (lo scudo): lì il danno è ×0,7.'],
+  ['🛡️','Indole','Stessa rarità e stesso livello danno la stessa forza. L\'indole decide come: Assalto (più Attacco), Baluardo (più Vita), Precisione (più critici), Stratega (abilità più veloce), Custode (cure migliori), Equilibrio (un po\' di difesa). La trovi sotto il nome in Squadra.'],
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
   ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
   ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
@@ -9587,6 +9594,45 @@ function afPage(){const L=afList().sort((p,q)=>q.v-p.v),D=navS().afs||{};
  document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const[x,y,n]=b.dataset.s.split('|');afScene(x,y,+n)})}
 NEWS.unshift('La Nave: nelle Spedizioni ora partono fino a 4 reclute, che guadagnano esperienza e Affinità. E si possono ordinare per livello, oggetti, classe…');
 
+/* ================= INDOLI (Enrico, 31/12/2026) =================
+   Stessa rarità e stesso livello = stessa forza complessiva: tutti usano la curva più alta (KEYS[4]); la vecchia forza di base nascosta (h.r) non conta più.
+   Tarate con i bot (tools/sim, squadra con una sola indole, boss 15-7 e 30-7, 36 partite): A 25, B 28, P 24, S 25, C 28, E 27 vittorie; mosse medie A 15, P 17, S 17, C 19, E 18, B 20.
+   A cambiare è il carattere: l'indole sposta la forza tra Attacco e Vita (solo la parte del personaggio, non gli oggetti) e aggiunge un vantaggio.
+   In più una sfumatura personale fissa (±4%: chi ha più Attacco ha meno Vita), così due personaggi con la stessa indole non sono identici.
+   Assegnate leggendo biografia, frasi e abilità; chi ha la stessa classe, abilità e passiva riceve indoli diverse.
+   Regola: niente Stratega a chi ha già l'abilità ogni 3 turni (non ci guadagnerebbe). */
+var IND={
+ A:{n:'Assalto',ic:'ic_spada',c:'#ff6a4a',a:1.22,h:.9,d:'Attacco +22%, Vita −10%.'},
+ B:{n:'Baluardo',ic:'ic_scudo',c:'#7ab8ff',a:.84,h:1.2,d:'Vita +20%, Attacco −16%.'},
+ P:{n:'Precisione',ic:'ic_bersaglio',c:'#ffd23a',a:1.04,h:.98,crit:14,d:'Critico +14%, Attacco +4%, Vita −2%.'},
+ S:{n:'Stratega',ic:'ic_cronometro',c:'#c79aff',a:.92,h:.99,cd:1,d:'L\'abilità si ricarica 1 turno prima, Attacco −8%.'},
+ C:{n:'Custode',ic:'ic_cuore',c:'#7dffb0',a:.93,h:1.08,cure:40,d:'Cure della squadra +10%, Vita +8%, Attacco −7%.'},
+ E:{n:'Equilibrio',ic:'ic_squadra',c:'#e8e2ff',a:1,h:1,def:8,d:'Attacco e Vita alla pari, Difesa della squadra +2%.'}};
+var IND_L={
+ A:'brace lagertha gilgamesh axotas wukong talestri antarah kaori malika ix9 iska nancywake caterina ramiro alessandro fioccogiada kollontaj nayeli odoacre olympe dartagnan crisanto agnese',
+ B:'bramante giustiniani artu teofano rosalia cromagn linchong eracle tanit rancore leif grifo sofonisba ida gandhi jackcalloway clelia titocallido mulinello',
+ P:'silvana bradamante guanyu elena margot tomoe sohayato selvaggia vipra galileo cole rashid ilse vera voltaire aurore tancredi albane rubina curie maitreyi',
+ S:'pericle washington cesare cleopatra malinche gorbaciov colombo kennedy dihya khwarizmi leonardo rexvalentine richelieu dhuoda cerulario zhangqian nemo sorghaghtani luigixiv ossidiana arendt',
+ C:'nerea katharina saladino nausicaa teodora cristinabelgiojoso harriet jeanvaljean sherazade catalhoyuk elenaflavia elizabethfry vedovaqing liqingzhao befana',
+ E:'aurea matilde wilson augusto enheduanna mara okuni munchhausen ipazia nia zero ichabod teodolinda elizabethlavenza hiram cavour gulliver simplicius'};
+var IND_OF={};Object.entries(IND_L).forEach(([k,l])=>l.split(' ').forEach(id=>IND_OF[id]=k));
+/* mondi bonus e personaggi futuri senza indole scritta: a rotazione dall'id (mai Stratega con ricarica 3) */
+HEROES.forEach(h=>{if(!IND_OF[h.id])IND_OF[h.id]=(h.sk.cd>3?'ABPSCE':'ABPCE')[indHash(h.id)%(h.sk.cd>3?6:5)];
+ if(IND[IND_OF[h.id]].cd&&!h.skInd){h.sk={...h.sk,cd:Math.max(3,h.sk.cd-1)};h.skInd=1}});
+function indHash(s){let h=11;for(const c of s)h=(h*37+c.charCodeAt(0))>>>0;return h}
+function indOf(h){return IND&&IND_OF?IND[IND_OF[h.id]]||IND.E:null}
+/* moltiplicatori [attacco, vita] della parte del personaggio */
+function indM(h){const I=indOf(h);if(!I)return[1,1];const v=(indHash(h.id+'~')%9-4)/100;return[I.a*(1+v),I.h*(1-v)]}
+/* critico, cure e difesa entrano come quelli degli oggetti */
+{const gs=gearStats;gearStats=function(h){const o=gs(h),I=indOf(h);if(I){o.crit=Math.min(60,o.crit+(I.crit||0));o.cure+=I.cure||0;o.def+=I.def||0}return o}}
+function indTag(h){const I=indOf(h);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
+function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}">${indTag(h)}<small>${esc(I.d)}</small></div>`}
+/* ---- resistenze dei nemici: solo élite e boss, dal capitolo 5, mai nell'Arena (classifiche alla pari). È il colore dell'elemento del nemico, diverso da quello debole ---- */
+var RES_K=.7;
+function foeRes(f){if(!f||!(f.boss||f.elite)||!f.weak||!stage||stage.arena)return null;if(typeof stage.ch==='number'&&stage.ch<5)return null;const e=nfxEl(f);return e===f.weak?resOpp(f.weak):e}
+function resOpp(w){return{water:'fire',fire:'earth',earth:'light',light:'water'}[w]}
+NEWS.unshift('Ogni personaggio ora ha un\'indole: Assalto, Baluardo, Precisione, Stratega, Custode o Equilibrio. A parità di rarità e livello sono tutti ugualmente forti. Attenzione: élite e boss resistono a un colore (lo scudo)');
+
 /* ================= COSE DA COMPRARE CON L'ORO (dic 2026) =================
    1. Ritempra: su ogni oggetto, una statistica secondaria in più scelta a caso (critico, difesa, cure, schivata) fino a 2×grado %;
       ogni nuovo tentativo sullo stesso oggetto costa il 50% in più (dopo 8 tentativi il prezzo smette di salire).
@@ -10494,7 +10540,7 @@ function botSnap(b,w){const x=botX(b,w),R=pwTeam(x),t=botTeam(b,w),r=botRng(b.sd
  return{T,G:{def:Math.round(Math.min(25,x*.3)),dodge:Math.round(Math.min(12,x*.12)),cure:Math.round(x*.3),guard:1,regen:0,evade:0,revive:0}}}
 /* tutte le partite della settimana, con l'ora: [{t, raid:[danni…], vs:[[punti,vinta]…], ff:[ms o 0…]}] */
 const botWk={},RD_BK=860;/* dalla settimana dopo il 31/12/2026 anche loro hanno la Catena Suprema: danni circa doppi */
-function botWeek(b,w){const k=b.i+'-'+w;if(botWk[k])return botWk[k];const r=botRng(b.sd+w*101+7),x=botX(b,w),R=pwTeam(x),S0=(w*7-3)*864e5,out=[],d=botFd(b,w);for(let q=0;q<3;q++)r();
+function botWeek(b,w){const k=b.i+'-'+w;if(botWk[k])return botWk[k];const r=botRng(b.sd+w*101+7),x=botX(b,w),R=pwTeam(x,w<=ARN_W0),S0=(w*7-3)*864e5,out=[],d=botFd(b,w);for(let q=0;q<3;q++)r();
  const mood=.75+.5*r(),wild=()=>Math.exp((r()+r()+r()-1.5)*.55),nMv=[7,8.5,10][d];
  for(let g=0;g<7;g++){const act=Math.min(.97,b.act*mood*(g>4?1.12:1));if(r()>act)continue;const full=b.act>.75,two=r()<.35,L2=w>ARN_W0?botRng(b.sd+w*31+g):null,/* dalla settimana dopo il lancio VS e FF costano energia, senza limite al giorno */lim={raid:w>ARN_W0?5:3,vs:L2?Math.round(3+b.act*9*L2()):5,ff:L2?Math.round(2+b.act*8*L2()):5};
   for(let s=0;s<(two?2:1);s++){const hr=Math.max(0,Math.min(22.9,b.h-1+(s?3+r()*5:0)+(r()-.5)*4)),t=S0+(g+hr/24)*864e5,o={t,raid:[],vs:[],ff:[]};
