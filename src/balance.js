@@ -57,6 +57,11 @@ const EPB={K:19,KB:13,HPN:1.05,HPB:1.7,ATN:.85,ATB:1.15,AF:9,AFB:11,XP1:.75};
 /* dic 2026: un po' più di sfida dal capitolo 6 (al 100% dal 26): nemici +15% vita e +12% attacco */
 const epHard=c=>Math.max(0,Math.min(1,(c-6)/20));/* tarati con i bot (tools/sim): livelli normali vinti quasi sempre, boss vinti dal bot bravo con la squadra in linea, spesso persi due capitoli indietro */
 const epMoves=(c,s,boss)=>{const g=(Math.min(c,104)-4)/100;return boss?12+4*g:(7.5+2.5*g)*[.9,1,1.05,1,1.1,1.12,1.15][Math.min(s,6)]};
+/* ---- taratura dei boss, uno per uno (31/12/2026, tools/sim/tara_boss.py) ----
+   Ogni boss ha effetti diversi e alcune coppie (Sabotaggio + Prosciugare, Silenzio + Scudo) lo rendevano imbattibile: il fattore corregge attacco (k) e vita (√k).
+   Obiettivo per un giocatore attento con la squadra in linea: 78% di vittorie al capitolo 4, che scende fino al 50% al 104;
+   12 punti in meno ogni 10 capitoli («grandi muri»). Solo boss della storia: gli altri modi di gioco non cambiano. Dal capitolo 4 al 104: */
+const BOSSK=[1.15,1.2,1.15,1.05,0.8,0.77,0.85,0.71,0.62,0.67,0.76,0.81,0.91,1.03,1.01,0.86,0.92,0.85,0.84,0.96,0.92,1,1.06,1.14,1.18,1.23,1.17,0.98,0.88,0.93,0.83,0.98,0.94,0.99,1.07,0.98,1.12,1.12,0.92,0.93,0.88,0.91,0.88,0.97,0.93,0.94,1.27,1.11,1,0.88,0.82,0.81,0.83,0.86,0.84,0.91,0.89,1.03,1.03,0.87,0.84,0.79,0.81,0.8,0.84,0.94,0.97,0.96,1.03,1.03,0.91,0.77,0.77,0.75,0.74,0.75,0.85,0.78,0.8,1.07,1.11,0.91,0.88,0.8,0.72,0.8,0.99,1.02,1.02,1,1.1,1.15,1.03,0.85,0.87,0.8,0.88,0.88,0.91,0.81,0.97];
 function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-1,boss=!!st.boss,x=boss?c:c-1+s/N,ref=pwTeam(x),T=epMoves(c,s,boss);
  const w=st.waves,hpTot=T*(boss?EPB.KB:EPB.K)*ref.atk*(boss?EPB.HPB:EPB.HPN)*(1+.15*epHard(c));
  let sh=w.map(x=>x.reduce((a,f)=>a+f.hp,0));const sum=sh.reduce((a,b)=>a+b,0);sh=sh.map(v=>v/sum);
@@ -64,6 +69,7 @@ function epBal(st,N,cc,ss){const c=cc||st.ch,s=ss!=null?ss:+st.id.split('-')[1]-
  w.forEach((y,k)=>{const ws=y.reduce((a,f)=>a+f.hp,0);y.forEach(f=>{f.hp=Math.max(100,Math.round(hpTot*sh[k]*f.hp/ws/50)*50)})});
  const dC=(1+.4*(c-4)/100)*(boss?EPB.ATB:EPB.ATN)*(1+.12*epHard(c));
  w.flat().forEach(f=>{const e=EN[f.k],hf=e.boss?.16:e.elite?.1:.06;f.atk=Math.max(10,Math.round(hf*dC*(boss?EPB.AFB:EPB.AF)*ref.hp*f.cd/10/10)*10);f.def=e.boss?Math.round(ref.atk*.5):e.elite?Math.round(ref.atk*.25):0});
+ if(boss&&cc==null){const k=BOSSK[c-4]||1;w.flat().forEach(f=>{f.hp=Math.max(100,Math.round(f.hp*Math.sqrt(k)/50)*50);f.atk=Math.max(10,Math.round(f.atk*k/10)*10)})}
  st.T=T;st.par=Math.ceil(T*1.3);
  /* esperienza: la prima vittoria porta il 75% della crescita prevista per quel livello; il resto arriva dalle ripetizioni e dagli altri modi di giocare */
  const L0=pwI(PW.L,c-1+s/N),L1=pwI(PW.L,c-1+(s+1)/N);st.exp=Math.max(50,Math.round(EPB.XP1*(xpTo(L1)-xpTo(L0))/10)*10)}

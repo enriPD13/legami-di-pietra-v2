@@ -155,7 +155,7 @@ function nfxDo(k,f){const tE=teamEls();
  else if(k==='tint'){const w=f.weak||tE[0];const L=nfxGems(g=>g.t==='n'&&g.el===w).slice(0,6);L.forEach(p=>{const o=ELS.filter(e=>e!==w);G(p).el=o[Math.random()*o.length|0];burst(cx(p[0]),cy(...p),'#fff',8,3)})}
  else if(k==='eclipse'){const el=f.weak&&tE.includes(f.weak)?f.weak:tE[Math.random()*tE.length|0];BF.ecl={el,n:2};float(240,470,'Eclissi: '+EL[el].n,'#bbb',1)}
  else if(k==='theft'){nfxGems(g=>(g.t==='r'||g.t==='s')).slice(0,3).forEach(p=>{const g=G(p);g.t='n';delete g.k;delete g.sup;g.el=ELS[Math.random()*4|0];burst(cx(p[0]),cy(...p),'#ffd36a',12,4)})}
- else if(k==='sabot'){const s=nfxGems(g=>g.t==='s')[0]||nfxGems()[0];if(s){const g=G(s);g.t='n';delete g.k;delete g.sup;g.el=g.el||ELS[Math.random()*4|0];g.bn=3}}
+ else if(k==='sabot'){const s=nfxGems(g=>g.t==='s')[0]||nfxGems()[0];if(s){const g=G(s);g.t='n';delete g.k;delete g.sup;g.el=g.el||ELS[Math.random()*4|0];g.bn=4}}
  else if(k==='quake'){const L=nfxGems(g=>g.t==='n'),cols=shuffle2(L.map(p=>G(p).el));L.forEach((p,i)=>G(p).el=cols[i]);shake=18}
  else if(k==='vortex'){const ok=CELLS.filter(p=>nb(...p).filter(q=>CELLS.some(z=>same(z,q))).length===6),c0=ok[Math.random()*ok.length|0];if(c0){const ring=nb(...c0).map(q=>[q,Math.atan2(cy(...q)-cy(...c0),cx(q[0])-cx(c0[0]))]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]),gs=ring.map(G);ring.forEach((q,i)=>{grid[q[0]][q[1]]=gs[(i+5)%6]})}}
  else if(k==='flip'){for(let c=0;c<COLS;c++)grid[c].reverse();shake=10}
@@ -163,7 +163,7 @@ function nfxDo(k,f){const tE=teamEls();
  else if(k==='longc')BF.min={v:4,n:2};
  else if(k==='shortc')BF.max={v:6,n:2};
  else if(k==='silence'){const el=tE[Math.random()*tE.length|0];BF.sil={el,n:1};float(240,470,'Silenzio: '+EL[el].n,'#bbb',1)}
- else if(k==='drain')TEAM.forEach(u=>{if(u.sp<1){u.spc=Math.floor((u.spc||0)*.6);u.sp=Math.max(0,(u.sp||0)*.6)}});
+ else if(k==='drain')TEAM.forEach(u=>{if(u.sp<1){u.spc=Math.floor((u.spc||0)*.8);u.sp=Math.max(0,(u.sp||0)*.8)}});
  else if(k==='slow')TEAM.forEach(u=>{u.cd=(u.cd||0)+1;(u.ab||[]).forEach(a=>a.c++)})}
 /* ---- disegno sulle gemme (ctx già al centro della gemma) ---- */
 function nfxDraw(g){const f=g.fx;
