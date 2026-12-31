@@ -98,7 +98,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage${mr>=7?' gsmax':''}" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
-  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
+  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
     ${lst.length<=8?`<div class="gdots">${lst.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div>`:`<div class="gdots"><span class="gcount">${li+1} / ${lst.length}</span></div>`}</div>
@@ -167,7 +167,6 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
  else if(act==='awake'){const r=awDo(h);if(!r){toast('Oro insufficiente');return}save();setGold();toast(h.name+' si risveglia: livello '+st.lv+'!')}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
- else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
  else if(act==='gauto'){const n=autoEquip(h);save();toast(n?h.name+': '+n+(n>1?' oggetti cambiati':' oggetto cambiato'):h.name+' indossa già il meglio che hai')}
  else if(act==='goff'){st.eq=st.eq.map(()=>null);save();toast('Equipaggiamento tolto a '+h.name)}

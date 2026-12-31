@@ -153,22 +153,25 @@ function dragonDivine(ch,re){/* re: rivista dal menu Trama, senza desiderio */re
   <div class="dbox"><b>Splendore · il Drago dei Desideri</b><p id="dtx"></p><span class="nx" id="dnx"></span></div></div>`;
  ov.classList.add('on');const dv=ov.querySelector('.divine'),step=()=>{if(i>=lines.length){dv.onclick=null;res();return}$('dtx').textContent=lines[i++];$('dnx').textContent=i<lines.length?'Tocca per continuare ▸':re?'Tocca per tornare alla Trama':'Tocca per esprimere il desiderio ✦'};
  setTimeout(()=>{step();dv.onclick=step},900)})}
+/* oggetti dei set del capitolo c (o dell'ultimo prima che ne ha); nei capitoli 1-3 quelli rari dei vecchi mondi */
+function chItems(c){c=Math.floor(c);for(let k=Math.min(103,c);k>=4;k--){const l=ITEMS.filter(i=>i.c===k&&i.set&&!i.ev);if(l.length)return l}return ITEMS.filter(i=>i.w===Math.min(11,Math.max(1,c))&&i.rare)}
 /* premi del desiderio: rari e rarissimi, scalati sul capitolo */
 function wishPool(ch){ch=ch||1;const own=HEROES.filter(owned),c=ensureC(),pick=a=>a[Math.random()*a.length|0],out=[];
- const gLo=ch<=2?3:ch<=5?4:5,gHi=ch<=2?4:5,dv=m=>Math.round((50+ch*22)*m/10)*10,gd=Math.round((1500+ch*1200)/100)*100;
+ const gLo=ch<=2?3:ch<=5?4:5,gHi=ch<=2?4:5,dv=m=>Math.round((50+ch*22)*m/10)*10,gd=Math.round((1500+ch*1200)/100)*100,
+  rk=Math.max(2,Math.min(3,Math.round(pwI(PW.R,ch))-2)),its=chItems(ch);/* carte di un personaggio posseduto già R/SR (da metà storia SR/UR); oggetti del capitolo */
  const tries=[[2+ch*.6,()=>{const v=typeof v1Pick==='function'&&v1Pick();return v&&{card:v,tag:'Rarissima',r:9}}],
-  [6+ch,()=>({card:CARD['c:'+pick(own).id],tag:'Rarissima',r:8})],
-  [16,()=>({card:CARD['x:'+pick(own).id],tag:'Rara',r:7})],
-  [14,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch)&&i.rare)).id],tag:'Rarissima',r:8})],
-  [20,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch+1)&&!i.rare)).id],tag:'Rara',r:6})],
+  [Math.min(20,6+ch),()=>({card:CARD['h:'+pick(own).id],rk:rk+1,tag:'Rarissima',r:8})],
+  [16,()=>({card:CARD['h:'+pick(own).id],rk,tag:'Rara',r:7})],
+  [14,()=>({card:CARD['i:'+pick(its).id],rk:2,tag:'Rarissima',r:8})],
+  [20,()=>({card:CARD['i:'+pick(its).id],rk:1,tag:'Rara',r:6})],
   [16,()=>{const m=pick([1,1.5,2.4]),v=dv(m);return{k:'dia',v,t:v+' Diamanti',ic:'dia',tag:m>2?'Rarissima':'Rara',r:m>2?8:6}}],
   [12,()=>{const v=5+ch;return{k:'whg',v,t:v+' Clessidre d\'argento',ic:'whg',tag:'Rara',r:6}}],
   [10,()=>({k:'gold',v:gd,t:gd.toLocaleString('it-IT')+' Oro',ic:'gold',tag:'Rara',r:6})]];
  const tot=tries.reduce((a,t)=>a+t[0],0);let guard=0;
  while(out.length<3&&guard++<60){let x=Math.random()*tot,f=null;for(const t of tries){x-=t[0];if(x<0){f=t[1];break}}const r=f&&f();if(!r)continue;const key=r.card?r.card.id:r.k;if(out.some(o=>(o.card?o.card.id:o.k)===key))continue;out.push(r)}
  return out}
-function wishFace(o){return o.card?cardFace(o.card):`<div class="cc r${o.r} wcur"><span class="ci-img" style="background-image:url(img/rw_${o.ic}.jpg)"></span><b class="cn">${esc(o.t)}</b><span class="cr">${o.tag==='Rarissima'?'★★':'★'}</span></div>`}
-function wishGive(o){if(o.card){const g=grant(o.card);if(typeof clPts==='function'&&g.isNew){}}else if(o.k==='dia')addDia(o.v);else if(o.k==='whg')ensureC().whg+=o.v;else if(o.k==='gold')S.gold+=o.v;save();setGold()}
+function wishFace(o){return o.card?cardFace(o.card,{rk:o.rk}):`<div class="cc r${o.r} wcur"><span class="ci-img" style="background-image:url(img/rw_${o.ic}.jpg)"></span><b class="cn">${esc(o.t)}</b><span class="cr">${o.tag==='Rarissima'?'★★':'★'}</span></div>`}
+function wishGive(o){if(o.card&&o.rk&&o.card.t==='hero'){const h=HERO[o.card.hero];rkSet(h,'h',o.rk,rkCounts(h,'h')[o.rk]+1)}else if(o.card){grant(o.card);if(o.rk&&o.card.t==='item')S.inv[S.inv.length-1].s=o.rk}else if(o.k==='dia')addDia(o.v);else if(o.k==='whg')ensureC().whg+=o.v;else if(o.k==='gold')S.gold+=o.v;save();setGold()}
 function dragonWish(ch){return new Promise(res=>{const ov=$('pkov'),pool=wishPool(ch);ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="wish"><div class="wdrag" style="background-image:url(img/pt_splendore.jpg)"></div><h2>Il desiderio di Splendore</h2><p class="wsub">Capitolo ${ch} · sette stelle del dragone</p><p class="note">Tre carte coperte. Ne puoi scegliere una sola: le altre le tiene lui, naturalmente.</p>
   <div class="wrow">${pool.map((o,i)=>`<button type="button" class="wc" data-i="${i}"><span class="wcin"><span class="wback"><i>✦</i></span><span class="wfront">${wishFace(o)}<em class="wtag ${o.tag==='Rarissima'?'r2':''}">${o.tag}</em></span></span></button>`).join('')}</div>
@@ -176,7 +179,7 @@ function dragonWish(ch){return new Promise(res=>{const ov=$('pkov'),pool=wishPoo
  ov.classList.add('on');let done=false;
  ov.querySelectorAll('.wc').forEach(b=>b.onclick=()=>{if(done)return;done=true;const i=+b.dataset.i,o=pool[i];wishGive(o);S.wish=S.wish||{};S.wish[ch]=1;save();
   b.classList.add('flip','sel');if(typeof burstFx==='function')burstFx(ov,b.getBoundingClientRect(),'#ffd36b',30,.4);
-  setTimeout(()=>{ov.querySelectorAll('.wc:not(.sel)').forEach(x=>x.classList.add('flip','miss'));$('wok').hidden=false;toast((o.card?o.card.n:o.t)+' ottenuto!')},900)});
+  setTimeout(()=>{ov.querySelectorAll('.wc:not(.sel)').forEach(x=>x.classList.add('flip','miss'));$('wok').hidden=false;toast(o.card?'Ottieni: '+o.card.n+(o.rk?' '+RK[o.rk].k:''):o.t+' ottenuto!')},900)});
  $('wok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';res()}})}
 async function dragonScene(ch){$('over').classList.remove('on');await dragonDivine(ch);await dragonWish(ch);$('over').classList.add('on')}
 /* parte dopo una vittoria che completa le 21 stelle del capitolo, quando la schermata di vittoria è pronta */

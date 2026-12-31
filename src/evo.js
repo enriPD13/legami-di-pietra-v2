@@ -1,20 +1,9 @@
 /* ================= EVOLUZIONE DELLE CARTE E SOSTITUZIONI =================
-   Personaggi: ogni carta (★ Illustrazione, ★★★ Immersiva, ♛ Corona) conta come copia.
-   Le copie extra si fondono per far salire l'evoluzione (1 → 7):
-   ogni grado aggiunge un effetto alla carta, come nei giochi di carte digitali (fuori cornice, 3D, animata, lamina, crepitio, infinita).
-   La versione "in campo" è quella usata dalla squadra: una versione più rara dà più statistiche.
+   Personaggi: due carte della stessa rarità si fondono nella successiva, da Comune (C) a LMAX (vedi rkCounts/doFuse in game.js).
    Oggetti: due esemplari con le stesse stelle si fondono in uno con una stella in più (fino a 3 stelle). */
-const EVFX=['','Bordo luminoso','Profondità 3D','Riflesso animato','Nome in lamina','Crepitio','Infinita'];
-/* copie extra di un personaggio: di ogni versione posseduta se ne tiene una */
-function heroSpare(h){const c=ensureC();return VORD.reduce((a,v)=>a+Math.max(0,(c.cards[v+':'+h.id]||0)-1)*VER[v].v,0)}
-function heroCopies(h){const c=ensureC();return VORD.reduce((a,v)=>a+(c.cards[v+':'+h.id]||0),0)}
 /* «Evolvi!» = c'è almeno una fusione possibile (2 copie della stessa rarità + oro), linea base o Variante.
-   Il vecchio sistema a gradi (heroSpare) contava anche copie di versioni non più usate e dava falsi avvisi. */
+*/
 function canEvolve(h){if(!owned(h))return false;return['h','v'].some(l=>{for(let r=0;r<RKMAX;r++)if(canFuse(h,l,r))return true;return false})}
-function canEvolveOld(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
-function doEvolve(h){const e=hev(h);if(!canEvolveOld(h))return false;const c=ensureC();let need=EVC[e];
- for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
- S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
 const ISCOPY=[2,2,2,2,2,2,2],ISGOLD=[50,150,500,1500,5000,15000,50000];
 const itemCopies=id=>S.inv.filter(x=>x.id===id).length;
@@ -42,10 +31,13 @@ function offersHTML(list,pre){return list.length?`<div class="offers"><b>Puoi mi
 function bindOffers(root,list,pre,after){root.querySelectorAll('[data-offer^="'+pre+'"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=list[+b.dataset.offer.slice(pre.length)];o.f();b.disabled=true;b.textContent='✓ '+o.t;if(after)after()})}
 /* vecchi salvataggi: le copie accumulate diventano carte nell'album; ogni personaggio posseduto ha almeno la sua carta */
 HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();if(st.dup){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+st.dup;st.dup=0}if(owned(h)&&!c.cards['h:'+h.id]&&!(st.rk||[]).some(n=>n>0))c.cards['h:'+h.id]=1});save();
+/* Immersiva (x:) e Corona (c:) non esistono più: fino al 31/12/2026 uscivano ancora dal Desiderio di Splendore senza servire a niente.
+   A ogni avvio (anche dopo un salvataggio ripreso dal cloud) quelle rimaste diventano copie Comuni: 3 e 6 */
+(()=>{const c=ensureC().cards;let n=0;Object.keys(c).forEach(k=>{const m=/^([xc]):(.+)$/.exec(k);if(!m)return;const v=(c[k]||0)*(m[1]==='x'?3:6);delete c[k];if(v&&HERO[m[2]]){c['h:'+m[2]]=(c['h:'+m[2]]||0)+v;n+=v}});
+ if(n){save();setTimeout(()=>toast('Vecchie carte Corona e Immersiva cambiate in '+n+' copie Comuni: ora si possono fondere'),2500)}})();
 /* passaggio alle rarità (una volta): l'evoluzione raggiunta diventa la rarità (E2 → NC … E7 → L),
-   le copie di Immersiva e Corona (messe da parte) tornano Comuni secondo il loro valore */
+*/
 if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[0,0,0,0,0,0,0,0];st.rkv=st.rkv||[0,0,0,0,0,0,0,0];
-  ['x','c'].forEach(v=>{const n=c.cards[v+':'+h.id]||0;if(n){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+n*VER[v].v;c.cards[v+':'+h.id]=0}});
   const e=Math.min(6,st.ev||0);if(e>0&&owned(h)){st.rk[e]=1;c.cards['h:'+h.id]=Math.max(0,(c.cards['h:'+h.id]||0)-1)}st.ev=0;
   if(st.ver==='x'||st.ver==='c')st.ver='h'});S.inv.forEach(x=>{if((x.s||0)>RKMAX)x.s=RKMAX});S.rk2=1;save()}
 /* reclute entrate oltre il tetto della loro rarità (prima prendevano il livello medio della squadra): si riportano al tetto (Comune = 30) */

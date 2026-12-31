@@ -19,5 +19,11 @@ async def m():
   r=await pg.evaluate("c=>__ev(c)",CHECK);print('carte:',r)
   import json;d=json.loads(r)
   if d['n'] or d['bestiario_mancante']:e.append('carte senza busta o nemici senza carta')
+  # 31/12/2026: Corona e Immersiva non esistono più; il Desiderio dà carte R+ e oggetti del capitolo
+  w=await pg.evaluate("c=>__ev(c)","JSON.stringify([CARDS.filter(c=>/^[xc]:/.test(c.id)).length,[...Array(200)].flatMap(()=>wishPool(60)).filter(x=>x.card&&(x.card.id[0]==='h'&&x.rk<2||x.card.t==='item'&&ITEM[x.card.item].c!==60)).length])")
+  if w!='[0,0]':e.append('desiderio o carte vecchie: '+w)
+  await pg.evaluate("c=>{__ev(c)}","ensureC().cards['c:brace']=1;ensureC().cards['x:brace']=1;save();window.B0=0");n0=await pg.evaluate("c=>__ev(c)","ensureC().cards['h:brace']||0");await pg.reload();await pg.wait_for_timeout(900)
+  n1=await pg.evaluate("c=>__ev(c)","ensureC().cards['c:brace']==null&&ensureC().cards['h:brace']")
+  if n1!=n0+9:e.append('rimborso Corona/Immersiva: %s -> %s'%(n0,n1))
   print('err',e);await b.close()
 asyncio.run(m())

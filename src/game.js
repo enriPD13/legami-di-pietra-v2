@@ -103,7 +103,7 @@ const heroByEl=el=>HEROES.find(h=>h.el===el);
 /* evoluzione a duplicati (come nei giochi di carte collezionabili): copie + oro; ogni grado aumenta le statistiche e cambia la cornice */
 const EVN=[1,2,3,4,5,6,7].map(n=>'Evoluzione '+n),EVC=[5,10,20,30,40,50],EVG=[2500,10000,20000,30000,40000,50000],EVM=[1,1.08,1.17,1.27,1.38,1.5,1.65];
 const hev=h=>(S.heroes[h.id]&&S.heroes[h.id].ev)||0;
-const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''},x:{r:7,n:'Immersiva',b:1.1,v:3,fx:'holo'},c:{r:8,n:'Corona',b:1.2,v:6,fx:'gold'}},VORD=['h','x','c'];
+const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''}},VORD=['h'];
 const hver=h=>'h';/* una sola carta per personaggio: le varianti sono costumi (costumi.js) */
 const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
 /* ===== RARITÀ DELLE CARTE (eroi, reclute, varianti e oggetti) =====
@@ -497,8 +497,8 @@ function cardHTML(h,line,rr){line=line||(hver(h)==='v'?'v':'h');const r=rr!=null
 /* album delle figurine: categorie per elemento, scheda grande, immagine a schermo intero */
 const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
 /* vocabolario unico delle carte personaggio:
-   Livello (1-30, esperienza) · Rarità (fissa: Bronzo…Platino) · Evoluzione (1-7, si fondono copie: unica progressione della carta)
-   · Versione (Illustrazione, Immersiva, Corona, Variante 1: collezione, simboli ★ ♛ ✦) · Potenza = il risultato di tutto */
+Livello (esperienza e oro) · Rarità (da C a LMAX, si fondono copie: unica progressione della carta) · Costume (aspetto e piccolo bonus)
+   · Forza di base (h.r 1-4: curva di crescita, vedi KEYS) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
 function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
@@ -588,7 +588,7 @@ function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,
 $('oQuest').onclick=()=>show('map');
 document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('Prossimamente: nel gioco originale era una modalità online'));
 document.querySelectorAll('[data-side=missions]').forEach(b=>b.onclick=()=>{const rows=Object.entries(CHAPTERS).map(([c,ch])=>{const ss=STAGES.filter(s=>s.ch==c&&!s.world),st=ss.reduce((a,s)=>a+(S.stars[s.id]||0),0);return`<li>${esc(ch.n)}<b>${st} / ${ss.length*3} ★</b></li>`}).join('');
- $('modalBox').innerHTML=`<h2>Missioni</h2><ul class="rew" style="max-width:none">${rows}<li>Personaggi reclutati<b>${HEROES.filter(owned).length} / ${HEROES.length}</b></li><li>Personaggi evoluti<b>${HEROES.filter(h=>hev(h)>0).length}</b></li><li>Oggetti posseduti<b>${S.inv.length}</b></li></ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
+ $('modalBox').innerHTML=`<h2>Missioni</h2><ul class="rew" style="max-width:none">${rows}<li>Personaggi reclutati<b>${HEROES.filter(owned).length} / ${HEROES.length}</b></li><li>Personaggi almeno Super rari<b>${HEROES.filter(h=>owned(h)&&hrk(h)>=3).length}</b></li><li>Oggetti posseduti<b>${S.inv.length}</b></li></ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
 document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('modalBox').innerHTML=`<h2>Avvisi</h2><ul class="rew" style="max-width:none">${newsNow().map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;

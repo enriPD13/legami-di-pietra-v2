@@ -516,7 +516,7 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 /* ---- pagina Squadra: vetrina dell'eroe con 8 slot (ispirata agli inventari dei giochi d'azione mobile) ---- */
 .gstage{--c:#e8b85a;position:relative;margin:-4px -2px 10px;padding:10px 8px 12px;border-radius:20px;overflow:hidden;
  background:radial-gradient(120% 70% at 50% 42%,color-mix(in srgb,var(--c) 30%,#3a2a5c) 0%,#2a1d4f 45%,#160e2c 100%);border:1.5px solid #e8b85a88;box-shadow:inset 0 0 0 3px #0003,0 6px 18px #0007}
-.ghead{display:flex;align-items:center;gap:8px;margin-bottom:6px}.ghead>div{flex:1;min-width:0;text-align:center}.ghead b{display:block;font:900 20px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #000a;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}.ghead small{color:#e9e3ffcc;font-size:11.5px}
+.ghrk{font-style:normal;font-weight:900}.ghead{display:flex;align-items:center;gap:8px;margin-bottom:6px}.ghead>div{flex:1;min-width:0;text-align:center}.ghead b{display:block;font:900 20px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #000a;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}.ghead small{color:#e9e3ffcc;font-size:11.5px}
 .glv{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(#6fb6ff,#1f4fa8);border:2px solid #cfe6ff;font:900 16px Nunito;color:#fff;text-shadow:0 1px 0 #0008;box-shadow:0 2px 6px #0008}
 .gpos{flex:none;max-width:84px;font:800 10px/1.2 Nunito;color:#2a1a05;background:linear-gradient(#ffe7a8,#d99c32);padding:4px 7px;border-radius:10px;text-align:center}
 .gmain{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:6px;align-items:center}
@@ -888,7 +888,7 @@ body.full nav{background:linear-gradient(#120b2200,#120b2299 45%)!important;bord
 .wback i{font-style:normal;font-size:40px;color:#fff;text-shadow:0 0 12px #fff}
 .wfront{transform:rotateY(180deg)}.wfront .cc{width:100%;height:100%}
 .wc.miss{opacity:.45;filter:grayscale(.6)}.wc.sel .wfront{box-shadow:0 0 0 3px #ffd36b,0 0 30px #ffd36b}
-.wtag{position:absolute;left:50%;top:6px;transform:translateX(-50%);font:900 10px Nunito;font-style:normal;padding:1px 8px;border-radius:8px;background:#2f8fff;color:#fff;z-index:3}.wtag.r2{background:linear-gradient(90deg,#ff6ad5,#ffb800)}
+.wfront .wtag{top:auto;bottom:46px}.wtag{position:absolute;left:50%;top:6px;transform:translateX(-50%);font:900 10px Nunito;font-style:normal;padding:1px 8px;border-radius:8px;background:#2f8fff;color:#fff;z-index:3}.wtag.r2{background:linear-gradient(90deg,#ff6ad5,#ffb800)}
 .wcur .ci-img{background-size:cover}
 .orbic{width:68%;height:68%;object-fit:contain;filter:drop-shadow(0 4px 4px #0008);pointer-events:none}
 .divine{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fff6d0 0%,#ffcf5a 22%,#7a4a10 60%,#140a02 100%);cursor:pointer}
@@ -2286,10 +2286,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1180 · aggiornato il 31/12/2026 11:21</div>
+<div id="verTag">v2.1181 · aggiornato il 31/12/2026 11:42</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231112139';if(location.protocol==='file:')return;
+(function(){var B='20261231114251';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2442,7 +2442,7 @@ const heroByEl=el=>HEROES.find(h=>h.el===el);
 /* evoluzione a duplicati (come nei giochi di carte collezionabili): copie + oro; ogni grado aumenta le statistiche e cambia la cornice */
 const EVN=[1,2,3,4,5,6,7].map(n=>'Evoluzione '+n),EVC=[5,10,20,30,40,50],EVG=[2500,10000,20000,30000,40000,50000],EVM=[1,1.08,1.17,1.27,1.38,1.5,1.65];
 const hev=h=>(S.heroes[h.id]&&S.heroes[h.id].ev)||0;
-const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''},x:{r:7,n:'Immersiva',b:1.1,v:3,fx:'holo'},c:{r:8,n:'Corona',b:1.2,v:6,fx:'gold'}},VORD=['h','x','c'];
+const VER={h:{r:5,n:'Illustrazione',b:1,v:1,fx:''}},VORD=['h'];
 const hver=h=>'h';/* una sola carta per personaggio: le varianti sono costumi (costumi.js) */
 const evCls=n=>Array.from({length:n},(_,i)=>' e'+(i+1)).join('')+(n?' ev'+n:'');
 /* ===== RARITÀ DELLE CARTE (eroi, reclute, varianti e oggetti) =====
@@ -4199,8 +4199,8 @@ function cardHTML(h,line,rr){line=line||(hver(h)==='v'?'v':'h');const r=rr!=null
 /* album delle figurine: categorie per elemento, scheda grande, immagine a schermo intero */
 const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
 /* vocabolario unico delle carte personaggio:
-   Livello (1-30, esperienza) · Rarità (fissa: Bronzo…Platino) · Evoluzione (1-7, si fondono copie: unica progressione della carta)
-   · Versione (Illustrazione, Immersiva, Corona, Variante 1: collezione, simboli ★ ♛ ✦) · Potenza = il risultato di tutto */
+Livello (esperienza e oro) · Rarità (da C a LMAX, si fondono copie: unica progressione della carta) · Costume (aspetto e piccolo bonus)
+   · Forza di base (h.r 1-4: curva di crescita, vedi KEYS) · Potenza = il risultato di tutto */
 const evBadge=h=>`<span class="evb" style="--gc:${typeof GRADEC!=='undefined'?GRADEC[Math.min(6,hev(h))]:'#fff'}">E${hev(h)+1}</span>`;
 function potenza(h){const s=stats(h);return Math.round(s.atk*5+s.hp/8)}
 function potLine(h){const p=[],r=hrk(h);if(r)p.push(`${RK[r].n} +${Math.round((RKM[r]-1)*100)}%`);if(typeof cosM==='function'&&cosM(h)>1)p.push(`${cosName(h)} +${Math.round((cosM(h)-1)*100)}%`);return`<div class="potb"><span>Potenza</span><b>${potenza(h).toLocaleString('it-IT')}</b><small>Liv. ${S.heroes[h.id].lv} /${lvCap(h)}${p.length?' · '+p.join(' · '):''}</small></div>`}
@@ -4290,7 +4290,7 @@ function renderLobby(){const MAIN=STAGES.filter(s=>!s.world),tot=MAIN.reduce((a,
 $('oQuest').onclick=()=>show('map');
 document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('Prossimamente: nel gioco originale era una modalità online'));
 document.querySelectorAll('[data-side=missions]').forEach(b=>b.onclick=()=>{const rows=Object.entries(CHAPTERS).map(([c,ch])=>{const ss=STAGES.filter(s=>s.ch==c&&!s.world),st=ss.reduce((a,s)=>a+(S.stars[s.id]||0),0);return`<li>${esc(ch.n)}<b>${st} / ${ss.length*3} ★</b></li>`}).join('');
- $('modalBox').innerHTML=`<h2>Missioni</h2><ul class="rew" style="max-width:none">${rows}<li>Personaggi reclutati<b>${HEROES.filter(owned).length} / ${HEROES.length}</b></li><li>Personaggi evoluti<b>${HEROES.filter(h=>hev(h)>0).length}</b></li><li>Oggetti posseduti<b>${S.inv.length}</b></li></ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
+ $('modalBox').innerHTML=`<h2>Missioni</h2><ul class="rew" style="max-width:none">${rows}<li>Personaggi reclutati<b>${HEROES.filter(owned).length} / ${HEROES.length}</b></li><li>Personaggi almeno Super rari<b>${HEROES.filter(h=>owned(h)&&hrk(h)>=3).length}</b></li><li>Oggetti posseduti<b>${S.inv.length}</b></li></ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
 document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('modalBox').innerHTML=`<h2>Avvisi</h2><ul class="rew" style="max-width:none">${newsNow().map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="row2"><button type="button" class="btn" id="cls">Chiudi</button></div>`;$('modal').classList.add('on');$('cls').onclick=closeModal});
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
@@ -4336,12 +4336,8 @@ function addCard(c){CARDS.push(c);CARD[c.id]=c}
    addCard({id:'m:'+k,t:e.boss?'boss':'mob',r:e.boss?3:1,n:e.n,img:'img/spr_'+e.img+'.webp?v=21',pack:[p],ch,cat:'best'})})});
  ITEMS.forEach(it=>addCard({id:'i:'+it.id,t:'item',r:it.g<=2?2:it.g===3?3:4,n:it.n,item:it.id,img:ITEM_ART.has(it.id)?'img/item_'+it.id+'.jpg':null,pack:it.c?[]:['valle','antichi','futuri'],cat:'item'}));
  const HP={brace:'valle',silvana:'valle',aurea:'antichi',nerea:'futuri',bramante:'valle',cesare:'antichi',cleopatra:'antichi',elena:'antichi',tomoe:'antichi',kaori:'futuri',rancore:'futuri',vipra:'futuri',ix9:'futuri'};
- HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:h.rc?['valle','antichi','futuri']:[HP[h.id]],cat:'hero'});
-  /* Immersiva e Corona messe da parte per ora: esistono ma non escono e non si vedono */
-  addCard({id:'x:'+h.id,t:'hero',r:7,n:h.name+' · immersiva',hero:h.id,img:A[h.card||h.chibi],pack:[],cat:'off',fx:'holo'});
-  addCard({id:'c:'+h.id,t:'hero',r:8,n:h.name+' · corona',hero:h.id,img:A[h.card||h.chibi],pack:[],cat:'off',fx:'gold'})});
+ HEROES.forEach(h=>{addCard({id:'h:'+h.id,t:'hero',r:5,n:h.name,hero:h.id,img:A[h.card||h.chibi],pack:h.guest?[]:h.rc?['valle','antichi','futuri']:[HP[h.id]],cat:'hero'});});
  [['lumen','Gufo Lumen','valle'],['collezionista','Il Collezionista','antichi'],['gnocco','Gnocco','futuri']].forEach(([k,n,p])=>addCard({id:'p:'+k,t:'npc',r:6,n,img:'img/pt_'+k+'.jpg',pack:[p],cat:'spec'}))})();
-const HERO_EXP={5:400,7:1500,8:4000},HERO_DUP={5:2,7:6,8:12};
 /* le carte di un personaggio escono dalle buste solo dopo averlo reclutato nella storia */
 const cardOk=c=>c.cat!=='off'&&(c.t!=='hero'||owned(HERO[c.hero]));
 /* ---- stato ---- */
@@ -4365,7 +4361,7 @@ function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof 
  return{isNew,note}}
 /* ---- disegno carta ---- */
 function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
- const isVar=/^[vank]:/.test(card.id),rkx=isVar?-1:card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
+ const isVar=/^[vank]:/.test(card.id),rkx=o.rk!=null?o.rk:isVar?-1:card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
  return`<div class="cc r${isVar?7:card.r}${isVar?' fx-holo':card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar||(card.r>=5&&card.r<=7)?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
 let packSel=0,bTimer=null;
@@ -4481,22 +4477,11 @@ function shopHTML(k){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
  return`<p class="note shn">Merce della settimana · cambia tra ${days} ${days===1?'giorno':'giorni'}. Ogni carta si compra più volte: Comune 10, Non comune 8, Rara 6, Super rara 4, Ultra rara 2, dalla Mitica in su 1.</p>${k?sec({h:'Carte personaggio',i:'Equipaggiamento',c:'Carte da collezione'}[k],k):sec('Carte personaggio','h')+sec('Equipaggiamento','i')+sec('Carte da collezione','c')}`}
 
 /* ================= EVOLUZIONE DELLE CARTE E SOSTITUZIONI =================
-   Personaggi: ogni carta (★ Illustrazione, ★★★ Immersiva, ♛ Corona) conta come copia.
-   Le copie extra si fondono per far salire l'evoluzione (1 → 7):
-   ogni grado aggiunge un effetto alla carta, come nei giochi di carte digitali (fuori cornice, 3D, animata, lamina, crepitio, infinita).
-   La versione "in campo" è quella usata dalla squadra: una versione più rara dà più statistiche.
+   Personaggi: due carte della stessa rarità si fondono nella successiva, da Comune (C) a LMAX (vedi rkCounts/doFuse in game.js).
    Oggetti: due esemplari con le stesse stelle si fondono in uno con una stella in più (fino a 3 stelle). */
-const EVFX=['','Bordo luminoso','Profondità 3D','Riflesso animato','Nome in lamina','Crepitio','Infinita'];
-/* copie extra di un personaggio: di ogni versione posseduta se ne tiene una */
-function heroSpare(h){const c=ensureC();return VORD.reduce((a,v)=>a+Math.max(0,(c.cards[v+':'+h.id]||0)-1)*VER[v].v,0)}
-function heroCopies(h){const c=ensureC();return VORD.reduce((a,v)=>a+(c.cards[v+':'+h.id]||0),0)}
 /* «Evolvi!» = c'è almeno una fusione possibile (2 copie della stessa rarità + oro), linea base o Variante.
-   Il vecchio sistema a gradi (heroSpare) contava anche copie di versioni non più usate e dava falsi avvisi. */
+*/
 function canEvolve(h){if(!owned(h))return false;return['h','v'].some(l=>{for(let r=0;r<RKMAX;r++)if(canFuse(h,l,r))return true;return false})}
-function canEvolveOld(h){const e=hev(h);return e<6&&heroSpare(h)>=EVC[e]&&S.gold>=EVG[e]}
-function doEvolve(h){const e=hev(h);if(!canEvolveOld(h))return false;const c=ensureC();let need=EVC[e];
- for(const v of VORD){const k=v+':'+h.id;while(need>0&&(c.cards[k]||0)>1){c.cards[k]--;need-=VER[v].v}}
- S.gold-=EVG[e];S.heroes[h.id].ev=e+1;save();setGold();return true}
 /* oggetti: stelle per esemplare, copie = esemplari uguali nell'inventario */
 const ISCOPY=[2,2,2,2,2,2,2],ISGOLD=[50,150,500,1500,5000,15000,50000];
 const itemCopies=id=>S.inv.filter(x=>x.id===id).length;
@@ -4524,10 +4509,13 @@ function offersHTML(list,pre){return list.length?`<div class="offers"><b>Puoi mi
 function bindOffers(root,list,pre,after){root.querySelectorAll('[data-offer^="'+pre+'"]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=list[+b.dataset.offer.slice(pre.length)];o.f();b.disabled=true;b.textContent='✓ '+o.t;if(after)after()})}
 /* vecchi salvataggi: le copie accumulate diventano carte nell'album; ogni personaggio posseduto ha almeno la sua carta */
 HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();if(st.dup){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+st.dup;st.dup=0}if(owned(h)&&!c.cards['h:'+h.id]&&!(st.rk||[]).some(n=>n>0))c.cards['h:'+h.id]=1});save();
+/* Immersiva (x:) e Corona (c:) non esistono più: fino al 31/12/2026 uscivano ancora dal Desiderio di Splendore senza servire a niente.
+   A ogni avvio (anche dopo un salvataggio ripreso dal cloud) quelle rimaste diventano copie Comuni: 3 e 6 */
+(()=>{const c=ensureC().cards;let n=0;Object.keys(c).forEach(k=>{const m=/^([xc]):(.+)$/.exec(k);if(!m)return;const v=(c[k]||0)*(m[1]==='x'?3:6);delete c[k];if(v&&HERO[m[2]]){c['h:'+m[2]]=(c['h:'+m[2]]||0)+v;n+=v}});
+ if(n){save();setTimeout(()=>toast('Vecchie carte Corona e Immersiva cambiate in '+n+' copie Comuni: ora si possono fondere'),2500)}})();
 /* passaggio alle rarità (una volta): l'evoluzione raggiunta diventa la rarità (E2 → NC … E7 → L),
-   le copie di Immersiva e Corona (messe da parte) tornano Comuni secondo il loro valore */
+*/
 if(!S.rk2){HEROES.forEach(h=>{const st=S.heroes[h.id],c=ensureC();st.rk=st.rk||[0,0,0,0,0,0,0,0];st.rkv=st.rkv||[0,0,0,0,0,0,0,0];
-  ['x','c'].forEach(v=>{const n=c.cards[v+':'+h.id]||0;if(n){c.cards['h:'+h.id]=(c.cards['h:'+h.id]||0)+n*VER[v].v;c.cards[v+':'+h.id]=0}});
   const e=Math.min(6,st.ev||0);if(e>0&&owned(h)){st.rk[e]=1;c.cards['h:'+h.id]=Math.max(0,(c.cards['h:'+h.id]||0)-1)}st.ev=0;
   if(st.ver==='x'||st.ver==='c')st.ver='h'});S.inv.forEach(x=>{if((x.s||0)>RKMAX)x.s=RKMAX});S.rk2=1;save()}
 /* reclute entrate oltre il tetto della loro rarità (prima prendevano il livello medio della squadra): si riportano al tetto (Comune = 30) */
@@ -4843,7 +4831,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'⚡':'◆'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage${mr>=7?' gsmax':''}" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
-  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · ${RNAME[hr(h)]} · Evo ${hev(h)+1}</small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
+  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${EL[h.el].n} · ${CLS[h.cls]} · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
     ${lst.length<=8?`<div class="gdots">${lst.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div>`:`<div class="gdots"><span class="gcount">${li+1} / ${lst.length}</span></div>`}</div>
@@ -4912,7 +4900,6 @@ $('squad').addEventListener('click',ev=>{const b=ev.target.closest('[data-act]')
  else if(act==='zoom'){const f=$('fs');f.innerHTML=`<img src="${heroArt(h)}" alt="${esc(h.name)}">`;f.classList.add('on');return}
  else if(act==='awake'){const r=awDo(h);if(!r){toast('Oro insufficiente');return}save();setGold();toast(h.name+' si risveglia: livello '+st.lv+'!')}
  else if(act==='train'||act==='trainmax'){const up=lvBuy(h,act==='trainmax');if(!up)return;save();setGold();toast(h.name+' sale al livello '+st.lv+'!')}
- else if(act==='evolve'){const fr=cardHTML(h),nc=EVC[hev(h)];if(!doEvolve(h))return;evoAnim(cardHTML(h),EVN[hev(h)]+'!',h.name+' · effetto «'+EVFX[hev(h)]+'»',{from:fr,n:nc,grade:hev(h),cl:CLP_H[hev(h)]}).then(()=>renderSquad());return}
  else if(act==='card'){openHeroCard(h.id);return}
  else if(act==='gauto'){const n=autoEquip(h);save();toast(n?h.name+': '+n+(n>1?' oggetti cambiati':' oggetto cambiato'):h.name+' indossa già il meglio che hai')}
  else if(act==='goff'){st.eq=st.eq.map(()=>null);save();toast('Equipaggiamento tolto a '+h.name)}
@@ -5580,22 +5567,25 @@ function dragonDivine(ch,re){/* re: rivista dal menu Trama, senza desiderio */re
   <div class="dbox"><b>Splendore · il Drago dei Desideri</b><p id="dtx"></p><span class="nx" id="dnx"></span></div></div>`;
  ov.classList.add('on');const dv=ov.querySelector('.divine'),step=()=>{if(i>=lines.length){dv.onclick=null;res();return}$('dtx').textContent=lines[i++];$('dnx').textContent=i<lines.length?'Tocca per continuare ▸':re?'Tocca per tornare alla Trama':'Tocca per esprimere il desiderio ✦'};
  setTimeout(()=>{step();dv.onclick=step},900)})}
+/* oggetti dei set del capitolo c (o dell'ultimo prima che ne ha); nei capitoli 1-3 quelli rari dei vecchi mondi */
+function chItems(c){c=Math.floor(c);for(let k=Math.min(103,c);k>=4;k--){const l=ITEMS.filter(i=>i.c===k&&i.set&&!i.ev);if(l.length)return l}return ITEMS.filter(i=>i.w===Math.min(11,Math.max(1,c))&&i.rare)}
 /* premi del desiderio: rari e rarissimi, scalati sul capitolo */
 function wishPool(ch){ch=ch||1;const own=HEROES.filter(owned),c=ensureC(),pick=a=>a[Math.random()*a.length|0],out=[];
- const gLo=ch<=2?3:ch<=5?4:5,gHi=ch<=2?4:5,dv=m=>Math.round((50+ch*22)*m/10)*10,gd=Math.round((1500+ch*1200)/100)*100;
+ const gLo=ch<=2?3:ch<=5?4:5,gHi=ch<=2?4:5,dv=m=>Math.round((50+ch*22)*m/10)*10,gd=Math.round((1500+ch*1200)/100)*100,
+  rk=Math.max(2,Math.min(3,Math.round(pwI(PW.R,ch))-2)),its=chItems(ch);/* carte di un personaggio posseduto già R/SR (da metà storia SR/UR); oggetti del capitolo */
  const tries=[[2+ch*.6,()=>{const v=typeof v1Pick==='function'&&v1Pick();return v&&{card:v,tag:'Rarissima',r:9}}],
-  [6+ch,()=>({card:CARD['c:'+pick(own).id],tag:'Rarissima',r:8})],
-  [16,()=>({card:CARD['x:'+pick(own).id],tag:'Rara',r:7})],
-  [14,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch)&&i.rare)).id],tag:'Rarissima',r:8})],
-  [20,()=>({card:CARD['i:'+pick(ITEMS.filter(i=>i.w===Math.min(11,ch+1)&&!i.rare)).id],tag:'Rara',r:6})],
+  [Math.min(20,6+ch),()=>({card:CARD['h:'+pick(own).id],rk:rk+1,tag:'Rarissima',r:8})],
+  [16,()=>({card:CARD['h:'+pick(own).id],rk,tag:'Rara',r:7})],
+  [14,()=>({card:CARD['i:'+pick(its).id],rk:2,tag:'Rarissima',r:8})],
+  [20,()=>({card:CARD['i:'+pick(its).id],rk:1,tag:'Rara',r:6})],
   [16,()=>{const m=pick([1,1.5,2.4]),v=dv(m);return{k:'dia',v,t:v+' Diamanti',ic:'dia',tag:m>2?'Rarissima':'Rara',r:m>2?8:6}}],
   [12,()=>{const v=5+ch;return{k:'whg',v,t:v+' Clessidre d\'argento',ic:'whg',tag:'Rara',r:6}}],
   [10,()=>({k:'gold',v:gd,t:gd.toLocaleString('it-IT')+' Oro',ic:'gold',tag:'Rara',r:6})]];
  const tot=tries.reduce((a,t)=>a+t[0],0);let guard=0;
  while(out.length<3&&guard++<60){let x=Math.random()*tot,f=null;for(const t of tries){x-=t[0];if(x<0){f=t[1];break}}const r=f&&f();if(!r)continue;const key=r.card?r.card.id:r.k;if(out.some(o=>(o.card?o.card.id:o.k)===key))continue;out.push(r)}
  return out}
-function wishFace(o){return o.card?cardFace(o.card):`<div class="cc r${o.r} wcur"><span class="ci-img" style="background-image:url(img/rw_${o.ic}.jpg)"></span><b class="cn">${esc(o.t)}</b><span class="cr">${o.tag==='Rarissima'?'★★':'★'}</span></div>`}
-function wishGive(o){if(o.card){const g=grant(o.card);if(typeof clPts==='function'&&g.isNew){}}else if(o.k==='dia')addDia(o.v);else if(o.k==='whg')ensureC().whg+=o.v;else if(o.k==='gold')S.gold+=o.v;save();setGold()}
+function wishFace(o){return o.card?cardFace(o.card,{rk:o.rk}):`<div class="cc r${o.r} wcur"><span class="ci-img" style="background-image:url(img/rw_${o.ic}.jpg)"></span><b class="cn">${esc(o.t)}</b><span class="cr">${o.tag==='Rarissima'?'★★':'★'}</span></div>`}
+function wishGive(o){if(o.card&&o.rk&&o.card.t==='hero'){const h=HERO[o.card.hero];rkSet(h,'h',o.rk,rkCounts(h,'h')[o.rk]+1)}else if(o.card){grant(o.card);if(o.rk&&o.card.t==='item')S.inv[S.inv.length-1].s=o.rk}else if(o.k==='dia')addDia(o.v);else if(o.k==='whg')ensureC().whg+=o.v;else if(o.k==='gold')S.gold+=o.v;save();setGold()}
 function dragonWish(ch){return new Promise(res=>{const ov=$('pkov'),pool=wishPool(ch);ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  ov.innerHTML=`<div class="wish"><div class="wdrag" style="background-image:url(img/pt_splendore.jpg)"></div><h2>Il desiderio di Splendore</h2><p class="wsub">Capitolo ${ch} · sette stelle del dragone</p><p class="note">Tre carte coperte. Ne puoi scegliere una sola: le altre le tiene lui, naturalmente.</p>
   <div class="wrow">${pool.map((o,i)=>`<button type="button" class="wc" data-i="${i}"><span class="wcin"><span class="wback"><i>✦</i></span><span class="wfront">${wishFace(o)}<em class="wtag ${o.tag==='Rarissima'?'r2':''}">${o.tag}</em></span></span></button>`).join('')}</div>
@@ -5603,7 +5593,7 @@ function dragonWish(ch){return new Promise(res=>{const ov=$('pkov'),pool=wishPoo
  ov.classList.add('on');let done=false;
  ov.querySelectorAll('.wc').forEach(b=>b.onclick=()=>{if(done)return;done=true;const i=+b.dataset.i,o=pool[i];wishGive(o);S.wish=S.wish||{};S.wish[ch]=1;save();
   b.classList.add('flip','sel');if(typeof burstFx==='function')burstFx(ov,b.getBoundingClientRect(),'#ffd36b',30,.4);
-  setTimeout(()=>{ov.querySelectorAll('.wc:not(.sel)').forEach(x=>x.classList.add('flip','miss'));$('wok').hidden=false;toast((o.card?o.card.n:o.t)+' ottenuto!')},900)});
+  setTimeout(()=>{ov.querySelectorAll('.wc:not(.sel)').forEach(x=>x.classList.add('flip','miss'));$('wok').hidden=false;toast(o.card?'Ottieni: '+o.card.n+(o.rk?' '+RK[o.rk].k:''):o.t+' ottenuto!')},900)});
  $('wok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';res()}})}
 async function dragonScene(ch){$('over').classList.remove('on');await dragonDivine(ch);await dragonWish(ch);$('over').classList.add('on')}
 /* parte dopo una vittoria che completa le 21 stelle del capitolo, quando la schermata di vittoria è pronta */
@@ -5708,7 +5698,7 @@ const HELL_N=10,HELL_COST=6;
 const hellWeek=()=>Math.floor((Date.now()/864e5+3)/7);
 const HR_K=()=>HELL_D[HR&&HR.d!=null?HR.d:hellDsel()].rw;
 const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50*HR_K(),t:50*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:6})},
- 5:{t:'Oggetto raro',g:()=>{const w=Math.min(11,Math.max(1,hellRef()||1)),l=ITEMS.filter(i=>i.w===w&&i.rare);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
+ 5:{t:'Oggetto raro',g:()=>{const l=chItems(hellRef()||1);return{card:CARD['i:'+l[Math.random()*l.length|0].id],tag:'Rara',r:7}}},
  7:{t:'150 💎 + 6 clessidre d\'argento',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
  9:{t:'Carta eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100*HR_K())},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300*HR_K())}};
