@@ -284,3 +284,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 30/12/2026 · Veneziane di Mulinello e Ossidiana importate (carta e chibi). La chibi di Ossidiana ritoccata: calze coprenti e scollatura chiusa (regola sui chibi); l'originale resta in art-raw/nt.
 - 31/12/2026 · Piede uguale in tutti i minigiochi del Casinò (Enrico, vale anche per i prossimi): acquisto a sinistra, timer al centro, Regole a destra, pulsanti larghi uguali (`.ntfoot`). Nella Cripta via il Negozio (si apre dal Casinò) e timer «al nuovo giorno».
 - 31/12/2026 · Tabellone di Non t'arrabbiare e monte del Mulinello erano spostati di 7px in basso a destra (la regola `.art` delle carte): ora centrati.
+- 31/12/2026 · **Crash su iPhone in Squadra › Personaggi**: tutte le griglie lunghe (Personaggi, Zaino, Carte, scelte di Nave e Arena) disegnano solo le caselle vicine allo schermo (`offv` in `schermo.js`): memoria delle immagini da 86 a 11 MB, filtri da 118 a 26.

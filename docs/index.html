@@ -560,7 +560,8 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .gro b{font:900 11.5px Nunito;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 .gro-l{position:relative;display:block;height:15px;border-radius:8px;background:#0008;overflow:hidden}.gro-l em{position:absolute;inset:0 auto 0 0;background:linear-gradient(#7dff9a,#2fae4f)}.gro-l small{position:relative;display:block;font:900 9.5px/15px Nunito;text-align:center;text-shadow:0 1px 0 #000}
 .gro-t{position:absolute;right:5px;top:5px;font:900 10px Nunito;font-style:normal;background:#e8b85a;color:#2a1a05;padding:1px 5px;border-radius:7px}
-.gro.lock{filter:grayscale(1) brightness(.6);cursor:default}
+.gro.lock{background:#17141f;opacity:.75;cursor:default}
+.offv{animation:none!important;filter:none!important}.offv *{visibility:hidden!important;background-image:none!important;filter:none!important;animation:none!important}
 .ist em.up{color:#4dff7a;font-style:normal;font-size:11px}.ist em.dn{color:#ff7a7a;font-style:normal;font-size:11px}
 
 /* ---- buste in stile GCC Pocket ---- */
@@ -2286,10 +2287,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1184 · aggiornato il 31/12/2026 12:19</div>
+<div id="verTag">v2.1185 · aggiornato il 31/12/2026 12:47</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231121947';if(location.protocol==='file:')return;
+(function(){var B='20261231124738';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -10182,6 +10183,15 @@ function fitRows(root){(root||document).querySelectorAll('.hrow').forEach(fitRow
   new MutationObserver(go).observe(ov,{childList:true,attributes:true,attributeFilter:['class']})};
  if(document.body)hook();else addEventListener('DOMContentLoaded',hook);
  window.addEventListener('resize',go);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)}
+
+/* ================= GRIGLIE LUNGHE (31/12/2026) =================
+   Su iPhone, scorrendo Squadra › Personaggi, Safari chiudeva la pagina: 117 illustrazioni a grandezza piena, più di 100 filtri e
+   decine di animazioni attive insieme. Ora le caselle lontane dallo schermo (oltre 500 px) hanno la classe «offv»: restano al loro posto,
+   ma senza immagini, filtri e animazioni. Vale da solo per ogni griglia con più di 18 caselle. */
+(()=>{if(!('IntersectionObserver'in window))return;const TL='.gro,.fig,.cfig,.icell,.nvpick>button,.spedh';
+ const io=new IntersectionObserver(L=>L.forEach(x=>x.target.classList.toggle('offv',!x.isIntersecting)),{rootMargin:'500px 0px'});
+ new MutationObserver(M=>{const S=new Set();M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;if(n.matches(TL))S.add(n);n.querySelectorAll(TL).forEach(e=>S.add(e))}));
+  if(S.size>18)S.forEach(e=>{e.classList.add('offv');io.observe(e)})}).observe(document.body,{childList:true,subtree:true})})();
 
 /* ================= ARENA ONLINE: dati e testi (30/12/2026) =================
    Tre modalità settimanali (progetto in design/online.md, codice in arena.js, arena_vs.js, arena_ui.js):
