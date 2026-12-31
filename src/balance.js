@@ -12,7 +12,7 @@ const BAL={K:9,ATK_REF:1,HP_REF:1};
 const RANKB={1:[60,700],51:[72,840],101:[86,1000],201:[104,1200],301:[124,1430],401:[148,1700]};
 const lvM=lv=>1+.06*(lv-1)+.001*(lv-1)*(lv-1);
 const XPN=lv=>Math.round(30*Math.pow(1.12,lv-1));
-Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(70)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(70)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(70)].map((_,i)=>XPN(i+1))}});
+Object.entries(RANKB).forEach(([k,[a,h]])=>{CURVES[k]={atk:[...Array(80)].map((_,i)=>Math.round(a*lvM(i+1))),hp:[...Array(80)].map((_,i)=>Math.round(h*lvM(i+1)/10)*10),exp:[...Array(80)].map((_,i)=>XPN(i+1))}});
 const xpTo=L=>{let x=0;const f=Math.floor(L);for(let l=1;l<f;l++)x+=XPN(l);return x+(L-f)*XPN(f)};
 /* addestramento (+25% di un livello): fino al livello 14 come prima, poi in proporzione all'oro dei livelli del capitolo in cui si arriva a quel livello */
 /* (vecchio addestramento a quarti di livello, non più usato dalla scheda dell'eroe) */
@@ -86,9 +86,23 @@ function cpGive(n,red){const got={};for(let k=0;k<n;k++){const ids=[...new Set(S
  return Object.keys(got).map(id=>[HERO[id],got[id]])}
 /* punto della storia raggiunto dal giocatore (capitolo frazionario) */
 function pwNow(){let c=1;STAGES.forEach(x=>{if(typeof x.ch==='number'&&!x.world&&!x.hell&&S.stars[x.id]&&x.ch>c)c=x.ch});const L=STAGES.filter(x=>x.ch===c&&!x.world),d=L.filter(x=>S.stars[x.id]).length;return c-1+d/(L.length||7)}
-function battleCopies(st,first){let n=0;
+/* ---- farmare (31/12/2026) ----
+   Chi è meno abile passa i boss rafforzando la squadra: ripetere i livelli della storia (dal capitolo 4) rende molto di più a chi è in linea o indietro
+   rispetto a quel capitolo, e sempre meno man mano che la squadra lo supera. Così un muro si passa con un giorno di ripetizioni, ma la sfida non si spegne.
+   farmQ = forza della squadra / forza prevista dal modello PW in quel capitolo; farmF = moltiplicatore dei premi. */
+const FARM=[[1,4],[1.1,3.3],[1.2,2.2],[1.3,1.4],[1.4,1]],FARM_CP=75;/* FARM_CP: ripetizioni al massimo bonus per raddoppiare le copie della squadra (= una rarità in più a tutti) */
+const farmOk=st=>!!st&&typeof st.ch==='number'&&st.ch>=4&&!st.world&&!st.hell&&!st.arena&&!st.nv&&!st.xm;
+function farmQ(ch){const L=S.team.filter(id=>HERO[id]).map(id=>stats(HERO[id])),R=pwTeam(ch);return Math.sqrt(L.reduce((a,s)=>a+s.atk,0)/4/R.atk*L.reduce((a,s)=>a+s.hp,0)/R.hp)}
+const farmF=st=>farmOk(st)?Math.round(pwI(FARM,farmQ(st.ch))*10)/10:1,farmTx=f=>String(f).replace('.',',');
+/* livello migliore da ripetere: l'ultimo già vinto della storia, boss esclusi */
+const farmBest=()=>{let b=-1;STAGES.forEach((s,i)=>{if(farmOk(s)&&!s.boss&&S.stars[s.id]&&(b<0||s.ch>=STAGES[b].ch))b=i});return b};
+/* pezzo da farmare: copia (un grado sotto, quindi ne bastano 2 per salire) di un oggetto indossato, a cominciare da quelli di rarità più bassa (metà della forza viene dall'equipaggiamento) */
+function farmItem(f){if(f<=1||Math.random()>=(f-1)/2.3)return null;const L=S.team.filter(id=>HERO[id]).flatMap(id=>S.heroes[id].eq).map(u=>u&&S.inv.find(x=>x.u===u)).filter(x=>x&&ITEM[x.id]&&(x.s||0)<itemMaxRk(x.id));if(!L.length)return null;
+ /* conta anche le copie già nello zaino: si finisce un pezzo prima di passare al successivo */
+ const v=x=>S.inv.reduce((a,y)=>a+(y.id===x.id?Math.pow(2,y.s||0):0),0),m=Math.min(...L.map(x=>x.s||0)),P=L.filter(x=>(x.s||0)===m).sort((a,b)=>v(b)-v(a));return{it:ITEM[P[0].id],s:Math.max(0,m-1)}}
+function battleCopies(st,first,f){let n=0;
  if(typeof st.ch==='number'&&st.ch>=4&&!st.world&&!st.hell){const N=STAGES.filter(x=>x.ch===st.ch&&!x.world).length||7,s=+st.id.split('-')[1]-1,x0=st.ch-1+s/N,x1=x0+1/N;
-  n=first?Math.floor(.6*cpTot(x1))-Math.floor(.6*cpTot(x0)):(Math.random()<Math.min(.6,.02*cpNeed(x1))?1:0)}
+  n=first?Math.floor(.6*cpTot(x1))-Math.floor(.6*cpTot(x0)):(()=>{const e=Math.max(Math.min(.6,.02*cpNeed(x1)),((f||1)-1)/2.3*cpTot(x1)/FARM_CP);return Math.floor(e)+(Math.random()<e%1?1:0)})()}
  else n=Math.random()<(first?.25:.05)?1:0;
  return n?cpGive(n):null}
 /* ---- stelle: 1 per la vittoria, 1 entro le mosse, 1 per un obiettivo del livello ---- */

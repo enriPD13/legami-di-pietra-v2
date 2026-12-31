@@ -2265,3 +2265,6 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 .casp{position:absolute;right:10px;top:10px;z-index:2;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:14px;background:linear-gradient(#ff4a5a,#c81a32);border:2px solid #fff;color:#fff;font:900 14px/1 Nunito;font-style:normal;box-shadow:0 3px 10px #000a}.casp i{width:9px;height:9px;border-radius:50%;background:#fff;animation:caspu 1.3s ease-in-out infinite}@keyframes caspu{50%{transform:scale(.5);opacity:.5}}.casp.or{background:linear-gradient(#ffe680,#f2a81d);border-color:#7a4a06;color:#3a2000}
 .casn{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:8px;border-radius:10px;background:#d8203a;border:1.5px solid #fff;color:#fff;font:900 13px/1 Nunito;text-decoration:none;vertical-align:3px}
 @media (prefers-reduced-motion:reduce){.casp i{animation:none}}
+
+/* righe dei premi con nomi lunghi: vanno a capo invece di uscire dallo schermo */
+.rew li.rwl{gap:12px}.rew li.rwl b{white-space:normal;text-align:right;min-width:0;flex:1}
