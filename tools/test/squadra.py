@@ -13,8 +13,16 @@ async def m():
         await pg.click('.gsl.full >> nth=0');await pg.wait_for_timeout(400);await pg.screenshot(path='/tmp/sq3.png')
         await pg.evaluate("__close()");await pg.click('.garr.r');await pg.wait_for_timeout(300)
         print('schede:',await pg.evaluate("[...document.querySelectorAll('.gtabs [data-t]')].map(b=>b.dataset.t).join(',')"))
-        for t in ['form','pers']:
-            await pg.click(f'.gtabs [data-t={t}]');await pg.wait_for_timeout(300)
+        # tutte le schede, anche con un legame d'epoca attivo (il 28/12 rompeva Abilità)
+        tb=await pg.evaluate("[...document.querySelectorAll('.gtabs [data-t]')].map(b=>b.dataset.t)")
+        for bond in (0,1):
+            if bond:await pg.evaluate("__ev(\"bondGroups=()=>[{ids:S.team.slice(0,2),ep:'Prova'}];0\")")
+            for t in tb+['form','pers']:
+                await pg.click(f'.gtabs [data-t={t}]');await pg.wait_for_timeout(250)
+                if t=='abil':
+                    n=await pg.evaluate("[document.querySelectorAll('.abc').length,document.querySelector('.abbon').textContent.includes('Legame')]")
+                    if n[0]!=4 or n[1]!=bool(bond):e.append('scheda Abilità: %s'%n)
+                    await pg.screenshot(path='/tmp/sqab.png',full_page=True)
         await pg.screenshot(path='/tmp/sq4.png',full_page=True)
         # Personaggi: toccando un personaggio si apre la sua scheda (livello, costumi, fusione, ricordi)
         await pg.click('.gro[data-h] >> nth=0');await pg.wait_for_timeout(400)

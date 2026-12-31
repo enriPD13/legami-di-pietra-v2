@@ -2274,10 +2274,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1176 · aggiornato il 31/12/2026 10:42</div>
+<div id="verTag">v2.1177 · aggiornato il 31/12/2026 10:48</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231104251';if(location.protocol==='file:')return;
+(function(){var B='20261231104808';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -9449,7 +9449,7 @@ const BOND_SAY=['Come ai vecchi tempi, {b}!','{b}, copriamoci le spalle come all
 function bondApply(){const G=bondGroups(TEAM.map(u=>u.id));if(!G.length)return;G.forEach(g=>{const us=TEAM.filter(u=>g.ids.includes(u.id));us.forEach(u=>u.atk=Math.round(u.atk*1.1));
   const[a,b]=us;setTimeout(()=>{try{float(a.pos[0]+30,a.pos[1]-150,'Legame d\'epoca · +10% ATK','#ffd36a',1);say(a,BOND_SAY[Math.random()*BOND_SAY.length|0].replace('{b}',b.h.name.split(' ')[0]))}catch(e){}},700)})}
 /* nella Formazione: i legami attivi */
-{const ts=teamSummary;teamSummary=function(mode){const G=bondGroups();return ts(mode)+(G.length?`<p class="note ok">🔗 Legame d'epoca${G.length>1?'i':''}: ${G.map(g=>g.ids.map(id=>esc(HERO[id].name)).join(' e ')+(g.ep?' ('+esc(g.ep)+')':'')).join(' · ')} → +10% ATK</p>`:'')}}
+{const ts=teamSummary;teamSummary=function(mode){const G=bondGroups(),r=ts(mode);if(mode==='abil'){/* qui servono i dati, non il testo */G.forEach(g=>r.bon.push({who:g.ids.map(id=>HERO[id]),t:'Legame d\'epoca',d:'+10% ATK'+(g.ep?' · '+esc(g.ep):'')}));return r}return r+(G.length?`<p class="note ok">🔗 Legame d'epoca${G.length>1?'i':''}: ${G.map(g=>g.ids.map(id=>esc(HERO[id].name)).join(' e ')+(g.ep?' ('+esc(g.ep)+')':'')).join(' · ')} → +10% ATK</p>`:'')}}
 
 /* ---- allenamento scontato per le reclute sotto la media della squadra ---- */
 const teamAvgLv=()=>{const t=S.team.filter(id=>S.heroes[id]);return t.length?t.reduce((a,id)=>a+S.heroes[id].lv,0)/t.length:1};
