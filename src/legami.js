@@ -17,7 +17,7 @@ const teamAvgLv=()=>{const t=S.team.filter(id=>S.heroes[id]);return t.length?t.r
 {const lg=lvGold;lvGold=function(h,L){const c=lg(h,L),l=L||S.heroes[h.id].lv;if(h.rc&&l<teamAvgLv()&&l>lvTopOwned()-10)return Math.round(c/2/10)*10;return c}}
 
 /* ---- allenamento della panchina ---- */
-function benchTrain(){S.bench=(S.bench||0)+1;if(S.bench%10)return;const avg=teamAvgLv();HEROES.forEach(h=>{if(!owned(h)||S.team.includes(h.id)||h.guest)return;const st=S.heroes[h.id];if(st.lv<avg-5&&st.lv<lvCap(h)){st.lv++;st.exp=0}})}
+function benchTrain(){S.bench=(S.bench||0)+1;if(S.bench%10)return;const avg=teamAvgLv();HEROES.forEach(h=>{if(!owned(h)||S.team.includes(h.id)||h.guest)return;const st=S.heroes[h.id];if(st.lv<avg-5&&st.lv<lvCap(h)){st.lv++;/* l'esperienza presa in mare resta */}})}
 
 /* ---- spedizioni ---- */
 const spedS=()=>{if(!S.sped)S.sped={d:0,done:{},first:{}};if(S.sped.d!==dToday()){S.sped.d=dToday();S.sped.done={}}return S.sped};

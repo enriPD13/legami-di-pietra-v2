@@ -140,3 +140,4 @@ La storia diventa ramificata, con scelte che pesano, morti possibili e più fina
 - 30/12/2026 · Menu Trama: in ogni capitolo «Splendore · Le sette stelle» per rivedere la scena (senza nuovo desiderio); dopo una scena si torna al capitolo da cui si era partiti.
 - 30/12/2026 · Nuovo gioco del Casinò: Il Prato dei Goblin (poi rifatto come La Cripta dei Golem), con Primula, il Set del Prato in Fiore, missioni, traguardo «Pollice verde», negozio e busta del Casinò.
 - 30/12/2026 · Il Prato dei Goblin diventa **La Cripta dei Golem** (`src/cripta.js`, `design/cripta.md`): lastre di rune, Pietre, golem, torce, cerchio magico; Ossidiana al posto di Primula, Set della Runa Desta, traguardo «Passo di piuma».
+- 31/12/2026 · 24 brevi scene di Affinità tra coppie (`AF_SC`, `AF_SCE` in `src/affinita.js`): frasi senza genere, valide per qualunque coppia; 4 sono per chi viene dalla stessa epoca.

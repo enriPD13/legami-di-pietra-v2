@@ -80,39 +80,66 @@ function navYard(){const N=navS();
    ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}>${navIco('materiali')}${c[0]} ${navIco('conchiglia')}${c[1]}</button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
  document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const k=b.dataset.up,l=N.lv[k],c=NAVE_COST[l];if(!c||N.mat<c[0]||N.sh<c[1])return;const st0=navStage();
   N.mat-=c[0];N.sh-=c[1];N.lv[k]++;save();if(navStage()>st0)navShipCards();toast(NAVE_PARTS.find(p=>p[0]===k)[1]+' al livello '+N.lv[k]+(navStage()>st0?' · la nave cambia aspetto!':''));navYard()})}
-/* Spedizioni: una squadra di 1-3 eroine fuori formazione. La forza (livello + equipaggiamento, rispetto al punto della storia)
+/* Spedizioni: una squadra di 1-4 personaggi fuori formazione (31/12/2026: esperienza e affinità, affinita.js). La forza (livello + equipaggiamento, rispetto al punto della storia)
    decide la probabilità di tornare con il bottino pieno e quanto è ricco; chi è in mare non può entrare in squadra fino al rientro. */
-const NAVE_SPQ=[1.2,2,2.8],NAVE_SPH=3;/* forza richiesta per 2/4/8 ore; eroine per scialuppa */
+const NAVE_SPQ=[1.45,2.4,3.35],NAVE_SPH=4;/* forza richiesta per 2/4/8 ore; eroine per scialuppa */
 const navSpHs=x=>x.hs||(x.h?[x.h]:[]);
 const navAway=()=>new Set(navS().sp.flatMap(navSpHs));
 function navHeroR(h){const P=pwTeam(Math.max(18,typeof hellRef==='function'?hellRef():18)),s=stats(h);return Math.sqrt(Math.max(.01,(s.atk/P.atk)*(s.hp/(P.hp/4))))}
 const navEqN=h=>((S.heroes[h.id]||{}).eq||[]).filter(Boolean).length;
-function navSpOdds(ids,d){const R=ids.reduce((a,id)=>a+navHeroR(HERO[id]),0),q=R/NAVE_SPQ[d];return{R,q,p:Math.max(.25,Math.min(.97,.25+.55*q)),lm:.7+.3*Math.min(2,q)}}
+function navSpOdds(ids,d){const R=ids.reduce((a,id)=>a+navHeroR(HERO[id]),0),q=R/NAVE_SPQ[d];af=afMean(ids),c4=ids.length===4&&new Set(ids.map(id=>HERO[id].cls)).size===4;return{R,q,af,c4,p:Math.max(.25,Math.min(.97,.25+.55*q+.02*af+(c4?.05:0))),lm:(.7+.3*Math.min(2,q))*(1+.02*af)}}
 function navExp(){const N=navS(),now=Date.now(),away=navAway();
- const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id));
- navPage(`${navHead('Le Spedizioni')}<p class="note shn">Fino a ${NAVE_SPH} eroine fuori squadra per scialuppa. Più sono forti (livello ed equipaggiamento), più è facile che tornino con il bottino pieno, e più è ricco. Finché sono in mare non possono combattere altrove.</p>
+ const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)),nb=afList().length;
+ navPage(`${navHead('Le Spedizioni')}<p class="note shn">Fino a ${NAVE_SPH} reclute fuori squadra per scialuppa. In mare guadagnano <b>esperienza</b> e <b>affinità</b>, e portano materiali e Conchiglie. Finché sono via non possono combattere.</p>
  <div class="nvexp">${[...Array(NAVE_SPN).keys()].map(i=>{const x=N.sp[i];if(!x)return`<div class="nvslot empty"><span>Molo libero</span><div class="nvdur">${NAVE_SPD.map(([h],j)=>`<button type="button" class="btn2" data-go="${j}"${free.length?'':' disabled'}>${h} ore</button>`).join('')}</div></div>`;
-  const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><span class="nvsqi">${hs.map(id=>`<img src="${heroChibi(HERO[id])}" alt="">`).join('')}</span><span><b>${hs.map(id=>esc(HERO[id].name)).join(', ')}</b><small>${left>0?'Torna tra '+navH(left):'Sono tornate!'}${x.p?' · successo '+Math.round(x.p*100)+'%':''}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
- ${free.length?'':'<p class="note">Tutte le eroine disponibili sono in squadra o già in mare.</p>'}`,navPorto);
+  const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><span class="nvsqi">${hs.map(id=>`<img src="${heroChibi(HERO[id])}" alt="">`).join('')}</span><span><b>${hs.map(id=>esc(HERO[id].name)).join(', ')}</b><small>${left>0?'Torna tra '+navH(left):'Sono in porto!'}${x.p?' · successo '+Math.round(x.p*100)+'%':''}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
+ ${free.length?'':'<p class="note">Tutti i personaggi disponibili sono in squadra o già in mare.</p>'}
+ <div class="nvmenu"><button type="button" class="nvbtn big" id="nvAf"><i class="afh one" style="--v:100%"></i><span><b>Affinità</b><small>${nb?nb+(nb===1?' coppia':' coppie')+' a bordo':'nessun legame ancora: falle salpare insieme'}</small></span></button></div>`,navPorto);
+ $('nvAf').onclick=afPage;
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>navPick(+b.dataset.go,[]));
  document.querySelectorAll('[data-get]').forEach(b=>b.onclick=()=>{const x=N.sp[+b.dataset.get];if(!x||x.end>Date.now())return;const D=NAVE_SPD[x.d],ok=x.ok!=null?x.ok:1,m=navStiva()*(x.lm||1)*(ok?1:.3),
-  mat=Math.max(1,Math.round(navRnd(D[1])*m)),sh=Math.round(navRnd(D[2])*m),mp=ok&&Math.random()<D[3]*(x.lm||1)?1:0;N.mat+=mat;N.sh+=sh;N.mp+=mp;N.sp.splice(+b.dataset.get,1);save();
-  if(typeof qEv==='function')qEv('nv_sp');
-  navOut(ok?'Bottino pieno!':'Ritorno difficile','spedizione',ok?'La scialuppa rientra carica fino all\'orlo.':'Il mare è stato più forte di loro: tornano stanche, con poco nella stiva.',[navIco('materiali')+' +'+mat+' materiali',navIco('conchiglia')+' +'+sh+' Conchiglie',...(mp?[navIco('mappa')+' +1 frammento di mappa']:[])],null);
-  $('nvNext').onclick=navExp;$('nvBack').onclick=navExp});
+  mat=Math.max(1,Math.round(navRnd(D[1])*m)),sh=Math.round(navRnd(D[2])*m),mp=ok&&Math.random()<D[3]*(x.lm||1)?1:0,hs=navSpHs(x);N.mat+=mat;N.sh+=sh;N.mp+=mp;N.sp.splice(+b.dataset.get,1);
+  const X=navSpXp(hs,x.d,ok,x.q,x.af),P=afGain(hs,x.d,ok);save();if(typeof qEv==='function')qEv('nv_sp');
+  navSpEnd(ok,[navIco('materiali')+' +'+mat,navIco('conchiglia')+' +'+sh,...(mp?[navIco('mappa')+' +1']:[])],X,P)});
  clearTimeout(navExp.t);navExp.t=setTimeout(()=>{if(document.querySelector('.nvexp'))navExp()},30000)}
-function navPick(d,sel){const N=navS(),away=navAway(),L=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)).sort((a,b)=>navHeroR(b)-navHeroR(a));
- const o=sel.length?navSpOdds(sel,d):null,D=NAVE_SPD[d],rg=(a,m)=>Math.round(a[0]*m)+'-'+Math.round(a[1]*m),m=o?navStiva()*o.lm:1,need=NAVE_SPQ[d];
+/* rientro: bottino, esperienza di ognuna (barra che si riempie) e cuori delle coppie */
+function navSpEnd(ok,loot,X,P){const sc=P.filter(p=>p.sc);
+ navPage(`${navHead(ok?'Bottino pieno!':'Ritorno difficile')}<div class="nvback${ok?' ok':''}"><p>${ok?'La scialuppa rientra carica fino all\'orlo.':'Il mare è stato più forte: stiva quasi vuota, ma qualcosa si impara sempre.'}</p><div class="nvloot">${loot.map((l,i)=>`<span style="--i:${i}">${l}</span>`).join('')}</div>
+ ${X.map((x,i)=>`<div class="nvxp${x.up?' up':''}" style="--i:${i};--c:${EL[HERO[x.id].el].c}"><img src="${heroChibi(HERO[x.id])}" alt=""><span><b>${esc(HERO[x.id].name)}</b><i class="bar"><i style="--a:${x.up?0:x.f0}%;--b:${x.f1}%"></i></i><small>${x.max?x.max:'+'+x.pc+'% di un livello'}</small></span><em>${x.up?`<u>Liv. ${x.l0}</u>Liv. ${x.l1}!`:'Liv. '+x.l1}</em></div>`).join('')}
+ ${P.length?`<h3 class="nvh3">Affinità</h3><div class="afgr">${P.map(p=>afRow(p.a,p.b,p.n>p.o?'cresce!':'')).join('')}</div>`:''}
+ ${sc.map((p,i)=>`<button type="button" class="nvbtn big afsc" data-sc="${i}"><i class="afh one" style="--v:100%"></i><span><b>${esc(HERO[p.a].name)} e ${esc(HERO[p.b].name)}</b><small>Nuova scena a ${p.sc} cuori · +${AF_FR[p.sc]} Frammenti di ricordo</small></span></button>`).join('')}</div>
+ <div class="nvmenu"><button type="button" class="nvbtn big" id="nvNext"><span><b>Prosegui</b></span></button></div>`,navExp);
+ $('nvNext').onclick=navExp;document.querySelectorAll('[data-sc]').forEach(b=>b.onclick=()=>{const p=sc[+b.dataset.sc];afScene(p.a,p.b,p.sc)})}
+/* esperienza: quota del livello di ciascuna (ore e risultato); un quarto se è già alla media della squadra; +20% con molta forza, +25% con 5 cuori */
+const NAVE_XP=[[.2,.06],[.45,.15],[1,.3]];
+const navXpF=(h,d,ok,q,af)=>NAVE_XP[d][ok?0:1]*(S.heroes[h.id].lv<teamAvgLv()?1:.25)*(1+.2*Math.max(0,Math.min(1,(q||1)-1)))*(1+.05*(af||0));
+const navMax=h=>S.heroes[h.id].lv<lvCap(h)?'':S.heroes[h.id].lv>=RCAP[hrk(h)]?'Al massimo: fondi la carta':'Fermo al tuo livello giocatore';
+const navNeed=h=>CURVES[hkey(h)].exp[S.heroes[h.id].lv-1]||1;
+function navSpXp(hs,d,ok,q,af){return hs.filter(id=>S.heroes[id]).map(id=>{const h=HERO[id],st=S.heroes[id],l0=st.lv,f0=Math.min(100,st.exp/navNeed(h)*100),k=navXpF(h,d,ok,q,af),full=S.heroes[id].lv>=RCAP[hrk(h)];
+  if(!full)gainExp(h,Math.round(navNeed(h)*k));const m=navMax(h);return{id,l0,l1:st.lv,up:st.lv>l0,f0:Math.round(f0),f1:m?100:Math.round(Math.min(100,st.exp/navNeed(h)*100)),pc:Math.round(k*100),max:st.lv>l0?'':m}})}
+/* scelta della squadra: ordine e filtro restano salvati (N.ord = [criterio, verso], N.fil = classe) */
+const NAVE_ORD=[['lv','Livello'],['fz','Forza'],['og','Oggetti'],['cl','Classe'],['rk','Rarità'],['af','Affinità']];
+function navSort(L,sel){const N=navS(),[k,v]=N.ord||['lv',-1],af=h=>sel.length?afMean([...sel.filter(i=>i!==h.id),h.id]):Math.max(0,...afList().filter(p=>p.a===h.id||p.b===h.id).map(p=>p.v));
+ const f={lv:h=>S.heroes[h.id].lv,fz:navHeroR,og:navEqN,cl:h=>h.cls,rk:hrk,af}[k];return L.map(h=>[f(h),navHeroR(h),h]).sort((a,b)=>(a[0]-b[0])*v||b[1]-a[1]).map(x=>x[2])}
+function navPick(d,sel,keep){const N=navS(),away=navAway(),All=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)),fil=N.fil||0,L=navSort(All.filter(h=>!fil||h.cls===fil),sel),[ok,ov]=N.ord||['lv',-1];
+ const o=sel.length?navSpOdds(sel,d):null,D=NAVE_SPD[d],rg=(a,m)=>Math.round(a[0]*m)+'-'+Math.round(a[1]*m),m=o?navStiva()*o.lm:1,sc=keep&&document.querySelector('.nvpg'),top=sc?sc.scrollTop:0;
  navPage(`${navHead('Spedizione di '+D[0]+' ore')}
- <div class="nvsum"><div class="nvsq">${[0,1,2].map(i=>sel[i]?`<button type="button" data-rm="${sel[i]}"><img src="${heroChibi(HERO[sel[i]])}" alt=""><small>${esc(HERO[sel[i]].name)}</small></button>`:'<span class="nvsq0">+</span>').join('')}</div>
+ <div class="nvsum"><div class="nvsq">${[...Array(NAVE_SPH).keys()].map(i=>sel[i]?`<button type="button" data-rm="${sel[i]}" aria-label="Togli ${esc(HERO[sel[i]].name)}"><img src="${heroChibi(HERO[sel[i]])}" alt=""><small>${esc(HERO[sel[i]].name)}</small></button>`:'<span class="nvsq0">+</span>').join('')}</div>
   <div class="nvpw"><span>Forza</span><div class="bar"><i style="width:${o?Math.min(100,o.q/1.6*100):0}%"></i><em style="left:${100/1.6}%"></em></div><b>${o?Math.round(o.q*100)+'%':'—'}</b></div>
-  <div class="nvodds"><span>Successo <b>${o?Math.round(o.p*100)+'%':'—'}</b></span><span>${navIco('materiali')}${o?rg(D[1],m):'?'}</span><span>${navIco('conchiglia')}${o?rg(D[2],m):'?'}</span><span>${navIco('mappa')}${o?Math.round(Math.min(1,D[3]*o.lm)*100)+'%':'?'}</span></div>
+  <div class="nvpw afl"><span>Affinità</span>${afH(o?o.af:0)}<small>${!o||sel.length<2?'servono almeno 2 reclute':o.af?`bottino +${Math.round(o.af*2)}% · exp +${Math.round(o.af*5)}%`:'nasce navigando insieme'}</small></div>
+    <div class="nvodds"><span>Successo <b>${o?Math.round(o.p*100)+'%':'—'}</b>${o&&o.c4?' <u class="nvc4">4 classi</u>':''}</span><span>${navIco('materiali')}${o?rg(D[1],m):'?'}</span><span>${navIco('conchiglia')}${o?rg(D[2],m):'?'}</span><span>${navIco('mappa')}${o?Math.round(Math.min(1,D[3]*o.lm)*100)+'%':'?'}</span></div>
   <button type="button" class="btn wide" id="nvGoSp"${sel.length?'':' disabled'}>Salpa per ${D[0]} ore</button></div>
- <div class="nvpick">${L.map(h=>{const on=sel.includes(h.id),r=navHeroR(h);return`<button type="button" class="${on?'on':''}" data-h="${h.id}" style="--c:${EL[h.el].c}"><img src="${heroChibi(h)}" alt=""><span>${esc(h.name)}</span><small>Liv. ${S.heroes[h.id].lv} · ⚔ ${navEqN(h)}</small><i class="nvr"><i style="width:${Math.min(100,r/need*100*1.6)}%"></i></i></button>`}).join('')}</div>`,navExp);
- document.querySelectorAll('.nvpick [data-h]').forEach(b=>b.onclick=()=>{const id=b.dataset.h,i=sel.indexOf(id);if(i>=0)sel.splice(i,1);else if(sel.length<NAVE_SPH)sel.push(id);else{toast('Al massimo '+NAVE_SPH+' eroine per scialuppa');return}navPick(d,sel)});
- document.querySelectorAll('.nvsq [data-rm]').forEach(b=>b.onclick=()=>{sel.splice(sel.indexOf(b.dataset.rm),1);navPick(d,sel)});
- $('nvGoSp').onclick=()=>{if(!sel.length||N.sp.length>=NAVE_SPN)return;const q=navSpOdds(sel,d);N.sp.push({hs:sel.slice(),d,end:Date.now()+D[0]*36e5,p:q.p,lm:q.lm,ok:Math.random()<q.p?1:0});save();
-  if(typeof qEv==='function')qEv('nv_spgo',sel.length);toast(sel.length>1?'La squadra è salpata':HERO[sel[0]].name+' è salpata');navExp()}}
+ <div class="nvord" role="group" aria-label="Ordina per">${NAVE_ORD.map(([k,n])=>`<button type="button" data-ord="${k}" aria-pressed="${k===ok}">${n}<i>${k===ok?(ov<0?'▼':'▲'):''}</i></button>`).join('')}</div>
+ <div class="nvfil" role="group" aria-label="Mostra">${[0,1,4,2,3].map(c=>`<button type="button" data-fil="${c}" aria-pressed="${c===fil}"${c?` style="--c:${CLSC[c]}"`:''}>${c?`<i></i>${CLS[c]}`:'Tutti'}</button>`).join('')}</div>
+ <div class="nvpick">${L.map(h=>{const on=sel.includes(h.id),st=S.heroes[h.id],mx=navMax(h),n=navEqN(h),q=o?o.q:1,k=Math.round(navXpF(h,d,1,q,on||!sel.length?(o?o.af:0):afMean([...sel,h.id].slice(-NAVE_SPH)))*100),a=sel.length&&!on?afMean([h.id,...sel],h.id):0;
+  return`<button type="button" class="${on?'on':''}" data-h="${h.id}" aria-pressed="${on}" style="--c:${CLSC[h.cls]}">${rkLabel(hrk(h))}<img src="${heroChibi(h)}" alt=""><b>${esc(h.name)}</b><span class="nvlv">Liv. ${st.lv}<small>/${lvCap(h)}</small></span><span class="nveq"><i class="nvsw" aria-label="Oggetti"></i>${n}/8</span><span class="nvgx${mx?' mx':''}">${mx?(mx[0]==='A'?'livello max':'livello tuo max'):'+'+k+'% exp'}</span>${a?afH(a):''}</button>`}).join('')||'<p class="note">Nessuno di questa classe è libero.</p>'}</div>`,navExp);
+ const go=(s,k)=>navPick(d,s,1);{const p=document.querySelector('.nvpg');if(p&&top)p.scrollTop=top}
+ document.querySelectorAll('[data-ord]').forEach(b=>b.onclick=()=>{const k=b.dataset.ord;N.ord=k===ok?[k,-ov]:[k,k==='cl'?1:-1];save();go(sel)});
+ document.querySelectorAll('[data-fil]').forEach(b=>b.onclick=()=>{N.fil=+b.dataset.fil;save();go(sel)});
+ document.querySelectorAll('.nvpick [data-h]').forEach(b=>b.onclick=()=>{const id=b.dataset.h,i=sel.indexOf(id);if(i>=0)sel.splice(i,1);else if(sel.length<NAVE_SPH)sel.push(id);else{toast('Al massimo '+NAVE_SPH+' reclute per scialuppa');return}go(sel)});
+ document.querySelectorAll('.nvsq [data-rm]').forEach(b=>b.onclick=()=>{sel.splice(sel.indexOf(b.dataset.rm),1);go(sel)});
+ $('nvGoSp').onclick=()=>{if(!sel.length||N.sp.length>=NAVE_SPN)return;const q=navSpOdds(sel,d);N.sp.push({hs:sel.slice(),d,end:Date.now()+D[0]*36e5,p:q.p,lm:q.lm,q:q.q,af:q.af,ok:Math.random()<q.p?1:0});save();
+  if(typeof qEv==='function')qEv('nv_spgo',sel.length);toast(sel.length>1?'La squadra ha preso il largo':HERO[sel[0]].name+' ha preso il largo');navExp()}}
 /* chi è in mare non può entrare in squadra */
 {const rh=rosterHTML;rosterHTML=function(){let h=rh();try{navAway().forEach(id=>{h=h.replace(`data-h="${id}" style=`,`data-h="${id}" data-away="1" style=`).replace(new RegExp(`(data-h="${id}" data-away="1"[^>]*>)`),'$1<i class="gro-away">⛵ in mare</i>')})}catch(e){}return h}}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-act=hero][data-away]');if(!b||typeof sqSlot==='undefined'||sqSlot===null)return;ev.stopPropagation();ev.preventDefault();
@@ -390,9 +417,9 @@ function navGuideTxt(){const pv=NAVE_PV_MS/36e5,ic=navIco;return[
   <p>Le battaglie sono normali battaglie sul tabellone, con la tua squadra (le eroine in spedizione non ci sono). I nemici sono al livello del capitolo che apre la rotta, o più forti se sei molto avanti nella storia. Bonus: <b>Cannoni</b> +6% di danno per livello, <b>alleato</b> di un evento +15% per una battaglia.</p>`],
  ['cantiere','Il Cantiere',`<p>Quattro parti, ognuna fino al livello 5, pagate in materiali e Conchiglie (dal livello 1 al 5: ${NAVE_COST.map(c=>c[0]+' + '+c[1]).join(' · ')}).</p>
   <ul>${NAVE_PARTS.map(([k,n,d])=>`<li>${ic(NAVE_PICO[k])} <b>${n}</b>: ${d}</li>`).join('')}</ul><p>Ogni 5 livelli in totale la Vetraia d'Ossa cambia aspetto (4 aspetti).</p>`],
- ['spedizione','Le Spedizioni',`<p>${NAVE_SPN} moli: su ognuno parte una scialuppa con <b>da 1 a ${NAVE_SPH} eroine</b> che non sono in squadra, per ${NAVE_SPD.map(d=>d[0]).join(', ')} ore.</p>
-  <p>La <b>forza</b> della squadra dipende da livello ed equipaggiamento delle eroine, rispetto al punto della storia. Più è alta, più è probabile tornare con il <b>bottino pieno</b> (dal 25% al 97%) e più il bottino è ricco (fino al 30% in più). Se va male tornano con poco. Mentre scegli vedi forza, probabilità e bottino previsto.</p>
-  <p>Le eroine in mare sono segnate «in mare» e <b>non si possono schierare</b> altrove fino al rientro. Bottino: materiali, Conchiglie e a volte un frammento di mappa; la Stiva lo aumenta.</p>`],
+ ['spedizione','Le Spedizioni',`<p>${NAVE_SPN} moli: su ognuno parte una scialuppa con <b>da 1 a ${NAVE_SPH} reclute o eroine</b> che non sono in squadra, per ${NAVE_SPD.map(d=>d[0]).join(', ')} ore.</p>
+  <p>La <b>forza</b> della squadra dipende da livello ed equipaggiamento delle eroine, rispetto al punto della storia. Più è alta, più è probabile tornare con il <b>bottino pieno</b> (dal 25% al 97%) e più il bottino è ricco (fino al 30% in più). Quattro classi diverse a bordo: successo +5%. Se va male tornano con poco. Mentre scegli vedi forza, probabilità e bottino previsto.</p>
+  <p>Le eroine in mare sono segnate «in mare» e <b>non si possono schierare</b> altrove fino al rientro. Bottino: materiali, Conchiglie e a volte un frammento di mappa; la Stiva lo aumenta.</p><p><b>Esperienza</b>: ognuna prende una quota del suo livello, il 20%, 45% o 100% per ${NAVE_SPD.map(d=>d[0]).join(', ')} ore (circa un terzo se va male; un quarto se è già alla media della squadra). Si sale fino al limite della carta e del tuo livello giocatore.</p><p><b>Affinità</b>: ogni coppia a bordo si lega, da 0 a 5 cuori. Dà più successo, bottino ed esperienza in mare, +1% ATK a cuore nei livelli e due scene, a 3 e a 5 cuori. Chi viene dalla stessa epoca parte da un cuore e cresce il doppio.</p>`],
  ['mercante','La Bottega del Porto',`<ul><li><b>Busta Corsara</b> (${NAVE_BUSTA} Conchiglie): una carta variante Corsara a caso, prima quelle che non hai. Il costume si indossa dalla scheda del personaggio.</li>
   <li><b>Set del Mare</b>: 4 set Leggendari (uno per classe) che crescono con la storia; ${NV_PIECE[0]} Conchiglie l'arma, ${NV_PIECE[1]} gli altri pezzi. Si trovano anche nei forzieri.</li>
   <li><b>Provviste extra</b> (${NAVE_PVB_COST} Conchiglie, ${NAVE_PVB_MAX} al giorno).</li>
