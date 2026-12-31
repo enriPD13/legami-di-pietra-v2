@@ -34,6 +34,9 @@ Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con font
 5. Pubblica l'anteprima su Claude: artifact "Legami di Pietra v2" (slug in `design/README.md`) con `publish_files`, di solito solo `index.html`. Limite 512 file: se si aggiungono immagini, toglierne di obsolete.
 6. Aggiorna il documento dell'area: stato, backlog e una riga nel Registro.
 
+## Report delle partite
+Quando Enrico manda un'esportazione (sua o di tutti i giocatori), seguire «Lettura dei report delle partite» in `design/meccaniche.md` e usare `tools/sim/report.py`: confronta prima e dopo i cambi di bilanciamento. A ogni cambio importante di difficoltà o premi aggiungere la versione a `FASI`.
+
 ## Come è montato il gioco
 `tools/build.py` unisce in `docs/index.html`: `head.html` (con `style.css` al posto di `/*@STYLE*/`) + `game.js` (con `story.js` al posto di `/*@STORY*/` `sets.js` al posto di `/*@SETS*/` e `reclute.js` al posto di `/*@RECLUTE*/`) + gli altri file JS in ordine fisso.
 `--test` produce `build/test.html` con agganci per i test (`__ev`, `__show`, `__start`, `__finish`, `__NOENERGY`, `__NODRAGON`).

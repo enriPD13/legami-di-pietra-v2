@@ -263,3 +263,21 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 31/12/2026 · **Boss della storia tarati uno per uno (tappa 1)**: `BOSSK` in `balance.js` (attacco ×k, vita ×√k), ottenuto con `tools/sim/tara_boss.py` (120 partite per ognuno dei 101 boss). Obiettivo bot attento in linea: 78% al cap. 4 → 50% al 104, −12 punti ogni 10 capitoli; cap. 4-6 lasciati più facili. Prosciugare toglie il 20% di carica (era 40%), miccia del Sabotaggio 4 turni (era 3). Verifica su 16 boss, 30 partite: attento 61%, distratto 25%; distratto con squadra +10% 54%, +20% 72%, +35% 89%. Altre modalità non toccate da BOSSK (i due effetti invece sono comuni). Regola: i nemici NON si adeguano alla squadra, altrimenti farmare non servirebbe.
 - 31/12/2026 · **Farmare come chiave (tappa 2)**. Scartata da Enrico la «Conoscenza del capitolo» (bonus solo contro il boss): la squadra cresce in modo permanente. Ripetizioni dei livelli della storia dal cap. 4: `farmQ` = forza squadra / forza prevista (`pwTeam`), `farmF` = moltiplicatore da ×4 (≤100%) a ×1 (≥140%). Moltiplica l'oro (60% × F), le copie delle carte (`FARM_CP`: 75 ripetizioni a bonus pieno raddoppiano le copie) e dà copie degli oggetti indossati (`farmItem`, un grado sotto: ne bastano 2). Dopo una sconfitta: forza % e tasto per ripetere il livello migliore; dopo una ripetizione: copie nell'elenco senza carte da scoprire e tasto Rigioca. Simulazioni (`tools/sim/farm.py` + boss, 7 capitoli, 30 partite): distratto 21% → 50% dopo 20 ripetizioni → 75% dopo 60; attento 62% → 86% → 92%.
 - 31/12/2026 · Corretto: con il Risveglio oltre il livello 70 le statistiche diventavano NaN (curve allungate a 80 livelli).
+- 31/12/2026 · Diario: per la storia si registrano anche forza della squadra (`q`), ripetizione (`rp`) e moltiplicatore dei premi (`fx`); battaglie conservate da 300 a 500. Nuovo `tools/sim/report.py`.
+
+## Lettura dei report delle partite (da seguire quando Enrico manda un'esportazione, sua o di tutti)
+1. `python3 tools/sim/report.py file.json`: separa le partite per versione. **v2.1189** = boss tarati, **v2.1191** = farmare fino a ×4. Mai mescolare prima e dopo; a ogni cambio importante aggiungere una riga a `FASI`.
+2. Confrontare con le attese (vengono dai bot, non da persone: se i giocatori veri si discostano, hanno ragione loro):
+
+| Misura | Atteso | Se è fuori |
+|---|---|---|
+| Boss vinti con forza 90-109% | 78% al cap. 4 → 50% al 104 (attento), circa 25% (distratto) | `BOSSK` del capitolo |
+| Boss vinti con forza 110-129% | 70-85% | se molto meno, farmare non aiuta abbastanza: `BOSSK` o effetti del boss |
+| Ripetizioni prima di superare un boss | 0-20 a inizio storia, 20-60 dal cap. 50 | di più: premi scarsi o noia (`FARM`, `FARM_CP`) |
+| Forza della squadra all'arrivo al boss | 95-125% | stabilmente oltre 130%: ripetizioni troppo generose |
+| Livelli normali nuovi vinti | oltre 85% | `EPB` |
+| Dopo una sconfitta | ripete o riprova | abbandona o non torna: muro troppo duro o suggerimento poco chiaro |
+
+3. Guardare anche giorni di gioco, abbandoni ed errori. Con meno di circa 20 tentativi per gruppo il dato è un indizio, non una prova: non ritarare su un singolo boss con poche partite.
+4. Distinguere Enrico (che prova il gioco) dagli altri giocatori, ed escludere i simulati (statistiche.html non li contiene).
+
