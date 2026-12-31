@@ -250,3 +250,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 30/12/2026 · Negozio del Casinò: tutte le Veneziane (anche quella di Rubina) in un'unica sezione. Pronte nel codice le Veneziane di Mulinello e Ossidiana: compaiono appena ci sono `alt_<id>Card.jpg` e `spr_alt_<id>.webp` (prompt in fondo a `design/prompt-dadi.txt`).
 - 30/12/2026 · Cripta dei Golem: **ingressi** come lanci e pescate (1 ogni 2 ore, forzieri, diamanti, recupero con la vittoria perfetta), premi ricalibrati su più partite, Sigillo da 20 vittorie. Corretta la domanda «lasci la cripta in corso?», che si apriva dietro la pagina.
 - 31/12/2026 · Cripta dei Golem: fiches raddoppiate (8/15/24) e prime 3 vittorie del giorno ×3, per invogliare chi gioca poco.
+- 31/12/2026 · Mulinello è Fuoco (rosso) e non più Terra: era l'unico personaggio con colore diverso dalla sua classe. Il test `mulinello.py` controlla che classe e colore coincidano per tutti.

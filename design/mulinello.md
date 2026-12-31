@@ -5,7 +5,7 @@ Ispirato a una corsa in montagna da tavolo con trottola (nomi, mostro e grafica 
 ## Il mostro: Mulinello il Vortisauro
 - Piccolo dinosauro paffuto a forma di trottola: squame rosso mattone, pancia crema, sorrisone pieno di dentini, cresta di piume grigio tempesta; dalla vita in giù è un vortice di polvere, sassi e foglie.
 - Carattere: caotico e allegro, non cattivo; vive nella tana in cima al monte e si diverte a buttare giù chi sale.
-- Recluta: **Guerriero (rosso)**, elemento terra, rarità come Rubina (r4).
+- Recluta: **Guerriero (rosso)**, elemento fuoco (rosso, corretto il 31/12/2026: era terra), rarità come Rubina (r4).
   - Abilità «Colpo di coda» (exec: tutti i nemici ATK ×4).
   - Passiva «Capogiro» (stun: 15% di ritardare il nemico colpito).
   - Suprema «Mulinello furioso»: colpisce tutti e ritarda tutti i nemici di 1 turno.
@@ -60,6 +60,6 @@ Pallino rosso sull'icona se uno dei giochi ha mosse disponibili.
 Prompt in `design/prompt-mulinello-perchance.txt` (20, prefissi `ml_`, `cas_`, `item_90200`, `tg_ml_vetta`). Finché mancano: segnaposto disegnati, sentiero disegnato dal codice sopra lo sfondo del monte.
 
 ## Stato (26/12/2026)
-Fatto: gioco completo (src/mulinello.js), menu Casinò con tendine, Mulinello recluta (Guerriero, terra, Suprema «Mulinello furioso»), Set del Vortisauro (90200-90207), carte (h:, v:, m:mulinello), busta «Espansione · Il Casinò» (si apre dopo la prima vittoria in uno dei due giochi), 5 missioni (3 al giorno), traguardo «Re della Vetta», test tools/test/mulinello.py.
+Fatto: gioco completo (src/mulinello.js), menu Casinò con tendine, Mulinello recluta (Guerriero, fuoco, Suprema «Mulinello furioso»), Set del Vortisauro (90200-90207), carte (h:, v:, m:mulinello), busta «Espansione · Il Casinò» (si apre dopo la prima vittoria in uno dei due giochi), 5 missioni (3 al giorno), traguardo «Re della Vetta», test tools/test/mulinello.py.
 Bilanciamento (simulazione, giocatore «greedy»): ~53% di vittorie, ~30 pescate a partita; gli avversari scelgono a caso metà delle volte (ML_BOTDUMB).
 Rivali: Lanzichenecco (c62) e Creatura galvanica (c75). Le immagini mancanti degli altri pezzi del set (item_90201-90207) usano l'icona.

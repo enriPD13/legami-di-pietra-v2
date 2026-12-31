@@ -41,8 +41,8 @@ async def main():
   ok(await ev("(()=>{S.pr={dd:dToday(),n:2,wins:[1,0,0],best:[9,0,0],cr:3,g:null,gd:null,dl:0,dw:0,seen:1};const P=prS();return P.l===5&&P.cr===12&&!P.n})()"),'migrazione')
   # abilità, bandierina, vite e sconfitta
   await ev("prK='g';S.pr.g=prNew(2);prPlay();0");await pg.click('.prc[data-c="44"]');await pg.wait_for_timeout(60);n=await ev("S.pr.g.o.length")
-  await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(80);await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(80);ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')
-  await pg.click('.prh[data-h="0"]');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)));0");await pg.wait_for_timeout(80);ok(await ev("S.pr.g.h.length===1&&S.pr.g.h[0][1]===1&&S.pr.g.hr.every(h=>h.ok)"),'Carica senza danni')
+  await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(30);await idle();await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(30);await idle();ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')
+  await pg.click('.prh[data-h="0"]');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)));0");await pg.wait_for_timeout(30);await idle();ok(await ev("S.pr.g.h.length===1&&S.pr.g.h[0][1]===1&&S.pr.g.hr.every(h=>h.ok)"),'Carica senza danni')
   c=await ev("[...Array(96).keys()].find(c=>!S.pr.g.o.includes(c)&&!S.pr.g.f.includes(c)&&!S.pr.g.m.includes(c))");await pg.click('#prFl');await pg.click(f'.prc[data-c="{c}"]');ok(await ev(f"S.pr.g.f.includes({c})"),'torcia');await pg.click('#prDg')
   for i in range(4):await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)&&!S.pr.g.h.some(x=>x[0]===c)));0");await idle()
   ok(await ev("S.pr.g.hr.every(h=>!h.ok)"),'vite');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)&&!S.pr.g.h.some(x=>x[0]===c)));0");await pg.wait_for_selector('.prrs.lose',timeout=8000);ok(await ev("!S.pr.g") and await pg.locator('.prrs.lose').count()==1,'sconfitta')

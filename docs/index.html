@@ -2270,10 +2270,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1172 · aggiornato il 31/12/2026 00:31</div>
+<div id="verTag">v2.1173 · aggiornato il 31/12/2026 01:04</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20261231003140';if(location.protocol==='file:')return;
+(function(){var B='20261231010453';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -8790,7 +8790,7 @@ function mlSim(maxDraws=80){const g=mlNew();for(let t=1;t<=maxDraws;t++){for(let
 
 /* ---- Mulinello, la recluta ---- */
 SPK.mulinello=mlArt('pt_mulinello.jpg')?{n:'Mulinello',img:'pt_mulinello',side:'r'}:{n:'Mulinello',ph:'M',col:'#c0402a',side:'r'};
-const ML_HERO={id:'mulinello',name:'Mulinello',el:'earth',cls:1,key:KEYS[1],r:4,chibi:'mulinelloChibi',card:'mulinelloCard',ch:'NT',need:0,ev:'dadi',evt:'Vinci alla Scalata del Mulinello',join:'-',
+const ML_HERO={id:'mulinello',name:'Mulinello',el:'fire',cls:1,key:KEYS[1],r:4,chibi:'mulinelloChibi',card:'mulinelloCard',ch:'NT',need:0,ev:'dadi',evt:'Vinci alla Scalata del Mulinello',join:'-',
  sk:{id:'exec',n:'Colpo di coda',d:RC_SK.exec[0],cd:RC_SK.exec[1]},ps:{id:'stun',d:'Passiva «Capogiro»: '+RC_PS.stun.replace('Passiva: ','')},
  bio:'Un piccolo dinosauro paffuto che dalla vita in giù è un vortice di polvere e sassi. Vive nella tana in cima al monte e si diverte un mondo a buttare giù chi sale. Non è cattivo: è solo molto, molto rotondo. Si è unito alla squadra il giorno in cui qualcuno è arrivato in vetta prima di lui.',
  q:['Vrrrooom!','Giro, giro, giro… dov\'ero?','Chi sale, scende. Di solito per colpa mia.']};
@@ -8999,7 +8999,7 @@ const mlRulesHTML=()=>`<ul class="ntrl mlrl">
  <li>Caselle premio: ${ML_PRZ.map(([k])=>mlI(k)).join(' ')} (${mlI('fic')} = ${ML_FIC.sq} fiches, ${mlI('pes')} = 1 pescata). Caselle speciali: ${mlI('av')} scorciatoia, avanti di 3; ${mlI('in')} frana, indietro di 3.</li>
  <li>La partita dura al massimo ${ML_DAYS} giorni.</li>
  <li><b>Pescate:</b> 1 ogni 2 ore (la ricarica si ferma a ${ML_MAX}), 1 da ogni forziere delle Missioni, e ${ML_BUY[0]} con i diamanti al massimo ${ML_BUYN} volte al giorno (${ML_BUY[1]} 💎, poi ${ML_BUY[1]*2} 💎).</li>
- <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, terra) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie, Variante 1${CARD['a:mulinello']?' e Veneziana':''}) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
+ <li><b>Premi:</b> alla prima vittoria <b>Mulinello</b> si unisce alla squadra (Guerriero, fuoco) e ricevi un pezzo del Set del Vortisauro, più ${ML_FIC.win} fiches e diamanti. Dalla seconda vittoria: una carta di Mulinello (copie, Variante 1${CARD['a:mulinello']?' e Veneziana':''}) e ${ML_FIC.win3+150} fiches; gli altri pezzi del set si comprano nel Negozio del Casinò. Se perdi: ${ML_FIC.top} fiches e 20 💎 per ogni tua escursionista in Vetta (almeno ${ML_FIC.lose} fiches).</li>
  <li>Le fiches sono quelle del Casinò: le spendi nel Negozio del Casinò.</li></ul>`;
 function mlRules(){const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${mlRulesHTML()}
  <button type="button" class="ntbig gold wide" id="mlBack"><i>${mlI('pes')}</i><span><b>Torna al monte</b></span></button></div>`;ov.classList.add('on');$('mlBack').onclick=openMl}
