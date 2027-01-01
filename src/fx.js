@@ -89,34 +89,9 @@ function clReward(m){const r=m%8,t=Math.floor((m-1)/8);
  const g1=Math.round(goldRw(2)/50)*50,g2=Math.round(goldRw(3)/50)*50;
  return r===1?{k:'gold',v:g1,t:`${g1.toLocaleString('it-IT')} oro`,ic:'gold'}:r===2?{k:'hg',v:2,t:'2 Clessidre d\'oro',ic:'hg'}:r===3?{k:'card',v:[3,4],t:'Carta misteriosa',ic:'card'}:r===4?{k:'dia',v:15+5*t,t:`${15+5*t} Diamanti`,ic:'dia'}
  :r===5?{k:'gold',v:g2,t:`${g2.toLocaleString('it-IT')} oro`,ic:'gold'}:r===6?{k:'whg',v:3,t:'3 Clessidre d\'argento',ic:'whg'}:r===7?{k:'card',v:[5,6],t:'Carta misteriosa rara',ic:'card2'}:{k:'item',v:Math.min(5,3+t),t:`Equipaggiamento ${GQ[Math.min(5,3+t)].n.toLowerCase()}`,ic:'item'}}
-async function clClaim(m){const c=clS(),rw=clReward(m),cs=ensureC();if(c.got>=m)return;c.got=m;
- if(rw.k==='gold'){S.gold+=rw.v;setGold();toast('+'+rw.t)}else if(rw.k==='hg'){cs.hg+=rw.v;toast('+'+rw.t)}else if(rw.k==='whg'){cs.whg+=rw.v;toast('+'+rw.t)}else if(rw.k==='dia'){addDia(rw.v);setGold();toast('+'+rw.t)}
- else if(rw.k==='card'){let pool=CARDS.filter(x=>x.r>=rw.v[0]&&x.r<=rw.v[1]&&cardOk(x)&&x.t!=='item');const nw=pool.filter(x=>!cs.cards[x.id]);if(nw.length)pool=nw;const card=pool[Math.random()*pool.length|0];save();if(card){const gr=grant(card);save();await cardReveal([{card,isNew:gr.isNew,note:gr.note}],{title:'Carta misteriosa',chest:1})}}
- else if(rw.k==='item'){const it=giveItem(rw.v);save();await cardReveal([{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}],{title:'Equipaggiamento',chest:1})}
- save()}
 const clLevel=()=>clS().xp,clReady=()=>Math.max(0,Math.floor(clLevel()/CL_STEP)-clS().got);
-/* Sentiero delle Gemme (dic 2026): non più la linea verde centrale alla Snap, ma un sentiero che serpeggia tra gemme esagonali
-   (come quelle del tabellone). Gemma d'oro = riscattato, gemma che pulsa = da riscattare, pietra grigia = da raggiungere. */
-const CL_X=[24,50,76,50],CL_RH=118,CL_GC={gold:'#ffc83a',hg:'#ffb43a',whg:'#cfd8ff',dia:'#4ad8ff',card:'#c06bff',card2:'#ff5ad0',item:'#ff8a3a'};
-function clTrack(anim=0){const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),from=Math.max(1,got-1),to=Math.max(cur+6,from+8),ms=[];for(let m=to;m>=from;m--)ms.push(m);
- const H=ms.length*CL_RH,pt=(m,k)=>[CL_X[m%4],k*CL_RH+46];
- const d=ms.map((m,k)=>{const[x,y]=pt(m,k);if(!k)return`M${x} ${y}`;const[px,py]=pt(ms[k-1],k-1);return`C${px} ${py+CL_RH*.5} ${x} ${y-CL_RH*.5} ${x} ${y}`}).join(' ');
- const reach=ms.findIndex(m=>m*CL_STEP<=lv),dOn=reach<0?'':ms.slice(reach).map((m,k)=>{const kk=reach+k,[x,y]=pt(m,kk);if(!k)return`M${x} ${y}`;const[px,py]=pt(ms[kk-1],kk-1);return`C${px} ${py+CL_RH*.5} ${x} ${y-CL_RH*.5} ${x} ${y}`}).join(' ');
- const nx=(cur+1)*CL_STEP,pc=Math.round((lv-cur*CL_STEP)/CL_STEP*100);
- return`<div class="clw"><div class="clh"><b>Livello Collezione</b><button type="button" class="clx" id="clx" aria-label="Chiudi">✕</button>
- <div class="clprog"><small>Prossimo premio al livello ${nx}</small><span class="clbar"><i style="width:${pc}%"></i></span></div></div>
- <div class="clpath" id="clpath"><div class="clin" style="height:${H}px"><svg class="clsvg" viewBox="0 0 100 ${H}" preserveAspectRatio="none"><path class="cloff" d="${d}"/>${dOn?`<path class="clon" d="${dOn}"/>`:''}</svg>
- ${ms.map((m,k)=>{const rw=clReward(m),st=m<=got?'done':m*CL_STEP<=lv?'ready':'lock',[x]=pt(m,k);return`<div class="clrow ${st}" style="top:${k*CL_RH}px;left:${x}%;--gc:${CL_GC[rw.ic]||'#ffc83a'}"><button type="button" class="clnode" data-m="${m}"${st!=='ready'?' disabled':''} aria-label="${esc(rw.t)}, livello ${m*CL_STEP}"><span class="clgem"><span class="clic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>${st==='done'?'<em class="clok">✓</em>':''}</span><span class="cllab"><b>${esc(rw.t)}</b><small>${st==='ready'?'Riscatta!':'Liv. '+m*CL_STEP}</small></span></button></div>`}).join('')}</div></div>
- <div class="clfoot"><div class="clhex"><span id="cllv">${lv-anim}</span></div>${clReady()?`<button type="button" class="btn" id="clall">Riscatta tutto (${clReady()})</button>`:'<p class="note">Evolvi carte e oggetti o trova carte nuove per salire di livello.</p>'}</div></div>`}
-function openCL(anim=0){return new Promise(res=>{const ov=$('pkov');ov.innerHTML=clTrack(anim);ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- const p=$('clpath');const rs=[...ov.querySelectorAll('.clrow.ready')],ls=[...ov.querySelectorAll('.clrow.lock')],rd=rs.length?rs[0]:ls[ls.length-1];if(rd)p.scrollTop=Math.max(0,rd.offsetTop-p.clientHeight*.5);
- const close=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-team').classList.contains('on'))renderTeam();res()};
- $('clx').onclick=close;
- ov.querySelectorAll('.clnode:not([disabled])').forEach(b=>b.onclick=async()=>{await clClaimUpTo(+b.dataset.m);openCL().then(res)});
- if($('clall'))$('clall').onclick=async()=>{await clClaimUpTo(Math.floor(clLevel()/CL_STEP));openCL().then(res)};
- if(anim){const orb=document.createElement('div');orb.className='clorb';orb.textContent='+'+anim;ov.appendChild(orb);
-  setTimeout(()=>{let v=clLevel()-anim;const t=setInterval(()=>{v++;if($('cllv'))$('cllv').textContent=v;if(v>=clLevel())clearInterval(t)},Math.max(40,500/anim))},900)}})}
-async function clClaimUpTo(m){for(let k=clS().got+1;k<=m;k++)await clClaim(k);$('pkov').classList.add('on')}
+/* la pagina (openCL, clClaimUpTo) è in albumlv.js */
+let openCL=async()=>{},clClaimUpTo=async()=>[];
 function clGain(n){if(!n)return Promise.resolve();clPts(n);save();return openCL(n)}
 function clBanner(){const lv=clLevel(),nx=(Math.floor(lv/CL_STEP)+1)*CL_STEP,r=clReady();return`<button type="button" class="clban" id="clban"><span class="clhex sm"><span>${lv}</span></span><span><b>Livello Collezione</b><small>${r?`${r} premi da riscattare!`:`Prossimo premio al livello ${nx}: ${esc(clReward(Math.floor(lv/CL_STEP)+1).t)}`}</small></span><i>›</i>${r?'<em class="cldot2"></em>':''}</button>`}
 {const _rt=renderTeam;renderTeam=function(){_rt();$('team').insertAdjacentHTML('afterbegin',clBanner());$('clban').onclick=()=>openCL()}}
