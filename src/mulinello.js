@@ -109,8 +109,7 @@ if(typeof HIMG==='object'){HIMG.mulinello=new Image();HIMG.mulinello.dataset.src
 if(!S.heroes.mulinello)S.heroes.mulinello={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:mulinello',t:'hero',r:7,n:'Mulinello',hero:'mulinello',img:A.mulinelloCard,pack:[],cat:'hero'});
 if(RC_ART.mulinello.v1)addCard({id:'v:mulinello',t:'hero',r:9,n:'Mulinello · Variante 1',hero:'mulinello',img:v1Card(ML_HERO),pack:[],cat:'v1',fx:'v1'});
-/* nel Bestiario: il Mulinello arrabbiato del monte */
-addCard({id:'m:mulinello',t:'boss',r:3,n:'Mulinello il Vortisauro',img:mlArt('ml_bestiario.jpg')?'img/ml_bestiario.jpg':A.mulinelloCard,pack:[],ch:'NT',cat:'best'});
+/* Mulinello è una recluta: niente carta nel Bestiario (Enrico, 01/01/2027); ml_bestiario.jpg resta sulla busta del Casinò */
 /* Mossa Suprema «Mulinello furioso»: si carica subendo 4 attacchi; colpisce tutti (ATK ×5) e i nemici aspettano 1 turno in più */
 SUP.mulinello={n:'Mulinello furioso',k:'hit',need:4,c:['#d8402a','#e8d6a8'],p:'fire',d:'Riempi subendo 4 attacchi. Un tornado colpisce tutti (ATK ×5) e i nemici aspettano 1 turno in più.'};
 {const sd=supDo;supDo=async function(u){if(u.id!=='mulinello')return sd(u);if(typeof qEv==='function')qEv('sup');
@@ -335,7 +334,7 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'pes',v:1}])});
 {const P={id:'casino',n:'Espansione · Il Casinò',d:'Rubina, Mulinello il Vortisauro, i Dadi della Dama e il Martello del Vortice',c1:'#7a1426',c2:'#ffd36a',exp:1,cas:1,bg:mlArt('cas_sfondo.jpg')?'img/cas_sfondo.jpg':'img/nt_casino.jpg',img:mlArt('cas_sfondo.jpg')?'cas_sfondo.jpg':'nt_casino.jpg'};
  P.tri=[A.mulinelloCard,A.rubinaCard,mlArt('ml_bestiario.jpg')?'img/ml_bestiario.jpg':A.mulinelloCard];P.arts=[P.tri[2],P.tri[0],P.tri[1]];
  const ji=PACKS.findIndex(x=>x.id==='jolly');PACKS.splice(ji<0?PACKS.length:ji,0,P);
- ['h:rubina','h:mulinello','m:mulinello','i:90100','i:90200'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')})}
+ ['h:rubina','h:mulinello','i:90100','i:90200'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')})}
 {const po=packOpenOk;packOpenOk=function(P){if(P&&P.cas)return!!((S.nt&&S.nt.wins)||(S.ml&&S.ml.wins));return po(P)}}
 
 /* ======================= IL CASINÒ: pagina con una tendina per gioco ======================= */

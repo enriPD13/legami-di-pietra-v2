@@ -299,3 +299,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Zaino in Bottega, revisione della ricerca: gli oggetti indossati non stanno più in fondo (spezzavano l'ordine per rarità), titoli di sezione per rarità, filtri attivi in vista, «Doppioni» conta anche la copia indossata e si incrocia con gli altri filtri, conferma per vendere oggetti indossati o da SR in su (`bagRows`).
 - 01/01/2027 · Mondi bonus bloccati: al posto del nome della recluta c'è «???».
 - 01/01/2027 · Bestiario: tolto l'interruttore Sprite/Illustrazioni; le due carte dello stesso nemico stanno affiancate nel gruppo della loro epoca e si distinguono dal nome («… · In battaglia», «… · Illustrazione»; `x.nb` nome, `x.tg` dicitura).
+- 01/01/2027 · Mulinello tolto dal Bestiario (è una recluta): le copie possedute diventano 10 Frammenti l'una. Il gruppo di Macigno si chiama «Casinò · Cripta dei Golem».

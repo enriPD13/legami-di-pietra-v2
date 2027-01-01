@@ -2508,10 +2508,10 @@ body.infus .app,body.infus nav,body.infus .pkov,body.infus .modal{visibility:hid
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1253 · aggiornato il 01/01/2027 22:39</div>
+<div id="verTag">v2.1254 · aggiornato il 01/01/2027 23:44</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101223903';if(location.protocol==='file:')return;
+(function(){var B='20270101234458';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -8003,7 +8003,7 @@ function albGroups(cat){const list=CARDS.filter(x=>x.cat===cat);
 CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.test(x.img)).forEach(x=>{const k=x.id.slice(2),s=STAGES.find(s=>s.waves.flat().some(f=>f.k===k));if(s&&s.ch!==x.ch)x.ch=s.ch});
 {const ag=albGroups;albGroups=function(cat){const G=ag.apply(this,arguments);if(cat!=='best')return G;const list=CARDS.filter(x=>x.cat==='best'),used=new Set();G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
  const rest={};list.filter(x=>!used.has(x.id)).forEach(x=>{(rest[x.ch]=rest[x.ch]||[]).push(x)});
- return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:'Altro · '+c),l]))}}
+ return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:c==='NT'?'Casinò · Cripta dei Golem':'Altro · '+c),l]))}}
 
 /* ---- Frammenti di ricordo = valuta unica di scambio: i vecchi Punti Busta ◈ diventano Frammenti 1:1;
    i doppioni del Bestiario si vendono dall'Album (si tiene sempre 1 copia) ---- */
@@ -9140,8 +9140,7 @@ if(typeof HIMG==='object'){HIMG.mulinello=new Image();HIMG.mulinello.dataset.src
 if(!S.heroes.mulinello)S.heroes.mulinello={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:mulinello',t:'hero',r:7,n:'Mulinello',hero:'mulinello',img:A.mulinelloCard,pack:[],cat:'hero'});
 if(RC_ART.mulinello.v1)addCard({id:'v:mulinello',t:'hero',r:9,n:'Mulinello · Variante 1',hero:'mulinello',img:v1Card(ML_HERO),pack:[],cat:'v1',fx:'v1'});
-/* nel Bestiario: il Mulinello arrabbiato del monte */
-addCard({id:'m:mulinello',t:'boss',r:3,n:'Mulinello il Vortisauro',img:mlArt('ml_bestiario.jpg')?'img/ml_bestiario.jpg':A.mulinelloCard,pack:[],ch:'NT',cat:'best'});
+/* Mulinello è una recluta: niente carta nel Bestiario (Enrico, 01/01/2027); ml_bestiario.jpg resta sulla busta del Casinò */
 /* Mossa Suprema «Mulinello furioso»: si carica subendo 4 attacchi; colpisce tutti (ATK ×5) e i nemici aspettano 1 turno in più */
 SUP.mulinello={n:'Mulinello furioso',k:'hit',need:4,c:['#d8402a','#e8d6a8'],p:'fire',d:'Riempi subendo 4 attacchi. Un tornado colpisce tutti (ATK ×5) e i nemici aspettano 1 turno in più.'};
 {const sd=supDo;supDo=async function(u){if(u.id!=='mulinello')return sd(u);if(typeof qEv==='function')qEv('sup');
@@ -9366,7 +9365,7 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'pes',v:1}])});
 {const P={id:'casino',n:'Espansione · Il Casinò',d:'Rubina, Mulinello il Vortisauro, i Dadi della Dama e il Martello del Vortice',c1:'#7a1426',c2:'#ffd36a',exp:1,cas:1,bg:mlArt('cas_sfondo.jpg')?'img/cas_sfondo.jpg':'img/nt_casino.jpg',img:mlArt('cas_sfondo.jpg')?'cas_sfondo.jpg':'nt_casino.jpg'};
  P.tri=[A.mulinelloCard,A.rubinaCard,mlArt('ml_bestiario.jpg')?'img/ml_bestiario.jpg':A.mulinelloCard];P.arts=[P.tri[2],P.tri[0],P.tri[1]];
  const ji=PACKS.findIndex(x=>x.id==='jolly');PACKS.splice(ji<0?PACKS.length:ji,0,P);
- ['h:rubina','h:mulinello','m:mulinello','i:90100','i:90200'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')})}
+ ['h:rubina','h:mulinello','i:90100','i:90200'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')})}
 {const po=packOpenOk;packOpenOk=function(P){if(P&&P.cas)return!!((S.nt&&S.nt.wins)||(S.ml&&S.ml.wins));return po(P)}}
 
 /* ======================= IL CASINÒ: pagina con una tendina per gioco ======================= */
@@ -11673,6 +11672,8 @@ CARDS.filter(x=>x.cat==='best').forEach(x=>{const e=x.id.slice(0,2)==='m:'&&EN[x
  addCard({id,t:'ill',r:Math.min(4,x.r+1),boss:x.t==='boss'?1:0,n:x.n,img:'img/ill_'+e.ill+'.jpg',pack:x.pack.slice(),ch:x.ch,cat:'ill'})});
 function ilMigra(){if(S.ilm)return;S.ilm=1;const c=ensureC().cards;CARDS.forEach(x=>{if(x.cat==='best'&&x.il&&c[x.id]>0&&!c[x.il])c[x.il]=1});save()}
 ilMigra();
+/* la vecchia carta «Mulinello il Vortisauro» non c'è più: ogni copia diventa 10 Frammenti di ricordo */
+{const c=ensureC().cards,n=c['m:mulinello'];if(n!=null){delete c['m:mulinello'];if(n>0)spxS().fr+=n*10;save()}}
 /* nomi: la differenza la fa la dicitura (Enrico, 01/01/2027): «In battaglia» per lo sprite, «Illustrazione» per la figura. nb = nome del nemico, tg = dicitura */
 CARDS.forEach(x=>{if(x.cat!=='best'&&x.cat!=='ill'||x.tg)return;x.nb=x.n;x.tg=x.cat==='ill'||!/spr_/.test(x.img)?'Illustrazione':'In battaglia';x.n=x.nb+' · '+x.tg});
 /* album: sprite e illustrazione dello stesso nemico uno accanto all'altra, nel gruppo della loro epoca */

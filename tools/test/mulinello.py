@@ -22,7 +22,7 @@ async def m():
     if await l.count():
      try:await l.first.click(timeout=400)
      except Exception:pass
-  r=await E("JSON.stringify([S.ml.wins,owned(HERO.mulinello),!!CARD['m:mulinello'],CARD['m:mulinello'].pack])");print('vittoria:',r)
+  r=await E("JSON.stringify([S.ml.wins,owned(HERO.mulinello),!CARD['m:mulinello'],CARD['h:mulinello'].pack])");print('vittoria:',r)
   if not r.startswith('[1,true,true'):e.append('vittoria non registrata')
   bad=await pg.evaluate("__ev(\"HEROES.filter(h=>h.el!==['','fire','water','earth','light'][h.cls]).map(h=>h.id).join()\")")
   if bad:e.append('colore diverso dalla classe: '+bad)

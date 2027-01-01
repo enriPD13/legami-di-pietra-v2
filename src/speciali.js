@@ -120,7 +120,7 @@ function albGroups(cat){const list=CARDS.filter(x=>x.cat===cat);
 CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.test(x.img)).forEach(x=>{const k=x.id.slice(2),s=STAGES.find(s=>s.waves.flat().some(f=>f.k===k));if(s&&s.ch!==x.ch)x.ch=s.ch});
 {const ag=albGroups;albGroups=function(cat){const G=ag.apply(this,arguments);if(cat!=='best')return G;const list=CARDS.filter(x=>x.cat==='best'),used=new Set();G.forEach(g=>g[2].forEach(x=>used.add(x.id)));
  const rest={};list.filter(x=>!used.has(x.id)).forEach(x=>{(rest[x.ch]=rest[x.ch]||[]).push(x)});
- return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:'Altro · '+c),l]))}}
+ return G.concat(Object.entries(rest).map(([c,l])=>['x'+c,(typeof BCH!=='undefined'&&BCH[c]?'Mondo bonus · '+BCH[c].n:c==='NT'?'Casinò · Cripta dei Golem':'Altro · '+c),l]))}}
 
 /* ---- Frammenti di ricordo = valuta unica di scambio: i vecchi Punti Busta ◈ diventano Frammenti 1:1;
    i doppioni del Bestiario si vendono dall'Album (si tiene sempre 1 copia) ---- */
