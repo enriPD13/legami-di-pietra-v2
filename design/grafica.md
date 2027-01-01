@@ -292,3 +292,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: piano del restyle in `design/restyle.md`; prototipo nei negozi a moneta propria (`evShop`: copertina, reparti, merce su 3 colonne).
 - 01/01/2027: restyle di Casinò e Nave (`.arw.uibg`, vedi `design/restyle.md`).
 - 01/01/2027: restyle di Bottega, Eventi, Natale, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, Livello Collezione, Squadra (testata compatta in Zaino e Personaggi), Carte, Buste, fine partita e scheda del livello (`src/cornice.js`, `design/restyle.md`).
+- 01/01/2027: Squadra riportata a prima del restyle; Carte con le 5 categorie tutte in vista; frecce ai lati nei reparti della Bottega e nelle buste (`scHint`), con il conteggio «39 di 46».

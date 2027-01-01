@@ -113,7 +113,7 @@ function showRates(){const row=(t,r)=>`<tr><td>${RAR[r].s}</td><td>${t[r]!=null?
  $('modalBox').innerHTML=`<h2>Probabilità</h2><p class="note">Carte 1–3: sempre ◆. Busta rara (0,05%): tutte e 5 le carte ★ o superiori. Busta leggendaria (0,3%): la quinta carta è una ✦ Variante 1.</p><div class="rtab"><table><caption>Carta 4</caption>${[2,3,4,5,6,7,8].map(r=>row(SLOT4,r)).join('')}</table><table><caption>Carta 5</caption>${[2,3,4,5,6,7,8].map(r=>row(SLOT5,r)).join('')}</table><table><caption>Busta rara</caption>${[5,6,7,8].map(r=>row(RARE_P,r)).join('')}</table></div><p class="note">Scelta del Destino: costo in cuori secondo la carta più rara (◆–◆◆ 1, ◆◆◆ 2, ◆◆◆◆/★ 3, ★★ 4, ★★★/♛ 5).</p><button type="button" class="btn" id="cls" style="width:100%">Chiudi</button>`;
  $('modal').classList.add('on');$('cls').onclick=closeModal}
 /* ---- album: categorie extra ---- */
-const ACAT=[['hero','Eroine'],['spec','Speciali'],['best','Bestiario'],['item','Equipaggiamento']];let albCat='hero';
+const ACAT=[['hero','Eroine'],['spec','Speciali'],['best','Bestiario'],['item','Oggetti']];let albCat='hero';
 /* un oggetto conta come posseduto anche se è arrivato da negozio o battaglia */
 const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&itemCopies(x.item)>0)||(x.t==='hero'&&HERO[x.hero]&&owned(HERO[x.hero])&&(x.id[0]==='h'||(x.id[0]==='v'&&rkCounts(HERO[x.hero],'v').some(n=>n>0))));
 function renderAlbumTabs(){const c=ensureC();return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`}

@@ -38,6 +38,8 @@ Atlante delle schermate: 50 pagine fotografate e confrontate (script da rifare c
 Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sezione; prezzo sempre leggibile anche se non si può comprare; note di più di 2 righe dietro al «?».
 
 ## Decisioni di Enrico (01/01/2027)
+- La pagina **Squadra resta com'era prima del restyle** (testata grande, menu sotto): non rifarla.
+- Le file che scorrono in orizzontale devono farlo capire: `scHint(el)` mette le frecce ai lati; se le voci ci stanno tutte, meglio senza scorrimento (Carte: 5 colonne).
 - Stile del negozio del Casinò approvato, con lo sfondo leggermente visibile e colori di contrasto scelti bene.
 - Stessa struttura per tutti i luoghi, colori propri: Casinò oro `#ffb648`, Nave turchese `#5fd8d0`, Natale azzurro `#7fd0ff`; nel Casinò Rubina giallo, Mulinello rosso, Ossidiana verde.
 - Copertine solo con immagini già nel gioco.

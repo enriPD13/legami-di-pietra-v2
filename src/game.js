@@ -607,12 +607,15 @@ document.querySelectorAll('[data-side=notice]').forEach(b=>b.onclick=()=>{$('mod
 function closeModal(){$('modal').classList.remove('on','big','itemd')}
 $('fs').onclick=()=>$('fs').classList.remove('on');$('sheetBg').onclick=closeSheet;
 $('modal').onclick=ev=>{if(ev.target.id==='modal')closeModal()};
-let shopTab='h';
-document.querySelectorAll('.shtabs button').forEach(b=>{const k={h:'carte',i:'ogg',c:'coll',inv:'zaino',dia:'dia'}[b.dataset.t],i=b.querySelector('i');if(k&&i)i.innerHTML=UIC[k]});document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
+let shopTab='h',shopMore=40;
+document.querySelectorAll('.shtabs button').forEach(b=>{const k={h:'carte',i:'ogg',c:'coll',inv:'zaino',dia:'dia'}[b.dataset.t],i=b.querySelector('i');if(k&&i)i.innerHTML=UIC[k]});document.querySelectorAll('.shtabs button').forEach(b=>b.onclick=()=>{shopTab=b.dataset.t;shopMore=40;appEl().scrollTop=0;document.querySelectorAll('.shtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderShop()});
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
  if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
- else $('shop').innerHTML=S.inv.length?S.inv.map(x=>{const it=invItem(x.u),by=equippedBy(x.u);return`<div class="item"><div class="ico">${itemTile(it.id,{u:x.u})}<b>${esc(it.n)}${it.s?' '+'✦'.repeat(it.s):''}</b></div><span class="cls">${CLS[it.cls]}${by?' · su '+by.name:''}</span><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${x.u}">Vendi ${sellVal(x).toLocaleString('it-IT')}</button></div>`}).join(''):'<p class="note">Ancora nessun oggetto.</p>';
+ /* zaino: copie libere uguali in una riga sola (×N), 40 righe alla volta; con centinaia di oggetti l'elenco intero faceva chiudere Safari (01/01/2027) */
+ const L=invGroups().map(g=>({...g,by:equippedBy(g.u)})).sort((a,b)=>!!a.by-!!b.by);
+ $('shop').innerHTML=L.length?L.slice(0,shopMore).map(it=>`<div class="item${it.by?' eqp':''}"><div class="ico">${itemTile(it.id,{u:it.u})}<span><b>${esc(it.n)}${it.cnt>1?' ×'+it.cnt:''}</b><em>${CLS[it.cls]}${it.by?' · su '+esc(it.by.name):''}</em></span></div><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${it.u}">Vendi ${sellVal(S.inv.find(x=>x.u===it.u)).toLocaleString('it-IT')}</button></div>`).join('')+(L.length>shopMore?`<button type="button" class="btn2 shmore" id="shMore">Mostra altri (${L.length-shopMore})</button>`:''):'<p class="note">Ancora nessun oggetto.</p>';
+ if($('shMore'))$('shMore').onclick=()=>{const y=appEl().scrollTop;shopMore+=40;renderShop();appEl().scrollTop=y};
  $('shop').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.id];if(S.gold<it.price)return;S.gold-=it.price;S.inv.push({u:S.uid++,id:it.id});save();setGold();renderShop();toast(it.n+' acquistato')});
  $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=sellVal(x);save();setGold();renderShop();toast('Venduto')})}
 /* azzeramento: salvataggio nuovo e ricarica della pagina, così ogni sistema riparte pulito */

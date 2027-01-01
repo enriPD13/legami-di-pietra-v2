@@ -284,3 +284,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 3. Guardare anche giorni di gioco, abbandoni ed errori. Con meno di circa 20 tentativi per gruppo il dato è un indizio, non una prova: non ritarare su un singolo boss con poche partite.
 4. Distinguere Enrico (che prova il gioco) dagli altri giocatori, ed escludere i simulati (statistiche.html non li contiene).
 
+- 01/01/2027 · Bottega › Zaino: copie uguali in una riga (×N), 40 righe alla volta e immagini solo vicino allo schermo (`schermo.js`), perché con tanti oggetti Safari chiudeva il gioco.

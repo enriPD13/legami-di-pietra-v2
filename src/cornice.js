@@ -31,3 +31,12 @@ const vcImg=(src,l,v,c)=>`<li class="vct${c?' '+c:''}"><i style="background-imag
 {const fi=finish;finish=function(win,retired){try{const ov=$('over'),f=stage&&stage.hell&&'bg_inf_'+stage.hf+'.jpg';ov.classList.toggle('lose',!win&&!!f);f?ov.style.setProperty('--vbg',`url(img/${ARTF.has(f)?f:'inf_banner.jpg'})`):ov.style.removeProperty('--vbg')}catch(e){}return fi.apply(this,arguments)}}
 /* note lunghe: due righe, si aprono al tocco (vale per le pagine intere aperte in #pkov) */
 new MutationObserver(()=>{document.querySelectorAll('#pkov .dlw .dnote:not([data-nf]),#pkov .uip .arb>.note:not([data-nf])').forEach(n=>{n.dataset.nf=1;if(n.textContent.length<130)return;n.classList.add('ntcl');n.innerHTML='<span>'+n.innerHTML+'</span>';n.setAttribute('role','button');n.tabIndex=0;n.onclick=()=>n.classList.toggle('op')})}).observe($('pkov'),{childList:true,subtree:true});
+
+/* frecce ai lati di una fila che scorre: compaiono solo dalla parte in cui c'è altro */
+function scHint(el,cls){if(!el||el.parentNode.classList.contains('scw'))return;const x=el.scrollLeft,w=document.createElement('div');w.className='scw '+(cls||'');el.before(w);w.appendChild(el);el.scrollLeft=x;
+ const mk=(c,t,a,d)=>{const b=document.createElement('button');b.type='button';b.className='sca '+c;b.innerHTML='<i>'+t+'</i>';b.setAttribute('aria-label',a);b.onclick=()=>el.scrollBy({left:d*el.clientWidth*.75,behavior:'smooth'});w.appendChild(b);return b},l=mk('l','‹','Vedi i precedenti',-1),r=mk('r','›','Vedi i successivi',1),
+  up=()=>{if(!el.clientWidth)return;l.hidden=el.scrollLeft<12;r.hidden=el.scrollLeft+el.clientWidth>el.scrollWidth-12};
+ el.addEventListener('scroll',up,{passive:true});if('ResizeObserver'in window)new ResizeObserver(up).observe(el);up();requestAnimationFrame(up)}
+scHint(document.querySelector('.shtabs'),'shw');
+let busCen=-1;{const sh=show;show=function(v){if(v==='summon')busCen=-1;return sh.apply(this,arguments)}}
+{const rb=renderBuste;renderBuste=function(){const r=rb.apply(this,arguments),el=$('buste').querySelector('.pkrow');if(el){const n=el.children.length,i=[...el.children].findIndex(b=>b.classList.contains('sel'))+1;scHint(el);/* entrando nella pagina la busta scelta sta al centro */if(busCen!==packSel){busCen=packSel;const b=el.children[i-1];if(b)el.scrollLeft=b.offsetLeft-el.offsetLeft-(el.clientWidth-b.offsetWidth)/2}el.parentNode.insertAdjacentHTML('beforebegin',`<div class="pkh"><b>Scegli la busta</b><small>${i} di ${n}</small></div>`)}return r}}

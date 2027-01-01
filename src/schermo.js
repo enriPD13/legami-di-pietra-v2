@@ -54,7 +54,7 @@ function fitRows(root){(root||document).querySelectorAll('.hrow').forEach(fitRow
    Su iPhone, scorrendo Squadra › Personaggi, Safari chiudeva la pagina: 117 illustrazioni a grandezza piena, più di 100 filtri e
    decine di animazioni attive insieme. Ora le caselle lontane dallo schermo (oltre 500 px) hanno la classe «offv»: restano al loro posto,
    ma senza immagini, filtri e animazioni. Vale da solo per ogni griglia con più di 18 caselle. */
-(()=>{if(!('IntersectionObserver'in window))return;const TL='.gro,.fig,.cfig,.icell,.nvpick>button,.spedh';
+(()=>{if(!('IntersectionObserver'in window))return;const TL='.gro,.fig,.cfig,.icell,.nvpick>button,.spedh,#shop>.item,#shop .shi';
  const io=new IntersectionObserver(L=>L.forEach(x=>x.target.classList.toggle('offv',!x.isIntersecting)),{rootMargin:'500px 0px'});
  new MutationObserver(M=>{const S=new Set();M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;if(n.matches(TL))S.add(n);n.querySelectorAll(TL).forEach(e=>S.add(e))}));
   if(S.size>18)S.forEach(e=>{e.classList.add('offv');io.observe(e)})}).observe(document.body,{childList:true,subtree:true})})();
