@@ -542,12 +542,21 @@ function invGroups(){const out=[],seen={};S.inv.forEach(x=>{const it=invItem(x.u
 const itemArt=it=>ITEM_ART.has(it.id)?`<img class="iart" src="img/item_${it.id}.jpg" alt="">`:icon(it.k);
 /* ---- formato comune dei negozi degli eventi (Casinò, Natale…): pagina a tutto schermo con sfondo, carte come la Bottega ----
    o={title,cur:html icona valuta,n:valuta posseduta,bg:url sfondo,note,sections:[{h,sub,items:[{id,n,sub,img|ic,col,tag,cls,price,dis,done}]}],back(),buy(id)} */
-function evShop(o){const ov=$('pkov'),pg=ov.querySelector('.ntcas'),sc=pg?pg.scrollTop:0;
- const card=it=>`<div class="shi${it.done?' sold':''}" style="--nc:${it.col||RK[0].c}${it.img?`;--sbg:url(${it.img})`:''}"><span class="shbg"></span>${!it.img&&it.ic?`<span class="shic evic">${it.ic}</span>`:''}<span class="shtop">${it.tag??'<span></span>'}${it.cls!=null?clsHex(it.cls,'cxh sm'):''}</span>
-  <div class="shbot"><b>${esc(it.n)}</b><small>${it.done?'Già tuo ✔':esc(it.sub||'')}</small><button type="button" class="btn2 ntpay" data-ev="${it.id}"${it.done||it.dis||o.n<it.price?' disabled':''}>${it.done?'Posseduto':o.cur+' '+it.price}</button></div></div>`;
- ov.innerHTML=`<div class="ntcas${o.bg?' casart':''}"${o.bg?` style="--evbg:url(${o.bg})"`:''}><div class="ntch2"><button type="button" class="ntclose" id="evBack" aria-label="Indietro">‹</button><h2 class="ntttl sm"><span>${esc(o.title)}</span></h2><div class="ntfi">${o.cur}<b>${o.n}</b></div></div>
- ${o.note?`<p class="note shn">${o.note}</p>`:''}${o.sections.filter(S_=>S_.items.length).map(S_=>`<h3 class="shh2">${esc(S_.h)}${S_.sub?` <small>${S_.sub}</small>`:''}</h3><div class="items">${S_.items.map(card).join('')}</div>`).join('')}</div>`;
- ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.ntcas').scrollTop=sc;$('evBack').onclick=o.back;
+/* Negozi a moneta propria (Casinò, Natale, Porto) nella cornice dell'Arena: testata, copertina con il protagonista, reparti, merce su tre colonne.
+   o.tabs (facoltativo) = [{k,n,ic:url chibi,art:url carta,ac,ac2,h,sub,note,sections}]; senza, ogni sezione diventa un reparto. La nota lunga sta dietro al «?». */
+const evTab={};
+function evShop(o){const ov=$('pkov'),old=ov.querySelector('.esw .arb'),key=o.title,ac=o.ac||'#ffd36b',ac2=o.ac2||'#fff0c4';
+ const T=(o.tabs||o.sections.filter(s=>s.items.length).map((s,i)=>({k:'s'+i,n:s.tab||s.h,h:s.h,sub:s.sub,ac:s.ac,ac2:s.ac2,art:s.art||(s.items.find(x=>x.img)||{}).img,sections:[{items:s.items}]}))).filter(t=>t.sections.some(s=>s.items.length));
+ const t=T.find(x=>x.k===evTab[key])||T[0],same=old&&evTab[key+'@']===t.k,sc=same?old.scrollTop:0;evTab[key+'@']=evTab[key]=t.k;
+ const card=it=>{const miss=it.price-o.n,no=!it.done&&!it.dis&&miss>0;return`<div class="esc${it.done?' own':''}${no||it.dis?' no':''}" style="--nc:${it.col||RK[0].c}"><span class="esi${/card|carta/i.test(it.img||'')?' tall':''}"${it.img?` style="background-image:url('${it.img}')"`:''}>${!it.img&&it.ic?it.ic:''}${it.tag&&it.tag!=='<span></span>'?`<i class="est">${it.tag}</i>`:''}${it.cls!=null?clsHex(it.cls,'cxh sm'):''}</span><b>${esc(it.n)}</b><small>${it.done?'':esc(it.sub||'')}</small>
+  <button type="button" class="esp" data-ev="${it.id}"${it.done||it.dis||no?' disabled':''}${no?` aria-label="${esc(it.n)}: costa ${it.price}, te ne mancano ${miss}"`:''}>${it.done?'Tuo ✔':`${o.cur}<span>${it.price.toLocaleString('it-IT')}</span>`}</button></div>`};
+ ov.innerHTML=`<div class="arw esw" style="--ac:${t.ac||ac};--ac2:${t.ac2||ac2}"><div class="arh"><button type="button" class="arbk" id="evBack" aria-label="Indietro">‹</button><h2>${esc(o.title)}</h2><div class="esm">${o.cur}<b>${o.n.toLocaleString('it-IT')}</b></div></div>
+ <div class="esh"${o.bg?` style="--evbg:url('${o.bg}')"`:''}>${t.art?`<span class="esar" style="background-image:url('${t.art}')"></span>`:''}<div class="esht"><h3>${esc(t.h||t.n)}</h3>${t.sub?`<p>${t.sub}</p>`:''}${t.note?`<em>${t.note}</em>`:''}</div>${o.note?'<button type="button" class="esq" id="evInfo" aria-label="Come funziona">?</button>':''}</div>
+ ${T.length>1?`<div class="estb" role="tablist">${T.map(x=>`<button type="button" role="tab" data-et="${x.k}" aria-selected="${x===t}" style="--ac:${x.ac||ac}">${x.ic?`<img src="${x.ic}" alt="">`:''}<span>${esc(x.n)}</span></button>`).join('')}</div>`:''}
+ <div class="arb">${t.sections.filter(s=>s.items.length).map(s=>`${s.h?`<h3 class="ess">${esc(s.h)}${s.sub?`<small>${s.sub}</small>`:''}</h3>`:''}<div class="esg${s.items.length<3?' few':''}">${s.items.map(card).join('')}</div>`).join('')}</div></div>`;
+ ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;ov.querySelector('.arb').scrollTop=sc;$('evBack').onclick=o.back;
+ if($('evInfo'))$('evInfo').onclick=()=>{$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${esc(o.title)}</h2><p class="note">${o.note}</p>`;$('modal').classList.add('on');$('cls').onclick=closeModal};
+ ov.querySelectorAll('[data-et]').forEach(b=>b.onclick=()=>{evTab[key]=b.dataset.et;evShop(o)});
  ov.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>o.buy(b.dataset.ev))}
 $('play').onclick=()=>{/* passaggio alla home: sfuma in bianco, cambia pagina, poi il bianco svanisce */
  if(window.__NODRAGON||matchMedia('(prefers-reduced-motion: reduce)').matches){show('lobby');return}

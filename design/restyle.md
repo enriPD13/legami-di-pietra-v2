@@ -1,0 +1,31 @@
+# Restyle dell'interfaccia (dal 01/01/2027)
+
+Obiettivo di Enrico: portare tutti i menu allo stile dell'Arena online (nata il 30/12/2026). Escluso il gameplay (tabelloni, battaglia).
+Atlante delle schermate: 50 pagine fotografate e confrontate (script da rifare con Playwright: una pagina per funzione di apertura).
+
+## Cosa rende riconoscibile l'Arena
+1. Una sola testata: indietro quadrato a sinistra, titolo, informazione utile a destra.
+2. Copertina illustrata con un protagonista; un colore d'accento per sezione (`--ac`, `--ac2`).
+3. Numeri in riquadri corti, pochi testi; la spiegazione lunga sta dietro a un pulsante.
+4. Una sola azione principale, dorata, larga, fissa in basso.
+5. Cornici sottili luminose su fondo scuro, non legno o velluto dietro ai testi.
+
+## Problemi misurati
+- 5 testate diverse (Arena; placca rossa di Casinò e Nave; finestra dorata di Missioni, Premi, Trama; titolo centrato di Eventi, Inferi, Mondi; nessun titolo in Squadra, Bottega, Buste) e 4 modi di chiudere.
+- style.css: 40 dimensioni di testo (161 dichiarazioni su 778 sotto i 12 px), 22 raggi degli angoli, oltre 900 colori.
+- Bottega: 8 schede su due righe e una nota di 4 righe prima della merce; titoli illeggibili sullo scaffale; prezzi spenti quando non si può comprare.
+- Squadra: il riquadro dell'eroina occupa due terzi dello schermo anche in Zaino, Abilità e Personaggi.
+- Vittoria: la schermata più vista è la più spoglia.
+
+## Tappe
+- [x] 0. Prototipo: negozi a moneta propria (`evShop`: Casinò, Natale, Porto).
+- [ ] 1. Basi: testata, pulsanti, schede, testi e colori unici (`.arw` e varianti) per tutte le pagine.
+- [ ] 2. Bottega.
+- [ ] 3. Casinò (menu) e Nave.
+- [ ] 4. Eventi, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, profilo.
+- [ ] 5. Squadra, scheda del personaggio, Carte, Buste.
+- [ ] 6. Vittoria e sconfitta, scheda del livello.
+- [ ] 7. Home (solo ritocchi) e pulizia finale.
+
+## Regole per le pagine nuove
+Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sezione; prezzo sempre leggibile anche se non si può comprare; note di più di 2 righe dietro al «?».

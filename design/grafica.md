@@ -289,3 +289,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: costumi Gran Gala di Sir Bramante e Nausicaa (`gala_<id>Card.jpg`, `spr_gala_<id>.webp`, `pt_gala_<id>.jpg`) importati da `tools/grafica/importa_cap27.py` (originali in `art-raw/cap27/`).
 - 01/01/2027: costumi Gran Gala di Brace, Nerea, Silvana e Aurea (stesso script `importa_cap27.py`): nei chibi la scollatura è stata chiusa con la stoffa dell'abito (`NECK`).
 - 01/01/2027: carte Gran Gala di Brace e Aurea rifatte da Enrico con orecchie umane.
+- 01/01/2027: piano del restyle in `design/restyle.md`; prototipo nei negozi a moneta propria (`evShop`: copertina, reparti, merce su 3 colonne).
