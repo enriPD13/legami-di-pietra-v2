@@ -90,7 +90,7 @@ function moResults(got,title){const ov=$('pkov'),all=got.flat(),nw=all.filter(g=
   ${got.map((L,k)=>`${P(k)}<div class="mogrid">${L.map((g,j)=>`<div class="deal${g.card.r>=4?' hi':''}" style="--k:${Math.min(j,9)}">${cardFace(g.card,{isNew:g.isNew,small:1})}</div>`).join('')}</div>`).join('')}
   <p class="note">+${5*got.length} Frammenti di ricordo · totale ${spxS().fr}${nw?` · +${nw} Livello Collezione`:''}</p></div></div><div class="mofoot"><button type="button" class="btn" id="mook">Ottimo!</button></div>`;
  ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
- $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw&&typeof clReady==='function'&&clReady())openCL()}}
+ $('mook').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste();if(nw)clAsk()}}
 /* apri una busta singola con un pagamento diverso dal timer */
 function busOpen(id,pay){const i=PACKS.findIndex(p=>p.id===id);if(i<0)return;pkPay=pay;openPack(i)}
 /* ---- pagina Buste: Jolly, ×10, Borsa ---- */

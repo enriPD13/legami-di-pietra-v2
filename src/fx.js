@@ -70,15 +70,15 @@ function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=nul
 const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'],SN_GEM=['#ff4a3a','#ffd21a','#2fa8ff','#39d06a','#b06bff','#ffb03a'];
 const SN_RING=`<svg class="snring" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-width="1.6"/><circle cx="100" cy="100" r="86" stroke-width="5" stroke-dasharray="1.5 6"/><circle cx="100" cy="100" r="78" stroke-width="1"/><path d="M100 22L167.5 139H32.5ZM100 178L32.5 61H167.5Z" stroke-width="1.3"/><path d="M100 22l67.5 39v78L100 178l-67.5-39V61z" stroke-width="1"/></g></svg>`;
 function evoAnim(html,title,sub,o={}){return new Promise(res=>{const el=document.createElement('div');el.className='snp';const g=Math.min(6,o.grade||0),col=o.col||GRADEC[g];
- const t=String(title).replace(/!$/,''),name=o.name||t,rk=o.name?t:'';el.style.setProperty('--gc',col);
- el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:22},()=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
-  <div class="snstage">${SN_RING}<div class="sngems">${SN_GEM.map((c,i)=>`<i style="--k:${i};--c:${c}"></i>`).join('')}</div><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div></div>
-  <div class="snfoot"><div class="snpl"><small>${o.pair?'Fusione riuscita':o.from?'Grado aumentato':'Ottenuto'}</small>${rk?`<b class="snrk">${esc(rk)}</b>`:''}<b class="snnm${name.length>22?' l':''}">${esc(name)}</b><p>${esc(sub)}</p></div><button type="button" class="btn snok">Continua</button></div>`;
+ const t=String(title).replace(/!$/,''),name=o.name||t,rk=o.name?t:'',cl=o.cl||0,w=clGain(cl);el.style.setProperty('--gc',col);
+ el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:12},()=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
+  <div class="snstage"><span class="snglow"></span>${SN_RING}<div class="sngems">${SN_GEM.map((c,i)=>`<i style="--k:${i};--c:${c}"></i>`).join('')}</div><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div></div>
+  <div class="snfoot"><div class="snpl"><small>${o.pair?'Fusione riuscita':o.from?'Grado aumentato':'Ottenuto'}</small>${rk?`<b class="snrk">${esc(rk)}</b>`:''}<b class="snnm${name.length>22?' l':''}">${esc(name)}</b><p>${esc(sub)}</p>${cl?`<p class="sncl">+${cl} Livello Collezione</p>`:''}</div>${w?`<div class="snpz"><b>Hai un premio della collezione!</b><div class="row2"><button type="button" class="btn2 snok">Salta</button><button type="button" class="btn snok" data-go="1">Ritira il premio</button></div></div>`:'<button type="button" class="btn snok">Continua</button>'}</div>`;
  document.body.appendChild(el);
  const at=(ms,c)=>setTimeout(()=>el.classList.add(c),ms);
- requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1700,'a4');at(2050,'a5');
- const end=()=>{if(!el.isConnected)return;el.classList.add('out');setTimeout(()=>{el.remove();if(o.cl)clGain(o.cl).then(res);else res()},250)};
- el.querySelector('.snok').onclick=e=>{e.stopPropagation();end()};setTimeout(()=>{el.onclick=end},2200)})}
+ document.body.classList.add('infus');requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1700,'a4');at(2050,'a5');
+ let fin=0;const end=go=>{if(fin)return;fin=1;document.body.classList.remove('infus');el.classList.add('out');setTimeout(()=>{el.remove();if(go)openCL().then(res);else res()},250)};
+ el.querySelectorAll('.snok').forEach(b=>b.onclick=e=>{e.stopPropagation();end(b.dataset.go)});setTimeout(()=>{el.onclick=()=>end()},w?3200:2200)})}
 /* ---- Livello Collezione: ogni evoluzione e ogni carta nuova fanno salire il livello; lungo il percorso ci sono premi ---- */
 const CLP_H=[0,1,2,4,6,8,10],CLP_I=[0,1,2,4],CL_STEP=5;
 const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};
@@ -90,7 +90,12 @@ function clReward(m){const r=m%8,t=Math.floor((m-1)/8);
 const clLevel=()=>clS().xp,clReady=()=>Math.max(0,Math.floor(clLevel()/CL_STEP)-clS().got);
 /* la pagina (openCL, clClaimUpTo) è in albumlv.js */
 let openCL=async()=>{},clClaimUpTo=async()=>[];
-function clGain(n){if(!n)return Promise.resolve();clPts(n);save();return openCL(n)}
+/* +n livelli; true solo se con questi livelli si è arrivati a un premio nuovo (Enrico, 01/01/2027: niente salto automatico alla pagina, si chiede solo quando c'è un premio) */
+function clGain(n){if(!n)return false;const b=clReady();clPts(n);save();return clReady()>b}
+/* dopo le buste: una domanda sola per ogni premio nuovo, si può saltare */
+function clAsk(){const c=clS(),r=clReady();if(r<=(c.ask||0)){c.ask=r;return}c.ask=r;save();
+ $('modalBox').innerHTML=`<h2>Premio della collezione</h2><p class="inp">${r===1?'Hai un premio da riscattare':'Hai '+r+' premi da riscattare'} nel grande album.</p><div class="row2"><button type="button" class="btn2" id="caNo">Salta</button><button type="button" class="btn" id="caSi">Ritira</button></div>`;
+ $('modal').classList.remove('big','itemd');$('modal').classList.add('on');$('caNo').onclick=closeModal;$('caSi').onclick=()=>{closeModal();openCL()}}
 /* gemma del Livello Collezione: cornice d'oro, sfaccettature e numero che si adatta alle cifre (fino a 5) */
 const clHex=(n,sm)=>`<span class="clhx${sm?' sm':''}" style="--n:${Math.max(3,String(n).length)}"><svg viewBox="0 0 100 90" aria-hidden="true"><defs><linearGradient id="clg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#e0a43a"/><stop offset="1" stop-color="#8a5310"/></linearGradient><linearGradient id="clg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4fe8"/><stop offset="1" stop-color="#3a1680"/></linearGradient></defs>
  <path d="M27 2h46l25 43-25 43H27L2 45z" fill="url(#clg1)" stroke="#3a1f06" stroke-width="2" stroke-linejoin="round"/><path d="M30.500 9h39l21 36-21 36h-39l-21-36z" fill="#1c0a42"/><path d="M32 12h36l19 33-19 33H32L13 45z" fill="url(#clg2)"/><path d="M32 12h36l-7 11H39z" fill="#e6d2ff" opacity=".75"/><path d="M32 12l7 11-13 22H13z" fill="#c39bff" opacity=".5"/><path d="M68 12l-7 11 13 22h13z" fill="#fff" opacity=".13"/><path d="M32 78h36l-7-11H39z" fill="#12052e" opacity=".55"/><path d="M39 23h22l13 22-13 22H39L26 45z" fill="#2a0f63" opacity=".62"/></svg><b${sm?'':' id="cllv"'}>${n}</b></span>`;

@@ -25,15 +25,15 @@ function clSlot(m){const c=clS(),rw=clReward(m),nx=c.got+1,st=m<=c.got?'done':m*
 function clBook(){const p=clPg,got=clS().got,a=(p-1)*CL_PG+1,n=Math.max(0,Math.min(CL_PG,got-a+1)),last=clPage(Math.max(got,Math.floor(clLevel()/CL_STEP))+1)+1,t=CL_TIT[p];
  return`<div class="lcnav"><button type="button" id="lcL" aria-label="Pagina precedente"${p<=1?' disabled':''}>‹</button><div><b>Pagina ${p}</b><small>${n===CL_PG?'completa':n+' di '+CL_PG}</small></div><button type="button" id="lcR" aria-label="Pagina successiva"${p>=last?' disabled':''}>›</button></div>
  <div class="lcpg"><div class="lcart" style="background-image:url(${clArt(p)})">${t?`<span>${n===CL_PG?'Titolo ottenuto':'Completa la pagina per il titolo'}<b>${esc(t)}</b></span>`:''}</div><div class="lcgr">${Array.from({length:CL_PG},(_,i)=>clSlot(a+i)).join('')}</div></div>`}
-openCL=function(anim=0){return new Promise(res=>{const ov=$('pkov');clTitles();clNew=[];clPg=clPage(clS().got+1);let busy=false;
+openCL=function(){return new Promise(res=>{const ov=$('pkov');clTitles();clNew=[];clPg=clPage(clS().got+1);let busy=false;
  const close=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-team').classList.contains('on'))renderTeam();res()};
  const turn=d=>{const b=$('lcBk'),x=d<0?$('lcL'):$('lcR');if(!b||!x||x.disabled)return;clPg+=d;clNew=[];b.innerHTML=clBook();b.querySelector('.lcpg').classList.add(d>0?'tr':'tl');bind()};
  const claim=async m=>{if(busy)return;busy=true;const L=await clClaimUpTo(m,ov);clNew=L;clPg=clPage(L[L.length-1]||1);busy=false;draw()};
  const bind=()=>{$('lcL').onclick=()=>turn(-1);$('lcR').onclick=()=>turn(1);ov.querySelectorAll('.lcs').forEach(b=>b.onclick=()=>{const m=+b.dataset.m;if(b.classList.contains('ready'))return claim(m);if(b.classList.contains('done'))return;toast(clReward(m).t+' · livello '+m*CL_STEP)})};
- const draw=n0=>{const lv=clLevel(),r=clReady(),nx=clS().got+1,to=nx*CL_STEP,mis=to-lv,pc=r?100:Math.max(0,100-mis/CL_STEP*100);
+ const draw=()=>{const lv=clLevel(),r=clReady(),nx=clS().got+1,to=nx*CL_STEP,mis=to-lv,pc=r?100:Math.max(0,100-mis/CL_STEP*100);
   ov.innerHTML=`<div class="arw uibg lcw" style="--ac:#c08aff;--ac2:#eadcff;--pbg:url(img/bg_shop.jpg)"><div class="arh"><button type="button" class="arbk" id="clx" aria-label="Chiudi">‹</button><h2>Livello Collezione</h2><div class="arr"></div></div>
   <div class="arb">${arnLine(['lumen',clSay()]).replace('<b>Gufo</b>','<b>Lumen</b>')}
-   <div class="lclv">${clHex(lv-(n0||0))}<div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
+   <div class="lclv">${clHex(lv)}<div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
    <div class="lcbk" id="lcBk">${clBook()}</div></div>
   <div class="arf"><button type="button" class="btn argo" id="${r?'clall':'clgo2'}">${r?(r===1?'Riscatta il premio':`Riscatta tutto<small>${r} premi</small>`):'Cerca carte nuove<small>apri le buste</small>'}</button></div></div>`;
   ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
@@ -42,8 +42,7 @@ openCL=function(anim=0){return new Promise(res=>{const ov=$('pkov');clTitles();c
   const nw=ov.querySelector('.lcs.new');if(nw)nw.scrollIntoView({block:'nearest'});
   /* si voltano le pagine anche con il dito */
   const bk=$('lcBk');let sx=null,sy=0;bk.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});bk.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)turn(dx<0?1:-1)});bk.addEventListener('pointercancel',()=>sx=null)};
- draw(anim);
- if(anim){const orb=document.createElement('div');orb.className='clorb lc';orb.textContent='+'+anim;ov.appendChild(orb);setTimeout(()=>{let v=clLevel()-anim;const t=setInterval(()=>{v++;if($('cllv'))$('cllv').textContent=v;if(v>=clLevel()||!$('cllv'))clearInterval(t)},Math.max(40,500/anim))},900)}})};
+ draw()})};
 /* riscatta fino al premio m: consegna tutto, festa breve (1,3 s, un tocco la salta), poi le carte e gli oggetti trovati */
 clClaimUpTo=async function(m,ov){const c=clS(),done=[],cards=[],tot=new Map();ov=ov||$('pkov');
  const src=ov.querySelector(`.lcs[data-m="${c.got+1}"] .lcim`),r0=src&&src.getBoundingClientRect();
