@@ -2475,14 +2475,15 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 /* barra dei Frammenti nell'album: icona e numero (il nome è nel «?») */
 .spxtop{gap:8px}.spxtop>span{font-size:0;gap:7px;min-width:0}.spxtop>span .uic{display:block;flex:none;width:26px;height:26px;color:#ffd36b}.spxtop>span b{font:900 19px Nunito;color:#fff}.spxtop .btn2{flex:none;font-size:14px;padding:0 12px}
 #v-summon h3.sub{display:flex;align-items:center;gap:10px}#v-summon h3.sub .hearts{flex:1;margin:0}#v-summon h3.sub .inq{float:none}
+.gtit{display:flex;align-items:center;justify-content:center;position:relative;min-height:44px;margin:-4px 0 4px}.gtit b{font:400 17px Metamorphous,Nunito,sans-serif;text-transform:uppercase;-webkit-text-stroke-width:var(--epw,.035em);color:#fff}.gtit .inq{position:absolute;right:0;top:0;margin:0}.gtool b .inq{margin:-10px -6px -10px 0}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1221 · aggiornato il 01/01/2027 20:25</div>
+<div id="verTag">v2.1222 · aggiornato il 01/01/2027 20:35</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101202510';if(location.protocol==='file:')return;
+(function(){var B='20270101203509';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5079,7 +5080,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   ${sqSlot!==null?`<p class="note hint2">Scegli chi mettere in <b>${TEAM_POS[sqSlot]}</b> <button type="button" class="btn2 sm" data-act="cancel">Annulla</button></p>${rosterHTML()}`:''}
   ${miss.length?`<p class="note warn">Nessun personaggio di ${miss.map(e=>EL[e].n).join(', ')}: le gemme di quel colore non fanno danni.</p>`:''}${teamSummary()}`}
  else if(gTab==='abil')body=abilHTML();
- else body=`<p class="note">Tocca un personaggio per vederlo in alto con il suo equipaggiamento.</p>${rosterHTML()}`;
+ else body=`<p class="note">Tocca un personaggio per aprire la sua scheda e vederlo in alto con il suo equipaggiamento.</p>${rosterHTML()}`;
  $('squad').innerHTML=top+tabs+`<div class="gbody">${body}</div>`;tilt($('squad'));if(gTab==='eroe')bindFuse($('squad'),h,()=>renderSquad())}
 function rosterHTML(){return`<div class="groster">${HEROES.map(x=>{const o=owned(x),inT=S.team.includes(x.id),st=S.heroes[x.id];
  return o?`<button type="button" class="gro r${hr(x)}${x.id===sqHero?' sel':''}" data-act="hero" data-h="${x.id}" style="--c:${EL[x.el].c}"><span class="gro-i" style="background-image:url(${heroArt(x)})"></span>${inT?`<i class="gro-t">${S.team.indexOf(x.id)+1}°</i>`:''}${canEvolve(x)?'<span class="evready">Evolvi!</span>':''}<b>${esc(x.name)}</b><span class="gro-l"><em style="width:${Math.min(100,st.lv/plv()*100)}%"></em><small>Liv. ${st.lv}/${plv()}</small></span></button>`
@@ -11612,6 +11613,10 @@ scHint(document.querySelector('.shtabs'),'shw');
 let busCen=-1;{const sh=show;show=function(v){if(v==='summon')busCen=-1;return sh.apply(this,arguments)}}
 {const rb=renderBuste;renderBuste=function(){const r=rb.apply(this,arguments),el=$('buste').querySelector('.pkrow');if(el){const n=el.children.length,i=[...el.children].findIndex(b=>b.classList.contains('sel'))+1;scHint(el);/* entrando nella pagina la busta scelta sta al centro */if(busCen!==packSel){busCen=packSel;const b=el.children[i-1];if(b)el.scrollLeft=b.offsetLeft-el.offsetLeft-(el.clientWidth-b.offsetWidth)/2}el.parentNode.insertAdjacentHTML('beforebegin',`<div class="pkh"><b>Scegli la busta</b><small>${i} di ${n}</small></div>`);const B=$('buste'),d=B.querySelector('.pkd');infoMv(d,B.querySelector('.pkh small'),'Busta scelta','afterend');const sd=B.querySelector('h3.sub'),p=[...B.querySelectorAll('.note')].find(x=>/altri collezionisti/.test(x.textContent));if(sd&&p){const t=p.querySelector('#bt2');sd.appendChild(infoB('Scelta del Destino',['Buste aperte da altri collezionisti: le 5 carte vengono coperte e mescolate, tu ne scegli una. Ogni scelta costa i cuori ♥ indicati.']));if(t)p.innerHTML='Prossimo cuore tra <b id="bt2">'+t.textContent+'</b>';else p.remove()}}return r}}
 {const g=nfxGuide;nfxGuide=function(){const r=g.apply(this,arguments),t=document.querySelector('#modalBox .ngtabs');if(t){const b=t.querySelector('[aria-selected=true]');scHint(t,'ngw');if(b)t.scrollLeft=b.offsetLeft-t.clientWidth/2+b.offsetWidth/2}return r}}
+/* Squadra: la spiegazione di ogni scheda sta nel «?» accanto al titolo; restano in pagina gli avvisi (.hint2, .warn) */
+{const rs=renderSquad;renderSquad=function(){const r=rs.apply(this,arguments),B=document.querySelector('#squad .gbody');if(!B)return r;const N=[...B.querySelectorAll(':scope>.note:not(.hint2):not(.warn)')];
+ if(gTab==='zaino'){const t=B.querySelector('.gtool b'),n=N.pop();if(t&&n&&/▲/.test(n.textContent))infoMv(n,t,'Zaino')}
+ else if(N[0]){const t={form:'Formazione',abil:'Abilità',pers:'Personaggi'}[gTab]||'Squadra',h=document.createElement('div');h.className='gtit';h.innerHTML=`<b>${t}</b>`;N[0].before(h);infoMv(N[0],h,t)}return r}}
 
 /* ================= ACCESSO CON GOOGLE OBBLIGATORIO e DATI PER MIGLIORARE IL GIOCO (30/12/2026) =================
    Sul sito pubblico si gioca solo con l'account Google e un nome (decisione di Enrico). Chi è già entrato una volta può giocare anche

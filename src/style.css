@@ -2457,3 +2457,4 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 /* barra dei Frammenti nell'album: icona e numero (il nome è nel «?») */
 .spxtop{gap:8px}.spxtop>span{font-size:0;gap:7px;min-width:0}.spxtop>span .uic{display:block;flex:none;width:26px;height:26px;color:#ffd36b}.spxtop>span b{font:900 19px Nunito;color:#fff}.spxtop .btn2{flex:none;font-size:14px;padding:0 12px}
 #v-summon h3.sub{display:flex;align-items:center;gap:10px}#v-summon h3.sub .hearts{flex:1;margin:0}#v-summon h3.sub .inq{float:none}
+.gtit{display:flex;align-items:center;justify-content:center;position:relative;min-height:44px;margin:-4px 0 4px}.gtit b{font:400 17px Metamorphous,Nunito,sans-serif;text-transform:uppercase;-webkit-text-stroke-width:var(--epw,.035em);color:#fff}.gtit .inq{position:absolute;right:0;top:0;margin:0}.gtool b .inq{margin:-10px -6px -10px 0}

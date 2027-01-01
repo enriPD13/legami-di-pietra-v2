@@ -296,3 +296,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: barra in basso con 5 voci (tolta «Mappa», doppione di «Missione») e senza riquadri; indole solo nominata nelle schede, spiegata in Guida › Eroine.
 - 01/01/2027: Mondi bonus chiusi in grigio con i personaggi in sagoma nera; spunte ✔ e ✖ sempre come testo (su iPhone diventavano emoji scure).
 - 01/01/2027: descrizioni in pagina spostate dietro al «?» in Carte, Buste, Eventi, Natale, Mondi bonus, Missioni, Premi e Trama (`infoB`).
+- 01/01/2027: anche in Squadra le spiegazioni sono dietro al «?» accanto al titolo di ogni scheda.
