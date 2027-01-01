@@ -12,7 +12,7 @@ const auOf=k=>AURE.find(a=>a.k===k),auHas=k=>!!(schS().oa&&schS().oa[k]);
 const auP=k=>auOf(k)?`<span class="aup" aria-hidden="true">${'<i></i>'.repeat(9)}</span>`:'',auR=k=>auOf(k)?'<span class="bnr" aria-hidden="true"></span>':'';
 const auC=k=>auOf(k)?' au au-'+k:'';
 /* icona del giocatore: anello, aura, cornice disegnata, livello. pos = 1-3 → cornice del podio */
-frFace=function(e,fr,lv,au,pos){const f=SPX_FR.find(q=>q[0]===fr),a=auOf(au),im=[pos?'fr_podio'+pos+'.webp':'',a?'fr_'+a.k+'.webp':''].find(x=>x&&ARTF.has(x));
+frFace=function(e,fr,lv,au,pos){const f=SPX_FR.find(q=>q[0]===fr),a=auOf(au),im=[pos?'fr_podio'+pos+'.webp':'',a?'fr_'+a.k+'.webp':'',fr==='y27'?'fr_y27.webp':''].find(x=>x&&ARTF.has(x));
  return`<span class="frav${a?auC(au):fr==='arc'?' arc':''}${pos?' pos'+pos:''}${im?' cor':''}" style="--fc:${pos?['','#ffd21a','#d6e2f2','#e8955a'][pos]:f&&f[3]||'#e8b85a'}">${a||pos?'<s></s>':''}<i style="background-image:url('${pfImg(e)||pfImg('aurea')}')"></i>${im?`<img class="avf" src="img/${im}" alt="">`:''}${lv?`<em>${lv}</em>`:''}</span>`};
 /* strisce disegnate delle aure (SVG ripetuti in orizzontale), messe una volta sola nelle variabili CSS */
 {const U=(w,h,b)=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}' viewBox='0 0 ${w} ${h}'>${b}</svg>`)}")`,R=document.documentElement.style;

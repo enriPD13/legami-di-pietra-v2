@@ -24,6 +24,7 @@ const SCH_BG=[
  ['cristalli','Mare di cristallo','nave_bg7',{r:[()=>arnCar().pod>=1,'Arriva sul podio di una classifica dell\'Arena']}],['vortice','Il grande vortice','bg_inf_3',{r:[()=>arnCar().win>=1,'Arriva primo in una classifica dell\'Arena']}],
  ['meduse','Meduse lucenti','nave_bg4',{r:[()=>frMb()>=1,'Ottieni un badge mensile']}],['tempesta','Rotta nella notte','nave_bg5',{r:[()=>frMb()>=3,'Ottieni 3 badge mensili']}],
  ['dite','Le mura di Dite','bg_inf_7',{r:[()=>frTg()>=40,'Raggiungi 40 gradi nei Traguardi']}],['fiume','Il fiume di fuoco','bg_inf_8',{r:[()=>frTg()>=90,'Raggiungi 90 gradi nei Traguardi']}],['cocito','I ghiacci di Cocito','bg_inf_10',{r:[()=>frTg()>=140,'Raggiungi 140 gradi nei Traguardi']}]
+ ,['cap27','Notte di Capodanno 2027','bg_cap27',{r:[()=>!!(S.reg27&&S.reg27.op),'Regalo di Capodanno, gennaio 2027']}]
  ].map(([k,n,f,o])=>({k,n,f:'img/'+f+'.jpg',...(o||{})}));
 const schBg=k=>SCH_BG.find(b=>b.k===k)||SCH_BG[0];
 const schHas=b=>!b.g&&!b.r||!!schS().own[b.k];
