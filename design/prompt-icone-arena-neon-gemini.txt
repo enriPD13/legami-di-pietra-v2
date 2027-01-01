@@ -1,0 +1,18 @@
+ICONE AL NEON della barra dell'Arena (Amici, Classifiche, Premi, Regole): 4 icone in fila, tratto BIANCO su NERO.
+Il colore (azzurro, oro, rosso, viola) e il bagliore li mette il gioco: la luminosita' dell'immagine diventa la trasparenza.
+
+Create one single wide image (4:1 ratio, high resolution): a set of 4 separate minimal line icons for the menu bar of a competitive fantasy arena game, all drawn as one matching set.
+
+STYLE: pure outline icons, like thin neon tubes. One single continuous-looking stroke, the same light thickness everywhere, about 3% of the icon height. Rounded line ends. Slightly angular, sharp and dynamic shapes with a competitive esports feeling. Only the essential lines: very few strokes, large open shapes, instantly readable at about 36 pixels.
+
+COLOR: pure white lines (#FFFFFF) on a perfectly flat pure black background (#000000). No other colors, no gray areas, no filled shapes, no gradients, no glow, no blur, no shadows, no reflections, no texture. Clean crisp edges.
+
+LAYOUT: 4 equal invisible square cells in one horizontal row, one icon centered in each cell, all with the same visual size, filling about 70% of the cell, with wide empty space between them. Nothing touches or is cut off.
+
+From left to right:
+1) Friends: two simple head-and-shoulders silhouettes side by side, the front one complete and the second one partly hidden behind it, outline only.
+2) Rankings: a simple winner's cup with two angular handles and a small five-pointed star in the center, outline only.
+3) Rewards: a simple gift box seen from the front, with a lid, one vertical ribbon and a small pointed bow on top, outline only.
+4) Rules: a simple open scroll with curled top and bottom ends and three short horizontal text lines inside, outline only.
+
+DO NOT ADD: letters, numbers, labels, frames, circles or boxes around the icons, separating lines, decorations, sparkles, 3D effects, perspective, watermark.
