@@ -1,0 +1,26 @@
+ICONE DELL'EQUIPAGGIAMENTO: 8 icone (griglia 4x2, sfondo magenta) per il filtro di Bottega › Zaino e per gli slot della Squadra.
+Allegare come stile art-raw/icons/pacchetto.png (il primo pacchetto).
+
+Create one single landscape image (4:3 ratio, high resolution): a sprite sheet of 8 separate fantasy RPG equipment icons, all drawn as one matching set by the same artist.
+
+STYLE: polished painted cartoon like a premium mobile fantasy game, clean dark brown outlines of even thickness, smooth soft shading, warm golden highlights from the top left. Steel, brown leather and antique gold are the main materials. If reference icons are attached, match their style exactly but do not copy them.
+
+SIMPLICITY IS ESSENTIAL: these icons are shown very small, about 30 pixels. Each one needs a bold, chunky, instantly recognizable silhouette, large shapes, strong light and dark contrast and at most two or three details. No tiny engravings, no filigree, no thin lines. Keep them bright enough to stand out on a very dark purple background.
+
+LAYOUT: perfect grid of 4 columns and 2 rows of equal invisible cells, one object centered in each cell. All icons have the same visual size, filling about 75% of the cell, with wide empty space around each one. Nothing touches, overlaps or is cut off.
+
+Row 1, left to right:
+1) Weapon: a broad steel sword with a golden crossguard and brown leather grip, placed diagonally, tip pointing up and to the right.
+2) Helmet: an open-faced steel knight helmet with a golden rim and a golden ridge on top, three-quarter view, empty inside.
+3) Armor: a steel breastplate with rounded shoulder plates and a golden trim, front view.
+4) Gloves: one single sturdy brown leather gauntlet with a steel plate on the back of the hand and a golden cuff, fingers pointing up.
+
+Row 2, left to right:
+5) Shield: a heater shield with a deep blue face, a thick golden border and one round golden boss in the center, front view.
+6) Necklace: a thick golden chain forming a simple U shape, holding one large red hexagonal gem in a golden setting.
+7) Ring: a thick golden ring with one large light blue hexagonal gem on top, slight three-quarter view.
+8) Boots: one single tall brown leather boot with a steel toe cap and a golden buckle, side view, toe pointing right.
+
+BACKGROUND: one perfectly flat, uniform, pure magenta #FF00FF everywhere, including inside the ring and inside the necklace. No gradient, no texture, no shadows on the background, no glow around the objects. Never use magenta, pink or purple in the icons.
+
+DO NOT ADD: text, letters, numbers, labels, frames, boxes, circles behind the icons, grid lines, hands, people, extra objects, watermark.
