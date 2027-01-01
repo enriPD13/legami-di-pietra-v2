@@ -297,3 +297,5 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: Mondi bonus chiusi in grigio con i personaggi in sagoma nera; spunte ✔ e ✖ sempre come testo (su iPhone diventavano emoji scure).
 - 01/01/2027: descrizioni in pagina spostate dietro al «?» in Carte, Buste, Eventi, Natale, Mondi bonus, Missioni, Premi e Trama (`infoB`).
 - 01/01/2027: anche in Squadra le spiegazioni sono dietro al «?» accanto al titolo di ogni scheda.
+- 01/01/2027: «?» anche negli Inferi e nelle pagine della Nave (classe `nvi` sulle note da spostare).
+- 01/01/2027: corretta la Trama che non si chiudeva (regola `.pkov:has(.dlw)` senza `.on`); nuovo test `indietro.py` che apre e chiude tutte le pagine intere.

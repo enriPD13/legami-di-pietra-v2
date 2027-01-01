@@ -1420,7 +1420,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ntcas .shn{margin-top:150px}
 .ntcas{padding-left:max(0px,calc((100% - 560px)/2));padding-right:max(0px,calc((100% - 560px)/2))}
 /* Traguardi in stile «Achievements» */
-.pkov:has(.tgpage){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 70% at 50% 0%,#3a2a6b,#120b22 60%,#08040f)}
+.pkov.on:has(.tgpage){display:block;padding:0;overflow:hidden;touch-action:auto;background:radial-gradient(120% 70% at 50% 0%,#3a2a6b,#120b22 60%,#08040f)}
 .tgpage{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 6px) max(12px,calc((100% - 560px)/2)) calc(env(safe-area-inset-bottom) + 24px)}
 .tgh{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 0 10px;background:linear-gradient(#1a1030f2 70%,#1a103000)}
 .tgh h2{margin:0;text-align:center;font:900 22px Nunito,sans-serif;color:#ffe08a;text-shadow:0 2px 4px #000;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
@@ -2395,7 +2395,7 @@ body:has(#v-shop.on)::before{background:linear-gradient(#0d0820c8,#0d08209c 45%,
 .uip .arb>.btn,.uip .arb>.note{margin:0}.uip .arb h3.sub{background:none;border:0;padding:4px 2px 0;font:900 17px Nunito;color:var(--ac2)}.uip .xmbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px}.uip .xmbtn .btn2{min-height:50px;border-radius:15px;background:linear-gradient(#1d2448f0,#100b26f0)}
 .uip .arf .btn{flex:1;min-height:56px}
 /* ---- finestre di Missioni, Premi, Trama (.dlw): pagina intera, testata con indietro a sinistra ---- */
-.pkov:has(.dlw){padding:0;display:block;background:#0d0820}
+.pkov.on:has(.dlw){padding:0;display:block;background:#0d0820}
 .dlw{--ac:#ffb648;--ac2:#ffe9bf;--pbg:url(img/bg_menu.jpg);position:absolute;inset:0;width:100%;max-width:560px;margin:0 auto;max-height:none;border:0;border-radius:0;box-shadow:none;isolation:isolate;background:#0d0820}.dlw.qw{--ac:#7dd66a;--ac2:#e0ffd6;--pbg:url(img/bg_battle.jpg)}.dlw.trw{--ac:#c08aff;--ac2:#eadcff;--pbg:url(img/bg_map.jpg)}
 .dlw::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0d0820c0,#0d0820a8 50%,#0d0820f0),var(--pbg) center top/cover}.dlw::after{content:"";position:absolute;inset:0 0 auto;height:42%;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--ac) 30%,transparent),transparent 72%)}
 .dlw .clh{flex:none;display:grid;grid-template-columns:44px 1fr;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px;background:none;border:0}.dlw .clh b{grid-column:2;grid-row:1;text-align:left;font:400 clamp(17px,5.2vw,23px)/1.1 Metamorphous,Nunito,sans-serif;text-transform:uppercase;-webkit-text-stroke-width:.03em;color:var(--ac2);text-shadow:0 2px 4px #000;letter-spacing:0}
@@ -2417,7 +2417,7 @@ body:has(#v-shop.on)::before{background:linear-gradient(#0d0820c8,#0d08209c 45%,
 .bnpg .hrow .hin b,.hlpg .hrow .hin b{color:#fff!important;text-shadow:0 1px 2px #000,0 0 7px #000,0 0 3px var(--hc2)}.uip .hrow .hin small,.uip .hrow .hr{text-shadow:0 1px 2px #000,0 0 5px #000}.evpg .hrow .hf{font-size:34px!important}
 .dlw .clh b{justify-self:start;padding:0}.dlw.trw .dlb{gap:0;display:block}.dlw.trw .tram{margin:0 0 9px;padding:3px 12px}.dlw.trw .tram summary{min-height:52px;justify-content:center;padding:4px 0}.dlw.trw .trl .btn2{min-height:40px;font-size:13px}.dlw.trw .trl span{font-size:14px}.dlw.trw .trs p,.dlw.trw .trd{font-size:15px}
 /* Livello Collezione: stessa testata e pagina intera */
-.pkov:has(.clw){padding:0;display:block;background:#0d0820}.clw{--ac:#b06bff;--ac2:#eadcff;position:absolute;inset:0;width:100%;max-width:560px;height:100%;margin:0 auto;border:0;border-radius:0;box-shadow:none}.clw .clh{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:4px 8px;padding:calc(env(safe-area-inset-top) + 8px) 12px 10px;border-bottom:1px solid #ffffff1f}.clw .clh>*{grid-column:2}.clw .clh>b{grid-row:1;justify-self:start;padding:0;font-size:clamp(17px,5.2vw,23px);color:var(--ac2);text-shadow:0 2px 4px #000}.clw .clh small{justify-self:start;font-size:13px}.clw .clh .clx{position:static;grid-column:1;grid-row:1;width:44px;height:44px;border-radius:14px;border:1.5px solid #b06bff99;background:#0b0618c0;font-size:0;color:#fff;display:grid;place-items:center;padding:0 0 6px}.clw .clh .clx::after{content:"‹";font:900 38px/1 Nunito}
+.pkov.on:has(.clw){padding:0;display:block;background:#0d0820}.clw{--ac:#b06bff;--ac2:#eadcff;position:absolute;inset:0;width:100%;max-width:560px;height:100%;margin:0 auto;border:0;border-radius:0;box-shadow:none}.clw .clh{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:4px 8px;padding:calc(env(safe-area-inset-top) + 8px) 12px 10px;border-bottom:1px solid #ffffff1f}.clw .clh>*{grid-column:2}.clw .clh>b{grid-row:1;justify-self:start;padding:0;font-size:clamp(17px,5.2vw,23px);color:var(--ac2);text-shadow:0 2px 4px #000}.clw .clh small{justify-self:start;font-size:13px}.clw .clh .clx{position:static;grid-column:1;grid-row:1;width:44px;height:44px;border-radius:14px;border:1.5px solid #b06bff99;background:#0b0618c0;font-size:0;color:#fff;display:grid;place-items:center;padding:0 0 6px}.clw .clh .clx::after{content:"‹";font:900 38px/1 Nunito}
 /* ---- Carte ---- */
 #v-team{background:linear-gradient(#0d0820b8,#0d0820a0 40%,#0d0820f0),url(img/bg_team.jpg) center top/100% auto no-repeat,#0d0820}.albtitle{display:none}
 .atabs{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px!important;margin:0 0 9px!important;overflow:visible!important}.atabs button{min-height:54px!important;padding:3px 1px!important;border-radius:14px!important;border:2px solid #ffffff26!important;background:#0c0720f0!important;color:#dccff5!important;font:800 13px/1.15 Nunito!important;display:flex;flex-direction:column;align-items:center;justify-content:center}.atabs button small{font:700 12px Nunito;letter-spacing:-.3px;opacity:1;color:#bfb0dc}.atabs button small:empty{display:none}.atabs button[aria-pressed=true]{border-color:#c08aff!important;background:#3a2266!important;color:#fff!important;box-shadow:0 0 12px #c08aff80}
@@ -2482,10 +2482,10 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1225 · aggiornato il 01/01/2027 20:46</div>
+<div id="verTag">v2.1226 · aggiornato il 01/01/2027 20:53</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101204605';if(location.protocol==='file:')return;
+(function(){var B='20270101205357';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6016,7 +6016,7 @@ function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H,d)).join('')}</div>
   <p class="sub hft">10 piani di fila · +10% di vita a ogni piano · se perdi riparti dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo" aria-label="Entra, difficoltà ${HELL_D[d].n}, ${HELL_COST} energia">Entra (${HELL_COST} ⚡)</button></div></div>`;
- ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');uiPage({close:'hClose',cls:'hlpg',ac:'#ff7a3a',ac2:'#ffe0c8',bg:'img/inf_banner.jpg',right:`<div class="arcd"><small>cambia tra</small><b>${days} ${days===1?'giorno':'giorni'}</b></div>`});$('hGo').onclick=hellStartRun;
+ ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');uiPage({info:'.hft',close:'hClose',cls:'hlpg',ac:'#ff7a3a',ac2:'#ffe0c8',bg:'img/inf_banner.jpg',right:`<div class="arcd"><small>cambia tra</small><b>${days} ${days===1?'giorno':'giorni'}</b></div>`});$('hGo').onclick=hellStartRun;
  ov.querySelectorAll('[data-hd]').forEach(b=>b.onclick=()=>{S.hellD=+b.dataset.hd;save();openHell()})}
 {const b=document.querySelector('.o-hell');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Porta degli Inferi: torre settimanale');b.onclick=openHell}}
 
@@ -8607,6 +8607,7 @@ function navHead(title,back){const N=navS();return`<div class="arh"><button type
  <div class="nvres"><span title="Provviste">${navIco('provviste')}<b>${N.pv}/${NAVE_PV_MAX}</b><small>${navPvNext()}</small></span><span title="Materiali">${navIco('materiali')}<b>${N.mat}</b><small>materiali</small></span><span title="Frammenti di mappa">${navIco('mappa')}<b>${N.mp}</b><small>frammenti</small></span></div><!--corpo-->`}
 /* cornice dell'Arena: testata e risorse ferme, il resto scorre; <!--piede--> separa il pulsante principale in fondo. Le note lunghe si aprono con un tocco */
 function navPage(html,back){const ov=$('pkov'),[h,r='']=html.split('<!--corpo-->'),[b,f='']=r.split('<!--piede-->');ov.innerHTML=`<div class="arw uibg nvpg" style="--ac:#5fd8d0;--ac2:#d8fffb;--pbg:url(img/nave_porto.jpg)">${h}<div class="arb">${b}</div>${f?`<div class="arf">${f}</div>`:''}</div>`;
+ {const N=[...ov.querySelectorAll('.note.nvi')],H=ov.querySelector('.arh');if(N.length&&H){const g=H.lastElementChild,r=document.createElement('div');r.className='arr';g.replaceWith(r);r.append(infoB(H.querySelector('h2').textContent,N.map(n=>n.innerHTML)),g);N.forEach(n=>n.remove())}}/* spiegazioni dietro al «?» */
  ov.querySelectorAll('.arb>.note.shn').forEach(n=>{if(n.textContent.length>105){n.classList.add('ntcl');n.innerHTML='<span>'+n.innerHTML+'</span>';n.setAttribute('role','button');n.tabIndex=0;n.onclick=()=>n.classList.toggle('op')}});ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('nvBack').onclick=back||(()=>{ov.classList.remove('on');ov.innerHTML='';navBadge()})}
 function navPorto(){navS();if(typeof navShipCards==='function')navShipCards();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length,tg=typeof navTgOpen==='function'&&navTgOpen(),tgd=tg&&navTgDone();
@@ -8624,7 +8625,7 @@ function navDiario(){const N=navS();
  $('pkov').querySelectorAll('.nvcap[data-c]').forEach(b=>b.onclick=()=>navSail(+b.dataset.c))}
 /* Cantiere */
 function navYard(){const N=navS();
- navPage(`${navHead('Il Cantiere')}<p class="note shn">Ogni 5 livelli totali la Vetraia d'Ossa cambia aspetto.</p><div class="nvparts">${NAVE_PARTS.map(([k,n,d])=>{const l=N.lv[k],c=NAVE_COST[l],ok=c&&N.mat>=c[0]&&N.sh>=c[1];
+ navPage(`${navHead('Il Cantiere')}<p class="note shn nvi">Ogni 5 livelli totali la Vetraia d'Ossa cambia aspetto.</p><div class="nvparts">${NAVE_PARTS.map(([k,n,d])=>{const l=N.lv[k],c=NAVE_COST[l],ok=c&&N.mat>=c[0]&&N.sh>=c[1];
   return`<div class="nvpart">${navIco(NAVE_PICO[k])}<div><b>${n} <small>liv. ${l}/5</small></b><p>${d}</p><div class="nvpips">${[0,1,2,3,4].map(i=>`<i class="${i<l?'on':''}"></i>`).join('')}</div></div>
    ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}><span class="${N.mat<c[0]?'mn':''}">${navIco('materiali')}${c[0]}</span><span class="${N.sh<c[1]?'mn':''}">${navIco('conchiglia')}${c[1]}</span></button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
  document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const k=b.dataset.up,l=N.lv[k],c=NAVE_COST[l];if(!c||N.mat<c[0]||N.sh<c[1])return;const st0=navStage();
@@ -8639,7 +8640,7 @@ const navEqN=h=>((S.heroes[h.id]||{}).eq||[]).filter(Boolean).length;
 function navSpOdds(ids,d){const R=ids.reduce((a,id)=>a+navHeroR(HERO[id]),0),q=R/NAVE_SPQ[d];af=afMean(ids),c4=ids.length===4&&new Set(ids.map(id=>HERO[id].cls)).size===4;return{R,q,af,c4,p:Math.max(.25,Math.min(.97,.25+.55*q+.02*af+(c4?.05:0))),lm:(.7+.3*Math.min(2,q))*(1+.02*af)}}
 function navExp(){const N=navS(),now=Date.now(),away=navAway();
  const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)),nb=afList().length;
- navPage(`${navHead('Le Spedizioni')}<p class="note shn">Fino a ${NAVE_SPH} reclute fuori squadra per scialuppa. In mare guadagnano <b>esperienza</b> e <b>affinità</b>, e portano materiali e Conchiglie. Finché sono via non possono combattere.</p>
+ navPage(`${navHead('Le Spedizioni')}<p class="note shn nvi">Fino a ${NAVE_SPH} reclute fuori squadra per scialuppa. In mare guadagnano <b>esperienza</b> e <b>affinità</b>, e portano materiali e Conchiglie. Finché sono via non possono combattere.</p>
  <div class="nvexp">${[...Array(NAVE_SPN).keys()].map(i=>{const x=N.sp[i];if(!x)return`<div class="nvslot empty"><span>Molo libero</span><div class="nvdur">${NAVE_SPD.map(([h],j)=>`<button type="button" class="btn2" data-go="${j}"${free.length?'':' disabled'}>${h} ore</button>`).join('')}</div></div>`;
   const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><span class="nvsqi">${hs.map(id=>`<img src="${heroChibi(HERO[id])}" alt="">`).join('')}</span><span><b>${hs.map(id=>esc(HERO[id].name)).join(', ')}</b><small>${left>0?'Torna tra '+navH(left):'Sono in porto!'}${x.p?' · successo '+Math.round(x.p*100)+'%':''}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
  ${free.length?'':'<p class="note">Tutti i personaggi disponibili sono in squadra o già in mare.</p>'}
@@ -8885,9 +8886,9 @@ function navMapOpen(i){const N=navS(),T=navTm();if(T.o[i]||N.mp<1)return;N.mp--;
  else if(k==='fr'){if(typeof spxS==='function')spxS().fr+=5;t='+5 Frammenti di ricordo'}else{N.pv=Math.min(9,N.pv+1);t='+1 Provviste'}
  save();toast(t);navMap()}
 function navMap(){const N=navS(),T=navTm(),all=T.o.every(Boolean);
- navPage(`${navHead('La mappa del tesoro')}<p class="note shn">Ogni esagono costa 1 frammento di mappa (li trovi nei viaggi e nelle spedizioni). Mappe completate: ${T.n}.</p>
+ navPage(`${navHead('La mappa del tesoro')}<p class="note shn nvi">Ogni esagono costa 1 frammento di mappa. Li trovi nei viaggi e nelle spedizioni.</p>
  <div class="nvmap" style="--mbg:url(img/nave_mappa.jpg)">${NAVE_HEX.map(([q,r],i)=>{const k=T.c[i],o=T.o[i];return`<button type="button" class="nvhex${o?' op':''}${o&&k==='cuore'?' cu':''}" data-h="${i}" style="left:calc(50% + ${(q+r/2)*62}px);top:calc(50% + ${r*54}px)"${o?' disabled':''} aria-label="${o?NAVE_MAPIC[k][1]:'Esagono nella nebbia'}">${o?navIco(NAVE_MAPIC[k][0]):''}</button>`}).join('')}</div>
- <div class="nvmenu">${all?'<button type="button" class="nvbtn big" id="nvNew"><span><b>Nuova mappa</b><small>Hai scoperto tutto: Lumen ne disegna un\'altra</small></span></button>':`<p class="note shn" style="grid-column:1/-1">${N.mp<1?'Niente frammenti di mappa: salpa o manda le eroine in spedizione.':'Tocca un esagono nella nebbia.'}</p>`}</div>`,navPorto);
+ <div class="nvmenu">${all?'<button type="button" class="nvbtn big" id="nvNew"><span><b>Nuova mappa</b><small>Hai scoperto tutto: Lumen ne disegna un\'altra</small></span></button>':`<p class="note shn" style="grid-column:1/-1">${N.mp<1?'Niente frammenti di mappa: salpa o manda le eroine in spedizione.':'Tocca un esagono nella nebbia.'} Mappe completate: ${T.n}.</p>`}</div>`,navPorto);
  $('pkov').querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>navMapOpen(+b.dataset.h));if(all)$('nvNew').onclick=()=>{T.n++;T.c=null;navTm();save();navMap()}}
 /* Porto: Taglia e Mappa; Bottega: set del Mare */
 {const ev=evShop;evShop=function(o){if(o&&o.title==='Bottega del Porto'&&!o.nvset){o.nvset=1;const N=navS();
@@ -9834,7 +9835,7 @@ function afSpk(id,side){const h=HERO[id],s=SPK[h.rid]||SPK[id];return Object.ass
 async function afScene(a,b,n){const L=afLines(a,b,n),x=L[0][0];SPK._afa=afSpk(x,'l');SPK._afb=afSpk(x===a?b:a,'r');await playDialog(L.map(([id,t])=>[id===x?'_afa':'_afb',t]))}
 /* ---- pagina Affinità: tutte le coppie, con le scene da rivedere ---- */
 function afPage(){const L=afList().sort((p,q)=>q.v-p.v),D=navS().afs||{};
- navPage(`${navHead('Affinità')}<p class="note shn">Chi naviga insieme si lega. Più cuori in media a bordo: fino a <b>+10%</b> successo e bottino, <b>+25%</b> esperienza. Nei livelli ognuna prende <b>+1% ATK a cuore</b> con la compagna di squadra a cui è più legata. Stessa epoca: si parte da un cuore e si cresce il doppio. Le coppie fisse della storia partono da tre.</p>
+ navPage(`${navHead('Affinità')}<p class="note shn nvi">Chi naviga insieme si lega. Più cuori in media a bordo: fino a <b>+10%</b> successo e bottino, <b>+25%</b> esperienza. Nei livelli ognuna prende <b>+1% ATK a cuore</b> con la compagna di squadra a cui è più legata. Stessa epoca: si parte da un cuore e si cresce il doppio. Le coppie fisse della storia partono da tre.</p>
  <div class="afgr pg">${L.map(p=>{const s=D[afK(p.a,p.b)]||0;return`<div class="afcd">${afRow(p.a,p.b)}<div class="afbt">${[3,5].map(n=>s>=n?`<button type="button" class="btn2" data-s="${p.a}|${p.b}|${n}">Scena ${n===3?1:2}</button>`:`<span>scena a ${n} cuori</span>`).join('')}</div></div>`}).join('')||'<p class="note">Ancora nessuna coppia. Manda almeno due reclute nella stessa spedizione.</p>'}</div>`,navExp);
  document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const[x,y,n]=b.dataset.s.split('|');afScene(x,y,+n)})}
 NEWS.unshift('La Nave: nelle Spedizioni ora partono fino a 4 reclute, che guadagnano esperienza e Affinità. E si possono ordinare per livello, oggetti, classe…');
