@@ -2492,14 +2492,24 @@ body.infus .app,body.infus nav,body.infus .pkov,body.infus .modal{visibility:hid
 .shch.rkf{grid-template-columns:repeat(4,minmax(0,1fr))}.shch.rkf button{flex-direction:column;min-height:52px;gap:1px}.shch.rkf b{font:900 15px Nunito;color:var(--c)}.shch.rkf small{font-size:12px;line-height:1.05}
 .shsec{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin:9px 2px 0;font:900 17px Nunito;color:var(--c);text-shadow:0 2px 4px #000}.shsec::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),#0000)}.shsec small{font:800 13px Nunito;color:#e6dcfa}
 #shop>.item .ico em u{text-decoration:none;color:var(--c)}#shop>.item .shby{display:flex;align-items:center;gap:4px;color:#ffe9bf}#shop>.item .shby img{width:22px;height:22px;object-fit:contain}#shop>.item.eqp{border:1.5px dashed #ffd36b88}#shop>.item .ico b{line-height:1.2}#shop>.item .val{line-height:1.15}
+/* ---- Arena: barra in basso agganciata al bordo come quella della home, ma più aggressiva: lame oblique, brace e filo incandescente ---- */
+.ar-home .arf{position:relative;gap:0;padding:9px 0 calc(7px + env(safe-area-inset-bottom) + var(--sb,0px)*.4);background:repeating-linear-gradient(115deg,#ffffff08 0 2px,#0000 2px 9px),radial-gradient(90% 130% at 50% 120%,#c2280e99,#0000 70%),linear-gradient(#2a0d1c,#0d0510 75%);box-shadow:0 -10px 24px #000c;overflow:visible;isolation:isolate}
+.ar-home .arf::before{content:"";position:absolute;left:0;right:0;top:-6px;height:9px;z-index:-1;background:linear-gradient(90deg,#8a1408,#ff4a1a 22%,#ffc24a 50%,#ff4a1a 78%,#8a1408);clip-path:polygon(0 62%,36% 62%,41% 0,59% 0,64% 62%,100% 62%,100% 100%,0 100%)}.ar-home .arf::after{content:"";position:absolute;left:0;right:0;top:-4px;height:26px;z-index:-1;background:linear-gradient(#ff5a1a66,#0000);pointer-events:none;animation:arem 2.4s ease-in-out infinite alternate}@keyframes arem{from{opacity:.45}to{opacity:1}}
+.ar-home .arf .btn2{--b:#ffb648;position:relative;flex:1;min-width:0;min-height:68px;padding:4px 2px 3px;gap:3px;border:0;border-radius:0;background:none;box-shadow:none;color:#fff;font:italic 900 12.5px/1.05 Nunito,sans-serif;letter-spacing:-.1px;text-transform:uppercase;text-shadow:0 2px 3px #000;justify-content:flex-end;overflow:visible;transition:transform .12s}
+.ar-home .arf .btn2:nth-child(1){--b:#4fd6ff}.ar-home .arf .btn2:nth-child(2){--b:#ffc93a}.ar-home .arf .btn2:nth-child(3){--b:#ff5a3c}.ar-home .arf .btn2:nth-child(4){--b:#c08aff}
+/* ogni voce è una lama inclinata con il suo colore */
+.ar-home .arf .btn2::before{content:"";position:absolute;inset:3px 3px 0;z-index:-1;transform:skewX(-11deg);border-bottom:3px solid var(--b);background:linear-gradient(#0000,color-mix(in srgb,var(--b) 30%,#0000));box-shadow:0 5px 12px -3px var(--b);transition:background .15s}.ar-home .arf .btn2+.btn2::before{border-left:1.5px solid #ffffff2e}
+.ar-home .arf .aric{height:38px;max-width:48px;filter:drop-shadow(0 3px 2px #000c)}.ar-home .arf #arFr .aric{transform:scale(1.28)}
+.ar-home .arf .btn2:active{transform:translateY(2px) scale(.96)}.ar-home .arf .btn2:active::before{background:linear-gradient(color-mix(in srgb,var(--b) 25%,#0000),color-mix(in srgb,var(--b) 70%,#0000))}.ar-home .arf .btn2.dot::after{top:0;right:14px;z-index:2}
+@media (prefers-reduced-motion:reduce){.ar-home .arf::after{animation:none}}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1244 · aggiornato il 01/01/2027 22:05</div>
+<div id="verTag">v2.1245 · aggiornato il 01/01/2027 22:07</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101220539';if(location.protocol==='file:')return;
+(function(){var B='20270101220729';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
