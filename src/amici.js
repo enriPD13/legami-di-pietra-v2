@@ -141,7 +141,7 @@ async function frPage(){schCheck();const on=arnOn(),F=frS();let CC=null;
  const load=async()=>{CC=(await Promise.all(FRC.L.map(x=>frCard(x.uid).catch(()=>null).then(c=>c||schClean(x.uid,{nome:x.nome,lv:1,ch:0}))))).sort((a,b)=>b.ts-a.ts)};
  draw();if(!on)return;await frLoad(Date.now()-FRC.t>5000);if(!arnIs('amici'))return;if(FRC.R.length&&!FRC.L.length)frTab='r';await load();if(arnIs('amici'))draw()}
 /* ---- agganci: pulsante nella pagina dell'Arena, avvisi, righe delle classifiche, fine sfida, account ---- */
-{const h=arnHome;arnHome=function(){const r=h.apply(this,arguments);schCheck();const lb=$('arLb');if(lb&&!$('arFr')){lb.insertAdjacentHTML('beforebegin',`<button type="button" class="btn2" id="arFr">${arnImg('amici')}Amici</button>`);$('arFr').onclick=frPage;$('arFr').classList.toggle('dot',!!FRC.R.length);
+{const h=arnHome;arnHome=function(){const r=h.apply(this,arguments);schCheck();const lb=$('arLb');if(lb&&!$('arFr')){lb.insertAdjacentHTML('beforebegin',`<button type="button" class="btn2" id="arFr">${arnNx(0)}Amici</button>`);$('arFr').onclick=frPage;$('arFr').classList.toggle('dot',!!FRC.R.length);
   if(arnOn())frLoad().then(()=>{const b=$('arFr');if(b)b.classList.toggle('dot',!!FRC.R.length)})}return r}}
 {const f=arnBadge;arnBadge=function(){f.apply(this,arguments);const b=$('orbArena');if(b&&arnOk()&&FRC.R.length)b.classList.add('dot')}}
 {const ou=olOnUser;olOnUser=async function(){FRC={t:0,L:[],R:[],err:''};const r=await ou.apply(this,arguments);if(arnOn()&&arnOk())frLoad(1);return r}}

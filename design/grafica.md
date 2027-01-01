@@ -306,3 +306,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: icone dei tipi di oggetto di Enrico (Gemini), un solo file `img/eq_tipi.webp` (`slotIc`, `tools/grafica/importa_equip.py`): filtri di Bottega › Zaino, filtri e slot vuoti della Squadra.
 - 01/01/2027: mancano le illustrazioni di 43 nemici (mondi bonus B4-B11, mudN, mulinello, macigno).
 - 01/01/2027: barra in basso della home dell'Arena agganciata al bordo, con lame oblique e filo incandescente.
+- 01/01/2027: barra dell'Arena con 4 icone al neon di Enrico (Gemini), maschera incorporata nel CSS (`--arnx`, `tools/grafica/importa_arena_neon.py`).
