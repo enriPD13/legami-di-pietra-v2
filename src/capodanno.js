@@ -34,13 +34,16 @@ function c27Fire(cv){if(!cv||matchMedia('(prefers-reduced-motion:reduce)').match
   g.globalAlpha=1;requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 function c27Shell(h){const ov=$('pkov');ov.onclick=null;ov.innerHTML=`<div class="c27"><canvas class="c27f" aria-hidden="true"></canvas><div class="c27in">${h}</div></div>`;ov.classList.add('on');c27Fire(ov.querySelector('canvas'));return ov}
 function c27Close(){const ov=$('pkov');ov.classList.remove('on');ov.innerHTML='';c27Btn();if(typeof schUp==='function')try{schUp()}catch(e){}}
+/* anfitrioni (scelta di Enrico): Nausicaa, per cui l'ospite è sacro, e Sir Bramante, la prima recluta di tutti */
 const C27_DLG=[
- ['aurea','Un anno nuovo. Lo festeggiamo in una locanda, in una piramide o su un\'astronave?'],
- ['brace','Dove capita! Basta che ci sia da mangiare e qualcosa da far esplodere.'],
- ['silvana','Fuochi d\'artificio, Brace. Si chiamano fuochi d\'artificio. E si accendono all\'aperto.'],
- ['nerea','Ho raffreddato io i bicchieri. Tutti tranne quello di Brace, che li scioglie.'],
- ['lumen','In quante epoche è già Capodanno? Ho provato a contarle: conviene brindare e basta.'],
- ['aurea','Allora alziamo i calici. A chi cammina con noi, da un\'ora o dal primo giorno: buon 2027!']];
+ ['bramante','Alt! Chi va là? Ah, siete voi. Entrate, entrate! Sir Bramante della Valle, gran cerimoniere della serata.'],
+ ['nausicaa','Benvenuti. Dalle mie parti chi arriva è sempre un ospite: prima si mangia e si beve, poi si chiede il nome.'],
+ ['brace','Mi piacciono, le tue parti.'],
+ ['bramante','Ho controllato io il banchetto. Tre volte. Per questo mancano alcune tartine.'],
+ ['aurea','Alcune?'],
+ ['bramante','Un cavaliere non conta le tartine cadute in battaglia.'],
+ ['nausicaa','Alziamo i calici. A chi cammina con noi da un\'ora e a chi c\'è dal primo giorno: qui c\'è posto per tutti.'],
+ ['bramante','Buon 2027! E che i mulini ci siano favorevoli!']];
 let c27Busy=0;
 async function c27Open(){if(c27Busy)return;c27Busy=1;try{const X=c27S();
  if(!X.op){const ov=c27Shell(`<small class="c27k">Il Brindisi delle Epoche</small><h2>2027</h2><p>Un regalo per tutte le Custodi delle Pietre e per chi le accompagna.</p><button type="button" class="c27g" id="c27G" aria-label="Apri il regalo"><img src="img/ic_dono.webp" alt=""></button><small>Tocca il pacco per aprirlo</small>`);
