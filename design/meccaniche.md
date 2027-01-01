@@ -300,3 +300,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Mondi bonus bloccati: al posto del nome della recluta c'è «???».
 - 01/01/2027 · Bestiario: tolto l'interruttore Sprite/Illustrazioni; le due carte dello stesso nemico stanno affiancate nel gruppo della loro epoca e si distinguono dal nome («… · In battaglia», «… · Illustrazione»; `x.nb` nome, `x.tg` dicitura).
 - 01/01/2027 · Mulinello tolto dal Bestiario (è una recluta): le copie possedute diventano 10 Frammenti l'una. Il gruppo di Macigno si chiama «Casinò · Cripta dei Golem».
+- 01/01/2027 · Anche Macigno tolto dal Bestiario, per ora (copie in Frammenti, immagine conservata in `docs/img/cr_bestiario.jpg`).

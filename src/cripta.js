@@ -74,7 +74,7 @@ if(typeof HIMG==='object'){HIMG.ossidiana=new Image();HIMG.ossidiana.dataset.src
 if(!S.heroes.ossidiana)S.heroes.ossidiana={lv:1,exp:0,eq:[null,null],dup:0,ev:0};
 addCard({id:'h:ossidiana',t:'hero',r:7,n:'Ossidiana',hero:'ossidiana',img:A.ossidianaCard,pack:[],cat:'hero'});
 if(RC_ART.ossidiana.v1)addCard({id:'v:ossidiana',t:'hero',r:9,n:'Ossidiana · Variante 1',hero:'ossidiana',img:v1Card(PR_HERO),pack:[],cat:'v1',fx:'v1'});
-addCard({id:'m:macigno',t:'boss',r:3,n:'Macigno, il Golem di guardia',img:prArt('cr_bestiario.jpg')?'img/cr_bestiario.jpg':'img/ill_mudA.jpg',pack:[],ch:'NT',cat:'best'});
+/* Macigno, il Golem di guardia: carta tolta dal Bestiario per ora (Enrico, 01/01/2027); l'immagine resta in docs/img/cr_bestiario.jpg */
 /* Veneziane di Mulinello e Ossidiana (alt_<id>Card.jpg + spr_alt_<id>.webp): compaiono da sole quando ci sono le immagini */
 ['mulinello','ossidiana'].forEach(id=>{const h=HERO[id];if(h&&altHas(h)&&!CARD['a:'+id])addCard({id:'a:'+id,t:'hero',r:7,n:h.name+' · Veneziana',hero:id,img:'img/alt_'+id+'Card.jpg',pack:[],cat:'cos',fx:'holo'})});
 SUP.ossidiana={n:'Il Risveglio dei Colossi',k:'el',el:'earth',need:15,c:['#2fd88a','#8af0ff'],p:'light',d:'Riempi con 15 gemme verdi. I golem colpiscono tutti (ATK ×4) e dimezzano i 2 attacchi successivi.'};
@@ -91,7 +91,7 @@ const PR_SETK='pr-3',PR_SET_ITEMS=[PR_ITEM];
  GSET_SLOTS.slice(4).forEach((sl,i)=>{const id=90301+i,it={id,g:5,cls:3,ev:'dadi',rare:0,set:PR_SETK,k:sl,atk:sl==='gloves'?Math.round(P.a*m*.15):0,hp:Math.round(P.h*m*GHPF[sl]/10)*10,price:Math.round(pwGold(c)*12/100)*100,n:SET_PIECES[3][i]+' '+n};ITEM[id]=it;PR_SET_ITEMS.push(it);
   addCard({id:'i:'+id,t:'item',r:4,n:it.n,item:id,img:ITEM_ART.has(id)?'img/item_'+id+'.jpg':null,pack:[],cat:'item'})})}
 /* busta del Casinò e negozio */
-{const P=PACKS.find(x=>x.id==='casino');if(P)P.d='Rubina, Mulinello, Ossidiana e le armi dei loro tre set';['h:ossidiana','m:macigno','i:90300'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')});
+{const P=PACKS.find(x=>x.id==='casino');if(P)P.d='Rubina, Mulinello, Ossidiana e le armi dei loro tre set';['h:ossidiana','i:90300'].forEach(id=>{const c=CARD[id];if(c&&!c.pack.includes('casino'))c.pack.push('casino')});
  const po=packOpenOk;packOpenOk=function(P){return P&&P.cas&&S.pr&&S.pr.wins.some(x=>x)?true:po(P)}}
 const PR_COST={w:1200,p:500,copy:300,v1:900};
 function prJoin(){const st=S.heroes.ossidiana,ca=ensureC().cards;ca['h:ossidiana']=(ca['h:ossidiana']||0)+1;if(owned(PR_HERO))return'Ossidiana: +1 copia';st.own=1;joinLv(PR_HERO);return'Ossidiana si unisce alla squadra!'}

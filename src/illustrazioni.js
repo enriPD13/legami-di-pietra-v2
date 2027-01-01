@@ -7,8 +7,8 @@ CARDS.filter(x=>x.cat==='best').forEach(x=>{const e=x.id.slice(0,2)==='m:'&&EN[x
  addCard({id,t:'ill',r:Math.min(4,x.r+1),boss:x.t==='boss'?1:0,n:x.n,img:'img/ill_'+e.ill+'.jpg',pack:x.pack.slice(),ch:x.ch,cat:'ill'})});
 function ilMigra(){if(S.ilm)return;S.ilm=1;const c=ensureC().cards;CARDS.forEach(x=>{if(x.cat==='best'&&x.il&&c[x.id]>0&&!c[x.il])c[x.il]=1});save()}
 ilMigra();
-/* la vecchia carta «Mulinello il Vortisauro» non c'è più: ogni copia diventa 10 Frammenti di ricordo */
-{const c=ensureC().cards,n=c['m:mulinello'];if(n!=null){delete c['m:mulinello'];if(n>0)spxS().fr+=n*10;save()}}
+/* carte tolte dal Bestiario (Mulinello è una recluta, Macigno non si incontra mai): ogni copia diventa 10 Frammenti di ricordo */
+{const c=ensureC().cards;let n=0,f=0;['m:mulinello','m:macigno','m:pisolino'].forEach(k=>{if(c[k]!=null){f=1;n+=c[k];delete c[k]}});if(f){spxS().fr+=n*10;save()}}
 /* nomi: la differenza la fa la dicitura (Enrico, 01/01/2027): «In battaglia» per lo sprite, «Illustrazione» per la figura. nb = nome del nemico, tg = dicitura */
 CARDS.forEach(x=>{if(x.cat!=='best'&&x.cat!=='ill'||x.tg)return;x.nb=x.n;x.tg=x.cat==='ill'||!/spr_/.test(x.img)?'Illustrazione':'In battaglia';x.n=x.nb+' · '+x.tg});
 /* album: sprite e illustrazione dello stesso nemico uno accanto all'altra, nel gruppo della loro epoca */
