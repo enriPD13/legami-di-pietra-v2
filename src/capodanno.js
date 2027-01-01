@@ -3,11 +3,26 @@
    1) notte con i fuochi e il pacco da toccare  2) brindisi della squadra  3) premi uguali per tutti (oro in proporzione alla storia)
    4) un dono a scelta tra 3  5) ricordi del 2027: cornice (SPX_FR «y27»), sfondo (SCH_BG «cap27») e titolo (S.arn.tit).
    Circa il doppio del Regalo di Natale; l'energia resta a 100 perché il tetto è 150: la differenza sono buste Jolly.
-   Stato: S.reg27={op: aperto, ch: dono scelto}. Se si chiude il gioco prima di scegliere, il pulsante resta per completare la scelta. */
+   Costumi «Gran Gala» di Sir Bramante e Nausicaa (carta 'g:id', costume 'g'): si ottengono solo qui. Chi aveva aperto il regalo prima che arrivassero
+   ritrova il pulsante «Costumi di gala». Se il personaggio non è ancora reclutato, il costume aspetta nell'album.
+   Stato: S.reg27={op: aperto, ch: dono scelto, co: costumi consegnati}. Se si chiude il gioco prima di scegliere, il pulsante resta per completare la scelta. */
 const C27_FROM=new Date(2027,0,1).getTime(),C27_TO=new Date(2027,1,1).getTime(),C27_TIT='Presente nel 2027';
 const c27S=()=>{if(!S.reg27)S.reg27={op:0,ch:''};return S.reg27};
+/* ---- variante Gran Gala (costume 'g') ---- */
+const C27_GALA=['bramante','nausicaa'],galaArt=id=>ARTF.has('gala_'+id+'Card.jpg')?'img/gala_'+id+'Card.jpg':null,galaChibi=id=>ARTF.has('spr_gala_'+id+'.webp')?'img/spr_gala_'+id+'.webp':null;
+COS.g={n:'Gran Gala',ic:'🥂',b:.07,card:id=>'g:'+id};COS_ORD.push('g');
+C27_GALA.forEach(id=>{if(HERO[id]&&galaArt(id))addCard({id:'g:'+id,t:'hero',r:7,n:HERO[id].name+' · Gran Gala',hero:id,img:galaArt(id),pack:[],cat:'gala',fx:'holo'});
+ if(SPK[id])SPK['gala_'+id]={...SPK[id],img:ARTF.has('pt_gala_'+id+'.jpg')?'pt_gala_'+id:SPK[id].img}});
+{const ch=cosHas;cosHas=function(h,k){if(k==='g')return!!galaArt(h.id)&&(ensureC().cards['g:'+h.id]||0)>0;return ch.apply(this,arguments)}}
+{const ca=cosArt;cosArt=(h,k)=>k==='g'?galaArt(h.id):ca(h,k)}
+const galaOn=h=>!!h&&S.heroes[h.id]&&S.heroes[h.id].cos==='g'&&cosHas(h,'g');
+{const ha=heroArt;heroArt=function(h){return galaOn(h)?galaArt(h.id):ha(h)}}
+{const hc=heroChibi;heroChibi=function(h){return galaOn(h)&&galaChibi(h.id)?galaChibi(h.id):hc(h)}}
+{const ss=startStage;startStage=function(){const r=ss.apply(this,arguments);if(Array.isArray(TEAM))TEAM.forEach(u=>{if(galaOn(u.h)&&galaChibi(u.h.id)){const im=new Image();im.src=galaChibi(u.h.id);u.img=im}});return r}}
+VAR_CATS.push(['gala','Gran Gala','🥂']);
+function c27Cos(){c27S().co=1;return C27_GALA.filter(id=>CARD['g:'+id]).map(id=>{const r=grant(CARD['g:'+id]);return{card:CARD['g:'+id],isNew:r.isNew,note:owned(HERO[id])?'Costume · indossalo dalla sua scheda':'Costume · lo indosserà quando lo recluti'}})}
 const c27Now=()=>{const n=Date.now();return window.__CAP27||n>=C27_FROM&&n<C27_TO};
-const c27On=()=>c27Now()&&!c27S().op||!!c27S().op&&!c27S().ch;/* la scelta in sospeso non scade */
+const c27On=()=>c27Now()&&!c27S().op||!!c27S().op&&(!c27S().ch||!c27S().co);/* la scelta in sospeso non scade */
 const c27Gold=m=>Math.round(pwGold(Math.max(10,hellRef()))*m/100)*100;
 function c27List(){const L=[{k:'dia',v:400},{k:'gold',v:c27Gold(12)},{k:'en',v:100},{k:'hg',v:6},{k:'whg',v:6},{k:'bus',p:'jolly',v:4},{k:'dado',v:10},{k:'fic',v:200},{k:'ing',v:3}];
  if(typeof navOpen==='function'&&navOpen())L.push({k:'nvsh',v:200},{k:'nvpv',v:4});return L}
@@ -36,26 +51,28 @@ function c27Shell(h){const ov=$('pkov');ov.onclick=null;ov.innerHTML=`<div class
 function c27Close(){const ov=$('pkov');ov.classList.remove('on');ov.innerHTML='';c27Btn();if(typeof schUp==='function')try{schUp()}catch(e){}}
 /* anfitrioni (scelta di Enrico): Nausicaa, per cui l'ospite è sacro, e Sir Bramante, la prima recluta di tutti */
 const C27_DLG=[
- ['bramante','Alt! Chi va là? Ah, siete voi. Entrate, entrate! Sir Bramante della Valle, gran cerimoniere della serata.'],
- ['nausicaa','Benvenuti. Dalle mie parti chi arriva è sempre un ospite: prima si mangia e si beve, poi si chiede il nome.'],
+ ['gala_bramante','Alt! Chi va là? Ah, siete voi. Entrate, entrate! Sir Bramante della Valle, gran cerimoniere della serata.'],
+ ['gala_nausicaa','Benvenuti. Dalle mie parti chi arriva è sempre un ospite: prima si mangia e si beve, poi si chiede il nome.'],
  ['brace','Mi piacciono, le tue parti.'],
- ['bramante','Ho controllato io il banchetto. Tre volte. Per questo mancano alcune tartine.'],
+ ['gala_bramante','Ho controllato io il banchetto. Tre volte. Per questo mancano alcune tartine.'],
  ['aurea','Alcune?'],
- ['bramante','Un cavaliere non conta le tartine cadute in battaglia.'],
- ['nausicaa','(gli toglie una briciola dai baffi) Io sì. Erano undici, amore mio.',{cp:2}],
- ['nausicaa','Alziamo i calici. A chi cammina con noi da un\'ora e a chi c\'è dal primo giorno: qui c\'è posto per tutti.'],
- ['bramante','Buon 2027! E che i mulini ci siano favorevoli!']];
+ ['gala_bramante','Un cavaliere non conta le tartine cadute in battaglia.'],
+ ['gala_nausicaa','(gli toglie una briciola dai baffi) Io sì. Erano undici, amore mio.',{cp:2}],
+ ['gala_nausicaa','Alziamo i calici. A chi cammina con noi da un\'ora e a chi c\'è dal primo giorno: qui c\'è posto per tutti.'],
+ ['gala_bramante','Buon 2027! E che i mulini ci siano favorevoli!']];
 let c27Busy=0;
 async function c27Open(){if(c27Busy)return;c27Busy=1;try{const X=c27S();
  if(!X.op){const ov=c27Shell(`<small class="c27k">Il Brindisi delle Epoche</small><h2>2027</h2><p>Un regalo per tutte le Custodi delle Pietre e per chi le accompagna.</p><button type="button" class="c27g" id="c27G" aria-label="Apri il regalo"><img src="img/ic_dono.webp" alt=""></button><small>Tocca il pacco per aprirlo</small>`);
   await new Promise(r=>$('c27G').onclick=()=>{$('c27G').onclick=null;$('c27G').classList.add('pop');const c=ov.querySelector('canvas');if(c.boom)for(let i=0;i<4;i++)setTimeout(()=>c.boom(),i*120);setTimeout(r,750)});
   /* tutto si consegna subito, prima delle animazioni: chiudere il gioco non fa perdere niente */
   X.op=1;const A=arnS();if(!A.tit.includes(C27_TIT))A.tit.push(C27_TIT);spxS().own.y27=1;schS().own.cap27=1;
-  const L=c27List(),cards=[];for(const r of L)await giveRw(r);for(let i=0;i<4;i++){const c=i<2?await giveRw({k:'card',v:[5,5]}):await c27Spec();if(c)cards.push(c)}save();setGold();
+  const L=c27List(),cards=c27Cos();for(const r of L)await giveRw(r);for(let i=0;i<4;i++){const c=i<2?await giveRw({k:'card',v:[5,5]}):await c27Spec();if(c)cards.push(c)}save();setGold();
   ov.querySelector('.c27in').innerHTML='';await playDialog(C27_DLG);
   await rwPop(L.map(qRw),'Il Brindisi delle Epoche');
   if(cards.length)await cardReveal(cards,{title:'Carte dell\'anno nuovo',chest:1})}
- if(!X.ch)await c27Pick();c27Mem()}finally{c27Busy=0}}
+ if(!X.ch)await c27Pick();
+ if(!X.co){c27Shell('<small class="c27k">Il Brindisi delle Epoche</small><h2 class="sm">Gran Gala</h2><p>Gli anfitrioni hanno finalmente l\'abito giusto.</p>');const cs=c27Cos();save();await cardReveal(cs,{title:'Costumi di gala',chest:1})}
+ c27Mem()}finally{c27Busy=0}}
 /* dono a scelta: si tocca, si vede cosa contiene, si conferma */
 async function c27Pick(){let sel='';const ov=c27Shell(`<small class="c27k">Un brindisi, un desiderio</small><h2 class="sm">Scegli il tuo dono</h2><div class="c27c">${C27_G.map(o=>`<button type="button" class="c27o" data-c="${o.k}" aria-pressed="false">${rwIc({k:o.ic,ic:o.ic})}<span><b>${esc(o.n)}</b><small>${esc(o.d())}</small></span></button>`).join('')}</div><button type="button" class="btn wide" id="c27Ok" disabled>Scegline uno</button><small>Si sceglie una volta sola.</small>`);
  const ok=$('c27Ok');ov.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{sel=b.dataset.c;ov.querySelectorAll('[data-c]').forEach(q=>{q.classList.toggle('on',q===b);q.setAttribute('aria-pressed',q===b)});ok.disabled=false;ok.textContent='Prendi '+C27_G.find(o=>o.k===sel).n.replace(/^Il/,'il')});
@@ -69,6 +86,6 @@ function c27Mem(){const all=()=>S.spx.cf==='y27'&&schS().bg==='cap27'&&pfS().mot
  $('c27U').onclick=()=>{spxS().cf='y27';schS().au='';schS().bg='cap27';pfS().motto=C27_TIT;save();try{spxFrame()}catch(e){}try{bnSync()}catch(e){}try{plDraw()}catch(e){}$('c27U').disabled=true;$('c27U').textContent='In uso'};$('c27X').onclick=c27Close}
 function c27Btn(){const h=document.querySelector('#v-lobby .lob');if(!h)return;let b=$('c27Btn');if(!c27On()){if(b)b.remove();return}
  if(!b){b=document.createElement('button');b.type='button';b.id='c27Btn';b.className='xgbtn c27b';b.onclick=c27Open;h.appendChild(b)}
- b.innerHTML=`<span>🎆</span><b>${c27S().op?'Scegli il dono':'Regalo 2027'}</b>`;b.classList.toggle('giu',!!$('xgBtn'))}
+ b.innerHTML=`<span>🎆</span><b>${!c27S().op?'Regalo 2027':c27S().ch?'Costumi di gala':'Scegli il dono'}</b>`;b.classList.toggle('giu',!!$('xgBtn'))}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{c27Btn()}catch(e){}return r}}
 c27Btn();setInterval(c27Btn,30000);

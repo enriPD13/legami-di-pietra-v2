@@ -28,7 +28,7 @@ async def m():
       await pg.evaluate("document.getElementById('c27Ok').click()");await pg.wait_for_timeout(400)
       if not await until('#c27U'):e.append('ricordi non arrivati '+k);break
       await pg.evaluate("document.getElementById('c27U').click()");await shot('/tmp/c5.png')
-      ok+=[await E("S.spx.cf==='y27'&&schS().bg==='cap27'&&pfS().motto===C27_TIT"),await E("c27S().ch")==k];await pg.evaluate("document.getElementById('c27X').click()");await pg.wait_for_timeout(200)
+      ok+=[await E("S.spx.cf==='y27'&&schS().bg==='cap27'&&pfS().motto===C27_TIT"),await E("c27S().ch")==k,await E("cosHas(HERO.bramante,'g')&&cosHas(HERO.nausicaa,'g')&&c27S().co===1")];await pg.evaluate("document.getElementById('c27X').click()");await pg.wait_for_timeout(200)
       ok+=[await E("!c27On()&&!document.getElementById('c27Btn')")];print('capodanno',k,ok)
       if not all(ok):e.append(k)
       await pg.close()
