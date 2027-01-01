@@ -44,3 +44,5 @@ Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sez
 - Stessa struttura per tutti i luoghi, colori propri: Casinò oro `#ffb648`, Nave turchese `#5fd8d0`, Natale azzurro `#7fd0ff`; nel Casinò Rubina giallo, Mulinello rosso, Ossidiana verde.
 - Copertine solo con immagini già nel gioco.
 - Ordine: prima Casinò e Nave, poi Bottega e le altre tappe.
+
+- (01/01/2027) Niente riquadri di spiegazione in pagina: vanno dietro al «?» con `infoB`/`infoMv` (cornice.js) o con `info:` in `uiPage`. In pagina restano solo le informazioni che cambiano (tempi, conteggi).

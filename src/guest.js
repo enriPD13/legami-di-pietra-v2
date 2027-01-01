@@ -37,6 +37,6 @@ function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointe
  ov.innerHTML=`<div class="pkbox gsf hellp bonp"><h2>Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia, 7 livelli e una recluta ciascuno · si aprono avanzando nella storia, in ordine di difficoltà</p>
   <div class="hlad">${ks.map(k=>bonusRow(k,ks.indexOf(k),ks.length)).join('')}</div>
   <div class="row2"><button class="btn2" type="button" id="gclose">Chiudi</button></div></div>`;
- ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');uiPage({close:'gclose',cls:'bnpg',ac:'#ffb648',ac2:'#ffe9bf',bg:'img/bg_map.jpg',right:`<div class="arcd"><small>aperti</small><b>${open} su ${ks.length}</b></div>`});
+ ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');uiPage({info:'.sub',close:'gclose',cls:'bnpg',ac:'#ffb648',ac2:'#ffe9bf',bg:'img/bg_map.jpg',right:`<div class="arcd"><small>aperti</small><b>${open} su ${ks.length}</b></div>`});
  ov.querySelectorAll('.brow[data-b]').forEach(b=>b.onclick=()=>{const k=b.dataset.b;if(!bonusOk(k)){toast('Si apre completando il capitolo '+bonusNeed(k));return}ov.classList.remove('on');openBonusMap(k)})}
 {const b=$('orbBattle');if(b)b.onclick=openGuests}

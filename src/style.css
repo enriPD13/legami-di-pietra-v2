@@ -2449,3 +2449,11 @@ nav button[aria-pressed=true]{color:#ffe3a0;background:radial-gradient(70% 90% a
 nav button:active svg{transform:scale(.92)}
 /* Mondi bonus chiusi: tutto grigio e spento, personaggi solo in sagoma nera */
 .bnpg .hrow.lockd{filter:grayscale(1)!important;border-color:#6b6b6b;box-shadow:none;background:linear-gradient(90deg,#1b1b1bf7 0%,#262626e0 45%,#2e2e2ec2),var(--bg) center/cover}.bnpg .hrow.lockd .hch i{filter:brightness(0)!important}.bnpg .hrow.lockd .hin b{color:#bdbdbd!important;text-shadow:0 1px 2px #000}.bnpg .hrow.lockd .hin small,.bnpg .hrow.lockd .hr{color:#b4b4b4;font-weight:700}.bnpg .hrow.lockd .hf{opacity:.75}
+/* «?» con la spiegazione: area di tocco 44px, cerchio da 30 */
+.inq{flex:none;width:44px;height:44px;margin:-8px -7px -8px 2px;padding:0;border:0;background:none;color:#fff;font:900 16px/1 Nunito!important;position:relative;z-index:1;cursor:pointer;display:inline-grid;place-items:center;text-shadow:none;vertical-align:middle}.inq::before{content:"";position:absolute;inset:7px;border-radius:50%;background:#0b0618e6;border:1.5px solid #ffffff99;z-index:-1}
+.inp{margin:10px 2px;font:600 16px/1.45 Nunito;color:#efe7ff}.arr{display:flex;align-items:center;gap:6px}.arr .inq{margin:0}.dlw .clh{grid-template-columns:44px 1fr 44px!important}.dlw .clh .inq{grid-column:3;grid-row:1;margin:0}
+body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
+.alb h3{display:flex;align-items:center}.alb h3>span{margin-left:auto}.spxtop>span{display:flex;align-items:center;gap:6px;flex:1;white-space:nowrap}.spxtop>span b{margin:0}.spxtop .btn2{white-space:nowrap}.pkh{align-items:center}.pkh b{flex:1}#v-summon h3.sub .inq{float:right;margin:-10px -5px -10px 0}#v-summon h3.sub .hearts{margin-right:6px}
+/* barra dei Frammenti nell'album: icona e numero (il nome è nel «?») */
+.spxtop{gap:8px}.spxtop>span{font-size:0;gap:7px;min-width:0}.spxtop>span .uic{display:block;flex:none;width:26px;height:26px;color:#ffd36b}.spxtop>span b{font:900 19px Nunito;color:#fff}.spxtop .btn2{flex:none;font-size:14px;padding:0 12px}
+#v-summon h3.sub{display:flex;align-items:center;gap:10px}#v-summon h3.sub .hearts{flex:1;margin:0}#v-summon h3.sub .inq{float:none}
