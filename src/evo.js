@@ -84,7 +84,7 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
    una sola rarità, la stessa delle carte eroe (C → LMAX): colore di sfondo, bordo e stelline vengono dalla fusione.
    Il grado interno dell'oggetto (1-5) decide solo i valori di base e il prezzo: si mostra come «qualità» a parole, senza colori */
 const GQ=[null,{n:'Semplice'},{n:'Buono'},{n:'Pregiato'},{n:'Prezioso'},{n:'Eccezionale'}];
-function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=o.s!=null?o.s:b?b.s||0:0,art=ITEM_ART.has(id)&&!o.miss;
+function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=o.s!=null?o.s:b?b.s||0:!o.u&&S.iv&&S.iv[id]?S.iv[id]-1:0,art=ITEM_ART.has(id)&&!o.miss;
  return`<span class="itl nk nr${o.miss?0:s} g${it.g}${o.miss?' miss':''}${o.big?' big':''}" style="--nc:${RK[o.miss?0:s].c}"><span class="itl-in">${art?`<img src="${itemImg(id,s)}" alt="">`:icon(it.k)}</span>${!o.miss?rkLabel(s)+clsHex(it.cls||0)+`<span class="rst">${rkStars(s)}</span>`:''}${o.count&&!o.miss&&itemCopies(id)>0?`<span class="ccount">×${itemCopies(id)}</span>`:''}${o.miss?'<span class="itl-q">?</span>':''}${o.who?`<span class="itl-who">${esc(o.who)}</span>`:''}</span>`}
 function itemAlbum(l){return`<div class="igrid">${l.map(x=>{const id=x.item,it=ITEM[id],own=hasCard(x);return own?`<button type="button" class="icell" data-c="${x.id}">${itemTile(id,{count:1})}<small>${esc(it.n)}</small></button>`:`<div class="icell">${itemTile(id,{miss:1})}<small>???</small></div>`}).join('')}</div>`}
 /* ---- dettaglio oggetto ---- */
@@ -101,7 +101,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  <p class="note">Le tue copie: ${RK.map((x,r)=>[x.k,S.inv.filter(y=>y.id===id&&(y.s||0)===r).length]).filter(z=>z[1]).map(z=>z[1]+' '+z[0]).join(' · ')||'nessuna'}. Si fondono due copie della stessa rarità.</p>
  ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${RK[k.s].k} → ${RK[k.s+1].k}</span></div>
  <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${S.gold<k.g?`<p class="dwarn">Mancano ${(k.g-S.gold).toLocaleString('it-IT')} oro per fondere.</p>`:''}${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
- :k.b&&(k.b.s||0)<itemMaxRk(id)?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
+ :k.b&&(k.b.s||0)<itemMaxRk(id)?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai più copie, ma resta nell\'album. Per riaverlo: Bottega, battaglie o buste.</p>'}
  ${offers.slice(0,2).map((o,i)=>`<button type="button" class="btn2 wide sm2" data-offer="i${i}">${esc(o.t)}</button>`).join('')}
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ${UIC.ric} ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));

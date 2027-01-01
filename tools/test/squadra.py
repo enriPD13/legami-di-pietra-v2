@@ -36,6 +36,9 @@ async def m():
         if await pg.evaluate("!!document.querySelector('#hcTrain:not([disabled])')"):
             l0=await pg.evaluate("__ev('S.heroes[sqHero].lv')");await pg.click('#hcTrain');await pg.wait_for_timeout(300);print('livello:',l0,'->',await pg.evaluate("__ev('S.heroes[sqHero].lv')"))
         await pg.screenshot(path='/tmp/sq6.png',full_page=True);await pg.evaluate("__close()")
+        # Bottega › Zaino: filtro, ricerca e vendita; l'oggetto venduto resta nell'album
+        z=await pg.evaluate('''__ev("(()=>{const it=ITEMS.find(i=>ITEM_ART.has(i.id)&&!itemCopies(i.id)&&!(S.iv||{})[i.id]),c=CARD['i:'+it.id],a=hasCard(c);S.inv.push({u:S.uid++,id:it.id,s:2});show('shop');shopTab='inv';shopSlot=slotOf(it);shopQ=it.n.toUpperCase();renderShop();const n=document.querySelectorAll('#shop>.item').length,b=document.querySelector('#shop [data-sell=\\"'+(S.uid-1)+'\\"]');b.click();shopQ='';shopSlot=-1;return[a,n>0,itemCopies(it.id),hasCard(c),S.iv[it.id]].join()})()")''')
+        if z!='false,true,0,true,3':e.append('zaino in Bottega: '+str(z))
         # battaglia con l'equipaggiamento
         await pg.evaluate("__start(__idx('1-3'))");await pg.wait_for_timeout(1200)
         for i in range(8):

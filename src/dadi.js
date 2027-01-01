@@ -140,14 +140,16 @@ function ntShopList(){const L=[];
  [...NT_VEN4,'mulinello','ossidiana'].forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
 let ntShopBack=null;/* da dove si è aperto il negozio (Casinò o tavolo) */
-/* reparti del negozio: uno per padrone di casa, più il Carnevale. I nomi dei pezzi perdono «della Dama dei Dadi», già scritto in copertina */
-function ntShopTabs(L,it){const ven=o=>o.id==='v2'||o.id.startsWith('ven:'),R=[
+/* reparti del negozio: uno per padrone di casa, più «Varianti Casinò»: una collezione di varianti nuova = una riga in NT_VAR. I nomi dei pezzi perdono «della Dama dei Dadi», già scritto in copertina */
+const NT_VAR=[{h:'Variante Veneziana',sub:'costumi e maschere',f:id=>id==='v2'||id.startsWith('ven:')},{h:'Variante 1',sub:'le padrone di casa',f:id=>['v1','mlv1','prv1'].includes(id)}];
+function ntShopTabs(L,it){const ven=o=>NT_VAR.some(g=>g.f(o.id)),R=[
   {k:'rub',id:'rubina',n:'Rubina',h:'Set della Dama dei Dadi',p:'Il banco vince sempre',f:o=>!o.ml&&!o.pr,ac:'#ffc93a',ac2:'#fff0b8'},
   {k:'mul',id:'mulinello',n:'Mulinello',h:'Set del Vortisauro',p:'Occhio del ciclone',f:o=>o.ml,ac:'#ff6a4a',ac2:'#ffd9c8'},
   {k:'oss',id:'ossidiana',n:'Ossidiana',h:'Set della Runa Desta',p:'Peso della pietra',f:o=>o.pr,ac:'#4fd67a',ac2:'#d2ffe0'}].map(r=>{const P=L.filter(o=>r.f(o)&&o.id[0]==='i'),C=L.filter(o=>r.f(o)&&o.id[0]!=='i'&&!ven(o)),h=HERO[r.id];
    return{k:r.k,n:r.n,ac:r.ac,ac2:r.ac2,h:r.h,sub:`<b>${r.p}</b>: con 8 pezzi, +45% danni ai nemici sotto il 30% di vita`,note:`${CLS[h.cls]} · ${P.filter(o=>itemCopies(+o.id.slice(1))>0).length} pezzi su ${P.length}`,ic:heroChibi(h),art:heroArt(h),
-    sections:[{items:P.map(o=>{const x=it(o);x.n=x.n.replace(/ (della Dama dei Dadi|della Dama|del Vortisauro|della Runa Desta)$/,'');x.cls=null;return x})},{h:'Le sue carte',items:C.map(it)}]}});
- const V=L.filter(ven),v=V.find(o=>o.img);return[...R,{k:'ven',n:'Carnevale',ac:'#ff6ad0',ac2:'#ffe0f6',h:'Variante Veneziana',sub:'I costumi del Carnevale, tutti insieme',note:`${V.filter(o=>o.done).length} su ${V.length}`,ic:'',art:v?v.img:'',sections:[{items:V.map(it)}]}]}
+    sections:[{items:P.map(o=>{const x=it(o);x.n=x.n.replace(/ (della Dama dei Dadi|della Dama|del Vortisauro|della Runa Desta)$/,'');x.cls=null;return x})},...(C.length?[{h:'Le sue carte',items:C.map(it)}]:[])]}});
+ const V=L.filter(ven),v=V.find(o=>o.img);return[...R,{k:'var',n:'Varianti Casinò',ac:'#ff6ad0',ac2:'#ffe0f6',h:'Varianti Casinò',sub:'Le carte alternative che si ottengono solo con le fiches',note:`${V.filter(o=>o.done).length} su ${V.length}`,ic:'',art:v?v.img:'',
+  sections:NT_VAR.map(g=>({h:g.h,sub:g.sub,items:V.filter(o=>g.f(o.id)).map(it)})).filter(g=>g.items.length)}]}
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id==='prv1'||o.id.startsWith('ven:'),
  it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.pr?3:o.ml?1:4,price:o.c,done:o.done}};
  evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},

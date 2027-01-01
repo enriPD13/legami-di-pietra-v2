@@ -18,15 +18,15 @@ Il 30/12/2026 era uscito come «Il Prato dei Goblin», con i fiori: Enrico ha sc
 | Del giorno | 8×10 | 16 | 40 | +15 | 20 e 1 clessidra d'oro |
 
 ### Ingressi (Enrico, 30/12/2026: come lanci e pescate)
-- (31/12/2026, Enrico: erano troppi) 1 ogni **4 ore** (la ricarica si ferma a 12), +1 dal terzo e dal quinto forziere delle missioni, 3 per 50 💎 (poi 100 💎) al massimo 2 volte al giorno. Si parte con 5.
+- (01/01/2027, Enrico: ancora troppi per la durata delle partite) 1 ogni **8 ore** (la ricarica si ferma a 3; chi ne ha di più li tiene), +1 dal quinto forziere delle missioni, 1 per 20 💎 (poi 40 💎) al massimo 2 volte al giorno. Si parte con 3.
 - Ogni cripta ne spende 1 **all'inizio**, vinta o persa. Uscendo si riprende; se non è stata toccata nessuna lastra si cambia cripta senza pagare.
 - Vittoria senza errori: 1 volta su 3 l'ingresso torna indietro (`PR_BACK`).
 - La Cripta del giorno è gratis e a parte.
 - Senza ingressi non si gioca (niente allenamento senza premi).
 
-Tutte le vittorie danno premi. **Le prime 3 vittorie del giorno valgono fiches ×3** (Enrico: deve invogliare anche chi gioca poco). Con 3 vittorie su Difficile senza errori: 270 fiches, più 55 del giorno (prima degli ingressi il massimo era 295). Circa 8 ingressi gratis al giorno: vincendoli tutti su Difficile senza errori, circa 600 fiches con i recuperi e la Cripta del giorno. Il set completo costa 4.700.
-I diamanti vinti con 5 ingressi (10) restano sotto il prezzo per comprarli (50).
-Sigillo: 2 vittorie = 1 Pietra, 5 Pietre = 1 dono (10 vittorie); la Cripta del giorno vale una Pietra intera. Vite: 4 eroine, una per classe; abilità una volta a cripta.
+Tutte le vittorie danno premi. **Le prime 3 vittorie del giorno valgono fiches ×3** (Enrico: deve invogliare anche chi gioca poco). Con 3 vittorie su Difficile senza errori: 270 fiches, più 55 del giorno (prima degli ingressi il massimo era 295). Fino a 4 ingressi gratis al giorno: vincendoli tutti su Difficile senza errori, circa 360 fiches con la Cripta del giorno, più i recuperi. Il set completo costa 4.700.
+I diamanti vinti con un ingresso (2) restano molto sotto il prezzo per comprarlo (20).
+Sigillo: 2 vittorie = 1 Pietra, 3 Pietre = 1 dono (6 vittorie); la Cripta del giorno vale una Pietra intera. Vite: 4 eroine, una per classe; abilità una volta a cripta.
 
 ## Immagini
 Tutte dai prompt di `design/prompt-cripta-perchance.txt`, generate da Enrico il 30/12/2026 e importate con `tools/grafica/importa_cripta.py` (originali in `art-raw/cr/`; dell'arco c'è anche una seconda versione scartata).

@@ -215,8 +215,7 @@ const GUIDE=[
   ['🎯','Bersaglio','Tocca un nemico per scegliere chi colpire. Gli attacchi normali vanno sul bersaglio.'],
   ['🧭','Ordine d\'attacco','Attaccano in ordine di formazione: in alto a sinistra, in alto a destra, in basso a sinistra, in basso a destra. Si cambia in Squadra › Formazione.'],
   ['⏱️','Turni dei nemici','Il numero accanto a ogni nemico è il conto alla rovescia: scende a ogni tua mossa e a zero il nemico attacca.'],
-  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, <b>resistono</b> anche a un colore (lo scudo): lì il danno è ×0,7.'],
-  ['🛡️','Indole','Stessa rarità e stesso livello danno la stessa forza. L\'indole decide come: Assalto (più Attacco), Baluardo (più Vita), Precisione (più critici), Stratega (abilità più veloce), Custode (cure migliori), Equilibrio (un po\' di difesa). La trovi sotto il nome in Squadra.'],
+  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, resistono anche a un colore (lo scudo): lì il danno è ×0,7.'],
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
   ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
   ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
@@ -233,6 +232,7 @@ const GUIDE=[
  {k:'fx',n:'Effetti dei nemici',ic:'🕸️',fx:1},
  {k:'ero',n:'Eroine',ic:'🃏',rows:[
   ['🎨','Classi e colori','Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore della classe decide quali gemme fanno attaccare l\'eroina.'],
+  ['🎭','Indole','È il carattere dell\'eroina: a parità di rarità e livello sono tutte ugualmente forti, ma ognuna a modo suo. La leggi sotto il nome in Squadra e nella sua scheda. Le indoli sono sei:'],
   ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando vinci il boss del suo capitolo. Alcuni ospiti si sfidano nei Mondi bonus.'],
   ['⬆️','Rarità','8 rarità: C, NC, R, SR, UR, M, L, LMAX. Ogni rarità alza le statistiche (da ×1 fino a ×3,2) e il livello massimo (da 30 a 70).'],
   ['🔁','Fusione','Due copie uguali della stessa rarità più un po\' d\'oro diventano una copia della rarità successiva. Le copie arrivano da buste, premi e Bottega. «Evolvi!» indica che una fusione è pronta.'],
@@ -284,14 +284,14 @@ const GUIDE=[
 /* icone della guida: per ogni voce la prima immagine esistente (ic_* = pacchetti di Gemini, poi quelle già nel gioco); se manca tutto resta l'emoji */
 const GUI_IMG={'@tab':['ic_catena','sk_bomb'],'@bat':['ic_duello'],'@nem':['ic_boss'],'@fx':['nb_web'],'@ero':['nt_ico_carta'],'@eq':['ic_scudo'],'@car':['ic_espansioni','ml_ico_carte'],'@val':['nt_ico_oro'],'@mod':['nave_ico_mappa'],'@arn':['orb_arena.png'],'@pre':['ic_trofeo'],
  'Catena':['ic_catena'],'Gemma arcobaleno':['ic_arcobaleno'],'Anello chiuso':['ic_anello'],'Blocco Spada':['sk_sword'],'Blocco Bomba':['sk_bomb'],'Blocco Freccia':['sk_arrow'],'Blocco Pozione':['sk_potion'],'Combo':['ic_combo'],'Ostacoli dei capitoli':['ov_lock'],'Rimescolamento':['nt_ico_scambio'],
- 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
+ 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Indole':['ic_squadra'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
  'Nemici comuni':['ic_goblin'],'Seconda fase dei boss':['ic_fiamma'],'Forme alfa':['ic_alfa'],'Annunci':['ic_campana'],'Rarità':['ic_rarita'],'Fusione':['ic_ricambio'],'Fusione degli oggetti':['ic_ricambio'],'Livello':['ic_allenamento'],'Costumi':['ic_costume'],'Squadra':['ic_squadra'],
  '8 posti':['ic_zaino','nave_ico_stiva'],'Arma':['ic_spada'],'Difesa':['ic_armatura'],'Altra classe':['ic_attenzione'],'Set':['ic_frammento'],'Frammenti di ricordo':['ic_frammento'],'Poteri degli oggetti':['nt_ico_oggetto'],
  'Espansioni':['ic_espansioni','ml_ico_carte'],'Busta Jolly':['ic_jolly','nt_ico_carta'],'Sbusto ×10':['ic_x10'],'Borsa premi':['ic_borsa'],'Scelta del Destino':['ic_destino'],'Album':['ic_album'],'Carte speciali':['ic_speciale'],
  'Fiches e Fiocchi di neve':['nt_ico_fiche'],'Esperienza giocatore':['ic_esperienza'],'Esperienza (PE)':['ic_esperienza'],'Livello giocatore':['ic_oro'],'Storia':['orb_quest.png'],'Nuovo ciclo':['ic_ricambio'],'Mondi bonus':['ic_mondo','orb_battle.png'],'Porta degli Inferi':['orb_hell.png'],
  'Il drago Splendore':['dlg_splendore.png'],'Eventi':['orb_guild.png'],'Premi di accesso':['ic_calendario'],'Missioni giornaliere':['ic_missioni'],'Bottega':['ic_bottega','nave_ico_mercante'],'Account':['ic_lucchetto']};
 const guiIc=(n,ic)=>{const L=(GUI_IMG[n]||[]).map(f=>/\./.test(f)?f:f+'.webp'),f=L.find(f=>ARTF.has(f)||f==='dlg_splendore.png');return f?`<img class="gui" src="img/${f}" alt="" loading="lazy">`:ic};
-function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t,c,im])=>`<div class="ngr${c?' ngind':''}"${c?` style="--c:${c}"`:''}><span class="ngi">${im&&ARTF.has(im+'.webp')?`<img class="gui" src="img/${im}.webp" alt="">`:guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
  const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
  if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([nfxIcH(k),NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
   body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([nfxIcH('crys'),NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}

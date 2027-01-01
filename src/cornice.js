@@ -14,7 +14,7 @@ const SHOP_CV={h:{t:'Carte personaggio',s:'Copie per le fusioni, ogni settimana 
  dia:{t:'Diamanti',s:'Costumi, forzieri e risorse',ac:'#7de3ff',ac2:'#dcf6ff',art:()=>'img/rw_dia.jpg'}};
 function shopWkTx(){const d=7-((new Date().getDay()+6)%7);return'Cambia '+(d===1?'domani':'tra '+d+' giorni')}
 function shpCover(){const C=SHOP_CV[shopTab],R=$('shop');document.body.style.setProperty('--ac',C?C.ac:'#ffb648');document.body.style.setProperty('--ac2',C?C.ac2:'#ffe9bf');R.dataset.t=shopTab;if(!C)return;
- const nt=R.querySelector(shopTab==='dia'?'.dhead':'.note.shn'),tx=nt?nt.textContent.trim():'',ex=C.n?C.n():'hic'.includes(shopTab)&&shopTab!=='inv'?shopWkTx():shopTab==='inv'?S.inv.length+' oggetti':'';if(nt&&shopTab!=='inv')nt.remove();
+ const nt=R.querySelector(shopTab==='dia'?'.dhead':'.note.shn'),tx=nt?nt.textContent.trim():'',ex=C.n?C.n():'hic'.includes(shopTab)&&shopTab!=='inv'?shopWkTx():'';if(nt&&shopTab!=='inv')nt.remove();
  const sp=R.querySelector('.spxban');if(sp)sp.remove();
  R.insertAdjacentHTML('afterbegin',`<div class="esh shcv" style="--evbg:url(img/bg_shop.jpg)"><span class="esar" style="background-image:url('${C.art()}')"></span><div class="esht"><h3>${C.t}</h3><p>${C.s}</p>${ex?`<em>${ex}</em>`:''}</div>${tx&&shopTab!=='inv'?'<button type="button" class="esq" id="shInfo" aria-label="Come funziona"></button>':''}</div>`);
  if($('shInfo'))$('shInfo').onclick=()=>{$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${C.t}</h2><p class="note">${esc(tx)}</p>`;$('modal').classList.add('on');$('cls').onclick=closeModal}}
@@ -40,3 +40,4 @@ function scHint(el,cls){if(!el||el.parentNode.classList.contains('scw'))return;c
 scHint(document.querySelector('.shtabs'),'shw');
 let busCen=-1;{const sh=show;show=function(v){if(v==='summon')busCen=-1;return sh.apply(this,arguments)}}
 {const rb=renderBuste;renderBuste=function(){const r=rb.apply(this,arguments),el=$('buste').querySelector('.pkrow');if(el){const n=el.children.length,i=[...el.children].findIndex(b=>b.classList.contains('sel'))+1;scHint(el);/* entrando nella pagina la busta scelta sta al centro */if(busCen!==packSel){busCen=packSel;const b=el.children[i-1];if(b)el.scrollLeft=b.offsetLeft-el.offsetLeft-(el.clientWidth-b.offsetWidth)/2}el.parentNode.insertAdjacentHTML('beforebegin',`<div class="pkh"><b>Scegli la busta</b><small>${i} di ${n}</small></div>`)}return r}}
+{const g=nfxGuide;nfxGuide=function(){const r=g.apply(this,arguments),t=document.querySelector('#modalBox .ngtabs');if(t){const b=t.querySelector('[aria-selected=true]');scHint(t,'ngw');if(b)t.scrollLeft=b.offsetLeft-t.clientWidth/2+b.offsetWidth/2}return r}}

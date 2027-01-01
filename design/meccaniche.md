@@ -285,3 +285,7 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 4. Distinguere Enrico (che prova il gioco) dagli altri giocatori, ed escludere i simulati (statistiche.html non li contiene).
 
 - 01/01/2027 · Bottega › Zaino: copie uguali in una riga (×N), 40 righe alla volta e immagini solo vicino allo schermo (`schermo.js`), perché con tanti oggetti Safari chiudeva il gioco.
+- 01/01/2027 · Cripta dei Golem: 1 ingresso ogni 8 ore (massimo 3), +1 solo dal quinto forziere, 1 per 20/40 💎 due volte al giorno; Sigillo da 6 vittorie (3 Pietre). Gli ingressi già accumulati restano.
+- 01/01/2027 · Bottega › Zaino: ricerca per nome (senza badare ad accenti e maiuscole) e filtro per tipo di oggetto.
+- 01/01/2027 · Negozio del Casinò: il reparto «Carnevale» diventa **«Varianti Casinò»** (Veneziana e Variante 1 di Rubina, Mulinello, Ossidiana). Le prossime varianti del Casinò si aggiungono con una riga in `NT_VAR` (dadi.js).
+- 01/01/2027 · Album degli oggetti: `S.iv` ricorda ogni oggetto avuto (e la rarità più alta), quindi vendere tutte le copie non svuota più l'album. Bottega › Collezione scrive dove finisce la carta (Bestiario o Speciali, capitolo).

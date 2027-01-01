@@ -2454,14 +2454,25 @@ body:has(#v-shop.on)::before{background:linear-gradient(#0d0820c8,#0d08209c 45%,
 #v-summon .pkrow{grid-auto-columns:calc((100% - 24px)/2.7)}
 #shop>.item.eqp{opacity:.95}#shop>.item .ico em{display:block;font:700 12.5px Nunito;color:#d3c6ec}.shmore{grid-column:1/-1;min-height:50px;border-radius:15px}
 #v-summon .sca{background:none}#v-summon .sca i{box-shadow:0 2px 10px #000c,0 0 10px #ffb64899}
+/* Bottega › Zaino: ricerca per nome e tipo */
+.shfind{grid-column:1/-1;display:grid;gap:8px}.shq2{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 4px 0 13px;border-radius:15px;border:2px solid #ffd36b88;background:#0b0618e6}.shq2:focus-within{border-color:#ffd36b;box-shadow:0 0 12px #ffd36b66}.shq2 svg{width:22px;height:22px;flex:none;fill:none;stroke:#ffd36b;stroke-width:2.4;stroke-linecap:round}.shq2 input{flex:1;min-width:0;height:44px;border:0;outline:0;background:none;color:#fff;font:700 16px Nunito,sans-serif;-webkit-user-select:text;user-select:text}.shq2 input::placeholder{color:#b9abd6}.shq2 button{width:44px;height:44px;border:0;background:none;color:#fff;font:900 16px Nunito}.shq2 button[hidden]{display:none}
+.shslot{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.shslot button{min-height:52px;padding:3px 1px;border-radius:13px;border:2px solid #ffffff26;background:#0c0720f0;color:#dccff5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:800 14px Nunito}.shslot button:first-child{grid-row:1/3}.shslot svg{width:24px;height:24px}.shslot small{font:700 12px/1.1 Nunito}.shslot button[aria-pressed=true]{border-color:#ffd36b;background:#4b3a1c;color:#fff;box-shadow:0 0 10px #ffd36b77}.shn2{font:700 13.5px Nunito;color:#fff0c4;padding-left:3px}.shn2:empty{display:none}
+.indb{width:fit-content;padding:5px 11px;gap:7px}.indb>span:first-child{font:700 13px Nunito;color:#d3c6ec}
+.ngind{margin-left:20px;padding-left:10px;border-left:3px solid var(--c)}.ngind b{color:var(--c)!important}
+.scw.ngw{position:sticky;top:-2px;z-index:3;background:#1b1338;border-radius:12px}.ngw .ngtabs{position:static;margin:0;padding:6px 2px}.ngw .sca{background:none}.ngw .sca i{background:#1a1030}
+/* ---- barra in basso: cinque voci, senza riquadri; quella attiva si accende ---- */
+nav{gap:0!important;padding:5px 8px calc(5px + var(--sb))!important;background:linear-gradient(#1a1138f2,#0d0820fa)!important;border-top:1.5px solid #ffb64866!important;box-shadow:0 -6px 18px #0009;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+nav button{position:relative;min-height:52px;border:0;background:none;color:#cfc2ec;font:800 12.5px/1 Nunito!important;gap:4px;border-radius:14px;transition:color .15s}nav button svg{width:26px;height:26px;transition:transform .18s}nav button+button::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:1px;background:#ffffff1c}
+nav button[aria-pressed=true]{color:#ffe3a0;background:radial-gradient(70% 90% at 50% 20%,#ffb6484d,#ffb64800 75%)}nav button[aria-pressed=true] svg{transform:translateY(-2px) scale(1.14);color:#ffd36b;filter:drop-shadow(0 0 7px #ffb648)}nav button[aria-pressed=true]::after{content:"";position:absolute;top:-6.5px;left:22%;right:22%;height:3px;border-radius:0 0 4px 4px;background:#ffc95e;box-shadow:0 0 9px #ffb648}
+nav button:active svg{transform:scale(.92)}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1215 · aggiornato il 01/01/2027 19:31</div>
+<div id="verTag">v2.1216 · aggiornato il 01/01/2027 20:14</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101193141';if(location.protocol==='file:')return;
+(function(){var B='20270101201402';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -2501,7 +2512,7 @@ body:has(#v-shop.on)::before{background:linear-gradient(#0d0820c8,#0d08209c 45%,
 
 <section id="v-shop"><div class="banner"><h2>Bottega</h2></div><div class="tabs shtabs"><button type="button" data-t="h" aria-pressed="true"><i>🃏</i>Eroi</button><button type="button" data-t="i" aria-pressed="false"><i>🛡️</i>Oggetti</button><button type="button" data-t="c" aria-pressed="false"><i>📜</i>Collezione</button><button type="button" data-t="inv" aria-pressed="false"><i>🎒</i>Zaino</button><button type="button" data-t="dia" aria-pressed="false"><i>💎</i>Diamanti</button></div><div class="items" id="shop"></div></section>
 
-<nav id="nav" class="hide"><button data-v="lobby" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg><span>Principale</span></button><button data-v="map" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 3v16M15 5v16" stroke="currentColor" stroke-width="2"/></svg><span>Mappa</span></button><button data-v="squad" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><circle cx="16" cy="8" r="3.2" fill="currentColor" opacity=".7"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6zM12 20c0-3 2-6 6-6s4 2 4 6z" fill="currentColor"/></svg><span>Squadra</span></button><button data-v="team" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="3" width="11" height="15" rx="2" fill="currentColor" opacity=".6"/></svg><span>Carte</span></button><button data-v="summon" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4l2.5 8L12 20l-2.5-8z" fill="currentColor"/></svg><span>Buste</span></button><button data-v="shop" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13z" fill="currentColor"/><path d="M8 8a4 4 0 018 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Negozio</span></button></nav>
+<nav id="nav" class="hide"><button data-v="lobby" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg><span>Principale</span></button><button data-v="squad" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><circle cx="16" cy="8" r="3.2" fill="currentColor" opacity=".7"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6zM12 20c0-3 2-6 6-6s4 2 4 6z" fill="currentColor"/></svg><span>Squadra</span></button><button data-v="team" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="3" width="11" height="15" rx="2" fill="currentColor" opacity=".6"/></svg><span>Carte</span></button><button data-v="summon" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4l2.5 8L12 20l-2.5-8z" fill="currentColor"/></svg><span>Buste</span></button><button data-v="shop" aria-pressed="false" type="button"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13z" fill="currentColor"/><path d="M8 8a4 4 0 018 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Negozio</span></button></nav>
 </div>
 <div class="pkov" id="pkov"></div><div class="fs" id="fs" role="dialog" aria-label="Immagine a schermo intero"></div><div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
 <div class="toast" id="toast"></div>
@@ -4285,7 +4296,9 @@ function nascS(){const hid=k=>NASC.some(p=>String(k).toLowerCase().replace(/^[a-
   if(Array.isArray(o)){const out=o.filter(x=>typeof x==='string'&&hid(x));if(out.length&&path[0]!=='team'){const k=JSON.stringify(path);N[k]={l:[...new Set([...(N[k]&&N[k].l||[]),...out])]};for(let i=o.length-1;i>=0;i--)if(out.includes(o[i]))o.splice(i,1)}o.forEach((x,i)=>w(x,[...path,i]));return}
   Object.keys(o).forEach(k=>{if(!path.length&&(k==='nasc'||k==='diario'))return;if(hid(k)){let v=o[k];if(path[0]==='heroes'&&v&&v.eq)v={...v,eq:v.eq.map(()=>null)};/* gli oggetti che indossava tornano liberi nello zaino */N[JSON.stringify([...path,k])]={v};delete o[k]}else w(o[k],[...path,k])})})(S,[]);
  if(!Object.keys(N).length)delete S.nasc}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
+/* album degli oggetti: S.iv = {id: rarità più alta mai avuta + 1}. Un oggetto visto resta nell'album anche se si vendono tutte le copie (01/01/2027) */
+function ivMark(){const v=S.iv||(S.iv={});for(const x of S.inv||[]){const r=(x.s||0)+1;if(!(v[x.id]>=r))v[x.id]=r}}
+function save(){try{ivMark()}catch(_){}try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
 /* set di una sola classe: le armi delle altre classi nei set dei mondi 1-11 non esistono più. Ogni arma tolta diventa
    l'arma della stessa classe più vicina per valore (prima nello stesso mondo, poi tra tutti i set). */
 function migSetCls(){if(S.it4)return;const sub=id=>{if(ITEM[id]||id<1100||id>2200)return null;const w=Math.floor((id-1000)/100),r=(id-1000)%100>=50?1:0,i=(id-1000)%50;if(i>3||!GWORLD[w])return null;
@@ -4314,7 +4327,7 @@ const sellVal=x=>{const it=ITEM[x.id];return Math.round(it.price*Math.pow(2,x.s|
 const shortN=v=>v>=1e6?(v/1e6).toLocaleString('it-IT',{maximumFractionDigits:v>=1e8?0:1})+' Mln':v>=1e5?Math.floor(v/1e3)+' mila':v.toLocaleString('it-IT');
 function setGold(){const g=S.gold.toLocaleString('it-IT'),d=(S.dia==null?100:S.dia).toLocaleString('it-IT');$('goldv').textContent=shortN(S.gold);if($('diav'))$('diav').textContent=shortN(S.dia==null?100:S.dia);if($('lgold'))$('lgold').textContent=g;if($('ldia'))$('ldia').textContent=d}
 /* navigazione */
-function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');document.body.classList.toggle('nottl',['squad','summon','shop','team'].includes(v));newsStop();if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
+function show(v){if(v!=='battle')$('over').classList.remove('on');document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===(v==='map'?'lobby':v)));/* la mappa si apre da «Missione»: nella barra resta acceso Principale */$('nav').classList.toggle('hide',v==='battle'||v==='home');document.querySelector('.app').classList.toggle('nonav',v==='battle'||v==='home');document.body.classList.toggle('inbattle',v==='battle');document.body.classList.toggle('full',v==='home'||v==='lobby');document.body.classList.toggle('vbg-summon',v==='summon');document.body.classList.toggle('nottl',['squad','summon','shop','team'].includes(v));newsStop();if(v==='home')$('ttl').textContent='';if(v==='lobby'){$('ttl').textContent='Legami di Pietra';renderLobby()}if(v==='summon'){$('ttl').textContent='Buste';renderBuste()}
  if(v==='map'){pickCurrent();renderMap();closeSheet()}if(v==='team')renderTeam();if(v==='squad'){$('ttl').textContent='Squadra';renderSquad()}if(v==='shop'){$('ttl').textContent='Bottega';renderShop()}setGold();appEl().scrollTop=0}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 /* mappa */
@@ -4486,12 +4499,19 @@ document.querySelectorAll('.shtabs button').forEach(b=>{const k={h:'carte',i:'og
 function renderShop(){
  if(shopTab==='dia'){$('shop').innerHTML=renderDiaShop();bindDiaShop();return}
  if(['h','i','c'].includes(shopTab)){$('shop').innerHTML=shopHTML(shopTab);$('shop').querySelectorAll('[data-sb]').forEach(b=>b.onclick=()=>shopBuy(+b.dataset.sb));return}
- /* zaino: copie libere uguali in una riga sola (×N), 40 righe alla volta; con centinaia di oggetti l'elenco intero faceva chiudere Safari (01/01/2027) */
- const L=invGroups().map(g=>({...g,by:equippedBy(g.u)})).sort((a,b)=>!!a.by-!!b.by);
- $('shop').innerHTML=L.length?L.slice(0,shopMore).map(it=>`<div class="item${it.by?' eqp':''}"><div class="ico">${itemTile(it.id,{u:it.u})}<span><b>${esc(it.n)}${it.cnt>1?' ×'+it.cnt:''}</b><em>${CLS[it.cls]}${it.by?' · su '+esc(it.by.name):''}</em></span></div><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${it.u}">Vendi ${sellVal(S.inv.find(x=>x.u===it.u)).toLocaleString('it-IT')}</button></div>`).join('')+(L.length>shopMore?`<button type="button" class="btn2 shmore" id="shMore">Mostra altri (${L.length-shopMore})</button>`:''):'<p class="note">Ancora nessun oggetto.</p>';
- if($('shMore'))$('shMore').onclick=()=>{const y=appEl().scrollTop;shopMore+=40;renderShop();appEl().scrollTop=y};
- $('shop').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const it=ITEM[+b.dataset.id];if(S.gold<it.price)return;S.gold-=it.price;S.inv.push({u:S.uid++,id:it.id});save();setGold();renderShop();toast(it.n+' acquistato')});
- $('shop').querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u),it=ITEM[x.id];HEROES.forEach(o=>{const q=S.heroes[o.id].eq;q.forEach((y,i)=>{if(y===u)q[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=sellVal(x);save();setGold();renderShop();toast('Venduto')})}
+ /* zaino: ricerca e tipo restano fermi, si ridisegna solo l'elenco (così la tastiera non si chiude) */
+ $('shop').innerHTML=`<div class="shfind"><label class="shq2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="shQ" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Cerca per nome" aria-label="Cerca un oggetto per nome" value="${esc(shopQ).replace(/"/g,'&quot;')}"><button type="button" id="shQx" aria-label="Cancella la ricerca"${shopQ?'':' hidden'}>✕</button></label>
+  <div class="shslot" role="group" aria-label="Tipo di oggetto"><button type="button" data-sk="-1" aria-pressed="${shopSlot<0}"><b>Tutti</b></button>${GSLOT.map((g,k)=>`<button type="button" data-sk="${k}" aria-pressed="${shopSlot===k}">${icon(g.ic)}<small>${esc(g.n)}</small></button>`).join('')}</div><small class="shn2" id="shN" aria-live="polite"></small></div>`;
+ const q=$('shQ');q.oninput=()=>{shopQ=q.value;shopMore=40;$('shQx').hidden=!shopQ;bagList()};q.onkeydown=e=>{if(e.key==='Enter')q.blur()};$('shQx').onclick=()=>{q.value=shopQ='';shopMore=40;$('shQx').hidden=true;bagList()};
+ $('shop').querySelectorAll('[data-sk]').forEach(b=>b.onclick=()=>{shopSlot=+b.dataset.sk;shopMore=40;$('shop').querySelectorAll('[data-sk]').forEach(x=>x.setAttribute('aria-pressed',x===b));bagList()});bagList()}
+/* copie libere uguali in una riga sola (×N), 40 righe alla volta: con centinaia di oggetti l'elenco intero faceva chiudere Safari (01/01/2027) */
+let shopQ='',shopSlot=-1;const plain=t=>String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'");
+function bagList(){const R=$('shop'),w=plain(shopQ).split(/\s+/).filter(Boolean),
+  L=invGroups().filter(g=>(shopSlot<0||slotOf(g)===shopSlot)&&w.every(x=>plain(g.n).includes(x))).map(g=>({...g,by:equippedBy(g.u)})).sort((a,b)=>!!a.by-!!b.by),n=L.reduce((a,g)=>a+g.cnt,0);
+ R.querySelectorAll(':scope>.item,:scope>.shmore,:scope>.note').forEach(x=>x.remove());$('shN').textContent=n?n.toLocaleString('it-IT')+(n===1?' oggetto':' oggetti'):'';
+ R.insertAdjacentHTML('beforeend',L.length?L.slice(0,shopMore).map(it=>`<div class="item${it.by?' eqp':''}"><div class="ico">${itemTile(it.id,{u:it.u})}<span><b>${esc(it.n)}${it.cnt>1?' ×'+it.cnt:''}</b><em>${CLS[it.cls]}${it.by?' · su '+esc(it.by.name):''}</em></span></div><span class="val">${it.atk?'ATK +'+it.atk:'HP +'+it.hp}</span><button type="button" class="btn2" data-sell="${it.u}">Vendi ${sellVal(S.inv.find(x=>x.u===it.u)).toLocaleString('it-IT')}</button></div>`).join('')+(L.length>shopMore?`<button type="button" class="btn2 shmore" id="shMore">Mostra altri (${L.length-shopMore})</button>`:''):`<p class="note">${S.inv.length?'Nessun oggetto trovato: prova un altro nome o un altro tipo.':'Ancora nessun oggetto.'}</p>`);
+ const keep=()=>{const y=appEl().scrollTop;bagList();appEl().scrollTop=y};if($('shMore'))$('shMore').onclick=()=>{shopMore+=40;keep()};
+ R.querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u);if(!x)return;ivMark();HEROES.forEach(o=>{const e=S.heroes[o.id].eq;e.forEach((y,i)=>{if(y===u)e[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=sellVal(x);save();setGold();keep();toast('Venduto')})}
 /* azzeramento: salvataggio nuovo e ricarica della pagina, così ogni sistema riparte pulito */
 function tilt(root){root.querySelectorAll('.card').forEach(c=>{c.addEventListener('pointermove',ev=>{const b=c.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width,y=(ev.clientY-b.top)/b.height;c.style.setProperty('--ry',(x-.5)*22+'deg');c.style.setProperty('--rx',(.5-y)*22+'deg');c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.classList.add('tilt')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');c.classList.remove('tilt')})})}
 
@@ -4612,7 +4632,7 @@ function showRates(){const row=(t,r)=>`<tr><td>${RAR[r].s}</td><td>${t[r]!=null?
 /* ---- album: categorie extra ---- */
 const ACAT=[['hero','Eroine'],['spec','Speciali'],['best','Bestiario'],['item','Oggetti']];let albCat='hero';
 /* un oggetto conta come posseduto anche se è arrivato da negozio o battaglia */
-const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&itemCopies(x.item)>0)||(x.t==='hero'&&HERO[x.hero]&&owned(HERO[x.hero])&&(x.id[0]==='h'||(x.id[0]==='v'&&rkCounts(HERO[x.hero],'v').some(n=>n>0))));
+const hasCard=x=>(ensureC().cards[x.id]||0)>0||(x.t==='item'&&(itemCopies(x.item)>0||!!(S.iv&&S.iv[x.item])))||(x.t==='hero'&&HERO[x.hero]&&owned(HERO[x.hero])&&(x.id[0]==='h'||(x.id[0]==='v'&&rkCounts(HERO[x.hero],'v').some(n=>n>0))));
 function renderAlbumTabs(){const c=ensureC();return`<div class="tabs atabs">${ACAT.map(([k,n])=>{const all=CARDS.filter(x=>x.cat===k),own=all.filter(hasCard).length;return`<button type="button" data-a="${k}" aria-pressed="${albCat===k}">${n} <small>${k==='hero'?'':own+'/'+all.length}</small></button>`}).join('')}</div>`}
 function renderAlbumCards(cat){const c=ensureC(),list=CARDS.filter(x=>x.cat===cat);
  const groups=cat==='best'?Object.keys(CHAPTERS).map(Number).map(ch=>[CHAPTERS[ch].n,list.filter(x=>x.ch===ch)]):cat==='item'?[...Object.keys(GWORLD).map(Number).map(w=>[`Mondo ${w} · ${(w<=3?CHAPTERS[w]:BCH['B'+w]||CHAPTERS[w]).n}`,list.filter(x=>ITEM[x.item].w===w)]),...Object.keys(CHAPTERS).map(Number).filter(c=>c>=4&&(c===4||doneCh(c-1))).map(c=>[CHAPTERS[c].n,list.filter(x=>ITEM[x.item].c===c)])]:[[cat==='v1'?'✦ Variante 1 · solo eventi rari':'Carte speciali',list]];
@@ -4659,7 +4679,7 @@ function shopHTML(k){const sh=shopState(),days=7-((new Date().getDay()+6)%7);
  const row=(o,i)=>{const left=shopLeft(sh,i),tot=left+(sh.b[i]||0),sold=!left,can=!sold&&S.gold>=o.p;let bg='',fit='',col='#d6dde8',badge='',name='',sub='',ic='';
   if(o.t==='i'){const it=ITEM[o.id];col=RK[o.s||0].c;bg=ITEM_ART.has(o.id)?`img/item_${o.id}.jpg`:'';if(!bg)ic=`<span class="shic">${icon(it.k)}</span>`;badge=rkLabel(o.s||0)+clsHex(it.cls||0,'cxh sm');name=it.n;sub=`${CLS[it.cls]} · ${it.atk?'ATK +'+Math.round(it.atk*ISTAR[o.s||0]):'HP +'+Math.round(it.hp*ISTAR[o.s||0])}`}
   else if(o.t==='h'){const h=HERO[o.id];col=RK[o.r].c;bg=A[h.card]||A[h.chibi]||'';badge=rkLabel(o.r)+clsHex(h.cls,'cxh sm');name=h.name;sub=o.r?`vale ${Math.pow(2,o.r)} copie`:'1 copia'}
-  else{const c=CARD[o.id];if(!c)return'';col=c.t==='boss'?'#ff9a1a':c.t==='npc'?'#c04bff':'#9fb4d0';{const e=c.id.startsWith('m:')&&EN[c.id.slice(2)];if(e&&e.ill){bg=`img/ill_${e.ill}.jpg`}else{bg=c.img;fit=' fit'}}/* illustrazione se c'è, altrimenti il chibi intero */name=c.n;sub=(c.t==='boss'?'Boss':c.t==='npc'?'Personaggio':'Nemico')+(ensureC().cards[c.id]?'':' · nuova!')}
+  else{const c=CARD[o.id];if(!c)return'';col=c.t==='boss'?'#ff9a1a':c.t==='npc'?'#c04bff':'#9fb4d0';{const e=c.id.startsWith('m:')&&EN[c.id.slice(2)];if(e&&e.ill){bg=`img/ill_${e.ill}.jpg`}else{bg=c.img;fit=' fit'}}/* illustrazione se c'è, altrimenti il chibi intero */name=c.n;{const C=chInfo(c.ch),nv=/^NV\d/.test(c.ch);sub=(c.cat==='spec'?'Speciali':'Bestiario')+(nv?' · Nave':C?' · '+chShort(C,c.ch):'')}/* dove finisce nell'album */sub+=(ensureC().cards[c.id]?'':' · nuova!')}
   return`<div class="shi${sold?' sold':''}${fit}${o.r>=7||o.s>=7?' lmax':''}" style="--nc:${col}${bg?`;--sbg:url(${bg})`:''}"><span class="shbg"></span>${ic}<span class="shtop">${badge}</span>
    <div class="shbot"><b>${esc(name)}</b><small>${sub}</small><span class="shq">${left} di ${tot}</span><button type="button" class="btn2" data-sb="${i}"${can?'':' disabled'}>${sold?'Esaurito':o.p.toLocaleString('it-IT')+' oro'}</button></div></div>`};
  const sec=(t,k)=>{const l=sh.list.map((o,i)=>[o,i]).filter(([o])=>o.t===k);return l.length?`<h3 class="shh">${t}</h3>${l.map(([o,i])=>row(o,i)).join('')}`:''};
@@ -4751,7 +4771,7 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
    una sola rarità, la stessa delle carte eroe (C → LMAX): colore di sfondo, bordo e stelline vengono dalla fusione.
    Il grado interno dell'oggetto (1-5) decide solo i valori di base e il prezzo: si mostra come «qualità» a parole, senza colori */
 const GQ=[null,{n:'Semplice'},{n:'Buono'},{n:'Pregiato'},{n:'Prezioso'},{n:'Eccezionale'}];
-function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=o.s!=null?o.s:b?b.s||0:0,art=ITEM_ART.has(id)&&!o.miss;
+function itemTile(id,o={}){const it=ITEM[id],b=o.u?S.inv.find(x=>x.u===o.u):itemBase(id),s=o.s!=null?o.s:b?b.s||0:!o.u&&S.iv&&S.iv[id]?S.iv[id]-1:0,art=ITEM_ART.has(id)&&!o.miss;
  return`<span class="itl nk nr${o.miss?0:s} g${it.g}${o.miss?' miss':''}${o.big?' big':''}" style="--nc:${RK[o.miss?0:s].c}"><span class="itl-in">${art?`<img src="${itemImg(id,s)}" alt="">`:icon(it.k)}</span>${!o.miss?rkLabel(s)+clsHex(it.cls||0)+`<span class="rst">${rkStars(s)}</span>`:''}${o.count&&!o.miss&&itemCopies(id)>0?`<span class="ccount">×${itemCopies(id)}</span>`:''}${o.miss?'<span class="itl-q">?</span>':''}${o.who?`<span class="itl-who">${esc(o.who)}</span>`:''}</span>`}
 function itemAlbum(l){return`<div class="igrid">${l.map(x=>{const id=x.item,it=ITEM[id],own=hasCard(x);return own?`<button type="button" class="icell" data-c="${x.id}">${itemTile(id,{count:1})}<small>${esc(it.n)}</small></button>`:`<div class="icell">${itemTile(id,{miss:1})}<small>???</small></div>`}).join('')}</div>`}
 /* ---- dettaglio oggetto ---- */
@@ -4768,7 +4788,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  <p class="note">Le tue copie: ${RK.map((x,r)=>[x.k,S.inv.filter(y=>y.id===id&&(y.s||0)===r).length]).filter(z=>z[1]).map(z=>z[1]+' '+z[0]).join(' · ')||'nessuna'}. Si fondono due copie della stessa rarità.</p>
  ${k.p?`<div class="evbar"><i style="width:100%"></i><span>Coppia pronta: 2 × ${RK[k.s].k} → ${RK[k.s+1].k}</span></div>
  <button type="button" class="btn wide evbtn" id="evgo"${canEvolveItem(id)?'':' disabled'}>Fondi 2 copie ${RK[k.s].k} →  ${RK[k.s+1].k} · ${k.g.toLocaleString('it-IT')} oro</button>${S.gold<k.g?`<p class="dwarn">Mancano ${(k.g-S.gold).toLocaleString('it-IT')} oro per fondere.</p>`:''}${equippedBy(k.p.keep.u)?`<p class="note">Il risultato resta equipaggiato su ${esc(equippedBy(k.p.keep.u).name)}.</p>`:''}`
- :k.b&&(k.b.s||0)<itemMaxRk(id)?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai copie: Negozio, battaglie o buste.</p>'}
+ :k.b&&(k.b.s||0)<itemMaxRk(id)?`<div class="evbar"><i style="width:50%"></i><span>Serve un'altra copia ${RK[k.b.s||0].k} per fondere</span></div>`:k.b?'<p class="note">Rarità massima raggiunta.</p>':'<p class="note">Non ne hai più copie, ma resta nell\'album. Per riaverlo: Bottega, battaglie o buste.</p>'}
  ${offers.slice(0,2).map((o,i)=>`<button type="button" class="btn2 wide sm2" data-offer="i${i}">${esc(o.t)}</button>`).join('')}
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ${UIC.ric} ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));
@@ -6955,7 +6975,7 @@ function finishShow(win,retired,rc){busy=true;const box=$('overIn');let farmFast
   const ff=first?1:farmF(stage),gold=first?stage.gold:Math.round(stage.gold*.6*ff);/* ripetizioni: 60% dell'oro, moltiplicato se la squadra è indietro (farmF) */S.gold+=gold;const dr=diaRewards(prev,st);if(rc&&rc.join){addDia(DIA_GAIN.recruit);dr.n+=DIA_GAIN.recruit;dr.why.push('nuova recluta')}const ups=[];/* dic 2026: gli eroi salgono di livello solo con l'oro (scheda dell'eroe); l'esperienza delle battaglie va al livello giocatore */
   if((first||(S.rpd=(S.rpd||0)+1)%3===0)&&Math.random()<(stage.boss?1:typeof stage.ch==='number'&&stage.ch>=4&&!stage.world?.85:.6)){/* oggetti del mondo della tappa: set base, set raro dai boss (12% nelle altre tappe) */let pool;if(typeof stage.ch==='number'&&stage.ch>=4&&!stage.world&&SETS['c'+stage.ch+'-1']){/* capitoli 4-104: i 4 set del capitolo; probabilità per rarità (Comune, Raro, Epico, Leggendario) */
    const P=stage.boss?[0,55,33,12]:[70,22,7,1];let x=Math.random()*100,t=0;while(t<3&&x>=P[t]){x-=P[t];t++}pool=ITEMS.filter(i=>i.c===stage.ch&&SETS[i.set].t===t)}
-  else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
+  else{const w=Math.min(11,Math.max(1,(stage.dw||stage.ch)|0)),rr=stage.boss||Math.random()<.12?1:0;pool=ITEMS.filter(i=>i.w===w&&i.rare===rr)}drop=pool[Math.random()*pool.length|0];dropNew=CARD['i:'+drop.id]?!hasCard(CARD['i:'+drop.id]):!S.inv.some(x=>x.id===drop.id);S.inv.push({u:S.uid++,id:drop.id})}
   if(!drop){const fi=farmItem(ff);if(fi){drop=fi.it;dropNew=false;dropFm=1;S.inv.push({u:S.uid++,id:fi.it.id,s:fi.s})}}
   cp=battleCopies(stage,first,ff);/* copie per le fusioni: vedi cpGive in balance.js */
   save();setGold();const nx=STAGES[stageIdx+1],nextI=nx&&(stage.world?nx.ch===stage.ch:!nx.world)?stageIdx+1:-1;
@@ -7544,14 +7564,16 @@ function ntShopList(){const L=[];
  [...NT_VEN4,'mulinello','ossidiana'].forEach(id=>{if(CARD['a:'+id])L.push({id:'ven:'+id,n:HERO[id].name+' · Veneziana',img:CARD['a:'+id].img,art:img(CARD['a:'+id].img),c:NT_COST.ven,done:(ca['a:'+id]||0)>0,sub:'costume + 1 copia',go:()=>cosGrant('a:'+id)})});
  return L}
 let ntShopBack=null;/* da dove si è aperto il negozio (Casinò o tavolo) */
-/* reparti del negozio: uno per padrone di casa, più il Carnevale. I nomi dei pezzi perdono «della Dama dei Dadi», già scritto in copertina */
-function ntShopTabs(L,it){const ven=o=>o.id==='v2'||o.id.startsWith('ven:'),R=[
+/* reparti del negozio: uno per padrone di casa, più «Varianti Casinò»: una collezione di varianti nuova = una riga in NT_VAR. I nomi dei pezzi perdono «della Dama dei Dadi», già scritto in copertina */
+const NT_VAR=[{h:'Variante Veneziana',sub:'costumi e maschere',f:id=>id==='v2'||id.startsWith('ven:')},{h:'Variante 1',sub:'le padrone di casa',f:id=>['v1','mlv1','prv1'].includes(id)}];
+function ntShopTabs(L,it){const ven=o=>NT_VAR.some(g=>g.f(o.id)),R=[
   {k:'rub',id:'rubina',n:'Rubina',h:'Set della Dama dei Dadi',p:'Il banco vince sempre',f:o=>!o.ml&&!o.pr,ac:'#ffc93a',ac2:'#fff0b8'},
   {k:'mul',id:'mulinello',n:'Mulinello',h:'Set del Vortisauro',p:'Occhio del ciclone',f:o=>o.ml,ac:'#ff6a4a',ac2:'#ffd9c8'},
   {k:'oss',id:'ossidiana',n:'Ossidiana',h:'Set della Runa Desta',p:'Peso della pietra',f:o=>o.pr,ac:'#4fd67a',ac2:'#d2ffe0'}].map(r=>{const P=L.filter(o=>r.f(o)&&o.id[0]==='i'),C=L.filter(o=>r.f(o)&&o.id[0]!=='i'&&!ven(o)),h=HERO[r.id];
    return{k:r.k,n:r.n,ac:r.ac,ac2:r.ac2,h:r.h,sub:`<b>${r.p}</b>: con 8 pezzi, +45% danni ai nemici sotto il 30% di vita`,note:`${CLS[h.cls]} · ${P.filter(o=>itemCopies(+o.id.slice(1))>0).length} pezzi su ${P.length}`,ic:heroChibi(h),art:heroArt(h),
-    sections:[{items:P.map(o=>{const x=it(o);x.n=x.n.replace(/ (della Dama dei Dadi|della Dama|del Vortisauro|della Runa Desta)$/,'');x.cls=null;return x})},{h:'Le sue carte',items:C.map(it)}]}});
- const V=L.filter(ven),v=V.find(o=>o.img);return[...R,{k:'ven',n:'Carnevale',ac:'#ff6ad0',ac2:'#ffe0f6',h:'Variante Veneziana',sub:'I costumi del Carnevale, tutti insieme',note:`${V.filter(o=>o.done).length} su ${V.length}`,ic:'',art:v?v.img:'',sections:[{items:V.map(it)}]}]}
+    sections:[{items:P.map(o=>{const x=it(o);x.n=x.n.replace(/ (della Dama dei Dadi|della Dama|del Vortisauro|della Runa Desta)$/,'');x.cls=null;return x})},...(C.length?[{h:'Le sue carte',items:C.map(it)}]:[])]}});
+ const V=L.filter(ven),v=V.find(o=>o.img);return[...R,{k:'var',n:'Varianti Casinò',ac:'#ff6ad0',ac2:'#ffe0f6',h:'Varianti Casinò',sub:'Le carte alternative che si ottengono solo con le fiches',note:`${V.filter(o=>o.done).length} su ${V.length}`,ic:'',art:v?v.img:'',
+  sections:NT_VAR.map(g=>({h:g.h,sub:g.sub,items:V.filter(o=>g.f(o.id)).map(it)})).filter(g=>g.items.length)}]}
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id==='prv1'||o.id.startsWith('ven:'),
  it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.pr?3:o.ml?1:4,price:o.c,done:o.done}};
  evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
@@ -8406,8 +8428,7 @@ const GUIDE=[
   ['🎯','Bersaglio','Tocca un nemico per scegliere chi colpire. Gli attacchi normali vanno sul bersaglio.'],
   ['🧭','Ordine d\'attacco','Attaccano in ordine di formazione: in alto a sinistra, in alto a destra, in basso a sinistra, in basso a destra. Si cambia in Squadra › Formazione.'],
   ['⏱️','Turni dei nemici','Il numero accanto a ogni nemico è il conto alla rovescia: scende a ogni tua mossa e a zero il nemico attacca.'],
-  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, <b>resistono</b> anche a un colore (lo scudo): lì il danno è ×0,7.'],
-  ['🛡️','Indole','Stessa rarità e stesso livello danno la stessa forza. L\'indole decide come: Assalto (più Attacco), Baluardo (più Vita), Precisione (più critici), Stratega (abilità più veloce), Custode (cure migliori), Equilibrio (un po\' di difesa). La trovi sotto il nome in Squadra.'],
+  ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, resistono anche a un colore (lo scudo): lì il danno è ×0,7.'],
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
   ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
   ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
@@ -8424,6 +8445,7 @@ const GUIDE=[
  {k:'fx',n:'Effetti dei nemici',ic:'🕸️',fx:1},
  {k:'ero',n:'Eroine',ic:'🃏',rows:[
   ['🎨','Classi e colori','Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore della classe decide quali gemme fanno attaccare l\'eroina.'],
+  ['🎭','Indole','È il carattere dell\'eroina: a parità di rarità e livello sono tutte ugualmente forti, ma ognuna a modo suo. La leggi sotto il nome in Squadra e nella sua scheda. Le indoli sono sei:'],
   ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando vinci il boss del suo capitolo. Alcuni ospiti si sfidano nei Mondi bonus.'],
   ['⬆️','Rarità','8 rarità: C, NC, R, SR, UR, M, L, LMAX. Ogni rarità alza le statistiche (da ×1 fino a ×3,2) e il livello massimo (da 30 a 70).'],
   ['🔁','Fusione','Due copie uguali della stessa rarità più un po\' d\'oro diventano una copia della rarità successiva. Le copie arrivano da buste, premi e Bottega. «Evolvi!» indica che una fusione è pronta.'],
@@ -8475,14 +8497,14 @@ const GUIDE=[
 /* icone della guida: per ogni voce la prima immagine esistente (ic_* = pacchetti di Gemini, poi quelle già nel gioco); se manca tutto resta l'emoji */
 const GUI_IMG={'@tab':['ic_catena','sk_bomb'],'@bat':['ic_duello'],'@nem':['ic_boss'],'@fx':['nb_web'],'@ero':['nt_ico_carta'],'@eq':['ic_scudo'],'@car':['ic_espansioni','ml_ico_carte'],'@val':['nt_ico_oro'],'@mod':['nave_ico_mappa'],'@arn':['orb_arena.png'],'@pre':['ic_trofeo'],
  'Catena':['ic_catena'],'Gemma arcobaleno':['ic_arcobaleno'],'Anello chiuso':['ic_anello'],'Blocco Spada':['sk_sword'],'Blocco Bomba':['sk_bomb'],'Blocco Freccia':['sk_arrow'],'Blocco Pozione':['sk_potion'],'Combo':['ic_combo'],'Ostacoli dei capitoli':['ov_lock'],'Rimescolamento':['nt_ico_scambio'],
- 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
+ 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Indole':['ic_squadra'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
  'Nemici comuni':['ic_goblin'],'Seconda fase dei boss':['ic_fiamma'],'Forme alfa':['ic_alfa'],'Annunci':['ic_campana'],'Rarità':['ic_rarita'],'Fusione':['ic_ricambio'],'Fusione degli oggetti':['ic_ricambio'],'Livello':['ic_allenamento'],'Costumi':['ic_costume'],'Squadra':['ic_squadra'],
  '8 posti':['ic_zaino','nave_ico_stiva'],'Arma':['ic_spada'],'Difesa':['ic_armatura'],'Altra classe':['ic_attenzione'],'Set':['ic_frammento'],'Frammenti di ricordo':['ic_frammento'],'Poteri degli oggetti':['nt_ico_oggetto'],
  'Espansioni':['ic_espansioni','ml_ico_carte'],'Busta Jolly':['ic_jolly','nt_ico_carta'],'Sbusto ×10':['ic_x10'],'Borsa premi':['ic_borsa'],'Scelta del Destino':['ic_destino'],'Album':['ic_album'],'Carte speciali':['ic_speciale'],
  'Fiches e Fiocchi di neve':['nt_ico_fiche'],'Esperienza giocatore':['ic_esperienza'],'Esperienza (PE)':['ic_esperienza'],'Livello giocatore':['ic_oro'],'Storia':['orb_quest.png'],'Nuovo ciclo':['ic_ricambio'],'Mondi bonus':['ic_mondo','orb_battle.png'],'Porta degli Inferi':['orb_hell.png'],
  'Il drago Splendore':['dlg_splendore.png'],'Eventi':['orb_guild.png'],'Premi di accesso':['ic_calendario'],'Missioni giornaliere':['ic_missioni'],'Bottega':['ic_bottega','nave_ico_mercante'],'Account':['ic_lucchetto']};
 const guiIc=(n,ic)=>{const L=(GUI_IMG[n]||[]).map(f=>/\./.test(f)?f:f+'.webp'),f=L.find(f=>ARTF.has(f)||f==='dlg_splendore.png');return f?`<img class="gui" src="img/${f}" alt="" loading="lazy">`:ic};
-function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t])=>`<div class="ngr"><span class="ngi">${guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
+function nfxGuide(cat){cat=cat||nfxGuide.k||'tab';nfxGuide.k=cat;const seen=S.nfxSeen||{},row=([ic,n,d,t,c,im])=>`<div class="ngr${c?' ngind':''}"${c?` style="--c:${c}"`:''}><span class="ngi">${im&&ARTF.has(im+'.webp')?`<img class="gui" src="img/${im}.webp" alt="">`:guiIc(n,ic)}</span><div><b>${esc(n)}</b><p>${esc(d)}${t?` <em>${esc(t)}</em>`:''}</p></div></div>`;
  const C=GUIDE.find(g=>g.k===cat)||GUIDE[0];let body;
  if(C.fx){const L=Object.keys(NFX).filter(k=>!NFX[k].h&&k!=='crys'),H=Object.keys(NFX).filter(k=>NFX[k].h&&k!=='crys'),r=k=>row([nfxIcH(k),NFX[k].n+(seen[k]?'':' · non ancora incontrato'),NFX[k].d,NFX_TIP[k]]);
   body=`<p class="note">Le catene puliscono ghiaccio (2 colpi), gabbie, fango, uova, ragnatele, veleno, nebbia e inchiostro sulle gemme vicine; la lava si spegne con catene che usano gemme blu. L'anello chiuso pulisce tutto.</p><h3 class="sub">Effetti leggeri (élite)</h3>${L.map(r).join('')}<h3 class="sub">Effetti forti (boss)</h3>${H.map(r).join('')}<h3 class="sub">Ti aiuta</h3>${row([nfxIcH('crys'),NFX.crys.n,NFX.crys.d,'Compare nella seconda fase dei boss.'])}`}
@@ -9327,11 +9349,11 @@ try{ntBadge()}catch(e){}
    - Le vite sono 4 eroine, una per classe: ognuna rimedia a un golem svegliato e poi si riposa. Ognuna ha un'abilità, una volta a partita:
      Guerriero = apre una cella senza rischi; Mago = rivela 7 celle; Arciere = apre una cella sicura; Ladro = segna un golem sicuro.
    - Tre cripte (Facile → Medio → Difficile, si sbloccano vincendo) e la Cripta del giorno, uguale per tutti, un tentativo al giorno (gratis).
-   - Ingressi, come lanci e pescate: 1 ogni 4 ore (fino a 12), +1 dal terzo e dal quinto forziere delle missioni, 3 con i diamanti (massimo 2 acquisti al giorno).
+   - Ingressi, come lanci e pescate: 1 ogni 8 ore (fino a 3), +1 dal quinto forziere delle missioni, 1 con i diamanti (massimo 2 acquisti al giorno).
      Ogni partita ne spende 1 all'inizio, anche se si perde; una vittoria senza errori a volte lo restituisce (PR_BACK).
-   - Premi a ogni vittoria: fiches e diamanti; 2 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 2), alla 5ª Pietra si apre un dono.
+   - Premi a ogni vittoria: fiches e diamanti; 2 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 2), alla 3ª Pietra si apre un dono.
      Alla prima vittoria su Difficile Ossidiana si unisce alla squadra con un pezzo del Set della Runa Desta (Arciere: 90300 + 90301-90307).
-   Stato: S.pr = {dd, l: ingressi, t: ultima ricarica, bn: acquisti di oggi, n: vittorie di oggi (per il ×3), wins:[3], best:[3], cr: vittorie nel Sigillo (0-9), g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
+   Stato: S.pr = {dd, l: ingressi, t: ultima ricarica, bn: acquisti di oggi, n: vittorie di oggi (per il ×3), wins:[3], best:[3], cr: vittorie nel Sigillo (0-5), g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
    Immagini (facoltative; finché mancano, disegni SVG qui sotto; tools/grafica/importa_cripta.py): cr_…, cas_banner_cr, hero_ossidianaCard,
    spr_rc_ossidiana(_v1), sup_ossidiana, v1_ossidianaCard, pt_ossidiana, item_9030x, tg_pr_win. */
 /* chi aveva già vinto Primula ritrova Ossidiana con livello, copie e squadra */
@@ -9340,7 +9362,7 @@ try{ntBadge()}catch(e){}
  if(C)[['h:primula','h:ossidiana'],['v:primula','v:ossidiana'],['m:pisolino','m:macigno']].forEach(([a,b])=>{if(C[a]!=null){C[b]=(C[b]||0)+C[a];delete C[a]}})}
 const PR_D=[{n:'Facile',W:7,H:8,M:9,fi:8,cl:2,di:1,c:'#3fd8c0',s:'Pochi golem e sonno pesante'},{n:'Medio',W:8,H:10,M:15,fi:15,cl:4,di:1,c:'#ffb02a',s:'Le rune cominciano a tremare'},
  {n:'Difficile',W:8,H:12,M:20,fi:24,cl:6,di:2,c:'#ff4a8a',s:'Qui i golem dormono a schiere'}],PR_DAY={n:'Cripta del giorno',W:8,H:10,M:16,fi:40,cl:15,di:20,c:'#a07aff',s:'Gratis, un solo tentativo'};
-const PR_CR=5,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=12,PR_TOP=99,PR_MS=4*36e5,PR_BUY=[3,50],PR_BUYN=2,PR_BACK=1/3,PR_X=3,PR_XN=3;/* le prime PR_XN vittorie del giorno valgono fiches ×PR_X */
+const PR_CR=3,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=3,PR_TOP=99,PR_MS=8*36e5,PR_BUY=[1,20],PR_BUYN=2,PR_BACK=1/3,PR_X=3,PR_XN=3;/* le prime PR_XN vittorie del giorno valgono fiches ×PR_X */
 const prArt=f=>ARTF.has(f);
 /* ---- regole (pure: usate anche dai test) ---- */
 const prNbC={};function prNb(W,H){const k=W+'x'+H;if(prNbC[k])return prNbC[k];const L=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++){const o=y%2;L.push([[-1,0],[1,0],[o-1,-1],[o,-1],[o-1,1],[o,1]].map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&a<W&&b>=0&&b<H).map(([a,b])=>b*W+a))}return prNbC[k]=L}
@@ -9362,9 +9384,10 @@ function prSolve(W,H,mines,start){const N=prNb(W,H),n=W*H,mi=new Set(mines),num=
 function prPlant(D,start,rnd=Math.random){const N=prNb(D.W,D.H),no=new Set([start,...N[start]]),free=[...Array(D.W*D.H).keys()].filter(c=>!no.has(c));let M=D.M,last=null;
  for(let t=0;t<600;t++){if(t&&t%200===0)M--;const P=free.slice(),m=[];for(let i=0;i<M;i++)m.push(P.splice(Math.floor(rnd()*P.length),1)[0]);last=m;if(prSolve(D.W,D.H,m,start))return m.sort((a,b)=>a-b)}return last.sort((a,b)=>a-b)}
 /* ---- stato ---- */
-function prS(){if(!S.pr)S.pr={dd:dToday(),bn:0,wins:[0,0,0],best:[0,0,0],cr:0,v:2,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr,n=Date.now();
- if(P.l==null){P.l=5;P.t=n;P.bn=0;P.cr=Math.min(PR_SEAL-1,(P.cr||0)*PR_W);delete P.n;P.v=2}/* salvataggi di prima degli ingressi: contavano le Pietre intere */
- if(P.v!==2){P.v=2;P.cr=Math.floor((P.cr||0)/2)}/* 31/12/2026: Sigillo da 20 a 10 vittorie, stesso punto di avanzamento */
+function prS(){if(!S.pr)S.pr={dd:dToday(),bn:0,wins:[0,0,0],best:[0,0,0],cr:0,v:3,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr,n=Date.now();
+ if(P.l==null){P.l=3;P.t=n;P.bn=0;P.cr=(P.cr||0)*2;delete P.n;P.v=2}/* salvataggi di prima degli ingressi: contavano le Pietre intere */
+ if(!P.v){P.v=2;P.cr=Math.floor((P.cr||0)/2)}/* 31/12/2026: Sigillo da 20 a 10 vittorie, stesso punto di avanzamento */
+ if(P.v<3){P.v=3;P.cr=Math.min(PR_SEAL-1,Math.ceil((P.cr||0)*.6))}/* 01/01/2027: da 10 a 6 */
  if(P.dd!==dToday()){P.dd=dToday();P.bn=0;P.n=0}if(P.gd&&P.gd.day!==dToday())P.gd=null;
  const k=Math.floor((n-P.t)/PR_MS);if(k>0){P.l+=Math.max(0,Math.min(k,PR_MAX-P.l));P.t+=k*PR_MS}if(P.l>=PR_MAX||P.t>n)P.t=n;return P}
 function prEarn(v){const P=prS(),a=Math.max(0,Math.min(v,PR_TOP-P.l));P.l+=a;save();if(typeof ntBadge==='function')ntBadge();return a}
@@ -9487,7 +9510,7 @@ function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),bo=prBuyOk(),xl=prXL()
  <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
  <div class="prlf"><b>${P.l?'Hai '+prIng(P.l):'Ingressi finiti'}${xl?`<u class="prx">Fiches ×${PR_X}: ${xl===1?'ancora 1 vittoria':'ancora '+xl+' vittorie'}</u>`:''}</b><small>${P.l?'Ogni cripta ne spende uno, vinta o persa':esc(prNext())+(bo?', oppure prendili con i diamanti':'')}</small></div>
  ${PR_D.map(card).join('')}</div>
- <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${PR_BUY[0]} ingressi`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><div class="nttime"><i>${ntI('time')}</i><b>${qLeft()}</b><small>al nuovo giorno</small></div><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
+ <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${prIng(PR_BUY[0])}`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><div class="nttime"><i>${ntI('time')}</i><b>${qLeft()}</b><small>al nuovo giorno</small></div><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
  ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);
  $('prDay').onclick=()=>{if(!prDayOk()){toast('Cripta del giorno già giocata: torna domani');return}prK='gd';if(!P.gd){P.gd=prNew(1,1);save()}prPlay(1)};
  ov.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!prOpen(d)){toast('Vinci prima su '+PR_D[d-1].n);return}prK='g';
@@ -9592,16 +9615,16 @@ const prRulesHTML=()=>`<ul class="ntrl prrl">
  <li><b>Abilità</b>, una volta a cripta: ${PR_CL.map(c=>`<span class="prrc" style="--c:${CLSC[c]}">${prIc(c)}<b>${CLS[c]}, ${PR_AB[c].n}</b></span> ${['alza una lastra senza rischi','rivela una zona di 7 lastre','alza una lastra sicura','segna un golem sicuro'][c-1]}`).join('; ')}. Chi si riposa perde l'abilità non usata.</li>
  <li><b>Cripte:</b> ${PR_D.map(d=>`${d.n} (${d.W*d.H} lastre, ${d.M} golem): ${d.fi} fiches e ${d.di} 💎`).join('; ')}. Senza svegliare nessuno: ${PR_D.map(d=>'+'+d.cl).join(', ')} fiches.</li>
  <li><b>Fiches ×${PR_X}:</b> le prime ${PR_XN} vittorie di ogni giorno valgono il triplo delle fiches. La Cripta del giorno non le consuma.</li>
- <li><b>Ingressi:</b> ogni cripta ne spende 1 all'inizio, anche se perdi; se esci riprendi da dove eri. Ne arriva 1 ogni 4 ore (la ricarica si ferma a ${PR_MAX}), 1 dal terzo e dal quinto forziere delle Missioni, e ${PR_BUY[0]} con i diamanti al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎). Se vinci senza svegliare nessuno, una volta su tre recuperi l'ingresso.</li>
+ <li><b>Ingressi:</b> ogni cripta ne spende 1 all'inizio, anche se perdi; se esci riprendi da dove eri. Ne arriva 1 ogni 8 ore (la ricarica si ferma a ${PR_MAX}), 1 dal quinto forziere delle Missioni, e ${PR_BUY[0]} con i diamanti, al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎). Se vinci senza svegliare nessuno, una volta su tre recuperi l'ingresso.</li>
  <li><b>Cripta del giorno:</b> uguale per tutti, gratis, un solo tentativo: ${PR_DAY.fi} fiches (+${PR_DAY.cl} senza errori), ${PR_DAY.di} 💎 e una clessidra d'oro.</li>
- <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla quinta si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
+ <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla terza si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
  <li><b>Ossidiana</b> si unisce alla squadra alla prima vittoria su Difficile, con un pezzo del suo set. Il resto si compra nel Negozio del Casinò.</li></ul>`;
 function prRules(back){prStop();const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${prRulesHTML()}<button type="button" class="ntbig gold wide" id="prRb"><span><b>Indietro</b></span></button></div>`;ov.classList.add('on');$('prRb').onclick=back||casOpen}
 async function openPr(){const P=prS(),ov=$('pkov');if(!P.seen){P.seen=1;save();ov.classList.remove('on');const a=(S.team||[]).find(id=>HERO[id])||'brace';
   await playDialog([['ossidiana','Ferme. Un altro passo e me li svegliate tutti.'],[a,'Svegliare chi? Qui ci sono solo pietre.'],['ossidiana','Appunto. Sotto le lastre dormono i golem. Sei tonnellate l\'uno, e un pessimo carattere appena alzati.'],
    [a,'Sotto un Casinò?'],['ossidiana','Il Casinò è arrivato dopo. Con la musica. Non ne vogliono parlare.'],['ossidiana','Ogni runa vi dice quanti ne avete vicino. Chi sa contare fino a sei attraversa la cripta. Chi non sa contare corre.']])}prHome()}
 /* ---- ingressi dai forzieri delle missioni e premi 'ing' ---- */
-[2,4].forEach(i=>{const C=QCHEST[i],rw=C.rw;C.rw=()=>rw().concat([{k:'ing',v:1}])});
+[4].forEach(i=>{const C=QCHEST[i],rw=C.rw;C.rw=()=>rw().concat([{k:'ing',v:1}])});
 {const q=qRw;qRw=function(r){return r.k==='ing'?{...r,t:prIng(r.v)+' (Cripta)',ic:'ing'}:q(r)}}
 {const gr=giveRw;giveRw=async function(rw){if(rw.k==='ing'){prEarn(rw.v);return null}return gr(rw)}}
 {const ri=rwIc;rwIc=rw=>rw.ic==='ing'?'<span class="dic dien"><i class="pring"></i></span>':ri(rw)}
@@ -9838,12 +9861,15 @@ function indM(h){const I=indOf(h);if(!I)return[1,1];const v=(indHash(h.id+'~')%9
 /* critico, cure e difesa entrano come quelli degli oggetti */
 {const gs=gearStats;gearStats=function(h){const o=gs(h),I=indOf(h);if(I){o.crit=Math.min(60,o.crit+(I.crit||0));o.cure+=I.cure||0;o.def+=I.def||0}return o}}
 function indTag(h){const I=indOf(h);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
-function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}">${indTag(h)}<small>${esc(I.d)}</small></div>`}
+function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
 /* ---- resistenze dei nemici: solo élite e boss, dal capitolo 5, mai nell'Arena (classifiche alla pari). È il colore dell'elemento del nemico, diverso da quello debole ---- */
 var RES_K=.7;
 function foeRes(f){if(!f||!(f.boss||f.elite)||!f.weak||!stage||stage.arena)return null;if(typeof stage.ch==='number'&&stage.ch<5)return null;const e=nfxEl(f);return e===f.weak?resOpp(f.weak):e}
 function resOpp(w){return{water:'fire',fire:'earth',earth:'light',light:'water'}[w]}
 NEWS.unshift('Ogni personaggio ora ha un\'indole: Assalto, Baluardo, Precisione, Stratega, Custode o Equilibrio. A parità di rarità e livello sono tutti ugualmente forti. Attenzione: élite e boss resistono a un colore (lo scudo)');
+
+/* le sei indoli nella Guida, sotto la voce «Indole» di Eroine: cosa vuol dire, poi i numeri */
+{const R=GUIDE.find(g=>g.k==='ero').rows,i=R.findIndex(r=>r[1]==='Indole');R.splice(i+1,0,...[['A','Colpisce forte ma regge meno.'],['B','Regge a lungo ma colpisce meno.'],['P','Fa più spesso colpi critici.'],['S','Usa l\'abilità più spesso.'],['C','Cura meglio la squadra.'],['E','Nessun punto debole.']].map(([k,t])=>['',IND[k].n,t,IND[k].d,IND[k].c,IND[k].ic]))}
 
 /* ================= COPPIE FISSE (Enrico, 01/01/2027) =================
    Personaggi legati dalla storia. Prima coppia: Sir Bramante e Nausicaa. Lui si incontra nel capitolo 1, lei nell'11; si innamorano e dal 18 sono coppia fissa.
@@ -11542,7 +11568,7 @@ const SHOP_CV={h:{t:'Carte personaggio',s:'Copie per le fusioni, ogni settimana 
  dia:{t:'Diamanti',s:'Costumi, forzieri e risorse',ac:'#7de3ff',ac2:'#dcf6ff',art:()=>'img/rw_dia.jpg'}};
 function shopWkTx(){const d=7-((new Date().getDay()+6)%7);return'Cambia '+(d===1?'domani':'tra '+d+' giorni')}
 function shpCover(){const C=SHOP_CV[shopTab],R=$('shop');document.body.style.setProperty('--ac',C?C.ac:'#ffb648');document.body.style.setProperty('--ac2',C?C.ac2:'#ffe9bf');R.dataset.t=shopTab;if(!C)return;
- const nt=R.querySelector(shopTab==='dia'?'.dhead':'.note.shn'),tx=nt?nt.textContent.trim():'',ex=C.n?C.n():'hic'.includes(shopTab)&&shopTab!=='inv'?shopWkTx():shopTab==='inv'?S.inv.length+' oggetti':'';if(nt&&shopTab!=='inv')nt.remove();
+ const nt=R.querySelector(shopTab==='dia'?'.dhead':'.note.shn'),tx=nt?nt.textContent.trim():'',ex=C.n?C.n():'hic'.includes(shopTab)&&shopTab!=='inv'?shopWkTx():'';if(nt&&shopTab!=='inv')nt.remove();
  const sp=R.querySelector('.spxban');if(sp)sp.remove();
  R.insertAdjacentHTML('afterbegin',`<div class="esh shcv" style="--evbg:url(img/bg_shop.jpg)"><span class="esar" style="background-image:url('${C.art()}')"></span><div class="esht"><h3>${C.t}</h3><p>${C.s}</p>${ex?`<em>${ex}</em>`:''}</div>${tx&&shopTab!=='inv'?'<button type="button" class="esq" id="shInfo" aria-label="Come funziona"></button>':''}</div>`);
  if($('shInfo'))$('shInfo').onclick=()=>{$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${C.t}</h2><p class="note">${esc(tx)}</p>`;$('modal').classList.add('on');$('cls').onclick=closeModal}}
@@ -11568,6 +11594,7 @@ function scHint(el,cls){if(!el||el.parentNode.classList.contains('scw'))return;c
 scHint(document.querySelector('.shtabs'),'shw');
 let busCen=-1;{const sh=show;show=function(v){if(v==='summon')busCen=-1;return sh.apply(this,arguments)}}
 {const rb=renderBuste;renderBuste=function(){const r=rb.apply(this,arguments),el=$('buste').querySelector('.pkrow');if(el){const n=el.children.length,i=[...el.children].findIndex(b=>b.classList.contains('sel'))+1;scHint(el);/* entrando nella pagina la busta scelta sta al centro */if(busCen!==packSel){busCen=packSel;const b=el.children[i-1];if(b)el.scrollLeft=b.offsetLeft-el.offsetLeft-(el.clientWidth-b.offsetWidth)/2}el.parentNode.insertAdjacentHTML('beforebegin',`<div class="pkh"><b>Scegli la busta</b><small>${i} di ${n}</small></div>`)}return r}}
+{const g=nfxGuide;nfxGuide=function(){const r=g.apply(this,arguments),t=document.querySelector('#modalBox .ngtabs');if(t){const b=t.querySelector('[aria-selected=true]');scHint(t,'ngw');if(b)t.scrollLeft=b.offsetLeft-t.clientWidth/2+b.offsetWidth/2}return r}}
 
 /* ================= ACCESSO CON GOOGLE OBBLIGATORIO e DATI PER MIGLIORARE IL GIOCO (30/12/2026) =================
    Sul sito pubblico si gioca solo con l'account Google e un nome (decisione di Enrico). Chi è già entrato una volta può giocare anche

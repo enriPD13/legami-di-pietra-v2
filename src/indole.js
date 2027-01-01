@@ -30,9 +30,12 @@ function indM(h){const I=indOf(h);if(!I)return[1,1];const v=(indHash(h.id+'~')%9
 /* critico, cure e difesa entrano come quelli degli oggetti */
 {const gs=gearStats;gearStats=function(h){const o=gs(h),I=indOf(h);if(I){o.crit=Math.min(60,o.crit+(I.crit||0));o.cure+=I.cure||0;o.def+=I.def||0}return o}}
 function indTag(h){const I=indOf(h);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
-function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}">${indTag(h)}<small>${esc(I.d)}</small></div>`}
+function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
 /* ---- resistenze dei nemici: solo élite e boss, dal capitolo 5, mai nell'Arena (classifiche alla pari). È il colore dell'elemento del nemico, diverso da quello debole ---- */
 var RES_K=.7;
 function foeRes(f){if(!f||!(f.boss||f.elite)||!f.weak||!stage||stage.arena)return null;if(typeof stage.ch==='number'&&stage.ch<5)return null;const e=nfxEl(f);return e===f.weak?resOpp(f.weak):e}
 function resOpp(w){return{water:'fire',fire:'earth',earth:'light',light:'water'}[w]}
 NEWS.unshift('Ogni personaggio ora ha un\'indole: Assalto, Baluardo, Precisione, Stratega, Custode o Equilibrio. A parità di rarità e livello sono tutti ugualmente forti. Attenzione: élite e boss resistono a un colore (lo scudo)');
+
+/* le sei indoli nella Guida, sotto la voce «Indole» di Eroine: cosa vuol dire, poi i numeri */
+{const R=GUIDE.find(g=>g.k==='ero').rows,i=R.findIndex(r=>r[1]==='Indole');R.splice(i+1,0,...[['A','Colpisce forte ma regge meno.'],['B','Regge a lungo ma colpisce meno.'],['P','Fa più spesso colpi critici.'],['S','Usa l\'abilità più spesso.'],['C','Cura meglio la squadra.'],['E','Nessun punto debole.']].map(([k,t])=>['',IND[k].n,t,IND[k].d,IND[k].c,IND[k].ic]))}

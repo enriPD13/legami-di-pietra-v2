@@ -5,11 +5,11 @@
    - Le vite sono 4 eroine, una per classe: ognuna rimedia a un golem svegliato e poi si riposa. Ognuna ha un'abilità, una volta a partita:
      Guerriero = apre una cella senza rischi; Mago = rivela 7 celle; Arciere = apre una cella sicura; Ladro = segna un golem sicuro.
    - Tre cripte (Facile → Medio → Difficile, si sbloccano vincendo) e la Cripta del giorno, uguale per tutti, un tentativo al giorno (gratis).
-   - Ingressi, come lanci e pescate: 1 ogni 4 ore (fino a 12), +1 dal terzo e dal quinto forziere delle missioni, 3 con i diamanti (massimo 2 acquisti al giorno).
+   - Ingressi, come lanci e pescate: 1 ogni 8 ore (fino a 3), +1 dal quinto forziere delle missioni, 1 con i diamanti (massimo 2 acquisti al giorno).
      Ogni partita ne spende 1 all'inizio, anche se si perde; una vittoria senza errori a volte lo restituisce (PR_BACK).
-   - Premi a ogni vittoria: fiches e diamanti; 2 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 2), alla 5ª Pietra si apre un dono.
+   - Premi a ogni vittoria: fiches e diamanti; 2 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 2), alla 3ª Pietra si apre un dono.
      Alla prima vittoria su Difficile Ossidiana si unisce alla squadra con un pezzo del Set della Runa Desta (Arciere: 90300 + 90301-90307).
-   Stato: S.pr = {dd, l: ingressi, t: ultima ricarica, bn: acquisti di oggi, n: vittorie di oggi (per il ×3), wins:[3], best:[3], cr: vittorie nel Sigillo (0-9), g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
+   Stato: S.pr = {dd, l: ingressi, t: ultima ricarica, bn: acquisti di oggi, n: vittorie di oggi (per il ×3), wins:[3], best:[3], cr: vittorie nel Sigillo (0-5), g: partita, gd: Cripta del giorno, dl: giorno giocato, seen}.
    Immagini (facoltative; finché mancano, disegni SVG qui sotto; tools/grafica/importa_cripta.py): cr_…, cas_banner_cr, hero_ossidianaCard,
    spr_rc_ossidiana(_v1), sup_ossidiana, v1_ossidianaCard, pt_ossidiana, item_9030x, tg_pr_win. */
 /* chi aveva già vinto Primula ritrova Ossidiana con livello, copie e squadra */
@@ -18,7 +18,7 @@
  if(C)[['h:primula','h:ossidiana'],['v:primula','v:ossidiana'],['m:pisolino','m:macigno']].forEach(([a,b])=>{if(C[a]!=null){C[b]=(C[b]||0)+C[a];delete C[a]}})}
 const PR_D=[{n:'Facile',W:7,H:8,M:9,fi:8,cl:2,di:1,c:'#3fd8c0',s:'Pochi golem e sonno pesante'},{n:'Medio',W:8,H:10,M:15,fi:15,cl:4,di:1,c:'#ffb02a',s:'Le rune cominciano a tremare'},
  {n:'Difficile',W:8,H:12,M:20,fi:24,cl:6,di:2,c:'#ff4a8a',s:'Qui i golem dormono a schiere'}],PR_DAY={n:'Cripta del giorno',W:8,H:10,M:16,fi:40,cl:15,di:20,c:'#a07aff',s:'Gratis, un solo tentativo'};
-const PR_CR=5,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=12,PR_TOP=99,PR_MS=4*36e5,PR_BUY=[3,50],PR_BUYN=2,PR_BACK=1/3,PR_X=3,PR_XN=3;/* le prime PR_XN vittorie del giorno valgono fiches ×PR_X */
+const PR_CR=3,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=3,PR_TOP=99,PR_MS=8*36e5,PR_BUY=[1,20],PR_BUYN=2,PR_BACK=1/3,PR_X=3,PR_XN=3;/* le prime PR_XN vittorie del giorno valgono fiches ×PR_X */
 const prArt=f=>ARTF.has(f);
 /* ---- regole (pure: usate anche dai test) ---- */
 const prNbC={};function prNb(W,H){const k=W+'x'+H;if(prNbC[k])return prNbC[k];const L=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++){const o=y%2;L.push([[-1,0],[1,0],[o-1,-1],[o,-1],[o-1,1],[o,1]].map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&a<W&&b>=0&&b<H).map(([a,b])=>b*W+a))}return prNbC[k]=L}
@@ -40,9 +40,10 @@ function prSolve(W,H,mines,start){const N=prNb(W,H),n=W*H,mi=new Set(mines),num=
 function prPlant(D,start,rnd=Math.random){const N=prNb(D.W,D.H),no=new Set([start,...N[start]]),free=[...Array(D.W*D.H).keys()].filter(c=>!no.has(c));let M=D.M,last=null;
  for(let t=0;t<600;t++){if(t&&t%200===0)M--;const P=free.slice(),m=[];for(let i=0;i<M;i++)m.push(P.splice(Math.floor(rnd()*P.length),1)[0]);last=m;if(prSolve(D.W,D.H,m,start))return m.sort((a,b)=>a-b)}return last.sort((a,b)=>a-b)}
 /* ---- stato ---- */
-function prS(){if(!S.pr)S.pr={dd:dToday(),bn:0,wins:[0,0,0],best:[0,0,0],cr:0,v:2,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr,n=Date.now();
- if(P.l==null){P.l=5;P.t=n;P.bn=0;P.cr=Math.min(PR_SEAL-1,(P.cr||0)*PR_W);delete P.n;P.v=2}/* salvataggi di prima degli ingressi: contavano le Pietre intere */
- if(P.v!==2){P.v=2;P.cr=Math.floor((P.cr||0)/2)}/* 31/12/2026: Sigillo da 20 a 10 vittorie, stesso punto di avanzamento */
+function prS(){if(!S.pr)S.pr={dd:dToday(),bn:0,wins:[0,0,0],best:[0,0,0],cr:0,v:3,g:null,gd:null,dl:0,dw:0,seen:0};const P=S.pr,n=Date.now();
+ if(P.l==null){P.l=3;P.t=n;P.bn=0;P.cr=(P.cr||0)*2;delete P.n;P.v=2}/* salvataggi di prima degli ingressi: contavano le Pietre intere */
+ if(!P.v){P.v=2;P.cr=Math.floor((P.cr||0)/2)}/* 31/12/2026: Sigillo da 20 a 10 vittorie, stesso punto di avanzamento */
+ if(P.v<3){P.v=3;P.cr=Math.min(PR_SEAL-1,Math.ceil((P.cr||0)*.6))}/* 01/01/2027: da 10 a 6 */
  if(P.dd!==dToday()){P.dd=dToday();P.bn=0;P.n=0}if(P.gd&&P.gd.day!==dToday())P.gd=null;
  const k=Math.floor((n-P.t)/PR_MS);if(k>0){P.l+=Math.max(0,Math.min(k,PR_MAX-P.l));P.t+=k*PR_MS}if(P.l>=PR_MAX||P.t>n)P.t=n;return P}
 function prEarn(v){const P=prS(),a=Math.max(0,Math.min(v,PR_TOP-P.l));P.l+=a;save();if(typeof ntBadge==='function')ntBadge();return a}
@@ -165,7 +166,7 @@ function prHome(){const P=prS(),ov=$('pkov'),dg=prDayOk(),bo=prBuyOk(),xl=prXL()
  <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
  <div class="prlf"><b>${P.l?'Hai '+prIng(P.l):'Ingressi finiti'}${xl?`<u class="prx">Fiches ×${PR_X}: ${xl===1?'ancora 1 vittoria':'ancora '+xl+' vittorie'}</u>`:''}</b><small>${P.l?'Ogni cripta ne spende uno, vinta o persa':esc(prNext())+(bo?', oppure prendili con i diamanti':'')}</small></div>
  ${PR_D.map(card).join('')}</div>
- <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${PR_BUY[0]} ingressi`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><div class="nttime"><i>${ntI('time')}</i><b>${qLeft()}</b><small>al nuovo giorno</small></div><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
+ <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${bo?'':' disabled'}><i>${ntI('dia')}</i><span><b>${bo?`+${prIng(PR_BUY[0])}`:'Esauriti'}</b><small>${bo?prBuyCost()+' 💎':'domani'}</small></span></button><div class="nttime"><i>${ntI('time')}</i><b>${qLeft()}</b><small>al nuovo giorno</small></div><button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
  ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);
  $('prDay').onclick=()=>{if(!prDayOk()){toast('Cripta del giorno già giocata: torna domani');return}prK='gd';if(!P.gd){P.gd=prNew(1,1);save()}prPlay(1)};
  ov.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!prOpen(d)){toast('Vinci prima su '+PR_D[d-1].n);return}prK='g';
@@ -270,16 +271,16 @@ const prRulesHTML=()=>`<ul class="ntrl prrl">
  <li><b>Abilità</b>, una volta a cripta: ${PR_CL.map(c=>`<span class="prrc" style="--c:${CLSC[c]}">${prIc(c)}<b>${CLS[c]}, ${PR_AB[c].n}</b></span> ${['alza una lastra senza rischi','rivela una zona di 7 lastre','alza una lastra sicura','segna un golem sicuro'][c-1]}`).join('; ')}. Chi si riposa perde l'abilità non usata.</li>
  <li><b>Cripte:</b> ${PR_D.map(d=>`${d.n} (${d.W*d.H} lastre, ${d.M} golem): ${d.fi} fiches e ${d.di} 💎`).join('; ')}. Senza svegliare nessuno: ${PR_D.map(d=>'+'+d.cl).join(', ')} fiches.</li>
  <li><b>Fiches ×${PR_X}:</b> le prime ${PR_XN} vittorie di ogni giorno valgono il triplo delle fiches. La Cripta del giorno non le consuma.</li>
- <li><b>Ingressi:</b> ogni cripta ne spende 1 all'inizio, anche se perdi; se esci riprendi da dove eri. Ne arriva 1 ogni 4 ore (la ricarica si ferma a ${PR_MAX}), 1 dal terzo e dal quinto forziere delle Missioni, e ${PR_BUY[0]} con i diamanti al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎). Se vinci senza svegliare nessuno, una volta su tre recuperi l'ingresso.</li>
+ <li><b>Ingressi:</b> ogni cripta ne spende 1 all'inizio, anche se perdi; se esci riprendi da dove eri. Ne arriva 1 ogni 8 ore (la ricarica si ferma a ${PR_MAX}), 1 dal quinto forziere delle Missioni, e ${PR_BUY[0]} con i diamanti, al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎). Se vinci senza svegliare nessuno, una volta su tre recuperi l'ingresso.</li>
  <li><b>Cripta del giorno:</b> uguale per tutti, gratis, un solo tentativo: ${PR_DAY.fi} fiches (+${PR_DAY.cl} senza errori), ${PR_DAY.di} 💎 e una clessidra d'oro.</li>
- <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla quinta si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
+ <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla terza si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
  <li><b>Ossidiana</b> si unisce alla squadra alla prima vittoria su Difficile, con un pezzo del suo set. Il resto si compra nel Negozio del Casinò.</li></ul>`;
 function prRules(back){prStop();const ov=$('pkov');ov.innerHTML=`<div class="pkbox gsf ntrw"><h2 class="ntttl sm"><span>Regole e premi</span></h2>${prRulesHTML()}<button type="button" class="ntbig gold wide" id="prRb"><span><b>Indietro</b></span></button></div>`;ov.classList.add('on');$('prRb').onclick=back||casOpen}
 async function openPr(){const P=prS(),ov=$('pkov');if(!P.seen){P.seen=1;save();ov.classList.remove('on');const a=(S.team||[]).find(id=>HERO[id])||'brace';
   await playDialog([['ossidiana','Ferme. Un altro passo e me li svegliate tutti.'],[a,'Svegliare chi? Qui ci sono solo pietre.'],['ossidiana','Appunto. Sotto le lastre dormono i golem. Sei tonnellate l\'uno, e un pessimo carattere appena alzati.'],
    [a,'Sotto un Casinò?'],['ossidiana','Il Casinò è arrivato dopo. Con la musica. Non ne vogliono parlare.'],['ossidiana','Ogni runa vi dice quanti ne avete vicino. Chi sa contare fino a sei attraversa la cripta. Chi non sa contare corre.']])}prHome()}
 /* ---- ingressi dai forzieri delle missioni e premi 'ing' ---- */
-[2,4].forEach(i=>{const C=QCHEST[i],rw=C.rw;C.rw=()=>rw().concat([{k:'ing',v:1}])});
+[4].forEach(i=>{const C=QCHEST[i],rw=C.rw;C.rw=()=>rw().concat([{k:'ing',v:1}])});
 {const q=qRw;qRw=function(r){return r.k==='ing'?{...r,t:prIng(r.v)+' (Cripta)',ic:'ing'}:q(r)}}
 {const gr=giveRw;giveRw=async function(rw){if(rw.k==='ing'){prEarn(rw.v);return null}return gr(rw)}}
 {const ri=rwIc;rwIc=rw=>rw.ic==='ing'?'<span class="dic dien"><i class="pring"></i></span>':ri(rw)}
