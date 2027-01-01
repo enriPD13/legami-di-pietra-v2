@@ -12,20 +12,18 @@ Il 30/12/2026 era uscito come «Il Prato dei Goblin», con i fiori: Enrico ha sc
 ## Numeri
 | Cripta | Lastre | Golem | Fiches | Senza errori | Diamanti |
 |---|---|---|---|---|---|
-| Facile | 7×8 | 9 | 8 | +2 | 1 |
-| Medio | 8×10 | 15 | 15 | +4 | 1 |
-| Difficile | 8×12 | 20 | 24 | +6 | 2 |
+| Facile | 7×8 | 9 | 50 | +10 | 10 |
+| Medio | 8×10 | 15 | 75 | +15 | 30 |
+| Difficile | 8×12 | 20 | 100 | +20 | 50 |
 | Del giorno | 8×10 | 16 | 40 | +15 | 20 e 1 clessidra d'oro |
 
-### Ingressi (Enrico, 30/12/2026: come lanci e pescate)
-- (01/01/2027, Enrico: ancora troppi per la durata delle partite) 1 ogni **8 ore** (la ricarica si ferma a 3; chi ne ha di più li tiene), +1 dal quinto forziere delle missioni, 1 per 20 💎 (poi 40 💎) al massimo 2 volte al giorno. Si parte con 3.
-- Ogni cripta ne spende 1 **all'inizio**, vinta o persa. Uscendo si riprende; se non è stata toccata nessuna lastra si cambia cripta senza pagare.
-- Vittoria senza errori: 1 volta su 3 l'ingresso torna indietro (`PR_BACK`).
+### Chiavi (Enrico, 01/01/2027; prima «ingressi»)
+- Costo: Facile **1**, Medio **2**, Difficile **3**, pagato all'inizio, vinta o persa. Uscendo si riprende; se non è stata toccata nessuna lastra si cambia cripta pagando la differenza.
+- Se ne tengono al massimo **5** (`PR_MAX`): quelle oltre si perdono, con un avviso.
+- Niente ricarica a tempo, acquisto con i diamanti o recupero. Si vincono con: forzieri 1, 3 e 5 delle Missioni, vittoria nella Cripta del giorno, giorni 2, 4 e 6 dei Premi di accesso. Circa 4 al giorno.
 - La Cripta del giorno è gratis e a parte.
-- Senza ingressi non si gioca (niente allenamento senza premi).
+- Premi: Facile 50 fiches e 10 💎, Medio 75 e 30, Difficile 100 e 50; senza errori +10/15/20 fiches. Tolto il ×3 sulle prime 3 vittorie (i premi nuovi valgono già circa quello).
 
-Tutte le vittorie danno premi. **Le prime 3 vittorie del giorno valgono fiches ×3** (Enrico: deve invogliare anche chi gioca poco). Con 3 vittorie su Difficile senza errori: 270 fiches, più 55 del giorno (prima degli ingressi il massimo era 295). Fino a 4 ingressi gratis al giorno: vincendoli tutti su Difficile senza errori, circa 360 fiches con la Cripta del giorno, più i recuperi. Il set completo costa 4.700.
-I diamanti vinti con un ingresso (2) restano molto sotto il prezzo per comprarlo (20).
 Sigillo: 2 vittorie = 1 Pietra, 3 Pietre = 1 dono (6 vittorie); la Cripta del giorno vale una Pietra intera. Vite: 4 eroine, una per classe; abilità una volta a cripta.
 
 ## Immagini

@@ -340,10 +340,10 @@ QCHEST.forEach(C=>{const rw=C.rw;C.rw=()=>rw().concat([{k:'pes',v:1}])});
 
 /* ======================= IL CASINÒ: pagina con una tendina per gioco ======================= */
 /* cosa c'è da giocare adesso in ogni gioco: n = numero rosso (la somma è quella sull'icona della home), t = etichetta sul banner.
-   Per la Cripta contano gli ingressi e la Cripta del giorno, che è gratis e a parte. */
+   Per la Cripta contano le chiavi e la Cripta del giorno, che è gratis e a parte. */
 function casTodo(){const N=ntS(),M=mlS(),L=prS().l,D=prDayOk()?1:0,pl=(n,a,b)=>n+' '+(n===1?a:b);
  return{nt:N.l>0?{n:N.l,t:pl(N.l,'lancio','lanci')}:N.g&&N.g.dice?{n:1,t:'Mossa in sospeso'}:null,ml:M.l>0?{n:M.l,t:pl(M.l,'pescata','pescate')}:M.g&&M.g.card?{n:1,t:'Carta da giocare'}:null,
-  pr:L+D>0?{n:L+D,t:L?pl(L+D,'partita','partite'):'Cripta del giorno'}:null}}
+  pr:L+D>0?{n:L+D,t:L?prIng(L)+(D?' + 1 gratis':''):'Cripta del giorno'}:null}}
 /* menu del Casinò nella cornice dell'Arena: una scheda per gioco con il padrone di casa; un tocco e si gioca, il «?» apre le regole */
 function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,pg=prS().g||prS().gd,fi=N.fi||0;
  const card=(id,rid,ban,host,ac,ac2,title,txt,go,t)=>`<div class="csc" style="--ac:${ac};--ac2:${ac2};--bg:url(img/${ban})"><button type="button" class="csg" id="${id}"><span class="csh" style="background-image:url('${heroChibi(HERO[host])}')"></span><span class="csi"><em>al tavolo di ${esc(HERO[host].name)}</em><b>${title}</b><small>${txt}</small><u>${go} ›</u></span></button>${t?`<span class="csp${t.n?'':' or'}">${t.t}</span>`:''}<button type="button" class="esq" id="${rid}" aria-label="Regole: ${title}"></button></div>`;
@@ -358,7 +358,7 @@ function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('o
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
  $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
-/* numero rosso sull'icona della home: lanci, pescate, ingressi e Cripta del giorno */
+/* numero rosso sull'icona della home: lanci, pescate, chiavi e Cripta del giorno */
 ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}

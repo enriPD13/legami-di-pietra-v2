@@ -289,3 +289,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Bottega › Zaino: ricerca per nome (senza badare ad accenti e maiuscole) e filtro per tipo di oggetto.
 - 01/01/2027 · Negozio del Casinò: il reparto «Carnevale» diventa **«Varianti Casinò»** (Veneziana e Variante 1 di Rubina, Mulinello, Ossidiana). Le prossime varianti del Casinò si aggiungono con una riga in `NT_VAR` (dadi.js).
 - 01/01/2027 · Album degli oggetti: `S.iv` ricorda ogni oggetto avuto (e la rarità più alta), quindi vendere tutte le copie non svuota più l'album. Bottega › Collezione scrive dove finisce la carta (Bestiario o Speciali, capitolo).
+- 01/01/2027 · Cripta dei Golem: chiavi al posto degli ingressi (costo 1/2/3, massimo 5, solo da premi giornalieri), premi 50/75/100 fiches e 10/30/50 diamanti. Dettagli in `design/cripta.md`.
