@@ -2283,3 +2283,8 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 .c27m{width:100%;aspect-ratio:16/11;border-radius:18px;border:2px solid #e8b85a;background:center 20%/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}.c27m .frav{width:92px;height:92px}.c27m b{padding:6px 16px;border-radius:12px;background:#140c36dd;border:1px solid #e8b85a;font:900 17px Nunito;color:#ffe08a}
 .plb.fr-y27{border:2px solid #ffd36b;box-shadow:0 0 10px #5a7bff}.spxfr.fr-y27{background:url(img/fr_y27.webp) center/170% no-repeat,#1a1550!important}
 @media (prefers-reduced-motion:reduce){.c27g{animation:none}}
+
+/* coppie fisse (src/coppie.js) */
+.cpb{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 10px;border-radius:14px;border:1px solid #ff8ab088;background:linear-gradient(90deg,#4a1838,#241640)}
+.cpb img{flex:none;width:48px;height:48px;object-fit:contain}.cpb>span{flex:1;min-width:0;text-align:left}.cpb b{display:block;font:800 15px/1.25 Nunito;color:#ffd9e6;margin-bottom:4px}.cpb .btn2{flex:none;min-height:44px}
+.afr em.cpe{color:#ff9dbb}

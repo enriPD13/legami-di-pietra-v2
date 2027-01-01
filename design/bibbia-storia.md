@@ -124,7 +124,7 @@ Partecipano alla trama soprattutto quando sono in squadra: le scene cambiano se 
 
 | Personaggio | Classe | Ferita / desiderio | Segreto o dilemma | Legami | Destino possibile |
 |---|---|---|---|---|---|
-| **Sir Bramante** | Guerriero | Teme di non servire a niente | Non è mai stato nominato cavaliere: l'armatura è del padre | Spalla comica di Brace; protettivo con Aurea | Morte eroica per coprire la ritirata (capitoli 7-8) |
+| **Sir Bramante** | Guerriero | Teme di non servire a niente | Non è mai stato nominato cavaliere: l'armatura è del padre | Spalla comica di Brace; protettivo con Aurea | ~~Morte eroica~~ → dal 01/01/2027 vive: si innamora di Nausicaa (cap. 11) e dal 18 sono coppia fissa (`src/coppie.js`) |
 | **Giulio Cesare** | Guerriero | Ambizione, bisogno di comandare | Conosce le Idi di marzo | Rivale di Brace per la guida del gruppo | Tornare a Roma sapendo di morire, oppure restare e smettere di essere sé stesso |
 | **Cleopatra** | Maga | Regina che non ha mai potuto fidarsi di nessuno | Tentata dalle teche: lì il suo regno non cadrebbe | Rivalità e attrazione con Nerea; è lei a scoprire la dipendenza di Nerea | Può passare al Collezionista |
 | **Elena** | Ladro | Per tutta la vita è stata «presa» e posseduta dagli altri | È il tema del possesso fatto persona | Complicità con Aurea, specchio di Brace | Lascia la squadra se la squadra la tratta come un trofeo |

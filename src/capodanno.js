@@ -42,6 +42,7 @@ const C27_DLG=[
  ['bramante','Ho controllato io il banchetto. Tre volte. Per questo mancano alcune tartine.'],
  ['aurea','Alcune?'],
  ['bramante','Un cavaliere non conta le tartine cadute in battaglia.'],
+ ['nausicaa','(gli toglie una briciola dai baffi) Io sì. Erano undici, amore mio.',{cp:2}],
  ['nausicaa','Alziamo i calici. A chi cammina con noi da un\'ora e a chi c\'è dal primo giorno: qui c\'è posto per tutti.'],
  ['bramante','Buon 2027! E che i mulini ci siano favorevoli!']];
 let c27Busy=0;
