@@ -13,7 +13,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;pad
 h1{font:900 22px/1.05 Nunito,sans-serif;margin:0;color:var(--gold2);text-shadow:0 2px 0 #6b4a12,0 0 18px #e8b85a55;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 h2{font:900 20px/1.1 Nunito,sans-serif;margin:0 0 8px;color:var(--gold2);text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 .gold{display:flex;align-items:center;gap:6px;font-weight:900;color:#ffe08a;background:#0006;border:1px solid #e8b85a66;border-radius:20px;padding:4px 12px;white-space:nowrap}
-.coin{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10);box-shadow:0 0 0 1.5px #6b4a12}
+.coin{width:20px;height:24px;background:url(img/nt_ico_oro.webp) center/contain no-repeat;filter:drop-shadow(0 1px 1px #0008)}
 .note{font-size:13px;color:var(--mute)}
 nav{display:flex;gap:6px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));position:sticky;bottom:0;background:linear-gradient(#120b2200,#120b22 30%);margin-top:auto;z-index:5}
 nav.hide{display:none}
@@ -1084,7 +1084,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #res .rcur span{padding:3px 10px 3px 3px;background:linear-gradient(#24163ee6,#120b22e6);border-color:#e8b85a99}
 #res .rcur b{font-weight:900}
 #res .rcur .ren{color:#c8ffd6;border-color:#3dff8a88}#res .ren i{background:radial-gradient(circle at 35% 30%,#eaffef,#2ec36a 60%,#0f5a2c);color:#fff8b0}
-#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:22px;margin:1px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10)}
+#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:26px;margin:-1px 1px}
 #res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
 @media(max-width:380px){#res .rrow span{font-size:13px}}
 /* riepilogo squadra: grafici attacco e vita, pallini dei bonus */
@@ -2507,3 +2507,6 @@ body.infus .app,body.infus nav,body.infus .pkov,body.infus .modal{visibility:hid
 .arx.ar-raid>.arb,.arx.ar-ff>.arb{padding-top:3px}
 #modal .box:has(.arrg)>.x{isolation:isolate;border:0;border-radius:0;background:none;box-shadow:none}#modal .box:has(.arrg)>.x::before{content:"";position:absolute;inset:2px 3px;z-index:-1;transform:skewX(-11deg);border-bottom:3px solid #ff4a1a;border-left:1.5px solid #ffffff2e;background:linear-gradient(#00000059,#ff4a1a73);box-shadow:0 5px 12px -3px #ff4a1a}
 #modal .box:has(.arrg){padding-top:16px;padding-bottom:12px}.arrg .arrs{margin-top:10px}.arrg .arrs h3{min-height:40px;margin-bottom:6px;padding:3px 14px}.arrg h3 .arnxm{width:32px;height:32px}.arrg ul{gap:3px}.arrg li{line-height:1.32}.arrg .arwk{margin-top:10px;padding:7px 12px;font-size:13px}
+/* monete e altre valute accanto ai prezzi; sui pulsanti dorati un contorno scuro le stacca dal fondo */
+img.emo.val{height:1.4em;vertical-align:-.34em}.btn .emo.val[src*=_oro],.shi .btn2 .emo.val{filter:drop-shadow(0 0 1px #3a1c00) drop-shadow(0 0 1px #3a1c00)}
+img.emo.val{margin-left:.18em}

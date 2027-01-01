@@ -31,7 +31,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;pad
 h1{font:900 22px/1.05 Nunito,sans-serif;margin:0;color:var(--gold2);text-shadow:0 2px 0 #6b4a12,0 0 18px #e8b85a55;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 h2{font:900 20px/1.1 Nunito,sans-serif;margin:0 0 8px;color:var(--gold2);text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 .gold{display:flex;align-items:center;gap:6px;font-weight:900;color:#ffe08a;background:#0006;border:1px solid #e8b85a66;border-radius:20px;padding:4px 12px;white-space:nowrap}
-.coin{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10);box-shadow:0 0 0 1.5px #6b4a12}
+.coin{width:20px;height:24px;background:url(img/nt_ico_oro.webp) center/contain no-repeat;filter:drop-shadow(0 1px 1px #0008)}
 .note{font-size:13px;color:var(--mute)}
 nav{display:flex;gap:6px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));position:sticky;bottom:0;background:linear-gradient(#120b2200,#120b22 30%);margin-top:auto;z-index:5}
 nav.hide{display:none}
@@ -1102,7 +1102,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #res .rcur span{padding:3px 10px 3px 3px;background:linear-gradient(#24163ee6,#120b22e6);border-color:#e8b85a99}
 #res .rcur b{font-weight:900}
 #res .rcur .ren{color:#c8ffd6;border-color:#3dff8a88}#res .ren i{background:radial-gradient(circle at 35% 30%,#eaffef,#2ec36a 60%,#0f5a2c);color:#fff8b0}
-#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:22px;margin:1px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6c4,#e8b85a 45%,#8a5a10)}
+#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:26px;margin:-1px 1px}
 #res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
 @media(max-width:380px){#res .rrow span{font-size:13px}}
 /* riepilogo squadra: grafici attacco e vita, pallini dei bonus */
@@ -2525,14 +2525,17 @@ body.infus .app,body.infus nav,body.infus .pkov,body.infus .modal{visibility:hid
 .arx.ar-raid>.arb,.arx.ar-ff>.arb{padding-top:3px}
 #modal .box:has(.arrg)>.x{isolation:isolate;border:0;border-radius:0;background:none;box-shadow:none}#modal .box:has(.arrg)>.x::before{content:"";position:absolute;inset:2px 3px;z-index:-1;transform:skewX(-11deg);border-bottom:3px solid #ff4a1a;border-left:1.5px solid #ffffff2e;background:linear-gradient(#00000059,#ff4a1a73);box-shadow:0 5px 12px -3px #ff4a1a}
 #modal .box:has(.arrg){padding-top:16px;padding-bottom:12px}.arrg .arrs{margin-top:10px}.arrg .arrs h3{min-height:40px;margin-bottom:6px;padding:3px 14px}.arrg h3 .arnxm{width:32px;height:32px}.arrg ul{gap:3px}.arrg li{line-height:1.32}.arrg .arwk{margin-top:10px;padding:7px 12px;font-size:13px}
+/* monete e altre valute accanto ai prezzi; sui pulsanti dorati un contorno scuro le stacca dal fondo */
+img.emo.val{height:1.4em;vertical-align:-.34em}.btn .emo.val[src*=_oro],.shi .btn2 .emo.val{filter:drop-shadow(0 0 1px #3a1c00) drop-shadow(0 0 1px #3a1c00)}
+img.emo.val{margin-left:.18em}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1261 · aggiornato il 02/01/2027 00:33</div>
+<div id="verTag">v2.1262 · aggiornato il 02/01/2027 00:40</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102003324';if(location.protocol==='file:')return;
+(function(){var B='20270102004015';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4590,7 +4593,7 @@ function bagList(){const R=$('shop'),F=bagF,so=BAG_SO[F.so],vis=BAG_G.reduce((a,
  $('shAct').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{const[g,v]=b.dataset.rm.split(':'),q=R.querySelector(`[data-f="${g}"][data-v="${v}"]`);if(q)q.click()});
  $('shFn').textContent=vis||'';$('shOk').textContent=n?'Mostra '+n.toLocaleString('it-IT')+(n===1?' oggetto':' oggetti'):'Nessun oggetto';$('shFo').classList.toggle('on',!!vis);$('shRv').setAttribute('aria-label','Capovolgi l\'ordine: ora '+so.t[F.rev?1:0]);
  R.querySelectorAll(':scope>.item,:scope>.shmore,:scope>.note,:scope>.shsec').forEach(x=>x.remove());$('shN').textContent=n?n.toLocaleString('it-IT')+(n===1?' oggetto':' oggetti')+' · '+so.t[F.rev?1:0]:'';
- R.insertAdjacentHTML('beforeend',L.length?L.slice(0,shopMore).map((it,i)=>`${secs&&(!i||(L[i-1].s||0)!==(it.s||0))?`<h3 class="shsec" style="--c:${RK[it.s||0].c}">${RK[it.s||0].n}<small>${secs[it.s||0].toLocaleString('it-IT')}</small></h3>`:''}<div class="item${it.by?' eqp':''}"><div class="ico">${itemTile(it.id,{u:it.u})}<span><b>${esc(it.n)}${it.cnt>1?' ×'+it.cnt:''}</b><em><u style="--c:${RK[it.s||0].c}">${RK[it.s||0].n}</u> · ${CLS[it.cls]}</em>${it.by?`<em class="shby"><img src="${heroChibi(it.by)}" alt="">indossato da ${esc(it.by.name)}</em>`:''}</span></div><span class="val">${[it.atk&&'ATK +'+it.atk,it.hp&&'HP +'+it.hp].filter(Boolean).join('<br>')}</span><button type="button" class="btn2" data-sell="${it.u}">Vendi ${it.val.toLocaleString('it-IT')}</button></div>`).join('')+(L.length>shopMore?`<button type="button" class="btn2 shmore" id="shMore">Mostra altri (${L.length-shopMore})</button>`:''):`<p class="note">${S.inv.length?'Nessun oggetto trovato: prova un altro nome o togli qualche filtro.':'Ancora nessun oggetto.'}</p>`);
+ R.insertAdjacentHTML('beforeend',L.length?L.slice(0,shopMore).map((it,i)=>`${secs&&(!i||(L[i-1].s||0)!==(it.s||0))?`<h3 class="shsec" style="--c:${RK[it.s||0].c}">${RK[it.s||0].n}<small>${secs[it.s||0].toLocaleString('it-IT')}</small></h3>`:''}<div class="item${it.by?' eqp':''}"><div class="ico">${itemTile(it.id,{u:it.u})}<span><b>${esc(it.n)}${it.cnt>1?' ×'+it.cnt:''}</b><em><u style="--c:${RK[it.s||0].c}">${RK[it.s||0].n}</u> · ${CLS[it.cls]}</em>${it.by?`<em class="shby"><img src="${heroChibi(it.by)}" alt="">indossato da ${esc(it.by.name)}</em>`:''}</span></div><span class="val">${[it.atk&&'ATK +'+it.atk,it.hp&&'HP +'+it.hp].filter(Boolean).join('<br>')}</span><button type="button" class="btn2" data-sell="${it.u}">Vendi ${it.val.toLocaleString('it-IT')} oro</button></div>`).join('')+(L.length>shopMore?`<button type="button" class="btn2 shmore" id="shMore">Mostra altri (${L.length-shopMore})</button>`:''):`<p class="note">${S.inv.length?'Nessun oggetto trovato: prova un altro nome o togli qualche filtro.':'Ancora nessun oggetto.'}</p>`);
  const keep=()=>{const y=appEl().scrollTop;bagList();appEl().scrollTop=y};if($('shMore'))$('shMore').onclick=()=>{shopMore+=40;keep()};
  /* gli oggetti indossati e quelli dalla Super rara in su chiedono conferma: la vendita non si annulla */
  R.querySelectorAll('[data-sell]').forEach(b=>b.onclick=()=>{const u=+b.dataset.sell,x=S.inv.find(i=>i.u===u);if(!x)return;const by=equippedBy(u),go=()=>{ivMark();HEROES.forEach(o=>{const e=S.heroes[o.id].eq;e.forEach((y,i)=>{if(y===u)e[i]=null})});S.inv=S.inv.filter(i=>i.u!==u);S.gold+=sellVal(x);save();setGold();keep();toast('Venduto')};
@@ -7883,14 +7886,20 @@ const EMO_ICO=Object.entries({'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diam
  '🏆':['ic_trofeo.webp','orb_arena.png'],'🎁':['ic_dono.webp'],'👹':['ic_boss.webp'],'⚔':['ic_duello.webp','orb_battle.png'],'⏱':['ic_cronometro.webp','nt_ico_tempo.webp'],'📜':['nt_ico_regole.webp'],
  '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🤝':['nave_ico_alleato.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],
  '🥇':['ic_oro.webp'],'🥈':['ic_argento.webp'],'🥉':['ic_bronzo.webp'],'👑':['ic_corona.webp']}).map(([e,L])=>[e,L.find(f=>ARTF.has(f))]).filter(([,f])=>f);
-const EMO_RE=EMO_ICO.length?new RegExp('('+EMO_ICO.map(([e])=>e).join('|')+')\uFE0F?','g'):null;
+/* anche le parole delle valute dopo un numero diventano icone («4600 oro» → 4600 + monete): il numero può stare in un nodo prima («<b>50</b> oro») */
+const VAL_ICO=Object.entries({oro:'nt_ico_oro.webp',diamanti:'nt_ico_diamanti.webp',energia:'nt_ico_energia.webp',fiches:'nt_ico_fiche.webp'}).filter(([,f])=>ARTF.has(f)),VAL_F=Object.fromEntries(VAL_ICO);
+const VAL_W=VAL_ICO.map(([w])=>w).join('|')||'§§';
+const EMO_RE=EMO_ICO.length?new RegExp('('+EMO_ICO.map(([e])=>e).join('|')+')\uFE0F?|([+−-]?\\d[\\d.,]*(?: mila| mln| mld)?)[ \u00a0]('+VAL_W+')(?![\\wàèéìòù\'’])','gi'):null,VAL_0=new RegExp('^[ \u00a0]('+VAL_W+')(?![\\wàèéìòù\'’])','i');
+const valPrev=t=>{const p=t.previousSibling;return!!p&&VAL_0.test(t.nodeValue)&&/\d( mila| mln| mld)?$/i.test(p.textContent)};
 const EMO_SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','OPTION','SELECT','TITLE','CANVAS']);
 function emoSwap(root){if(!EMO_RE||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:t=>{const p=t.parentNode;
-  if(!p||EMO_SKIP.has(p.nodeName)||p.closest&&p.closest('.noemo,svg'))return NodeFilter.FILTER_REJECT;EMO_RE.lastIndex=0;return EMO_RE.test(t.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+  if(!p||EMO_SKIP.has(p.nodeName)||p.closest&&p.closest('.noemo,svg'))return NodeFilter.FILTER_REJECT;EMO_RE.lastIndex=0;return EMO_RE.test(t.nodeValue)||valPrev(t)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
  const L=[];while(w.nextNode())L.push(w.currentNode);
  L.forEach(t=>{const f=document.createDocumentFragment();let last=0;const s=t.nodeValue;EMO_RE.lastIndex=0;let m;
-  while((m=EMO_RE.exec(s))){if(m.index>last)f.appendChild(document.createTextNode(s.slice(last,m.index)));const im=document.createElement('img');
-   im.className='emo';im.src='img/'+EMO_ICO.find(([e])=>e===m[1])[1];im.alt=m[1];im.draggable=false;f.appendChild(im);last=m.index+m[0].length}
+  const put=(src,alt,val)=>{const im=document.createElement('img');im.className='emo'+(val?' val':'');im.src='img/'+src;im.alt=alt;im.draggable=false;if(val&&typeof val==='string'){const b=document.createElement('span');b.style.whiteSpace='nowrap';b.append(val+'\u00a0',im);f.appendChild(b)}else f.appendChild(im)};/* numero e icona sempre nella stessa riga */
+  if(valPrev(t)){const z=VAL_0.exec(s);f.appendChild(document.createTextNode('\u00a0'));put(VAL_F[z[1].toLowerCase()],z[1],1);last=EMO_RE.lastIndex=z[0].length}
+  while((m=EMO_RE.exec(s))){const pre=s.slice(last,m.index);if(pre)f.appendChild(document.createTextNode(pre));
+   if(m[3])put(VAL_F[m[3].toLowerCase()],m[3],m[2]);else put(EMO_ICO.find(([e])=>e===m[1])[1],m[1]);last=m.index+m[0].length}
   if(last<s.length)f.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(f,t)})}
 if(EMO_RE&&typeof MutationObserver!=='undefined'){let q=new Set(),sch=false;
  const run=()=>{sch=false;const L=[...q];q.clear();L.forEach(n=>{if(n.isConnected)emoSwap(n.nodeType===3?n.parentNode:n)})};
