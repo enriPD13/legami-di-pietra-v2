@@ -9,6 +9,8 @@
    attiva (scatta da sola ogni N turni). Le stelle della fusione aumentano anche le statistiche secondarie. */
 const GSLOT=[{n:'Arma',ic:'blade',k:['blade','staff','orb','bow','dagger','star','mace','book']},{n:'Elmo',ic:'helm',k:['helm']},{n:'Armatura',ic:'armor',k:['armor']},{n:'Guanti',ic:'gloves',k:['gloves']},
  {n:'Scudo',ic:'shield',k:['shield']},{n:'Collana',ic:'necklace',k:['necklace']},{n:'Anello',ic:'ring',k:['ring']},{n:'Stivali',ic:'boots',k:['boots']}];
+/* icona disegnata del tipo di oggetto: img/eq_tipi.webp, 8 celle nell'ordine di GSLOT (tools/grafica/importa_equip.py) */
+const slotIc=k=>`<i class="sqi" style="--k:${k}" aria-hidden="true"></i>`;
 const slotOf=it=>GSLOT.findIndex(s=>s.k.includes(it.k));
 const SECN={crit:['Critico','%'],def:['Difesa','%'],cure:['Cure','%'],dodge:['Schivata','%'],rapid:['Ricarica abilità','−']};
 function itemSec(it){const g=it.g,k=it.k,o={crit:0,def:0,cure:0,dodge:0,rapid:0};
@@ -78,7 +80,7 @@ const UPARROW=`<svg viewBox="0 0 24 28" aria-hidden="true"><defs><linearGradient
 function eqUpg(u){const x=S.inv.find(i=>i.u===u);if(!x||(x.s||0)>=itemMaxRk(x.id))return null;const s0=x.s||0,o=S.inv.find(i=>i.u!==u&&i.id===x.id&&(i.s||0)===s0&&!equippedBy(i.u));if(!o)return null;return{keep:x,drop:o,s:s0,g:ISGOLD[Math.min(RKMAX-1,s0)]*ITEM[x.id].g}}
 function eqUpgDo(u){const k=eqUpg(u);if(!k)return null;if(S.gold<k.g)return false;S.inv.splice(S.inv.indexOf(k.drop),1);k.keep.s=k.s+1;S.gold-=k.g;save();setGold();return k.keep}
 function gslotHTML(h,k){const u=S.heroes[h.id].eq[k],it=u&&invItem(u),ab=it&&ABIL[it.id],up=u&&eqUpg(u);
- return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}${up?' (migliorabile)':''}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${icon(GSLOT[k].ic)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?`<i class="gupg${S.gold<up.g?' poor':''}" title="Migliorabile: hai un'altra copia da fondere">${UPARROW}</i>`:''}<small>${GSLOT[k].n}</small></button>`}
+ return`<button type="button" class="gsl${it?' full':''}" data-act="gslot" data-k="${k}" aria-label="${GSLOT[k].n}${it?': '+esc(it.n):' vuoto'}${up?' (migliorabile)':''}">${it?itemTile(it.id,{u}):`<span class="gsl-e">${slotIc(k)}<em>+</em></span>`}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?`<i class="gupg${S.gold<up.g?' poor':''}" title="Migliorabile: hai un'altra copia da fondere">${UPARROW}</i>`:''}<small>${GSLOT[k].n}</small></button>`}
 /* Equipaggia il meglio: per ogni tipo sceglie tra gli oggetti liberi e quelli già indossati dall'eroina (non toglie niente alle altre);
    valore = itemVal (attacco, vita, statistiche, abilità; dimezzato per un'altra classe) + bonus dei set (3, 5, 8 pezzi della sua classe) */
 function autoEquip(h){const st=S.heroes[h.id],mine=new Set(st.eq.filter(Boolean)),seen={},C=GSLOT.map(()=>[]);
@@ -112,7 +114,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
  if(gTab==='zaino'){let l=invGroups();if(gFilt>=0)l=l.filter(it=>slotOf(it)===gFilt);if(gMine)l=l.filter(it=>clsM(it,h)===1);
   l.sort(gSort==='q'?(a,b)=>(b.s||0)-(a.s||0)||b.g-a.g||slotOf(a)-slotOf(b)||a.id-b.id:(a,b)=>slotOf(a)-slotOf(b)||b.g-a.g||(b.s||0)-(a.s||0)||a.id-b.id);
   body=`<div class="gtool"><button type="button" class="gsort" data-act="sort">${gSort==='q'?'Per rarità':'Per tipo'}</button><b>Zaino</b><button type="button" class="gsort" data-act="mine" aria-pressed="${!!gMine}">${gMine?'Solo '+CLS[h.cls]:'Tutte le classi'}</button></div>
-  <div class="gfil"><button type="button" data-act="filt" data-k="-1" aria-pressed="${gFilt<0}">Tutti</button>${GSLOT.map((x,k)=>`<button type="button" data-act="filt" data-k="${k}" aria-pressed="${gFilt===k}" aria-label="${x.n}">${icon(x.ic)}</button>`).join('')}</div>
+  <div class="gfil"><button type="button" data-act="filt" data-k="-1" aria-pressed="${gFilt<0}">Tutti</button>${GSLOT.map((x,k)=>`<button type="button" data-act="filt" data-k="${k}" aria-pressed="${gFilt===k}" aria-label="${x.n}">${slotIc(k)}</button>`).join('')}</div>
   ${l.length?`<div class="igrid ginv">${l.map(it=>{const by=equippedBy(it.u),ab=ABIL[it.id],up=better(it,h);return`<button type="button" class="icell${by===h?' cur':''}${it.cls&&it.cls!==h.cls?' half':''}" data-act="gitem" data-u="${it.u}">${itemTile(it.id,{u:it.u,who:by?by.name.split(' ').pop():''})}${ab?`<i class="gab ${ab.t}">${ab.t==='a'?'⚡':'◆'}</i>`:''}${up?'<i class="gup" title="Migliore di quello equipaggiato">▲</i>':''}${it.cnt>1&&!by?`<span class="ccount">×${it.cnt}</span>`:''}<small>${esc(it.n)}</small></button>`}).join('')}</div>`:`<p class="note">${gFilt>=0?'Nessun oggetto di tipo '+GSLOT[gFilt].n.toLowerCase()+': cercalo in Negozio, nelle buste o vincendo i livelli.':'Zaino vuoto: compra qualcosa in Negozio o vinci un livello.'}</p>`}
   <p class="note">▲ = migliore di quello che ${esc(h.name)} indossa ora · ⚡ abilità attiva · ◆ abilità passiva · in arancio gli oggetti di un'altra classe: valori dimezzati, niente poteri né bonus di set.</p>`}
  else if(gTab==='eroe'&&0){const c=CURVES[hkey(h)],need=c.exp[st.lv-1],ev=hev(h),tc=trainCost(st.lv);

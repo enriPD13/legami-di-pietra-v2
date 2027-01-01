@@ -52,7 +52,9 @@ function grant(card){const c=ensureC(),isNew=!c.cards[card.id];if(isNew&&typeof 
  if(card.t==='hero'){const h=HEROES.find(x=>x.id===card.hero);if(h){note=`${h.name}: +1 copia Comune${card.id[0]==='v'?' della Variante':''} da fondere`}}
  return{isNew,note}}
 /* ---- disegno carta ---- */
-function cardFace(card,o={}){const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
+/* Bestiario: sulla carta va l'illustrazione del nemico (img/ill_*.jpg, 921 su 964); dove manca resta lo sprite. Nella carta grande lo sprite sta in un angolo */
+const bestIll=x=>{if(x.t!=='mob'&&x.t!=='boss'||x.id.slice(0,2)!=='m:')return'';const e=EN[x.id.slice(2)];return e&&e.ill?`img/ill_${e.ill}.jpg`:''};
+function cardFace(card,o={}){const ill=bestIll(card);const own=card.t==='item'?itemCopies(card.item):(ensureC().cards[card.id]||0);const hh=card.t==='hero'&&HERO[card.hero],ev=(hh&&owned(hh)?evCls(hev(hh)):'')+(card.t==='item'&&itemBase(card.item)&&itemBase(card.item).s?' is'+itemBase(card.item).s:'');const img=card.t==='item'&&!card.img?`<span class="ci-ico">${icon(ITEM[card.item].k)}</span>`:ill?`<span class="ci-img" style="background-image:url(${ill})">${o.small?'':`<i class="cspr" style="background-image:url(${card.img})"></i>`}</span>`:`<span class="ci-img${card.t==='mob'||card.t==='boss'?' spr':''}" style="background-image:url(${card.img})"></span>`;
  const isVar=/^[vankg]:/.test(card.id),rkx=o.rk!=null?o.rk:isVar?-1:card.t==='hero'&&hh?(o.count&&owned(hh)?rkOf(hh,card.id[0]==='v'?'v':'h'):0):card.t==='item'?(o.count&&itemBase(card.item)?itemBase(card.item).s||0:0):-1;
  return`<div class="cc r${isVar?7:card.r}${isVar?' fx-holo':card.fx?' fx-'+card.fx:''}${o.small?' sm':''}${rkx>=0?' nk nr'+rkx:ev}"${rkx>=0?` style="--nc:${RK[rkx].c}"`:''}>${img}<b class="cn">${esc(card.n)}</b>${rkx>=0?rkLabel(rkx)+`<span class="rst">${rkStars(rkx)}</span>`+(card.t==='hero'&&hh?clsHex(hh.cls,'cxh sm'):clsHex(ITEM[card.item]&&ITEM[card.item].cls||0,'cxh sm')):(isVar||(card.r>=5&&card.r<=7)?'':`<span class="cr">${RAR[card.r].s}</span>`)}${o.isNew?'<span class="cnew">NUOVA</span>':''}${o.count&&own>0?`<span class="ccount">×${own}</span>`:''}${hh&&owned(hh)&&hev(hh)?`<span class="cev">${EVN[hev(hh)]}</span>`:''}</div>`}
 /* ---- schermata buste ---- */
@@ -123,7 +125,7 @@ function renderAlbumCards(cat){const c=ensureC(),list=CARDS.filter(x=>x.cat===ca
 function openCard(id){const x=CARD[id],c=ensureC();if(x.t==='hero'&&owned(HERO[x.hero]))return openHeroCard(x.hero,id[0]);if(x.t==='item')return openItemCard(id);
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${cardFace(x)}</div><h2 style="margin:10px 0 0">${esc(x.n)}</h2><p class="note">${RAR[x.r].s} ${RAR[x.r].n} · possedute: ${c.cards[id]||0}${x.t==='item'?` · ${CLS[ITEM[x.item].cls]} · ${ITEM[x.item].atk?'ATK +'+ITEM[x.item].atk:'HP +'+ITEM[x.item].hp}`:''}</p><p class="note">Si trova in: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n).join(', ')} · scambio ◈ ${PTS_COST[x.r]}</p>`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
- $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}
+ $('czoom').onclick=()=>{if(!x.img)return;const f=$('fs');f.innerHTML=`<img src="${bestIll(x)||x.img}" alt="${esc(x.n)}">`;f.classList.add('on')}}
 
 /* ===== NEGOZIO DELLA SETTIMANA =====
    Ogni lunedì la merce cambia: oggetti e carte dei mondi già sbloccati (capitoli raggiunti, mondi base e bonus aperti),

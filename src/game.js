@@ -413,7 +413,8 @@ function nascS(){const hid=k=>NASC.some(p=>String(k).toLowerCase().replace(/^[a-
  if(!Object.keys(N).length)delete S.nasc}
 /* album degli oggetti: S.iv = {id: rarità più alta mai avuta + 1}. Un oggetto visto resta nell'album anche se si vendono tutte le copie (01/01/2027) */
 function ivMark(){const v=S.iv||(S.iv={});for(const x of S.inv||[]){const r=(x.s||0)+1;if(!(v[x.id]>=r))v[x.id]=r}}
-function save(){try{ivMark()}catch(_){}try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
+let saveHold=0;/* >0: salvataggi sospesi (molte fusioni di fila), se ne fa uno solo alla fine */
+function save(){if(saveHold)return;try{ivMark()}catch(_){}try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
 /* set di una sola classe: le armi delle altre classi nei set dei mondi 1-11 non esistono più. Ogni arma tolta diventa
    l'arma della stessa classe più vicina per valore (prima nello stesso mondo, poi tra tutti i set). */
 function migSetCls(){if(S.it4)return;const sub=id=>{if(ITEM[id]||id<1100||id>2200)return null;const w=Math.floor((id-1000)/100),r=(id-1000)%100>=50?1:0,i=(id-1000)%50;if(i>3||!GWORLD[w])return null;
@@ -619,7 +620,7 @@ function renderShop(){
  const F=bagF,chip=(g,v,h,st)=>`<button type="button" data-f="${g}" data-v="${v}" aria-pressed="${F[g].has(v)}"${st?` style="${st}"`:''}>${h}</button>`;
  $('shop').innerHTML=`<div class="shfind"><label class="shq2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="shQ" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Cerca per nome" aria-label="Cerca un oggetto per nome" value="${esc(F.q).replace(/"/g,'&quot;')}"><button type="button" id="shQx" aria-label="Cancella la ricerca"${F.q?'':' hidden'}>✕</button></label>
   <div class="shbar"><button type="button" id="shFo" aria-expanded="${F.open}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8.500V20l-4-2.500v-4z"/></svg>Filtri<em id="shFn"></em></button><label class="shso"><select id="shSo" aria-label="Ordina per">${Object.entries(BAG_SO).map(([k,x])=>`<option value="${k}"${F.so===k?' selected':''}>${x.n}</option>`).join('')}</select></label><button type="button" id="shRv" aria-pressed="${F.rev}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V5M3 9l4-4 4 4M17 4v15M13 15l4 4 4-4"/></svg></button></div>
-  <div class="shpan" id="shPan"${F.open?'':' hidden'}><h4>Tipo</h4><div class="shslot" role="group" aria-label="Tipo di oggetto">${GSLOT.map((g,k)=>chip('slot',k,`${icon(g.ic)}<small>${esc(g.n)}</small>`)).join('')}</div>
+  <div class="shpan" id="shPan"${F.open?'':' hidden'}><h4>Tipo</h4><div class="shslot" role="group" aria-label="Tipo di oggetto">${GSLOT.map((g,k)=>chip('slot',k,`${slotIc(k)}<small>${esc(g.n)}</small>`)).join('')}</div>
    <h4>Classe</h4><div class="shch c4" role="group" aria-label="Classe">${[1,2,3,4].map(c=>chip('cls',c,clsHex(c,'cxh sm')+`<small>${CLS[c]}</small>`,`--c:${NEON[c]}`)).join('')}</div>
    <h4>Rarità</h4><div class="shch c8" role="group" aria-label="Rarità">${RK.slice(0,8).map((r,k)=>chip('rk',k,r.k,`--c:${r.c}`)).join('')}</div>
    <h4>Stato</h4><div class="shch c3" role="group" aria-label="Stato">${[['dup','Doppioni'],['free','Non indossati'],['on','Indossati']].map(([k,n])=>chip('st',k,n)).join('')}</div>
