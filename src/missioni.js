@@ -51,7 +51,7 @@ const qDone=m=>m.p>=QBY[m.id].n,qCount=()=>qState().list.filter(qDone).length;
 const qReady=()=>{const s=qState();return s.list.some(m=>qDone(m)&&!m.c)||QCH.some((n,i)=>qCount()>=n&&!s.ch[i])};
 function qBadge(){document.querySelectorAll('[data-side=missions]').forEach(b=>b.classList.toggle('dot',qReady()))}
 function qEv(k,n=1){if(!S||!S.heroes)return;const s=qState();let any=0;
- s.list.forEach(m=>{if(m.k!==k||qDone(m))return;m.p=Math.min(QBY[m.id].n,m.p+n);any=1;if(qDone(m))toast('✔ Missione completata: '+qTxt(QBY[m.id]))});if(any){save();qBadge()}}
+ s.list.forEach(m=>{if(m.k!==k||qDone(m))return;m.p=Math.min(QBY[m.id].n,m.p+n);any=1;if(qDone(m))toast('✔︎ Missione completata: '+qTxt(QBY[m.id]))});if(any){save();qBadge()}}
 /* ---- eventi del gioco ---- */
 {const ms=mission;mission=function(k){ms(k);if(k==='login')qEv('login');else if(k==='open1')qEv('open');else if(k==='wonder')qEv('wonder')}}
 let qTok=0;/* una sola registrazione per battaglia */
@@ -72,11 +72,11 @@ const qChestSVG=(c,open)=>`<svg viewBox="0 0 48 40" class="qchs"><path d="M6 16h
 /* ---- schermata ---- */
 function qLeft(){const d=new Date(),e=new Date(d);e.setHours(24,0,0,0);const m=Math.max(1,Math.ceil((e-d)/6e4));return`${Math.floor(m/60)} h ${m%60} min`}
 function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.length;i++)if(n<QCH[i]){const pv=i?QCH[i-1]:0;pct=(i+(n-pv)/(QCH[i]-pv))/QCH.length*100;break}
- const chests=QCH.map((need,i)=>{const C=QCHEST[i],ok=n>=need,got=s.ch[i];return`<button type="button" class="qch${got?' got':ok?' rdy':''}" data-ch="${i}" style="left:${(i+1)/QCH.length*100}%;--cc:${C.c}" aria-label="${esc(C.n)}: ${need} missioni">${qChestSVG(C.c,got)}<small>${got?'✔':need}</small></button>`}).join('');
+ const chests=QCH.map((need,i)=>{const C=QCHEST[i],ok=n>=need,got=s.ch[i];return`<button type="button" class="qch${got?' got':ok?' rdy':''}" data-ch="${i}" style="left:${(i+1)/QCH.length*100}%;--cc:${C.c}" aria-label="${esc(C.n)}: ${need} missioni">${qChestSVG(C.c,got)}<small>${got?'✔︎':need}</small></button>`}).join('');
  const rowOf=(m,i)=>{const q=QBY[m.id],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
   return`<li class="qm${d?' done':''}${m.c?' got':''}"><div class="qmt"><b>${esc(qTxt(q))}</b><div class="qbar"><i style="width:${pc}%"></i><span>${m.p.toLocaleString('it-IT')} / ${q.n.toLocaleString('it-IT')}</span></div></div>
   <div class="qmr">${rwIc(rw)}<small>${esc(rw.t)}</small></div>
-  ${m.c?'<span class="qok">✔</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&!m.x&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`},rows=s.list.map((m,i)=>m.x?'':rowOf(m,i)).join(''),
+  ${m.c?'<span class="qok">✔︎</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&!m.x&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`},rows=s.list.map((m,i)=>m.x?'':rowOf(m,i)).join(''),
   xrows=QXG.map(([g,h])=>{const r=s.list.map((m,i)=>m.x===g?rowOf(m,i):'').join('');return r?`<h4 class="qxh">${h}</h4><ul class="qlist">${r}</ul>`:''}).join('');
  return`<div class="dlw qw"><div class="clh dlh"><b>Missioni del giorno</b><button type="button" class="clx" id="qx" aria-label="Chiudi">✕</button></div>
  <div class="dlbody">

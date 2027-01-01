@@ -294,3 +294,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: restyle di Bottega, Eventi, Natale, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, Livello Collezione, Squadra (testata compatta in Zaino e Personaggi), Carte, Buste, fine partita e scheda del livello (`src/cornice.js`, `design/restyle.md`).
 - 01/01/2027: Squadra riportata a prima del restyle; Carte con le 5 categorie tutte in vista; frecce ai lati nei reparti della Bottega e nelle buste (`scHint`), con il conteggio «39 di 46».
 - 01/01/2027: barra in basso con 5 voci (tolta «Mappa», doppione di «Missione») e senza riquadri; indole solo nominata nelle schede, spiegata in Guida › Eroine.
+- 01/01/2027: Mondi bonus chiusi in grigio con i personaggi in sagoma nera; spunte ✔ e ✖ sempre come testo (su iPhone diventavano emoji scure).

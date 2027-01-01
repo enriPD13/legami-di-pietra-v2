@@ -49,9 +49,9 @@ async function dClaim(){const st=dState();if(st.done)return;const d=dS(),t=dToda
 function dLeft(){const d=new Date(Date.now()+dayOff*864e5),e=new Date(d);e.setHours(24,0,0,0);const m=Math.max(1,Math.ceil((e-d)/6e4));return`${Math.floor(m/60)} h ${m%60} min`}
 function dailyHTML(){const st=dState(),n=st.streak,ti=st.done?(n-1)%7:n%7,w=st.done?Math.floor((n-1)/7):Math.floor(n/7),base=w*7;
  const day=k=>{const g=base+k+1,s=g<=n?'done':(!st.done&&k===ti)?'today':'lock',rw=dayRw(k,w);
-  return`<div class="dday ${s}${k===6?' big':''}"><small>Giorno ${k+1}</small><div class="dics">${rw.map(rwIc).join('')}</div><b>${rw.map(r=>esc(r.t)).join(' + ')}</b>${s==='done'?'<i class="dchk">✔</i>':''}</div>`};
+  return`<div class="dday ${s}${k===6?' big':''}"><small>Giorno ${k+1}</small><div class="dics">${rw.map(rwIc).join('')}</div><b>${rw.map(r=>esc(r.t)).join(' + ')}</b>${s==='done'?'<i class="dchk">✔︎</i>':''}</div>`};
  const wks=[0,1,2,3].map(k=>{const g=(k+1)*7,s=n>=g?'done':'lock',cur=Math.floor(n/7)===k||(k===3&&n>=21);
-  return`<div class="dwk ${s}${cur&&s!=='done'?' cur':''}"><span class="dwc">${weekRw(k).map(rwIc).join('')}</span><b>Sett. ${k+1}</b><small>${s==='done'?'✔ ottenuto':g+' giorni'}</small></div>`}).join('');
+  return`<div class="dwk ${s}${cur&&s!=='done'?' cur':''}"><span class="dwc">${weekRw(k).map(rwIc).join('')}</span><b>Sett. ${k+1}</b><small>${s==='done'?'✔︎ ottenuto':g+' giorni'}</small></div>`}).join('');
  const pct=Math.min(100,n/28*100);
  return`<div class="dlw"><div class="clh dlh"><b>Premi di accesso</b><button type="button" class="clx" id="dlx" aria-label="Chiudi">✕</button></div>
  <div class="dlbody">
@@ -62,7 +62,7 @@ function dailyHTML(){const st=dState(),n=st.streak,ti=st.done?(n-1)%7:n%7,w=st.d
  <div class="dweeks"><div class="dbar"><i style="width:${pct}%"></i></div>${wks}</div>
  <p class="dnote">Ogni settimana di accessi consecutivi aumenta i premi del calendario. Se salti un giorno si riparte dal Giorno 1.</p>
  ${typeof qState==='function'?`<h4 class="dsub">Missioni del giorno</h4><div class="dmrw"><span>Completate <b>${qCount()}/${QN}</b> · forzieri aperti ${qState().ch.filter(x=>x).length}/5</span></div><button type="button" class="btn2 wide" id="dmgo">Apri le missioni del giorno</button>`:''}
- ${(()=>{const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),ms=[];for(let m=Math.max(1,got);m<=got+3;m++)ms.push(m);return`<h4 class="dsub">Livello Collezione · ${lv}</h4><ul class="dcl">${ms.map(m=>{const rw=clReward(m),st=m<=got?'✔ ritirato':m<=cur?'da ritirare!':'al livello '+m*CL_STEP;return`<li class="${m<=got?'ok':m<=cur?'rdy':''}">${rwIc(rw)}<b>${esc(rw.t)}</b><small>${st}</small></li>`}).join('')}</ul><button type="button" class="btn2 wide" id="clgo">Apri il Livello Collezione</button>`})()}
+ ${(()=>{const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),ms=[];for(let m=Math.max(1,got);m<=got+3;m++)ms.push(m);return`<h4 class="dsub">Livello Collezione · ${lv}</h4><ul class="dcl">${ms.map(m=>{const rw=clReward(m),st=m<=got?'✔︎ ritirato':m<=cur?'da ritirare!':'al livello '+m*CL_STEP;return`<li class="${m<=got?'ok':m<=cur?'rdy':''}">${rwIc(rw)}<b>${esc(rw.t)}</b><small>${st}</small></li>`}).join('')}</ul><button type="button" class="btn2 wide" id="clgo">Apri il Livello Collezione</button>`})()}
  </div>
  <div class="dfoot">${st.done?`<button type="button" class="btn2" disabled>Torna tra ${dLeft()}</button>`:`<button type="button" class="btn" id="dgo">Riscatta il Giorno ${ti+1}</button>`}</div></div>`}
 function openDaily(){return new Promise(res=>{const ov=$('pkov');ov.innerHTML=dailyHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;dailyShown=dToday();

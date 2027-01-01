@@ -18,7 +18,7 @@ const TG=[
  {id:'fuse',n:'Alchimista',d:'Fusioni di carte e oggetti',ic:'⚗',t:[1,5,20,50,120,300,700,1500]},
  {id:'spend',n:'Mecenate',d:'Oro speso',ic:'◉',t:[1000,10000,50000,150000,400000,1000000,3000000,10000000]},
  {id:'energy',n:'Instancabile',d:'Energia spesa',ic:'⚡',t:[50,500,2000,5000,12000,30000,70000,150000]},
- {id:'mis',n:'Costanza',d:'Missioni giornaliere completate',ic:'✔',t:[5,30,100,250,600,1200,2500,5000]},
+ {id:'mis',n:'Costanza',d:'Missioni giornaliere completate',ic:'✔︎',t:[5,30,100,250,600,1200,2500,5000]},
  {id:'hell',n:'Discesa agli Inferi',d:'Piano più alto raggiunto',ic:'♨',t:[1,2,3,5,7,8,9,10],max:1},
  {id:'nv_tappa',n:'Lupo di mare',d:'Tappe superate con la Nave',ic:'⚓',t:[5,25,60,120,250,500,1000,2000]},
  {id:'nv_rotta',n:'Capitano',d:'Rotte della Nave completate',ic:'⛵',t:[1,3,7,15,30,60,120,250]},
@@ -75,7 +75,7 @@ function tgHTML(){const T=tgMo(),mk=tgPk(),mv=T.mo[mk]||0,mok=mv>=TGM_GOAL,tot=T
  <div class="tgtabs" role="tablist">${[['p','Premi',prdy],['m','Badge mensili',mrdy]].map(([k,n,d])=>`<button type="button" role="tab" aria-selected="${tgTab===k}" class="${tgTab===k?'on':''}${d?' dot':''}" data-tgt="${k}">${n}</button>`).join('')}</div>
  ${tgTab==='m'?`<section class="tgmc"><div>${tgMFig(mk,T.mb[mk]?'on':'cur')}</div><div class="tgmct"><b>Sfida di ${TG_MESI[+mk.slice(5)-1]}</b><small>Completa ${TGM_GOAL} missioni giornaliere, di qualsiasi modalità, entro fine mese per il badge del mese e un premio.</small>
   <div class="qbar"><i style="width:${Math.min(100,mv/TGM_GOAL*100)}%"></i><span>${Math.min(mv,TGM_GOAL)} / ${TGM_GOAL}</span></div>
-  ${mrdy?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔</span>':''}</div></section>
+  ${mrdy?'<button type="button" class="btn" id="tgmgo">Ritira il badge</button>':T.mb[mk]?'<span class="tgok">Badge ottenuto ✔︎</span>':''}</div></section>
  ${years.map(y=>`<h3 class="tgsh">Badge ${y}</h3><div class="tgg">${TG_MESI.map((_,m)=>y+'-'+String(m+1).padStart(2,'0')>=TGM_FROM?mcell(y,m):'').join('')}</div>`).join('')}`
  :`${prdy?'<button type="button" class="btn wide tgallb" id="tgall">Ritira tutti i premi</button>':''}
  <div class="tgg tgg1">${TG.map(cell).join('')}</div>`}</div>`}
