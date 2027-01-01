@@ -672,8 +672,6 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .clh{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 14px 10px;background:linear-gradient(#2a1650,#0000);border-bottom:1px solid #e8b85a44}
 .clh b{padding:0 38px;font:900 19px Nunito,sans-serif;color:#ffd36b;text-shadow:0 2px 0 #5a3a10,0 0 12px #ffb43a66;letter-spacing:.5px;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 .clx{position:absolute;right:10px;top:9px;width:34px;height:34px;border-radius:50%;border:2px solid #e8b85a;background:#2a1650;color:#ffd36b;font:900 15px Nunito;cursor:pointer}
-.clhex{display:grid;place-items:center;width:86px;height:76px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:linear-gradient(160deg,#e9d4ff,#9a5aff 40%,#3a1a7a);font:900 30px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #2a0a5a,0 0 10px #c08aff;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
-.clhex.sm{width:40px;height:35px;font-size:15px;flex:none}
 .clorb{position:absolute;left:50%;top:42%;width:120px;height:120px;margin:-60px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);display:grid;place-items:center;font:900 42px Nunito,sans-serif;color:#fff;text-shadow:0 2px 0 #2a0a5a;background:linear-gradient(160deg,#f4e4ff,#b06aff 45%,#4a1a9a);filter:drop-shadow(0 0 24px #c08aff);z-index:5;animation:clorb 1.4s cubic-bezier(.5,0,.6,1) forwards;pointer-events:none;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
 @keyframes clorb{0%{transform:scale(0)}25%{transform:scale(1.2)}45%{transform:scale(1)}100%{transform:translateY(42vh) scale(.25);opacity:.2}}
 .clban{position:relative;display:flex;align-items:center;gap:10px;width:100%;margin:0 0 10px;padding:8px 12px;border-radius:14px;border:2px solid #e8b85a88;background:linear-gradient(90deg,#3a1a6aee,#160c2cdd);color:#fff;text-align:left;cursor:pointer;font:inherit;box-shadow:0 0 12px #7a4aff44}
@@ -2434,7 +2432,7 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 
 /* ---- Livello Collezione: il grande album ---- */
 .lcw .arb{gap:9px;padding-bottom:12px}.lcw .arline .pt{width:82px;height:80px}.lcw .arline p{font-size:14px}
-.lclv{display:flex;align-items:center;gap:11px}.lclv .clhex{width:58px;height:52px;font-size:21px;flex:none}.lclv>div:last-child{flex:1}.lclv b{display:block;font:800 15px Nunito;color:#fff;margin-bottom:5px;text-shadow:0 1px 3px #000}.lcbar{display:block;height:13px;border-radius:8px;background:#0b0618;border:1.5px solid #ffffff3d;overflow:hidden}.lcbar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#9a5aff,#ffd36b);box-shadow:0 0 9px #ffd36b;transition:width .5s}
+.lclv{display:flex;align-items:center;gap:11px}.lclv>div:last-child{flex:1}.lclv>div b{display:block;font:800 15px Nunito;color:#fff;margin-bottom:5px;text-shadow:0 1px 3px #000}.lcbar{display:block;height:13px;border-radius:8px;background:#0b0618;border:1.5px solid #ffffff3d;overflow:hidden}.lcbar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#9a5aff,#ffd36b);box-shadow:0 0 9px #ffd36b;transition:width .5s}
 /* copertina di cuoio con angoli dorati, pagina di carta antica */
 .lcbk{position:relative;padding:5px 9px 10px;border-radius:18px;border:2px solid #d9a441;background:linear-gradient(135deg,#5a2c17,#3a190c 55%,#4d2412);box-shadow:inset 0 0 0 3px #2a1108,inset 0 0 26px #0009,0 8px 20px #000a;touch-action:pan-y;perspective:900px}
 .lcnav{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;color:#ffe9bf;min-height:48px}.lcnav b{font:400 18px/1.1 Metamorphous,Nunito,sans-serif;-webkit-text-stroke-width:.02em;margin-right:8px}.lcnav small{font:800 13px Nunito;color:#f0c98a}.lcnav button{width:44px;height:44px;border:0;background:none;color:#ffd36b;font:900 34px/1 Nunito;cursor:pointer;padding:0 0 5px}.lcnav button[disabled]{opacity:.25}
@@ -2469,13 +2467,17 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 .snok{width:100%;min-height:56px;border-radius:18px;font:900 18px Nunito;opacity:0;pointer-events:none}.snp.a5 .snok{opacity:1;pointer-events:auto;transition:opacity .3s .25s}
 @media (prefers-reduced-motion:reduce){.snring,.sngems,.sngems i{animation:none!important}.sngems{display:none}}
 
+/* gemma con il Livello Collezione */
+.clhx{--w:92px;position:relative;flex:none;display:grid;place-items:center;width:var(--w);height:calc(var(--w)*.9);filter:drop-shadow(0 3px 5px #000a) drop-shadow(0 0 7px #a86bff88)}.clhx.sm{--w:64px}.clhx svg{position:absolute;inset:0;width:100%;height:100%}.clhx b{position:relative;margin:0!important;font:900 calc(var(--w)*.98/(var(--n) + .35))/1 Nunito,sans-serif!important;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 0 #1c0a42,0 0 6px #1c0a42;text-transform:none!important;-webkit-text-stroke-width:0!important}
+.clban{padding:5px 12px 5px 7px}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1231 · aggiornato il 01/01/2027 21:12</div>
+<div id="verTag">v2.1232 · aggiornato il 01/01/2027 21:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101211213';if(location.protocol==='file:')return;
+(function(){var B='20270101211514';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5355,7 +5357,10 @@ const clLevel=()=>clS().xp,clReady=()=>Math.max(0,Math.floor(clLevel()/CL_STEP)-
 /* la pagina (openCL, clClaimUpTo) è in albumlv.js */
 let openCL=async()=>{},clClaimUpTo=async()=>[];
 function clGain(n){if(!n)return Promise.resolve();clPts(n);save();return openCL(n)}
-function clBanner(){const lv=clLevel(),nx=(Math.floor(lv/CL_STEP)+1)*CL_STEP,r=clReady();return`<button type="button" class="clban" id="clban"><span class="clhex sm"><span>${lv}</span></span><span><b>Livello Collezione</b><small>${r?`${r} premi da riscattare!`:`Prossimo premio al livello ${nx}: ${esc(clReward(Math.floor(lv/CL_STEP)+1).t)}`}</small></span><i>›</i>${r?'<em class="cldot2"></em>':''}</button>`}
+/* gemma del Livello Collezione: cornice d'oro, sfaccettature e numero che si adatta alle cifre (fino a 5) */
+const clHex=(n,sm)=>`<span class="clhx${sm?' sm':''}" style="--n:${Math.max(3,String(n).length)}"><svg viewBox="0 0 100 90" aria-hidden="true"><defs><linearGradient id="clg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#e0a43a"/><stop offset="1" stop-color="#8a5310"/></linearGradient><linearGradient id="clg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4fe8"/><stop offset="1" stop-color="#3a1680"/></linearGradient></defs>
+ <path d="M27 2h46l25 43-25 43H27L2 45z" fill="url(#clg1)" stroke="#3a1f06" stroke-width="2" stroke-linejoin="round"/><path d="M30.500 9h39l21 36-21 36h-39l-21-36z" fill="#1c0a42"/><path d="M32 12h36l19 33-19 33H32L13 45z" fill="url(#clg2)"/><path d="M32 12h36l-7 11H39z" fill="#e6d2ff" opacity=".75"/><path d="M32 12l7 11-13 22H13z" fill="#c39bff" opacity=".5"/><path d="M68 12l-7 11 13 22h13z" fill="#fff" opacity=".13"/><path d="M32 78h36l-7-11H39z" fill="#12052e" opacity=".55"/><path d="M39 23h22l13 22-13 22H39L26 45z" fill="#2a0f63" opacity=".62"/></svg><b${sm?'':' id="cllv"'}>${n}</b></span>`;
+function clBanner(){const lv=clLevel(),nx=(Math.floor(lv/CL_STEP)+1)*CL_STEP,r=clReady();return`<button type="button" class="clban" id="clban">${clHex(lv,1)}<span><b>Livello Collezione</b><small>${r?`${r} premi da riscattare!`:`Prossimo premio al livello ${nx}: ${esc(clReward(Math.floor(lv/CL_STEP)+1).t)}`}</small></span><i>›</i>${r?'<em class="cldot2"></em>':''}</button>`}
 {const _rt=renderTeam;renderTeam=function(){_rt();$('team').insertAdjacentHTML('afterbegin',clBanner());$('clban').onclick=()=>openCL()}}
 
 /* ===== Premi di accesso: calendario di 7 giorni (stile Archero) + scrigni settimanali (stile Snap/Pocket).
@@ -11616,7 +11621,7 @@ openCL=function(anim=0){return new Promise(res=>{const ov=$('pkov');clTitles();c
  const draw=n0=>{const lv=clLevel(),r=clReady(),nx=clS().got+1,to=nx*CL_STEP,mis=to-lv,pc=r?100:Math.max(0,100-mis/CL_STEP*100);
   ov.innerHTML=`<div class="arw uibg lcw" style="--ac:#c08aff;--ac2:#eadcff;--pbg:url(img/bg_shop.jpg)"><div class="arh"><button type="button" class="arbk" id="clx" aria-label="Chiudi">‹</button><h2>Livello Collezione</h2><div class="arr"></div></div>
   <div class="arb">${arnLine(['lumen',clSay()]).replace('<b>Gufo</b>','<b>Lumen</b>')}
-   <div class="lclv"><div class="clhex"><span id="cllv">${lv-(n0||0)}</span></div><div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
+   <div class="lclv">${clHex(lv-(n0||0))}<div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
    <div class="lcbk" id="lcBk">${clBook()}</div></div>
   <div class="arf"><button type="button" class="btn argo" id="${r?'clall':'clgo2'}">${r?(r===1?'Riscatta il premio':`Riscatta tutto<small>${r} premi</small>`):'Cerca carte nuove<small>apri le buste</small>'}</button></div></div>`;
   ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;

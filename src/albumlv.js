@@ -33,7 +33,7 @@ openCL=function(anim=0){return new Promise(res=>{const ov=$('pkov');clTitles();c
  const draw=n0=>{const lv=clLevel(),r=clReady(),nx=clS().got+1,to=nx*CL_STEP,mis=to-lv,pc=r?100:Math.max(0,100-mis/CL_STEP*100);
   ov.innerHTML=`<div class="arw uibg lcw" style="--ac:#c08aff;--ac2:#eadcff;--pbg:url(img/bg_shop.jpg)"><div class="arh"><button type="button" class="arbk" id="clx" aria-label="Chiudi">‹</button><h2>Livello Collezione</h2><div class="arr"></div></div>
   <div class="arb">${arnLine(['lumen',clSay()]).replace('<b>Gufo</b>','<b>Lumen</b>')}
-   <div class="lclv"><div class="clhex"><span id="cllv">${lv-(n0||0)}</span></div><div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
+   <div class="lclv">${clHex(lv-(n0||0))}<div><b>${r?(r===1?'1 premio da riscattare':r+' premi da riscattare'):mis===1?'Manca 1 livello al premio':`Mancano ${mis} livelli al premio`}</b><span class="lcbar"><i style="width:${pc}%"></i></span></div></div>
    <div class="lcbk" id="lcBk">${clBook()}</div></div>
   <div class="arf"><button type="button" class="btn argo" id="${r?'clall':'clgo2'}">${r?(r===1?'Riscatta il premio':`Riscatta tutto<small>${r} premi</small>`):'Cerca carte nuove<small>apri le buste</small>'}</button></div></div>`;
   ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
