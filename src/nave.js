@@ -54,20 +54,20 @@ function navBadge(){const b=$('orbShip');if(!b||!S)return;const op=navOpen();b.c
 function navLocked(){$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${navIco('bloccato')} La Nave dell'Avventura</h2>
  <p>Un vecchio diario di bordo aspetta di essere letto. La Nave salpa quando hai completato l'<b>epoca ${NAVE_EPO[0]}</b> della storia (capitolo ${NAVE_REQ[0]}).</p>`;$('modal').classList.add('on');$('cls').onclick=closeModal}
 /* ---------- il Porto ---------- */
-function navHead(title,back){const N=navS();return`<div class="ntch2"><button type="button" class="ntclose" id="nvBack" aria-label="Indietro">‹</button><h2 class="ntttl sm"><span>${esc(title)}</span></h2><div class="ntfi">${navIco('conchiglia')}<b>${N.sh}</b></div></div>
- <div class="nvres"><span title="Provviste">${navIco('provviste')}<b>${N.pv}/${NAVE_PV_MAX}</b><small>${navPvNext()}</small></span><span title="Materiali">${navIco('materiali')}<b>${N.mat}</b></span><span title="Frammenti di mappa">${navIco('mappa')}<b>${N.mp}</b></span></div>`}
-function navPage(html,back){const ov=$('pkov');ov.innerHTML=`<div class="ntcas casart nvpg" style="--evbg:url(img/nave_porto.jpg)">${html}</div>`;ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+function navHead(title,back){const N=navS();return`<div class="arh"><button type="button" class="arbk" id="nvBack" aria-label="Indietro">‹</button><h2>${esc(title)}</h2><div class="esm">${navIco('conchiglia')}<b>${N.sh.toLocaleString('it-IT')}</b></div></div>
+ <div class="nvres"><span title="Provviste">${navIco('provviste')}<b>${N.pv}/${NAVE_PV_MAX}</b><small>${navPvNext()}</small></span><span title="Materiali">${navIco('materiali')}<b>${N.mat}</b><small>materiali</small></span><span title="Frammenti di mappa">${navIco('mappa')}<b>${N.mp}</b><small>frammenti</small></span></div><!--corpo-->`}
+/* cornice dell'Arena: testata e risorse ferme, il resto scorre; <!--piede--> separa il pulsante principale in fondo. Le note lunghe si aprono con un tocco */
+function navPage(html,back){const ov=$('pkov'),[h,r='']=html.split('<!--corpo-->'),[b,f='']=r.split('<!--piede-->');ov.innerHTML=`<div class="arw uibg nvpg" style="--ac:#5fd8d0;--ac2:#d8fffb;--pbg:url(img/nave_porto.jpg)">${h}<div class="arb">${b}</div>${f?`<div class="arf">${f}</div>`:''}</div>`;
+ ov.querySelectorAll('.arb>.note.shn').forEach(n=>{if(n.textContent.length>105){n.classList.add('ntcl');n.innerHTML='<span>'+n.innerHTML+'</span>';n.setAttribute('role','button');n.tabIndex=0;n.onclick=()=>n.classList.toggle('op')}});ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('nvBack').onclick=back||(()=>{ov.classList.remove('on');ov.innerHTML='';navBadge()})}
 function navPorto(){navS();if(typeof navShipCards==='function')navShipCards();const st=navStage(),N=navS(),ready=N.sp.filter(x=>x.end<=Date.now()).length,tg=typeof navTgOpen==='function'&&navTgOpen(),tgd=tg&&navTgDone();
- const tile=(id,ic,n,sub,dot)=>`<button type="button" class="nvtile${dot?' dot':''}" id="${id}">${navIco(ic)}<b>${n}</b><small>${sub}</small></button>`;
- navPage(`${navHead('Il Porto')}
- <div class="nvport">
-  <div class="nvcol">${tile('nvYard','cantiere','Cantiere','liv. '+navLvTot()+'/20')}${tile('nvExp','spedizione','Spedizioni',N.sp.length+'/'+NAVE_SPN+' in mare',ready)}${tile('nvShop','mercante','Bottega','Busta Corsara')}</div>
-  <div class="nvship"><img src="img/nave_stadio${st}.webp" alt="La Vetraia d'Ossa"><b>La Vetraia d'Ossa</b><small>aspetto ${st}/4</small></div>
-  <div class="nvcol">${tile('nvTgB',tg?'taglia':'bloccato','Taglia',tg?(tgd?'riscossa':'ricercato!'):'dopo cap. 3',tg&&!tgd)}${tile('nvMapB','mappa','Mappa',N.mp+' frammenti')}${tile('nvDiaB','evento','Diario',N.cap+'/7 capitoli')}</div>
- </div>
- <div class="nvbot"><button type="button" class="nvbtn big nvsail" id="nvSail">${navIco('rotte')}<span><b>${N.v?'Riprendi il viaggio':'Salpa'}</b><small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+'/'+NAVE_N:'1 Provviste · scegli la rotta nel diario'}</small></span></button><button type="button" class="nvtile nvguide" id="nvGuide">${navIco('porto')}<b>Guida</b></button></div>`);
- $('pkov').querySelector('.nvpg').classList.add('nvhome');$('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvDiaB').onclick=navDiario;$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop;
+ const tile=(id,ic,n,sub,o={})=>`<button type="button" class="nvt${o.dot?' dot':''}${o.lk?' lk':''}" id="${id}">${navIco(ic)}<b>${n}</b><small>${sub}</small></button>`,bst=Object.keys(CARD).filter(k=>k.startsWith('k:')&&!(ensureC().cards[k]>0)).length;
+ navPage(`${navHead('La Nave')}
+ <div class="nvhero"><img src="img/nave_stadio${st}.webp" alt=""><div><small>aspetto ${st} di 4</small><b>La Vetraia d'Ossa</b></div><button type="button" class="esq" id="nvGuide" aria-label="Guida della Nave"></button></div>
+ <div class="nvtl">${tile('nvExp','spedizione','Spedizioni',ready?(ready===1?'una è tornata!':ready+' sono tornate!'):N.sp.length?N.sp.length+' su '+NAVE_SPN+' in mare':'moli liberi',{dot:ready})}${tile('nvYard','cantiere','Cantiere','livello '+navLvTot()+' su 20')}${tile('nvShop','mercante','Bottega',bst?bst+(bst===1?' Corsara da trovare':' Corsare da trovare'):'Corsare complete')}
+ ${tile('nvTgB',tg?'taglia':'bloccato','Taglia',tg?(tgd?'riscossa':'ricercato!'):'dopo il capitolo 3',{dot:tg&&!tgd,lk:!tg})}${tile('nvMapB','mappa','Mappa',N.mp?(N.mp===1?'1 frammento':N.mp+' frammenti'):'cerca frammenti')}${tile('nvDiaB','evento','Diario',N.cap+' capitoli su 7')}</div><!--piede-->
+ <button type="button" class="btn argo" id="nvSail">${N.v?'Riprendi il viaggio':'Salpa'}<small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+' di '+NAVE_N:'1 Provviste · scegli la rotta'}</small></button>`);
+ $('pkov').querySelector('.nvpg').classList.add('nvhm');$('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvDiaB').onclick=navDiario;$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop;
  $('nvGuide').onclick=navGuide;$('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
 function navDiario(){const N=navS();
  navPage(`${navHead('Il diario di bordo')}<p class="note shn">«Ho trovato questo quaderno tra le assi marce di un molo che non esiste più…» — Lumen</p><div class="nvcaps">${NAVE_CAP.map((n,i)=>{const open=chDone(NAVE_REQ[i]),prev=N.cap>=i,done=N.cap>i;
@@ -77,7 +77,7 @@ function navDiario(){const N=navS();
 function navYard(){const N=navS();
  navPage(`${navHead('Il Cantiere')}<p class="note shn">Ogni 5 livelli totali la Vetraia d'Ossa cambia aspetto.</p><div class="nvparts">${NAVE_PARTS.map(([k,n,d])=>{const l=N.lv[k],c=NAVE_COST[l],ok=c&&N.mat>=c[0]&&N.sh>=c[1];
   return`<div class="nvpart">${navIco(NAVE_PICO[k])}<div><b>${n} <small>liv. ${l}/5</small></b><p>${d}</p><div class="nvpips">${[0,1,2,3,4].map(i=>`<i class="${i<l?'on':''}"></i>`).join('')}</div></div>
-   ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}>${navIco('materiali')}${c[0]} ${navIco('conchiglia')}${c[1]}</button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
+   ${c?`<button type="button" class="btn2 nvup" data-up="${k}"${ok?'':' disabled'}><span class="${N.mat<c[0]?'mn':''}">${navIco('materiali')}${c[0]}</span><span class="${N.sh<c[1]?'mn':''}">${navIco('conchiglia')}${c[1]}</span></button>`:'<span class="nvmax">Massimo</span>'}</div>`}).join('')}</div>`,navPorto);
  document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const k=b.dataset.up,l=N.lv[k],c=NAVE_COST[l];if(!c||N.mat<c[0]||N.sh<c[1])return;const st0=navStage();
   N.mat-=c[0];N.sh-=c[1];N.lv[k]++;save();if(navStage()>st0)navShipCards();toast(NAVE_PARTS.find(p=>p[0]===k)[1]+' al livello '+N.lv[k]+(navStage()>st0?' · la nave cambia aspetto!':''));navYard()})}
 /* Spedizioni: una squadra di 1-4 personaggi fuori formazione (31/12/2026: esperienza e affinità, affinita.js). La forza (livello + equipaggiamento, rispetto al punto della storia)
@@ -146,11 +146,11 @@ document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.clos
  const x=navS().sp.find(y=>navSpHs(y).includes(b.dataset.h));toast(HERO[b.dataset.h].name+' è in spedizione: torna tra '+navH(x?x.end-Date.now():0))},true);
 function navShop(){const N=navS(),c=ensureC().cards,miss=NAVE_CORS.filter(id=>CARD['k:'+id]&&!(c['k:'+id]>0)),
  vsp=[1,2,3,4,5,6,7].filter(i=>CARD['ve:'+i]&&!(c['ve:'+i]>0));
- evShop({title:'Bottega del Porto',cur:navIco('conchiglia'),n:N.sh,bg:'img/nave_porto.jpg',note:'Le Conchiglie di vetro si trovano in viaggio e con le spedizioni.',back:navPorto,
+ evShop({title:'Bottega del Porto',ac:'#5fd8d0',ac2:'#d8fffb',cur:navIco('conchiglia'),n:N.sh,bg:'img/nave_porto.jpg',note:'Le Conchiglie di vetro si trovano in viaggio e con le spedizioni.',back:navPorto,
   sections:[{h:'Busta Corsara',sub:miss.length?`${miss.length} costumi Corsara da trovare`:'Hai tutte le Corsare: ogni busta dà una copia',items:[{id:'busta',n:'Busta Corsara',sub:'Una carta variante Corsara a caso',price:NAVE_BUSTA,img:ARTF.has('nave_busta_corsara.jpg')?'img/nave_busta_corsara.jpg':null,ic:'🏴‍☠️',col:'#c88aff'}]},
    {h:'Provviste',sub:`al massimo ${NAVE_PVB_MAX} al giorno`,items:[{id:'pv',n:'Provviste extra',sub:`Oggi: ${N.pvb}/${NAVE_PVB_MAX}`,price:NAVE_PVB_COST,ic:'🍞',dis:N.pvb>=NAVE_PVB_MAX||N.pv>=9}]},
-   {h:'La Vetraia d\'Ossa',sub:'carte degli aspetti della nave già raggiunti',items:[1,2,3,4].filter(i=>CARD['vs:'+i]&&!(c['vs:'+i]>0)&&navStage()>=i).map(i=>({id:'vs:'+i,n:CARD['vs:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['vs:'+i].img}))},
-   {h:'Ricordi di Vespero',sub:'si vendono dopo aver finito il loro capitolo',items:vsp.filter(i=>N.cap>=i).map(i=>({id:'ve:'+i,n:CARD['ve:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['ve:'+i].img}))}],
+   {h:'La Vetraia d\'Ossa',tab:'Vetraia',sub:'carte degli aspetti della nave già raggiunti',items:[1,2,3,4].filter(i=>CARD['vs:'+i]&&!(c['vs:'+i]>0)&&navStage()>=i).map(i=>({id:'vs:'+i,n:CARD['vs:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['vs:'+i].img}))},
+   {h:'Ricordi di Vespero',tab:'Vespero',sub:'si vendono dopo aver finito il loro capitolo',items:vsp.filter(i=>N.cap>=i).map(i=>({id:'ve:'+i,n:CARD['ve:'+i].n,sub:'Carta speciale',price:NAVE_VSP,img:CARD['ve:'+i].img}))}],
   buy:id=>{let price=id==='busta'?NAVE_BUSTA:id==='pv'?NAVE_PVB_COST:NAVE_VSP;if(N.sh<price)return;
    if(id==='busta'){N.sh-=price;const pool=miss.length?miss:NAVE_CORS.filter(x=>CARD['k:'+x]);const pk=pool[Math.random()*pool.length|0],cd=CARD['k:'+pk],r=grant(cd);save();navCard(cd,r&&r.isNew);return}
    if(id==='pv'){if(N.pvb>=NAVE_PVB_MAX)return;N.sh-=price;N.pvb++;N.pv++;save();toast('+1 Provviste');navShop();return}

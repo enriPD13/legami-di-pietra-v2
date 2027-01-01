@@ -19,9 +19,9 @@ Atlante delle schermate: 50 pagine fotografate e confrontate (script da rifare c
 
 ## Tappe
 - [x] 0. Prototipo: negozi a moneta propria (`evShop`: Casinò, Natale, Porto).
-- [ ] 1. Basi: testata, pulsanti, schede, testi e colori unici (`.arw` e varianti) per tutte le pagine.
+- [x] 1. Basi: cornice comune `.arw.uibg` (testata, sfondo del luogo in trasparenza con `--pbg`, accento `--ac`/`--ac2`, pulsanti spenti leggibili, note di due righe che si aprono). Si completa man mano che le pagine ci entrano.
 - [ ] 2. Bottega.
-- [ ] 3. Casinò (menu) e Nave.
+- [x] 3. Casinò (menu: tre schede col padrone di casa, un tocco e si gioca) e Nave (Porto con la Vetraia in copertina e 6 riquadri; tutte le pagine da `navPage`).
 - [ ] 4. Eventi, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, profilo.
 - [ ] 5. Squadra, scheda del personaggio, Carte, Buste.
 - [ ] 6. Vittoria e sconfitta, scheda del livello.
@@ -29,3 +29,9 @@ Atlante delle schermate: 50 pagine fotografate e confrontate (script da rifare c
 
 ## Regole per le pagine nuove
 Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sezione; prezzo sempre leggibile anche se non si può comprare; note di più di 2 righe dietro al «?».
+
+## Decisioni di Enrico (01/01/2027)
+- Stile del negozio del Casinò approvato, con lo sfondo leggermente visibile e colori di contrasto scelti bene.
+- Stessa struttura per tutti i luoghi, colori propri: Casinò oro `#ffb648`, Nave turchese `#5fd8d0`, Natale azzurro `#7fd0ff`; nel Casinò Rubina giallo, Mulinello rosso, Ossidiana verde.
+- Copertine solo con immagini già nel gioco.
+- Ordine: prima Casinò e Nave, poi Bottega e le altre tappe.

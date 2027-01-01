@@ -198,7 +198,7 @@ const XM_SHOP=[{id:'pk',n:'Busta natalizia',p:XM_PK_COST,lim:10,go:()=>{xmS().tk
 const XM_SKIN_COST=400,XM_PIECE_COST=[180,120];
 function xmBuy(cost,go){const X=xmS();if(X.fio<cost){toast('Fiocchi di neve insufficienti');return false}X.fio-=cost;go();save();setGold();return true}
 function xmShop(){closeModal();const X=xmS(),SN='<b class="xmfi">❄</b>',OIC={pk:'🎁',dia:'💎',en:'⚡',hg:'⌛'};
- evShop({title:'Negozio natalizio',cur:SN,n:X.fio,bg:xmArt('bg_xm.jpg')?'img/bg_xm.jpg':'',back:()=>{$('pkov').classList.remove('on');$('pkov').innerHTML='';openXmas()},
+ evShop({title:'Negozio natalizio',ac:'#7fd0ff',ac2:'#e4f5ff',cur:SN,n:X.fio,bg:xmArt('bg_xm.jpg')?'img/bg_xm.jpg':'',back:()=>{$('pkov').classList.remove('on');$('pkov').innerHTML='';openXmas()},
   note:'Spendi i Fiocchi di neve dell\'evento. I limiti ripartono a ogni Natale; costumi e oggetti restano tuoi anche dopo.',
   sections:[{h:'Costumi natalizi',sub:'Danno un bonus mentre li indossano',items:XM_SKIN.map(([id,n])=>({id:'s:'+id,n,sub:HERO[id]?HERO[id].name:'',img:skinCard(id)||'',ic:'🎄',col:'#ff3d6e',cls:HERO[id]?HERO[id].cls:null,price:XM_SKIN_COST,done:!!X.skin[id]}))},
    {h:'Set natalizio',sub:'Cresce con la storia',items:XM_ITEMS.map(it=>({id:'i:'+it.id,n:it.n,sub:CLS[it.cls]+(itemCopies(it.id)?' · ne hai '+itemCopies(it.id):''),img:ITEM_ART.has(it.id)?`img/item_${it.id}.jpg`:'',ic:icon(it.k),col:RK[0].c,tag:rkLabel(0),cls:it.cls,price:it.k===XM_SET[it.cls][2]?XM_PIECE_COST[0]:XM_PIECE_COST[1]}))},
