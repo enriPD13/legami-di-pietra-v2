@@ -307,3 +307,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: mancano le illustrazioni di 43 nemici (mondi bonus B4-B11, mudN, mulinello, macigno).
 - 01/01/2027: barra in basso della home dell'Arena agganciata al bordo, con lame oblique e filo incandescente.
 - 01/01/2027: barra dell'Arena con 4 icone al neon di Enrico (Gemini), maschera incorporata nel CSS (`--arnx`, `tools/grafica/importa_arena_neon.py`).
+- 02/01/2027: pagine dell'Arena nello stile della barra: testata (`.arx`, colore `--em` per modalità), fumetto della guida e Regole a lame, con icone al tratto delle tre modalità (`ARN_NXM`).
