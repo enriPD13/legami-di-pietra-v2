@@ -1084,7 +1084,7 @@ body:has(#v-shop.on),body:has(#v-shop.on) .app{background:transparent}
 #res .rcur span{padding:3px 10px 3px 3px;background:linear-gradient(#24163ee6,#120b22e6);border-color:#e8b85a99}
 #res .rcur b{font-weight:900}
 #res .rcur .ren{color:#c8ffd6;border-color:#3dff8a88}#res .ren i{background:radial-gradient(circle at 35% 30%,#eaffef,#2ec36a 60%,#0f5a2c);color:#fff8b0}
-#res .rcur .rgo{color:#ffe08a}#res .rgo i.coin{display:block;width:22px;height:26px;margin:-1px 1px}
+#res .rcur .rgo{color:#ffe08a}#res .rcur .rgo i.coin{display:block;width:24px;height:26px;margin:-1px 1px;border-radius:0;border:0;box-shadow:none;background:url(img/nt_ico_oro.webp) center/contain no-repeat}
 #res .rcur .rdi{color:#bfe9ff;border-color:#6ad0ff88}#res .rdi i.dia{display:block;width:22px;height:22px;margin:1px;border-radius:0;background:linear-gradient(135deg,#e8fbff,#6ad0ff 45%,#2a6bd8)}
 @media(max-width:380px){#res .rrow span{font-size:13px}}
 /* riepilogo squadra: grafici attacco e vita, pallini dei bonus */
