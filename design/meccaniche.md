@@ -292,3 +292,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Cripta dei Golem: chiavi al posto degli ingressi (costo 1/2/3, massimo 5, solo da premi giornalieri), premi 50/75/100 fiches e 10/30/50 diamanti. Dettagli in `design/cripta.md`.
 - 01/01/2027 · **Livello Collezione = il grande album** (`src/albumlv.js`): 8 premi a pagina; l'ottavo è il Gran premio (oggetto + 100-250 diamanti + busta Jolly); titoli per il profilo alle pagine indicate in `CL_TIT`. Diamanti in più: 100-250 ogni 40 livelli.
 - 01/01/2027 · Fusioni: niente più salto automatico al Livello Collezione. Se i livelli appena presi portano a un premio, la targa propone «Salta» o «Ritira il premio»; dopo le buste lo chiede `clAsk`, una volta per premio (`S.cl.ask`).
+- 01/01/2027 · Bottega › Zaino: filtri a scelta multipla (tipo, classe, rarità, stato), ordinamento (`BAG_SO`) e pulsante che capovolge i risultati. Gli oggetti indossati restano sempre in fondo.
