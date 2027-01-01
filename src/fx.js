@@ -63,24 +63,22 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
 function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=null;const offs=offersFor(got.map(g=>g.card)),evs=[...new Set(got.filter(g=>g.card.t==='hero').map(g=>g.card.hero))].filter(id=>canEvolve(HERO[id]));
  ov.innerHTML=`<div class="moscroll"><div class="sum"><h2>Risultati apertura</h2><div class="sumg">${got.map((g,k)=>`<div class="deal" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div><p class="note">+5 Punti Busta · totale ${ensureC().pts}${got.filter(g=>g.isNew).length?` · +${got.filter(g=>g.isNew).length} Livello Collezione`:''}</p>${offersHTML(offs,'p')}${evs.length?`<p class="note evnote">Puoi evolvere: ${evs.map(id=>esc(HERO[id].name)).join(', ')} (Carte → tocca la carta → Evolvi)</p>`:''}</div></div><div class="mofoot"><button type="button" class="btn" id="pkok">Ottimo!</button></div>`;
  ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste()}}
-/* ---- evoluzione in stile Marvel Snap: carta inclinata, fascia obliqua con il nome del grado, fulmini,
-   lampo bianco, carta nuova con bordo al neon, distintivo «Grado aumentato» e pulsante «Ottimo!» ---- */
-const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'];
-function bolts(n=5){let out='';for(let b=0;b<n;b++){const sx=Math.random()<.5?-10:110,sy=10+Math.random()*80;let x=sx,y=sy,pts=`${x},${y}`;for(let k=0;k<7;k++){x+=(50-sx)/7+(Math.random()-.5)*14;y+=(Math.random()-.5)*16;pts+=` ${x.toFixed(1)},${y.toFixed(1)}`}
- out+=`<polyline points="${pts}" style="--d:${(b*.13).toFixed(2)}s"/>`}return`<svg class="evbolt" viewBox="0 0 100 100" preserveAspectRatio="none">${out}</svg>`}
+/* ---- fusione: il cerchio delle gemme (01/01/2027, prima era troppo simile a Marvel Snap) ----
+   Le due copie si avvicinano dentro un cerchio runico, sei gemme esagonali girano e si stringono al centro, lampo, carta nuova.
+   Sotto, una targa dritta con rarità, nome e dettagli: i testi vanno a capo e non escono mai dallo schermo.
+   title = rarità (con o.name = nome della carta) oppure, senza o.name, il nome di ciò che si è ottenuto. */
+const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'],SN_GEM=['#ff4a3a','#ffd21a','#2fa8ff','#39d06a','#b06bff','#ffb03a'];
+const SN_RING=`<svg class="snring" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-width="1.6"/><circle cx="100" cy="100" r="86" stroke-width="5" stroke-dasharray="1.5 6"/><circle cx="100" cy="100" r="78" stroke-width="1"/><path d="M100 22L167.5 139H32.5ZM100 178L32.5 61H167.5Z" stroke-width="1.3"/><path d="M100 22l67.5 39v78L100 178l-67.5-39V61z" stroke-width="1"/></g></svg>`;
 function evoAnim(html,title,sub,o={}){return new Promise(res=>{const el=document.createElement('div');el.className='snp';const g=Math.min(6,o.grade||0),col=o.col||GRADEC[g];
- const big=String(title).replace(/!$/,'').toUpperCase();
- el.style.setProperty('--gc',col);
- el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:26},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
-  <div class="snlab">${esc(big)}!</div>
-  <div class="snstage"><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div>${bolts(6)}</div>
-  <div class="snban"><span>${esc(big)}!</span></div>
-  <div class="snfoot"><div class="snhex"></div><div class="snbadge"><small>${o.pair?'Rarità aumentata':o.item?'Stelle aumentate':o.from?'Grado aumentato':'Ottenuto'}</small><b>${esc(big)}!</b></div><p class="snsub">${esc(sub)}${o.n?` · ${o.n} copie fuse`:''}</p><button type="button" class="snok">Ottimo!</button></div>`;
+ const t=String(title).replace(/!$/,''),name=o.name||t,rk=o.name?t:'';el.style.setProperty('--gc',col);
+ el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:22},()=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
+  <div class="snstage">${SN_RING}<div class="sngems">${SN_GEM.map((c,i)=>`<i style="--k:${i};--c:${c}"></i>`).join('')}</div><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div></div>
+  <div class="snfoot"><div class="snpl"><small>${o.pair?'Fusione riuscita':o.from?'Grado aumentato':'Ottenuto'}</small>${rk?`<b class="snrk">${esc(rk)}</b>`:''}<b class="snnm${name.length>22?' l':''}">${esc(name)}</b><p>${esc(sub)}</p></div><button type="button" class="btn snok">Continua</button></div>`;
  document.body.appendChild(el);
  const at=(ms,c)=>setTimeout(()=>el.classList.add(c),ms);
- requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1750,'a4');at(2300,'a5');
+ requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1700,'a4');at(2050,'a5');
  const end=()=>{if(!el.isConnected)return;el.classList.add('out');setTimeout(()=>{el.remove();if(o.cl)clGain(o.cl).then(res);else res()},250)};
- el.querySelector('.snok').onclick=e=>{e.stopPropagation();end()};setTimeout(()=>{el.onclick=end},2400)})}
+ el.querySelector('.snok').onclick=e=>{e.stopPropagation();end()};setTimeout(()=>{el.onclick=end},2200)})}
 /* ---- Livello Collezione: ogni evoluzione e ogni carta nuova fanno salire il livello; lungo il percorso ci sono premi ---- */
 const CLP_H=[0,1,2,4,6,8,10],CLP_I=[0,1,2,4],CL_STEP=5;
 const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};

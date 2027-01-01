@@ -300,3 +300,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: «?» anche negli Inferi e nelle pagine della Nave (classe `nvi` sulle note da spostare).
 - 01/01/2027: corretta la Trama che non si chiudeva (regola `.pkov:has(.dlw)` senza `.on`); nuovo test `indietro.py` che apre e chiude tutte le pagine intere.
 - 01/01/2027: pagina Livello Collezione rifatta come album di figurine (carta antica, cuoio, sigilli di ceralacca, gufo Lumen), scelte di Enrico: album, tappe speciali con premio più ricco, personaggio che accoglie, festa breve. Via il Sentiero delle Gemme.
+- 01/01/2027: animazione della fusione rifatta («cerchio delle gemme», `evoAnim` in fx.js): via fascia obliqua, fulmini e pulsante azzurro in stile Snap; targa dritta con rarità, nome e pulsante d'oro, testi sempre dentro lo schermo.

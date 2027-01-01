@@ -668,26 +668,6 @@ body.inbattle #stage{width:min(100%,calc((100dvh - env(safe-area-inset-top) - en
 .snp.a4 .sncard{filter:drop-shadow(0 0 4px #fff) drop-shadow(0 0 18px var(--gc)) drop-shadow(0 0 40px var(--gc))}
 .snp.a4 .snnew .cc,.snp.a4 .snnew .card{border-color:var(--gc)!important;box-shadow:0 0 0 2px #fff8,0 0 20px var(--gc)}
 .snp.a4 .snnew::after{content:'';position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,#fff0 30%,#fff9 48%,#fff0 60%);background-size:300% 100%;animation:sheen 1.2s ease-out 1 forwards;mix-blend-mode:overlay;pointer-events:none}
-.evbolt{position:absolute;inset:-25% -35%;width:170%;height:150%;z-index:3;pointer-events:none;overflow:visible}
-.evbolt polyline{fill:none;stroke:#f4e8ff;stroke-width:.9;stroke-linejoin:round;filter:drop-shadow(0 0 1.5px var(--gc)) drop-shadow(0 0 3px var(--gc));opacity:0;vector-effect:non-scaling-stroke}
-.evbolt polyline{stroke-width:2.5px}
-.snp.a2 .evbolt polyline{animation:bolt .5s var(--d) steps(2) 3}.snp.a3 .evbolt{display:none}
-@keyframes bolt{0%,100%{opacity:0}30%,70%{opacity:1}}
-.snban{position:absolute;left:-10%;right:-10%;top:40%;height:92px;margin-top:-46px;z-index:4;display:grid;place-items:center;transform:skewY(-9deg) scaleX(0);background:linear-gradient(90deg,#0000,color-mix(in srgb,var(--gc) 70%,#3a0a7a) 12%,color-mix(in srgb,var(--gc) 55%,#24064f) 88%,#0000);box-shadow:0 0 30px var(--gc);pointer-events:none}
-.snban span{font:italic 900 46px/1 Nunito,sans-serif;color:#fff;letter-spacing:1px;text-shadow:0 3px 0 #0008,0 0 18px var(--gc);transform:skewX(-10deg);text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
-.snp.a2 .snban{animation:snban 1s cubic-bezier(.2,1.3,.4,1) forwards}
-@keyframes snban{0%{transform:skewY(-9deg) scaleX(0);opacity:0}25%{transform:skewY(-9deg) scaleX(1.15);opacity:1}40%{transform:skewY(-9deg) scaleX(1)}85%{opacity:1;transform:skewY(-9deg) scaleX(1)}100%{opacity:0;transform:skewY(-9deg) scaleX(1) translateY(-60px) scaleY(.4)}}
-.snlab{position:relative;z-index:3;margin-bottom:10px;font:italic 900 20px Nunito,sans-serif;color:#fff;text-shadow:0 0 10px var(--gc),0 2px 0 #000;opacity:0;transform:translateY(20px) skewX(-10deg);text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
-.snp.a4 .snlab{opacity:1;transform:skewX(-10deg);transition:all .4s}
-.snfoot{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:18px;min-height:170px}
-.snhex{width:64px;height:28px;clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%);background:repeating-linear-gradient(60deg,#fff4 0 3px,#0000 3px 7px),linear-gradient(var(--gc),color-mix(in srgb,var(--gc) 50%,#000));opacity:0;transform:scale(.3)}
-.snp.a4 .snhex{opacity:1;transform:none;transition:all .35s cubic-bezier(.2,1.6,.4,1)}.snp.a5 .snhex{opacity:0;height:0;transition:all .2s}
-.snbadge{display:flex;flex-direction:column;align-items:center;padding:6px 30px 8px;transform:skewX(-12deg) scale(.4);opacity:0;background:linear-gradient(color-mix(in srgb,var(--gc) 45%,#1a0b3a),#12062a);border:2px solid var(--gc);box-shadow:0 0 18px var(--gc)}
-.snbadge small{font:italic 800 11px Nunito;color:#e9e3ffcc;letter-spacing:1px;text-transform:uppercase}.snbadge b{font:italic 900 30px Nunito,sans-serif;color:#fff;text-shadow:0 0 12px var(--gc);text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
-.snp.a5 .snbadge{opacity:1;transform:skewX(-12deg);transition:all .4s cubic-bezier(.2,1.6,.4,1)}
-.snsub{margin:0;max-width:300px;text-align:center;color:#fff;font-size:13px;opacity:0}.snp.a5 .snsub{opacity:1;transition:opacity .4s .25s}
-.snok{opacity:0;pointer-events:none;border:2px solid #9fdcff;background:linear-gradient(#3aa0ff,#1458c8);color:#fff;font:italic 900 22px Nunito,sans-serif;padding:8px 34px;transform:skewX(-12deg);box-shadow:0 4px 0 #0a2e6a,0 0 16px #3aa0ff88;cursor:pointer;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
-.snp.a5 .snok{opacity:1;pointer-events:auto;transition:opacity .3s .5s}
 /* ---- Livello Collezione ---- */
 .clh{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 14px 10px;background:linear-gradient(#2a1650,#0000);border-bottom:1px solid #e8b85a44}
 .clh b{padding:0 38px;font:900 19px Nunito,sans-serif;color:#ffd36b;text-shadow:0 2px 0 #5a3a10,0 0 12px #ffb43a66;letter-spacing:.5px;text-transform:uppercase;font-family:Metamorphous,Nunito,sans-serif;font-weight:400;font-synthesis:none;-webkit-text-stroke-width:var(--epw,.035em)}
@@ -2478,13 +2458,24 @@ body:has(.pkov.on .dlw) #modal{z-index:45}#modal .box{position:relative}
 @media (prefers-reduced-motion:reduce){.lcpg,.lcs,.lcray,.lcpl>div{animation:none!important}}
 .lcpl>div{width:136px;text-align:center}.lcpl .dic{display:block;flex:none;overflow:hidden;background-size:cover}.lcpl .dic img{width:100%!important;height:100%!important;object-fit:cover}
 
+/* ---- fusione: cerchio delle gemme e targa ---- */
+.snp{padding:calc(env(safe-area-inset-top) + 12px) 16px calc(env(safe-area-inset-bottom) + 14px);box-sizing:border-box}.snstage{width:min(230px,58vw,31dvh)}
+.snring{position:absolute;left:50%;top:50%;width:min(400px,104vw);height:min(400px,104vw);margin:calc(min(400px,104vw)/-2) 0 0 calc(min(400px,104vw)/-2);color:var(--gc);opacity:0;filter:drop-shadow(0 0 6px var(--gc))}.snp.a1 .snring{opacity:.75;transition:opacity .4s;animation:snrot 16s linear infinite}.snp.a4 .snring{opacity:.3}@keyframes snrot{to{transform:rotate(1turn)}}
+.sngems{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;opacity:0}.sngems i{position:absolute;width:34px;height:38px;margin:-19px -17px;background:linear-gradient(150deg,#fffc,var(--c) 38%,color-mix(in srgb,var(--c) 45%,#000));clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transform:rotate(calc(var(--k)*60deg)) translateY(calc(min(360px,94vw)/-2)) rotate(calc(var(--k)*-60deg))}
+.snp.a1 .sngems{opacity:1;transition:opacity .3s}.snp.a2 .sngems{animation:snrot2 1.05s cubic-bezier(.5,0,.9,.6) forwards}.snp.a2 .sngems i{animation:snin 1.05s cubic-bezier(.6,0,.9,.5) forwards}.snp.a4 .sngems{display:none}@keyframes snrot2{to{transform:rotate(300deg)}}@keyframes snin{to{transform:rotate(calc(var(--k)*60deg)) translateY(-8px) scale(.35);filter:brightness(2.2)}}
+.snfoot{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;max-width:360px;margin-top:26px;min-height:216px}
+.snpl{position:relative;box-sizing:border-box;width:100%;padding:15px 16px 13px;border-radius:20px;border:2px solid var(--gc);background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--gc) 30%,transparent),transparent 72%),linear-gradient(#1d1440f5,#0d0820f8);box-shadow:0 0 20px color-mix(in srgb,var(--gc) 55%,transparent),0 8px 20px #000a;text-align:center;color:#fff;opacity:0;transform:translateY(24px) scale(.94)}.snp.a5 .snpl{opacity:1;transform:none;transition:all .38s cubic-bezier(.2,1.4,.4,1)}
+.snpl small{display:block;font:800 13px Nunito;color:#d9cdf0}.snpl b{display:block;overflow-wrap:anywhere;text-wrap:balance}.snrk{margin:1px 0 3px;font:400 clamp(20px,6.4vw,27px)/1.12 Metamorphous,Nunito,sans-serif;text-transform:uppercase;-webkit-text-stroke-width:.02em;color:var(--gc);filter:brightness(1.2);text-shadow:0 2px 4px #000}.snnm{font:900 21px/1.15 Nunito;text-shadow:0 2px 4px #000}.snnm.l{font-size:18px}.snpl p{margin:5px 0 0;font:700 14px/1.3 Nunito;color:#e6dcfa}
+.snok{width:100%;min-height:56px;border-radius:18px;font:900 18px Nunito;opacity:0;pointer-events:none}.snp.a5 .snok{opacity:1;pointer-events:auto;transition:opacity .3s .25s}
+@media (prefers-reduced-motion:reduce){.snring,.sngems,.sngems i{animation:none!important}.sngems{display:none}}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1229 · aggiornato il 01/01/2027 21:07</div>
+<div id="verTag">v2.1230 · aggiornato il 01/01/2027 21:12</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101210749';if(location.protocol==='file:')return;
+(function(){var B='20270101211210';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4754,7 +4745,7 @@ async function fuseGo(h,line,r,after){const done=[];
  if(r==='all'){let go=1;while(go){go=0;for(let k=0;k<RKMAX;k++)if(canFuse(h,line,k)){doFuse(h,line,k);done.push(k);go=1;break}}}else if(doFuse(h,line,+r))done.push(+r);
  if(!done.length)return;const a=Math.min(...done),t=Math.max(...done)+1;closeModal();
  /* si mostrano le carte che si fondono (rarità di partenza) e la carta che ne esce (rarità successiva) */
- await evoAnim(cardHTML(h,line,t),RK[t].n+'!',`${h.name}: 2 × ${RK[a].k} → ${RK[t].k}${done.length>1?' · '+done.length+' fusioni':''} · tetto livello ${RCAP[t]}`,{from:cardHTML(h,line,a),pair:1,col:RK[t].c,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
+ await evoAnim(cardHTML(h,line,t),RK[t].n,`${done.length>1?done.length+' fusioni':'2 copie fuse'} · tetto livello ${RCAP[t]}`,{name:h.name,from:cardHTML(h,line,a),pair:1,col:RK[t].c,n:2,grade:Math.min(6,t),cl:CLP_H[Math.min(6,t)]});after()}
 function bindFuse(root,h,after){root.querySelectorAll('[data-fuse]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuse[0],b.dataset.fuse.slice(1),after));root.querySelectorAll('[data-fuseall]').forEach(b=>b.onclick=()=>fuseGo(h,b.dataset.fuseall,'all',after))}
 /* scheda del personaggio (si apre toccandolo in Squadra › Personaggi o nell'album):
    carta, mossa suprema, livello (due pulsanti affiancati), costumi posseduti, fusione, ricordi, biografia.
@@ -4805,7 +4796,7 @@ function openItemCard(cid){const x=CARD[cid],id=x.item,it=ITEM[id],n=itemCopies(
  <p class="note inote">Propria classe 100%, altre 50% · Buste: ${x.pack.map(p=>PACKS.find(q=>q.id===p).n.replace('Busta ','')).join(', ')} · ${UIC.ric} ${PTS_COST[x.r]}</p></div>`;
  $('modal').classList.add('on','big','itemd');$('cls').onclick=closeModal;bindOffers($('modalBox'),offers,'i',()=>setTimeout(()=>openItemCard(cid),500));
  $('czoom').onclick=()=>{if(!ITEM_ART.has(id))return;const f=$('fs');f.innerHTML=`<img src="${itemImg(id,k.b?k.b.s||0:0)}" alt="${esc(it.n)}">`;f.classList.add('on')};
- if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),it.n+' · '+RK[ns].n,'Statistiche ×'+ISTAR[ns]+(w?' · equipaggiato su '+w.name:''),{from:fr,pair:1,col:RK[ns].c,n:2,item:1,grade:Math.min(6,ns),cl:CLP_I[Math.min(CLP_I.length-1,ns)]});openItemCard(cid)}}
+ if($('evgo'))$('evgo').onclick=async()=>{const k0=itemEvoCost(id),fr=itemTile(id,{u:k0.p.keep.u,big:1});const r=doEvolveItem(id);if(!r)return;const ns=r.s,w=equippedBy(r.u);closeModal();await evoAnim(itemTile(id,{u:r.u,big:1}),RK[ns].n,'Statistiche ×'+String(ISTAR[ns]).replace('.',',')+(w?' · su '+w.name:' · 2 copie fuse'),{name:it.n,from:fr,pair:1,col:RK[ns].c,n:2,item:1,grade:Math.min(6,ns),cl:CLP_I[Math.min(CLP_I.length-1,ns)]});openItemCard(cid)}}
 
 /* ================= DIAMANTI: la valuta rara =================
    Come nei giochi d'azione e di carte per smartphone ci sono due valute:
@@ -5336,24 +5327,22 @@ function cardReveal(list,o={}){return new Promise(res=>{const ov=$('pkov');let k
 function packResults(got){const ov=$('pkov');ov.onpointerdown=ov.onpointerup=null;const offs=offersFor(got.map(g=>g.card)),evs=[...new Set(got.filter(g=>g.card.t==='hero').map(g=>g.card.hero))].filter(id=>canEvolve(HERO[id]));
  ov.innerHTML=`<div class="moscroll"><div class="sum"><h2>Risultati apertura</h2><div class="sumg">${got.map((g,k)=>`<div class="deal" style="--k:${k}">${cardFace(g.card,{isNew:g.isNew})}</div>`).join('')}</div><p class="note">+5 Punti Busta · totale ${ensureC().pts}${got.filter(g=>g.isNew).length?` · +${got.filter(g=>g.isNew).length} Livello Collezione`:''}</p>${offersHTML(offs,'p')}${evs.length?`<p class="note evnote">Puoi evolvere: ${evs.map(id=>esc(HERO[id].name)).join(', ')} (Carte → tocca la carta → Evolvi)</p>`:''}</div></div><div class="mofoot"><button type="button" class="btn" id="pkok">Ottimo!</button></div>`;
  ov.onclick=null;bindOffers(ov,offs,'p');$('pkok').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';if($('v-summon').classList.contains('on'))renderBuste()}}
-/* ---- evoluzione in stile Marvel Snap: carta inclinata, fascia obliqua con il nome del grado, fulmini,
-   lampo bianco, carta nuova con bordo al neon, distintivo «Grado aumentato» e pulsante «Ottimo!» ---- */
-const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'];
-function bolts(n=5){let out='';for(let b=0;b<n;b++){const sx=Math.random()<.5?-10:110,sy=10+Math.random()*80;let x=sx,y=sy,pts=`${x},${y}`;for(let k=0;k<7;k++){x+=(50-sx)/7+(Math.random()-.5)*14;y+=(Math.random()-.5)*16;pts+=` ${x.toFixed(1)},${y.toFixed(1)}`}
- out+=`<polyline points="${pts}" style="--d:${(b*.13).toFixed(2)}s"/>`}return`<svg class="evbolt" viewBox="0 0 100 100" preserveAspectRatio="none">${out}</svg>`}
+/* ---- fusione: il cerchio delle gemme (01/01/2027, prima era troppo simile a Marvel Snap) ----
+   Le due copie si avvicinano dentro un cerchio runico, sei gemme esagonali girano e si stringono al centro, lampo, carta nuova.
+   Sotto, una targa dritta con rarità, nome e dettagli: i testi vanno a capo e non escono mai dallo schermo.
+   title = rarità (con o.name = nome della carta) oppure, senza o.name, il nome di ciò che si è ottenuto. */
+const GRADEC=['#b9b9c8','#4fd16a','#4a9bff','#b06aff','#ff9a2a','#ff4a5a','#ffffff'],SN_GEM=['#ff4a3a','#ffd21a','#2fa8ff','#39d06a','#b06bff','#ffb03a'];
+const SN_RING=`<svg class="snring" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-width="1.6"/><circle cx="100" cy="100" r="86" stroke-width="5" stroke-dasharray="1.5 6"/><circle cx="100" cy="100" r="78" stroke-width="1"/><path d="M100 22L167.5 139H32.5ZM100 178L32.5 61H167.5Z" stroke-width="1.3"/><path d="M100 22l67.5 39v78L100 178l-67.5-39V61z" stroke-width="1"/></g></svg>`;
 function evoAnim(html,title,sub,o={}){return new Promise(res=>{const el=document.createElement('div');el.className='snp';const g=Math.min(6,o.grade||0),col=o.col||GRADEC[g];
- const big=String(title).replace(/!$/,'').toUpperCase();
- el.style.setProperty('--gc',col);
- el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:26},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
-  <div class="snlab">${esc(big)}!</div>
-  <div class="snstage"><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div>${bolts(6)}</div>
-  <div class="snban"><span>${esc(big)}!</span></div>
-  <div class="snfoot"><div class="snhex"></div><div class="snbadge"><small>${o.pair?'Rarità aumentata':o.item?'Stelle aumentate':o.from?'Grado aumentato':'Ottenuto'}</small><b>${esc(big)}!</b></div><p class="snsub">${esc(sub)}${o.n?` · ${o.n} copie fuse`:''}</p><button type="button" class="snok">Ottimo!</button></div>`;
+ const t=String(title).replace(/!$/,''),name=o.name||t,rk=o.name?t:'';el.style.setProperty('--gc',col);
+ el.innerHTML=`<div class="snbg"></div><div class="snparts">${Array.from({length:22},()=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--y:${(Math.random()*100).toFixed(1)}%;--t:${(1+Math.random()*1.6).toFixed(2)}s;--dl:${(Math.random()*1.2).toFixed(2)}s"></i>`).join('')}</div>
+  <div class="snstage">${SN_RING}<div class="sngems">${SN_GEM.map((c,i)=>`<i style="--k:${i};--c:${c}"></i>`).join('')}</div><div class="sncard">${o.from?(o.pair?`<div class="snold snl">${o.from}</div><div class="snold snr">${o.from}</div>`:`<div class="snold">${o.from}</div>`):''}<div class="snnew">${html}</div><div class="snwhite"></div></div></div>
+  <div class="snfoot"><div class="snpl"><small>${o.pair?'Fusione riuscita':o.from?'Grado aumentato':'Ottenuto'}</small>${rk?`<b class="snrk">${esc(rk)}</b>`:''}<b class="snnm${name.length>22?' l':''}">${esc(name)}</b><p>${esc(sub)}</p></div><button type="button" class="btn snok">Continua</button></div>`;
  document.body.appendChild(el);
  const at=(ms,c)=>setTimeout(()=>el.classList.add(c),ms);
- requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1750,'a4');at(2300,'a5');
+ requestAnimationFrame(()=>el.classList.add('a1'));at(380,'a2');at(1350,'a3');at(1700,'a4');at(2050,'a5');
  const end=()=>{if(!el.isConnected)return;el.classList.add('out');setTimeout(()=>{el.remove();if(o.cl)clGain(o.cl).then(res);else res()},250)};
- el.querySelector('.snok').onclick=e=>{e.stopPropagation();end()};setTimeout(()=>{el.onclick=end},2400)})}
+ el.querySelector('.snok').onclick=e=>{e.stopPropagation();end()};setTimeout(()=>{el.onclick=end},2200)})}
 /* ---- Livello Collezione: ogni evoluzione e ogni carta nuova fanno salire il livello; lungo il percorso ci sono premi ---- */
 const CLP_H=[0,1,2,4,6,8,10],CLP_I=[0,1,2,4],CL_STEP=5;
 const clS=()=>{if(!S.cl)S.cl={xp:0,got:0};return S.cl};
