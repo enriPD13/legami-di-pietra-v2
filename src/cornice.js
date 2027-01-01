@@ -9,7 +9,7 @@ function uiPage(o){const ov=$('pkov'),box=ov.querySelector('.pkbox');if(!box)ret
 
 /* ---- Bottega: una copertina per reparto; la spiegazione sta dietro al «?» ---- */
 const SHOP_CV={h:{t:'Carte personaggio',s:'Copie per le fusioni, ogni settimana diverse',ac:'#ff9a5a',ac2:'#ffe0cc',art:()=>heroArt(HERO.brace)},i:{t:'Equipaggiamento',s:'Armi e armature della settimana',ac:'#6ab8ff',ac2:'#d8ecff',art:()=>'img/rw_item.jpg'},
- c:{t:'Collezione',s:'Illustrazioni, sprite e personaggi per l\'album',ac:'#c08aff',ac2:'#eadcff',art:()=>'img/rw_card2.jpg'},inv:{t:'Vendi dallo zaino',s:'Gli oggetti che non usi diventano oro',ac:'#ffd36b',ac2:'#fff0c4',art:()=>'img/rw_gold.jpg'},
+ c:{t:'Collezione',s:'Nemici e personaggi per l\'album',ac:'#c08aff',ac2:'#eadcff',art:()=>'img/rw_card2.jpg'},inv:{t:'Vendi dallo zaino',s:'Gli oggetti che non usi diventano oro',ac:'#ffd36b',ac2:'#fff0c4',art:()=>'img/rw_gold.jpg'},
  ric:{t:'Ricordi',s:'Speciali mancanti e cornici del badge',ac:'#ff8ac0',ac2:'#ffe0ef',art:()=>'img/rw_card.jpg',n:()=>UIC.ric+'<b>'+spxS().fr+'</b> Frammenti'},deco:{t:'Decori',s:'Bordi e sfondi per la Squadra: solo aspetto',ac:'#ffd21a',ac2:'#fff3b8',art:()=>'img/bg_team.jpg'},
  dia:{t:'Diamanti',s:'Costumi, forzieri e risorse',ac:'#7de3ff',ac2:'#dcf6ff',art:()=>'img/rw_dia.jpg'}};
 function shopWkTx(){const d=7-((new Date().getDay()+6)%7);return'Cambia '+(d===1?'domani':'tra '+d+' giorni')}

@@ -28,7 +28,10 @@ async def m():
   # sprite e illustrazioni: carte diverse; chi aveva lo sprite tiene l'illustrazione, dopo la migrazione vanno per conto loro
   q=await pg.evaluate("c=>__ev(c)","(()=>{const c=ensureC().cards,B=CARDS.filter(x=>x.cat==='best'&&x.il),a=B[30],b=B[40];c[a.id]=2;delete c[b.id];delete c[a.il];delete c[b.il];delete S.ilm;ilMigra();const m=[c[a.il],c[b.il]];grant(b);const s=shopGen().list.filter(o=>o.t==='c');return JSON.stringify([m,!c[b.il],B.length>900,s.filter(o=>CARD[o.id].t==='ill').length,cardFace(a).includes('spr_'),cardFace(CARD[a.il]).includes('ill_')])})()")
   if q!='[[1,null],true,true,3,true,true]':e.append('illustrazioni: '+str(q))
-  await pg.evaluate("c=>{__ev(c)}","show('team');document.querySelector('.atabs [data-a=best]').click();document.querySelector('[data-bsub=ill]').click()");g=await pg.evaluate("[document.querySelectorAll('.bsub button').length,document.querySelectorAll('#team .vacc').length]")
-  if g[0]!=2 or g[1]<20:e.append('album illustrazioni: %s'%g)
+  # bestiario unico: ogni carta una volta sola, illustrazione subito dopo il suo nemico e nella stessa epoca, dicitura nel nome
+  g=await pg.evaluate("c=>__ev(c)","(()=>{const G=albGroups('best').map(g=>g[2]),l=G.flat(),A=CARDS.filter(x=>x.cat==='best'||x.cat==='ill');return JSON.stringify([l.length===A.length&&new Set(l).size===A.length,G.every(g=>g.every((x,i)=>x.cat!=='ill'||(i>0&&g[i-1].il===x.id))),A.filter(x=>!x.n.endsWith(x.cat==='ill'?' · Illustrazione':/spr_/.test(x.img)?' · In battaglia':' · Illustrazione')).length])})()")
+  if g!='[true,true,0]':e.append('bestiario: '+str(g))
+  await pg.evaluate("c=>{__ev(c)}","show('team');document.querySelector('.atabs [data-a=best]').click();document.querySelectorAll('#team [data-acc]')[3].click()");g=await pg.evaluate("[document.querySelectorAll('#team .vacc').length,document.querySelectorAll('#team .bcap').length]")
+  if g[0]<20 or g[1]<4:e.append('album bestiario: %s'%g)
   print('err',e);await b.close()
 asyncio.run(m())

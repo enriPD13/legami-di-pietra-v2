@@ -109,11 +109,11 @@ function albGroups(cat){const list=CARDS.filter(x=>x.cat===cat);
  const ev=list.filter(x=>!used.has(x.id)&&ITEM[x.item].ev),cas=ev.filter(x=>ITEM[x.item].ev==='dadi'),nat=ev.filter(x=>ITEM[x.item].ev!=='dadi');
  if(nat.length)G.push(['evn','Evento · Natale',nat]);if(cas.length)G.push(['evc','Evento · Casinò',cas]);return G}
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){if(cat!=='best'&&cat!=='item')return ra.apply(this,arguments);
- const miss=x=>`<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span><span class="cr">${RAR[x.r].s}</span></div></div>`;
+ const bcap=(x,no)=>x.tg?`<span class="bcap${x.cat==='ill'?' il':''}"><b>${no?'???':esc(x.nb)}</b><small>${x.tg}</small></span>`:'',miss=x=>`<div class="cfig miss"><div class="cc sm miss"><span class="ci-img">?</span><span class="cr">${RAR[x.r].s}</span></div>${bcap(x,1)}</div>`;
  return albGroups(cat).filter(g=>g[2].length).map(([k,n,l])=>{const own=l.filter(hasCard).length,op=accOpen[cat].has(k),done=own===l.length;
   return`<div class="vacc${op?' open':''}"><button type="button" class="vhead" data-acc="${cat}:${k}" aria-expanded="${op}"><span class="vtit sm">${esc(n)}</span>
    <span class="vcnt"><b>${own}</b>/${l.length}</span><span class="vchev" aria-hidden="true">⌄</span>${done?'<span class="vdone">Completata!</span>':''}</button>
-   ${op?(cat==='item'?`<div class="vbody">${itemAlbum(l)}</div>`:`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}</button>`:miss(x)).join('')}</div>`):''}</div>`}).join('')}}
+   ${op?(cat==='item'?`<div class="vbody">${itemAlbum(l)}</div>`:`<div class="albgrid cgrid vbody">${l.map(x=>hasCard(x)?`<button type="button" class="cfig" data-c="${x.id}">${cardFace(x,{small:1,count:1})}${bcap(x)}</button>`:miss(x)).join('')}</div>`):''}</div>`}).join('')}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);$('team').querySelectorAll('[data-acc]').forEach(b=>b.onclick=()=>{const [c,k]=b.dataset.acc.split(':'),s=accOpen[c];s.has(k)?s.delete(k):s.add(k);renderTeam()})}}
 /* bestiario: i nemici dei vecchi capitoli 4-11 della v1 (Roma, Egitto, Grecia, Sengoku…) ora vivono nei mondi bonus B4-B11:
    la carta va nel gruppo del mondo dove il nemico compare davvero, non nell'epoca con lo stesso numero */
@@ -130,9 +130,9 @@ function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.for
 {const c=ensureC();if(c.pts>0){spxS().fr+=c.pts;c.pts=0;save()}}
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra.apply(this,arguments);if(cat!=='best')return h;const D=bestDup(),X=spxS();
  return`<div class="spxtop"><span>${UIC.ric} <b>${X.fr}</b> Frammenti</span><button type="button" class="btn2" id="bestSell"${D.n?'':' disabled'}>Vendi doppioni${D.n?` (${D.n}) · +${D.v}`:''}</button></div>
- <p class="note">I doppioni dei nemici diventano Frammenti di ricordo (sprite: nemico 2, alfa 4, boss 10; illustrazione: 3, 6, 15). Con i Frammenti scambi le carte nel negozio delle buste e compri le Speciali in Bottega › Ricordi.</p>`+h}}
+ <p class="note">I doppioni dei nemici diventano Frammenti di ricordo (in battaglia: nemico 2, alfa 4, boss 10; illustrazione: 3, 6, 15). Con i Frammenti scambi le carte nel negozio delle buste e compri le Speciali in Bottega › Ricordi.</p>`+h}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('bestSell');if(b)b.onclick=()=>{const D=bestDup();if(!D.n)return;
- $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni sprite e di ogni illustrazione resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
+ $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni carta resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
  $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
 /* Budai, il Monaco Ridente (guida dell'Età Assiale, cap. 14): carta speciale come Lumen, Collezionista, Gnocco e Splendore,
    e ritaglio per i dialoghi. Si attiva da solo quando ci sono pt_budai.jpg (carta 400×600) e dlg_budai.png. */
