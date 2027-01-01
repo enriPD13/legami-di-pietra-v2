@@ -2312,10 +2312,10 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1205 · aggiornato il 01/01/2027 15:12</div>
+<div id="verTag">v2.1207 · aggiornato il 01/01/2027 16:22</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270101151200';if(location.protocol==='file:')return;
+(function(){var B='20270101162211';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
