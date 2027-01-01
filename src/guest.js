@@ -34,9 +34,9 @@ function bonusRow(k,i,n){const W=BCH[k];if(!W)return'';const ok=bonusOk(k),L=STA
   <span class="hch">${h?`<i class="bme" style="background-image:url(${heroChibi(h)})"></i>`:''}${bk?`<i style="background-image:url(img/spr_${EN[bk].img}.webp)"></i>`:''}</span>${done?'<span class="hok">✔</span>':''}</button>`}
 function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  const ks=BONUS_ORDER.filter(k=>BCH[k]),open=ks.filter(bonusOk).length;
- ov.innerHTML=`<div class="pkbox gsf hellp bonp"><h2>Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia, 7 livelli e una recluta ciascuno · si aprono avanzando nella storia, in ordine di difficoltà · aperti <b>${open} su ${ks.length}</b></p>
-  <div class="hlad">${ks.slice().reverse().map(k=>bonusRow(k,ks.indexOf(k),ks.length)).join('')}</div>
+ ov.innerHTML=`<div class="pkbox gsf hellp bonp"><h2>Mondi bonus</h2><p class="sub">Luoghi fuori dalla storia, 7 livelli e una recluta ciascuno · si aprono avanzando nella storia, in ordine di difficoltà</p>
+  <div class="hlad">${ks.map(k=>bonusRow(k,ks.indexOf(k),ks.length)).join('')}</div>
   <div class="row2"><button class="btn2" type="button" id="gclose">Chiudi</button></div></div>`;
- ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');
+ ov.classList.add('on');$('gclose').onclick=()=>ov.classList.remove('on');uiPage({close:'gclose',cls:'bnpg',ac:'#ffb648',ac2:'#ffe9bf',bg:'img/bg_map.jpg',right:`<div class="arcd"><small>aperti</small><b>${open} su ${ks.length}</b></div>`});
  ov.querySelectorAll('.brow[data-b]').forEach(b=>b.onclick=()=>{const k=b.dataset.b;if(!bonusOk(k)){toast('Si apre completando il capitolo '+bonusNeed(k));return}ov.classList.remove('on');openBonusMap(k)})}
 {const b=$('orbBattle');if(b)b.onclick=openGuests}

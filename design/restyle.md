@@ -20,12 +20,19 @@ Atlante delle schermate: 50 pagine fotografate e confrontate (script da rifare c
 ## Tappe
 - [x] 0. Prototipo: negozi a moneta propria (`evShop`: Casinò, Natale, Porto).
 - [x] 1. Basi: cornice comune `.arw.uibg` (testata, sfondo del luogo in trasparenza con `--pbg`, accento `--ac`/`--ac2`, pulsanti spenti leggibili, note di due righe che si aprono). Si completa man mano che le pagine ci entrano.
-- [ ] 2. Bottega.
+- [x] 2. Bottega.
 - [x] 3. Casinò (menu: tre schede col padrone di casa, un tocco e si gioca) e Nave (Porto con la Vetraia in copertina e 6 riquadri; tutte le pagine da `navPage`).
-- [ ] 4. Eventi, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, profilo.
-- [ ] 5. Squadra, scheda del personaggio, Carte, Buste.
-- [ ] 6. Vittoria e sconfitta, scheda del livello.
-- [ ] 7. Home (solo ritocchi) e pulizia finale.
+- [x] 4. Eventi, Inferi, Mondi bonus, Missioni, Premi, Trama, Traguardi, profilo.
+- [x] 5. Squadra, scheda del personaggio, Carte, Buste.
+- [x] 6. Vittoria e sconfitta, scheda del livello.
+- [ ] 7. Home lasciata com'era (già forte). Resta la pulizia: togliere da `style.css` le regole vecchie ormai coperte da quelle in fondo.
+
+### Strumenti comuni (`src/cornice.js`)
+- `uiPage({close,t,ac,ac2,bg,right,go,cls})`: porta una vecchia finestra `.pkbox` nella cornice (indietro in alto, pulsante `go` in basso) spostando i nodi, quindi senza ricollegare i pulsanti.
+- `SHOP_CV`/`shpCover`: copertina, colore e «?» di ogni reparto della Bottega. Reparto nuovo = una riga in `SHOP_CV`.
+- Le finestre `.dlw` (Missioni, Premi, Trama) e `.clw` (Livello Collezione) sono pagine intere solo via CSS.
+- Note oltre 130 caratteri: due righe che si aprono al tocco, in automatico.
+- Fine partita: `vcImg` per i premi a riquadri, sfondo del capitolo in `--vbg` (Inferi: il girone).
 
 ## Regole per le pagine nuove
 Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sezione; prezzo sempre leggibile anche se non si può comprare; note di più di 2 righe dietro al «?».

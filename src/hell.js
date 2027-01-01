@@ -89,10 +89,10 @@ function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
  const d=hellDsel(),H=hellS(d),days=7-((new Date().getDay()+6)%7),bc=hellWeekCh(),p=hellChance(d,HELL_N);
  ov.innerHTML=`<div class="pkbox gsf hellp"><h2>Porta degli Inferi</h2>
   <div class="hdiff">${HELL_D.map((D,k)=>`<button type="button" data-hd="${k}" style="--dc:${D.c}"${k===d?' aria-pressed="true"':''}><b>${D.n}</b><small>record ${hellS(k).best}/10</small></button>`).join('')}</div>
-  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · cambiano tra ${days} ${days===1?'giorno':'giorni'} · probabilità di farcela: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
+  <p class="sub"><span>Nemici della settimana: ${esc(chInfo(bc).n)} e dintorni · probabilità di farcela: <b style="color:${HELL_D[d].c}">${hellChanceTxt(p)}</b></span></p>
   <div class="hlad">${Array.from({length:HELL_N},(_,k)=>hellCard(HELL_N-k,H,d)).join('')}</div>
   <p class="sub hft">10 piani di fila · +10% di vita a ogni piano · se perdi riparti dal piano 1${H.clears?` · completata ${H.clears} ${H.clears===1?'volta':'volte'}`:''} · premi ★ una volta a settimana</p>
   <div class="row2"><button class="btn2" type="button" id="hClose">Chiudi</button><button class="btn" type="button" id="hGo" aria-label="Entra, difficoltà ${HELL_D[d].n}, ${HELL_COST} energia">Entra (${HELL_COST} ⚡)</button></div></div>`;
- ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');$('hGo').onclick=hellStartRun;
+ ov.classList.add('on');$('hClose').onclick=()=>ov.classList.remove('on');uiPage({close:'hClose',cls:'hlpg',ac:'#ff7a3a',ac2:'#ffe0c8',bg:'img/inf_banner.jpg',right:`<div class="arcd"><small>cambia tra</small><b>${days} ${days===1?'giorno':'giorni'}</b></div>`});$('hGo').onclick=hellStartRun;
  ov.querySelectorAll('[data-hd]').forEach(b=>b.onclick=()=>{S.hellD=+b.dataset.hd;save();openHell()})}
 {const b=document.querySelector('.o-hell');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Porta degli Inferi: torre settimanale');b.onclick=openHell}}

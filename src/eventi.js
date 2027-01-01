@@ -232,7 +232,7 @@ function openXmas(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointeru
   <div class="xmbtn"><button type="button" class="btn2" id="xmShop">Negozio ❄</button><button type="button" class="btn2" id="xmPk">Apri busta${X.tk?' ('+X.tk+')':' · ❄ '+XM_PK_COST}</button><button type="button" class="btn2" id="xmSk">Costumi</button><button type="button" class="btn2" id="xmRt">Probabilità</button></div>
   <p class="note">Boss: Re dei Topi (livello 6, arriva la Befana) e Babbo Natale (livello 12). Ogni vittoria su Babbo Natale dà una Busta natalizia; la prima per difficoltà anche un pezzo del set natalizio.</p>
   <div class="row2"><button class="btn2" type="button" id="xmClose">Chiudi</button></div></div>`;
- ov.classList.add('on');$('xmClose').onclick=()=>ov.classList.remove('on');
+ ov.classList.add('on');$('xmClose').onclick=openEvents;uiPage({go:'xmGo',t:'Natale al Polo Nord',close:'xmClose',cls:'xmpg',ac:'#7fd0ff',ac2:'#e4f5ff',bg:'img/bg_xm.jpg',right:`<div class="esm"><b class="xmfi">❄</b><b>${X.fio}</b></div>`});
  $('xmGo').onclick=()=>{ov.classList.remove('on');openBonusMap('XN'+d)};$('xmShop').onclick=xmShop;$('xmPk').onclick=xmOpenPack;$('xmSk').onclick=xmSkins;$('xmRt').onclick=xmRates;
  ov.querySelectorAll('[data-xd]').forEach(b=>b.onclick=()=>{xmS().d=+b.dataset.xd;save();openXmas()})}
 
@@ -244,7 +244,7 @@ function openEvents(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointe
    <span class="hch"><i class="bme" style="background-image:url(${A.befanaChibi})"></i><i style="background-image:url(img/spr_${EN.xm_b.img}.webp)"></i></span></button>
    <div class="hrow brow lockd" style="--hc:#2a2140;--hc2:#6a5a8a"><span class="hf">✦</span><span class="hin"><b>Prossimo evento</b><small>In arrivo</small></span></div></div>
   <div class="row2"><button class="btn2" type="button" id="evClose">Chiudi</button></div></div>`;
- ov.classList.add('on');$('evClose').onclick=()=>ov.classList.remove('on');
+ ov.classList.add('on');$('evClose').onclick=()=>ov.classList.remove('on');uiPage({close:'evClose',cls:'evpg',ac:'#ff7ad0',ac2:'#ffe0f4',bg:'img/bg_menu.jpg'});
  const b=ov.querySelector('[data-x="natale"]');b.onclick=()=>{if(!xmActive()){toast('Il Natale al Polo Nord torna il 1° dicembre');return}openXmas()}}
 {const b=document.querySelector('.o-guild');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Eventi a tema');const sp=b.querySelector('span');if(sp)sp.textContent='Eventi';b.onclick=openEvents}}
 
