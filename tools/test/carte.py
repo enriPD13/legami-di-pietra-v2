@@ -5,7 +5,7 @@ URL='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../buil
 # carte della Nave (le reclute dei capitoli bonus fai da te, ch 'K…', per ora restano fuori); e ogni nemico che compare in battaglia deve avere la sua carta nel Bestiario
 CHECK=r"""(()=>{const out=[];const EVOK=new Set(['natale','dadi']);
  CARDS.forEach(c=>{if(c.cat==='off'||c.pack.length)return;
-  if(c.cat==='best')out.push(c.id);
+  if(c.cat==='best'||c.cat==='ill')out.push(c.id);
   else if(c.cat==='hero'&&c.t==='hero'){const h=HERO[c.hero];if(h&&!h.guest&&!h.ev&&!(typeof h.ch==='string'&&/^K/.test(h.ch))&&c.id.startsWith('h:'))out.push(c.id)}
   else if(c.t==='item'){const it=ITEM[c.item];if(it&&!EVOK.has(it.ev))out.push(c.id)}
   else if(/^(k:|ve:|nv:|vs:)/.test(c.id))out.push(c.id)});
@@ -25,5 +25,10 @@ async def m():
   await pg.evaluate("c=>{__ev(c)}","ensureC().cards['c:brace']=1;ensureC().cards['x:brace']=1;save();window.B0=0");n0=await pg.evaluate("c=>__ev(c)","ensureC().cards['h:brace']||0");await pg.reload();await pg.wait_for_timeout(900)
   n1=await pg.evaluate("c=>__ev(c)","ensureC().cards['c:brace']==null&&ensureC().cards['h:brace']")
   if n1!=n0+9:e.append('rimborso Corona/Immersiva: %s -> %s'%(n0,n1))
+  # sprite e illustrazioni: carte diverse; chi aveva lo sprite tiene l'illustrazione, dopo la migrazione vanno per conto loro
+  q=await pg.evaluate("c=>__ev(c)","(()=>{const c=ensureC().cards,B=CARDS.filter(x=>x.cat==='best'&&x.il),a=B[30],b=B[40];c[a.id]=2;delete c[b.id];delete c[a.il];delete c[b.il];delete S.ilm;ilMigra();const m=[c[a.il],c[b.il]];grant(b);const s=shopGen().list.filter(o=>o.t==='c');return JSON.stringify([m,!c[b.il],B.length>900,s.filter(o=>CARD[o.id].t==='ill').length,cardFace(a).includes('spr_'),cardFace(CARD[a.il]).includes('ill_')])})()")
+  if q!='[[1,null],true,true,3,true,true]':e.append('illustrazioni: '+str(q))
+  await pg.evaluate("c=>{__ev(c)}","show('team');document.querySelector('.atabs [data-a=best]').click();document.querySelector('[data-bsub=ill]').click()");g=await pg.evaluate("[document.querySelectorAll('.bsub button').length,document.querySelectorAll('#team .vacc').length]")
+  if g[0]!=2 or g[1]<20:e.append('album illustrazioni: %s'%g)
   print('err',e);await b.close()
 asyncio.run(m())

@@ -304,4 +304,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 01/01/2027: gemma del Livello Collezione ridisegnata (`clHex`, cornice d'oro, numero che si adatta fino a 5 cifre), anche nel banner di Carte.
 - 01/01/2027: fusione alleggerita dopo un crash su iPhone: niente `filter: drop-shadow` larghi su elementi animati (alone = sfumatura ferma `.snglow`), pagina sotto nascosta (`body.infus`), meno particelle.
 - 01/01/2027: icone dei tipi di oggetto di Enrico (Gemini), un solo file `img/eq_tipi.webp` (`slotIc`, `tools/grafica/importa_equip.py`): filtri di Bottega › Zaino, filtri e slot vuoti della Squadra.
-- 01/01/2027: Bestiario con le illustrazioni dei nemici (`bestIll` in cards.js) al posto degli sprite; lo sprite resta in un angolo della carta grande. Mancano le illustrazioni di 43 nemici dei mondi bonus B4-B11.
+- 01/01/2027: mancano le illustrazioni di 43 nemici (mondi bonus B4-B11, mudN, mulinello, macigno).

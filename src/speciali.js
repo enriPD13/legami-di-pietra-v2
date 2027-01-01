@@ -124,15 +124,15 @@ CARDS.filter(x=>x.cat==='best'&&typeof x.ch==='number'&&x.ch>=4&&!/spr_c\d+_/.te
 
 /* ---- Frammenti di ricordo = valuta unica di scambio: i vecchi Punti Busta ◈ diventano Frammenti 1:1;
    i doppioni del Bestiario si vendono dall'Album (si tiene sempre 1 copia) ---- */
-const BEST_SELL={1:2,2:4,3:10};
-function bestDup(){const c=ensureC().cards;let n=0,v=0;CARDS.forEach(x=>{if(x.cat!=='best')return;const k=(c[x.id]||0)-1;if(k>0){n+=k;v+=k*(BEST_SELL[x.r]||2)}});return{n,v}}
-function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.forEach(x=>{if(x.cat==='best'&&(c[x.id]||0)>1)c[x.id]=1});spxS().fr+=D.v;save();toast(`Venduti ${D.n} doppioni: +${D.v} Frammenti di ricordo`);renderTeam()}
+const BEST_SELL={1:2,2:4,3:10},bestVal=x=>x.cat==='ill'?({2:3,3:6,4:15}[x.r]||3):BEST_SELL[x.r]||2,bestCat=x=>x.cat==='best'||x.cat==='ill';
+function bestDup(){const c=ensureC().cards;let n=0,v=0;CARDS.forEach(x=>{if(!bestCat(x))return;const k=(c[x.id]||0)-1;if(k>0){n+=k;v+=k*bestVal(x)}});return{n,v}}
+function bestSell(){const c=ensureC().cards,D=bestDup();if(!D.n)return;CARDS.forEach(x=>{if(bestCat(x)&&(c[x.id]||0)>1)c[x.id]=1});spxS().fr+=D.v;save();toast(`Venduti ${D.n} doppioni: +${D.v} Frammenti di ricordo`);renderTeam()}
 {const c=ensureC();if(c.pts>0){spxS().fr+=c.pts;c.pts=0;save()}}
 {const ra=renderAlbumCards;renderAlbumCards=function(cat){const h=ra.apply(this,arguments);if(cat!=='best')return h;const D=bestDup(),X=spxS();
  return`<div class="spxtop"><span>${UIC.ric} <b>${X.fr}</b> Frammenti</span><button type="button" class="btn2" id="bestSell"${D.n?'':' disabled'}>Vendi doppioni${D.n?` (${D.n}) · +${D.v}`:''}</button></div>
- <p class="note">I doppioni dei nemici diventano Frammenti di ricordo (comune 2, variante 4, boss 10). Con i Frammenti scambi le carte nel negozio delle buste e compri le Speciali in Bottega › Ricordi.</p>`+h}}
+ <p class="note">I doppioni dei nemici diventano Frammenti di ricordo (sprite: nemico 2, alfa 4, boss 10; illustrazione: 3, 6, 15). Con i Frammenti scambi le carte nel negozio delle buste e compri le Speciali in Bottega › Ricordi.</p>`+h}}
 {const ba=bindAlb;bindAlb=function(){ba.apply(this,arguments);const b=$('bestSell');if(b)b.onclick=()=>{const D=bestDup();if(!D.n)return;
- $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni nemico resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
+ $('modalBox').innerHTML=`<h2>Vendi doppioni</h2><p>Vendi <b>${D.n}</b> copie doppie del Bestiario per <b>${D.v}</b> Frammenti di ricordo? Di ogni sprite e di ogni illustrazione resta una copia.</p><div class="row2"><button type="button" class="btn2" id="bsNo">Annulla</button><button type="button" class="btn" id="bsOk">Vendi</button></div>`;
  $('modal').classList.add('on');$('bsNo').onclick=closeModal;$('bsOk').onclick=()=>{closeModal();bestSell()}}}}
 /* Budai, il Monaco Ridente (guida dell'Età Assiale, cap. 14): carta speciale come Lumen, Collezionista, Gnocco e Splendore,
    e ritaglio per i dialoghi. Si attiva da solo quando ci sono pt_budai.jpg (carta 400×600) e dlg_budai.png. */
