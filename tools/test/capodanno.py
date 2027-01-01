@@ -32,5 +32,11 @@ async def m():
       ok+=[await E("!c27On()&&!document.getElementById('c27Btn')")];print('capodanno',k,ok)
       if not all(ok):e.append(k)
       await pg.close()
+    pg=await b.new_page(viewport={'width':390,'height':844});pg.on('pageerror',lambda x:e.append(str(x)));E=lambda c:pg.evaluate("c=>__ev(c)",c)
+    await pg.goto('file://'+os.path.abspath('build/test.html'));await pg.wait_for_timeout(1000);await E("window.__NODRAGON=1;S.dia=1600;shopTab='dia';show('shop');renderShop();0");await pg.wait_for_timeout(300)
+    n=await pg.locator('[data-gala]').count();await pg.locator('[data-gala=nerea]').click();await pg.wait_for_timeout(300)
+    await pg.click('#galBuy');await pg.wait_for_timeout(900);r=[n==4,await E("dia()===100&&cosHas(HERO.nerea,'g')&&cosOf(HERO.nerea)==='g'&&/spr_gala_nerea/.test(heroChibi(HERO.nerea))")]
+    print('gala in bottega',r)
+    if not all(r):e.append('gala')
     print('err',e);await b.close()
 asyncio.run(m())

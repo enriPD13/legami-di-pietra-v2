@@ -9,9 +9,11 @@
 const C27_FROM=new Date(2027,0,1).getTime(),C27_TO=new Date(2027,1,1).getTime(),C27_TIT='Presente nel 2027';
 const c27S=()=>{if(!S.reg27)S.reg27={op:0,ch:''};return S.reg27};
 /* ---- variante Gran Gala (costume 'g') ---- */
+/* le 4 eroine (01/01/2027, scelta di Enrico: ottenerle deve essere semplice) si comprano in Bottega › Diamanti, a prezzo fisso e senza scadenza */
+const GALA_SHOP=['brace','nerea','silvana','aurea'],GALA_COST=1500;
 const C27_GALA=['bramante','nausicaa'],galaArt=id=>ARTF.has('gala_'+id+'Card.jpg')?'img/gala_'+id+'Card.jpg':null,galaChibi=id=>ARTF.has('spr_gala_'+id+'.webp')?'img/spr_gala_'+id+'.webp':null;
 COS.g={n:'Gran Gala',ic:'🥂',b:.07,card:id=>'g:'+id};COS_ORD.push('g');
-C27_GALA.forEach(id=>{if(HERO[id]&&galaArt(id))addCard({id:'g:'+id,t:'hero',r:7,n:HERO[id].name+' · Gran Gala',hero:id,img:galaArt(id),pack:[],cat:'gala',fx:'holo'});
+[...C27_GALA,...GALA_SHOP].forEach(id=>{if(HERO[id]&&galaArt(id))addCard({id:'g:'+id,t:'hero',r:7,n:HERO[id].name+' · Gran Gala',hero:id,img:galaArt(id),pack:[],cat:'gala',fx:'holo'});
  if(SPK[id])SPK['gala_'+id]={...SPK[id],img:ARTF.has('pt_gala_'+id+'.jpg')?'pt_gala_'+id:SPK[id].img}});
 {const ch=cosHas;cosHas=function(h,k){if(k==='g')return!!galaArt(h.id)&&(ensureC().cards['g:'+h.id]||0)>0;return ch.apply(this,arguments)}}
 {const ca=cosArt;cosArt=(h,k)=>k==='g'?galaArt(h.id):ca(h,k)}
@@ -89,3 +91,12 @@ function c27Btn(){const h=document.querySelector('#v-lobby .lob');if(!h)return;l
  b.innerHTML=`<span>🎆</span><b>${!c27S().op?'Regalo 2027':c27S().ch?'Costumi di gala':'Scegli il dono'}</b>`;b.classList.toggle('giu',!!$('xgBtn'))}
 {const rl=renderLobby;renderLobby=function(){const r=rl.apply(this,arguments);try{c27Btn()}catch(e){}return r}}
 c27Btn();setInterval(c27Btn,30000);
+/* ---- Bottega › Diamanti › Gran Gala: si tocca, si vede carta e chibi, si compra; il costume è subito addosso ---- */
+function galaBuyHTML(){const c=ensureC().cards;return`<h3 class="dsec">Gran Gala <small>costumi da sera · sempre disponibili</small></h3>${GALA_SHOP.filter(id=>CARD['g:'+id]).map(id=>{const own=c['g:'+id]>0,on=S.heroes[id].cos==='g';
+ return dCard({n:esc(HERO[id].name),d:`Costume · statistiche +${Math.round(COS.g.b*cosFasc(HERO[id])*100)}%`,bg:galaArt(id),col:CLSC[HERO[id].cls],tag:'Gran Gala',btn:`data-gala="${id}"`,p:own?(on?'Indossato':'Indossa'):GALA_COST.toLocaleString('it-IT')+' 💎'})}).join('')}`}
+function galaOpen(id){const h=HERO[id],ok=dia()>=GALA_COST,m=GALA_COST-dia();$('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><h2>${esc(h.name)} · Gran Gala</h2><div class="galpv"><img src="${galaArt(id)}" alt="Carta"><img src="${galaChibi(id)||heroChibi(h)}" alt="In battaglia"></div>
+ <p class="note">Cambia la carta e l'aspetto in battaglia, e dà +${Math.round(COS.g.b*cosFasc(h)*100)}% alle statistiche quando lo indossa.</p><button type="button" class="btn wide" id="galBuy"${ok?'':' disabled'}>${ok?'Compra':'Mancano '+m.toLocaleString('it-IT')+' 💎'}${ok?' · '+GALA_COST.toLocaleString('it-IT')+' 💎':''}</button><p class="note">Hai ${dia().toLocaleString('it-IT')} 💎</p>`;
+ $('modal').classList.add('on');$('cls').onclick=closeModal;$('galBuy').onclick=async()=>{if(ensureC().cards['g:'+id]>0||!spendDia(GALA_COST))return;const r=grant(CARD['g:'+id]);S.heroes[id].cos='g';save();closeModal();await cardReveal([{card:CARD['g:'+id],isNew:r.isNew,note:'Costume · lo indossa già'}],{title:'Gran Gala',chest:1});$('pkov').classList.remove('on');renderShop()}}
+{const f=renderDiaShop;renderDiaShop=function(){return f().replace('<h3 class="dsec">',()=>galaBuyHTML()+'<h3 class="dsec">')}}
+{const f=bindDiaShop;bindDiaShop=function(){f();$('shop').querySelectorAll('[data-gala]').forEach(b=>b.onclick=()=>{const id=b.dataset.gala,st=S.heroes[id];if(!(ensureC().cards['g:'+id]>0))return galaOpen(id);st.cos=st.cos==='g'?'':'g';save();toast(HERO[id].name+': '+(st.cos?'Gran Gala indossato':'costume tolto'));renderShop()})}}
+NEWS.unshift('🥂 Gran Gala: i costumi da sera di Brace, Nerea, Silvana e Aurea sono in Bottega › Diamanti');
