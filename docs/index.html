@@ -2745,13 +2745,18 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 .icr:not(.coc) .ich{width:118px}.icr:not(.coc) .icn{right:88px}.arw.uibg.infp .arf{background:linear-gradient(#0a040500,#0a0405f2 24%)}.arw.uibg.infp .arbk{background:url(img/inf_m_sigillo.webp) center/100% 100%}.icr:not(.coc) .icn>b{text-wrap:balance}.icr:not(.coc) .ich i{width:48px;margin-left:-11px}@media (max-width:380px){.icn>b{font-size:15.5px}.infp .arh{padding:0 20px}.infp .arh h2{font-size:20px!important}}
 .infov .hcards{flex-wrap:wrap}.infov .hcards>*{flex:0 0 84px;width:84px!important}
 
+/* discesa in corso: cerchio da affrontare acceso, quelli più in basso al buio */
+.icr.lk .icb,.icr.lk .ich{opacity:.42}.icr.lk .icn{opacity:.72}.icr.lk .icf::after{display:none}.icr.now{z-index:4}.icr.now::before{content:"";position:absolute;inset:3px;box-shadow:0 0 18px 4px #ff7a2a,inset 0 0 16px #ff7a2a;animation:ipul 1.7s ease-in-out infinite;pointer-events:none}.icr.now.fr3::before,.icr.now.fr4::before{box-shadow:0 0 18px 4px #7fd0ff,inset 0 0 16px #7fd0ff}.icr.now .icrc{font-size:13.5px;padding:4px 11px 5px;top:-6px}.icr.now .ics b{color:#ffd98a;text-shadow:0 0 9px #ff7a1a}
+.infdf .off{opacity:.45}.arf.run .ihp{margin:0 4px 5px}.iph{display:flex;flex-direction:column;gap:2px;margin:10px 0 7px;font:400 17px/1.1 Metamorphous,Nunito,serif;color:#ffab66}.iph small{font:700 13px/1.2 Nunito;color:#cdb5a2}.ibx .iprz{margin:12px 14px 0}.ibx .ifer+.ifer{margin-top:6px}
+@media (prefers-reduced-motion:reduce){.icr.now::before{animation:none}}
+
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1305 · aggiornato il 02/01/2027 14:04</div>
+<div id="verTag">v2.1307 · aggiornato il 02/01/2027 14:15</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102140419';if(location.protocol==='file:')return;
+(function(){var B='20270102141534';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -6257,9 +6262,11 @@ function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointe
    corrisponde a un tratto della storia (modello PW) e i piani salgono al suo interno; si vince se la squadra è all'altezza,
    con una probabilità che la schermata stima. 10 piani di fila (1 ondata nei piani 1-4, 2 nei piani 5-10), l'ultimo è il boss.
    Nemici e boss cambiano ogni settimana a rotazione regolare tra i capitoli 1-40 (non dipendono dal capitolo raggiunto).
-   La vita della squadra si conserva tra i piani (+10% di cura). Se perdi, ti ritiri o chiudi il gioco, si ricomincia dal piano 1.
-   Ingresso: 6 energia per corsa. Premi:
-   - ogni piano vinto paga subito oro (e diamanti dal piano 6);
+   Tra un piano e l'altro si torna nella voragine (pausa): si prosegue toccando il piano successivo. La vita si conserva (+10% di cura).
+   Una sola discesa alla volta (S.hrun, salvata): difficoltà e piano bloccati, niente «Ritirati», niente abbandono; finisce con la sconfitta o a Cocito.
+   Se il gioco si chiude in battaglia, quel piano riparte con la vita che restava. Ingresso: 6 energia per discesa.
+   Premi, tutti alla fine della discesa (hellClose), anche se si perde:
+   - ogni piano vinto vale oro (e diamanti dal piano 6);
    - il record della settimana sblocca, una volta sola, i premi ai piani 3, 5, 7, 9;
    - completare tutti i 10 piani dà la ricompensa degli Inferi: una carta Variante 1 (rarissima) + 300 diamanti.
    Ogni lunedì la torre cambia composizione e i premi settimanali si azzerano (record e premi ★ separati per difficoltà). */
@@ -6275,13 +6282,15 @@ const HELL_MS={3:{t:'50 💎',g:()=>({k:'dia',v:50*HR_K(),t:50*HR_K()+' Diamanti
  7:{t:'150 💎 + 6 clessidre d\'argento',g:()=>({k:'dia',v:150*HR_K(),t:150*HR_K()+' Diamanti',ic:'dia',tag:'Rara',r:7}),x:()=>{ensureC().whg+=6}},
  9:{t:'Carta eroina + 100 💎',g:()=>{const own=HEROES.filter(owned),h=own[Math.random()*own.length|0];return{card:CARD['h:'+h.id],tag:'Rarissima',r:8}},x:()=>addDia(100*HR_K())},
  10:{t:'Variante 1 + 300 💎',g:()=>{const v=typeof v1Pick==='function'&&v1Pick();return v?{card:v,tag:'Rarissima',r:9}:{k:'dia',v:600,t:'600 Diamanti',ic:'dia',tag:'Rarissima',r:9}},x:()=>addDia(300*HR_K())}};
-function hellAll(){const w=hellWeek();if(!S.hell||S.hell.w!==w||!S.hell.d)S.hell={w,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))};return S.hell}
+let hellFz=null;/* settimana «congelata» mentre si paga una discesa della settimana prima */
+function hellAll(){const w=hellFz!=null?hellFz:hellWeek();if(S.hell&&S.hell.d&&S.hell.w!==w&&HR&&HR.w===S.hell.w&&hellFz==null)HR.H=S.hell;if(!S.hell||S.hell.w!==w||!S.hell.d)S.hell={w,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))};return S.hell}
 /* stato (record, premi ★, completamenti) della difficoltà in corso o scelta */
 function hellS(d){return hellAll().d[d!=null?d:HR&&HR.d!=null?HR.d:hellDsel()]}
 /* capitolo di riferimento: l'ultimo il cui boss è stato battuto */
 function hellRef(){let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if((S.stars[k+'-7']||0)>0)c=Math.max(c,k)});return c}
-const hellOpen=()=>hellRef()>=2;
-let HR=null; /* corsa in corso (solo in memoria: chiudere il gioco la annulla) */
+const hellOpen=()=>hellRef()>=2||!!HR;
+/* discesa in corso, salvata in S.hrun: d difficoltà, f prossimo piano, hp quota di Vita (null = piena), L piani vinti da pagare, w settimana, in 1 = battaglia aperta */
+Object.defineProperty(window,'HR',{configurable:true,get:()=>S&&S.hrun||null,set:v=>{if(v)S.hrun={w:hellWeek(),L:[],in:0,...v};else delete S.hrun}});
 /* bilanciamento sulla squadra reale: più corta (16 ondate invece di 30) ma più dura piano dopo piano.
    Vita dei nemici = mosse volute × danno medio della squadra; attacco = quota della Vita della squadra per colpo. */
 const HELL_W=f=>f<=4?1:2;
@@ -6299,35 +6308,44 @@ function hellBuild(){const w=hellWeek(),bc=hellWeekCh();for(let i=STAGES.length-
    const T=(3.5+.35*(f-1))*(last?1.6:1)*(k===n-1&&!last?1.1:1),hpTot=T*EPB.K*R.atk*.75,sum=src.reduce((a,q)=>a+q.hp,0)||1;
    waves.push(src.map(q=>{const e=EN[q.k]||{},hf=e.boss?.16:e.elite?.1:.06;
     return{...q,hp:Math.max(100,Math.round(hpTot*q.hp/sum/50)*50),atk:Math.max(10,Math.round(hf*dC*2.2*R.hp*(q.cd||2)/10/10)*10),def:e.boss?Math.round(R.atk*.6):e.elite?Math.round(R.atk*.3):0}}))}
-  STAGES.push({ch:'H',dw:bc,id:'hell-'+d+'-'+f,hell:1,hd:d,hf:f,world:'hell',wi:0,boss:f===HELL_N?1:0,at:[50,50],n:'Inferi '+D.n+' · Piano '+f,d:'',par:99,gold:0,exp:0,foe:boss.foe,waves})}})}
+  STAGES.push({ch:'H',dw:bc,id:'hell-'+d+'-'+f,hell:1,hw:w,hd:d,hf:f,world:'hell',wi:0,boss:f===HELL_N?1:0,at:[50,50],n:'Inferi '+D.n+' · Piano '+f,d:'',par:99,gold:0,exp:0,foe:boss.foe,waves})}})}
 /* probabilità stimata di superare un piano: forza della squadra schierata rispetto al punto della storia del piano */
 function hellChance(d,f){const R=hellRef2(),P=pwTeam(hellX(d,f)),r=Math.sqrt((R.atk/P.atk)*(R.hp/P.hp));return Math.max(.02,Math.min(.98,1/(1+Math.exp(-(r-1)*7))))}
 const hellChanceTxt=p=>p>=.85?'Molto alta':p>=.6?'Alta':p>=.35?'Media':p>=.15?'Bassa':'Molto bassa';
 function hellGo(f){const i=STAGES.findIndex(s=>s.id==='hell-'+HR.d+'-'+f);const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
-function hellStartRun(){const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){openEnergy(HELL_COST,hellStartRun);return}
+function hellStartRun(){if(HR){infPage();return}const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){openEnergy(HELL_COST,hellStartRun);return}
  if(!window.__NOENERGY){e.v-=HELL_COST;if(e.v<EN_MAX&&e.v+HELL_COST>=EN_MAX)e.t=Date.now();save();enDraw();qEv('energy',HELL_COST)}
- hellBuild();HR={f:1,hp:null,d:hellDsel()};$('pkov').classList.remove('on');hellGo(1)}
-/* la vita si conserva tra i piani */
-{const ss=startStage;startStage=function(i){const r=ss(i);if(STAGES[i]&&STAGES[i].hell&&HR&&HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*Math.min(1,HR.hp+.1))));return r}}
+ hellBuild();HR={f:1,hp:null,d:hellDsel()};save();$('pkov').classList.remove('on');hellGo(1)}
+/* si prosegue: il piano che tocca, e solo quello */
+function hellNext(){if(!HR)return;if(HR.w!==hellWeek()||HR.in&&HR.hp<=0){infPage();return}if(!STAGES.some(s=>s.id==='hell-'+HR.d+'-'+HR.f))hellBuild();$('over').classList.remove('on');$('pkov').classList.remove('on');hellGo(HR.f)}
+/* la vita si conserva tra i piani; niente «Ritirati» negli Inferi */
+{const ss=startStage;startStage=function(i){const r=ss(i),H=!!(STAGES[i]&&STAGES[i].hell);$('retire').style.display=H?'none':'';if(H&&HR){if(HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*HR.hp)));HR.in=1;HR.hp=team.hp/team.max;save()}return r}}
+/* la vita si salva a ogni turno e quando il gioco va in secondo piano: chiudere non serve a salvarsi */
+const hellKeep=()=>{try{if(stage&&stage.hell&&HR&&HR.in&&team&&team.max){HR.hp=Math.max(0,team.hp/team.max);save()}}catch(e){}};
+{const cw=checkWave;checkWave=async function(){const r=await cw.apply(this,arguments);if(stage&&stage.hell&&team.hp>0)hellKeep();return r}}
+addEventListener('pagehide',hellKeep);document.addEventListener('visibilitychange',()=>{if(document.hidden)hellKeep()});
+/* bottino ancora da incassare: oro, diamanti e premi con la stella dei piani già vinti */
+function hellLoot(){const r={g:0,dia:0,ms:[]};if(!HR)return r;const H=hellS();HR.L.forEach(f=>{r.g+=hellGold(HR.d,f);if(f>=6)r.dia+=5*(HR.d+1);if(HELL_MS[f]&&!H.got[f])r.ms.push(f)});return r}
+/* fine della discesa: si pagano tutti i piani vinti */
+function hellClose(){const r={g:0,dia:0,cp:0,ms:[],L:[]};if(!HR)return r;r.L=HR.L.slice();const old=HR.w!==hellWeek()?HR.w:null;let cur=null;
+ if(old!=null){cur=hellAll();hellFz=old;S.hell=HR.H||{w:old,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))}}
+ try{r.L.forEach(f=>{const p=hellPay(f);r.g+=p.g;r.dia+=p.dia;r.cp+=p.cp;r.ms.push(...p.ms)})}finally{if(old!=null){hellFz=null;S.hell=cur}HR=null;save();setGold()}return r}
 /* oro del piano: oro di un livello del punto della storia del piano × (0,3 + 0,1 × piano) */
 const hellGold=(d,f)=>Math.round(pwGold(hellX(d,f))*(.45+.15*f)/50)*50;
-function hellPay(f){const H=hellS(),out=[];const g=hellGold(HR.d,f);S.gold+=g;out.push(`+${g.toLocaleString('it-IT')} oro`);if(f>=6){addDia(5*(HR.d+1));out.push('+'+5*(HR.d+1)+' 💎')}
- if(f>H.best&&[4,7,10].includes(f)){const n=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(n);out.push(`+${n} ${n>1?'copie':'copia'} per i titolari`)}/* record della settimana: copie per le fusioni */
- const ms=[];if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();ms.push({k,o})}H.best=f}
- if(f===HELL_N){H.clears++;if(H.clears>1){addDia(100*(HR.d+1));out.push('+'+100*(HR.d+1)+' 💎 (torre ripetuta)')}}
- save();setGold();return{out,ms}}
-{const fi=finish;finish=function(win,retired){if(!(stage&&stage.hell))return fi(win,retired);busy=true;const f=stage.hf,box=$('overIn');
- infOv(f);if(!win){HR=null;box.innerHTML=infEndHTML('lose',{f,ret:retired,best:hellS().best});
-  $('over').classList.add('on');$('hOut').onclick=()=>{show('lobby')};$('hAgain').onclick=()=>{$('over').classList.remove('on');hellStartRun()};return}
- HR.hp=team.hp/team.max;const p=hellPay(f),end=f===HELL_N;
- box.innerHTML=infEndHTML('win',{f,hp:HR.hp,p});
- $('over').classList.add('on');
- if(end){HR=null;$('hOut').onclick=()=>show('lobby')}else{$('hNext').onclick=()=>{HR.f=f+1;$('over').classList.remove('on');hellGo(f+1)};$('hQuit').onclick=()=>{HR=null;show('lobby')}}}}
+function hellPay(f){const H=hellS(),r={g:hellGold(HR.d,f),dia:0,cp:0,ms:[]};S.gold+=r.g;if(f>=6)r.dia+=5*(HR.d+1);
+ if(f>H.best&&[4,7,10].includes(f)){r.cp=Math.max(1,Math.round(.08*cpNeed(pwNow())));cpGive(r.cp)}/* record della settimana: copie per le fusioni */
+ if(f>H.best){for(let k=H.best+1;k<=f;k++)if(HELL_MS[k]&&!H.got[k]){H.got[k]=1;const o=HELL_MS[k].g();wishGive(o);if(HELL_MS[k].x)HELL_MS[k].x();r.ms.push({k,o})}H.best=f}
+ if(f===HELL_N){H.clears++;if(H.clears>1)r.dia+=100*(HR.d+1)}/* torre ripetuta */
+ if(r.dia)addDia(r.dia);save();setGold();return r}
+{const fi=finish;finish=function(win,retired){if(!(stage&&stage.hell))return fi(win,retired);if(!HR)return;busy=true;const f=stage.hf,box=$('overIn'),end=win&&f===HELL_N;infOv(f);HR.in=0;
+ if(win){HR.L.push(f);if(!end){const a=team.hp/team.max;HR.f=f+1;HR.hp=Math.min(1,a+.1);save();box.innerHTML=infEndHTML('win',{f,hp:a,p:hellLoot()});$('over').classList.add('on');$('hNext').onclick=()=>{show('lobby');infPage()};return}}
+ const d=HR.d,p=hellClose();box.innerHTML=infEndHTML(end?'end':'lose',{f,p,best:hellS(d).best});$('over').classList.add('on');
+ $('hOut').onclick=()=>show('lobby');if(!end)$('hAgain').onclick=()=>{show('lobby');infPage()}}}
 /* altezza da inquadrare nello sfondo di ogni piano (pagina in inferi_ui.js) */
 const HELL_BP=[27,38,32,43,30,30,33,44,47,33];
 function openHell(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  if(!hellOpen()){toast('La Porta degli Inferi si apre dopo aver battuto il boss del mondo 2');return}
- if(!STAGES.some(s=>s.hell&&s.hd!=null))hellBuild();
+ hellBuild();
  infPage(1)}/* la pagina è in inferi_ui.js */
 {const b=document.querySelector('.o-hell');if(b){b.classList.remove('soon');b.removeAttribute('data-soon');b.setAttribute('aria-label','Porta degli Inferi: torre settimanale');b.onclick=openHell}}
 
@@ -8823,7 +8841,7 @@ const GUIDE=[
   ['📖','Storia','104 capitoli: il prologo (1-3), poi epoche storiche e capitoli fantastici alternati, ognuno di 7 livelli con il boss alla fine. Alcuni dialoghi chiedono una scelta che cambia la storia; nel menu Trama rivedi capitoli e ricordi.'],
   ['♻️','Nuovo ciclo','Finita la storia si può ricominciare: nemici +15% a ogni ciclo, oro ed esperienza +25%.'],
   ['🌍','Mondi bonus','In Battaglia: i mondi del primo gioco, gli ospiti da sfidare e i capitoli «fai da te».'],
-  ['🔥','Porta degli Inferi','Torre settimanale di 10 piani in 3 difficoltà, 6 energia per corsa. La vita resta tra un piano e l\'altro (+10% di cura); se perdi ricominci dal piano 1. Oro a ogni piano, premi del record ai piani 3, 5, 7 e 9, e una ricompensa speciale in cima. Cambia ogni lunedì.'],
+  ['🔥','Porta degli Inferi','Torre settimanale di 10 piani in 3 difficoltà, 6 energia per corsa. Dopo ogni piano si torna nella voragine; la vita resta (+10% di cura). Una discesa cominciata si finisce, a Cocito o con una sconfitta: i premi dei piani superati arrivano alla fine. Premi del record ai piani 3, 5, 7 e 9, e una ricompensa speciale in cima. Cambia ogni lunedì.'],
   ['🐉','Il drago Splendore','Fai 3 stelle in tutti i 7 livelli di un capitolo (le sette stelle del dragone): Splendore appare e ti fa scegliere una carta tra tre coperte.'],
   ['🎲','Non t\'arrabbiare','Il tavolo di Rubina, la Dama dei Dadi (pulsante «Dadi»): porta le 4 pedine all\'arrivo prima dei suoi 3 avversari. Lanci: 1 ogni 2 ore e dai forzieri delle missioni. Ogni vittoria dà un premio a caso; le fiches si spendono nel suo negozio.'],
   ['🎄','Eventi','Eventi a tempo dal pulsante «Eventi», come Natale al Polo Nord (dicembre-gennaio): livelli propri, valuta, negozio e premi esclusivi.']]},
@@ -10578,8 +10596,8 @@ const INF_INTRO=[
  ['caronte','… Sempre la stessa frase. Salite, salite.'],
  ['dante','Maestro, io me lo ricordavo più grande. E più buio. No, è buio abbastanza.'],
  ['virgilio','Benvenuti alla Porta degli Inferi. Io sono Virgilio, lui è Dante: ci siamo già passati, e vi faremo da guida.'],
- ['virgilio','Dieci piani: l\'Antinferno e i nove cerchi. Si scende tutto d\'un fiato. Le ferite restano tra un piano e l\'altro, con un po\' di cura.'],
- ['dante','E se si perde, si ricomincia da capo. Me l\'ha spiegato lui la prima volta, e non mi è piaciuto nemmeno allora.'],
+ ['virgilio','Dieci piani: l\'Antinferno e i nove cerchi. Tra uno e l\'altro si riprende fiato, ma le ferite restano, e una discesa cominciata si finisce: niente ritirate.'],
+ ['dante','E se si perde, si ricomincia da capo, con i premi dei piani già vinti. Me l\'ha spiegato lui la prima volta, e non mi è piaciuto nemmeno allora.'],
  ['virgilio','Ogni lunedì i dannati cambiano. I premi con la stella si prendono una volta a settimana per difficoltà, e in fondo a Cocito c\'è la ricompensa più rara.'],
  ['lumen','Scusate, scusate! Le guide di questa squadra sono io. Gufo, piume, saggezza: è scritto nel contratto.'],
  ['virgilio','Allora ci divideremo il lavoro, amico pennuto. Tu sopra la terra, io sotto.'],
@@ -10612,7 +10630,6 @@ const INF_CER=[
  [[['dante','Fa freddo… freddissimo. Non doveva essere tutto fuoco, l\'Inferno?'],['virgilio','Cocito è ghiaccio. Il fondo, dove stanno i traditori. E il più forte di tutti vi aspetta qui.']],
   [['virgilio','Ultimo passo. Dopo questo, c\'è solo la strada verso le stelle.'],['dante','Allora sbrighiamoci: mi si stanno gelando i piedi.']]]];
 const INF_LOSE=[['virgilio','Non è vergogna cadere, qui. È vergogna non rialzarsi.'],['dante','La prima volta sono svenuto anch\'io. Due volte, anzi.'],['virgilio','Riprendete fiato. La porta resta aperta.'],['dante','Torniamo su a fare scorta di coraggio, e riproviamo.']];
-const INF_QUIT=[['virgilio','«Non ragioniam di lor, ma guarda e passa.» Torneremo un\'altra volta.']];
 const INF_END=[['dante','«E quindi uscimmo a riveder le stelle.» Maestro, l\'ho scritta io, questa.'],['virgilio','Lo so, Dante. Ce lo ripeti ogni volta.']];
 /* riga di una guida nella schermata di fine (non blocca) */
 const infLine=([k,t])=>`<div class="infsay ${SPK[k].side}">${portrait(k)}<p><b>${esc(SPK[k].n)}</b>${esc(t).replace(/«([^»]+)»/g,'<q class="cit">$1</q>')}</p></div>`;
@@ -10627,10 +10644,9 @@ const infTalk=lines=>infOff()?Promise.resolve():playDialog(lines);
  if(!infOff()&&!I.cw.f[f]){I.cw.f[f]=1;I.n=(I.n||0)+1;save();await infTalk(INF_CER[f-1][I.n%INF_CER[f-1].length])}return hg(f)}}
 /* fine della corsa: una frase delle guide */
 {const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,r=fi(win,retired);if(!hell)return r;const box=$('overIn');if(!box)return r;
- const L=win?null:retired?INF_QUIT[0]:infPick(INF_LOSE);
+ const L=win?null:infPick(INF_LOSE);
  if(L)box.querySelector('h2').insertAdjacentHTML('afterend',infLine(L));
  if(win&&f===HELL_N){box.querySelector('h2').insertAdjacentHTML('afterend',INF_END.map(infLine).join(''))}
- const q=$('hQuit');if(q){const o=q.onclick;q.onclick=()=>{if(infOff())return o();infTalk(INF_QUIT).then(o)}}
  return r}}
 /* carte Speciali delle guide */
 const INF_CARDS=[['caronte','Caronte'],['virgilio','Virgilio'],['dante','Dante'],['discesa','La discesa']];
@@ -10638,8 +10654,7 @@ INF_CARDS.forEach(([k,n])=>{if(ARTF.has('inf_'+k+'_carta.jpg'))addCard({id:'inf:
 if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='inf'))SPX_G.push(['inf','Guide degli Inferi']);
 const infCard=k=>{const I=infS();if(!I.cards)I.cards={};if(I.cards[k]||!CARD['inf:'+k]||typeof spxGet!=='function')return;I.cards[k]=1;spxGet('inf:'+k,1)};
 {const oh=openHell;openHell=async function(){const r=await oh();if(hellOpen()&&infS().intro)infCard('caronte');return r}}
-{const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,d=HR&&HR.d,r=fi(win,retired);
- if(hell&&win){if(f>=5)infCard('virgilio');if(f===HELL_N){infCard('dante');if(d===2)infCard('discesa')}}return r}}
+{const hc=hellClose;hellClose=function(){const d=HR&&HR.d,r=hc.apply(this,arguments),m=Math.max(0,...r.L);if(m>=5)infCard('virgilio');if(m===HELL_N){infCard('dante');if(d===2)infCard('discesa')}return r}}
 /* sfondi di battaglia dei piani: bg_inf_<piano>.jpg (da inf_bg<piano>.png), se ci sono */
 {const hb=hellBuild;hellBuild=function(){const r=hb.apply(this,arguments);STAGES.forEach(s=>{if(!s.hell)return;const k='inf_'+s.hf;if(!ARTF.has('bg_'+k+'.jpg'))return;s.bgv=k;
  if(typeof WBG!=='undefined'&&!WBG[k]){WBG[k]=new Image();WBG[k].dataset.src='img/bg_'+k+'.jpg'}});return r}}
@@ -10659,51 +10674,65 @@ const infTx=t=>esc(t).replace('Carta eroina','Eroina').replace(/clessidre d&#39;
 const infFr=f=>f<=3?1:f<=6?2:f<=9?3:4;/* cornice: brace, sangue, livida, ghiaccio */
 const infCerN=f=>HELL_CER[f-1],infIn=f=>['nell\'Antinferno','nel Limbo','tra i Lussuriosi','tra i Golosi','tra gli Avari','nello Stige','a Dite','tra i Violenti','a Malebolge','a Cocito'][f-1];
 /* una guida commenta: record, boss, prossimo premio, tempo che resta */
-function infSay(d,H,p,days){const b=infBoss(),L=[],nx=Object.keys(HELL_MS).map(Number).find(f=>!H.got[f]);
+/* durante una discesa: la pausa tra un piano e l'altro */
+function infSayRun(){const f=HR.f,hp=HR.hp==null?1:HR.hp,c=infCerN(f),L=[];
+ if(HR.in)return['virgilio','La battaglia è rimasta a metà. Gli Inferi non perdonano: si riprende da qui, con le ferite che avevate.'];
+ if(f===HELL_N)L.push(['dante',`Sento freddo ai piedi. Vuol dire che manca solo ${infBoss()}.`],['virgilio','Ultimo gradino. Dopo, soltanto le stelle.']);
+ else L.push(['virgilio',`Riprendete fiato. Più in basso ci aspettano solo guai, e i guai sanno aspettare.`],['dante',`Prossima fermata: ${c}. Io intanto mi siedo su questo sasso. È un sasso, vero?`],['virgilio','Si riposa, ma non si torna su: una discesa cominciata si finisce.']);
+ L.push(hp<.35?['dante','Siamo messi maluccio. Maestro, c\'è un cerchio dedicato ai cerotti?']:hp>.8?['virgilio','Siete ancora in forze. Il bottino cresce: portiamolo fino in fondo.']:['dante','Qualche graffio, niente di epico. Nel libro lo racconterò peggio.']);
+ return infOff()?L[0]:infPick(L)}
+function infSay(d,H,p,days){if(HR)return infSayRun();const b=infBoss(),L=[],nx=Object.keys(HELL_MS).map(Number).find(f=>!H.got[f]);
  if(H.best>=HELL_N)L.push(['dante','Anche questa è fatta. Maestro, per tornare su c\'è un\'altra scala, vero?'],['virgilio','Il fondo l\'avete già visto. Chi ci torna, ora, lo fa per allenarsi o per vantarsi.']);
  else{if(!H.best)L.push(['virgilio','Dieci cerchi in una sola discesa. Il primo passo è il più facile: gli altri vengono da soli.'],['dante','Prima volta questa settimana? Io intanto affilo la penna. E chiudo un occhio.']);
-  else L.push(['dante',`Siamo arrivati fino ${infIn(H.best)}. L'ho segnato sul taccuino, accanto a una macchia di paura.`],['virgilio',`Da ${infCerN(H.best)} in giù è terra nuova. Scendiamo con calma.`]);
+  else L.push(['dante',`Siamo arrivati fino ${infIn(H.best)}. L'ho segnato sul taccuino, accanto a una macchia di paura.`],['virgilio',`L'ultima volta ci siamo fermati ${infIn(H.best)}. Più sotto è terra nuova: scendiamo con calma.`]);
   L.push(p<.35?['virgilio',`${b} ci aspetta sul fondo, e oggi è più forte di noi. Allenatevi: la porta non scappa.`]:p>=.85?['dante',`${b} sta tremando. O forse sono io. Comunque andiamo, prima che passi.`]:['virgilio',`In fondo c'è ${b}. Ce la possiamo fare, se nessuno fa l'eroe.`]);
   if(nx&&nx>H.best)L.push(['virgilio',`Il prossimo premio con la stella è ${infIn(nx)}. Vale la discesa.`])}
  if(days<=1)L.push(['dante','Domani i dannati fanno il cambio turno. Se volete i premi di questa settimana, è oggi.']);
  if(infOff())return L[0];return infPick(L)}
 /* un cerchio della voragine */
-function infCer(f,H,d){const last=f===HELL_N,ks=infKs(d,f),bk=ks.find(q=>EN[q.k].boss),sh=last&&bk?[bk]:ks.filter(q=>!EN[q.k].boss).slice(0,f>=4?2:3),ok=H.best>=f,rw=infRw(f,d),got=H.got[f];
- return`${f>1?`<i class="ifog" style="--i:${f}" aria-hidden="true"></i>`:''}<button type="button" class="icr fr${infFr(f)}${ok?' ok':''}${last?' coc':''}" data-cer="${f}" style="--w:${last?100:100-(f-1)*3}%;--bp:${last?34:HELL_BP[f-1]}%;--i:${f}" aria-label="${last?'Piano finale: ':'Piano '+f+': '}${infCerN(f)}${ok?', superato':''}">
+function infCer(f,H,d){const last=f===HELL_N,ks=infKs(d,f),bk=ks.find(q=>EN[q.k].boss),sh=last&&bk?[bk]:ks.filter(q=>!EN[q.k].boss).slice(0,f>=4?2:3),run=!!HR,ok=run?f<HR.f:H.best>=f,now=run&&f===HR.f,lk=run&&f>HR.f,rw=infRw(f,d),got=H.got[f];
+ return`${f>1?`<i class="ifog" style="--i:${f}" aria-hidden="true"></i>`:''}<button type="button" class="icr fr${infFr(f)}${ok?' ok':''}${now?' now':''}${lk?' lk':''}${last?' coc':''}" data-cer="${f}" style="--w:${last?100:100-(f-1)*3}%;--bp:${last?34:HELL_BP[f-1]}%;--i:${f}" aria-label="${last?'Piano finale: ':'Piano '+f+': '}${infCerN(f)}${ok?', superato':now?', tocca per combattere':lk?', ancora chiuso':''}">
   <span class="icb" style="background-image:linear-gradient(90deg,#070304e8,#070304a6 38%,#07030422 68%),url(img/bg_inf_${f}.jpg)"></span><span class="ich">${sh.map(q=>`<i style="background-image:url(img/spr_${EN[q.k].img}.webp?v=21)"></i>`).join('')}</span><span class="icf" aria-hidden="true"></span>
-  <span class="ics${ok?' on':''}"><b>${f}</b></span><span class="icn"><b>${infCerN(f)}</b>${last&&bk?`<small>${esc(EN[bk.k].n)}</small>`:''}<span class="icw${rw.star?' st':''}${got?' got':''}">${rw.star?`<u class="noemo">${got?'✓':'★'}</u>`:''}<span>${infTx(rw.t)}</span></span></span>${H.best===f&&!last?'<em class="icrc">record</em>':''}</button>`}
+  <span class="ics${ok?' on':''}"><b>${f}</b></span><span class="icn"><b>${infCerN(f)}</b>${last&&bk?`<small>${esc(EN[bk.k].n)}</small>`:''}<span class="icw${rw.star?' st':''}${got?' got':''}">${rw.star?`<u class="noemo">${got?'✓':'★'}</u>`:''}<span>${infTx(rw.t)}</span></span></span>${now?'<em class="icrc">Combatti</em>':!run&&H.best===f&&!last?'<em class="icrc">record</em>':''}</button>`}
 /* la porta: due battenti con la scritta, si aprono sulla voragine; un tocco la salta */
 let infDoor=0;
 function infGate(box){if(window.__NTFAST||infOff()||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const q=infDoor++?' quick':'',e=document.createElement('div');e.className='igate'+q;
  e.innerHTML='<i class="igl"></i><div class="l"><p>Lasciate ogne speranza,</p></div><div class="r"><p>voi ch\'intrate</p></div>';const end=()=>{if(e.isConnected)e.remove()};e.onclick=end;box.appendChild(e);setTimeout(end,q?1150:2700)}
-function infPage(gate){const ov=$('pkov'),d=hellDsel(),H=hellS(d),days=7-((new Date().getDay()+6)%7),p=hellChance(d,HELL_N),[gk,gt]=infSay(d,H,p,days),sc=!gate&&ov.querySelector('.infp .arb')?ov.querySelector('.infp .arb').scrollTop:0;
+/* premi come etichette; o.ms: numeri dei piani o premi già estratti */
+function infPrz(p,d){const o=[];if(p.g)o.push(`<li>${dfmt(p.g)} oro</li>`);if(p.dia)o.push(`<li>${p.dia} 💎</li>`);if(p.cp)o.push(`<li>${p.cp} ${p.cp>1?'copie':'copia'} per i titolari</li>`);
+ p.ms.forEach(m=>o.push(`<li class="st">★ ${typeof m==='number'?infTx(infRw(m,d).t):esc(m.o.card?m.o.card.n:m.o.t)}</li>`));return o.length?`<ul class="iprz">${o.join('')}</ul>`:''}
+const infHp=(a,add)=>{const hp=Math.round(a*100),n=add?Math.min(10,100-hp):0;return`<div class="ihp" role="img" aria-label="Vita della squadra ${hp}%${n?', più '+n+'% di cura':''}"><b>♥ ${hp}%</b><i><i style="width:${hp}%"></i>${n?`<u style="left:${hp}%;width:${n}%"></u>`:''}</i>${n?`<small>+${n}%</small>`:''}</div>`};
+function infPage(gate){let late=null;if(HR&&(HR.w!==hellWeek()||HR.in&&HR.hp<=0)){late={w:HR.w!==hellWeek(),d:HR.d,p:hellClose()};gate=0}if(!STAGES.some(s=>s.hell&&s.hw===hellWeek()))hellBuild();
+ const ov=$('pkov'),d=HR?HR.d:hellDsel(),lt=HR&&hellLoot(),H=hellS(d),days=7-((new Date().getDay()+6)%7),p=hellChance(d,HELL_N),[gk,gt]=infSay(d,H,p,days),sc=!gate&&ov.querySelector('.infp .arb')?ov.querySelector('.infp .arb').scrollTop:0;
  ov.innerHTML=`<div class="arw uibg infp" style="--ac:#ff7a3a;--ac2:#ffe0c8;--pbg:url(img/inf_banner.jpg)"><div class="arh"><button type="button" class="arbk" id="hClose" aria-label="Chiudi">‹</button><h2>Inferi</h2><button type="button" class="esq" id="infQ" aria-label="Regole della Porta degli Inferi"></button><div class="infd"><small>cambia tra</small><b>${days} ${days===1?'giorno':'giorni'}</b></div></div>
- <div class="arb"><div class="infdf" role="tablist">${HELL_D.map((D,k)=>`<button type="button" role="tab" data-hd="${k}" aria-selected="${k===d}"><b>${D.n}</b><small>${hellS(k).best>=HELL_N?'completata':'record '+hellS(k).best+'/10'}</small></button>`).join('')}</div>
+ <div class="arb"><div class="infdf" role="tablist">${HELL_D.map((D,k)=>`<button type="button" role="tab" data-hd="${k}" aria-selected="${k===d}"${HR&&k!==d?' class="off" aria-disabled="true"':''}><b>${D.n}</b><small>${HR&&k===d?'in corso':hellS(k).best>=HELL_N?'completata':'record '+hellS(k).best+'/10'}</small></button>`).join('')}</div>
  <div class="infg">${portrait(gk)}<p><b>${esc(SPK[gk].n)}</b>${esc(gt)}</p></div>
  <div class="infv"><i class="ichn l"></i><i class="ichn r"></i>${Array.from({length:HELL_N},(_,k)=>infCer(k+1,H,d)).join('')}<div class="ismk" aria-hidden="true">${[...Array(10)].map((_,i)=>`<i style="--x:${(i*37+11)%97}%;--d:${6+i%5}s;--l:${-(i*1.3).toFixed(1)}s"></i>`).join('')}</div></div></div>
  <div class="iemb" aria-hidden="true">${[...Array(12)].map((_,i)=>`<i style="--x:${(i*29+7)%98}%;--d:${5+(i*7)%6}s;--l:${-(i*.9).toFixed(1)}s;--s:${2+i%3}px"></i>`).join('')}</div>
- <div class="arf"><p>Probabilità di arrivare in fondo: <b>${hellChanceTxt(p)}</b></p><button type="button" class="ifer" id="hGo" aria-label="Scendi, difficoltà ${HELL_D[d].n}, ${HELL_COST} energia"><b>Scendi</b><small>${HELL_COST} ⚡</small></button></div></div>`;
- ov.classList.add('on');if(sc)ov.querySelector('.arb').scrollTop=sc;$('hClose').onclick=()=>{ov.classList.remove('on');ov.innerHTML=''};$('hGo').onclick=hellStartRun;$('infQ').onclick=infHelp;
- ov.querySelectorAll('[data-hd]').forEach(b=>b.onclick=async()=>{const I=infS();if(+b.dataset.hd===2&&!I.hard&&!infOff()){I.hard=1;save();await infTalk(INF_HARD)}S.hellD=+b.dataset.hd;save();infPage()});
- ov.querySelectorAll('[data-cer]').forEach(b=>b.onclick=()=>infSheet(+b.dataset.cer));if(gate)infGate(ov.querySelector('.infp'))}
+ ${HR?`<div class="arf run">${infHp(HR.hp==null?1:HR.hp)}<p>${lt.g?`Bottino, a fine discesa: <b>${dfmt(lt.g)} oro${lt.dia?' · '+lt.dia+' 💎':''}${lt.ms.length?' · '+lt.ms.length+' ★':''}</b>`:'I premi arrivano a fine discesa'}</p><button type="button" class="ifer" id="hGo" aria-label="Affronta il piano ${HR.f}: ${infCerN(HR.f)}"><b>${HR.in?'Riprendi':'Affronta'} il piano ${HR.f}</b></button></div></div>`:`<div class="arf"><p>Probabilità di arrivare in fondo: <b>${hellChanceTxt(p)}</b></p><button type="button" class="ifer" id="hGo" aria-label="Scendi, difficoltà ${HELL_D[d].n}, ${HELL_COST} energia"><b>Scendi</b><small>${HELL_COST} ⚡</small></button></div></div>`}`;
+ ov.classList.add('on');const nw=ov.querySelector('.icr.now'),ab=ov.querySelector('.arb');if(sc)ab.scrollTop=sc;else if(nw)ab.scrollTop+=nw.getBoundingClientRect().top-ab.getBoundingClientRect().top-(ab.clientHeight-nw.offsetHeight)*.45;$('hClose').onclick=()=>{ov.classList.remove('on');ov.innerHTML=''};$('hGo').onclick=HR?hellNext:hellStartRun;$('infQ').onclick=infHelp;
+ ov.querySelectorAll('[data-hd]').forEach(b=>b.onclick=async()=>{if(HR){if(+b.dataset.hd!==d)toast('Prima si finisce la discesa in corso');return}const I=infS();if(+b.dataset.hd===2&&!I.hard&&!infOff()){I.hard=1;save();await infTalk(INF_HARD)}S.hellD=+b.dataset.hd;save();infPage()});
+ ov.querySelectorAll('[data-cer]').forEach(b=>b.onclick=()=>infSheet(+b.dataset.cer));if(gate)infGate(ov.querySelector('.infp'));
+ if(late)infBox(`<h3>${late.w?'La settimana è finita':'Siete caduti'}</h3><p class="itx">${late.w?'I dannati hanno fatto il cambio turno e la vostra discesa si è chiusa.':'La discesa si è chiusa con la sconfitta.'} ${late.p.L.length?'Ecco i premi dei piani superati.':'Nessun piano superato, nessun premio.'}</p>${infPrz(late.p,late.d)}`)}
 /* finestra di pietra dentro la pagina */
-function infBox(html,cls){const w=document.querySelector('.infp');if(!w)return;const e=document.createElement('div');e.className='ibox '+(cls||'');e.innerHTML=`<div class="ibx">${html}<button type="button" class="ifer" data-x><b>Chiudi</b></button></div>`;const cl=()=>e.remove();e.onclick=v=>{if(v.target===e||v.target.closest('[data-x]'))cl()};w.appendChild(e)}
-function infSheet(f){const d=hellDsel(),H=hellS(d),ks=infKs(d,f),rw=infRw(f,d),n=HELL_W(f),hp=hellChance(d,f),old=[HELL_MS[f]&&H.got[f]?'premio con la stella già preso questa settimana':''].filter(Boolean);
+function infBox(html,cls,go){const w=document.querySelector('.infp');if(!w)return;const e=document.createElement('div');e.className='ibox '+(cls||'');e.innerHTML=`<div class="ibx">${html}${go?`<button type="button" class="ifer" data-go><b>${go[0]}</b></button>`:''}<button type="button" class="ifer${go?' sec':''}" data-x><b>Chiudi</b></button></div>`;if(go)e.querySelector('[data-go]').onclick=()=>{e.remove();go[1]()};const cl=()=>e.remove();e.onclick=v=>{if(v.target===e||v.target.closest('[data-x]'))cl()};w.appendChild(e)}
+function infSheet(f){const d=HR?HR.d:hellDsel(),H=hellS(d),ks=infKs(d,f),rw=infRw(f,d),n=HELL_W(f),hp=hellChance(d,f),old=[HELL_MS[f]&&H.got[f]?'premio con la stella già preso questa settimana':''].filter(Boolean);
  infBox(`<div class="ish" style="background-image:linear-gradient(#07030400 30%,#0a0506),url(img/bg_inf_${f}.jpg)"><span class="ics"><b>${f}</b></span><h3>${infCerN(f)}</h3></div><p class="itx">${INF_TX[f-1]}</p>
  <h4>Chi vi aspetta<small>${n} ${n>1?'ondate':'ondata'}</small></h4><ul class="ien">${ks.map(q=>{const E=EN[q.k];return`<li${E.boss?' class="bs"':''}><i style="background-image:url(img/spr_${E.img}.webp?v=21)"></i><span><b>${esc(E.n)}</b><small>${E.boss?'Boss':E.elite?'Élite':'Nemico'}${q.weak?` · debole a <u style="color:${EL[q.weak].c}">${EL[q.weak].n}</u>`:''}</small></span></li>`}).join('')}</ul>
- <h4>Premi</h4><p class="itx irw">${rw.star?`<b>★ ${esc(rw.t)}</b><small>${old[0]||'una volta a settimana per difficoltà'}</small><span>più ${dfmt(hellGold(d,f))} oro${f>=6?' e '+5*(d+1)+' 💎':''} a ogni vittoria</span>`:`<b>${esc(rw.t)}</b><small>a ogni vittoria</small>`}</p><p class="itx ich2">Probabilità di superarlo: <b>${hellChanceTxt(hp)}</b></p>`,'fr'+infFr(f))}
-function infHelp(){const H=hellS();infBox(`<h3>La discesa</h3><ul class="irl"><li>Dieci piani di fila: l'Antinferno e i nove cerchi. In fondo, a Cocito, c'è il boss della settimana.</li><li>La vita resta quella tra un piano e l'altro, con il 10% di cura.</li><li>Se perdi, ti ritiri o chiudi il gioco, riparti dall'Antinferno. Ogni discesa costa ${HELL_COST} ⚡.</li><li>Ogni piano paga subito. I premi con la ★ si prendono una volta a settimana per difficoltà.</li><li>Ogni lunedì cambiano nemici, boss e premi. Questa settimana: ${esc(chNameOnly(chInfo(hellWeekCh())))} e dintorni.</li>${H.clears?`<li>Discese completate questa settimana: ${H.clears}.</li>`:''}</ul>`)}
+ <h4>Premi</h4><p class="itx irw">${rw.star?`<b>★ ${esc(rw.t)}</b><small>${old[0]||'una volta a settimana per difficoltà'}</small><span>più ${dfmt(hellGold(d,f))} oro${f>=6?' e '+5*(d+1)+' 💎':''} a ogni vittoria</span>`:`<b>${esc(rw.t)}</b><small>a ogni vittoria</small>`}</p>${HR&&f>HR.f?`<p class="itx">Ancora chiuso: prima si passa dal piano ${HR.f}, ${infCerN(HR.f)}.</p>`:''}<p class="itx ich2">Probabilità di superarlo: <b>${hellChanceTxt(hp)}</b></p>`,'fr'+infFr(f),HR&&f===HR.f?[HR.in?'Riprendi':'Combatti',hellNext]:null)}
+function infHelp(){const H=hellS();infBox(`<h3>La discesa</h3><ul class="irl"><li>Dieci piani: l'Antinferno e i nove cerchi. In fondo, a Cocito, c'è il boss della settimana.</li><li>Dopo ogni vittoria si torna qui a riprendere fiato: tocca il piano successivo per proseguire. La vita resta quella, con il 10% di cura.</li><li>Una discesa cominciata si finisce: niente ritirate e niente cambio di difficoltà. Finisce a Cocito o con una sconfitta. Ogni discesa costa ${HELL_COST} ⚡.</li><li>I premi dei piani superati arrivano tutti alla fine, anche se perdi.</li><li>Se chiudi il gioco in battaglia, il piano ricomincia con la vita che ti restava.</li><li>I premi con la ★ si prendono una volta a settimana per difficoltà.</li><li>Ogni lunedì cambiano nemici, boss e premi. Questa settimana: ${esc(chNameOnly(chInfo(hellWeekCh())))} e dintorni.</li>${H.clears?`<li>Discese completate questa settimana: ${H.clears}.</li>`:''}</ul>`)}
 /* ---- schermate di fine piano ---- */
 const infOv=f=>{const o=$('over');o.classList.add('infov');o.style.setProperty('--ibg',`url(img/bg_inf_${f}.jpg)`)};
 {const ss=startStage;startStage=function(){$('over').classList.remove('infov');return ss.apply(this,arguments)}}
 {const sh=show;show=function(v){if(v!=='battle')$('over').classList.remove('infov');return sh.apply(this,arguments)}}
-function infEndHTML(k,o){const f=o.f;if(k==='lose')return`<h2>${o.ret?'Ritirata':'Sconfitta'}</h2><p class="ifw">${o.ret?'Vi siete fermati':'Siete caduti'} ${infIn(f)}</p><p class="note">Negli Inferi non si torna indietro: la prossima discesa riparte dall'Antinferno.</p><p class="irec">Record della settimana <b>${o.best?infCerN(o.best)+' · '+o.best+'/10':'ancora nessuno'}</b></p>
-  <div class="row2"><button class="ifer sec" type="button" id="hOut"><b>Esci</b></button><button class="ifer" type="button" id="hAgain"><b>Riprova</b><small>${HELL_COST} ⚡</small></button></div>`;
- const hp=Math.round(o.hp*100),p=o.p,end=f===HELL_N,rw=`<ul class="iprz">${p.out.map(t=>`<li>${esc(t)}</li>`).join('')}${p.ms.map(m=>`<li class="st">★ ${esc(m.o.card?m.o.card.n:m.o.t)}</li>`).join('')}</ul>${p.ms.length?`<div class="hcards">${p.ms.map(m=>wishFace(m.o)).join('')}</div>`:''}`;
- if(end)return`<h2>Inferi conquistati!</h2><p class="ifw">Dall'Antinferno a Cocito, tutti e dieci</p>${rw}<div class="row2"><button class="ifer" type="button" id="hOut"><b>A riveder le stelle</b></button></div>`;
- return`<h2>${infCerN(f)}</h2><p class="ifw">Piano ${f} superato</p><div class="ihp" role="img" aria-label="Vita della squadra ${hp}%, più 10% al prossimo piano"><b>♥ ${hp}%</b><i><i style="width:${hp}%"></i><u style="left:${hp}%;width:${Math.min(10,100-hp)}%"></u></i><small>+${Math.min(10,100-hp)}%</small></div>${rw}
+function infEndHTML(k,o){const f=o.f,p=o.p,d=stage.hd,cards=p.ms.some(m=>m.o)?`<div class="hcards">${p.ms.map(m=>wishFace(m.o)).join('')}</div>`:'';
+ if(k==='lose')return`<h2>Sconfitta</h2><p class="ifw">Siete caduti ${infIn(f)}</p>${p.L.length?`<h3 class="iph">Il bottino della discesa</h3>${infPrz(p,d)}${cards}`:'<p class="note">Nessun piano superato, nessun premio: gli Inferi non perdonano.</p>'}<p class="irec">Record della settimana <b>${o.best?infCerN(o.best)+' · '+o.best+'/10':'ancora nessuno'}</b></p>
+  <div class="row2"><button class="ifer sec" type="button" id="hOut"><b>Esci</b></button><button class="ifer" type="button" id="hAgain"><b>Alla porta</b></button></div>`;
+ if(k==='end')return`<h2>Inferi conquistati!</h2><p class="ifw">Dall'Antinferno a Cocito, tutti e dieci</p>${infPrz(p,d)}${cards}<div class="row2"><button class="ifer" type="button" id="hOut"><b>A riveder le stelle</b></button></div>`;
+ return`<h2>${infCerN(f)}</h2><p class="ifw">Piano ${f} superato</p>${infHp(o.hp,1)}<h3 class="iph">Bottino finora<small>si incassa a fine discesa</small></h3>${infPrz(p,d)}
   <div class="inx" style="background-image:linear-gradient(90deg,#070304e0,#07030433),url(img/bg_inf_${f+1}.jpg)"><span class="ics"><b>${f+1}</b></span><span><small>Più in basso</small><b>${infCerN(f+1)}</b></span></div>
-  <div class="row2"><button class="ifer sec" type="button" id="hQuit"><b>Abbandona</b></button><button class="ifer" type="button" id="hNext"><b>Scendi</b></button></div>`}
+  <div class="row2"><button class="ifer" type="button" id="hNext"><b>Riprendi fiato</b></button></div>`}
+NEWS.unshift('Porta degli Inferi: dopo ogni cerchio si riprende fiato nella voragine, ma una discesa cominciata si finisce. I premi arrivano alla fine, anche se si perde');
 NEWS.unshift('La Porta degli Inferi ha un volto nuovo: una voragine da scendere cerchio dopo cerchio. Tocca un cerchio per vedere chi ti aspetta');
 
 /* ================= MENU BATTAGLIA: le guide dei mondi bonus (dic 2026) =================
