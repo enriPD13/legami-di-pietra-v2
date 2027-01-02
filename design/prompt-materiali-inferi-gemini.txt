@@ -1,0 +1,36 @@
+MATERIALI PER LA PORTA DEGLI INFERI (02/01/2027). Due immagini, una alla volta. Allegare a entrambe docs/img/bg_inf_7.jpg come riferimento di stile.
+Scelte di Enrico: voragine che si stringe (si scende, Cocito sul fondo); pietra nera e brace; luce dal fuoco al ghiaccio; porta che si apre, braci e cenere, lava che pulsa, nebbia;
+guide con una battuta; stile esteso a pagina, passaggio tra i piani, sconfitta e fine, scheda del girone (nuova).
+
+=== 1) FOGLIO DEI MATERIALI -> art-raw/icons/inferi-materiali.png
+Create one single image (4:3 ratio, highest resolution available): a sheet of 7 separate user interface pieces for a dark fantasy mobile game set in Dante's Inferno, all made as one matching set. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+STYLE: polished hand-painted fantasy game art. Black volcanic basalt, roughly carved, with thin cracks glowing orange like embers; old forged iron with rivets; a little ash and soot. Light from the top left. Seen perfectly from the front, flat, no perspective. Crisp edges, readable when small.
+
+BACKGROUND: perfectly flat solid magenta (#FF00FF) everywhere, also inside the empty frames. No shadows, glow, smoke, sparks or reflections on the background. No magenta, pink or purple in the pieces.
+
+LAYOUT: wide empty space between the pieces. Nothing touches, overlaps or is cut off.
+
+TOP ROW, one piece across the full width:
+1) LINTEL: a long horizontal beam of carved black stone, the top of an infernal gate, with a carved pair of curved horns at each end and forged iron clamps. The long middle part is plain, dark and even, because text goes on it.
+
+MIDDLE ROW, three pieces:
+2) SLAB: a wide horizontal slab of black basalt, about 4 times wider than tall, with broken irregular edges and glowing ember cracks ONLY along the border. The inside is dark, plain and even.
+3) BUTTON: a wide forged iron plate, about 3 times wider than tall, with rivets in the corners, the metal red-hot and glowing orange in the middle and dark at the edges, smooth and even in the center.
+4) MEDALLION: a round forged iron seal, with a raised ring and small rivets, the inside dark and empty.
+
+BOTTOM ROW, three pieces:
+5) FIRE FRAME: a square frame of black basalt and forged iron with ember cracks and iron corner brackets. The inside is completely empty, showing flat magenta. All four sides have the same thickness.
+6) ICE FRAME: the same square frame, same size and thickness, but frozen: black stone covered with pale blue ice, frost and short icicles that stay within the frame. The inside is completely empty, showing flat magenta.
+7) CHAIN: one straight vertical forged iron chain with 8 identical links, hanging perfectly straight.
+
+DO NOT ADD: letters, numbers, words, labels, people, faces, animals, flames outside the pieces, watermark.
+
+=== 2) LA PORTA -> art-raw/icons/inferi-porta.png
+Create one single vertical image (9:16 ratio, highest resolution available): the closed Gate of Hell, seen perfectly from the front, symmetrical, filling the ENTIRE image from edge to edge. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+Two huge double doors of black basalt and forged iron meet EXACTLY in the vertical center line of the image, with a thin straight gap between them from top to bottom, and a faint orange glow coming through the gap. The left door and the right door are mirror images of each other. Each door has heavy iron bands, big rivets, one large iron ring handle near the center line, and carved bas-relief panels showing bare twisted trees, rocks, a river and concentric descending circles, without any human figures. Glowing ember cracks run through the stone. In the upper third, across both doors, a wide plain smooth stone band is left empty, because text will be added there later.
+
+STYLE: polished hand-painted dark fantasy game art, dramatic but not gory. Black, charcoal, ember orange and deep red. No sky, no floor, no walls around the doors: only the doors.
+
+DO NOT ADD: letters, numbers, words, people, faces, skulls, blood, animals, watermark.
