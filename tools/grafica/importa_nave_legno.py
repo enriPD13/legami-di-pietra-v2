@@ -21,7 +21,7 @@ x=np.asarray(ins).copy();h=x.shape[0];top=next(y for y in range(h) if (x[y,:,3]>
 # sotto gli anelli resta un forellino trasparente: lo riempio di legno scuro
 bd=x[top:];hole=bd[...,3]<250;hole[:3]=hole[-3:]=False;hole[:,:4]=hole[:,-4:]=False;bd[hole]=[58,32,14,255];x[top:]=bd;ins=Image.fromarray(x,'RGBA');save(ins,'insegna')
 # cornice: corpo dell'insegna; al posto degli anelli si copia il bordo in basso, capovolto
-c=x[top:].copy();H=c.shape[0];c[:70]=c[-70:][::-1];save(Image.fromarray(c,'RGBA'),'cornice')
+c=x[top:].copy();H=c.shape[0];c[:H//2]=c[H-H//2:][::-1];save(Image.fromarray(c,'RGBA'),'cornice')
 pan=tone(cut(320,680),.84);p=np.asarray(pan);d=p[...,:3].sum(2)[:,80:-80].mean(1);H=p.shape[0]
 g=[int(np.argmin(d[int(H*k/5)-8:int(H*k/5)+8])+int(H*k/5)-8) for k in range(1,5)];print('fessure',g);save(Image.fromarray(p[g[1]+1:g[2]+1],'RGBA'),'asse')
 save(cut(860,300),'carta');save(cut(864,740),'lanterna')

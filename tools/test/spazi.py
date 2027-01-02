@@ -29,7 +29,7 @@ async def m():
     if W==390:await pg.screenshot(path=f'/tmp/sp_{n.replace(" ","_")}.png')
    # la Nave di legno: tutte le stanze e il viaggio
    await ev("closeModal();(()=>{const N=navS();N.sh=12345;N.mat=167;N.mp=12;N.pv=9;N.cap=4;N.lv.scafo=3;S.seen.nvn0=1;N.sp=[{hs:HEROES.filter(h=>h.rc).slice(3,7).map(h=>h.id),d:1,end:Date.now()+5e6,p:.8,ok:1},{hs:['nausicaa'],d:0,end:1,p:.8,ok:1}]})();0")
-   for n,c in {'porto':"navPorto()",'moli':"navExp()",'scelta':"navPick(1,[])",'cantiere':"navYard()",'bottega':"navShop()",'taglia':"navTaglia()",'mappa':"navMap()",'diario':"navDiario()",'affinita':"afPage()",'guida':"navGuide()",'viaggio':"navS().v=null;navSail(0)",'evento':"navGo('ev')",'mercante':"navGo('mer')",'tesoro':"navGo('tes')",'arrivo':"navEnd(true)"}.items():
+   for n,c in {'porto':"navPorto()",'moli':"navExp()",'scelta':"navPick(1,[])",'cantiere':"navYard()",'bottega':"navShop()",'taglia':"navTaglia()",'bacheca':"navBach()",'partenza':"navPrep(3,{sc:2,ca:3,st:1})",'mappa':"navMap()",'diario':"navDiario()",'affinita':"afPage()",'guida':"navGuide()",'viaggio':"navS().v=null;navSail(0,{sc:2,ca:1,st:3})",'evento':"navGo('ev')",'mercante':"navGo('mer')",'tesoro':"navGo('tes')",'arrivo':"navEnd(true)"}.items():
     await ev(c+";0");await pg.wait_for_timeout(700);r=await pg.evaluate(CK)
     if await pg.evaluate("!document.querySelector('.pkov.on .nvwd')"):r=(r or[])+['senza legno']
     if r:e.append(f'{W} nave {n}: {r}')

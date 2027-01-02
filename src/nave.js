@@ -26,7 +26,7 @@ const navOpen=()=>typeof chDone==='function'&&chDone(NAVE_REQ[0]);
 const navCapOpen=i=>chDone(NAVE_REQ[i])&&navS().cap>=i;
 const navLvTot=()=>{const L=navS().lv;return L.scafo+L.vele+L.cann+L.stiva};
 const navStage=()=>{const t=navLvTot();return 1+(t>=5)+(t>=10)+(t>=15)};
-const navStiva=()=>1+.1*navS().lv.stiva;
+const navStiva=()=>1+.1*navS().lv.stiva,navStivaV=()=>{const v=navS().v;return navStiva()*(1+NAVE_RFV.st*(v&&v.rf&&v.rf.st||0))};/* in viaggio contano anche i rinforzi */
 const navH=ms=>{const m=Math.max(0,Math.ceil(ms/6e4));return m>=60?Math.floor(m/60)+' h '+(m%60?m%60+' min':''):m+' min'};
 const navPvNext=()=>{const N=navS();return N.pv>=NAVE_PV_MAX?'piene':'+1 tra '+navH(NAVE_PV_MS-(Date.now()-N.pt))};
 const navRnd=([a,b])=>a+Math.floor(Math.random()*(b-a+1));
@@ -66,10 +66,10 @@ function navPorto(){navS();if(typeof navShipCards==='function')navShipCards();co
  navPage(`${navHead('La Nave')}
  <div class="nvhero"><img src="img/nave_stadio${st}.webp" alt=""><div><small>aspetto ${st} di 4</small><b>La Vetraia d'Ossa</b></div><button type="button" class="esq" id="nvGuide" aria-label="Guida della Nave"></button></div>
  <div class="nvtl">${tile('nvExp','spedizione','Spedizioni',ready?(ready===1?'una è tornata!':ready+' sono tornate!'):N.sp.length?N.sp.length+' su '+NAVE_SPN+' in mare':'moli liberi',{dot:ready})}${tile('nvYard','cantiere','Cantiere','livello '+navLvTot()+' su 20')}${tile('nvShop','mercante','Bottega',bst?bst+(bst===1?' Corsara da trovare':' Corsare da trovare'):'Corsare complete')}
- ${tile('nvTgB',tg?'taglia':'bloccato','Taglia',tg?(tgd?'riscossa':'ricercato!'):'dopo il capitolo 3',{dot:tg&&!tgd,lk:!tg})}${tile('nvMapB','mappa','Mappa',N.mp?(N.mp===1?'1 frammento':N.mp+' frammenti'):'cerca frammenti')}${tile('nvDiaB','evento','Diario',N.cap+' capitoli su 7')}</div><!--piede-->
+ ${tile('nvTgB','taglia','Bacheca',tg&&!tgd?'ricercato!':navOrLeft()?(navOrLeft()===1?'1 ordine':navOrLeft()+' ordini'):'tutto fatto',{dot:tg&&!tgd||navOrReady()})}${tile('nvMapB','mappa','Mappa',N.mp?(N.mp===1?'1 frammento':N.mp+' frammenti'):'cerca frammenti')}${tile('nvDiaB','evento','Diario',N.cap+' capitoli su 7')}</div><!--piede-->
  <button type="button" class="btn argo" id="nvSail">${N.v?'Riprendi il viaggio':'Salpa'}<small>${N.v?esc(NAVE_CAP[N.v.c])+' · tappa '+(N.v.t+1)+' di '+NAVE_N:'1 Provviste · scegli la rotta'}</small></button>`);
  $('pkov').querySelector('.nvpg').classList.add('nvhm');$('nvSail').onclick=()=>N.v?navVoy():navDiario();$('nvDiaB').onclick=navDiario;$('nvYard').onclick=navYard;$('nvExp').onclick=navExp;$('nvShop').onclick=navShop;
- $('nvGuide').onclick=navGuide;$('nvTgB').onclick=()=>tg?navTaglia():toast('La Taglia si apre dopo il capitolo 3 della Nave');$('nvMapB').onclick=navMap}
+ $('nvGuide').onclick=navGuide;$('nvTgB').onclick=navBach;$('nvMapB').onclick=navMap}
 function navDiario(){const N=navS();
  navPage(`${navHead('Il diario di bordo')}<p class="note shn">«Ho trovato questo quaderno tra le assi marce di un molo che non esiste più…» — Lumen</p><div class="nvcaps">${NAVE_CAP.map((n,i)=>{const open=chDone(NAVE_REQ[i]),prev=N.cap>=i,done=N.cap>i;
   return`<div class="nvcap${done?' done':''}${open&&prev?'':' lk'}"${open&&prev?` data-c="${i}" role="button"`:''}><span class="nvn">${i<6?i+1:'★'}</span><span><b>${esc(n)}</b><small>${done?'Completato · rigioca la rotta':!open?`Dopo l'epoca ${NAVE_EPO[i]} della storia`:!prev?'Prima completa il capitolo precedente':'Salpa · 1 Provviste'}</small></span>${open&&prev?navIco('rotte'):navIco('bloccato')}</div>`}).join('')}</div>`,navPorto);$('pkov').querySelector('.nvpg').classList.add('nvdia');
@@ -93,7 +93,7 @@ function navExp(){const N=navS(),now=Date.now(),away=navAway();
  const free=HEROES.filter(h=>owned(h)&&!S.team.includes(h.id)&&!away.has(h.id)),nb=afList().length;
  navPage(`${navHead('Le Spedizioni')}<p class="note shn nvi">Fino a ${NAVE_SPH} reclute fuori squadra per scialuppa. In mare guadagnano <b>esperienza</b> e <b>affinità</b>, e portano materiali e Conchiglie. Finché sono via non possono combattere.</p>
  <div class="nvexp">${[...Array(NAVE_SPN).keys()].map(i=>{const x=N.sp[i];if(!x)return`<div class="nvslot empty"><span>Molo libero</span><div class="nvdur">${NAVE_SPD.map(([h],j)=>`<button type="button" class="btn2" data-go="${j}"${free.length?'':' disabled'}>${h} ore</button>`).join('')}</div></div>`;
-  const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot${left<=0?' ready':''}"><span class="nvsqi">${hs.map(id=>`<img src="${heroChibi(HERO[id])}" alt="">`).join('')}</span><span><b>${hs.map(id=>esc(HERO[id].name)).join(', ')}</b><small>${left>0?'Torna tra '+navH(left):'Sono in porto!'}${x.p?' · successo '+Math.round(x.p*100)+'%':''}</small></span>${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div>`}).join('')}</div>
+  const hs=navSpHs(x),left=x.end-now;return`<div class="nvslot nvsea${left<=0?' ready':''} n${hs.length}"><div class="nvcr">${hs.map(id=>`<span><img src="${heroChibi(HERO[id])}" alt=""><b${/\S{12,}/.test(HERO[id].name)?' class="lng"':''}>${esc(HERO[id].name)}</b></span>`).join('')}</div><div class="nvsf"><small>${left>0?'Torna tra <b>'+navH(left)+'</b>':'<b>Sono in porto!</b>'}</small>${x.p?`<small>Successo <b>${Math.round(x.p*100)}%</b></small>`:''}${left<=0?`<button type="button" class="btn" data-get="${i}">Raccogli</button>`:''}</div></div>`}).join('')}</div>
  ${free.length?'':'<p class="note">Tutti i personaggi disponibili sono in squadra o già in mare.</p>'}
  <div class="nvmenu"><button type="button" class="nvbtn big" id="nvAf"><i class="afh one" style="--v:100%"></i><span><b>Affinità</b><small>${nb?nb+(nb===1?' coppia':' coppie')+' a bordo':'nessun legame ancora: falle salpare insieme'}</small></span></button></div>`,navPorto);
  $('nvAf').onclick=afPage;
@@ -195,7 +195,7 @@ function navBuild(c,t,boss){for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].nv)S
  st.obj=stObj(5+t,t%7,boss);epBal(st,NAVE_N,cP,t);STAGES.push(st);
  const C=navTx(c);STORY[st.id]=boss&&C?{pre:C.bpre.map(x=>['nv_b'+(c+1),x])}:{};return STAGES.length-1}
 /* bottino della tappa (la Stiva lo aumenta) */
-function navLoot(o){const v=navS().v,st=navStiva();if(o.sh)v.loot.sh+=Math.round(o.sh*st);if(o.mat)v.loot.mat+=o.mat;if(o.mp)v.loot.mp+=o.mp;if(o.oro)v.loot.oro+=Math.round(o.oro*st/50)*50}
+function navLoot(o){const v=navS().v,st=navStivaV();if(o.sh)v.loot.sh+=Math.round(o.sh*st);if(o.mat)v.loot.mat+=o.mat;if(o.mp)v.loot.mp+=o.mp;if(o.oro)v.loot.oro+=Math.round(o.oro*st/50)*50}
 const navLootTxt=L=>[L.sh&&navIco('conchiglia')+'<b>'+L.sh+'</b>',L.mat&&navIco('materiali')+'<b>'+L.mat+'</b>',L.mp&&navIco('mappa')+'<b>'+L.mp+'</b>',L.oro&&'<b>'+L.oro.toLocaleString('it-IT')+'</b> oro'].filter(Boolean).join(' ')||'<small>stiva vuota</small>';
 function navHull(d){const v=navS().v;v.hull=Math.max(0,Math.min(v.hmax,v.hull+d));return d}
 function navOpts(){const N=navS(),v=N.v;if(v.t>=NAVE_N-1)return['boss'];const n=N.lv.vele>=3?3:2,out=[];let pool=NAVE_TW.slice();
@@ -203,8 +203,8 @@ function navOpts(){const N=navS(),v=N.v;if(v.t>=NAVE_N-1)return['boss'];const n=
  while(out.length<n&&pool.length){const tot=pool.reduce((a,x)=>a+x[1],0);let r=Math.random()*tot,i=0;for(;i<pool.length;i++){r-=pool[i][1];if(r<0)break}
   const k=pool[Math.min(i,pool.length-1)][0];pool=pool.filter(x=>x[0]!==k);if(!out.includes(k))out.push(k)}
  if(!out.includes('bat')&&v.t%3===2)out[0]='bat';return out}
-function navSail(c){const N=navS();if(N.v){navVoy();return}if(!navCapOpen(c))return;if(N.pv<1){toast('Niente Provviste: tornano da sole ('+navPvNext()+')');return}
- if(N.pv>=NAVE_PV_MAX)N.pt=Date.now();N.pv--;const hm=navHmax();N.v={c,t:0,hull:hm,hmax:hm,loot:{sh:0,mat:0,mp:0,oro:0},ally:0,se:[],sb:[],o:null};N.v.o=navOpts();save();
+function navSail(c,rf){const N=navS();if(N.v){navVoy();return}if(!navCapOpen(c))return;if(N.pv<1){toast('Niente Provviste: tornano da sole ('+navPvNext()+')');return}
+ if(!rf){navPrep(c);return}/* prima i rinforzi: nave_ordini.js */if(N.pv>=NAVE_PV_MAX)N.pt=Date.now();N.mat=Math.max(0,N.mat-navRfCost(rf));N.pv--;const hm=Math.round(navHmax()*(1+NAVE_RFV.sc*(rf.sc||0)));N.v={c,t:0,rf,hull:hm,hmax:hm,loot:{sh:0,mat:0,mp:0,oro:0},ally:0,se:[],sb:[],o:null};N.v.o=navOpts();save();
  const C=navTx(c),go=()=>navVoy();
  if(C&&!S.seen['nvn'+c]){const ov=$('pkov');ov.classList.remove('on');playDialog([['lumen',C.nar],...C.rea]).then(()=>{S.seen['nvn'+c]=1;save();go()})}else go()}
 /* la schermata del viaggio */
@@ -213,7 +213,7 @@ function navVoy(){const N=navS(),v=N.v;if(!v){navPorto();return}const C=navTx(v.
  navPage(`${navHead(NAVE_CAP[v.c])}<p class="note shn">${C?esc(C.zona):''}</p>
  <div class="nvvoy" style="--nvbg:url(img/nave_bg${v.c+1}.jpg)"><div class="nvtrk">${pips}</div><small>Tappa ${v.t+1} di ${NAVE_N}</small>
   <div class="nvhull"><span>${navIco('scafo')} Scafo</span><div class="bar"><i style="width:${hp}%;background:${hp>50?'#4fd1a5':hp>25?'#ffb21a':'#ff4a5a'}"></i></div><b>${v.hull}/${v.hmax}</b></div>
-  <div class="nvloot">Bottino: ${navLootTxt(v.loot)}${v.ally?' · <b>Alleato a bordo</b>':''}</div></div>
+  <div class="nvloot">Bottino: ${navLootTxt(v.loot)}${v.ally?' · <b>Alleato a bordo</b>':''}</div>${navRfTxt(v.rf)?`<div class="nvrfl">${navRfTxt(v.rf)}</div>`:''}</div>
  <h3 class="nvh">${v.t>=NAVE_N-1?'La fine della rotta':'Scegli la rotta'}</h3>
  <div class="nvmenu">${v.o.map((k,i)=>`<button type="button" class="nvbtn${k==='boss'?' big':''}" data-o="${i}">${navIco(NAVE_T[k][0])}<span><b>${NAVE_T[k][1]}</b><small>${NAVE_T[k][2]}</small></span></button>`).join('')}
   <button type="button" class="nvbtn ghost" id="nvQuit"><span><b>Torna in porto</b><small>Il viaggio finisce: tieni metà del bottino</small></span></button></div>`,navPorto);
@@ -239,13 +239,13 @@ function navGo(k){const N=navS(),v=N.v,C=navTx(v.c);
   $('pkov').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const ch=E.c[+b.dataset.c],lines=ch.e.filter(x=>NAVE_FX[x]).map(x=>NAVE_FX[x]());save();
    navOut(E.t,'evento',esc(ch.o),lines,ch.e.includes('bat')?()=>navFight(false):null)});return}
  if(k==='tes'){const sh=navRnd([10,20]),mat=navRnd([1,3]),mp=Math.random()<.3?1:0;navLoot({sh,mat,mp});save();
-  return navOut('Tesoro','tesoro','Il relitto è ancora pieno di casse: l\'equipaggio le issa a bordo prima che la marea se le riprenda.',[navIco('conchiglia')+' +'+Math.round(sh*navStiva())+' Conchiglie',navIco('materiali')+' +'+mat+' materiali',...(mp?[navIco('mappa')+' +1 frammento di mappa']:[])])}
+  return navOut('Tesoro','tesoro','Il relitto è ancora pieno di casse: l\'equipaggio le issa a bordo prima che la marea se le riprenda.',[navIco('conchiglia')+' +'+Math.round(sh*navStivaV())+' Conchiglie',navIco('materiali')+' +'+mat+' materiali',...(mp?[navIco('mappa')+' +1 frammento di mappa']:[])])}
  if(k==='can'){const d=navHull(Math.round(v.hmax*.35));navLoot({mat:1});save();return navOut('Cantiere','cantiere','Un approdo tranquillo: si calafata, si rinforzano le assi, si riparano le vele.',[navIco('scafo')+' Scafo +'+d,navIco('materiali')+' +1 materiale'])}
  if(k==='tem'){const vl=N.lv.vele;navPage(`${navHead('Tempesta')}<div class="nvout">${navIco('tempesta')}<p>Il cielo diventa di piombo e il mare si alza. Le Vele (livello ${vl}) reggeranno?</p></div><div class="nvmenu one">
    <button type="button" class="nvbtn" id="nvT1"><span><b>Ammainare le vele</b><small>Si perde poco scafo, nessun guadagno</small></span></button>
    <button type="button" class="nvbtn" id="nvT2"><span><b>Sfidare il vento</b><small>Più danni, ma si raggiunge un relitto</small></span></button></div>`,navVoy);
   $('nvT1').onclick=()=>{const d=navHull(-Math.round(v.hmax*Math.max(.04,.12-.02*vl)));save();navOut('Tempesta','tempesta','Il vento passa sopra la Vetraia d\'Ossa come una mano pesante. Quando torna la calma, si contano le assi.',[navIco('scafo')+' Scafo '+d])};
-  $('nvT2').onclick=()=>{const d=navHull(-Math.round(v.hmax*Math.max(.1,.26-.03*vl))),sh=navRnd([14,22]);navLoot({sh,mat:1});save();navOut('Tempesta','tempesta','Con le vele tese fino a strapparsi, la nave taglia la tempesta e trova un relitto spinto dalle onde.',[navIco('scafo')+' Scafo '+d,navIco('conchiglia')+' +'+Math.round(sh*navStiva())+' Conchiglie',navIco('materiali')+' +1 materiale'])};return}
+  $('nvT2').onclick=()=>{const d=navHull(-Math.round(v.hmax*Math.max(.1,.26-.03*vl))),sh=navRnd([14,22]);navLoot({sh,mat:1});save();navOut('Tempesta','tempesta','Con le vele tese fino a strapparsi, la nave taglia la tempesta e trova un relitto spinto dalle onde.',[navIco('scafo')+' Scafo '+d,navIco('conchiglia')+' +'+Math.round(sh*navStivaV())+' Conchiglie',navIco('materiali')+' +1 materiale'])};return}
  if(k==='mer'){const P=[['rip','Riparare lo scafo','+30% di scafo',15],['mat','Comprare materiali','+3 materiali nel bottino',20],['pv','Comprare Provviste','+1 Provviste',45]];
   const draw=()=>{navPage(`${navHead('Mercante')}<div class="nvout">${navIco('mercante')}<p>«Merce onesta per marinai disonesti», dice il mercante. Si paga in Conchiglie.</p></div><div class="nvmenu one">${P.map(p=>`<button type="button" class="nvbtn" data-m="${p[0]}"${N.sh<p[3]||(p[0]==='rip'&&v.hull>=v.hmax)||(p[0]==='pv'&&N.pv>=9)?' disabled':''}><span><b>${p[1]}</b><small>${p[2]}</small></span><em>${navIco('conchiglia')}${p[3]}</em></button>`).join('')}
    <button type="button" class="nvbtn big" id="nvNext"><span><b>Prosegui</b></span></button></div>`,navVoy);
@@ -254,7 +254,7 @@ function navGo(k){const N=navS(),v=N.v,C=navTx(v.c);
  navNext()}
 /* battaglia in mare */
 function navFight(boss){const v=navS().v,i=navBuild(v.c,v.t,boss);$('pkov').classList.remove('on');$('pkov').innerHTML='';const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
-{const ss=startStage;startStage=function(i){const r=ss(i),st=STAGES[i];if(st&&st.nv&&Array.isArray(TEAM)){const N=navS(),v=N.v;if(v)v.bl=0;const b=1+.06*N.lv.cann+(v&&v.ally?.15:0);TEAM.forEach(u=>u.atk=Math.round(u.atk*b));
+{const ss=startStage;startStage=function(i){const r=ss(i),st=STAGES[i];if(st&&st.nv&&Array.isArray(TEAM)){const N=navS(),v=N.v;if(v)v.bl=0;const b=1+.06*N.lv.cann+(v&&v.ally?.15:0)+(v&&!st.nvt&&v.rf?NAVE_RFV.ca*(v.rf.ca||0):0);TEAM.forEach(u=>u.atk=Math.round(u.atk*b));
   if(v){v.ally=0;const t=$('ttl');if(t)t.textContent=NAVE_CAP[v.c]+' · ⚓ '+v.hull+'/'+v.hmax}}return r}}
 {const fi=finish;finish=function(win,retired){if(!(stage&&stage.nv))return fi(win,retired);busy=true;const N=navS(),v=N.v,box=$('overIn');
  if(!v){show('home');return}

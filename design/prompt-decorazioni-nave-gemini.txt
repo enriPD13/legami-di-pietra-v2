@@ -1,0 +1,30 @@
+DECORAZIONI DELLA NAVE: 12 pezzi su magenta (4 polene, 4 bandiere, 4 lanterne). Salvare il foglio in art-raw/icons/nave-decorazioni.png e lanciare tools/grafica/importa_nave_deco.py.
+Allegare come riferimento di stile docs/img/nave_stadio2.webp e docs/img/nave_ico_tesoro.webp. Le vele colorate non servono: le fa il gioco.
+
+Create one single image (4:3 ratio, highest resolution available): a sheet of 12 separate decorations for a fantasy sailing ship in a mobile RPG, all drawn as one matching set. Use the attached ship and treasure chest ONLY as a style reference: same hand-painted look, same warm light, same level of detail. Do not copy or include them.
+
+STYLE: polished hand-painted fantasy game art, chunky and readable shapes, rich colors, light from the top left, a thin clean dark brown outline around every piece. They will be shown small, about 60 pixels wide, attached to a ship seen from the side and sailing to the RIGHT.
+
+BACKGROUND: perfectly flat solid magenta (#FF00FF) everywhere, also inside any hole. No shadows, glow, smoke or reflections on the background. No magenta or pink in the pieces.
+
+LAYOUT: 4 columns and 3 rows of equal invisible cells, one piece centered in each cell, filling about 75% of the cell, with wide empty space between them. Nothing touches or is cut off.
+
+ROW 1, FIGUREHEADS, carved and seen exactly from the side, facing RIGHT, leaning slightly forward, with a short wooden base on the LEFT where they join the bow:
+1) a golden mermaid figurehead, upper body and tail, wearing a shell top and a scale bodice, fully covered chest, arms along the body.
+2) a fierce green dragon head with golden horns and a curved neck.
+3) a wise wooden owl with half-open wings and round brass glasses.
+4) a large heart-shaped cluster of turquoise crystals held by golden vines.
+
+ROW 2, FLAGS, each on a short thin wooden pole standing vertically on the RIGHT side, the cloth waving toward the LEFT:
+1) deep blue banner with a simple golden owl face.
+2) midnight violet-blue swallow-tailed banner with small silver stars.
+3) black banner with torn edges and two crossed golden cutlasses.
+4) crimson banner with a golden crown and golden fringe.
+
+ROW 3, STERN LANTERNS, seen from the side, hanging from a short curved iron arm that starts at the bottom RIGHT:
+1) an old iron lantern with a bright green flame.
+2) a round silver lantern with a pale blue crescent moon inside.
+3) a glass jellyfish lantern, light blue, with short glass tentacles.
+4) a golden cage lantern holding one glowing orange phoenix feather.
+
+DO NOT ADD: letters, numbers, labels, skulls, people, ships, water, frames, extra objects, watermark.
