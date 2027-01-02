@@ -251,7 +251,7 @@ function openEvents(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointe
 /* ---- mappa dell'evento: le tre difficoltà al posto delle frecce dei capitoli ---- */
 {const rm=renderMap;renderMap=function(){const r=rm.apply(this,arguments);if(typeof selCh==='string'&&selCh.slice(0,2)==='XN'){const d=+selCh[2];
   $('maptabs').innerHTML=`<span class="chl"><b>🎄 Natale al Polo Nord</b><small>${XM_D.map((q,k)=>`<button type="button" class="xmtab${k===d?' on':''}" data-xd="${k}" style="--dc:${q.c}">${q.n} ${xmProg(k)[0]}/12</button>`).join('')}</small></span>`;
-  $('ttl').textContent='Evento di Natale';
+  $('ttl').textContent='Evento';
   $('map').querySelectorAll('.node[data-i]').forEach(n=>{const t=STAGES[+n.dataset.i];if(t&&t.xm&&!t.boss&&n.firstChild&&n.firstChild.nodeType===3)n.firstChild.textContent=t.xs});
   $('maptabs').querySelectorAll('[data-xd]').forEach(b=>b.onclick=()=>{xmS().d=+b.dataset.xd;save();openBonusMap('XN'+b.dataset.xd)})}return r}}
 /* tornando dalla battaglia la mappa resta sull'evento */

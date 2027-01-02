@@ -154,7 +154,7 @@ EPOCHE.forEach(E=>{if(E.kind!=='filler'||E.lv.length!==5)return;const bn=EP_SPK[
  E.lv.splice(4,0,{t:'l\'agguato lungo la strada',sit:`Gli scagnozzi di ${bn} tendono un agguato alla squadra: bisogna aprirsi la strada.`,pre:[],post:[],gen:1},
   {t:'l\'ultima difesa',sit:`Le guardie più fidate di ${bn} sbarrano il passo: dietro di loro c'è lo scontro finale.`,pre:[],post:[],gen:1})});
 EPOCHE.forEach((E,j)=>{const c=4+j,L=EP_LOOK[E.key]||EP_LOOK.e1,m=Math.pow(1.09,c-3),ma=Math.pow(1.07,c-3),wk=L.wk,wk2=NX_EL[wk],N=E.lv.length;
- const LB=E.lab||((E.kind==='epoca'?'Epoca ':'Filler ')+E.num);CHAPTERS[c]={n:LB+' · '+E.n,lab:LB,t:E.kind==='epoca'?'Filone storico':'Episodio filler',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
+ const LB='Capitolo '+c;CHAPTERS[c]={n:LB+' · '+E.n,lab:LB,t:E.kind==='epoca'?'Storia':'Racconto fantastico',tint:L.tint,bg:L.bg,map:L.map,d:E.sin};
  if(L.bg&&WCH[L.bg])WCH['ep'+c]=WCH[L.bg];
  EN[E.boss]={n:EP_SPK[E.boss],img:L.bs,col:'#ff8a5a',boss:1,...(EP_ART[c]?{ill:L.bs}:{})};
  if(EP_ART[c]){const pp='c'+String(c).padStart(2,'0');[[E.boss,'pt_'+pp+'_b'],[E.rec&&E.rec.id,'pt_'+(E.rec&&E.rec.id)]].forEach(([k,im])=>{if(k&&SPK[k]&&(k!==(E.rec&&E.rec.id)||(RC_ART[k]||{}).card)){delete SPK[k].ph;SPK[k].img=im}})}
@@ -192,7 +192,7 @@ hellRef=()=>{let c=0;Object.keys(CHAPTERS).map(Number).forEach(k=>{if(doneCh(k))
 EPOCHE.forEach((E,j)=>{if(E.trama){PROLOGO.trama=PROLOGO.trama||{};PROLOGO.trama[4+j]=E.trama}});
 /* Compagni di viaggio: le reclute arruolate, con la loro presentazione e i ricordi */
 {const ot=openTrama;openTrama=function(){ot();const box=$('pkov').querySelector('.trw .dlb');if(!box)return;
- const comp=EPOCHE.filter(E=>E.rec&&recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id]||E.rec.id)}</b><small>Compagno di viaggio · ${esc(E.kind==='epoca'?'Epoca ':'Filler ')}${E.num}</small></summary>${E.rec.join?`<p class="trd">${esc(E.rec.join)}</p>`:''}${(E.rec.ric||[]).map((t,i)=>`<p class="trd"><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
+ const comp=EPOCHE.filter(E=>E.rec&&recruited(E.rec.id)).map(E=>`<details class="tram"><summary><b>${esc(EP_SPK[E.rec.id]||E.rec.id)}</b><small>Compagno di viaggio · ${'Capitolo '+(4+EPOCHE.indexOf(E))}</small></summary>${E.rec.join?`<p class="trd">${esc(E.rec.join)}</p>`:''}${(E.rec.ric||[]).map((t,i)=>`<p class="trd"><b>Ricordo ${i+1}.</b> ${esc(t)}</p>`).join('')}</details>`).join('');
  if(comp)box.insertAdjacentHTML('beforeend',`<h3 class="trh">Compagni di viaggio</h3>${comp}`)}}
 
 /* svolta di Aurea (epoca 12): se viene cacciata non compare più nella storia finché non rientra (segnalino aurea_rientrata, epoca 20) */

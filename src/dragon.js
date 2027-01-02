@@ -185,8 +185,6 @@ async function dragonScene(ch){$('over').classList.remove('on');await dragonDivi
 /* parte dopo una vittoria che completa le 21 stelle del capitolo, quando la schermata di vittoria è pronta */
 {const fi=finish;finish=function(win,retired){const ch=stage&&stage.ch,go=win&&stage&&!stage.world&&!(S.wish&&S.wish[ch])&&!window.__NODRAGON;const r=fi(win,retired);
  if(go){const t=setInterval(()=>{if($('over').classList.contains('on')&&!$('pkov').classList.contains('on')&&!$('dlg').classList.contains('on')){clearInterval(t);if(chFull(ch))setTimeout(()=>dragonScene(ch),400)}},300)}return r}}
-/* sulla mappa: contatore delle stelle del dragone del capitolo */
-{const rm=renderMap;renderMap=function(){const r=rm.apply(this,arguments);const sm=document.querySelector('#maptabs .chl small');if(sm&&typeof selCh!=='undefined'&&!BCH[selCh]){const[a,b]=dragonStars(selCh);sm.innerHTML+=` · <span class="dsc${S.wish&&S.wish[selCh]?' got':''}">🐉 ${a}/${b}</span>`}return r}}
 /* ===== Splendore e Budai: il teatrino =====
    Dal capitolo 14 (Età Assiale) Budai, il Monaco Ridente, torna spesso a trovare le eroine.
    Splendore lo considera il suo grande rivale (chi è più luminoso, più amato, più saggio, più panciuto…);

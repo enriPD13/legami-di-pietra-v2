@@ -947,7 +947,7 @@ const PROLOGO={
 },
 "3-7": {
 "t": "Il Treant di cristallo e l'apertura delle 50 epoche",
-"sit": "A guardia del varco cronologico c'è il Treant di cristallo; sconfitta la creatura, il vortice trascina la squadra verso l'Epoca 1 (Paleolitico).",
+"sit": "A guardia del varco cronologico c'è il Treant di cristallo; sconfitta la creatura, il vortice trascina la squadra verso il Paleolitico.",
 "pre": [
 [
 "silvana",

@@ -44,5 +44,5 @@ try{if(S.sped&&S.sped.prev)spedRestore()}catch(e){}/* app chiusa a metà spedizi
 {const fs=finishShow;finishShow=function(win,retired,rc){const r=fs(win,retired,rc);if(window.__sped)spedRestore();return r}}
 {const ss=startStage;startStage=function(i){if(window.__sped&&!(S.sped&&S.sped.prev))window.__sped=0;return ss(i)}}
 /* pulsante sulla mappa */
-{const rm=renderMap;renderMap=function(){rm();try{const c=selCh;if(!spedOk(c)||typeof c!=='number')return;const m=$('maptabs'),l=m&&m.querySelector('.chl');if(!l||l.querySelector('.spedbtn'))return;const b=document.createElement('button');b.type='button';b.className='spedbtn';
-  b.innerHTML=`🧭 Spedizione · ${spedS().done[c]?'fatta oggi':'solo reclute'}`;b.onclick=()=>spedOpen(c);l.appendChild(b)}catch(e){}}}
+{const rm=renderMap;renderMap=function(){rm();try{const c=selCh;if(!spedOk(c)||typeof c!=='number')return;const l=$('mapfoot');if(!l||l.querySelector('.spedbtn'))return;const b=document.createElement('button');b.type='button';b.className='spedbtn';
+  b.innerHTML=`<span>🧭 Spedizione</span><small>${spedS().done[c]?'fatta oggi':'solo reclute'}</small>`;b.onclick=()=>spedOpen(c);l.insertBefore(b,l.firstChild)}catch(e){}}}

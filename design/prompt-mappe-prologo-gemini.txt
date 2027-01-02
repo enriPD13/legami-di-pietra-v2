@@ -1,0 +1,18 @@
+MAPPE NUOVE PER IL PROLOGO E LA TANA DEL TASSO (4 immagini, una alla volta).
+Oggi i capitoli 1, 2, 3 e la Tana del Tasso usano tutti la stessa mappa. Allegare a ogni prompt docs/img/map_c04.jpg solo come riferimento di stile.
+Nomi dei file: map_c01, map_c02, map_c03, map_ktasso. Poi Claude taglia, posa le tappe sulle strade e accende le mappe.
+
+PARTE COMUNE (incollare in fondo a ogni prompt):
+Vertical image, 3:4 ratio, highest resolution available. Hand-drawn fantasy game map seen from above at a slight angle, clean dark ink outlines, rich painted colors, same style as the attached map (style reference only, do not copy it). One clearly visible light sand-colored road winds from the bottom of the image to the top, making wide turns left and right, with a few small side paths. Along the road there are 7 distinct places, evenly spaced from bottom to top; the last one, near the top, is the biggest and most impressive. Keep everything important in the central 70% of the width, because the sides will be cropped. Fill the whole image: no parchment border, no frame, no empty margins. Do not draw letters, numbers, labels, icons, pins, compass, people, logos or watermark.
+
+1) CAPITOLO 1, VALLE DELLE LUCCIOLE
+A lush green valley at dusk full of glowing fireflies: wooden footbridges over a clear stream, giant mossy trees, mushroom clearings, old stone lanterns, a small lake with floating lights. At the top, an enormous ancient tree with a hollow trunk glowing green from inside.
+
+2) CAPITOLO 2, VULCANO DI BRACE
+A volcanic land with dark basalt rocks, glowing lava streams crossed by stone bridges, steaming pools, burnt trees with ember-colored leaves, a small forge village. At the top, a great volcano crater with an orange glow and a dragon-shaped rock arch at its edge.
+
+3) CAPITOLO 3, ISOLE DEL CIELO
+Floating islands high above a sea of clouds, connected by rope bridges, light bridges and stone stairs that together form the winding road: small waterfalls falling into the sky, white wind towers, hanging gardens, blue crystals. At the top, the largest island with a ruined sky temple and a broken ring of stone around a glowing portal.
+
+4) TANA DEL TASSO
+A cozy autumn forest full of burrows: round wooden doors in the hillsides, golden and red trees, tree-root bridges, honey barrels, lantern posts, a small market in a clearing, piles of curious objects collected by the owner. At the top, a large hill that is a badger's den, with a big round door, many little lit windows and a crooked chimney.
