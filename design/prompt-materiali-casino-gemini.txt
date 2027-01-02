@@ -1,0 +1,6 @@
+Casinò, il tavolo verde (02/01/2027). Prompt dati a Enrico uno per messaggio. Fondo magenta #FF00FF per i pezzi (2, 3, 4).
+1. Tavolo (9:16): tavolo da gioco antico visto dall'alto, bordo di mogano e ottone, panno smeraldo con righe d'oro, centro vuoto.
+2. Carte (4:3): a sinistra il dorso bordeaux e oro con medaglione vuoto (45% della larghezza), a destra la cornice del fronte con finestra magenta. Proporzione 2:3.
+3. Materiali (1:1): testata di mogano; fiche d'oro e fiche verde di tre quarti, fiche rossa dall'alto con centro vuoto; pulsante d'oro e targa verde.
+4. Emblemi (3:2): dadi con corona, montagna con vortice, pietra con runa verde.
+5. Cassa (9:16): sportello con grata d'ottone, sfondo del negozio (oggi img/nt_casino.jpg).

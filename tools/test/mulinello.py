@@ -10,7 +10,7 @@ async def m():
   await pg.goto(URL);await pg.wait_for_timeout(900)
   print('sim:',await E("(()=>{const w=[0,0,0,0];let t=0;for(let k=0;k<300;k++){const s=mlSim(120);w[s.w<0?3:s.w]++;t+=s.t}return JSON.stringify({w,t:t/300})})()"))
   await E("window.__NTFAST=1;S.ml={l:20,t:Date.now(),dd:dToday(),bn:0,wins:0,g:null,seen:1};casOpen()");await pg.wait_for_timeout(300)
-  await pg.click('#casMl');await pg.wait_for_timeout(500)
+  await pg.evaluate("document.querySelector('#casMl:not(.up)')?.click()");await pg.click('#casMl');await pg.wait_for_timeout(500)
   await E("const g=mlS().g;g.h[0][0].p=58;g.h[0][1].p=60;g.deck.push('n4');mlDraw()")
   await pg.click('#mlDraw');await pg.wait_for_timeout(300);await pg.locator('.mlp.can').first.click()
   for k in range(30):

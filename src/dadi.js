@@ -152,7 +152,7 @@ function ntShopTabs(L,it){const ven=o=>NT_VAR.some(g=>g.f(o.id)),R=[
   sections:NT_VAR.map(g=>({h:g.h,sub:g.sub,items:V.filter(o=>g.f(o.id)).map(it)})).filter(g=>g.items.length)}]}
 function ntShop(){const N=ntS(),L=ntShopList(),V=o=>o.id==='v1'||o.id==='v2'||o.id==='mlv1'||o.id==='prv1'||o.id.startsWith('ven:'),
  it=o=>{const x=o.id[0]==='i'?ITEM[+o.id.slice(1)]:null;return{id:o.id,n:o.n,sub:o.sub,img:x?(ITEM_ART.has(x.id)?`img/item_${x.id}.jpg`:''):o.img,ic:x?icon(x.k):'',col:V(o)?'#ff3d6e':RK[0].c,tag:V(o)?'<span></span>':rkLabel(0),cls:o.id.startsWith('ven:')?HERO[o.id.slice(4)].cls:o.pr?3:o.ml?1:4,price:o.c,done:o.done}};
- evShop({title:'Negozio del Casinò',cur:ntI('fic'),n:N.fi||0,bg:ntArt('nt_casino.jpg')?'img/nt_casino.jpg':'',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
+ evShop({title:'La cassa',cur:ntI('fic'),n:N.fi||0,bg:'img/cs_cassa.jpg',back:()=>{const b=ntShopBack;ntShopBack=null;b?b():ntDraw()},
   note:'Spendi le fiches vinte nei giochi del Casinò. Gli oggetti si possono comprare più volte e fondere; le Varianti una sola volta.',
   tabs:ntShopTabs(L,it),
   buy:async id=>{const o=ntShopList().find(q=>q.id===id);if(!o||o.done||(N.fi||0)<o.c)return;
