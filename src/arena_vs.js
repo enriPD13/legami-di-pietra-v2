@@ -10,7 +10,7 @@ const VS_P0=[[50,298],[146,298],[92,350],[190,350]],VS_P1=VS_P0.map(([x,y])=>[W-
 const vsWeak=()=>ELS[(hellWeek()*7+3)%ELS.length];
 /* ---- copia della squadra: valori di battaglia già calcolati (stesse formule di startStage in battle.js) ---- */
 function vsSnap(ids){const T=ids.map(id=>{const h=HERO[id],s=stats(h),g=gearStats(h),pf={};g.ab.filter(a=>a.t==='p').forEach(a=>pf[a.fx]=(pf[a.fx]||0)+(a.v||1));
-  return{id,a:s.atk,h:s.hp,cd:Math.max(0,h.sk.cd-g.rapid),cr:g.crit,cx:pf.deadly||1.5,ab:g.ab.filter(a=>a.t==='a').map(a=>({n:a.n,fx:a.fx,v:a.v,cd:a.cd})),pf,im:String(heroChibi(h)).split('/').pop(),s:supRk(h)&&!SUP[h.id].g?1:0,lv:S.heroes[id].lv,rk:hrk(h)}});
+  return{id,a:s.atk,h:s.hp,cd:Math.max(0,h.sk.cd-g.rapid),cr:g.crit,cx:pf.deadly||1.5,ab:g.ab.filter(a=>a.t==='a').map(a=>({n:a.n,fx:a.fx,v:a.v,cd:a.cd})),pf,im:String(heroChibi(h)).split('/').pop(),s:supRk(h)&&(!supH(h).g||supH(h).o)?1:0,vk:cosOf(h)||'',lv:S.heroes[id].lv,rk:hrk(h)}});
  const bf=1+.1*T.filter(u=>HERO[u.id].ps&&HERO[u.id].ps.id==='atkbuf').length;T.forEach(u=>u.a=Math.round(u.a*bf));
  bondGroups(ids).forEach(g=>T.filter(u=>g.ids.includes(u.id)).forEach(u=>u.a=Math.round(u.a*1.1)));
  const G={...teamGear(ids),guard:1,regen:0,evade:0,revive:0};T.forEach(({pf})=>{if(pf.guard)G.guard*=1-pf.guard;if(pf.regen)G.regen+=pf.regen;if(pf.evade)G.evade+=pf.evade;if(pf.revive)G.revive=Math.max(G.revive,pf.revive)});
@@ -19,14 +19,14 @@ function vsSnap(ids){const T=ids.map(id=>{const h=HERO[id],s=stats(h),g=gearStat
 const vsNum=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.max(a,Math.min(b,v)):d};
 function vsClean(o){if(!o||!Array.isArray(o.T))return null;const AB=['volley','nova','slow','heal','ward','haste'],T=o.T.slice(0,4).filter(u=>u&&HERO[u.id]).map(u=>({id:u.id,a:vsNum(u.a,1,5e6,100),h:vsNum(u.h,1,5e7,1000),cd:vsNum(u.cd,0,9,4),cr:vsNum(u.cr,0,100,0),cx:vsNum(u.cx,1,5,1.5),
    ab:(Array.isArray(u.ab)?u.ab:[]).slice(0,8).filter(a=>a&&AB.includes(a.fx)).map(a=>({n:String(a.n||'Abilità').slice(0,30),fx:a.fx,v:vsNum(a.v,0,20,1),cd:vsNum(a.cd,1,20,5)})),
-   pf:Object.fromEntries(Object.entries(u.pf||{}).filter(([k])=>/^[a-z]{2,12}$/.test(k)).map(([k,v])=>[k,vsNum(v,0,10,0)])),im:/^[\w.-]+(\?v=\d+)?$/.test(u.im||'')?u.im:'',s:u.s?1:0,lv:vsNum(u.lv,1,100,1),rk:vsNum(u.rk,0,7,0)}));
+   pf:Object.fromEntries(Object.entries(u.pf||{}).filter(([k])=>/^[a-z]{2,12}$/.test(k)).map(([k,v])=>[k,vsNum(v,0,10,0)])),im:/^[\w.-]+(\?v=\d+)?$/.test(u.im||'')?u.im:'',s:u.s?1:0,vk:/^[vaxkg]$/.test(u.vk||'')?u.vk:'',lv:vsNum(u.lv,1,100,1),rk:vsNum(u.rk,0,7,0)}));
  if(!T.length)return null;const g=o.G||{};return{T,G:{def:vsNum(g.def,0,40,0),dodge:vsNum(g.dodge,0,25,0),cure:vsNum(g.cure,0,200,0),guard:vsNum(g.guard,.3,1,1),regen:vsNum(g.regen,0,.2,0),evade:vsNum(g.evade,0,.4,0),revive:vsNum(g.revive,0,1,0)}}}
 const vsChibi=u=>u.im?'img/'+u.im:A[HERO[u.id].chibi];
 const vsPow=o=>Math.round(o.T.reduce((a,u)=>a+u.a*6+u.h/2,0));
 /* ---- squadre fantasma: personaggi a caso con la forza richiesta ---- */
 function vsGhost(seed,pow){const rn=seeded(seed>>>0);for(let i=0;i<6;i++)rn();const P=HEROES.filter(h=>!h.guest&&A[h.chibi]&&(h.start||h.rc||h.ch)),out=[];const els=shuffle(ELS.slice(),rn);
  els.forEach((e,i)=>{const L=P.filter(h=>h.el===(i<3?e:els[rn()*4|0])&&!out.includes(h.id));if(L.length)out.push(L[rn()*L.length|0].id)});
- const per=pow/out.length,T=out.map(id=>{const k=.85+.3*rn(),a=per*k*.5/6,h=per*(2-k)*.5*2;return{id,a:Math.round(a),h:Math.round(h),cd:HERO[id].sk.cd,cr:8,cx:1.5,ab:[],pf:{},im:'',s:pow>2e4?1:0,lv:1,rk:0}});
+ const per=pow/out.length,T=out.map(id=>{const k=.85+.3*rn(),a=per*k*.5/6,h=per*(2-k)*.5*2;return{id,a:Math.round(a),h:Math.round(h),cd:HERO[id].sk0.cd,cr:8,cx:1.5,ab:[],pf:{},im:'',s:pow>2e4?1:0,lv:1,rk:0}});
  return{ghost:1,uid:'g'+seed,nome:ARN_GH[rn()*ARN_GH.length|0],e:out[0],pow:Math.round(pow),sn:{T,G:{def:5,dodge:3,cure:0,guard:1,regen:0,evade:0,revive:0}}}}
 /* ---- punti ---- */
 const vsPts=(me,op)=>Math.max(18,Math.min(50,Math.round(30+(op/Math.max(1,me)-1)*50)));
@@ -36,7 +36,7 @@ function vsStart(op,fr){const A=arnS();if(!fr){A.day.vs++;A.day.rf=0;A.wk.vs.n++
 const vsF=(o,x)=>{const f={k:'vs',n:'',x,y:336,h:104,max:o.team.max,atk:0,turns:99,cd:99,def:0,weak:vsWeak(),hit:0,atkA:0,in:1,dead:0,ph:0,s:1,col:'#fff'};Object.defineProperty(f,'hp',{get:()=>o.team.hp,set:v=>{o.team.hp=v},enumerable:true});return f};
 /* chiamata da startStage quando la mia squadra è pronta: costruisce l'avversaria */
 function vsReady(){const me={T:TEAM,team,GT,guard:0,SUPS},sn=VS.op.sn,T=sn.T.map((u,i)=>{const h=HERO[u.id],im=new Image();im.src=vsChibi(u);
-  return{h,id:u.id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:u.a,hp:u.h,cd:u.cd,pos:VS_P1[i],img:im,lunge:0,hit:0,fc:0,say:null,crit:u.cr,cx:u.cx,ab:u.ab.map(a=>({...a,c:a.cd})),pf:u.pf,sp:0,spc:0,spCol:new Set(),spLow:0,spM:1,supOn:!!(u.s&&SUP[u.id]&&!SUP[u.id].g),opp:1}});
+  return{h,id:u.id,el:h.el,vk:u.vk||'',sk:skH(h,u.vk||''),ps:h.ps&&h.ps.id,atk:u.a,hp:u.h,cd:u.cd,pos:VS_P1[i],img:im,lunge:0,hit:0,fc:0,say:null,crit:u.cr,cx:u.cx,ab:u.ab.map(a=>({...a,c:a.cd})),pf:u.pf,sp:0,spc:0,spCol:new Set(),spLow:0,spM:1,supOn:!!(u.s&&(x=>x&&(!x.g||x.o))(supH(h,u.vk||''))),opp:1}});
  const mx=T.reduce((a,u)=>a+u.hp,0),op={T,team:{hp:mx,max:mx},GT:{...sn.G,used:0},guard:0,SUPS:{atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1}};
  me.F=vsF(me,120);op.F=vsF(op,W-120);VS.s=[me,op]}
 function vsWave(){foes=[VS.s[1].F];target=0;VS.t0=t;setTimeout(()=>{float(240,220,'Tocca a te!','#ffe27a',1)},300)}

@@ -2685,3 +2685,4 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 /* Cripta: timer delle chiavi e della partita */
 .prw.home .nth{gap:6px}.prw .ntlanci small{font-size:12px;max-width:none;overflow:visible}.prw.home .ntttl{font-size:16px;white-space:normal}.prtl{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) 46px;gap:5px}.prtl .nttime{padding:2px 7px}.prtl .nttime b{font-size:14px}.prtl .nttime small{font-size:12px;opacity:.9}.prtl .nttime .nti{width:20px;height:20px}.prtl .ntbig{padding:4px 5px;gap:4px}.prtl .ntbig small{font-size:12px;white-space:nowrap}.prsh,.prfg{flex:none}
 .prtl .ntbig:not(.info) small{display:none}
+.vrinf{display:flex;flex-direction:column;gap:6px;margin:8px 0}.vrinf>*{margin:0!important}.vrinf .indb{flex-wrap:wrap}.vrinf .indb small{flex-basis:100%;font:700 13px/1.3 Nunito;color:#d9cfee}

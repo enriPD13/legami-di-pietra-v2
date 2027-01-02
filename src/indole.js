@@ -29,8 +29,8 @@ function indOf(h){return IND&&IND_OF?IND[IND_OF[h.id]]||IND.E:null}
 function indM(h){const I=indOf(h);if(!I)return[1,1];const v=(indHash(h.id+'~')%9-4)/100;return[I.a*(1+v),I.h*(1-v)]}
 /* critico, cure e difesa entrano come quelli degli oggetti */
 {const gs=gearStats;gearStats=function(h){const o=gs(h),I=indOf(h);if(I){o.crit=Math.min(60,o.crit+(I.crit||0));o.cure+=I.cure||0;o.def+=I.def||0}return o}}
-function indTag(h){const I=indOf(h);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
-function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
+function indTag(h,k){const I=indOf(h,k);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
+function indHTML(h,k){const I=indOf(h,k);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h,k)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
 /* ---- resistenze dei nemici: solo élite e boss, dal capitolo 5, mai nell'Arena (classifiche alla pari). È il colore dell'elemento del nemico, diverso da quello debole ---- */
 var RES_K=.7;
 function foeRes(f){if(!f||!(f.boss||f.elite)||!f.weak||!stage||stage.arena)return null;if(typeof stage.ch==='number'&&stage.ch<5)return null;const e=nfxEl(f);return e===f.weak?resOpp(f.weak):e}

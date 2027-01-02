@@ -6,7 +6,7 @@ async def main():
   b=await p.chromium.launch();pg=await b.new_page(viewport={'width':390,'height':844});e=[];pg.on('pageerror',lambda x:e.append(str(x)[:200]))
   await pg.goto(P);await pg.wait_for_timeout(900);ev=lambda c:pg.evaluate('c=>__ev(c)',c)
   async def idle():
-    for _ in range(150):
+    for _ in range(300):
       if not await ev("prBusy"):return
       await pg.wait_for_timeout(30)
   def ok(c,t):
@@ -22,7 +22,7 @@ async def main():
     for _ in range(100):
       if await ev("!S.pr.g"):break
       await ev("(()=>{const g=S.pr.g,D=prDf(g);const c=[...Array(D.W*D.H).keys()].find(c=>!g.o.includes(c)&&!g.m.includes(c));if(c!=null)prTap(c)})();0");await pg.wait_for_timeout(15)
-    await pg.wait_for_timeout(250)
+    await idle();await pg.wait_for_timeout(250)
   f0=await ev("ntS().fi||0");await win(0);ok(await ev("ntS().fi")==f0+60 and await ev("S.pr.cr===1&&S.pr.wins[0]===1&&prOpen(1)&&!prOpen(2)"),'premi del Facile');ok(await pg.locator('.prrs').count()==1,'risultato')
   await win(1,2);ok(await ev("prOpen(2)&&S.pr.cr===2"),'Medio con due errori')
   await win(2);ok(await ev("owned(PR_HERO)&&S.inv.some(x=>x.id>=90300&&x.id<=90307)"),'Ossidiana e pezzo del set')
@@ -42,6 +42,7 @@ async def main():
   # ricarica a tempo (1 ogni 8 ore, ferma a 5) e durata di 24 ore
   ok(await ev("(()=>{S.pr.l=1;S.pr.kt=Date.now()-17*36e5;const a=prS().l,b=prNext();S.pr.kt=Date.now()-99*36e5;return a+'|'+b+'|'+prS().l+'|'+prNext()})()")=='3|+1 tra 7 h 0 min|5|ricarica piena','ricarica')
   await ev("S.pr.l=5;S.pr.g=null;prHome();0");await pg.click('[data-d=\"0\"]');await pg.click('.prc[data-c=\"20\"]');ok(await ev("!!S.pr.g.t0&&!prOver(S.pr.g)&&document.getElementById('prLf').textContent.startsWith('2')"),'durata');await ev("S.pr.g.t0-=25*36e5;prHome();0");ok(await ev("!S.pr.g"),'scaduta')
+  await ev("S.pr.g=null;S.pr.l=1;S.pr.bn=0;S.dia=200;prHome();0");await pg.click('#prBy');ok(await ev("S.pr.l===3&&S.dia===150"),'primo acquisto');await pg.click('#prBy');ok(await ev("S.pr.l===5&&S.dia===50&&document.getElementById('prBy').disabled"),'secondo acquisto')
   # abilità, bandierina, vite e sconfitta
   await ev("prK='g';S.pr.g=prNew(2);prPlay();0");await pg.click('.prc[data-c="44"]');await pg.wait_for_timeout(60);n=await ev("S.pr.g.o.length")
   await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(30);await idle();await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(30);await idle();ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')
@@ -51,7 +52,7 @@ async def main():
   ok(await ev("S.pr.g.hr.every(h=>!h.ok)"),'vite');await ev("prTap(S.pr.g.m.find(c=>!S.pr.g.f.includes(c)&&!S.pr.g.h.some(x=>x[0]===c)));0");await pg.wait_for_selector('.prrs.lose',timeout=8000);ok(await ev("!S.pr.g") and await pg.locator('.prrs.lose').count()==1,'sconfitta')
   # del giorno: una volta sola; missioni, negozio, regole, casinò
   await ev("prHome();0");await pg.click('#prDay');await pg.wait_for_timeout(120);ok(await ev("S.pr.gd.o.length>0"),'cripta del giorno: inizio')
-  await ev("(()=>{const g=S.pr.gd,D=PR_DAY,L=[...Array(D.W*D.H).keys()].filter(c=>!g.o.includes(c)&&!g.m.includes(c)),l=L.pop();g.o=g.o.concat(L);prDig(l)})();0");await pg.wait_for_timeout(300);ok(await ev("!prDayOk()&&!S.pr.gd"),'cripta del giorno: una volta')
+  await ev("(()=>{const g=S.pr.gd,D=PR_DAY,L=[...Array(D.W*D.H).keys()].filter(c=>!g.o.includes(c)&&!g.m.includes(c)),l=L.pop();g.o=g.o.concat(L);prDig(l)})();0");await pg.wait_for_timeout(900);ok(await ev("!prDayOk()&&!S.pr.gd"),'cripta del giorno: una volta')
   ok(await ev("S.qd.xd=0,qState().list.filter(m=>m.x==='pr').length")==3,'missioni');ok(await ev("ntShopList().filter(o=>o.pr&&o.id[0]==='i').length")==8,'negozio')
   await ev("prRules(casOpen);0");await pg.click('#prRb');ok(await pg.locator('#casPr').count()==1,'casinò')
   # salvataggio con Primula: diventa Ossidiana senza perdere livello, copie e posto in squadra

@@ -1,29 +1,25 @@
-import asyncio,os
+"""Varianti con indole, abilità e Suprema proprie: tutte diverse dentro la stessa carta; si applicano quando si indossano, in battaglia e nella copia per il VS; tutte le Supreme generate funzionano."""
+import asyncio,os,json
 from playwright.async_api import async_playwright
-URL='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../build/test.html'))
-# varianti dalle immagini di riserva: nemici alfa, sfondo dei livelli 4-7, seconda fase del boss, oggetti, costume alternativo
 async def m():
  async with async_playwright() as p:
-  b=await p.chromium.launch();pg=await b.new_page(viewport={'width':390,'height':844})
-  e=[];pg.on('pageerror',lambda x:e.append(str(x)))
-  await pg.goto(URL);await pg.wait_for_timeout(900)
-  await pg.evaluate("__ev(\"S.seen=new Proxy({},{get:()=>1});0\")")
-  print('alfa c15:',await pg.evaluate("__ev('JSON.stringify([EN.c15_0v&&EN.c15_0v.n,STAGES.find(s=>s.id===\"15-5\").waves.flat().map(f=>f.k).join(\",\"),STAGES.find(s=>s.id===\"15-5\").bgv||null,STAGES.find(s=>s.id===\"15-2\").bgv||null])')"))
-  await pg.evaluate("__start(__idx('15-7'))");await pg.wait_for_timeout(1500)
-  await pg.evaluate("__ev(\"wave=stage.waves.length-1;loadWave();0\")");await pg.wait_for_timeout(500)
-  r=await pg.evaluate("__ev('(()=>{const f=foes.find(x=>x.boss);const a=f.img;hitFoe(f,Math.ceil(f.hp*0.6),\"fire\");return JSON.stringify([a,f.img,f.ph2,f.hp>0])})()')")
-  print('seconda fase:',r);await pg.wait_for_timeout(600);await pg.screenshot(path='/tmp/v1.png')
-  print('oggetto:',await pg.evaluate("__ev('JSON.stringify([itemImg(20530,0),itemImg(20530,4),itemImg(1,6)])')"))
-  # costumi (simulato: file dichiarati presenti): costume alternativo sbloccato a Super rara, carta 'a:' nell'album, 1 copia in più
-  await pg.evaluate("__ev(\"ARTF.add('alt_maitreyiCard.jpg');ARTF.add('spr_alt_maitreyi.webp');S.heroes.maitreyi.own=1;addCard({id:'a:maitreyi',t:'hero',r:7,n:'Maitreyi · Costume',hero:'maitreyi',img:'img/alt_maitreyiCard.jpg',pack:[],cat:'cos'});ensureC().cards['h:maitreyi']=1;0\")")
-  await pg.evaluate("__ev('openHeroCard(\"maitreyi\")')");await pg.wait_for_timeout(300)
-  print('costume bloccato:',await pg.evaluate("__ev('JSON.stringify([cosHas(HERO.maitreyi,\"a\"),!!document.querySelector(\"#modal.on .vers\")])')"))
-  await pg.evaluate("__ev('closeModal()')")
-  await pg.evaluate("__ev('rkOf=(h,l)=>h.id===\"maitreyi\"?4:0;0')")
-  await pg.evaluate("__ev('openHeroCard(\"maitreyi\")')");await pg.wait_for_timeout(300)
-  await pg.click('.vbtn[data-v=a]');await pg.wait_for_timeout(200);await pg.click('#setcos');await pg.wait_for_timeout(300)
-  print('costume indossato:',await pg.evaluate("__ev('JSON.stringify([S.heroes.maitreyi.cos,ensureC().cards[\"h:maitreyi\"],cosM(HERO.maitreyi),heroArt(HERO.maitreyi),baseArt(HERO.maitreyi),heroChibi(HERO.maitreyi)])')"))
-  await pg.screenshot(path='/tmp/v2.png')
-  print('err',e)
-  await b.close()
+  b=await p.chromium.launch();g=await b.new_page(viewport={'width':390,'height':844});e=[];g.on('pageerror',lambda x:e.append(str(x)[:200]))
+  await g.goto('file://'+os.path.abspath('build/test.html'));await g.wait_for_timeout(900);ev=lambda c:g.evaluate('c=>__ev(c)',c)
+  def ok(c,t):
+   if not c:e.append(t)
+  ok(await ev("HEROES.filter(h=>!h.guest).every(h=>{const V=varAll(h),L=VAR_ORD.map(k=>V[k]);return new Set([IND_OF[h.id],...L.map(x=>x.ind)]).size===6&&new Set([h.sk0.id,...L.map(x=>x.sk.id)]).size===6&&L.every(x=>x.sk.n&&x.sk.cd>=3&&(!x.sup||x.sup.n&&!/undefined|NaN/.test(x.sup.d)))})"),'forme uguali')
+  await ev("window.__NODRAGON=1;window.__NOSUPCUT=1;S.nfxSeen=new Proxy({},{get:()=>1});S.dia=9;ensureC().cards['v:brace']=1;S.team=['brace','nerea','silvana','aurea'];Object.assign(S.heroes.brace,{lv:60,cos:''});rkSet(HERO.brace,'h',3,1);0")
+  a=json.loads(await ev("JSON.stringify([HERO.brace.sk.id,indOf(HERO.brace).n,stats(HERO.brace).atk,supH(HERO.brace).n])"))
+  await ev("S.heroes.brace.cos='v';0");c=json.loads(await ev("JSON.stringify([HERO.brace.sk.id,indOf(HERO.brace).n,stats(HERO.brace).atk,supH(HERO.brace).n])"))
+  ok(all(x!=y for x,y in zip(a,c)),f'nessun cambio {a} {c}')
+  await ev("openHeroCard('brace','h');0");ok(await ev("document.querySelector('.vrinf').textContent.includes(HERO.brace.sk0.n)&&document.querySelectorAll('.vbtn').length>1"),'confronto nella scheda');await g.screenshot(path='/tmp/var.png');await ev("openHeroCard('brace','v');0");await g.screenshot(path='/tmp/var2.png');await ev("closeModal();0")
+  ok(await ev("(()=>{const s=vsClean(JSON.parse(JSON.stringify(vsSnap(S.team))));return s.T[0].vk==='v'&&skH(HERO.brace,'v').id===HERO.brace.sk.id&&skH(HERO.brace,'').id===HERO.brace.sk0.id})()"),'copia VS')
+  await g.evaluate("__start(__idx('2-3'))");await g.wait_for_timeout(700)
+  ok(await ev("TEAM[0].supOn===true&&TEAM[0].sk.id===HERO.brace.sk.id"),'in battaglia')
+  for cl in(1,2,3,4):
+   for i in range(6):
+    await g.evaluate("c=>{const r=__ev(c);return r}",f"(async()=>{{const u=TEAM.find(x=>x.h.cls==={cl}),M=[...SUP_GEN[{cl}],...SUP_GEN2[{cl}]];foes.forEach(f=>{{f.hp=f.max=9e7}});await supGen(u,M[{i}],u.atk);return 1}})()")
+  for s in['exec','legion','aura','guard','heal','tide','hack','arrows','volley','barrage','paint','charm','smoke']:
+   await g.evaluate("c=>__ev(c)",f"(async()=>{{const u=TEAM[0];u.sk={{...u.sk,id:'{s}'}};u.cd=0;foes.forEach(f=>f.hp=f.max=9e7);await useSkill(u);return 1}})()")
+  print('varianti err',e);await b.close()
 asyncio.run(m())

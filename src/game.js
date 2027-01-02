@@ -519,7 +519,7 @@ function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:
  return mode==='abil'?{us,bon,dots,nm}:`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}</div>`}
 /* scheda Squadra › Abilità: abilità attive, passive, mosse supreme e bonus della squadra in campo */
 function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
- const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supRk(h);
+ const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&supH(h),ok=sp&&supRk(h);
   return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
    <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>${indHTML(h)}
    <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>

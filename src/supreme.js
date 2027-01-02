@@ -28,12 +28,12 @@ const SUP={
  hiram:{n:'Tesoro di Tiro',k:'el',el:'light',need:14,c:['#ffd21a','#a04aff'],p:'light',d:'Riempi con 14 gemme gialle. Una pioggia d\'oro colpisce tutti (ATK ×4) e per 2 turni i colpi sono sempre critici.'},
  tanit:{n:'Marea di Tanit',k:'clean',need:4,c:['#2a8aff','#e8f0ff'],p:'water',d:'Riempi rimuovendo 4 sigilli, muri o bombe. La luna libera la board, colpisce tutti (ATK ×3) e cura il 10%.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
-const supRk=h=>!!SUP[h.id]&&hrk(h)>=3,supOk=h=>supRk(h)&&(!SUP[h.id].g||supRaid());/* quelle generate (g, supreme2.js) valgono solo contro il boss settimanale *//* si sblocca dalla rarità Super Rara (SR) in su */
+const supRk=h=>!!SUP[h.id]&&hrk(h)>=3,supOk=h=>{const s=supH(h);return supRk(h)&&(!s.g||!!s.o||supRaid())};/* quelle generate (g, supreme2.js) valgono solo contro il boss settimanale *//* si sblocca dalla rarità Super Rara (SR) in su */
 let SUPS={};
-function supReset(){SUPS={atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1,lk:0};TEAM.forEach(u=>{u.spN=0;u.spW=-1;u.sp=0;u.spc=0;u.spCol=new Set();u.spLow=0;u.spM=supRaid()&&SUP[u.id]&&SUP[u.id].k==='skill'?2:1;/* contro il boss le abilità sono 8: ne servono il doppio */u.supOn=supOk(u.h)})}
+function supReset(){SUPS={atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1,lk:0};TEAM.forEach(u=>{u.spN=0;u.spW=-1;u.sp=0;u.spc=0;u.spCol=new Set();u.spLow=0;u.spM=supRaid()&&supU(u)&&supU(u).k==='skill'?2:1;/* contro il boss le abilità sono 8: ne servono il doppio */u.supOn=supOk(u.h)})}
 const supAtkM=()=>(SUPS.atk>0?1.3:1)*(1+(SUPS.lk||0)*SUPC_DMG),supCritOn=()=>SUPS.crit>0;
-function supAdd(u,v){if(!u.supOn||u.sp>=1)return;const s=SUP[u.id];u.spc+=v;u.sp=Math.min(1,u.spc/(s.need*u.spM));if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Suprema pronta!','#ffe27a',1)}
-function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)return;const s=SUP[u.id];
+function supAdd(u,v){if(!u.supOn||u.sp>=1)return;const s=supU(u);u.spc+=v;u.sp=Math.min(1,u.spc/(s.need*u.spM));if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Suprema pronta!','#ffe27a',1)}
+function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)return;const s=supU(u);
  if(s.k==='el'&&k==='move')supAdd(u,o.counts[s.el]||0);
  if(s.k==='skill'&&k==='skill')supAdd(u,1);
  if(s.k==='hit'&&k==='hit')supAdd(u,1);
@@ -47,7 +47,7 @@ function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)retur
  if(s.k==='low'&&!u.spLow){const r=team.hp/team.max;u.sp=Math.max(u.sp,Math.min(.99,(1-r)/(1-s.v)));if(r<s.v&&team.hp>0){u.sp=1;u.spLow=1}}})}
 const gimCount=()=>CELLS.filter(([c,r])=>{const g=grid[c][r];return g&&(g.lk>0||g.bn>0||g.t==='x')}).length;
 /* anello ai piedi della chibi */
-function supRing(u,x,y){if(!u.supOn)return;const s=SUP[u.id],full=u.sp>=1;ctx.save();ctx.translate(x,y+2);ctx.scale(1,.28);
+function supRing(u,x,y){if(!u.supOn)return;const s=supU(u),full=u.sp>=1;ctx.save();ctx.translate(x,y+2);ctx.scale(1,.28);
  ctx.lineWidth=full?9:6;ctx.strokeStyle='#0008';ctx.beginPath();ctx.arc(0,0,40,0,7);ctx.stroke();
  if(u.sp>0){const g=ctx.createLinearGradient(-40,0,40,0);g.addColorStop(0,s.c[0]);g.addColorStop(1,s.c[1]);if(full){/* alone senza shadowBlur (pesante su iPhone): tratto largo semitrasparente */ctx.save();ctx.globalAlpha=.35+.15*Math.sin(t/5);ctx.strokeStyle=s.c[1];ctx.lineWidth=22;ctx.beginPath();ctx.arc(0,0,40,0,7);ctx.stroke();ctx.restore()}ctx.strokeStyle=g;
   ctx.beginPath();ctx.arc(0,0,40,Math.PI/2,Math.PI/2+Math.PI*2*u.sp);ctx.stroke()}ctx.restore()}
@@ -58,9 +58,9 @@ async function supTick(){let any=0;
  ['atk','crit','und'].forEach(k=>{if(SUPS[k]>0)SUPS[k]--});if(any)await sleep(350)}
 function supDot(f,v,t,el,n){f.dot=f.dot||[];f.dot.push({v,t});f.dotEl=el;f.dotN=n}
 function supClean(){let n=0;CELLS.forEach(p=>{const g=G(p);if(g.lk||g.bn||g.t==='x'){g.lk=0;g.bn=0;if(g.t==='x'){g.t='n';g.el=ELS[Math.random()*4|0];delete g.hp}n++;burst(cx(p[0]),cy(...p),'#9af0ff',10,3)}});return n}
-async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=alive();u.lunge=1;shake=16;flash=1;
+async function supDo(u){const s=supU(u),a=u.atk*supAtkM(),f=curTarget(),all=alive();u.lunge=1;shake=16;flash=1;
  const hitAll=m=>all.forEach(q=>{fx.push({t:'slash',x:q.x,y:q.y-q.h*.5,l:1});hitFoe(q,dmgVs(q,a*m,u.el),u.el,1)});
- switch(u.id){
+ if(s.g)await supGen(u,s.g,a);else switch(u.id){
   case'brace':hitAll(7);all.forEach(q=>supDot(q,Math.round(a*1.2),3,'fire','Bruciatura'));break;
   case'aurea':if(f)hitFoe(f,dmgVs(f,a*6,u.el),u.el,1);SUPS.crit=3;float(150,340,'Critici garantiti','#ffe27a',1);break;
   case'silvana':hitAll(3);all.forEach(q=>supDot(q,Math.round(a*1.5),4,'earth','Veleno'));break;
@@ -85,7 +85,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'hiram':hitAll(4);SUPS.crit=2;float(150,340,'Critici garantiti','#ffe27a',1);break;
   case'tanit':supClean();hitAll(3);{const v=Math.round(team.max*.1);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1)}break;
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break;
-  default:if(s.g)await supGen(u,s.g,a)}
+  default:}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa parte la Suprema di chi è carico, una alla volta: una per ondata per tutta la squadra, e ogni uso raddoppia la carica richiesta.
    Solo nel boss settimanale: subito, senza limiti né rincari, a catena (supRaidMove, supreme2.js) */
@@ -94,7 +94,7 @@ async function supAfterMove(mv){if(!TEAM.length)return;if(supRaid())return supRa
 const SUP_ART=new Set(['aurea','brace','bramante','cesare','cleopatra','elena','ix9','kaori','nerea','rancore','silvana','tomoe','vipra']);
 const supArt=h=>SUP_ART.has(h.id)||(h.rc&&RC_ART[h.id]&&RC_ART[h.id].sup)?'img/sup_'+h.id+(ARTF.has('sup_'+h.id+'_v.jpg')&&Math.random()<.5?'_v':'')+'.jpg':heroArt(h);/* seconda illustrazione (sup_<id>_v): a caso */
 /* n = posto nella Catena Suprema (boss settimanale): scene più corte, con il contatore */
-function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=SUP[u.id],h=u.h;S.supSeen=S.supSeen||{};const full=!n&&!S.supSeen[h.id];if(!n){S.supSeen[h.id]=1;save()}
+function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=supU(u),h=u.h;S.supSeen=S.supSeen||{};const full=!n&&!S.supSeen[h.id];if(!n){S.supSeen[h.id]=1;save()}
  const el=document.createElement('div');el.className='supov p-'+s.p+(full?' full':n?' quick lnk':' quick');el.style.setProperty('--c1',s.c[0]);el.style.setProperty('--c2',s.c[1]);
  const parts=Array.from({length:full?34:18},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--d:${(.6+Math.random()*1.4).toFixed(2)}s;--dl:${(Math.random()*.8).toFixed(2)}s;--s:${(.5+Math.random()*1.3).toFixed(2)}"></i>`).join('');
  el.innerHTML=`<div class="supbg"></div><div class="suplines"></div><div class="supparts">${parts}</div>
@@ -103,4 +103,4 @@ function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return
  document.body.appendChild(el);let done=false;const end=()=>{if(done)return;done=true;el.classList.add('out');setTimeout(()=>{el.remove();res()},220)};
  el.onclick=end;setTimeout(end,full?2700:n>1?800:n?1100:1500)})}
 /* descrizione nella scheda del personaggio */
-function supInfo(h){const s=SUP[h.id];if(!s)return'';const ok=supRk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a rarità SR)</span>'}<small>${esc(s.d)}</small></div>`}
+function supInfo(h,k){const s=supH(h,k);if(!s)return'';const ok=supRk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a rarità SR)</span>'}<small>${esc(s.d)}</small></div>`}

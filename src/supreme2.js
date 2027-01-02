@@ -27,7 +27,7 @@ async function supGen(u,g,a){const all=alive(),f=curTarget();
 /* ---- Catena Suprema (solo boss settimanale) ---- */
 const SUPC_MOVE=.05,SUPC_LINK=.12,SUPC_DMG=.1,SUPC_FIN=4;/* carica a tutti per mossa · alle altre per ogni Suprema · danni in più per anello · anelli per l'Assalto finale */
 const supRaid=()=>!!stage&&stage.arena==='raid';
-function supPlus(u,v){if(!u.supOn||u.sp>=1)return;const s=SUP[u.id];if(s.need)u.spc+=v*s.need*u.spM;u.sp=Math.min(1,u.sp+v);if(u.sp>.999)u.sp=1;if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Pronta!','#ffe27a',1)}
+function supPlus(u,v){if(!u.supOn||u.sp>=1)return;const s=supU(u);if(s.need)u.spc+=v*s.need*u.spM;u.sp=Math.min(1,u.sp+v);if(u.sp>.999)u.sp=1;if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Pronta!','#ffe27a',1)}
 async function supRaidMove(mv){const did=new Set();let n=0;if(mv)TEAM.forEach(u=>supPlus(u,SUPC_MOVE));
  for(;;){const u=TEAM.filter(u=>u.supOn&&u.sp>=1&&!did.has(u)).sort((a,b)=>a.spN-b.spN)[0];if(!u||!alive().length)break;/* prima chi l'ha usata meno */
   did.add(u);n++;u.spN++;u.sp=0;u.spc=0;u.spCol=new Set();SUPS.lk=n-1;await supCut(u,n);if(typeof supFx==='function')await supFx(u);await supDo(u);

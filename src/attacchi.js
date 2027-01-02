@@ -70,7 +70,7 @@ const SUPFX={
  4:[[['stab',0,'f',2.4],['stab',4,'f',2.4],['stab',8,'f',2.4]],[['shuriken',0,'r',1.8],['shuriken',2,'r',1.8],['shuriken',4,'r',1.8],['shuriken',6,'r',1.8]],[['ninja',0,'a',2],['cross',8,'f',2.2]],[['spin',0,'f',2.6],['stab',6,'f',2.4]],[['ninja',0,'r',1.8],['ninja',4,'r',1.8],['ninja',8,'r',1.8]],
     [['shuriken',0,'f',2.8],['ring',8,'f',1.4]],[['cross',0,'r',1.8],['cross',3,'r',1.8],['cross',6,'r',1.8]],[['beam',0,'f',1.6],['stab',5,'f',2.6]],[['bomb',0,'f',2],['ninja',8,'a',1.8]],[['stab',0,'a',2],['spin',6,'a',1.6]]]};
 /* tipo della Suprema dalla sua descrizione: solo cura → effetti di cura sulla squadra; colpo singolo → tutto sul bersaglio */
-function supKind(u){const d=((SUP[u.id]&&SUP[u.id].d)||'').toLowerCase().replace(/^riempi[^.]*\.|^si carica[^.]*\./,''),atk=/atk|colpi|colpo|raffic|dard|tagli|avvelena|incendia/.test(d);
+function supKind(u){const d=((supU(u)||{}).d||'').toLowerCase().replace(/^riempi[^.]*\.|^si carica[^.]*\./,''),atk=/atk|colpi|colpo|raffic|dard|tagli|avvelena|incendia/.test(d);
  return{heal:/cura|rigenera/.test(d),atk,all:/tutti|raffic|a caso|dardi|tagli/.test(d),guard:/non si può cadere|dimezza/.test(d)}}
 function supFx(u){const K=supKind(u),al=alive();if(!al.length)return Promise.resolve();
  const LL=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R0=LL[Math.random()*LL.length|0];
