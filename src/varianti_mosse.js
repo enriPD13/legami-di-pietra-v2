@@ -5,9 +5,11 @@
    - abilità: tra quelle della classe, prima quelle adatte all'indole, mai una già usata; lo Stratega non prende mai abilità da 3 turni;
    - Suprema: uno dei 6 modelli della classe (SUP_GEN + SUP_GEN2), mai uguale a un'altra forma. Se la carta base ha una Suprema scritta a mano, quella della variante
      vale ovunque (o:1); altrimenti, come la base, solo contro il boss settimanale.
-   Ordine fisso VAR_ORD: una variante nuova si aggiunge IN FONDO, così le altre non cambiano. Nel VS la copia della squadra porta la variante (vk). */
+   Si assegnano nell'ordine VAR_ORD, solo tra le varianti che esistono: aggiungere a un personaggio una variante che viene prima nell'ordine può cambiare le successive. Nel VS la copia della squadra porta la variante (vk). */
 const VAR_ORD=['v','a','x','k','g'];
-const VAR_IND={v:{A:'CB',B:'AP',P:'CE',S:'AE',C:'PS',E:'AS'},a:'PSA',x:'CBE',k:'APB',g:'SEC'};
+const VAR_IND={v:{A:'CB',B:'AP',P:'CE',S:'AE',C:'PS',E:'AS'},a:{1:'PS',2:'SC',3:'PS',4:'SA'},x:{1:'BE',2:'CE',3:'EB',4:'ES'},k:{1:'AB',2:'BS',3:'PA',4:'PA'},g:{1:'EA',2:'CS',3:'PE',4:'EP'}};
+/* il Mago resta il sostegno della squadra in ogni forma: mai Assalto come prima scelta, e prima le abilità che curano o rallentano (prova con i bot: una squadra tutta Corsara senza cure perdeva sempre) */
+const VAR_AFM={A:'smoke barrage',B:'heal smoke charm',P:'smoke charm barrage',S:'heal charm tide',C:'heal smoke',E:'heal smoke barrage'};
 const VAR_CLS={1:['exec','legion','aura','barrage','volley','guard'],2:['heal','tide','charm','hack','smoke','barrage'],3:['arrows','volley','barrage','legion','smoke','charm'],4:['paint','smoke','charm','aura','hack','volley']};
 const VAR_AFF={A:'exec legion aura barrage volley',B:'guard heal smoke charm barrage',P:'volley legion arrows paint hack aura',S:'charm hack tide arrows smoke exec',C:'heal smoke guard tide charm',E:'barrage tide volley exec hack legion'};
 const VAR_SKN={exec:['Falciata','Danza delle lame','Lame di ghiaccio','All\'arrembaggio','Giro di valzer'],legion:['Colpo decisivo','Affondo mascherato','Stalattite','Bordata','Inchino fatale'],aura:['Furia senza freni','Maschera infranta','Cuore di brace','Colpo di timone','Brindisi esplosivo'],
@@ -26,13 +28,14 @@ const varC={};
 /* tutte le varianti possibili di un personaggio: {v:{ind,sk,sup}, a:…} */
 function varAll(h){if(varC[h.id])return varC[h.id];const b=h.sk0||h.sk,bi=IND_OF[h.id]||'E',bs=SUP[h.id],M=[...(SUP_GEN[h.cls]||[]),...(SUP_GEN2[h.cls]||[])],C=SUP_COL[h.cls],uI=new Set([bi]),uS=new Set([b.id]),uM=new Set(),O={};
  if(bs&&bs.g)uM.add(M.indexOf(bs.g));else if(bs)M.forEach((g,i)=>{if(g.k===bs.k)uM.add(i)});/* base scritta a mano: almeno un'altra ricarica */
- VAR_ORD.forEach((k,n)=>{const r=s=>indHash(h.id+k+s),pick=(L,s)=>L[r(s)%L.length],all=Object.keys(IND);
-  let P=[...(k==='v'?VAR_IND.v[bi]:VAR_IND[k])].filter(x=>!uI.has(x));if(!P.length)P=all.filter(x=>!uI.has(x));const ind=pick(P.length?P:all,'i');uI.add(ind);
-  const ok=x=>!uS.has(x)&&!(IND[ind].cd&&RC_SK[x][1]<=3);let Q=VAR_CLS[h.cls].filter(x=>ok(x)&&VAR_AFF[ind].split(' ').includes(x));if(!Q.length)Q=VAR_CLS[h.cls].filter(ok);if(!Q.length)Q=Object.keys(RC_SK).filter(x=>ok(x)&&!['tide','paint','arrows'].includes(x));
+ VAR_ORD.forEach((k,n)=>{if(!CARD[COS[k].card(h.id)])return;/* solo le varianti che esistono: le altre non tolgono scelte */const r=s=>indHash(h.id+k+s),pick=(L,s)=>L[r(s)%L.length],all=Object.keys(IND);
+  const mg=h.cls===2,no=x=>!uI.has(x)&&!(mg&&x==='A');let P=[...(k==='v'?VAR_IND.v[bi]:VAR_IND[k][h.cls])].filter(no);if(!P.length)P=all.filter(no);if(!P.length)P=all.filter(x=>!uI.has(x));const ind=pick(P.length?P:all,'i');uI.add(ind);
+  const ok=x=>!uS.has(x)&&!(IND[ind].cd&&RC_SK[x][1]<=3);let Q=VAR_CLS[h.cls].filter(x=>ok(x)&&(mg?VAR_AFM:VAR_AFF)[ind].split(' ').includes(x));if(!Q.length)Q=VAR_CLS[h.cls].filter(ok);if(!Q.length)Q=Object.keys(RC_SK).filter(x=>ok(x)&&!['tide','paint','arrows'].includes(x));
   const sk=pick(Q,'s');uS.add(sk);let R=M.map((_,i)=>i).filter(i=>!uM.has(i));if(!R.length)R=M.map((_,i)=>i).filter(i=>!(bs&&bs.g===M[i]));const m=pick(R,'m'),g=M[m];uM.add(m);
   O[k]={ind,sk:{id:sk,n:VAR_SKN[sk][n],d:RC_SK[sk][0],cd:IND[ind].cd?Math.max(3,RC_SK[sk][1]-1):RC_SK[sk][1]},sup:bs?{n:SUP_GENN[h.cls][m],k:g.k,el:h.el,need:g.need,v:g.v,c:[C[0],C[1]],p:C[2],g,o:bs.g?0:1,d:supGenD(g,C)}:null}});
  return varC[h.id]=O}
-const varOn=(h,k)=>{k=k===undefined?cosOf(h):k==='h'?'':k;return k&&VAR_ORD.includes(k)&&!h.guest&&RC_SK&&SUP_GEN[h.cls]?varAll(h)[k]:null};
+let VFORCE=null;/* solo per le prove (tools/sim/varianti.py): forma uguale per tutti, senza toccare le immagini */
+const varOn=(h,k)=>{k=k===undefined?VFORCE===null?cosOf(h):VFORCE:k==='h'?'':k;return k&&VAR_ORD.includes(k)&&!h.guest&&RC_SK&&SUP_GEN[h.cls]?varAll(h)[k]||(VFORCE?varAll(h).v:null)||null:null};
 /* valori della forma indossata (o di quella chiesta con k) */
 function supH(h,k){const V=varOn(h,k);return V?V.sup:SUP[h.id]}
 function supU(u){return supH(u.h||HERO[u.id],u.opp?u.vk||'':undefined)}

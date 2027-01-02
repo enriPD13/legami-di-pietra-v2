@@ -13,7 +13,10 @@ async def m():
    g=await b.new_page(viewport={'width':W,'height':H});g.on('pageerror',lambda x:e.append(str(x)))
    await g.goto('file://'+os.path.abspath('build/test.html'));await g.wait_for_timeout(900)
    ev=lambda c:g.evaluate("c=>{const r=__ev(c);return r instanceof Promise?null:r}",c)
-   await ev("S.nfxSeen=new Proxy({},{get:()=>1});for(const k in STORY)S.seen[k+'p']=S.seen[k+'o']=1;STAGES.forEach(s=>S.stars[s.id]=3);0");await g.evaluate("__show('map')")
+   await ev("S.nfxSeen=new Proxy({},{get:()=>1});for(const k in STORY)S.seen[k+'p']=S.seen[k+'o']=1;STAGES.forEach(s=>S.stars[s.id]=3);S.gold=2345678;S.dia=31365;0");await g.evaluate("__show('map')")
+   r=await g.evaluate("""()=>[...document.querySelectorAll('header .gold')].filter(e=>e.scrollWidth>e.clientWidth+1||e.getBoundingClientRect().right>innerWidth-2||e.getBoundingClientRect().left<document.getElementById('ttl').getBoundingClientRect().right).map(e=>e.textContent)""")
+   if r:e.append(f'{W} testata {r}')
+   await g.screenshot(path=f'/tmp/mh{W}.png')
    for c in await ev("[...Object.keys(CHAPTERS).map(Number),...Object.keys(BCH)]"):
     await ev(f"mapGo({c if isinstance(c,int) else repr(c)});0");r=await g.evaluate(CK)
     if r:e.append(f'{W} {c}: {r}')

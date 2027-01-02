@@ -62,6 +62,6 @@ async def main():
   # numero rosso del Casinò: solo ciò che si può giocare davvero, uguale alla somma delle etichette
   bd="(document.querySelector('[data-side=dadi] em').textContent||'0')"
   await ev("S.nt.l=0;S.nt.t=Date.now();S.nt.g=null;S.ml.l=0;S.ml.t=Date.now();S.ml.g=null;S.pr.dl=dToday();S.pr.l=0;S.pr.t=Date.now();S.pr.g=null;ntBadge();casOpen();0");ok(await ev(bd)=='0' and await pg.locator('.csp').all_text_contents()==[],'badge senza partite')
-  await ev("S.nt.l=2;S.ml.l=1;S.pr.l=2;S.pr.dl=0;ntBadge();casOpen();0");ok(await ev(bd)=='6' and await pg.locator('.csp').all_text_contents()==['2 lanci','1 pescata','2 chiavi + 1 gratis'],'badge: somma')
+  await ev("S.nt.l=2;S.ml.l=1;S.pr.l=2;S.pr.dl=0;casSeen=false;ntBadge();0");ok(await ev(bd)=='6','badge: somma');await ev("casOpen();0");ok(await ev(bd)=='0' and await pg.locator('.csp').all_text_contents()==['2 lanci','1 pescata','2 chiavi + 1 gratis'],'badge: spento dopo la visita');await ev("$('casX').click();save();0");ok(await ev(bd)=='0','badge: resta spento');await pg.reload();await pg.wait_for_timeout(900);ok(await ev(bd)=='6','badge: torna alla riapertura')
   print('err',e);await b.close()
 asyncio.run(main())

@@ -351,14 +351,18 @@ function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,pg=prS().g||p
  ${card('casMl','casMlR','cas_banner_ml.jpg','mulinello','#ff6a4a','#ffd9c8','La Scalata',mg?mlLeftTxt(mg)+' alla fine':'Carte e cordate: arriva in vetta',mg?'Continua':'Gioca',T.ml)}
  ${card('casPr','casPrR','cas_banner_cr.jpg','ossidiana','#4fd67a','#d2ffe0','La Cripta dei Golem',pg?prLeftTxt(pg)+' alla fine':prDayOk()?'La Cripta del giorno ti aspetta':'Logica pura: non svegliare i golem',pg?'Continua':'Gioca',T.pr)}</div>
  <div class="arf"><button type="button" class="btn argo" id="casShop">Negozio del Casinò<small>${fi.toLocaleString('it-IT')} fiches da spendere</small></button></div></div>`}
-function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+function casOpen(){casSeen=true;ntBadge();const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('casX').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';ntBadge()};
  $('casNt').onclick=()=>openDadi();$('casNtR').onclick=()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen};
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
  $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
 /* numero rosso sull'icona della home: lanci, pescate, chiavi e Cripta del giorno */
-ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
+/* la notifica si spegne appena si guarda la pagina del Casinò, anche senza giocare; torna quando il gioco si chiude e si riapre (o dopo 30 minuti in sottofondo:
+   su iPhone un'app chiusa spesso riprende senza ricaricarsi) se ci sono ancora tentativi (Enrico, 02/01/2027) */
+let casSeen=false,casHid=0;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)casHid=Date.now();else if(casHid&&Date.now()-casHid>18e5&&!document.querySelector('.csw,.ntw')){casSeen=false;try{ntBadge()}catch(e){}}});
+ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=casSeen?0:Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
 

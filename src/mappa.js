@@ -31,7 +31,7 @@ function mapGo(c){selCh=c;const f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&
 function renderMap(){
  const CM=BCH[selCh]?BCH:CHAPTERS;if(!CM[selCh])selCh=1;const chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k).filter(k=>CM===CHAPTERS||String(k).slice(0,2)!=='XN'),C=CM[selCh],main=CM===CHAPTERS,th=mapTh(selCh),i0=chs.indexOf(selCh),pv=chs[i0-1],nx=chs[i0+1],nxo=nx!==undefined&&mapOpen(nx),pvo=pv!==undefined&&mapOpen(pv);
  const sub=[mapPer(selCh),mapTipo(selCh),mapCiclo(C)].filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i&&x!==mapTit(selCh)).join(' · ');
- $('v-map').dataset.th=th;$('ttl').textContent=main?'Missione':'Bonus';
+ $('v-map').dataset.th=th;$('ttl').textContent=main?'Mappa':'Bonus';
  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pvo?'':' disabled'} aria-label="Capitolo precedente">‹</button><button type="button" class="chl" id="mapIdx" aria-label="Indice dei capitoli"><small class="cht">${main?mapTit(selCh):'Mondi bonus'}<i>▾</i></small><b>${esc(chNameOnly(C))}</b>${sub?`<small>${esc(sub)}</small>`:''}</button><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`;
  $('maptabs').querySelectorAll('.chn:not([disabled])').forEach(b=>b.onclick=()=>mapGo(main?+b.dataset.c:b.dataset.c));$('mapIdx').onclick=()=>mapIndex();
  const L=STAGES.map((s,i)=>[s,i]).filter(([s])=>s.ch===selCh),D=mapPts(selCh,L.map(x=>x[0]));
