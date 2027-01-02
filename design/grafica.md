@@ -96,6 +96,7 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - [ ] **Menu Battaglia · Mondi bonus:** immagine per ogni mondo nelle schede (oggi la carta della recluta) e icona del mezzo che porta ai mondi bonus, quando la storia lo decide.
 
 ## Registro
+- 2027-01-02 (v2): capitoli 1, 2 e Tana del Tasso con le mappe di Canva (lago, cratere, collina): arrivate a 414 px, ingrandite ×3 con ESRGAN (`tools/grafica/ingrandisci/up.js`: in una cartella a parte `npm i @tensorflow/tfjs @tensorflow/tfjs-backend-wasm @upscalerjs/esrgan-thick pngjs`, poi `node up.js in.png out.png 3`; ~5 minuti a mappa) e salvate a 864×1270. Il capitolo 3 resta la versione di Gemini.
 - 2027-01-02 (v2): mappe proprie per i capitoli 1-3 e la Tana del Tasso (Gemini, `art-raw/mappe/`; 2 e 4 specchiate), import con `tools/grafica/importa_mappe_nuove.py`. Versioni più originali generate su Canva, da scaricare a mano e sostituire: lago MAHffPd24ag (cap. 1), cratere MAHffDTzOp0 (cap. 2), collina a spirale MAHffD2Umw4 (Tana).
 - 2027-01-02 (v2): Missione: tappe raggiunte **sempre arancioni con numeri rossi**, in ogni periodo (Enrico); a cambiare restano cornice e sentiero. Scheda personaggio: classe, indole e rarità su una riga, posizione in squadra come quadratino 2×2.
 - 2027-01-02 (v2): numero rosso del Casinò: si spegne guardando la pagina, torna alla riapertura del gioco se ci sono tentativi (`casSeen`).
