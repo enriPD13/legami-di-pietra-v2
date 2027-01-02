@@ -1,0 +1,20 @@
+MATERIALI DELLA NAVE (restyle legno color miele): 6 pezzi su magenta. Allegare come riferimento di stile docs/img/nave_ico_tesoro.webp e docs/img/nave_ico_nave.webp.
+
+Create one single image (4:3 ratio, highest resolution available): a sheet of 6 separate user interface pieces for the sailing ship screens of a fantasy mobile RPG, all drawn as one matching set. Use the attached treasure chest and porthole icons ONLY as a style reference: same warm wood, same polished brass, same hand-painted look. Do not copy or include them.
+
+STYLE: polished hand-painted fantasy game art. Warm honey-colored oak like a ship deck at sunset, visible but gentle wood grain, aged golden brass, natural beige rope. Soft light from the top left, a thin clean dark brown outline around every piece. Calm surfaces, no strong contrast inside the large areas, because text will be written on top of them.
+
+VERY IMPORTANT, these pieces will be stretched in a game interface: every piece is seen perfectly from the front, flat, perfectly horizontal and symmetrical, with straight parallel edges. All details (nails, studs, knots, metal corners) stay ONLY near the corners or the two ends. The middle of every piece is plain and uniform, with the wood grain running horizontally. No perspective, no tilt, no curved boards.
+
+BACKGROUND: perfectly flat solid magenta (#FF00FF) everywhere around the pieces. No shadows, glow or reflections on the background. No pink or purple inside the pieces.
+
+LAYOUT: 2 columns and 3 rows of equal invisible cells, one piece centered in each cell, with wide empty space between them. Nothing touches or is cut off.
+
+Row 1, left) HEADER BEAM: one long thick horizontal ship beam, about 6 times wider than tall, with two brass studs at each end and one straight taut rope running along its whole bottom edge.
+Row 1, right) BRASS BUTTON: one wide polished brass plate, about 4 times wider than tall, with slightly rounded corners, a raised rim and one small screw near each corner. Smooth, empty center.
+Row 2, left) HANGING SIGN: one wooden sign, about 1.3 times wider than tall, made of three horizontal planks joined together, with a thin darker wood frame, one brass nail in each corner and two small iron rings on the top edge, near the left and right corners. No rope attached. Empty center.
+Row 2, right) PARCHMENT: one sheet of light cream parchment, about 1.5 times wider than tall, flat, with slightly worn darker edges and one small brass nail in each top corner. Very light, clean and empty center.
+Row 3, left) PLANK PANEL: one large wooden panel, about 1.5 times wider than tall, made of five wide horizontal planks with thin dark gaps between them, no frame, two small nails at the left end and two at the right end of each plank. Empty center.
+Row 3, right) LANTERN: one small brass ship lantern seen from the front, with warm golden glass panes, a ring on top and a short piece of rope above it. Lit from inside, but with no glow outside the glass.
+
+DO NOT ADD: letters, numbers, symbols, labels, skulls, anchors, flags, characters, hands, water, extra objects, decorations in the center of the pieces, watermark.
