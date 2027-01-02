@@ -1,0 +1,98 @@
+MATERIALI PER LA PAGINA BATTAGLIA «Il giro dei mondi» (02/01/2027). Sei immagini, una alla volta. Allegare a tutte docs/img/via_fogg_carta.jpg come riferimento di stile.
+Scelte di Enrico: ascesa in mongolfiera (contrario degli Inferi), oblò grandi e dinamici, scheda del mondo come biglietto di viaggio, timbro a 21 stelle.
+
+=== 1) FOGLIO DEI MATERIALI -> art-raw/icons/battaglia-materiali.jpg
+Create one single image (4:3 ratio, highest resolution available): a sheet of 7 separate user interface pieces for a fantasy mobile game about a Victorian journey by hot air balloon, all made as one matching set. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+STYLE: polished hand-painted fantasy game art. Warm polished brass with small rivets, dark red-brown leather with stitching, varnished mahogany wood, aged cream paper. Light from the top left. Seen perfectly from the front, flat, no perspective. Crisp edges, readable when small.
+
+BACKGROUND: perfectly flat solid magenta (#FF00FF) everywhere, also inside the empty ring. No shadows, glow, smoke or reflections on the background. No magenta, pink or purple in the pieces.
+
+LAYOUT: wide empty space between the pieces. Nothing touches, overlaps or is cut off.
+
+TOP ROW, one piece across the full width:
+1) HEADER: a long horizontal mahogany beam with brass end caps, a small brass propeller at the left end and a small brass compass at the right end. The long middle part is plain, dark and even, because text goes on it.
+
+MIDDLE ROW, three pieces:
+2) NAME PLATE: a wide brass plate, about 4 times wider than tall, with rounded corners, a thin raised border and one screw at each end. The inside is dark leather, plain and even.
+3) BUTTON: a wide polished golden brass plate, about 3 times wider than tall, rivets in the corners, bright, smooth and even in the center.
+4) PAPER CARD: a wide sheet of aged cream paper, about 3 times wider than tall, slightly worn edges, thin brass corner clips. The inside is plain and even.
+
+BOTTOM ROW, three pieces:
+5) PORTHOLE: a perfectly round, thick brass airship porthole ring with 12 evenly spaced bolts and a fine engraved pattern. The ring thickness is about one tenth of the diameter. The inside is completely empty, showing flat magenta.
+6) CLOSED PORTHOLE: the same round porthole, same size, closed by an iris shutter made of 8 overlapping dark bronze metal blades, with a small keyhole in the exact center.
+7) TICKET: a tall vertical travel ticket of aged cream paper, ratio 3:4, with a perforated edge, a small half-round notch on the left and right side at one third of the height, and a thin dark red double border. The inside is completely plain and empty.
+
+DO NOT ADD: letters, numbers, words, labels, people, faces, animals, watermark.
+
+=== 2) LA MONGOLFIERA -> art-raw/icons/battaglia-mongolfiera.jpg
+Create one single vertical image (3:4 ratio, highest resolution available): one complete Victorian hot air balloon, centered, seen perfectly from the front, with wide empty space on all sides, nothing cut off. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+The round envelope has vertical stripes of deep red and cream, with a wide gold band in the middle and elegant gold ornaments, a fine rope net, and brass fittings. Below it hangs an empty wicker basket with brass trims, a small brass burner with a tiny warm flame, two sandbags and a small blank triangular flag. The ropes are thick and clearly visible. No people inside.
+
+STYLE: polished hand-painted fantasy game art, warm light from the top left, rounded volume, crisp edges, readable when small.
+
+BACKGROUND: perfectly flat solid magenta (#FF00FF) everywhere, also between the ropes. No sky, clouds, shadows, glow or smoke. No magenta, pink or purple in the balloon.
+
+DO NOT ADD: letters, numbers, words, people, faces, animals, watermark.
+
+=== 3) IL CIELO BASSO -> art-raw/icons/battaglia-cielo-basso.jpg
+Create one single vertical image (9:16 ratio, highest resolution available): a tall background painting for a mobile game, seen straight from the side. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+From bottom to top, in one continuous scene:
+- the lowest fifth is a cross-section UNDER the ground: warm brown earth, big roots, small glowing crystals, a round burrow tunnel with a tiny lantern;
+- then a thin line of green grass with wild flowers;
+- then distant soft hills, a winding river, a few tiny ancient ruins with columns and a far pyramid on the horizon, all small, pale and misty;
+- then a bright clear morning sky with soft clouds;
+- the highest fifth is ONLY plain smooth sky that slowly becomes golden and peach orange, without any clouds or details, because another picture will continue from there.
+
+The central part must stay calm and low in contrast, because round buttons will be placed over it.
+
+STYLE: polished hand-painted fantasy game art, soft, luminous, gentle colors.
+
+DO NOT ADD: balloons, airships, birds, people, faces, animals, letters, numbers, words, frames, watermark.
+
+=== 4) IL CIELO ALTO -> art-raw/icons/battaglia-cielo-alto.jpg
+Create one single vertical image (9:16 ratio, highest resolution available): the upper half of a tall background painting for a mobile game, only sky and space. Use the attached picture ONLY as a style reference for mood, light and materials. Do not copy or include it.
+
+From bottom to top, in one continuous scene:
+- the lowest fifth is ONLY plain smooth golden and peach orange sunset sky, without any clouds or details, because another picture continues below it;
+- then sunset clouds in coral, rose and violet, soft and large, on the left and right sides;
+- then deep violet and blue dusk with the first stars and a thin crescent moon on one side;
+- then a dark night with a delicate green and blue aurora;
+- the highest fourth is outer space: dense stars, a soft nebula, a ringed planet small in one corner.
+
+The central part must stay calm and low in contrast, because round buttons will be placed over it.
+
+STYLE: polished hand-painted fantasy game art, soft, luminous, rich but not noisy.
+
+DO NOT ADD: ground, buildings, balloons, airships, spaceships, birds, people, faces, animals, letters, numbers, words, frames, watermark.
+
+=== 5) LE NUVOLE -> art-raw/icons/battaglia-nuvole.jpg
+Create one single image (4:3 ratio, highest resolution available): a sheet of 4 separate soft fluffy clouds for a fantasy mobile game, in 2 rows of 2, with wide empty space between them. Nothing touches or is cut off.
+
+Each cloud is different: one long and thin, one big and puffy, one medium with a flat bottom, one small group of three little puffs. They are ONLY white and very light grey, softly painted, with feathered transparent-looking edges.
+
+BACKGROUND: perfectly flat solid pure black (#000000) everywhere. No stars, no glow, no color.
+
+DO NOT ADD: letters, numbers, words, people, faces, animals, sky, watermark.
+
+=== 6) I TIMBRI -> art-raw/icons/battaglia-timbri.jpg
+Create one single square image (1:1 ratio, highest resolution available): a sheet of 9 separate rubber stamp impressions, like old travel passport stamps, in a perfect grid of 3 rows and 3 columns, all the same size, with wide empty space between them. Nothing touches, overlaps or is cut off.
+
+Every stamp is a simple, bold symbol inside a round double border with small decorative marks, printed with ONE single ink color, dark red (#A81E2A), with a slightly worn, uneven ink texture.
+
+Order, from left to right and from top to bottom:
+1) a badger claw print with a crystal
+2) a laurel wreath with a Roman column
+3) a pyramid with an eye-shaped sun
+4) a Greek temple with a labyrinth pattern
+5) a torii gate with a katana
+6) a cherry blossom branch with a city skyline
+7) a city skyline with a long flowing cape
+8) a microchip with a lightning bolt
+9) a round space station with a small star
+
+BACKGROUND: perfectly flat solid pure white (#FFFFFF) everywhere, also inside the stamps where there is no ink. No paper texture, no shadows.
+
+DO NOT ADD: letters, numbers, words, dates, known logos, people, faces, watermark.

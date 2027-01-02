@@ -9,11 +9,11 @@
  SPK.fogg={n:'Phileas Fogg',side:'r',...pt('fogg')};SPK.passe={n:'Passepartout',side:'l',...pt('passepartout')}}
 const viaS=()=>{if(!S.via)S.via={w:{},d:{}};return S.via};
 const VIA_INTRO=[
- ['passe','Monsieur, monsieur! Guardate quante porte! Una dà sul Colosseo, una sulle piramidi, e quella là… quella là fa paura.'],
+ ['passe','Monsieur, monsieur! Guardate quanti oblò! Uno dà sul Colosseo, uno sulle piramidi, e quello là… quello là fa paura.'],
  ['fogg','Calma, Passepartout. Buongiorno a voi: Phileas Fogg, viaggiatore. Lui è Passepartout, il mio aiutante.'],
  ['fogg','Questi sono i mondi bonus: luoghi fuori dalla storia principale. Ognuno ha sette livelli, un boss in fondo e qualcuno da portare in squadra.'],
- ['fogg','Le porte si aprono avanzando nella storia, in ordine di difficoltà: quella più in basso è la più facile. Le stelle che raccogliete qui servono a convincere la recluta.'],
- ['passe','E se una porta è chiusa, inutile spingere. Ci ho provato. Ho ancora il bernoccolo.'],
+ ['fogg','Ci si arriva in mongolfiera, avanzando nella storia: più si sale, più è difficile. Le stelle che raccogliete qui servono a convincere la recluta.'],
+ ['passe','E se un oblò è chiuso, inutile spingere. Ci ho provato. Ho ancora il bernoccolo.'],
  ['fogg','Ho fatto il giro del mondo in ottanta giorni. Voi avete tutto il tempo che volete: andiamo con ordine.']];
 /* presentazione di ogni mondo: [Fogg, Passepartout]; la riga sulla recluta si aggiunge da sola */
 const VIA_W={
@@ -31,8 +31,6 @@ const VIA_DONE=[['fogg','Tutte le stelle di questo mondo. Puntuali e precisi: ne
 const viaTalk=l=>infOff()?Promise.resolve():playDialog(l);
 const viaRec=k=>{const h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k);if(!h)return null;if(owned(h))return['fogg',`${h.name} è già con voi: qui potete raccogliere copie per le fusioni e le stelle che mancano.`];
  return['fogg',k==='G'||!h.need?`Battete il boss in fondo al settimo livello e ${h.name} si unirà a voi.`:`Raccogliete ${h.need} stelle in questo mondo e ${h.name} si unirà a voi.`]};
-{const og=openGuests;openGuests=async function(){const V=viaS();if(!V.intro&&!infOff()){V.intro=1;save();await viaTalk(VIA_INTRO)}return og()}}
-{const b=$('orbBattle');if(b)b.onclick=openGuests}
 {const ob=openBonusMap;openBonusMap=async function(k){const V=viaS();
  if(!infOff()&&!V.w[k]&&VIA_W[k]){V.w[k]=1;save();const[f,p]=VIA_W[k],r=viaRec(k);await viaTalk([['fogg',f],['passe',p],...(r?[r]:[])])}
  const L=STAGES.filter(s=>s.ch===k);if(!infOff()&&!V.d[k]&&L.length&&L.every(s=>(S.stars[s.id]||0)>=3)){V.d[k]=1;save();await viaTalk(VIA_DONE)}
