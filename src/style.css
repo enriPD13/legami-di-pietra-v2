@@ -2541,3 +2541,5 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .rkf button[style*="#ffffff"][aria-pressed=true]{background:linear-gradient(#0d0820b8,#0d0820b8) padding-box,var(--rb) padding-box,var(--rb) border-box!important;box-shadow:0 0 12px #c04bff99,0 0 12px #2fa8ff66}
 .rkf button[style*="#ffffff"] b,.item u[style*="#ffffff"],.ghrk[style*="255, 255, 255"],.ghrk[style*="#ffffff"]{background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none;text-decoration:none}
 .shsec[style*="#ffffff"]{color:#fff}.shsec[style*="#ffffff"]::after{background:var(--rb)}
+/* pagina Amici: ID su una riga, i due pulsanti sotto a tutta larghezza */
+.frmi{flex-wrap:wrap}.frmi span{flex:1 0 100%;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.frmi small{font-size:13px}.frmi b{font-size:16px}.frmi .btn2{flex:1;padding:0 10px}

@@ -317,3 +317,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 02/01/2027: pulsanti dell'Arena a lama al neon (`.arx .btn` oro, `.arx .btn2` viola) e icone al tratto per energia, tempo e tabellone (`arnLn`, `ARN_BOLT`, `ARN_CLK`, `ARN_HEX`).
 - 02/01/2027: Forziere mitico: prezzo in due valute su due righe (`.pz2`), prima le icone coprivano i numeri.
 - 02/01/2027: LMAX arcobaleno anche nei filtri dello Zaino, nei titoli e nei nomi (`--rb`).
+- 02/01/2027: pagina Amici: ID sopra e pulsanti sotto (le lame dell'Arena, più larghe, coprivano l'ID). Controllo in `tools/test/spazi.py`.

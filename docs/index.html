@@ -2559,14 +2559,16 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .rkf button[style*="#ffffff"][aria-pressed=true]{background:linear-gradient(#0d0820b8,#0d0820b8) padding-box,var(--rb) padding-box,var(--rb) border-box!important;box-shadow:0 0 12px #c04bff99,0 0 12px #2fa8ff66}
 .rkf button[style*="#ffffff"] b,.item u[style*="#ffffff"],.ghrk[style*="255, 255, 255"],.ghrk[style*="#ffffff"]{background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none;text-decoration:none}
 .shsec[style*="#ffffff"]{color:#fff}.shsec[style*="#ffffff"]::after{background:var(--rb)}
+/* pagina Amici: ID su una riga, i due pulsanti sotto a tutta larghezza */
+.frmi{flex-wrap:wrap}.frmi span{flex:1 0 100%;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.frmi small{font-size:13px}.frmi b{font-size:16px}.frmi .btn2{flex:1;padding:0 10px}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1277 · aggiornato il 02/01/2027 10:48</div>
+<div id="verTag">v2.1278 · aggiornato il 02/01/2027 10:55</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102104823';if(location.protocol==='file:')return;
+(function(){var B='20270102105517';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
