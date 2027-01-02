@@ -310,3 +310,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 02/01/2027: pagine dell'Arena nello stile della barra: testata (`.arx`, colore `--em` per modalità), fumetto della guida e Regole a lame, con icone al tratto delle tre modalità (`ARN_NXM`).
 - 02/01/2027: monete disegnate (`nt_ico_oro.webp`) al posto del cerchio dorato (`.coin`) e della parola «oro» dopo un numero; lo stesso per diamanti, energia e fiches. Lo fa da solo `src/icone.js` (`VAL_ICO`): nei testi si continua a scrivere «500 oro»; classe `noemo` per escludere.
 - 02/01/2027: monete anche nella barra della home (lo stile dei tondini le copriva).
+- 02/01/2027: icone dipinte di Enrico (Gemini) nella barra della home: `eq_home.webp` (squadra, stelle, frammento) e nuovo fulmine con anello verde in `nt_ico_energia.webp`, usato in tutto il gioco (`tools/grafica/importa_home.py`).

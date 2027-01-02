@@ -2023,7 +2023,7 @@ body:has(.pkov.on .prw) #modal{z-index:45}body:has(.pkov.on .arw) #modal{z-index
 .gtin{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.gtlogo{width:min(82%,340px);height:auto;filter:drop-shadow(0 6px 10px #0009)}
 .gtbox{width:min(420px,100%);background:#1a1130f2;border:2px solid #e8b85a;border-radius:20px;padding:18px;color:#fff;text-align:center;font:600 15.5px/1.45 Nunito}.gtbox h2{margin:0 0 6px}.gtbox p{margin:0 0 12px}.gtbox .gsi-btn{height:48px;font-size:16px}.gterr{min-height:1.4em;margin:10px 0 4px!important;color:#ffd36b}
 .gtbox details{text-align:left;font-size:14px;color:#e4d8ff}.gtbox summary{min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:underline}
-.ngi img.emo{height:34px;width:34px;object-fit:contain;vertical-align:0}.ngi img[src*="/sk_"]{transform:scale(1.7)}.ngi img[src*="nt_ico_energia"]{transform:scale(1.55)}
+.ngi img.emo{height:34px;width:34px;object-fit:contain;vertical-align:0}.ngi img[src*="/sk_"]{transform:scale(1.7)}
 
 /* menu Trama: scena di Splendore da rivedere */
 .trdr{border-top:1px solid #e8b85a44;margin-top:4px;padding-top:6px}.trdr span{display:flex;align-items:center;gap:7px}.trdr img{width:34px;height:38px;object-fit:contain}.trdr b{color:#ffd36b}
@@ -2375,7 +2375,7 @@ body:has(#v-shop.on)::before{background:linear-gradient(#0d0820c8,#0d08209c 45%,
 .x10b{justify-content:center;gap:3px}.x10b:disabled{border:0}#sheet h2{text-transform:none;-webkit-text-stroke-width:0}.clw .clh>*{justify-self:start}.clw .clh .clbar{justify-self:stretch}
 .bnpg::before,.dlw.trw::before{filter:brightness(.62)}.btn .emo{filter:drop-shadow(0 0 1px #3a1c00) drop-shadow(0 0 1px #3a1c00)}
 #sheet{box-sizing:border-box;max-height:calc(100dvh - 76px - var(--sb) - env(safe-area-inset-top));overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}#sheet .x{position:sticky;display:block;top:0;right:0;z-index:2;margin:-4px -4px -40px auto;background:#0b0618}#sheet .head{padding-right:38px}#sheet .acts{position:sticky;bottom:-14px;margin:0 -14px -14px;padding:8px 14px 14px;background:linear-gradient(#0d082000,#0d0820 30%)}
-.btn .emo{filter:none}.btn .emo[src*=energia]{filter:brightness(0) opacity(.78)}
+.btn .emo{filter:none}
 
 /* file che scorrono in orizzontale: frecce ai lati finché c'è altro da vedere, e quante sono in tutto */
 .scw{position:relative}.scw.shw{position:sticky;top:0;z-index:6}#v-shop .scw .shtabs{position:relative!important}
@@ -2510,3 +2510,7 @@ body.infus .app,body.infus nav,body.infus .pkov,body.infus .modal{visibility:hid
 /* monete e altre valute accanto ai prezzi; sui pulsanti dorati un contorno scuro le stacca dal fondo */
 img.emo.val{height:1.4em;vertical-align:-.34em}.btn .emo.val[src*=_oro],.shi .btn2 .emo.val{filter:drop-shadow(0 0 1px #3a1c00) drop-shadow(0 0 1px #3a1c00)}
 img.emo.val{margin-left:.18em}
+/* barra della home: oggetti dipinti al posto dei tondini (eq_home.webp: squadra, stelle, frammento); fulmine con l'anello ovunque */
+#res .rprog i.hic{display:block;flex:none;width:27px;height:27px;margin:-2px 0;border:0;border-radius:0;box-shadow:none;background:url(img/eq_home.webp) calc(var(--k)*50%) 0/300% 100% no-repeat;filter:drop-shadow(0 1px 1px #0009)}
+#res .rcur .ren>i{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}#res .ren img.emo{height:28px;width:28px;vertical-align:-8px;margin:-3px 0}
+img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
