@@ -43,6 +43,7 @@ def snap(c,y,x,boss,r=5):
             if c[j,i]==1 and d<=r and d<b[0]:b=(d,j,i)
     return b[1],b[2]
 def one(name,n):
+    iw,ih=Image.open(IMGF(name)).size;ar=iw/ih;VW=.61*.8675/ar
     c=cost(name);h=MANO.get(name)
     if h:
         P=[snap(c,min(H-1,int(y/100*H)),min(W-1,int(x/100*W)),k==len(h)-1) for k,(x,y) in enumerate(h)];xs=[x for x,y in h];cx=np.clip((min(xs)+max(xs))/200,VW/2,1-VW/2)
@@ -50,7 +51,7 @@ def one(name,n):
     a=int(max(0,cx-VW/2+.03)*W);b=int(min(1,cx+VW/2-.03)*W);c=np.where(c==9,5,c);c[:,:a]=-1;c[:,b:]=-1;c[:int(.05*H)]=-1;c[int(.96*H):]=-1
     pc=lambda q:[round(q[1]/W*100,1),round(q[0]/H*100,1)]
     R=[[pc(q) for q in simp(route(c,a,b)[0])] for a,b in zip(P,P[1:])]
-    return dict(c=round(float(cx)*100,1),p=[pc(q) for q in P],r=R),c
+    return dict(**({'a':round(ar,3)} if abs(ar-.8675)>.01 else {}),c=round(float(cx)*100,1),p=[pc(q) for q in P],r=R),c
 def sheet(out,names,res):
     F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',17);o=Image.new('RGB',(4*400,-(-len(names)//4)*466),'black')
     for i,nm in enumerate(names):
@@ -64,7 +65,7 @@ def sheet(out,names,res):
         d.text((5,3),nm[4:],font=F,fill='white',stroke_width=3,stroke_fill='black');o.paste(im,(i%4*400,i//4*466))
     o.save(out)
 if __name__=='__main__':
-    al=[f'map_c{i:02d}' for i in range(4,105)]+['map_roma','map_egitto','map_grecia','map_sengoku','map_anime','map_heroes','map_neon','map_orbit','map_xm','bg_map_1','bg_map_2','bg_map_3']
+    al=[f'map_c{i:02d}' for i in range(4,105)]+['map_roma','map_egitto','map_grecia','map_sengoku','map_anime','map_heroes','map_neon','map_orbit','map_xm','map_c01','map_c02','map_c03','map_ktasso']
     a=sys.argv[1:];nm=a[1:] or al;res={m:one(m,len(MANO.get(m,[])) or 7)[0] for m in nm}
     if a:sheet(a[0],nm,res)
     else:

@@ -14,7 +14,7 @@ const GRIFO_LV=[['Ingresso franato','La tana comincia con una frana. Qualcuno l\
  ['Pozzo dell\'eco','Ogni passo rimbalza dieci volte. I nemici sentono arrivare la squadra da molto lontano.'],
  ['Sala degli artigli','Segni di artigli ovunque, anche sul soffitto. È la palestra di Grifo.']];
 const GRIFO_AT=[[16,82],[40,74],[66,80],[84,60],[60,46],[30,40],[50,16]];
-BCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso',lab:'Mondo bonus',t:'Ospite',d:GUESTS[0].d});
+BCH.G=Object.assign({},CHAPTERS[3],{n:'Tana del Tasso',lab:'Mondo bonus',t:'Ospite',map:ARTF.has('map_ktasso.jpg')?'map_ktasso':'bg_map',d:GUESTS[0].d});
 {const m=1.18,sc=f=>({...f,hp:Math.round(f.hp*m),atk:Math.round(f.atk*1.08)});
  GRIFO_LV.forEach(([n,d],k)=>{const b=STAGES.find(s=>s.id==='3-'+(k+1));STAGES.push({ch:'G',dw:3,id:'G-'+(k+1),world:'bonus',wi:k,at:GRIFO_AT[k],n,d,par:b.par+1,gold:Math.round(b.gold*1.2/50)*50,exp:Math.round(b.exp*1.15),foe:b.foe,waves:b.waves.map(w=>w.map(sc))})});
  const b=STAGES.find(s=>s.id==='3-7');

@@ -14,6 +14,8 @@ const MAP_TB={G:'fiaba',B4:'marmo',B5:'marmo',B6:'marmo',B7:'quercia',B8:'fiaba'
 const mapTh=c=>typeof c==='number'?MAP_ERE.find(e=>c<=e[0])[1]:MAP_TB[c]||(String(c).slice(0,2)==='XN'?'gelo':'vespero');
 const mapTipo=c=>typeof c!=='number'?(BCH[c]&&BCH[c].lab)||'Mondo bonus':c<=3?'Prologo':c>=104?'Finale':EPOCHE[c-4]&&EPOCHE[c-4].kind==='filler'?'Racconto fantastico':'Storia';
 const mapPer=c=>typeof c==='number'?MAP_PER[c-1]||'':'';
+/* mappe proprie dei capitoli del prologo (02/01/2027) */
+[1,2,3].forEach(c=>{const m='map_c0'+c;if(ARTF.has(m+'.jpg'))CHAPTERS[c].map=m});
 /* solo «Capitolo N» e nome senza etichetta */
 const chShort=(C,k)=>((C.lab||'Capitolo '+k).split(' · ')[0]),chNameOnly=C=>C.lab&&C.n.includes(' · ')?C.n.split(' · ').slice(1).join(' · '):C.n;
 const mapTit=c=>typeof c==='number'?'Capitolo '+c:chShort(BCH[c],c);
@@ -36,7 +38,7 @@ function renderMap(){
  $('maptabs').querySelectorAll('.chn:not([disabled])').forEach(b=>b.onclick=()=>mapGo(main?+b.dataset.c:b.dataset.c));$('mapIdx').onclick=()=>mapIndex();
  const L=STAGES.map((s,i)=>[s,i]).filter(([s])=>s.ch===selCh),D=mapPts(selCh,L.map(x=>x[0]));
  const seg=D.r.map((r,k)=>{const on=(S.stars[L[k][0].id]||0)>0,d=mapCur([D.p[k],...r,D.p[k+1]]);return`<path class="sh" d="${d}"/><path class="${on?'on':''}" d="${d}"/>`}).join('');
- $('map').innerHTML=`<div class="mapv"><div class="mapin" id="mapin" style="--c:${D.c/100};background-image:url(img/${C.map||'bg_map'}.jpg)"><svg class="mapr" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${seg}</svg>`+L.map(([s,i],k)=>{const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st,F=EN[s.foe]||{},met=s.boss&&mapMet(s);
+ $('map').innerHTML=`<div class="mapv"><div class="mapin" id="mapin" style="--c:${D.c/100};${D.a?`--ar:${D.a};`:''}background-image:url(img/${C.map||'bg_map'}.jpg)"><svg class="mapr" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${seg}</svg>`+L.map(([s,i],k)=>{const st=S.stars[s.id]||0,lk=!unlocked(i),nx=!lk&&!st,F=EN[s.foe]||{},met=s.boss&&mapMet(s);
   return`<button type="button" class="node${s.boss?' boss':''}${lk?' lock':''}${nx?' next':''}${st?' ok':''}" style="left:${D.p[k][0]}%;top:${s.boss?`max(${D.p[k][1]}%,var(--bt,64px))`:`min(${D.p[k][1]}%,100% - var(--bb,56px))`}" data-i="${i}" aria-label="Livello ${s.id} ${esc(s.n)}${lk?' bloccato':''}">${s.boss?`<span class="nbs${met?'':' dk'}"><img src="img/spr_${F.img}.webp" alt=""${met?tintCSS(F):''}></span>`:k+1}<span class="nstars">${st?'★'.repeat(st)+'☆'.repeat(3-st):''}</span></button>`}).join('')+'</div></div>';
  $('map').querySelectorAll('.node').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!unlocked(i)){toast('Completa prima il livello precedente');return}selStage=i;renderSheet();openSheet()});
  const[a,b]=mapStars(selCh),got=main&&S.wish&&S.wish[selCh];
