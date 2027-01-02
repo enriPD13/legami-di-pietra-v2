@@ -99,7 +99,7 @@ cv.addEventListener('pointercancel',()=>{drag=false;chain=[]});
 $('retire').onclick=()=>{if(busy&&!$('over').classList.contains('on'))return;finish(0,true)};
 function burst(x,y,col,n=14,sp=5){for(let i=0;i<n;i++){const a=Math.random()*7,v=Math.random()*sp+1;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,l:1,col,s:Math.random()*4+2})}}
 function float(x,y,s,col,big){texts.push({x,y,s,col,l:1,big})}
-function hitFoe(f,dmg,el,big){if(stage&&stage.arena)dmg=arnHit(f,dmg);f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
+function hitFoe(f,dmg,el,big){if(stage&&stage.arena)dmg=arnHit(f,dmg);else if(stage&&stage.hell)hbHit(dmg);f.hit=1;f.hp=Math.max(0,f.hp-dmg);burst(f.x,f.y-f.h*.5,EL[el].c,20,7);float(f.x+(Math.random()-.5)*40,f.y-f.h*.6,String(dmg),EL[el].l,big);if(f.hp<=0&&!f.dead){f.dead=.01;burst(f.x,f.y-f.h*.4,f.col,40,9)}}
 /* danno originale (Unit::getDamage): ATK x blocchi x (1 + bonus combo) - DIF; classe debole x1.5 */
 function dmgVs(f,base,el){let d=Math.max(0,Math.round(base)-(f.def||0));if(f.weak===el)d=Math.round(d*1.5);else if(foeRes(f)===el)d=Math.round(d*RES_K);return d}
 /* abilità attive delle carte (useSkill_*) */
@@ -281,7 +281,7 @@ function foeLabels(list){const L=list.map(f=>{const bw=Math.min(128,Math.max(74,
  if(!stage.arena||stage.arena==='ff')foeLabels(foes.filter(f=>!f.dead));
  if(stage.arena==='vs')arnVsTeams();else drawTeam(TEAM,stage.hs||1,1);
  if(stage.arena!=='vs')bar(16,380,448,16,team.hp/team.max,'#5be07a',`${team.hp} / ${team.max}`);
- if(stage.arena)arnHud();else{ctx.font='800 14px Nunito';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.lineWidth=4;ctx.strokeStyle='#000b';ctx.strokeText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);ctx.fillText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT)}
+ if(stage.arena)arnHud();else if(stage.hell)hbHud();else{ctx.font='800 14px Nunito';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.lineWidth=4;ctx.strokeStyle='#000b';ctx.strokeText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT);ctx.fillText(`${stage.id} · Ondata ${Math.min(wave+1,stage.waves.length)} / ${stage.waves.length} · Mosse ${moves}/${stage.par}`,16,28-DYT)}
  if(typeof hudObj==='function')hudObj();
  const bg=ctx.createLinearGradient(0,410,0,H-DYT);bg.addColorStop(0,'#1d1440e8');bg.addColorStop(1,'#0e0a1cf5');ctx.fillStyle=bg;ctx.fillRect(0,408,W,H-408);ctx.fillStyle='#e8b85a';ctx.fillRect(0,406,W,3);
  for(const[c,r]of CELLS){ctx.fillStyle='#ffffff0d';hexPath(ctx,cx(c),cy(c,r),R-2);ctx.fill()}

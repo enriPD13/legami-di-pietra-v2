@@ -35,7 +35,7 @@ Object.defineProperty(window,'HR',{configurable:true,get:()=>S&&S.hrun||null,set
 /* bilanciamento sulla squadra reale: più corta (16 ondate invece di 30) ma più dura piano dopo piano.
    Vita dei nemici = mosse volute × danno medio della squadra; attacco = quota della Vita della squadra per colpo. */
 const HELL_W=f=>f<=4?1:2;
-function hellRef2(){const ids=[...new Set(S.team)],st=ids.map(id=>stats(HERO[id]));return{atk:st.reduce((a,x)=>a+x.atk,0)/Math.max(1,st.length),hp:st.reduce((a,x)=>a+x.hp,0)}}
+function hellRef2(){const ids=[...new Set(hellTeam())],st=ids.map(id=>stats(HERO[id]));return{atk:st.reduce((a,x)=>a+x.atk,0)/Math.max(1,st.length),hp:st.reduce((a,x)=>a+x.hp,0)}}
 /* composizione della settimana: boss dal capitolo 1 + (settimana mod 40), nemici dei piani dai capitoli vicini; uguale per le tre difficoltà */
 function hellWeekCh(){const w=hellWeek();return((w%40)+40)%40+1}
 function hellBuild(){const w=hellWeek(),bc=hellWeekCh();for(let i=STAGES.length-1;i>=0;i--)if(STAGES[i].hell)STAGES.splice(i,1);
@@ -53,14 +53,17 @@ function hellBuild(){const w=hellWeek(),bc=hellWeekCh();for(let i=STAGES.length-
 /* probabilità stimata di superare un piano: forza della squadra schierata rispetto al punto della storia del piano */
 function hellChance(d,f){const R=hellRef2(),P=pwTeam(hellX(d,f)),r=Math.sqrt((R.atk/P.atk)*(R.hp/P.hp));return Math.max(.02,Math.min(.98,1/(1+Math.exp(-(r-1)*7))))}
 const hellChanceTxt=p=>p>=.85?'Molto alta':p>=.6?'Alta':p>=.35?'Media':p>=.15?'Bassa':'Molto bassa';
-function hellGo(f){const i=STAGES.findIndex(s=>s.id==='hell-'+HR.d+'-'+f);const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
+/* squadra bloccata per tutta la discesa: personaggi ed equipaggiamento come alla partenza */
+const hellLock=()=>{const tm=S.team.slice();return{tm,eq:Object.fromEntries(tm.map(id=>[id,(S.heroes[id].eq||[]).slice()]))}};
+const hellTeam=()=>HR&&HR.tm||S.team;
+function hellGo(f){if(!HR.tm)Object.assign(HR,hellLock());const i=STAGES.findIndex(s=>s.id==='hell-'+HR.d+'-'+f);STAGES[i].ids=HR.tm.slice();const o=window.__NOENERGY;window.__NOENERGY=1;try{startStage(i)}finally{window.__NOENERGY=o}}
 function hellStartRun(){if(HR){infPage();return}const e=enS();if(!window.__NOENERGY&&e.v<HELL_COST){openEnergy(HELL_COST,hellStartRun);return}
  if(!window.__NOENERGY){e.v-=HELL_COST;if(e.v<EN_MAX&&e.v+HELL_COST>=EN_MAX)e.t=Date.now();save();enDraw();qEv('energy',HELL_COST)}
- hellBuild();HR={f:1,hp:null,d:hellDsel()};save();$('pkov').classList.remove('on');hellGo(1)}
+ hellBuild();HR={f:1,hp:null,d:hellDsel(),dan:0,ms:0,mv:0,...hellLock()};save();$('pkov').classList.remove('on');hellGo(1)}
 /* si prosegue: il piano che tocca, e solo quello */
 function hellNext(){if(!HR)return;if(HR.w!==hellWeek()||HR.in&&HR.hp<=0){infPage();return}if(!STAGES.some(s=>s.id==='hell-'+HR.d+'-'+HR.f))hellBuild();$('over').classList.remove('on');$('pkov').classList.remove('on');hellGo(HR.f)}
 /* la vita si conserva tra i piani; niente «Ritirati» negli Inferi */
-{const ss=startStage;startStage=function(i){const r=ss(i),H=!!(STAGES[i]&&STAGES[i].hell);$('retire').style.display=H?'none':'';if(H&&HR){if(HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*HR.hp)));HR.in=1;HR.hp=team.hp/team.max;save()}return r}}
+{const ss=startStage;startStage=function(i){const H=!!(STAGES[i]&&STAGES[i].hell),own={};let r;if(H&&HR&&HR.eq)Object.keys(HR.eq).forEach(id=>{const s=S.heroes[id];if(s){own[id]=s.eq;s.eq=HR.eq[id].slice()}});try{r=ss(i)}finally{for(const id in own)S.heroes[id].eq=own[id]}$('retire').style.display=H?'none':'';if(H&&HR){if(HR.hp!=null)team.hp=Math.max(1,Math.min(team.max,Math.round(team.max*HR.hp)));HR.in=1;HR.hp=team.hp/team.max;save()}return r}}
 /* la vita si salva a ogni turno e quando il gioco va in secondo piano: chiudere non serve a salvarsi */
 const hellKeep=()=>{try{if(stage&&stage.hell&&HR&&HR.in&&team&&team.max){HR.hp=Math.max(0,team.hp/team.max);save()}}catch(e){}};
 {const cw=checkWave;checkWave=async function(){const r=await cw.apply(this,arguments);if(stage&&stage.hell&&team.hp>0)hellKeep();return r}}
@@ -70,7 +73,7 @@ function hellLoot(){const r={g:0,dia:0,ms:[]};if(!HR)return r;const H=hellS();HR
 /* fine della discesa: si pagano tutti i piani vinti */
 function hellClose(){const r={g:0,dia:0,cp:0,ms:[],L:[]};if(!HR)return r;r.L=HR.L.slice();const old=HR.w!==hellWeek()?HR.w:null;let cur=null;
  if(old!=null){cur=hellAll();hellFz=old;S.hell=HR.H||{w:old,d:[0,1,2].map(()=>({best:0,got:{},clears:0}))}}
- try{r.L.forEach(f=>{const p=hellPay(f);r.g+=p.g;r.dia+=p.dia;r.cp+=p.cp;r.ms.push(...p.ms)})}finally{if(old!=null){hellFz=null;S.hell=cur}HR=null;save();setGold()}return r}
+ try{r.L.forEach(f=>{const p=hellPay(f);r.g+=p.g;r.dia+=p.dia;r.cp+=p.cp;r.ms.push(...p.ms)})}finally{if(old!=null){hellFz=null;S.hell=cur}else if(typeof hbBank==='function')r.lb=hbBank(HR);HR=null;save();setGold()}return r}
 /* oro del piano: oro di un livello del punto della storia del piano × (0,3 + 0,1 × piano) */
 const hellGold=(d,f)=>Math.round(pwGold(hellX(d,f))*(.45+.15*f)/50)*50;
 function hellPay(f){const H=hellS(),r={g:hellGold(HR.d,f),dia:0,cp:0,ms:[]};S.gold+=r.g;if(f>=6)r.dia+=5*(HR.d+1);
@@ -79,8 +82,8 @@ function hellPay(f){const H=hellS(),r={g:hellGold(HR.d,f),dia:0,cp:0,ms:[]};S.go
  if(f===HELL_N){H.clears++;if(H.clears>1)r.dia+=100*(HR.d+1)}/* torre ripetuta */
  if(r.dia)addDia(r.dia);save();setGold();return r}
 {const fi=finish;finish=function(win,retired){if(!(stage&&stage.hell))return fi(win,retired);if(!HR)return;busy=true;const f=stage.hf,box=$('overIn'),end=win&&f===HELL_N;infOv(f);HR.in=0;
- if(win){HR.L.push(f);if(!end){const a=team.hp/team.max;HR.f=f+1;HR.hp=Math.min(1,a+.1);save();box.innerHTML=infEndHTML('win',{f,hp:a,p:hellLoot()});$('over').classList.add('on');$('hNext').onclick=()=>{show('lobby');infPage()};return}}
- const d=HR.d,p=hellClose();box.innerHTML=infEndHTML(end?'end':'lose',{f,p,best:hellS(d).best});$('over').classList.add('on');
+ if(win){HR.L.push(f);if(HR.mv!=null)HR.cl={ms:Math.round(HR.ms),mv:HR.mv};if(!end){const a=team.hp/team.max;HR.f=f+1;HR.hp=Math.min(1,a+.1);save();box.innerHTML=infEndHTML('win',{f,hp:a,p:hellLoot(),st:HR});$('over').classList.add('on');$('hNext').onclick=()=>{show('lobby');infPage()};return}}
+ const d=HR.d,p=hellClose();box.innerHTML=infEndHTML(end?'end':'lose',{f,p,best:hellS(d).best});$('over').classList.add('on');hbRanks(p.lb);
  $('hOut').onclick=()=>show('lobby');if(!end)$('hAgain').onclick=()=>{show('lobby');infPage()}}}
 /* altezza da inquadrare nello sfondo di ogni piano (pagina in inferi_ui.js) */
 const HELL_BP=[27,38,32,43,30,30,33,44,47,33];

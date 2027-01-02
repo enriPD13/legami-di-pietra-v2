@@ -12,7 +12,7 @@ const PZ_SC=[1,.94,.88,.82,.76,.7];/* il forziere cresce con la fascia */
 /* premi raggruppati: {id,k,n,lab} */
 function pzList(rw){const G={};rw.map(qRw).forEach(r=>{const id=r.k+(r.k==='item'?r.v:''),one=['card','item'].includes(r.k);G[id]=G[id]||{id,k:r.k,n:0,lab:{dia:'Diamanti',gold:'Oro',copy:'Copie per i titolari',card:'Carta personaggio'}[r.k]||(one?r.t.replace('Equipaggiamento','Oggetto'):r.t.replace(/^\d+ /,''))};G[id].n+=one?1:r.v});
  return Object.values(G).map(g=>g.k==='card'&&g.n>1?{...g,lab:'Carte personaggio'}:g.k==='copy'&&g.n===1?{...g,lab:'Copia per un titolare'}:g.k==='item'&&g.n>1?{...g,lab:g.lab.replace('Oggetto','Oggetti').replace(/e$/,'i').replace(/([^e])o$/,'$1i')}:g)}
-const pzMul=()=>PZ.k==='raid'?(PZ.kill?ARN_KILLX:1):PZ.k==='ff'?ARN_FD[PZ.d].rw:1;
+const pzMul=()=>hbIs(PZ.k)?HB_RW[PZ.d]:PZ.k==='raid'?(PZ.kill?ARN_KILLX:1):PZ.k==='ff'?ARN_FD[PZ.d].rw:1;
 const pzMulTxt=x=>'×'+String(x).replace('.',',');
 /* posti di una fascia con n giocatori: [primo, ultimo] oppure null se è vuota */
 function pzRange(t,n){let a=0,b=0;for(let r=1;r<=Math.min(n,3000);r++)if(arnTier(r,n)===t){a=a||r;b=r}else if(a)break;return a?[a,b]:null}
@@ -37,7 +37,7 @@ function pzStage(){const T=ARN_T[PZ.t],L=pzList(arnRwScale(T.rw,pzMul())),me=PZ.
   <div class="pzs"><button type="button" class="pza" data-go="-1" aria-label="Fascia più alta"${PZ.t?'':' disabled'}>‹</button><button type="button" class="pzo" id="pzOp" aria-label="Forziere: ${T.n}">${pzChest(T.c,PZ_SC[PZ.t])}${L.slice(0,6).map((r,i)=>`<i class="pzf" style="--i:${i}">${arnImg(PZ_IC[r.k])}</i>`).join('')}</button><button type="button" class="pza" data-go="1" aria-label="Fascia più bassa"${PZ.t<ARN_T.length-1?'':' disabled'}>›</button></div>
   <div class="pzg">${L.map((r,i)=>`<div class="pzi" style="--i:${i}">${arnImg(PZ_IC[r.k])}<b data-n="${r.id}">${fmt(r.n)}</b><small>${esc(r.lab)}</small></div>`).join('')}${PZ.t<2?`<div class="pzi ex" style="--i:${L.length}">${arnImg('stella')}<b>${PZ.t?3:4}</b><small>Esclusive del podio</small></div>`:''}</div>
   ${m==='raid'?`<button type="button" class="pzk" id="pzK" role="switch" aria-checked="${!!PZ.kill}"><i></i><span><b>Se abbattiamo il boss</b><small>oro, diamanti e copie di tutti</small></span><em>${pzMulTxt(ARN_KILLX)}</em></button>`
-   :m==='ff'?`<div class="pzd">${ARN_FD.map((d,i)=>`<button type="button" data-fd="${i}" aria-pressed="${i===PZ.d}" style="--dc:${d.c}">${d.n}<b>${pzMulTxt(d.rw)}</b></button>`).join('')}</div>`:''}</div>`}
+   :m==='ff'||hbIs(m)?`<div class="pzd">${(hbIs(m)?HELL_D.map((D,i)=>({n:D.n,c:D.c,rw:HB_RW[i]})):ARN_FD).map((d,i)=>`<button type="button" data-fd="${i}" aria-pressed="${i===PZ.d}" style="--dc:${d.c}">${d.n}<b>${pzMulTxt(d.rw)}</b></button>`).join('')}</div>`:''}</div>`}
 function pzStairs(){const mt=PZ.r?arnTier(PZ.r,PZ.n):null;return`<div class="arh3"><span>La scala dei premi</span></div><div class="pzr">${ARN_T.map((t,i)=>{const L=pzList(arnRwScale(t.rw,pzMul())),v=k=>L.find(r=>r.k===k);
   return`<button type="button" data-t="${i}" class="${i===PZ.t?'on':''}${t===mt?' me':''}" style="--c:${t.c};--i:${i}"><span class="pzn">${t===mt?frFace(pfAv(),'',0,schS().au||'',PZ.r<=3?PZ.r:0):arnImg(['corona','podio'][i])||'<i></i>'}</span><span class="pzw"><b>${t.n}</b><small>${t===mt?`Sei qui: ${PZ.r}° posto`:esc(pzPos(t,PZ.n))}</small></span><span class="pzv"><b>${arnImg('diamanti')}${fmt(v('dia').n)}</b><small>${arnImg('monete')}${fmt(v('gold').n)}</small></span></button>`}).join('')}</div>`}
 function pzExcl(){const m=PZ.k,A=arnS(),X=spxS(),C=CARD['arn:pod-'+m],F=SPX_FR.find(f=>f[0]===ARN_FRM[m]),own=b=>b?'<em>Già tua</em>':'',tt=(n,s)=>`<div class="pzx tt"><span class="pzrb">${esc(n)}</span><b>Titolo</b><small>${s}</small>${A.tit.includes(n)?'<em>Già tuo</em>':''}</div>`,B=CARD['arn:t-'+arnRB().k];
@@ -54,11 +54,11 @@ function pzDraw(from){const w=$('pkov').querySelector('.arw'),h=w&&w.querySelect
  const z=h.firstElementChild;let x0=null;z.onpointerdown=e=>{x0=e.clientX};z.onpointerup=e=>{if(x0!=null&&Math.abs(e.clientX-x0)>50)go(PZ.t+(e.clientX<x0?1:-1));x0=null};
  if($('pzK'))$('pzK').onclick=()=>{PZ.kill=PZ.kill?0:1;const f=PZ.num;pzDraw(f);if(PZ.kill)burstFx(w,$('pzOp').getBoundingClientRect(),'#ff7a3a',26,.45)};
  h.querySelectorAll('[data-fd]').forEach(b=>b.onclick=()=>{if(+b.dataset.fd===PZ.d)return;PZ.d=+b.dataset.fd;PZ.r=PZ.n=0;pzDraw(PZ.num);pzMine()})}
-function arnPrizes(k,keep){if(!keep){PZ.back=arPg==='lb'&&arnIs('lb')?'lb':null;PZ.d=arnS().wk.ff.d>=0?arnS().wk.ff.d:1;PZ.kill=0}PZ.k=k;PZ.t=0;PZ.r=PZ.n=0;PZ.dir=0;const M=ARN_M[k];closeModal();
- arnShell('pz','Premi',`<div class="lbt" role="tablist">${['raid','vs','ff'].map(q=>`<button type="button" role="tab" data-k="${q}" aria-selected="${q===k}" style="--c:${ARN_M[q].c}">${arnIc(q)}<b>${ARN_M[q].n.replace(' settimanale','')}</b></button>`).join('')}</div>
-  <div id="pzH"></div><div id="pzS"></div><div>${pzExcl()}</div><div id="pzG">${pzGroup()}</div><p class="note lbn">La posizione conta a fine settimana. I premi si ritirano dal lunedì, qui nell'Arena.</p>`,'<div class="lbme" id="pzM"></div>');
+function arnPrizes(k,keep){if(!keep){PZ.back=arPg==='lb'&&arnIs('lb')?'lb':null;PZ.d=hbIs(k)?LB.d:arnS().wk.ff.d>=0?arnS().wk.ff.d:1;PZ.kill=0}const hb=hbIs(k);PZ.k=k;PZ.t=0;PZ.r=PZ.n=0;PZ.dir=0;const M=ARN_M[k];closeModal();
+ arnShell('pz','Premi',`<div class="lbt" role="tablist">${lbGrp(k).map(q=>`<button type="button" role="tab" data-k="${q}" aria-selected="${q===k}" style="--c:${ARN_M[q].c}">${arnIc(q)}<b>${ARN_M[q].n.replace(' settimanale','')}</b></button>`).join('')}</div>
+  <div id="pzH"></div><div id="pzS"></div><div>${pzExcl()}</div><div id="pzG">${pzGroup()}</div><p class="note lbn">La posizione conta a fine settimana. ${hb?'Per ogni classifica ricevi un solo premio, quello della difficoltà che ti rende di più. Si ritirano dal lunedì, nella pagina degli Inferi.':'I premi si ritirano dal lunedì, qui nell\'Arena.'}</p>`,'<div class="lbme" id="pzM"></div>');
  const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',M.c);w.style.setProperty('--ac2',M.c2);w.style.setProperty('--lb',`url('${arnBgUrl(k)}')`);pk.querySelector('.arb').scrollTop=0;
- $('arBk').onclick=()=>PZ.back==='lb'?lbPage(PZ.k,PZ.k==='ff'?PZ.d:0,1):arnHome();pk.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k,1));
+ if(hb)hbSkin(w,k);$('arBk').onclick=()=>PZ.back==='lb'?lbPage(PZ.k,hb||PZ.k==='ff'?PZ.d:0,1):hb?infPage():arnHome();pk.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>arnPrizes(b.dataset.k,1));
  const gm=()=>pk.querySelectorAll('[data-gm]').forEach(b=>b.onclick=()=>rdMs(+b.dataset.gm));gm();pzDraw();pzMine();
  if(k==='raid'&&arnOn())rdInfo().then(()=>{if(pzOn()&&PZ.k==='raid'){$('pzG').innerHTML=pzGroup();gm()}}).catch(()=>{})}
 /* la mia posizione e la fascia sopra */
@@ -72,9 +72,11 @@ async function pzMine(){const k=PZ.k,d=PZ.d,tk=PZ.tk=(PZ.tk||0)+1,e=$('pzM'),liv
  let u=ti-1;while(u>=0&&!pzRange(ARN_T[u],n))u--;const x=pzMul(),dv=t=>pzList(arnRwScale(t.rw,x)).find(q=>q.k==='dia').n;
  if(u<0){box(`${r}° posto: ${T.n}`,r===1?'Se resti in testa fino a lunedì, il forziere d\'oro è tuo':'Continua così');return}
  const U=ARN_T[u],last=pzRange(U,n)[1],S0=L[r-1]&&L[r-1].uid===OLU.uid?L[r-1].score:mine,tg=L[last-1],gp=tg?tg.score-S0:0;
- box(`${r}° posto: ${T.n}`,`${tg?(k==='ff'?`Ti serve un tempo più basso di ${lbDiff(k,gp)}`:`Ti mancano ${lbDiff(k,gp)}`):`Sali di ${r-last} posti`} per «${U.n}»: +${fmt(dv(U)-dv(T))} diamanti`)}
+ box(`${r}° posto: ${T.n}`,`${tg?(hbIs(k)?hbGap(k,tg.score,S0):k==='ff'?`Ti serve un tempo più basso di ${lbDiff(k,gp)}`:`Ti mancano ${lbDiff(k,gp)}`):`Sali di ${r-last} posti`} per «${U.n}»: +${fmt(dv(U)-dv(T))} diamanti`)}
 /* ================= FINE SETTIMANA ================= */
 /* conto dei premi: una volta sola, poi resta in A.due */
+/* somma delle valute uguali */
+function pzSum(tot){const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});return[...Object.values(sum).map(qRw),...L]}
 async function pzSettle(){const A=arnS();while(!A.due&&A.prev.length){const W=A.prev[0],out=[];
   const one=async(m,tab,score)=>{const[r,g]=await Promise.all([OL.rank(tab,score),arnAgg(tab)]),n=Math.max(g.n||0,r);return{m,r,n,s:g.s||0,T:arnTier(r,n)}};
   if(W.raid.n&&W.raid.dmg)out.push(await one('raid',arnTab.raid(W.w),W.raid.dmg));if(W.vs.pts)out.push(await one('vs',arnTab.vs(W.w),W.vs.pts));if(W.ff.best)out.push(await one('ff',arnTab.ff(W.w,W.ff.d),ffScore(W.ff.best)));
@@ -82,28 +84,29 @@ async function pzSettle(){const A=arnS();while(!A.due&&A.prev.length){const W=A.
   for(const o of out){let x=o.m==='ff'?ARN_FD[W.ff.d].rw:1;if(o.m==='raid'&&W.raid.h0&&o.s>=W.raid.h0+botRaid(W.bots||0,W.w)){o.kill=1;x=ARN_KILLX}tot.push(...arnRwScale(o.T.rw,x));
    if(o.r<=3)A.car.pod++;if(o.r===1)A.car.win++;if(o.kill){A.car.kill++;ext.push(['card','t-'+arnRB(W.w).k])}
    if(o.r<=3){ext.push(['card','pod-'+o.m],['tit',ARN_TITP[o.m]],['fr',ARN_FRM[o.m]]);if(o.r===1)ext.push(['tit',ARN_TIT[o.m]])}}
-  /* somma delle valute uguali */
-  const sum={},L=[];tot.forEach(r=>{if(['card','item'].includes(r.k)){L.push(qRw(r));return}const s=sum[r.k]=sum[r.k]||{k:r.k};if(r.v)s.v=(s.v||0)+r.v;if(r.m)s.m=(s.m||0)+r.m});
-  A.prev.shift();if(out.length)A.due={out:out.map(o=>({m:o.m,r:o.r,n:o.n,t:ARN_T.indexOf(o.T),kill:o.kill||0})),list:[...Object.values(sum).map(qRw),...L],ext};save()}
+  A.prev.shift();if(out.length)A.due={out:out.map(o=>({m:o.m,r:o.r,n:o.n,t:ARN_T.indexOf(o.T),kill:o.kill||0})),list:pzSum(tot),ext};save()}
  return A.due||null}
-async function arnClaim(){if(!arnDue()||arnClaim.b)return;arnClaim.b=1;let D;try{D=await pzSettle()}catch(e){console.warn('premi',e);toast('Server non raggiungibile: i premi restano qui');return}finally{arnClaim.b=0}
- if(!D){if(arnIs('home'))arnHome();return}const best=Math.min(...D.out.map(o=>o.t)),B=ARN_T[best],kill=D.out.some(o=>o.kill),A=arnS(),n=D.out.length;closeModal();
- arnShell('fin','Fine settimana',`${arnLine(['cinisca',D.out.some(o=>o.r<=3)?'Sul podio. Tieni la testa alta: te la guardano tutti.':'La settimana è chiusa. Questi sono i tuoi premi, guadagnati.'])}
-  <div class="pzfl0">${D.out.map((o,i)=>{const T=ARN_T[o.t];return`<div class="pzfr0" style="--c:${T.c};--i:${i};--bg:url('${arnBgUrl(o.m)}')">${o.r<=3?frFace(pfAv(),'',0,schS().au||'',o.r):`<span class="pzfi">${arnIc(o.m)}</span>`}<span class="pzw"><small>${ARN_M[o.m].n}</small><b>${T.n}</b>${o.kill?`<em>Boss abbattuto: premi ${pzMulTxt(ARN_KILLX)}</em>`:''}</span><span class="pzrk"><b><u data-rk="${i}">${o.n}</u>°</b><small>su ${fmt(o.n)}</small></span></div>`}).join('')}</div>
+/* da dove vengono i premi: Arena oppure Inferi (HB_SRC in inferi_classifiche.js) */
+const PZ_SRC={k:'arn',due:arnDue,settle:pzSettle,get:()=>arnS().due,clear:()=>{arnS().due=null},home:()=>arnHome(),tt:'Premi dell\'Arena',note:'esclusiva dell\'Arena',
+ line:D=>['cinisca',D.out.some(o=>o.r<=3)?'Sul podio. Tieni la testa alta: te la guardano tutti.':'La settimana è chiusa. Questi sono i tuoi premi, guadagnati.']};
+async function arnClaim(Q=PZ_SRC){if(!Q.due()||arnClaim.b)return;arnClaim.b=1;let D;try{D=await Q.settle()}catch(e){console.warn('premi',e);toast('Server non raggiungibile: i premi restano qui');return}finally{arnClaim.b=0}
+ if(!D){if(Q.k!=='arn'||arnIs('home'))Q.home();return}const best=Math.min(...D.out.map(o=>o.t)),B=ARN_T[best],kill=D.out.some(o=>o.kill),A=arnS(),n=D.out.length;closeModal();
+ arnShell('fin','Fine settimana',`${arnLine(Q.line(D))}
+  <div class="pzfl0">${D.out.map((o,i)=>{const T=ARN_T[o.t];return`<div class="pzfr0" style="--c:${T.c};--i:${i};--bg:url('${arnBgUrl(o.m)}')">${o.r<=3?frFace(pfAv(),'',0,schS().au||'',o.r):`<span class="pzfi">${arnIc(o.m)}</span>`}<span class="pzw"><small>${ARN_M[o.m].n}</small><b>${T.n}</b>${o.kill?`<em>Boss abbattuto: premi ${pzMulTxt(ARN_KILLX)}</em>`:o.sub?`<em>${o.sub}</em>`:''}</span><span class="pzrk"><b><u data-rk="${i}">${o.n}</u>°</b><small>su ${fmt(o.n)}</small></span></div>`}).join('')}</div>
   <button type="button" class="pzbig" id="pzBg" style="--c:${B.c};--i:${n}" aria-label="Apri il forziere"><span class="pdray" aria-hidden="true"></span>${pzChest(B.c,1)}</button>`,'<button type="button" class="btn wide" id="arRit">Apri il forziere</button>');
- const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',B.c);
+ const pk=$('pkov'),w=pk.querySelector('.arw');w.style.setProperty('--ac',B.c);if(Q.k==='inf')hbSkin(w,D.out[0].m);$('arBk').onclick=()=>Q.home();
  D.out.forEach((o,i)=>setTimeout(()=>{const e=w.querySelector(`[data-rk="${i}"]`);if(!e)return;pzCount(e,Math.max(o.r,Math.min(o.n,o.r+80)),o.r,1100);if(o.r<=3)setTimeout(()=>e.isConnected&&burstFx(w,e.getBoundingClientRect(),ARN_T[o.t].c,26,.5),1100)},350+i*450));
- let go=0;const open=async()=>{if(go||!A.due)return;go=1;$('arRit').disabled=true;
+ let go=0;const open=async()=>{if(go||!Q.get())return;go=1;$('arRit').disabled=true;
   /* prima si consegna e si salva, poi si festeggia */
-  A.due=null;const cards=[],nw=[];for(const r of D.list){const c=await giveRw(r);if(c)cards.push(c)}
-  D.ext.forEach(([k,v])=>{if(k==='card'){const c=CARD['arn:'+v];if(c&&!hasCard(c)){arnCard(v);cards.push({card:c,isNew:true,note:'esclusiva dell\'Arena'})}}
+  Q.clear();const cards=[],nw=[];for(const r of D.list){const c=await giveRw(r);if(c)cards.push(c)}
+  D.ext.forEach(([k,v])=>{if(k==='card'){const c=CARD['arn:'+v];if(c&&!hasCard(c)){arnCard(v);cards.push({card:c,isNew:true,note:Q.note})}}
    if(k==='tit'&&!A.tit.includes(v)){A.tit.push(v);nw.push(['tit',v])}if(k==='fr'){const X=spxS();if(!X.own[v]){X.own[v]=1;nw.push(['fr',v])}}});save();setGold();
   const c=w.querySelector('.pzbig .pzc');if(c){c.classList.add('sh');await new Promise(r=>setTimeout(r,650));c.classList.replace('sh','op');$('pzBg').classList.add('op');for(let i=0;i<3;i++)setTimeout(()=>c.isConnected&&burstFx(w,c.getBoundingClientRect(),[B.c,'#fff','#ffd23a'][i],26,.45),i*160);await new Promise(r=>setTimeout(r,850))}
-  pk.classList.add('on');await rwPop(pzList(D.list).map(g=>({t:g.k==='item'||g.k==='card'?g.n+' '+g.lab.toLowerCase():D.list.find(r=>r.k===g.k).t,ic:D.list.find(r=>r.k===g.k).ic})),'Premi dell\'Arena');if(cards.length){await cardReveal(cards,{title:'Premi dell\'Arena',chest:1});pk.classList.add('on')}
-  if(nw.length)await pzNew(nw);if(arnDue())arnClaim();else arnHome()};
+  pk.classList.add('on');await rwPop(pzList(D.list).map(g=>({t:g.k==='item'||g.k==='card'?g.n+' '+g.lab.toLowerCase():D.list.find(r=>r.k===g.k).t,ic:D.list.find(r=>r.k===g.k).ic})),Q.tt);if(cards.length){await cardReveal(cards,{title:Q.tt,chest:1});pk.classList.add('on')}
+  if(nw.length)await pzNew(nw,Q.k==='inf'&&D.out[0].m);if(Q.due())arnClaim(Q);else Q.home()};
  $('arRit').onclick=$('pzBg').onclick=open}
 /* titoli e cornici appena vinti: si possono usare subito */
-function pzNew(nw){return new Promise(res=>{const tit=v=>pfS().motto===v,fr=v=>spxS().cf===v;
- const draw=()=>{arnShell('fin','Solo per te',`<div class="pzxs pznw">${nw.map(([k,v],i)=>{const F=SPX_FR.find(f=>f[0]===v),on=k==='tit'?tit(v):fr(v);return`<div class="pzx${k==='tit'?' tt':''}" style="--i:${i}">${k==='tit'?`<span class="pzrb">${esc(v)}</span><b>Titolo</b>`:`${frFace(pfAv(),v,plS().lv)}<b>${esc(F[1])}</b>`}<button type="button" class="${on?'btn2':'btn'}" data-us="${i}"${on?' disabled':''}>${on?'In uso':'Usa ora'}</button></div>`}).join('')}</div><p class="note lbn">Si cambiano quando vuoi: i titoli dal profilo, toccando il motto; le cornici da Bottega › Ricordi.</p>`,'<button type="button" class="btn wide" id="pzOk">Magnifico</button>');
+function pzNew(nw,sk){return new Promise(res=>{const tit=v=>pfS().motto===v,fr=v=>spxS().cf===v;
+ const draw=()=>{arnShell('fin','Solo per te',`<div class="pzxs pznw">${nw.map(([k,v],i)=>{const F=SPX_FR.find(f=>f[0]===v),on=k==='tit'?tit(v):fr(v);return`<div class="pzx${k==='tit'?' tt':''}" style="--i:${i}">${k==='tit'?`<span class="pzrb">${esc(v)}</span><b>Titolo</b>`:`${frFace(pfAv(),v,plS().lv)}<b>${esc(F[1])}</b>`}<button type="button" class="${on?'btn2':'btn'}" data-us="${i}"${on?' disabled':''}>${on?'In uso':'Usa ora'}</button></div>`}).join('')}</div><p class="note lbn">Si cambiano quando vuoi: i titoli dal profilo, toccando il motto; le cornici da Bottega › Ricordi.</p>`,'<button type="button" class="btn wide" id="pzOk">Magnifico</button>');if(sk)hbSkin($('pkov').querySelector('.arw'),sk);
   $('arBk').onclick=$('pzOk').onclick=res;$('pkov').querySelectorAll('[data-us]').forEach(b=>b.onclick=()=>{const[k,v]=nw[+b.dataset.us];if(k==='tit')pfS().motto=v;else spxS().cf=v;save();spxFrame();try{schUp();bnSync()}catch(e){}draw();$('pkov').querySelector('.arw').classList.add('fermo')})};draw()})}
 NEWS.unshift('Premi dell\'Arena: forzieri per ogni fascia, la tua posizione sulla scala e quanto manca al premio più ricco');
