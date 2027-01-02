@@ -3,7 +3,8 @@ import asyncio,os
 from playwright.async_api import async_playwright
 CK="""()=>{const R=[],v=document.querySelector('.mapv').getBoundingClientRect(),N=[...document.querySelectorAll('#map .node')].map(n=>[n,n.getBoundingClientRect()]),m=document.getElementById('map');
  if(m.scrollWidth>m.clientWidth+1&&getComputedStyle(m).overflowX!=='hidden')R.push('si trascina');
- N.forEach(([n,r],i)=>{if(r.left<v.left+9||r.right>v.right-9||r.top<v.top+9||r.bottom>v.bottom-9)R.push('fuori '+(i+1)+' '+[r.left-v.left,v.right-r.right,r.top-v.top,v.bottom-r.bottom].map(Math.round));
+ const m0=document.querySelector('#map').getBoundingClientRect();if(!document.querySelector('#map .mapf'))R.push('senza cornice');
+ N.forEach(([n,r],i)=>{if(r.left<m0.left+14||r.right>m0.right-14||r.top<m0.top+14||r.bottom>m0.bottom-14)R.push('fuori '+(i+1)+' '+[r.left-v.left,v.right-r.right,r.top-v.top,v.bottom-r.bottom].map(Math.round));
   N.slice(i+1).forEach(([q,s],j)=>{const d=Math.hypot(r.x+r.width/2-s.x-s.width/2,r.y+r.height/2-s.y-s.height/2);if(d<(r.width+s.width)/2-3)R.push('coperte '+(i+1)+'/'+(i+j+2)+' '+Math.round(d))})});
  if(/Epoca|Filler/.test(document.getElementById('v-map').textContent))R.push('nome');const h=document.getElementById('maptabs');if(h.scrollWidth>h.clientWidth+1)R.push('titolo largo');return R}"""
 async def m():
