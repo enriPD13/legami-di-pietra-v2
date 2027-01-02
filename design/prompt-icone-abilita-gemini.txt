@@ -1,0 +1,14 @@
+ICONE DELLE ABILITÀ (equipaggiamento e schede): attiva e passiva, su verde. Sostituiscono il fulmine 🗲 e il rombo ◆.
+
+Create one single wide image (2:1 ratio, high resolution): 2 separate round badge icons for a fantasy mobile RPG, drawn as a matching pair. They mark pieces of equipment that grant a special power.
+
+STYLE: polished hand-painted fantasy game icons, chunky 3D look, rich saturated colors, bright highlights from the top left, a thin clean dark brown outline. Extremely simple and bold: one big symbol per badge, strong contrast, instantly readable at about 20 pixels.
+
+BACKGROUND: perfectly flat solid pure green (#00FF00) everywhere. No shadows, glow, sparks or reflections on the background. No green anywhere in the icons.
+
+LAYOUT: 2 equal invisible square cells side by side, one badge centered in each cell, same size, filling about 80% of the cell, with wide empty space between them. Nothing touches or is cut off.
+
+1) Left, active power: a round badge with a thin gold rim and a deep crimson red center. In the middle one big bright burst of energy, like an impact flash, with 8 sharp pointed rays of alternating long and short length, white center fading to bright yellow. The long rays slightly overlap the gold rim.
+2) Right, passive power: a round badge with a thin silver rim and a deep violet center. In the middle one big faceted diamond-shaped gem standing on its point, very light lilac, almost white, with two thin curved light lines around it, one on the left and one on the right, like a quiet constant aura.
+
+DO NOT ADD: lightning bolts, five-pointed stars, swords, shields, flames, letters, numbers, labels, extra objects, ribbons, watermark.

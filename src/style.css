@@ -2514,3 +2514,12 @@ img.emo.val{margin-left:.18em}
 #res .rprog i.hic{display:block;flex:none;width:27px;height:27px;margin:-2px 0;border:0;border-radius:0;box-shadow:none;background:url(img/eq_home.webp) calc(var(--k)*50%) 0/300% 100% no-repeat;filter:drop-shadow(0 1px 1px #0009)}
 #res .rcur .ren>i{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}#res .ren img.emo{height:28px;width:28px;vertical-align:-8px;margin:-3px 0}
 img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
+/* figure dei premi: una sola figura per premio, mai una sopra l'altra o sopra i numeri */
+.dic>img.emo{width:100%;height:100%;margin:0;vertical-align:0;object-fit:contain}.dien.den{background:none!important;box-shadow:none}
+.dday:not(.big) .dic+.dic{margin-left:0}.dics.duo{gap:5px;align-items:flex-start;justify-content:center}.dics.duo>span{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}.dday .dics.duo b{font-size:12.5px;line-height:1.15}.dday:not(.big) .dics.duo{gap:3px}
+.dwc{gap:3px;max-width:100%;box-sizing:border-box;justify-content:center}.dwc .dic{flex:none;width:31px;height:31px}.dwc:has(.dic:nth-child(3)){padding:4px 3px;gap:1px}.dwc:has(.dic:nth-child(3)) .dic{width:23px;height:23px;border-radius:6px}.dday.big{min-width:0}.dday.big .dics.duo b{font-size:12px}.dwc .dic+.dic{margin-left:0}
+.qmr{width:72px;gap:3px}.qmr .dic{width:32px;height:32px}.dlw .qmr small{font-size:13px}.qbar{height:18px;border-radius:9px}.qbar span{line-height:1;align-content:center}
+.qtrack{margin-top:16px;height:80px}.qch .qchs{overflow:visible;position:relative}.qch.got{opacity:1;filter:saturate(.8) brightness(.85)}.qline{top:27px}
+.dic.dibus{grid-template:100%/100%;overflow:hidden}
+.dics.duo>span{flex:none}.dday.big .dics.duo>span{max-width:112px}.dday.big .dics.duo{gap:10px}
+.gab.a{background:#241238;box-shadow:0 0 0 1.5px #ffe27a,0 0 6px #ffe27a}.gab .emo{height:14px;width:14px;margin:0;object-fit:contain;vertical-align:0}

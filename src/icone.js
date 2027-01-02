@@ -2,7 +2,8 @@
    ⚡ energia, 💎 diamanti, ⌛ clessidre (argento, sabbia blu), ⏳ clessidra d'oro, trofei, doni, lucchetti e altre: se l'immagine docs/img/nt_ico_<nome>.webp
    esiste, ogni emoji scritta nell'interfaccia (testi, pulsanti, popup) viene sostituita da un'icona alta come il testo.
    I testi disegnati sul canvas della battaglia restano emoji. Per escludere un elemento: classe "noemo". */
-const EMO_ICO=Object.entries({'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diamanti.webp'],'⌛':['nt_ico_clessidra.webp'],'⏳':['nt_ico_clessidra_oro.webp'],
+/* 🗲 = abilità attiva (equipaggiamento e schede): fulmine semplice, diverso da quello dell'energia ⚡ */
+const EMO_ICO=Object.entries({'🗲':['eq_fulmine.webp'],'⚡':['nt_ico_energia.webp'],'💎':['nt_ico_diamanti.webp'],'⌛':['nt_ico_clessidra.webp'],'⏳':['nt_ico_clessidra_oro.webp'],
  /* le altre: prima il pacchetto ic_<nome>.webp, poi un'immagine già presente nel gioco */
  '🏆':['ic_trofeo.webp','orb_arena.png'],'🎁':['ic_dono.webp'],'👹':['ic_boss.webp'],'⚔':['ic_duello.webp','orb_battle.png'],'⏱':['ic_cronometro.webp','nt_ico_tempo.webp'],'📜':['nt_ico_regole.webp'],
  '🔒':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🔐':['ic_lucchetto.webp','nave_ico_bloccato.webp'],'🛡':['ic_scudo.webp'],'🤝':['nave_ico_alleato.webp'],'🏛':['orb_arena.png'],'🎲':['nt_ico_lanci.webp'],'🪙':['nt_ico_oro.webp'],'💰':['nt_ico_oro.webp'],

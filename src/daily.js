@@ -30,10 +30,12 @@ async function giveRw(rw){const cs=ensureC();
  else if(rw.k==='copy'){const got=cpGive(rw.v,1);save();if(got&&got.length){const[h,n]=got[0];return{card:CARD['h:'+h.id],isNew:false,note:'+'+rw.v+(rw.v>1?' copie':' copia')+' per la fusione'+(got.length>1?' (squadra)':'')}}}
  else if(rw.k==='item'){const it=giveItem(rw.v);save();return{card:CARD['i:'+it.id],isNew:S.inv.filter(x=>x.id===it.id).length===1,note:GSLOT[slotOf(it)].n}}
  save();return null}
-let rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
+/* testo del premio accanto alla sua figura: se la figura dice già la valuta resta solo il numero (niente icona doppia) */
+const rwCur=rw=>['gold','en','dia','fic'].includes(rw.ic),rwT=rw=>rwCur(rw)?`<span aria-label="${esc(rw.t)}">${esc(String(rw.t).replace(/ (oro|Energia|Diamanti|Fiches)$/i,''))}</span>`:esc(rw.t);
+let rwIc=rw=>rw.ic==='fic'?`<span class="dic dien">${ARTF.has('nt_ico_fiche.webp')?'<img src="img/nt_ico_fiche.webp" alt="" style="width:100%;height:100%;object-fit:contain">':'🪙'}</span>`:rw.ic==='en'?'<span class="dic dien den">⚡</span>':`<span class="dic" style="background-image:url(img/rw_${rw.ic}.jpg)"></span>`;
 /* schermata di festa per i premi in valuta, poi rivelazione delle carte */
 function rwPop(list,title){return new Promise(res=>{const ov=$('pkov'),pop=document.createElement('div');pop.className='dpop';
- pop.innerHTML=`<div class="dpin"><h3 class="dpt">${esc(title)}</h3><div class="dpl">${list.map((rw,k)=>`<div class="dpi" style="animation-delay:${.25+k*.18}s">${rwIc(rw)}<b>+${esc(rw.t)}</b></div>`).join('')}</div><button type="button" class="btn" id="dpok">Ottimo!</button></div>`;
+ pop.innerHTML=`<div class="dpin"><h3 class="dpt">${esc(title)}</h3><div class="dpl">${list.map((rw,k)=>`<div class="dpi" style="animation-delay:${.25+k*.18}s">${rwIc(rw)}<b>+${rwT(rw)}</b></div>`).join('')}</div><button type="button" class="btn" id="dpok">Ottimo!</button></div>`;
  ov.appendChild(pop);requestAnimationFrame(()=>{const r=pop.querySelector('.dpl').getBoundingClientRect();if(typeof burstFx==='function')burstFx(pop,r,'#ffd36b',26,.5)});
  $('dpok').onclick=e=>{e.stopPropagation();pop.remove();res()}})}
 async function dClaim(){const st=dState();if(st.done)return;const d=dS(),t=dToday();
@@ -49,7 +51,7 @@ async function dClaim(){const st=dState();if(st.done)return;const d=dS(),t=dToda
 function dLeft(){const d=new Date(Date.now()+dayOff*864e5),e=new Date(d);e.setHours(24,0,0,0);const m=Math.max(1,Math.ceil((e-d)/6e4));return`${Math.floor(m/60)} h ${m%60} min`}
 function dailyHTML(){const st=dState(),n=st.streak,ti=st.done?(n-1)%7:n%7,w=st.done?Math.floor((n-1)/7):Math.floor(n/7),base=w*7;
  const day=k=>{const g=base+k+1,s=g<=n?'done':(!st.done&&k===ti)?'today':'lock',rw=dayRw(k,w);
-  return`<div class="dday ${s}${k===6?' big':''}"><small>Giorno ${k+1}</small><div class="dics">${rw.map(rwIc).join('')}</div><b>${rw.map(r=>esc(r.t)).join(' + ')}</b>${s==='done'?'<i class="dchk">✔︎</i>':''}</div>`};
+  return`<div class="dday ${s}${k===6?' big':''}"><small>Giorno ${k+1}</small>${rw.length>1&&(k===6||rw.every(rwCur))?`<div class="dics duo">${rw.map(r=>`<span>${rwIc(r)}<b>${rwT(r)}</b></span>`).join('')}</div>`:`<div class="dics">${rw.map(rwIc).join('')}</div><b>${rw.map(rwT).join(' + ')}</b>`}${s==='done'?'<i class="dchk">✔︎</i>':''}</div>`};
  const wks=[0,1,2,3].map(k=>{const g=(k+1)*7,s=n>=g?'done':'lock',cur=Math.floor(n/7)===k||(k===3&&n>=21);
   return`<div class="dwk ${s}${cur&&s!=='done'?' cur':''}"><span class="dwc">${weekRw(k).map(rwIc).join('')}</span><b>Sett. ${k+1}</b><small>${s==='done'?'✔︎ ottenuto':g+' giorni'}</small></div>`}).join('');
  const pct=Math.min(100,n/28*100);
@@ -62,7 +64,7 @@ function dailyHTML(){const st=dState(),n=st.streak,ti=st.done?(n-1)%7:n%7,w=st.d
  <div class="dweeks"><div class="dbar"><i style="width:${pct}%"></i></div>${wks}</div>
  <p class="dnote">Ogni settimana di accessi consecutivi aumenta i premi del calendario. Se salti un giorno si riparte dal Giorno 1.</p>
  ${typeof qState==='function'?`<h4 class="dsub">Missioni del giorno</h4><div class="dmrw"><span>Completate <b>${qCount()}/${QN}</b> · forzieri aperti ${qState().ch.filter(x=>x).length}/5</span></div><button type="button" class="btn2 wide" id="dmgo">Apri le missioni del giorno</button>`:''}
- ${(()=>{const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),ms=[];for(let m=Math.max(1,got);m<=got+3;m++)ms.push(m);return`<h4 class="dsub">Livello Collezione · ${lv}</h4><ul class="dcl">${ms.map(m=>{const rw=clReward(m),st=m<=got?'✔︎ ritirato':m<=cur?'da ritirare!':'al livello '+m*CL_STEP;return`<li class="${m<=got?'ok':m<=cur?'rdy':''}">${rwIc(rw)}<b>${esc(rw.t)}</b><small>${st}</small></li>`}).join('')}</ul><button type="button" class="btn2 wide" id="clgo">Apri il Livello Collezione</button>`})()}
+ ${(()=>{const lv=clLevel(),got=clS().got,cur=Math.floor(lv/CL_STEP),ms=[];for(let m=Math.max(1,got);m<=got+3;m++)ms.push(m);return`<h4 class="dsub">Livello Collezione · ${lv}</h4><ul class="dcl">${ms.map(m=>{const rw=clReward(m),st=m<=got?'✔︎ ritirato':m<=cur?'da ritirare!':'al livello '+m*CL_STEP;return`<li class="${m<=got?'ok':m<=cur?'rdy':''}">${rwIc(rw)}<b>${rwT(rw)}</b><small>${st}</small></li>`}).join('')}</ul><button type="button" class="btn2 wide" id="clgo">Apri il Livello Collezione</button>`})()}
  </div>
  <div class="dfoot">${st.done?`<button type="button" class="btn2" disabled>Torna tra ${dLeft()}</button>`:`<button type="button" class="btn" id="dgo">Riscatta il Giorno ${ti+1}</button>`}</div></div>`}
 function openDaily(){return new Promise(res=>{const ov=$('pkov');ov.innerHTML=dailyHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;dailyShown=dToday();

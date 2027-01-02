@@ -217,7 +217,7 @@ const GUIDE=[
   ['⏱️','Turni dei nemici','Il numero accanto a ogni nemico è il conto alla rovescia: scende a ogni tua mossa e a zero il nemico attacca.'],
   ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, resistono anche a un colore (lo scudo): lì il danno è ×0,7.'],
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
-  ['⚡','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
+  ['🗲','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
   ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
   ['✦','Mossa Suprema','Si sblocca quando la carta dell\'eroina arriva a Super rara (SR). L\'anello ai suoi piedi si riempie con una condizione sua (gemme di un colore, abilità usate, colpi subiti…); quando è pieno parte da sola a fine mossa, una per ondata. Contro il Boss settimanale non c\'è limite e ce l\'hanno tutti: partono appena sono cariche, si danno carica a vicenda e formano la Catena Suprema.'],
   ['⭐','Stelle','1 stella per la vittoria, 1 se vinci entro il numero di mosse indicato, 1 se completi l\'obiettivo del livello (vita, catena, combo, abilità o debolezze). Contro i boss l\'obiettivo è finire con abbastanza vita.'],
@@ -245,7 +245,7 @@ const GUIDE=[
   ['🧱','Difesa','Elmo, Armatura e Scudo danno Vita e Difesa. Collana: Vita e cure. Anello: Vita e critico. Guanti: critico. Stivali: Vita e schivata; dal grado Raro accorciano la prima ricarica dell\'abilità.'],
   ['⚠️','Altra classe','Un pezzo di un\'altra classe vale la metà e non attiva poteri né bonus del set.'],
   ['🧩','Set','Ogni capitolo ha 4 set, uno per classe e uno per rarità. Pezzi dello stesso set: 3 = Difesa +3%, 5 = Critico +6%, 8 = abilità del set.'],
-  ['⚡','Poteri degli oggetti','Gli oggetti speciali, Leggendari e Mitici hanno un\'abilità: passiva (sempre attiva) o attiva (scatta da sola ogni tot turni).'],
+  ['🗲','Poteri degli oggetti','Gli oggetti speciali, Leggendari e Mitici hanno un\'abilità: passiva (sempre attiva) o attiva (scatta da sola ogni tot turni).'],
   ['🔁','Fusione degli oggetti','Due esemplari uguali della stessa rarità si fondono nella rarità successiva, con l\'oro. Se uno era indossato, il risultato resta addosso alla stessa eroina.']]},
  {k:'car',n:'Carte e buste',ic:'📦',rows:[
   ['🎁','Buste gratis','Una busta ogni 12 ore, se ne accumulano al massimo 2. Ogni Clessidra d\'oro toglie 1 ora di attesa.'],

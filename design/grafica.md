@@ -311,3 +311,5 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 02/01/2027: monete disegnate (`nt_ico_oro.webp`) al posto del cerchio dorato (`.coin`) e della parola «oro» dopo un numero; lo stesso per diamanti, energia e fiches. Lo fa da solo `src/icone.js` (`VAL_ICO`): nei testi si continua a scrivere «500 oro»; classe `noemo` per escludere.
 - 02/01/2027: monete anche nella barra della home (lo stile dei tondini le copriva).
 - 02/01/2027: icone dipinte di Enrico (Gemini) nella barra della home: `eq_home.webp` (squadra, stelle, frammento) e nuovo fulmine con anello verde in `nt_ico_energia.webp`, usato in tutto il gioco (`tools/grafica/importa_home.py`).
+- 02/01/2027: premi con figura: accanto resta solo il numero (`rwT` in daily.js), niente icone doppie o sovrapposte in Missioni, Premi di accesso, Collezione e finestre dei premi; numeri delle barre centrati, forzieri non più tagliati.
+- 02/01/2027: il fulmine dell'energia (con l'anello) non si usa più per le abilità: nel codice ⚡ = energia, 🗲 = abilità attiva (`eq_fulmine.webp`, il fulmine semplice di prima). Prompt per due icone dedicate in `design/prompt-icone-abilita-gemini.txt`.

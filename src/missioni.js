@@ -75,7 +75,7 @@ function questHTML(){const s=qState(),n=qCount();let pct=100;for(let i=0;i<QCH.l
  const chests=QCH.map((need,i)=>{const C=QCHEST[i],ok=n>=need,got=s.ch[i];return`<button type="button" class="qch${got?' got':ok?' rdy':''}" data-ch="${i}" style="left:${(i+1)/QCH.length*100}%;--cc:${C.c}" aria-label="${esc(C.n)}: ${need} missioni">${qChestSVG(C.c,got)}<small>${got?'✔︎':need}</small></button>`}).join('');
  const rowOf=(m,i)=>{const q=QBY[m.id],d=qDone(m),rw=qRw(q.rw),pc=Math.round(m.p/q.n*100);
   return`<li class="qm${d?' done':''}${m.c?' got':''}"><div class="qmt"><b>${esc(qTxt(q))}</b><div class="qbar"><i style="width:${pc}%"></i><span>${m.p.toLocaleString('it-IT')} / ${q.n.toLocaleString('it-IT')}</span></div></div>
-  <div class="qmr">${rwIc(rw)}<small>${esc(rw.t)}</small></div>
+  <div class="qmr">${rwIc(rw)}<small>${rwT(rw)}</small></div>
   ${m.c?'<span class="qok">✔︎</span>':d?`<button type="button" class="btn qgo" data-q="${i}">Ritira</button>`:(!s.sw&&!m.x&&m.k!=='login'&&m.k!=='claim'?`<button type="button" class="btn2 qsw" data-sw="${i}" title="Cambia missione (1 al giorno)">↻</button>`:'<span class="qok off">○</span>')}</li>`},rows=s.list.map((m,i)=>m.x?'':rowOf(m,i)).join(''),
   xrows=QXG.map(([g,h])=>{const r=s.list.map((m,i)=>m.x===g?rowOf(m,i):'').join('');return r?`<h4 class="qxh">${h}</h4><ul class="qlist">${r}</ul>`:''}).join('');
  return`<div class="dlw qw"><div class="clh dlh"><b>Missioni del giorno</b><button type="button" class="clx" id="qx" aria-label="Chiudi">✕</button></div>

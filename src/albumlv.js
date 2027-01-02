@@ -52,7 +52,7 @@ clClaimUpTo=async function(m,ov){const c=clS(),done=[],cards=[],tot=new Map();ov
  if(cards.length)await cardReveal(cards,{title:cards.length>1?'Premi della collezione':cards[0].card.t==='item'?'Equipaggiamento':'Carta misteriosa',chest:1});
  return done};
 function clParty(ov,L,T,r0){return new Promise(res=>{const d=document.createElement('div');d.className='lcpt';
- d.innerHTML=`<div class="lcpr"><span class="lcray"></span><div class="lcpl">${L.map((x,i)=>`<div style="--i:${i}">${rwIc(x)}<b>${esc(x.t)}</b></div>`).join('')}</div>${T.length?`<p>Nuovo titolo<b>${esc(T[T.length-1])}</b></p>`:''}</div>`;ov.appendChild(d);
+ d.innerHTML=`<div class="lcpr"><span class="lcray"></span><div class="lcpl">${L.map((x,i)=>`<div style="--i:${i}">${rwIc(x)}<b>${rwT(x)}</b></div>`).join('')}</div>${T.length?`<p>Nuovo titolo<b>${esc(T[T.length-1])}</b></p>`:''}</div>`;ov.appendChild(d);
  if(typeof burstFx==='function'){if(r0)burstFx(d,r0,'#ffe27a',16,.5);setTimeout(()=>d.isConnected&&burstFx(d,d.querySelector('.lcpl').getBoundingClientRect(),'#c98bff',26,.5),160)}
  let k=0;const end=()=>{if(k)return;k=1;d.classList.add('out');setTimeout(()=>{d.remove();res()},200)};setTimeout(()=>d.onclick=end,250);setTimeout(end,T.length?2400:1300+Math.min(4,L.length-1)*150)})}
 NEWS.unshift('Livello Collezione rinnovato: un grande album da riempire, con un Gran premio a ogni pagina e titoli per il profilo');
