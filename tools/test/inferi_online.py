@@ -49,6 +49,7 @@ async def m():
    await ev("window.D0=dia();0");await pg.click('#arRit');await pg.wait_for_timeout(2500)
    await ok('consegna',"dia()-D0===950&&S.arn.tit.includes('Flagello degli Inferi')&&S.arn.tit.includes('Volpe di Malebolge')&&spxS().own.cocito===1&&hasCard(CARD['arn:pod-ivel'])&&!S.inf.lbd&&!hbDue()")
    # simulati: numeri sensati a fine settimana
+   await ok('simulati coerenti',"(()=>{const w=hellWeek()+1,R=BOTS.flatMap(b=>hbBot(b,w).map(q=>({b,q}))),pw=b=>vsPow(botSnap(b,w)),av=L=>L.reduce((a,x)=>a+x,0)/L.length,D=d=>av(R.filter(x=>x.q.d===d).map(x=>pw(x.b)));return R.length>60&&R.every(x=>botWeek(x.b,w).some(s=>x.q.t-s.t>=0&&x.q.t-s.t<4e6))&&D(0)<D(1)&&D(1)<D(2)&&BOTS.every(b=>{const n=Date.now(),L=hbBot(b,hellWeek()).filter(q=>q.t<=n).map(q=>q.F);return botCard(b).to===Math.max(0,...L)})})()")
    if W==390:print('simulati',await ev("JSON.stringify(HB_K.flatMap(k=>[0,1,2].map(d=>{const L=BOTS.map(b=>hbBot(b,hellWeek()+1).filter(q=>q.d===d)).filter(l=>l.length);const s=L.map(l=>k==='idan'?l.reduce((a,q)=>a+q.dan,0):Math.max(...l.map(q=>q.F?k==='ivel'?hbVel(q.F,q.ms):hbAst(q.F,q.mv):0))).sort((a,b)=>b-a);return[L.length,hbTxt(k,s[0]),hbTxt(k,s[s.length>>1])]})))"))
    await pg.close()
   print('inferi online err',e);await b.close()
