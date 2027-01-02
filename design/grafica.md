@@ -314,3 +314,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 02/01/2027: premi con figura: accanto resta solo il numero (`rwT` in daily.js), niente icone doppie o sovrapposte in Missioni, Premi di accesso, Collezione e finestre dei premi; numeri delle barre centrati, forzieri non più tagliati.
 - 02/01/2027: il fulmine dell'energia (con l'anello) non si usa più per le abilità: nel codice ⚡ = energia, 🗲 = abilità attiva (`eq_fulmine.webp`, il fulmine semplice di prima). Prompt per due icone dedicate in `design/prompt-icone-abilita-gemini.txt`.
 - 02/01/2027: icone dipinte di Enrico (Gemini) per le abilità: 🗲 → `eq_attiva.webp`, 💠 → `eq_passiva.webp` (`tools/grafica/importa_abilita.py`); tolto `eq_fulmine.webp`. «Equipaggia il meglio» usa ▲.
+- 02/01/2027: pulsanti dell'Arena a lama al neon (`.arx .btn` oro, `.arx .btn2` viola) e icone al tratto per energia, tempo e tabellone (`arnLn`, `ARN_BOLT`, `ARN_CLK`, `ARN_HEX`).

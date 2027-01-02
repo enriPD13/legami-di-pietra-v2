@@ -233,7 +233,7 @@ const GUIDE=[
  {k:'ero',n:'Eroine',ic:'🃏',rows:[
   ['🎨','Classi e colori','Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore della classe decide quali gemme fanno attaccare l\'eroina.'],
   ['🎭','Indole','È il carattere dell\'eroina: a parità di rarità e livello sono tutte ugualmente forti, ma ognuna a modo suo. La leggi sotto il nome in Squadra e nella sua scheda. Le indoli sono sei:'],
-  ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando hai battuto il boss e raccolto almeno 18 stelle (su 21) nel suo capitolo. Se te ne mancano, rigioca i livelli: il conto si aggiorna a ogni vittoria. Alcuni ospiti si sfidano nei Mondi bonus.'],
+  ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: quando batti il boss decide se unirsi a voi. Se non se la sente, ascolta che cosa ti suggerisce. Alcuni ospiti si sfidano nei Mondi bonus.'],
   ['⬆️','Rarità','8 rarità: C, NC, R, SR, UR, M, L, LMAX. Ogni rarità alza le statistiche (da ×1 fino a ×3,2) e il livello massimo (da 30 a 70).'],
   ['🔁','Fusione','Due copie uguali della stessa rarità più un po\' d\'oro diventano una copia della rarità successiva. Le copie arrivano da buste, premi e Bottega. «Evolvi!» indica che una fusione è pronta.'],
   ['📈','Livello','Si allena con l\'oro dalla scheda dell\'eroina. Il tetto è il più basso tra quello della rarità e il tuo livello giocatore.'],

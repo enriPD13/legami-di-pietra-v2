@@ -21,6 +21,6 @@ function ilShop(L,w){const rng=seeded(w*5113+17),c=ensureC().cards,chs=shopChs()
 /* Nave: ogni vittoria può dare l'illustrazione di un nemico incontrato (10%; il boss la prima volta 50%) */
 {const fi=finish;finish=function(win,retired){try{if(win&&stage&&stage.nv){const c=ensureC().cards,ks=[...new Set(stage.waves.flat().map(f=>f.k))].filter(k=>CARD['m:'+k]&&CARD['m:'+k].il),bk=ks.find(k=>EN[k].boss),k=bk&&!c[CARD['m:'+bk].il]&&Math.random()<.5?bk:Math.random()<.1?ks[Math.random()*ks.length|0]:null;
  if(k&&grant(CARD[CARD['m:'+k].il]).isNew)setTimeout(()=>toast('Nuova illustrazione: '+EN[k].n),2200)}}catch(e){}return fi(win,retired)}}
-NEWS.unshift('Reclute della storia: ora servono il boss battuto e almeno 18 stelle nel capitolo. Quelle già in squadra restano con te');
+NEWS.unshift('Reclute della storia: dopo il boss decidono loro se unirsi alla squadra. Quelle già con te restano');
 NEWS.unshift('Bestiario: «In battaglia» e «Illustrazione» dei nemici ora stanno insieme, epoca per epoca');
 NEWS.unshift('Bestiario: sprite e illustrazioni dei nemici ora sono carte diverse da collezionare. Quelle che avevi restano tue');

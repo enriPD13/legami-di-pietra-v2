@@ -303,3 +303,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Anche Macigno tolto dal Bestiario, per ora (copie in Frammenti, immagine conservata in `docs/img/cr_bestiario.jpg`).
 - 01/01/2027 · Bestiario: in ogni epoca prima gli sprite, poi le illustrazioni (non più alternate).
 - 02/01/2027 · Reclute della storia (Bramante e le 99 delle epoche e dei filler): boss battuto e almeno 18 stelle su 21 nel capitolo (`REC_ST`, `recruitCheck` in battle.js). Il conto si rifà a ogni vittoria nel capitolo; chi è già in squadra resta. Mondi bonus invariati. Nella mappa «Recluta: n/18 ★».
+- 02/01/2027 · Requisito delle reclute nascosto: tolti «Recluta: n/18» dalla mappa, la riga a fine battaglia e le stelle in Squadra, Album e Mondi bonus. `s.rec` («viaggia con la squadra») ora si segna solo quando la recluta si unisce (`recruitCheck`).

@@ -30,7 +30,7 @@ const BONUS_ORDER=['G','B4','B5','B6','B7','B8','B9','B10','B11'];
 function bonusRow(k,i,n){const W=BCH[k];if(!W)return'';const ok=bonusOk(k),L=STAGES.filter(s=>s.ch===k),got=L.reduce((a,s)=>a+(S.stars[s.id]||0),0),done=got>=L.length*3,
   h=k==='G'?HERO.grifo:HEROES.find(x=>x.ch===k),own=h&&owned(h),bs=L.find(s=>s.boss),bk=bs&&bs.waves?[...new Set(bs.waves.flat().map(q=>q.k))].find(q=>EN[q]&&EN[q].boss):null,hu=(405-i*15)%360;
  return`<button type="button" class="hrow brow${ok?'':' lockd'}${done?' ok':''}" data-b="${k}" style="--hc:hsla(${hu},85%,30%,.94);--hc2:hsl(${hu},95%,62%);--bg:url(img/${W.map||'bg_map'}.jpg)"${ok?'':' aria-disabled="true"'}>
-  <span class="hf">${ok?i+1:'🔒'}</span><span class="hin"><b>${esc(W.n)}</b><small>${ok?`${L.length} livelli · ★ ${got}/${L.length*3}${h&&!own&&h.need?` · recluta a ${h.need}★`:''}`:`Si apre col capitolo ${bonusNeed(k)}`}</small><span class="hr">${h?(!ok?'Recluta: ???':own?esc(h.name)+' in squadra ✔︎':'Recluta: '+esc(h.name)):''}</span></span>
+  <span class="hf">${ok?i+1:'🔒'}</span><span class="hin"><b>${esc(W.n)}</b><small>${ok?`${L.length} livelli · ★ ${got}/${L.length*3}`:`Si apre col capitolo ${bonusNeed(k)}`}</small><span class="hr">${h?(!ok?'Recluta: ???':own?esc(h.name)+' in squadra ✔︎':'Recluta: '+esc(h.name)):''}</span></span>
   <span class="hch">${h?`<i class="bme" style="background-image:url(${heroChibi(h)})"></i>`:''}${bk?`<i style="background-image:url(img/spr_${EN[bk].img}.webp)"></i>`:''}</span>${done?'<span class="hok">✔︎</span>':''}</button>`}
 function openGuests(){const ov=$('pkov');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  const ks=BONUS_ORDER.filter(k=>BCH[k]),open=ks.filter(bonusOk).length;
