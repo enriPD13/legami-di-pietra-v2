@@ -2703,14 +2703,15 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 /* Cripta: timer delle chiavi e della partita */
 .prw.home .nth{gap:6px}.prw .ntlanci small{font-size:12px;max-width:none;overflow:visible}.prw.home .ntttl{font-size:16px;white-space:normal}.prtl{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) 46px;gap:5px}.prtl .nttime{padding:2px 7px}.prtl .nttime b{font-size:14px}.prtl .nttime small{font-size:12px;opacity:.9}.prtl .nttime .nti{width:20px;height:20px}.prtl .ntbig{padding:4px 5px;gap:4px}.prtl .ntbig small{font-size:12px;white-space:nowrap}.prsh,.prfg{flex:none}
 .prtl .ntbig:not(.info) small{display:none}
+.vrinf{display:flex;flex-direction:column;gap:6px;margin:8px 0}.vrinf>*{margin:0!important}.vrinf .indb{flex-wrap:wrap}.vrinf .indb small{flex-basis:100%;font:700 13px/1.3 Nunito;color:#d9cfee}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1294 · aggiornato il 02/01/2027 12:25</div>
+<div id="verTag">v2.1296 · aggiornato il 02/01/2027 12:42</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102122522';if(location.protocol==='file:')return;
+(function(){var B='20270102124211';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4643,7 +4644,7 @@ function teamSummary(mode){const us=S.team.map(id=>{const h=HERO[id];return{h,s:
  return mode==='abil'?{us,bon,dots,nm}:`<div class="tsum"><h3 class="sub">Riepilogo squadra</h3>${chart('Attacco',atk,ua)}${chart('Vita',hp,us.map(u=>u.s.hp))}</div>`}
 /* scheda Squadra › Abilità: abilità attive, passive, mosse supreme e bonus della squadra in campo */
 function abilHTML(){const {us,bon,dots,nm}=teamSummary('abil');
- const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&SUP[h.id],ok=sp&&supRk(h);
+ const card=(u,i)=>{const h=u.h,sk=h.sk,ps=h.ps,sp=typeof SUP!=='undefined'&&supH(h),ok=sp&&supRk(h);
   return`<div class="abc" style="--c:${CLSC[h.cls]};--e:${EL[h.el].c}"><div class="abh"><span class="abav" style="background-image:url(${heroChibi(h)})"></span><span class="abpos">${i+1}°</span>
    <span class="abn"><b>${esc(h.name)}</b><small>${CLS[h.cls]} · ${EL[h.el].n} · ${TEAM_POS[i]}</small></span></div>${indHTML(h)}
    <div class="abs act"><span class="abt">Abilità attiva</span><b>${esc(sk.n)}</b><p>${esc(sk.d)}</p><span class="abcd">⏱ ricarica ${sk.cd} turni</span></div>
@@ -5068,11 +5069,11 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
  const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
  const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
   ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
- const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'} · ${indOf(h,k).n}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
   ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
- <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${potLine(h)}${supInfo(h)}
- ${lvl}${cosb}${fuseHTML(h,'h')}${typeof ricordiHTML==='function'?ricordiHTML(h):''}${h.bio?`<p class="note hcbio">${esc(h.bio)}</p>`:''}`;
+ <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${cosb}${potLine(h).replace(indHTML(h),indHTML(h,v))}${typeof varInfo==='function'?varInfo(h,v):supInfo(h)}
+ ${lvl}${fuseHTML(h,'h')}${typeof ricordiHTML==='function'?ricordiHTML(h):''}${h.bio?`<p class="note hcbio">${esc(h.bio)}</p>`:''}`;
  $('modal').classList.add('on','big');$('cls').onclick=closeModal;
  const after=()=>{openHeroCard(id,v);uiRefresh()};
  $('modalBox').querySelectorAll('.vbtn').forEach(b=>b.onclick=()=>openHeroCard(id,b.dataset.v));
@@ -5867,12 +5868,12 @@ const SUP={
  hiram:{n:'Tesoro di Tiro',k:'el',el:'light',need:14,c:['#ffd21a','#a04aff'],p:'light',d:'Riempi con 14 gemme gialle. Una pioggia d\'oro colpisce tutti (ATK ×4) e per 2 turni i colpi sono sempre critici.'},
  tanit:{n:'Marea di Tanit',k:'clean',need:4,c:['#2a8aff','#e8f0ff'],p:'water',d:'Riempi rimuovendo 4 sigilli, muri o bombe. La luna libera la board, colpisce tutti (ATK ×3) e cura il 10%.'},
  ix9:{n:'Protocollo Omega',k:'colors',need:4,c:['#ffffff','#6ad0ff'],p:'light',d:'Riempi attaccando con tutti e 4 i colori. Cinque raffiche laser (ATK ×2,5 ciascuna).'}};
-const supRk=h=>!!SUP[h.id]&&hrk(h)>=3,supOk=h=>supRk(h)&&(!SUP[h.id].g||supRaid());/* quelle generate (g, supreme2.js) valgono solo contro il boss settimanale *//* si sblocca dalla rarità Super Rara (SR) in su */
+const supRk=h=>!!SUP[h.id]&&hrk(h)>=3,supOk=h=>{const s=supH(h);return supRk(h)&&(!s.g||!!s.o||supRaid())};/* quelle generate (g, supreme2.js) valgono solo contro il boss settimanale *//* si sblocca dalla rarità Super Rara (SR) in su */
 let SUPS={};
-function supReset(){SUPS={atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1,lk:0};TEAM.forEach(u=>{u.spN=0;u.spW=-1;u.sp=0;u.spc=0;u.spCol=new Set();u.spLow=0;u.spM=supRaid()&&SUP[u.id]&&SUP[u.id].k==='skill'?2:1;/* contro il boss le abilità sono 8: ne servono il doppio */u.supOn=supOk(u.h)})}
+function supReset(){SUPS={atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1,lk:0};TEAM.forEach(u=>{u.spN=0;u.spW=-1;u.sp=0;u.spc=0;u.spCol=new Set();u.spLow=0;u.spM=supRaid()&&supU(u)&&supU(u).k==='skill'?2:1;/* contro il boss le abilità sono 8: ne servono il doppio */u.supOn=supOk(u.h)})}
 const supAtkM=()=>(SUPS.atk>0?1.3:1)*(1+(SUPS.lk||0)*SUPC_DMG),supCritOn=()=>SUPS.crit>0;
-function supAdd(u,v){if(!u.supOn||u.sp>=1)return;const s=SUP[u.id];u.spc+=v;u.sp=Math.min(1,u.spc/(s.need*u.spM));if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Suprema pronta!','#ffe27a',1)}
-function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)return;const s=SUP[u.id];
+function supAdd(u,v){if(!u.supOn||u.sp>=1)return;const s=supU(u);u.spc+=v;u.sp=Math.min(1,u.spc/(s.need*u.spM));if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Suprema pronta!','#ffe27a',1)}
+function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)return;const s=supU(u);
  if(s.k==='el'&&k==='move')supAdd(u,o.counts[s.el]||0);
  if(s.k==='skill'&&k==='skill')supAdd(u,1);
  if(s.k==='hit'&&k==='hit')supAdd(u,1);
@@ -5886,7 +5887,7 @@ function supEv(k,o={}){if(!TEAM.length)return;TEAM.forEach(u=>{if(!u.supOn)retur
  if(s.k==='low'&&!u.spLow){const r=team.hp/team.max;u.sp=Math.max(u.sp,Math.min(.99,(1-r)/(1-s.v)));if(r<s.v&&team.hp>0){u.sp=1;u.spLow=1}}})}
 const gimCount=()=>CELLS.filter(([c,r])=>{const g=grid[c][r];return g&&(g.lk>0||g.bn>0||g.t==='x')}).length;
 /* anello ai piedi della chibi */
-function supRing(u,x,y){if(!u.supOn)return;const s=SUP[u.id],full=u.sp>=1;ctx.save();ctx.translate(x,y+2);ctx.scale(1,.28);
+function supRing(u,x,y){if(!u.supOn)return;const s=supU(u),full=u.sp>=1;ctx.save();ctx.translate(x,y+2);ctx.scale(1,.28);
  ctx.lineWidth=full?9:6;ctx.strokeStyle='#0008';ctx.beginPath();ctx.arc(0,0,40,0,7);ctx.stroke();
  if(u.sp>0){const g=ctx.createLinearGradient(-40,0,40,0);g.addColorStop(0,s.c[0]);g.addColorStop(1,s.c[1]);if(full){/* alone senza shadowBlur (pesante su iPhone): tratto largo semitrasparente */ctx.save();ctx.globalAlpha=.35+.15*Math.sin(t/5);ctx.strokeStyle=s.c[1];ctx.lineWidth=22;ctx.beginPath();ctx.arc(0,0,40,0,7);ctx.stroke();ctx.restore()}ctx.strokeStyle=g;
   ctx.beginPath();ctx.arc(0,0,40,Math.PI/2,Math.PI/2+Math.PI*2*u.sp);ctx.stroke()}ctx.restore()}
@@ -5897,9 +5898,9 @@ async function supTick(){let any=0;
  ['atk','crit','und'].forEach(k=>{if(SUPS[k]>0)SUPS[k]--});if(any)await sleep(350)}
 function supDot(f,v,t,el,n){f.dot=f.dot||[];f.dot.push({v,t});f.dotEl=el;f.dotN=n}
 function supClean(){let n=0;CELLS.forEach(p=>{const g=G(p);if(g.lk||g.bn||g.t==='x'){g.lk=0;g.bn=0;if(g.t==='x'){g.t='n';g.el=ELS[Math.random()*4|0];delete g.hp}n++;burst(cx(p[0]),cy(...p),'#9af0ff',10,3)}});return n}
-async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=alive();u.lunge=1;shake=16;flash=1;
+async function supDo(u){const s=supU(u),a=u.atk*supAtkM(),f=curTarget(),all=alive();u.lunge=1;shake=16;flash=1;
  const hitAll=m=>all.forEach(q=>{fx.push({t:'slash',x:q.x,y:q.y-q.h*.5,l:1});hitFoe(q,dmgVs(q,a*m,u.el),u.el,1)});
- switch(u.id){
+ if(s.g)await supGen(u,s.g,a);else switch(u.id){
   case'brace':hitAll(7);all.forEach(q=>supDot(q,Math.round(a*1.2),3,'fire','Bruciatura'));break;
   case'aurea':if(f)hitFoe(f,dmgVs(f,a*6,u.el),u.el,1);SUPS.crit=3;float(150,340,'Critici garantiti','#ffe27a',1);break;
   case'silvana':hitAll(3);all.forEach(q=>supDot(q,Math.round(a*1.5),4,'earth','Veleno'));break;
@@ -5924,7 +5925,7 @@ async function supDo(u){const s=SUP[u.id],a=u.atk*supAtkM(),f=curTarget(),all=al
   case'hiram':hitAll(4);SUPS.crit=2;float(150,340,'Critici garantiti','#ffe27a',1);break;
   case'tanit':supClean();hitAll(3);{const v=Math.round(team.max*.1);team.hp=Math.min(team.max,team.hp+v);float(150,360,'+'+v,'#8dffb0',1)}break;
   case'ix9':for(let k=0;k<5;k++){const l=alive();if(!l.length)break;const q=l[Math.random()*l.length|0];fx.push({t:'arrow',x0:u.pos[0],y0:u.pos[1]-50,x1:q.x,y1:q.y-q.h*.5,col:'#6ad0ff',l:1});hitFoe(q,dmgVs(q,a*2.5,u.el),u.el,1);await sleep(120)}break;
-  default:if(s.g)await supGen(u,s.g,a)}
+  default:}
  TEAM.forEach(o=>burst(o.pos[0],o.pos[1]-50,s.c[1],10,4));await sleep(450)}
 /* dopo ogni mossa parte la Suprema di chi è carico, una alla volta: una per ondata per tutta la squadra, e ogni uso raddoppia la carica richiesta.
    Solo nel boss settimanale: subito, senza limiti né rincari, a catena (supRaidMove, supreme2.js) */
@@ -5933,7 +5934,7 @@ async function supAfterMove(mv){if(!TEAM.length)return;if(supRaid())return supRa
 const SUP_ART=new Set(['aurea','brace','bramante','cesare','cleopatra','elena','ix9','kaori','nerea','rancore','silvana','tomoe','vipra']);
 const supArt=h=>SUP_ART.has(h.id)||(h.rc&&RC_ART[h.id]&&RC_ART[h.id].sup)?'img/sup_'+h.id+(ARTF.has('sup_'+h.id+'_v.jpg')&&Math.random()<.5?'_v':'')+'.jpg':heroArt(h);/* seconda illustrazione (sup_<id>_v): a caso */
 /* n = posto nella Catena Suprema (boss settimanale): scene più corte, con il contatore */
-function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=SUP[u.id],h=u.h;S.supSeen=S.supSeen||{};const full=!n&&!S.supSeen[h.id];if(!n){S.supSeen[h.id]=1;save()}
+function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return}const s=supU(u),h=u.h;S.supSeen=S.supSeen||{};const full=!n&&!S.supSeen[h.id];if(!n){S.supSeen[h.id]=1;save()}
  const el=document.createElement('div');el.className='supov p-'+s.p+(full?' full':n?' quick lnk':' quick');el.style.setProperty('--c1',s.c[0]);el.style.setProperty('--c2',s.c[1]);
  const parts=Array.from({length:full?34:18},(_,i)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--d:${(.6+Math.random()*1.4).toFixed(2)}s;--dl:${(Math.random()*.8).toFixed(2)}s;--s:${(.5+Math.random()*1.3).toFixed(2)}"></i>`).join('');
  el.innerHTML=`<div class="supbg"></div><div class="suplines"></div><div class="supparts">${parts}</div>
@@ -5942,7 +5943,7 @@ function supCut(u,n){return new Promise(res=>{if(window.__NOSUPCUT){res();return
  document.body.appendChild(el);let done=false;const end=()=>{if(done)return;done=true;el.classList.add('out');setTimeout(()=>{el.remove();res()},220)};
  el.onclick=end;setTimeout(end,full?2700:n>1?800:n?1100:1500)})}
 /* descrizione nella scheda del personaggio */
-function supInfo(h){const s=SUP[h.id];if(!s)return'';const ok=supRk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a rarità SR)</span>'}<small>${esc(s.d)}</small></div>`}
+function supInfo(h,k){const s=supH(h,k);if(!s)return'';const ok=supRk(h);return`<div class="supinfo"><b>✦ Mossa Suprema: ${esc(s.n)}</b>${ok?'':' <span class="note">(si sblocca a rarità SR)</span>'}<small>${esc(s.d)}</small></div>`}
 
 /* ================= SPLENDORE, IL DRAGO DEI DESIDERI =================
    Drago d'oro antico, saggio e incredibilmente vanitoso. Quando un capitolo ha tre stelle in tutte e sette le tappe
@@ -8483,7 +8484,7 @@ const SUPFX={
  4:[[['stab',0,'f',2.4],['stab',4,'f',2.4],['stab',8,'f',2.4]],[['shuriken',0,'r',1.8],['shuriken',2,'r',1.8],['shuriken',4,'r',1.8],['shuriken',6,'r',1.8]],[['ninja',0,'a',2],['cross',8,'f',2.2]],[['spin',0,'f',2.6],['stab',6,'f',2.4]],[['ninja',0,'r',1.8],['ninja',4,'r',1.8],['ninja',8,'r',1.8]],
     [['shuriken',0,'f',2.8],['ring',8,'f',1.4]],[['cross',0,'r',1.8],['cross',3,'r',1.8],['cross',6,'r',1.8]],[['beam',0,'f',1.6],['stab',5,'f',2.6]],[['bomb',0,'f',2],['ninja',8,'a',1.8]],[['stab',0,'a',2],['spin',6,'a',1.6]]]};
 /* tipo della Suprema dalla sua descrizione: solo cura → effetti di cura sulla squadra; colpo singolo → tutto sul bersaglio */
-function supKind(u){const d=((SUP[u.id]&&SUP[u.id].d)||'').toLowerCase().replace(/^riempi[^.]*\.|^si carica[^.]*\./,''),atk=/atk|colpi|colpo|raffic|dard|tagli|avvelena|incendia/.test(d);
+function supKind(u){const d=((supU(u)||{}).d||'').toLowerCase().replace(/^riempi[^.]*\.|^si carica[^.]*\./,''),atk=/atk|colpi|colpo|raffic|dard|tagli|avvelena|incendia/.test(d);
  return{heal:/cura|rigenera/.test(d),atk,all:/tutti|raffic|a caso|dardi|tagli/.test(d),guard:/non si può cadere|dimezza/.test(d)}}
 function supFx(u){const K=supKind(u),al=alive();if(!al.length)return Promise.resolve();
  const LL=SUPFX[(u.h&&u.h.cls)||1]||SUPFX[1],R0=LL[Math.random()*LL.length|0];
@@ -9666,7 +9667,8 @@ try{ntBadge()}catch(e){}
      Guerriero = apre una cella senza rischi; Mago = rivela 7 celle; Arciere = apre una cella sicura; Ladro = segna un golem sicuro.
    - Tre cripte (Facile → Medio → Difficile, si sbloccano vincendo) e la Cripta del giorno, uguale per tutti, un tentativo al giorno (gratis).
    - Chiavi (al massimo 5): Facile ne costa 1, Medio 2, Difficile 3, all'inizio e anche se si perde. Dal 02/01/2027 se ne ricarica 1 ogni 8 ore (3 al giorno, cioè una Difficile al giorno con la sola ricarica), fino a 5;
-     le altre vengono dai premi giornalieri (forzieri 1, 3 e 5 delle missioni, Cripta del giorno, giorni 2, 4 e 6 dei Premi di accesso). Niente acquisti.
+     le altre vengono dai premi giornalieri (forzieri 1, 3 e 5 delle missioni, Cripta del giorno, giorni 2, 4 e 6 dei Premi di accesso)
+     e 2 chiavi con i diamanti come negli altri minigiochi: 50, poi 100, al massimo 2 acquisti al giorno (2 e non 3, così una Difficile non ripaga da sola l'acquisto).
    - Durata: una cripta cominciata si chiude dopo 24 ore (g.t0 = prima lastra alzata); quella del giorno a mezzanotte.
    - Premi a ogni vittoria: fiches e diamanti; 2 vittorie incastonano una Pietra nel Sigillo (la Cripta del giorno ne vale 2), alla 3ª Pietra si apre un dono.
      Alla prima vittoria su Difficile Ossidiana si unisce alla squadra con un pezzo del Set della Runa Desta (Arciere: 90300 + 90301-90307).
@@ -9679,7 +9681,7 @@ try{ntBadge()}catch(e){}
  if(C)[['h:primula','h:ossidiana'],['v:primula','v:ossidiana'],['m:pisolino','m:macigno']].forEach(([a,b])=>{if(C[a]!=null){C[b]=(C[b]||0)+C[a];delete C[a]}})}
 const PR_D=[{n:'Facile',W:7,H:8,M:9,fi:50,cl:10,di:10,k:1,c:'#3fd8c0',s:'Pochi golem e sonno pesante'},{n:'Medio',W:8,H:10,M:15,fi:75,cl:15,di:30,k:2,c:'#ffb02a',s:'Le rune cominciano a tremare'},
  {n:'Difficile',W:8,H:12,M:20,fi:100,cl:20,di:50,k:3,c:'#ff4a8a',s:'Qui i golem dormono a schiere'}],PR_DAY={n:'Cripta del giorno',W:8,H:10,M:16,fi:40,cl:15,di:20,c:'#a07aff',s:'Gratis, un solo tentativo'};
-const PR_CR=3,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=5,PR_MS=8*36e5,PR_LEN=24*36e5;
+const PR_CR=3,PR_W=2,PR_SEAL=PR_CR*PR_W,PR_MAX=5,PR_MS=8*36e5,PR_LEN=24*36e5,PR_BUY=[2,50],PR_BUYN=2;
 const prArt=f=>ARTF.has(f);
 /* ---- regole (pure: usate anche dai test) ---- */
 const prNbC={};function prNb(W,H){const k=W+'x'+H;if(prNbC[k])return prNbC[k];const L=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++){const o=y%2;L.push([[-1,0],[1,0],[o-1,-1],[o,-1],[o-1,1],[o,1]].map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&a<W&&b>=0&&b<H).map(([a,b])=>b*W+a))}return prNbC[k]=L}
@@ -9705,7 +9707,7 @@ function prS(){if(!S.pr)S.pr={dd:dToday(),wins:[0,0,0],best:[0,0,0],cr:0,v:3,g:n
  if(P.l==null){P.l=3;P.cr=(P.cr||0)*2;delete P.n;P.v=2}/* salvataggi di prima delle chiavi: contavano le Pietre intere */
  if(!P.v){P.v=2;P.cr=Math.floor((P.cr||0)/2)}/* 31/12/2026: Sigillo da 20 a 10 vittorie, stesso punto di avanzamento */
  if(P.v<3){P.v=3;P.cr=Math.min(PR_SEAL-1,Math.ceil((P.cr||0)*.6))}/* 01/01/2027: da 10 a 6 */
- if(P.dd!==dToday()){P.dd=dToday();}if(P.gd&&P.gd.day!==dToday())P.gd=null;
+ if(P.dd!==dToday()){P.dd=dToday();P.bn=0}if(P.gd&&P.gd.day!==dToday())P.gd=null;
  P.l=Math.min(P.l,PR_MAX);
  if(!P.kt)P.kt=n;const k=Math.floor((n-P.kt)/PR_MS);if(k>0){P.l=Math.min(PR_MAX,P.l+k);P.kt+=k*PR_MS}if(P.l>=PR_MAX||P.kt>n)P.kt=n;
  if(P.g&&P.g.m&&!P.g.t0)P.g.t0=n;return P}
@@ -9833,11 +9835,15 @@ function prHome(){const P=prS();if(prOver(P.g)){prTimeUp();return}const ov=$('pk
  <button type="button" class="prcd day${dg?'':' dn'}" id="prDay" style="--c:${PR_DAY.c};--i:0"><span class="prsun"></span><span class="prct"><b>${PR_DAY.n}${dg?'<u class="casn">1</u>':''}</b><small>${dg?(P.gd?'Partita in corso':PR_DAY.s):'Fatta. La prossima tra '+qLeft()}</small></span><span class="prcv"><b>${ntI('fic')}${PR_DAY.fi}</b><b>${ntI('dia')}${PR_DAY.di}</b>${P.gd?'<em>Continua</em>':''}</span></button>
  <div class="prlf"><b>${P.l?'Hai '+prIng(P.l):'Chiavi finite'}</b><small>${P.l?'Si spendono all\'inizio, anche se perdi. Ogni cripta resta aperta 24 ore':prHow}</small></div>
  ${PR_D.map(card).join('')}</div>
- <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"><i class="pring"></i><span><b>Chiavi</b><small>dalle Missioni</small></span></button>${prTimer(P.g)}<button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
- ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=openQuests;$('prRl').onclick=()=>prRules(prHome);
+ <div class="ntfoot"><button type="button" class="ntbig gem" id="prBy"${(P.bn||0)<PR_BUYN?'':' disabled'}><i>${ntI('dia')}</i><span><b>${(P.bn||0)<PR_BUYN?'+'+prIng(PR_BUY[0]):'Esaurite'}</b><small>${(P.bn||0)<PR_BUYN?prBuyCost()+' 💎':'domani'}</small></span></button>${prTimer(P.g)}<button type="button" class="ntbig info" id="prRl"><i>${ntI('rules')}</i><span><b>Regole</b><small>e premi</small></span></button></div></div>`;
+ ov.classList.add('on');$('prX').onclick=casOpen;$('prBy').onclick=prBuy;$('prRl').onclick=()=>prRules(prHome);
  $('prDay').onclick=()=>{if(!prDayOk()){toast('Cripta del giorno già giocata: torna domani');return}prK='gd';if(!P.gd){P.gd=prNew(1,1);save()}prPlay(1)};
  ov.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!prOpen(d)){toast('Vinci prima su '+PR_D[d-1].n);return}prK='g';
   if(P.g&&P.g.d===d)return prPlay(1);if(P.g&&P.g.m&&prCan(d)){prAsk('Hai una cripta '+PR_D[P.g.d].n+' in corso. Se la lasci perdi le chiavi già spese e ne servono altre '+PR_D[d].k+'. Vuoi cominciarne una nuova?','Comincia',()=>prStart(d));return}prStart(d)})}
+const prBuyCost=()=>PR_BUY[1]*(1+(prS().bn||0));
+function prBuy(){const P=prS();if((P.bn||0)>=PR_BUYN){toast('Oggi hai già comprato '+PR_BUYN+' volte: si riparte a mezzanotte');return}
+ if(P.l+PR_BUY[0]>PR_MAX){toast('Hai già '+prIng(P.l)+' e il massimo è '+PR_MAX+': usane qualcuna');return}
+ const c=prBuyCost();if((S.dia||0)<c){toast('Diamanti insufficienti');return}addDia(-c);P.bn=(P.bn||0)+1;toast('+'+prIng(prEarn(PR_BUY[0])));save();setGold();prHome()}
 function prAsk(t,y,go){$('modalBox').innerHTML=`<h2>La Cripta dei Golem</h2><p>${esc(t)}</p><div class="row2"><button type="button" class="btn2" id="prNo">Annulla</button><button type="button" class="btn" id="prSi">${y}</button></div>`;$('modal').classList.add('on');$('prNo').onclick=closeModal;$('prSi').onclick=()=>{closeModal();go()}}
 /* ---- partita ---- */
 let prMode='dig',prAim=0,prBusy=false,prTm=0;
@@ -9937,7 +9943,7 @@ const prRulesHTML=()=>`<ul class="ntrl prrl">
  <li><b>Le quattro guardiane</b>, una per classe, sono le tue vite: se svegli un golem, una di loro lo riaddormenta e poi si riposa. Quando riposano tutte, il prossimo errore chiude la partita.</li>
  <li><b>Abilità</b>, una volta a cripta: ${PR_CL.map(c=>`<span class="prrc" style="--c:${CLSC[c]}">${prIc(c)}<b>${CLS[c]}, ${PR_AB[c].n}</b></span> ${['alza una lastra senza rischi','rivela una zona di 7 lastre','alza una lastra sicura','segna un golem sicuro'][c-1]}`).join('; ')}. Chi si riposa perde l'abilità non usata.</li>
  <li><b>Cripte:</b> ${PR_D.map(d=>`${d.n} (${d.W*d.H} lastre, ${d.M} golem): ${prIng(d.k)}, ${d.fi} fiches e ${d.di} 💎`).join('; ')}. Senza svegliare nessuno: ${PR_D.map(d=>'+'+d.cl).join(', ')} fiches.</li>
- <li><b>Chiavi:</b> si spendono all'inizio, anche se perdi; se esci riprendi da dove eri. Se ne ricarica <b>una ogni 8 ore</b>, fino a ${PR_MAX}: è anche il massimo che puoi tenere. Altre si vincono con il primo, il terzo e il quinto forziere delle Missioni, con la Cripta del giorno e nei giorni 2, 4 e 6 dei Premi di accesso.</li>
+ <li><b>Chiavi:</b> si spendono all'inizio, anche se perdi; se esci riprendi da dove eri. Se ne ricarica <b>una ogni 8 ore</b>, fino a ${PR_MAX}: è anche il massimo che puoi tenere. Altre si vincono con il primo, il terzo e il quinto forziere delle Missioni, con la Cripta del giorno e nei giorni 2, 4 e 6 dei Premi di accesso. Con i diamanti ne compri ${PR_BUY[0]}, al massimo ${PR_BUYN} volte al giorno (${PR_BUY[1]} 💎, poi ${PR_BUY[1]*2} 💎).</li>
  <li><b>Durata:</b> dalla prima lastra hai 24 ore per finire la cripta, poi si richiude e le chiavi sono perse. Quella del giorno si chiude a mezzanotte.</li>
  <li><b>Cripta del giorno:</b> uguale per tutti, gratis, un solo tentativo: ${PR_DAY.fi} fiches (+${PR_DAY.cl} senza errori), ${PR_DAY.di} 💎, una clessidra d'oro e una chiave.</li>
  <li><b>Sigillo delle Pietre:</b> ogni ${PR_W} vittorie incastonano una Pietra; la Cripta del giorno ne vale subito una intera. Alla terza si apre un dono: un pezzo del Set della Runa Desta o, se Ossidiana è con te, una sua carta. Pezzi e carte escono Non comuni, Rari o Super rari con la stessa probabilità.</li>
@@ -9986,7 +9992,7 @@ async function supGen(u,g,a){const all=alive(),f=curTarget();
 /* ---- Catena Suprema (solo boss settimanale) ---- */
 const SUPC_MOVE=.05,SUPC_LINK=.12,SUPC_DMG=.1,SUPC_FIN=4;/* carica a tutti per mossa · alle altre per ogni Suprema · danni in più per anello · anelli per l'Assalto finale */
 const supRaid=()=>!!stage&&stage.arena==='raid';
-function supPlus(u,v){if(!u.supOn||u.sp>=1)return;const s=SUP[u.id];if(s.need)u.spc+=v*s.need*u.spM;u.sp=Math.min(1,u.sp+v);if(u.sp>.999)u.sp=1;if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Pronta!','#ffe27a',1)}
+function supPlus(u,v){if(!u.supOn||u.sp>=1)return;const s=supU(u);if(s.need)u.spc+=v*s.need*u.spM;u.sp=Math.min(1,u.sp+v);if(u.sp>.999)u.sp=1;if(u.sp>=1)float(u.pos[0],u.pos[1]-130,'Pronta!','#ffe27a',1)}
 async function supRaidMove(mv){const did=new Set();let n=0;if(mv)TEAM.forEach(u=>supPlus(u,SUPC_MOVE));
  for(;;){const u=TEAM.filter(u=>u.supOn&&u.sp>=1&&!did.has(u)).sort((a,b)=>a.spN-b.spN)[0];if(!u||!alive().length)break;/* prima chi l'ha usata meno */
   did.add(u);n++;u.spN++;u.sp=0;u.spc=0;u.spCol=new Set();SUPS.lk=n-1;await supCut(u,n);if(typeof supFx==='function')await supFx(u);await supDo(u);
@@ -10184,8 +10190,8 @@ function indOf(h){return IND&&IND_OF?IND[IND_OF[h.id]]||IND.E:null}
 function indM(h){const I=indOf(h);if(!I)return[1,1];const v=(indHash(h.id+'~')%9-4)/100;return[I.a*(1+v),I.h*(1-v)]}
 /* critico, cure e difesa entrano come quelli degli oggetti */
 {const gs=gearStats;gearStats=function(h){const o=gs(h),I=indOf(h);if(I){o.crit=Math.min(60,o.crit+(I.crit||0));o.cure+=I.cure||0;o.def+=I.def||0}return o}}
-function indTag(h){const I=indOf(h);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
-function indHTML(h){const I=indOf(h);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
+function indTag(h,k){const I=indOf(h,k);return`<span class="indt" style="--c:${I.c}">${ARTF.has(I.ic+'.webp')?`<img src="img/${I.ic}.webp" alt="">`:''}${I.n}</span>`}
+function indHTML(h,k){const I=indOf(h,k);return`<div class="indb" style="--c:${I.c}"><span>Indole</span>${indTag(h,k)}</div>`}/* solo il nome: la spiegazione sta in Guida › Eroine (Enrico, 01/01/2027) */
 /* ---- resistenze dei nemici: solo élite e boss, dal capitolo 5, mai nell'Arena (classifiche alla pari). È il colore dell'elemento del nemico, diverso da quello debole ---- */
 var RES_K=.7;
 function foeRes(f){if(!f||!(f.boss||f.elite)||!f.weak||!stage||stage.arena)return null;if(typeof stage.ch==='number'&&stage.ch<5)return null;const e=nfxEl(f);return e===f.weak?resOpp(f.weak):e}
@@ -11235,7 +11241,7 @@ const VS_P0=[[50,298],[146,298],[92,350],[190,350]],VS_P1=VS_P0.map(([x,y])=>[W-
 const vsWeak=()=>ELS[(hellWeek()*7+3)%ELS.length];
 /* ---- copia della squadra: valori di battaglia già calcolati (stesse formule di startStage in battle.js) ---- */
 function vsSnap(ids){const T=ids.map(id=>{const h=HERO[id],s=stats(h),g=gearStats(h),pf={};g.ab.filter(a=>a.t==='p').forEach(a=>pf[a.fx]=(pf[a.fx]||0)+(a.v||1));
-  return{id,a:s.atk,h:s.hp,cd:Math.max(0,h.sk.cd-g.rapid),cr:g.crit,cx:pf.deadly||1.5,ab:g.ab.filter(a=>a.t==='a').map(a=>({n:a.n,fx:a.fx,v:a.v,cd:a.cd})),pf,im:String(heroChibi(h)).split('/').pop(),s:supRk(h)&&!SUP[h.id].g?1:0,lv:S.heroes[id].lv,rk:hrk(h)}});
+  return{id,a:s.atk,h:s.hp,cd:Math.max(0,h.sk.cd-g.rapid),cr:g.crit,cx:pf.deadly||1.5,ab:g.ab.filter(a=>a.t==='a').map(a=>({n:a.n,fx:a.fx,v:a.v,cd:a.cd})),pf,im:String(heroChibi(h)).split('/').pop(),s:supRk(h)&&(!supH(h).g||supH(h).o)?1:0,vk:cosOf(h)||'',lv:S.heroes[id].lv,rk:hrk(h)}});
  const bf=1+.1*T.filter(u=>HERO[u.id].ps&&HERO[u.id].ps.id==='atkbuf').length;T.forEach(u=>u.a=Math.round(u.a*bf));
  bondGroups(ids).forEach(g=>T.filter(u=>g.ids.includes(u.id)).forEach(u=>u.a=Math.round(u.a*1.1)));
  const G={...teamGear(ids),guard:1,regen:0,evade:0,revive:0};T.forEach(({pf})=>{if(pf.guard)G.guard*=1-pf.guard;if(pf.regen)G.regen+=pf.regen;if(pf.evade)G.evade+=pf.evade;if(pf.revive)G.revive=Math.max(G.revive,pf.revive)});
@@ -11244,14 +11250,14 @@ function vsSnap(ids){const T=ids.map(id=>{const h=HERO[id],s=stats(h),g=gearStat
 const vsNum=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.max(a,Math.min(b,v)):d};
 function vsClean(o){if(!o||!Array.isArray(o.T))return null;const AB=['volley','nova','slow','heal','ward','haste'],T=o.T.slice(0,4).filter(u=>u&&HERO[u.id]).map(u=>({id:u.id,a:vsNum(u.a,1,5e6,100),h:vsNum(u.h,1,5e7,1000),cd:vsNum(u.cd,0,9,4),cr:vsNum(u.cr,0,100,0),cx:vsNum(u.cx,1,5,1.5),
    ab:(Array.isArray(u.ab)?u.ab:[]).slice(0,8).filter(a=>a&&AB.includes(a.fx)).map(a=>({n:String(a.n||'Abilità').slice(0,30),fx:a.fx,v:vsNum(a.v,0,20,1),cd:vsNum(a.cd,1,20,5)})),
-   pf:Object.fromEntries(Object.entries(u.pf||{}).filter(([k])=>/^[a-z]{2,12}$/.test(k)).map(([k,v])=>[k,vsNum(v,0,10,0)])),im:/^[\w.-]+(\?v=\d+)?$/.test(u.im||'')?u.im:'',s:u.s?1:0,lv:vsNum(u.lv,1,100,1),rk:vsNum(u.rk,0,7,0)}));
+   pf:Object.fromEntries(Object.entries(u.pf||{}).filter(([k])=>/^[a-z]{2,12}$/.test(k)).map(([k,v])=>[k,vsNum(v,0,10,0)])),im:/^[\w.-]+(\?v=\d+)?$/.test(u.im||'')?u.im:'',s:u.s?1:0,vk:/^[vaxkg]$/.test(u.vk||'')?u.vk:'',lv:vsNum(u.lv,1,100,1),rk:vsNum(u.rk,0,7,0)}));
  if(!T.length)return null;const g=o.G||{};return{T,G:{def:vsNum(g.def,0,40,0),dodge:vsNum(g.dodge,0,25,0),cure:vsNum(g.cure,0,200,0),guard:vsNum(g.guard,.3,1,1),regen:vsNum(g.regen,0,.2,0),evade:vsNum(g.evade,0,.4,0),revive:vsNum(g.revive,0,1,0)}}}
 const vsChibi=u=>u.im?'img/'+u.im:A[HERO[u.id].chibi];
 const vsPow=o=>Math.round(o.T.reduce((a,u)=>a+u.a*6+u.h/2,0));
 /* ---- squadre fantasma: personaggi a caso con la forza richiesta ---- */
 function vsGhost(seed,pow){const rn=seeded(seed>>>0);for(let i=0;i<6;i++)rn();const P=HEROES.filter(h=>!h.guest&&A[h.chibi]&&(h.start||h.rc||h.ch)),out=[];const els=shuffle(ELS.slice(),rn);
  els.forEach((e,i)=>{const L=P.filter(h=>h.el===(i<3?e:els[rn()*4|0])&&!out.includes(h.id));if(L.length)out.push(L[rn()*L.length|0].id)});
- const per=pow/out.length,T=out.map(id=>{const k=.85+.3*rn(),a=per*k*.5/6,h=per*(2-k)*.5*2;return{id,a:Math.round(a),h:Math.round(h),cd:HERO[id].sk.cd,cr:8,cx:1.5,ab:[],pf:{},im:'',s:pow>2e4?1:0,lv:1,rk:0}});
+ const per=pow/out.length,T=out.map(id=>{const k=.85+.3*rn(),a=per*k*.5/6,h=per*(2-k)*.5*2;return{id,a:Math.round(a),h:Math.round(h),cd:HERO[id].sk0.cd,cr:8,cx:1.5,ab:[],pf:{},im:'',s:pow>2e4?1:0,lv:1,rk:0}});
  return{ghost:1,uid:'g'+seed,nome:ARN_GH[rn()*ARN_GH.length|0],e:out[0],pow:Math.round(pow),sn:{T,G:{def:5,dodge:3,cure:0,guard:1,regen:0,evade:0,revive:0}}}}
 /* ---- punti ---- */
 const vsPts=(me,op)=>Math.max(18,Math.min(50,Math.round(30+(op/Math.max(1,me)-1)*50)));
@@ -11261,7 +11267,7 @@ function vsStart(op,fr){const A=arnS();if(!fr){A.day.vs++;A.day.rf=0;A.wk.vs.n++
 const vsF=(o,x)=>{const f={k:'vs',n:'',x,y:336,h:104,max:o.team.max,atk:0,turns:99,cd:99,def:0,weak:vsWeak(),hit:0,atkA:0,in:1,dead:0,ph:0,s:1,col:'#fff'};Object.defineProperty(f,'hp',{get:()=>o.team.hp,set:v=>{o.team.hp=v},enumerable:true});return f};
 /* chiamata da startStage quando la mia squadra è pronta: costruisce l'avversaria */
 function vsReady(){const me={T:TEAM,team,GT,guard:0,SUPS},sn=VS.op.sn,T=sn.T.map((u,i)=>{const h=HERO[u.id],im=new Image();im.src=vsChibi(u);
-  return{h,id:u.id,el:h.el,sk:h.sk,ps:h.ps&&h.ps.id,atk:u.a,hp:u.h,cd:u.cd,pos:VS_P1[i],img:im,lunge:0,hit:0,fc:0,say:null,crit:u.cr,cx:u.cx,ab:u.ab.map(a=>({...a,c:a.cd})),pf:u.pf,sp:0,spc:0,spCol:new Set(),spLow:0,spM:1,supOn:!!(u.s&&SUP[u.id]&&!SUP[u.id].g),opp:1}});
+  return{h,id:u.id,el:h.el,vk:u.vk||'',sk:skH(h,u.vk||''),ps:h.ps&&h.ps.id,atk:u.a,hp:u.h,cd:u.cd,pos:VS_P1[i],img:im,lunge:0,hit:0,fc:0,say:null,crit:u.cr,cx:u.cx,ab:u.ab.map(a=>({...a,c:a.cd})),pf:u.pf,sp:0,spc:0,spCol:new Set(),spLow:0,spM:1,supOn:!!(u.s&&(x=>x&&(!x.g||x.o))(supH(h,u.vk||''))),opp:1}});
  const mx=T.reduce((a,u)=>a+u.hp,0),op={T,team:{hp:mx,max:mx},GT:{...sn.G,used:0},guard:0,SUPS:{atk:0,crit:0,und:0,hot:0,hotv:0,wave:-1}};
  me.F=vsF(me,120);op.F=vsF(op,W-120);VS.s=[me,op]}
 function vsWave(){foes=[VS.s[1].F];target=0;VS.t0=t;setTimeout(()=>{float(240,220,'Tocca a te!','#ffe27a',1)},300)}
@@ -11380,7 +11386,7 @@ function botTeam(b,w){const k=b.i+'-'+w;if(botTm[k])return botTm[k];const x=botX
  const keep=.85-.007*x;/* chi è avanti usa più reclute */shuffle(ELS.slice(),r).forEach((e,j)=>{const L=P.filter(h=>h.el===e&&!out.includes(h.id)),s=L.find(h=>h.start),n=L.filter(h=>!h.start);let h=!n.length||s&&r()<keep?s:n[Math.floor(r()*n.length)];if(j===3&&r()<.3){const q=P.filter(g=>!out.includes(g.id));h=q[Math.floor(r()*q.length)]||h}if(h)out.push(h.id)});
  const av=botRng(b.sd+5),av0=av(),e=av0<.35?(BOT_E[Math.floor(av()*4)]):(out[Math.floor(av()*out.length)]);return botTm[k]={ids:out,e:pfImg(e)?e:'aurea'}}
 const BOT_E=['aurea','nerea','brace','silvana'];
-function botSnap(b,w){const x=botX(b,w),R=pwTeam(x),t=botTeam(b,w),r=botRng(b.sd+w),gq=.78+.44*r(),T=t.ids.map(id=>{const v=.88+.24*r();return{id,a:Math.round(R.atk*gq*v),h:Math.round(R.hp/4*gq*(2-v)),cd:Math.max(1,HERO[id].sk.cd-(x>25?1:0)),cr:Math.round(4+x*.25),cx:1.5,ab:[],pf:{},im:'',s:x>15?1:0,lv:Math.max(1,Math.round(pwI(PW.L,x)+r()*4-2)),rk:Math.min(7,Math.floor(pwI(PW.R,x)))}});
+function botSnap(b,w){const x=botX(b,w),R=pwTeam(x),t=botTeam(b,w),r=botRng(b.sd+w),gq=.78+.44*r(),T=t.ids.map(id=>{const v=.88+.24*r();return{id,a:Math.round(R.atk*gq*v),h:Math.round(R.hp/4*gq*(2-v)),cd:Math.max(1,HERO[id].sk0.cd-(x>25?1:0)),cr:Math.round(4+x*.25),cx:1.5,ab:[],pf:{},im:'',s:x>15?1:0,lv:Math.max(1,Math.round(pwI(PW.L,x)+r()*4-2)),rk:Math.min(7,Math.floor(pwI(PW.R,x)))}});
  return{T,G:{def:Math.round(Math.min(25,x*.3)),dodge:Math.round(Math.min(12,x*.12)),cure:Math.round(x*.3),guard:1,regen:0,evade:0,revive:0}}}
 /* tutte le partite della settimana, con l'ora: [{t, raid:[danni…], vs:[[punti,vinta]…], ff:[ms o 0…]}] */
 const botWk={},RD_BK=860;/* dalla settimana dopo il 31/12/2026 anche loro hanno la Catena Suprema: danni circa doppi */
@@ -12106,6 +12112,52 @@ function galaOpen(id){const h=HERO[id],ok=dia()>=GALA_COST,m=GALA_COST-dia();$('
 {const f=renderDiaShop;renderDiaShop=function(){return f().replace('<h3 class="dsec">',()=>galaBuyHTML()+'<h3 class="dsec">')}}
 {const f=bindDiaShop;bindDiaShop=function(){f();$('shop').querySelectorAll('[data-gala]').forEach(b=>b.onclick=()=>{const id=b.dataset.gala,st=S.heroes[id];if(!(ensureC().cards['g:'+id]>0))return galaOpen(id);st.cos=st.cos==='g'?'':'g';save();toast(HERO[id].name+': '+(st.cos?'Gran Gala indossato':'costume tolto'));renderShop()})}}
 NEWS.unshift('🥂 Gran Gala: i costumi da sera di Brace, Nerea, Silvana e Aurea sono in Bottega › Diamanti');
+
+/* ================= VARIANTI CON CARATTERE PROPRIO (Enrico, 02/01/2027) =================
+   Ogni variante indossata cambia indole, abilità e Mossa Suprema del personaggio; elemento, classe, passiva, livello e bonus del costume restano.
+   Assegnazione fissa (stessa per tutti i giocatori), a caso ma con una logica:
+   - indole: due o tre preferite per tipo di variante (la Variante 1 va verso l'opposto della carta base), mai una già usata da un'altra forma della stessa carta;
+   - abilità: tra quelle della classe, prima quelle adatte all'indole, mai una già usata; lo Stratega non prende mai abilità da 3 turni;
+   - Suprema: uno dei 6 modelli della classe (SUP_GEN + SUP_GEN2), mai uguale a un'altra forma. Se la carta base ha una Suprema scritta a mano, quella della variante
+     vale ovunque (o:1); altrimenti, come la base, solo contro il boss settimanale.
+   Ordine fisso VAR_ORD: una variante nuova si aggiunge IN FONDO, così le altre non cambiano. Nel VS la copia della squadra porta la variante (vk). */
+const VAR_ORD=['v','a','x','k','g'];
+const VAR_IND={v:{A:'CB',B:'AP',P:'CE',S:'AE',C:'PS',E:'AS'},a:'PSA',x:'CBE',k:'APB',g:'SEC'};
+const VAR_CLS={1:['exec','legion','aura','barrage','volley','guard'],2:['heal','tide','charm','hack','smoke','barrage'],3:['arrows','volley','barrage','legion','smoke','charm'],4:['paint','smoke','charm','aura','hack','volley']};
+const VAR_AFF={A:'exec legion aura barrage volley',B:'guard heal smoke charm barrage',P:'volley legion arrows paint hack aura',S:'charm hack tide arrows smoke exec',C:'heal smoke guard tide charm',E:'barrage tide volley exec hack legion'};
+const VAR_SKN={exec:['Falciata','Danza delle lame','Lame di ghiaccio','All\'arrembaggio','Giro di valzer'],legion:['Colpo decisivo','Affondo mascherato','Stalattite','Bordata','Inchino fatale'],aura:['Furia senza freni','Maschera infranta','Cuore di brace','Colpo di timone','Brindisi esplosivo'],
+ guard:['Muro di scudi','Mantello del Doge','Scudo di brina','Murata di quercia','Guanti di velluto'],heal:['Mani che curano','Balsamo d\'Oriente','Cioccolata calda','Razione di bordo','Coppa della salute'],tide:['Onda lunga','Acqua alta','Disgelo','Alta marea','Fontana di cristallo'],
+ hack:['Colpo di mano','Passepartout','Soffio del nord','Grimaldello','Parola d\'ordine'],arrows:['Faretra piena','Stelle filanti','Ghiaccioli','Arpioni','Frecce d\'argento'],volley:['Raffica','Coriandoli taglienti','Palle di neve','Cannonata','Tappi di bottiglia'],
+ barrage:['Tempesta','Fuochi sul canale','Bufera','Fuoco di fila','Fuochi di mezzanotte'],paint:['Tocco d\'oro','Foglia d\'oro','Luci di festa','Doblone fortunato','Pioggia d\'oro'],charm:['Sguardo magnetico','Gioco di maschere','Silenzio di neve','Canto di sirena','Invito a ballare'],
+ smoke:['Cortina di fumo','Nebbia in laguna','Nevicata','Nebbia di mare','Velo di seta']};
+const SUP_GEN2={1:[{k:'low',v:.4,one:8,heal:.12},{k:'combo',need:2,all:4.5,crit:2}],2:[{k:'clean',need:4,all:3.5,heal:.08},{k:'combo',need:2,all:3,dot:[1,3,'Gelo']}],3:[{k:'weak',need:5,all:4.5,crit:1},{k:'hit',need:4,all:3,guard:2}],4:[{k:'weak',need:5,one:7,atk:2},{k:'low',v:.4,all:4,heal:.1}]};
+const SUP_GENN={1:['Incendio Cremisi','Bastione Rosso','Lancia del Tramonto','Grido di Guerra','Ultimo Respiro','Doppio Assalto'],2:['Pioggia Guaritrice','Gelo del Tempo','Specchio del Lago','Marea Gentile','Acqua Pura','Inverno Improvviso'],
+ 3:['Rovo Velenoso','Freccia del Crepuscolo','Radici d\'Ombra','Occhio del Falco','Stagione di Caccia','Scudo di Foglie'],4:['Lama del Sole','Colpo di Scena','Bottino d\'Oro','Ferita di Luce','Punto Debole','Ultima Mossa']};
+const supGenD=(g,C)=>{const num=v=>String(v).replace('.',','),e=[];if(g.heal)e.push('cura '+(g.heal===.08?'l\'':'il ')+Math.round(g.heal*100)+'%');if(g.hot)e.push('rigenera il '+Math.round(g.hot[0]*100)+'% a turno per '+g.hot[1]+' turni');if(g.dot)e.push(g.dot[2]+' per '+g.dot[1]+' turni');
+ if(g.atk)e.push('la squadra fa +30% danni per '+g.atk+' turni');if(g.crit)e.push('critici garantiti per '+g.crit+(g.crit===1?' turno':' turni'));if(g.turns)e.push('i nemici aspettano 1 turno in più');if(g.clean)e.push('libera la board');if(g.guard)e.push('dimezza i '+g.guard+' attacchi successivi');
+ return({el:`Riempi con ${g.need} gemme ${C[3]}.`,hit:`Riempi subendo ${g.need} attacchi.`,long:`Riempi con ${g.need} catene da 6 gemme o più.`,skill:`Riempi usando ${g.need} abilità.`,low:`Si carica quando la squadra scende sotto il ${Math.round((g.v||0)*100)}% di vita.`,
+  combo:`Riempi facendo ${g.need} volte una Combo 2.`,clean:`Riempi rimuovendo ${g.need} sigilli, muri o bombe.`,weak:`Riempi colpendo ${g.need} volte una debolezza.`})[g.k]+' '+(g.all?`Colpisce tutti (ATK ×${num(g.all)})`:`Colpo al bersaglio (ATK ×${num(g.one)})`)+(e.length?'; '+e.join(', '):'')+'.'};
+const varC={};
+/* tutte le varianti possibili di un personaggio: {v:{ind,sk,sup}, a:…} */
+function varAll(h){if(varC[h.id])return varC[h.id];const b=h.sk0||h.sk,bi=IND_OF[h.id]||'E',bs=SUP[h.id],M=[...(SUP_GEN[h.cls]||[]),...(SUP_GEN2[h.cls]||[])],C=SUP_COL[h.cls],uI=new Set([bi]),uS=new Set([b.id]),uM=new Set(),O={};
+ if(bs&&bs.g)uM.add(M.indexOf(bs.g));else if(bs)M.forEach((g,i)=>{if(g.k===bs.k)uM.add(i)});/* base scritta a mano: almeno un'altra ricarica */
+ VAR_ORD.forEach((k,n)=>{const r=s=>indHash(h.id+k+s),pick=(L,s)=>L[r(s)%L.length],all=Object.keys(IND);
+  let P=[...(k==='v'?VAR_IND.v[bi]:VAR_IND[k])].filter(x=>!uI.has(x));if(!P.length)P=all.filter(x=>!uI.has(x));const ind=pick(P.length?P:all,'i');uI.add(ind);
+  const ok=x=>!uS.has(x)&&!(IND[ind].cd&&RC_SK[x][1]<=3);let Q=VAR_CLS[h.cls].filter(x=>ok(x)&&VAR_AFF[ind].split(' ').includes(x));if(!Q.length)Q=VAR_CLS[h.cls].filter(ok);if(!Q.length)Q=Object.keys(RC_SK).filter(x=>ok(x)&&!['tide','paint','arrows'].includes(x));
+  const sk=pick(Q,'s');uS.add(sk);let R=M.map((_,i)=>i).filter(i=>!uM.has(i));if(!R.length)R=M.map((_,i)=>i).filter(i=>!(bs&&bs.g===M[i]));const m=pick(R,'m'),g=M[m];uM.add(m);
+  O[k]={ind,sk:{id:sk,n:VAR_SKN[sk][n],d:RC_SK[sk][0],cd:IND[ind].cd?Math.max(3,RC_SK[sk][1]-1):RC_SK[sk][1]},sup:bs?{n:SUP_GENN[h.cls][m],k:g.k,el:h.el,need:g.need,v:g.v,c:[C[0],C[1]],p:C[2],g,o:bs.g?0:1,d:supGenD(g,C)}:null}});
+ return varC[h.id]=O}
+const varOn=(h,k)=>{k=k===undefined?cosOf(h):k==='h'?'':k;return k&&VAR_ORD.includes(k)&&!h.guest&&RC_SK&&SUP_GEN[h.cls]?varAll(h)[k]:null};
+/* valori della forma indossata (o di quella chiesta con k) */
+function supH(h,k){const V=varOn(h,k);return V?V.sup:SUP[h.id]}
+function supU(u){return supH(u.h||HERO[u.id],u.opp?u.vk||'':undefined)}
+function skH(h,k){const V=varOn(h,k);return V?V.sk:h.sk0||h.sk}
+indOf=(h,k)=>{const V=varOn(h,k);return IND[V?V.ind:IND_OF[h.id]]||IND.E};
+HEROES.forEach(h=>{if(h.sk0)return;h.sk0=h.sk;Object.defineProperty(h,'sk',{configurable:true,enumerable:true,get(){return skH(this)},set(v){this.sk0=v}})});
+/* riquadro della scheda: che cosa cambia con la forma mostrata */
+function varInfo(h,k){const s=skH(h,k);return`<div class="vrinf"><div class="supinfo"><b>🗲 ${esc(s.n)}</b><small>${esc(s.d)} Ricarica ${s.cd} turni.</small></div>${supInfo(h,k)}</div>`}
+NEWS.unshift('Le varianti cambiano gioco: ogni variante indossata ha indole, abilità e Mossa Suprema proprie. Confrontale nella scheda del personaggio');
+{const G=GUIDE.find(g=>g.k==='ero'),i=G.rows.findIndex(r=>r[1]==='Indole');G.rows.splice(i,0,['','Varianti','Ogni variante indossata ha indole, abilità e Mossa Suprema diverse dalla carta base e dalle altre varianti. Cambia forma in base al nemico.','Si confrontano toccando le forme nella scheda del personaggio.'])}
 
 /* ================= CORNICE COMUNE (restyle, 01/01/2027; piano in design/restyle.md) =================
    uiPage: porta una vecchia finestra (.pkbox) nella cornice dell'Arena senza riscriverla. I nodi si spostano, quindi i pulsanti già collegati restano attivi.
