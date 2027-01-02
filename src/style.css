@@ -2533,3 +2533,11 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .arx .btn2{color:#f0e0ff;text-shadow:0 0 8px #a53aff}.arx .btn2::before{background:linear-gradient(#a53aff3d,#5a12b080);box-shadow:inset 0 0 0 1.5px #c07aff,inset 0 -3px 0 #a53aff,0 0 12px #a53aff99}
 .arx .btn:active,.arx .btn2:active{transform:scale(.97)}.arx .btn[disabled],.arx .btn2[disabled]{background:none;color:#b9aed0;text-shadow:none;box-shadow:none}.arx .btn[disabled]::before,.arx .btn2[disabled]::before{background:#1a1228;box-shadow:inset 0 0 0 1.5px #5a4a78,inset 0 -3px 0 #3a2d55}.arx .btn[disabled]::after{display:none}
 .arx .argo.lg{font-size:17px}.arx .argo.lg::after{display:none}
+/* prezzo in due valute: una riga per valuta */
+.pz2{display:grid;gap:3px;justify-items:center;line-height:1.15}.pz2>span{white-space:nowrap}.pz2 img.emo{height:1.35em;vertical-align:-.32em;margin:0 0 0 .18em}#v-shop .shi .shbot .btn2:has(.pz2){padding:6px 4px}
+/* LMAX: arcobaleno anche nei filtri, nei titoli e nei nomi della rarità (prima era bianco) */
+:root{--rb:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a)}
+.rkf button[style*="#ffffff"],#shAct button[style*="#ffffff"]{border:2px solid transparent!important;background:linear-gradient(#0d0820,#0d0820) padding-box,var(--rb) border-box!important}
+.rkf button[style*="#ffffff"][aria-pressed=true]{background:linear-gradient(#0d0820b8,#0d0820b8) padding-box,var(--rb) padding-box,var(--rb) border-box!important;box-shadow:0 0 12px #c04bff99,0 0 12px #2fa8ff66}
+.rkf button[style*="#ffffff"] b,.item u[style*="#ffffff"],.ghrk[style*="255, 255, 255"],.ghrk[style*="#ffffff"]{background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none;text-decoration:none}
+.shsec[style*="#ffffff"]{color:#fff}.shsec[style*="#ffffff"]::after{background:var(--rb)}

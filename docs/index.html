@@ -2551,14 +2551,22 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .arx .btn2{color:#f0e0ff;text-shadow:0 0 8px #a53aff}.arx .btn2::before{background:linear-gradient(#a53aff3d,#5a12b080);box-shadow:inset 0 0 0 1.5px #c07aff,inset 0 -3px 0 #a53aff,0 0 12px #a53aff99}
 .arx .btn:active,.arx .btn2:active{transform:scale(.97)}.arx .btn[disabled],.arx .btn2[disabled]{background:none;color:#b9aed0;text-shadow:none;box-shadow:none}.arx .btn[disabled]::before,.arx .btn2[disabled]::before{background:#1a1228;box-shadow:inset 0 0 0 1.5px #5a4a78,inset 0 -3px 0 #3a2d55}.arx .btn[disabled]::after{display:none}
 .arx .argo.lg{font-size:17px}.arx .argo.lg::after{display:none}
+/* prezzo in due valute: una riga per valuta */
+.pz2{display:grid;gap:3px;justify-items:center;line-height:1.15}.pz2>span{white-space:nowrap}.pz2 img.emo{height:1.35em;vertical-align:-.32em;margin:0 0 0 .18em}#v-shop .shi .shbot .btn2:has(.pz2){padding:6px 4px}
+/* LMAX: arcobaleno anche nei filtri, nei titoli e nei nomi della rarità (prima era bianco) */
+:root{--rb:linear-gradient(90deg,#ff2a6a,#ffd21a,#39ff6a,#2fa8ff,#c04bff,#ff2a6a)}
+.rkf button[style*="#ffffff"],#shAct button[style*="#ffffff"]{border:2px solid transparent!important;background:linear-gradient(#0d0820,#0d0820) padding-box,var(--rb) border-box!important}
+.rkf button[style*="#ffffff"][aria-pressed=true]{background:linear-gradient(#0d0820b8,#0d0820b8) padding-box,var(--rb) padding-box,var(--rb) border-box!important;box-shadow:0 0 12px #c04bff99,0 0 12px #2fa8ff66}
+.rkf button[style*="#ffffff"] b,.item u[style*="#ffffff"],.ghrk[style*="255, 255, 255"],.ghrk[style*="#ffffff"]{background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none;text-decoration:none}
+.shsec[style*="#ffffff"]{color:#fff}.shsec[style*="#ffffff"]::after{background:var(--rb)}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1275 · aggiornato il 02/01/2027 10:34</div>
+<div id="verTag">v2.1276 · aggiornato il 02/01/2027 10:48</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102103410';if(location.protocol==='file:')return;
+(function(){var B='20270102104820';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4982,7 +4990,7 @@ function dCard(o){return`<div class="shi${o.sq?' sq':''}${o.sold?' sold':''}${o.
 function renderDiaShop(){const d=dshop(),c=ensureC(),pk=Math.floor(c.pst/H12),offs=dayOffers();
  const chests=[dCard({sq:1,n:'Forziere d\'argento',d:'Un oggetto semplice o buono',bg:'img/rw_item.jpg',col:'#d6dde8',tag:'Forziere',btn:'data-dact="silver"',p:d.silver?SILVER_GOLD.toLocaleString('it-IT')+' oro':'Gratis oggi'}),
   dCard({sq:1,n:'Forziere d\'ossidiana',d:`Oggetto pregiato o migliore · prezioso garantito entro ${OBS_PITY-d.pity}`,bg:'img/rw_item.jpg',col:'#c04bff',cls:'obsf',tag:'Forziere',btn:'data-dact="obs"',dis:dia()<DIA_COST.obsidian,p:DIA_COST.obsidian+' 💎'}),
-  dCard({sq:1,n:'Forziere mitico',d:`Oggetto R, SR o UR + carta eroe SR o UR · ${(d.myth||0)>=MYTH_LIM?'già aperto oggi':'1 al giorno'}`,bg:'img/rw_item.jpg',col:'#ff2a4a',cls:'mytf',tag:'Mitico',btn:'data-dact="myth"',dis:(d.myth||0)>=MYTH_LIM||dia()<MYTH_DIA||S.gold<mythGold(),p:(d.myth||0)>=MYTH_LIM?'Domani':`${mythGold().toLocaleString('it-IT')} oro + ${MYTH_DIA} 💎`})];
+  dCard({sq:1,n:'Forziere mitico',d:`Oggetto R, SR o UR + carta eroe SR o UR · ${(d.myth||0)>=MYTH_LIM?'già aperto oggi':'1 al giorno'}`,bg:'img/rw_item.jpg',col:'#ff2a4a',cls:'mytf',tag:'Mitico',btn:'data-dact="myth"',dis:(d.myth||0)>=MYTH_LIM||dia()<MYTH_DIA||S.gold<mythGold(),p:(d.myth||0)>=MYTH_LIM?'Domani':`<span class="pz2"><span>${mythGold().toLocaleString('it-IT')} oro</span><span>${MYTH_DIA} 💎</span></span>`})];
  const day=offs.map(o=>{const done=d.bought[o.id];if(o.t==='item'){const it=ITEM[o.item],col='#ffd98a';
    return dCard({n:esc(it.n),d:CLS[it.cls]+' · '+(it.atk?'ATK +'+it.atk:'HP +'+it.hp),bg:ITEM_ART.has(o.item)?`img/item_${o.item}.jpg`:'img/rw_item.jpg',col,tag:'Oggetto',top:clsHex(it.cls||0,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'})}
   const h=HERO[o.hero];if(o.t==='card')return dCard({n:esc(h.name),d:`vale ${Math.pow(2,o.r)} copie`,bg:A[h.card]||A[h.chibi],col:RK[o.r].c,tag:RK[o.r].k,top:clsHex(h.cls,'cxh sm'),btn:`data-off="${o.id}"`,sold:done,dis:done||dia()<o.cost,p:done?'Comprato':o.cost+' 💎'});
