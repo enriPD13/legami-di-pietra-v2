@@ -29,4 +29,6 @@ const tmCard=k=>{const T=tmS();if(!T.c)T.c={};if(T.c[k]||typeof CARD==='undefine
  return oe.apply(this,arguments)}}
 {const b=document.querySelector('.o-guild');if(b)b.onclick=openEvents}
 [['kairos','Kairos'],['kronos','Kronos']].forEach(([k,n])=>{if(ARTF.has('evt_'+k+'_carta.jpg'))addCard({id:'evt:'+k,t:'npc',r:6,n,img:'img/evt_'+k+'_carta.jpg',pack:['valle'],cat:'spec',grp:'evt',cap:'Eventi · i signori del tempo'})});
+/* dalla torre disegnata da Enrico: si trova solo nelle buste */
+if(ARTF.has('evt_ora_carta.jpg'))addCard({id:'evt:ora',t:'npc',r:6,n:'L\'ora che scocca',img:'img/evt_ora_carta.jpg',pack:['valle'],cat:'spec',grp:'evt',cap:'Eventi · la torre'});
 if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='evt'))SPX_G.push(['evt','Signori del Tempo']);
