@@ -920,7 +920,7 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .eqd i.on{background:var(--dc);border-color:#fff;box-shadow:0 0 1.5cqw var(--dc),0 0 3.5cqw var(--dc)}
 .card.nk .cxh{position:absolute;left:4.5cqw;bottom:4.5cqw;width:17cqw;height:17cqw;z-index:3;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 4px #fff6)}
 .card.nk .plate{left:3.6cqw;right:3.6cqw;bottom:3.6cqw;padding:9cqw 3cqw 3.5cqw 23cqw}
-.card.nk .plate b{display:flex;align-items:center;gap:2cqw;font-size:clamp(9px,8.3cqw,17px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.nk .plate b{display:flex;align-items:center;gap:2cqw;font-size:min(var(--nf,8.3cqw),19px);line-height:1.08}.card.nk .plate b>span{min-width:0;text-wrap:balance}
 .elgem{width:1.15em;height:1.15em;flex:none;filter:drop-shadow(0 0 3px #0008)}
 .card.nk .rst{color:#ffd21a;font-size:clamp(7px,6.8cqw,14px);letter-spacing:.3cqw;text-shadow:0 0 4px #ff9a1a,0 1px 1px #000;white-space:nowrap}
 .card.nk.v-v1 .frame{box-shadow:0 0 6px var(--nc),0 0 16px var(--nc),0 0 0 3px #ffb3f0}
@@ -2567,14 +2567,18 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .afgr:not(.pg) .afr>span+span{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}.afgr:not(.pg) .afr b{width:100%;margin:0;font-size:13.5px;line-height:1.2;flex:1;display:grid;place-content:center;overflow:visible}.afgr:not(.pg) .afh{--w:17px}.afgr:not(.pg) .afr em{margin:0;font-size:13px}
 .arb{overflow-x:hidden;touch-action:pan-y}
 .nvpg .nvres{grid-template-columns:1fr 1.04fr 1.12fr;gap:6px}.nvpg .nvres span{padding:5px 6px;column-gap:6px;min-width:0}.nvpg .nvres .nvi{width:28px;height:28px}
+.nbr{font-style:inherit;white-space:nowrap}
+/* carte grandi (buste, fusioni, scheda): il nome va a capo invece di finire coi puntini */
+.cc:not(.sm) .cn{white-space:normal;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;flex:none}
+.cc.nk:not(.sm) .cn{padding:0 2px 0 30px;min-height:28px;align-content:center}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1281 · aggiornato il 02/01/2027 11:05</div>
+<div id="verTag">v2.1282 · aggiornato il 02/01/2027 11:10</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102110546';if(location.protocol==='file:')return;
+(function(){var B='20270102111039';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4487,8 +4491,10 @@ const EL_SYM={fire:'<path d="M12 3c2 4 5.5 5.2 4.6 9.6A4.7 4.7 0 0 1 7.4 13c0-3 
 const clsHex=(cls,cl='cxh')=>`<svg class="${cl}" viewBox="0 0 34 34" aria-label="${CLS[cls]}"><polygon points="17,1 31,9 31,25 17,33 3,25 3,9" fill="${NEON[cls]}" stroke="#000" stroke-width="1.6"/><g fill="#000">${CLS_SYM[cls]||''}</g></svg>`;
 const elGem=el=>`<svg class="elgem" viewBox="0 0 24 24" aria-label="${EL[el].n}"><polygon points="12,1 22,7 22,17 12,23 2,17 2,7" fill="${EL[el].c}" stroke="#fff" stroke-width="1.2"/><polygon points="12,1 22,7 12,11 2,7" fill="#fff" opacity=".35"/><g fill="#fff" opacity=".62">${EL_SYM[el]}</g></svg>`;
 function eqDots(h){const st=S.heroes[h.id]||{eq:[]};return`<div class="eqd">${[7,6,5,4,3,2,1,0].map(k=>{const it=st.eq&&st.eq[k]&&invItem(st.eq[k]);return`<i${it?` class="on" style="--dc:${NEON[it.cls||0]}"`:''}></i>`}).join('')}</div>`}
+/* nome sulla carta sempre intero: più piccolo se lungo, su due righe (tre per i nomi lunghissimi) se serve (misura in cqw, Metamorphous maiuscolo ≈ 0,8 em a lettera) */
+function nmFit(n,w,mx){const W=n.split(' '),one=w/(.8*n.length);if(one>=mx*.78||W.length<2)return Math.min(mx,one);let b=99;for(let i=1;i<W.length;i++)b=Math.min(b,Math.max(W.slice(0,i).join(' ').length,W.slice(i).join(' ').length));const f2=w/(.8*b);return Math.min(mx*.86,f2<5.4&&W.length>2?w/(.8*Math.max(...W.map(x=>x.length))):f2)}
 function cardHTML(h,line,rr){line=line||(hver(h)==='v'?'v':'h');const r=rr!=null?rr:rkOf(h,line),art=line==='v'&&typeof v1Card==='function'?v1Card(h):h.card?A[h.card]:null;
- return`<div class="card nk nr${r}${line==='v'?' v-v1':''}" style="--nc:${RK[r].c}" tabindex="0"><div class="frame"></div><div class="art">${art?`<img alt="Illustrazione di ${esc(h.name)}" src="${art}">`:`<div class="soon">Illustrazione in arrivo</div>`}</div><div class="holo"></div>${rkLabel(r)}${eqDots(h)}${clsHex(h.cls)}<div class="plate"><b>${elGem(h.el)}${esc(h.name)}</b><div class="rst">${rkStars(r)}</div></div></div>`}
+ return`<div class="card nk nr${r}${line==='v'?' v-v1':''}" style="--nc:${RK[r].c}" tabindex="0"><div class="frame"></div><div class="art">${art?`<img alt="Illustrazione di ${esc(h.name)}" src="${art}">`:`<div class="soon">Illustrazione in arrivo</div>`}</div><div class="holo"></div>${rkLabel(r)}${eqDots(h)}${clsHex(h.cls)}<div class="plate"><b style="--nf:${nmFit(h.name,56,8.3).toFixed(2)}cqw">${elGem(h.el)}<span>${esc(h.name).replace(/\S+-\S+/g,'<i class="nbr">$&</i>')}</span></b><div class="rst">${rkStars(r)}</div></div></div>`}
 /* album delle figurine: categorie per elemento, scheda grande, immagine a schermo intero */
 const ALBUM_SLOTS={fire:8,water:6,earth:7,light:6};
 /* vocabolario unico delle carte personaggio:

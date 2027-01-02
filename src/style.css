@@ -902,7 +902,7 @@ body.full:has(#v-lobby.on) #verTag{bottom:calc(58px + var(--sb));text-align:left
 .eqd i.on{background:var(--dc);border-color:#fff;box-shadow:0 0 1.5cqw var(--dc),0 0 3.5cqw var(--dc)}
 .card.nk .cxh{position:absolute;left:4.5cqw;bottom:4.5cqw;width:17cqw;height:17cqw;z-index:3;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 4px #fff6)}
 .card.nk .plate{left:3.6cqw;right:3.6cqw;bottom:3.6cqw;padding:9cqw 3cqw 3.5cqw 23cqw}
-.card.nk .plate b{display:flex;align-items:center;gap:2cqw;font-size:clamp(9px,8.3cqw,17px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.nk .plate b{display:flex;align-items:center;gap:2cqw;font-size:min(var(--nf,8.3cqw),19px);line-height:1.08}.card.nk .plate b>span{min-width:0;text-wrap:balance}
 .elgem{width:1.15em;height:1.15em;flex:none;filter:drop-shadow(0 0 3px #0008)}
 .card.nk .rst{color:#ffd21a;font-size:clamp(7px,6.8cqw,14px);letter-spacing:.3cqw;text-shadow:0 0 4px #ff9a1a,0 1px 1px #000;white-space:nowrap}
 .card.nk.v-v1 .frame{box-shadow:0 0 6px var(--nc),0 0 16px var(--nc),0 0 0 3px #ffb3f0}
@@ -2549,3 +2549,7 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .afgr:not(.pg) .afr>span+span{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}.afgr:not(.pg) .afr b{width:100%;margin:0;font-size:13.5px;line-height:1.2;flex:1;display:grid;place-content:center;overflow:visible}.afgr:not(.pg) .afh{--w:17px}.afgr:not(.pg) .afr em{margin:0;font-size:13px}
 .arb{overflow-x:hidden;touch-action:pan-y}
 .nvpg .nvres{grid-template-columns:1fr 1.04fr 1.12fr;gap:6px}.nvpg .nvres span{padding:5px 6px;column-gap:6px;min-width:0}.nvpg .nvres .nvi{width:28px;height:28px}
+.nbr{font-style:inherit;white-space:nowrap}
+/* carte grandi (buste, fusioni, scheda): il nome va a capo invece di finire coi puntini */
+.cc:not(.sm) .cn{white-space:normal;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;flex:none}
+.cc.nk:not(.sm) .cn{padding:0 2px 0 30px;min-height:28px;align-content:center}
