@@ -25,8 +25,8 @@ const INF_INTRO=[
  ['caronte','… Sempre la stessa frase. Salite, salite.'],
  ['dante','Maestro, io me lo ricordavo più grande. E più buio. No, è buio abbastanza.'],
  ['virgilio','Benvenuti alla Porta degli Inferi. Io sono Virgilio, lui è Dante: ci siamo già passati, e vi faremo da guida.'],
- ['virgilio','Dieci piani: l\'Antinferno e i nove cerchi. Si scende tutto d\'un fiato. Le ferite restano tra un piano e l\'altro, con un po\' di cura.'],
- ['dante','E se si perde, si ricomincia da capo. Me l\'ha spiegato lui la prima volta, e non mi è piaciuto nemmeno allora.'],
+ ['virgilio','Dieci piani: l\'Antinferno e i nove cerchi. Tra uno e l\'altro si riprende fiato, ma le ferite restano, e una discesa cominciata si finisce: niente ritirate.'],
+ ['dante','E se si perde, si ricomincia da capo, con i premi dei piani già vinti. Me l\'ha spiegato lui la prima volta, e non mi è piaciuto nemmeno allora.'],
  ['virgilio','Ogni lunedì i dannati cambiano. I premi con la stella si prendono una volta a settimana per difficoltà, e in fondo a Cocito c\'è la ricompensa più rara.'],
  ['lumen','Scusate, scusate! Le guide di questa squadra sono io. Gufo, piume, saggezza: è scritto nel contratto.'],
  ['virgilio','Allora ci divideremo il lavoro, amico pennuto. Tu sopra la terra, io sotto.'],
@@ -59,7 +59,6 @@ const INF_CER=[
  [[['dante','Fa freddo… freddissimo. Non doveva essere tutto fuoco, l\'Inferno?'],['virgilio','Cocito è ghiaccio. Il fondo, dove stanno i traditori. E il più forte di tutti vi aspetta qui.']],
   [['virgilio','Ultimo passo. Dopo questo, c\'è solo la strada verso le stelle.'],['dante','Allora sbrighiamoci: mi si stanno gelando i piedi.']]]];
 const INF_LOSE=[['virgilio','Non è vergogna cadere, qui. È vergogna non rialzarsi.'],['dante','La prima volta sono svenuto anch\'io. Due volte, anzi.'],['virgilio','Riprendete fiato. La porta resta aperta.'],['dante','Torniamo su a fare scorta di coraggio, e riproviamo.']];
-const INF_QUIT=[['virgilio','«Non ragioniam di lor, ma guarda e passa.» Torneremo un\'altra volta.']];
 const INF_END=[['dante','«E quindi uscimmo a riveder le stelle.» Maestro, l\'ho scritta io, questa.'],['virgilio','Lo so, Dante. Ce lo ripeti ogni volta.']];
 /* riga di una guida nella schermata di fine (non blocca) */
 const infLine=([k,t])=>`<div class="infsay ${SPK[k].side}">${portrait(k)}<p><b>${esc(SPK[k].n)}</b>${esc(t).replace(/«([^»]+)»/g,'<q class="cit">$1</q>')}</p></div>`;
@@ -74,10 +73,9 @@ const infTalk=lines=>infOff()?Promise.resolve():playDialog(lines);
  if(!infOff()&&!I.cw.f[f]){I.cw.f[f]=1;I.n=(I.n||0)+1;save();await infTalk(INF_CER[f-1][I.n%INF_CER[f-1].length])}return hg(f)}}
 /* fine della corsa: una frase delle guide */
 {const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,r=fi(win,retired);if(!hell)return r;const box=$('overIn');if(!box)return r;
- const L=win?null:retired?INF_QUIT[0]:infPick(INF_LOSE);
+ const L=win?null:infPick(INF_LOSE);
  if(L)box.querySelector('h2').insertAdjacentHTML('afterend',infLine(L));
  if(win&&f===HELL_N){box.querySelector('h2').insertAdjacentHTML('afterend',INF_END.map(infLine).join(''))}
- const q=$('hQuit');if(q){const o=q.onclick;q.onclick=()=>{if(infOff())return o();infTalk(INF_QUIT).then(o)}}
  return r}}
 /* carte Speciali delle guide */
 const INF_CARDS=[['caronte','Caronte'],['virgilio','Virgilio'],['dante','Dante'],['discesa','La discesa']];
@@ -85,8 +83,7 @@ INF_CARDS.forEach(([k,n])=>{if(ARTF.has('inf_'+k+'_carta.jpg'))addCard({id:'inf:
 if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='inf'))SPX_G.push(['inf','Guide degli Inferi']);
 const infCard=k=>{const I=infS();if(!I.cards)I.cards={};if(I.cards[k]||!CARD['inf:'+k]||typeof spxGet!=='function')return;I.cards[k]=1;spxGet('inf:'+k,1)};
 {const oh=openHell;openHell=async function(){const r=await oh();if(hellOpen()&&infS().intro)infCard('caronte');return r}}
-{const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,d=HR&&HR.d,r=fi(win,retired);
- if(hell&&win){if(f>=5)infCard('virgilio');if(f===HELL_N){infCard('dante');if(d===2)infCard('discesa')}}return r}}
+{const hc=hellClose;hellClose=function(){const d=HR&&HR.d,r=hc.apply(this,arguments),m=Math.max(0,...r.L);if(m>=5)infCard('virgilio');if(m===HELL_N){infCard('dante');if(d===2)infCard('discesa')}return r}}
 /* sfondi di battaglia dei piani: bg_inf_<piano>.jpg (da inf_bg<piano>.png), se ci sono */
 {const hb=hellBuild;hellBuild=function(){const r=hb.apply(this,arguments);STAGES.forEach(s=>{if(!s.hell)return;const k='inf_'+s.hf;if(!ARTF.has('bg_'+k+'.jpg'))return;s.bgv=k;
  if(typeof WBG!=='undefined'&&!WBG[k]){WBG[k]=new Image();WBG[k].dataset.src='img/bg_'+k+'.jpg'}});return r}}

@@ -271,7 +271,7 @@ const GUIDE=[
   ['📖','Storia','104 capitoli: il prologo (1-3), poi epoche storiche e capitoli fantastici alternati, ognuno di 7 livelli con il boss alla fine. Alcuni dialoghi chiedono una scelta che cambia la storia; nel menu Trama rivedi capitoli e ricordi.'],
   ['♻️','Nuovo ciclo','Finita la storia si può ricominciare: nemici +15% a ogni ciclo, oro ed esperienza +25%.'],
   ['🌍','Mondi bonus','In Battaglia: i mondi del primo gioco, gli ospiti da sfidare e i capitoli «fai da te».'],
-  ['🔥','Porta degli Inferi','Torre settimanale di 10 piani in 3 difficoltà, 6 energia per corsa. La vita resta tra un piano e l\'altro (+10% di cura); se perdi ricominci dal piano 1. Oro a ogni piano, premi del record ai piani 3, 5, 7 e 9, e una ricompensa speciale in cima. Cambia ogni lunedì.'],
+  ['🔥','Porta degli Inferi','Torre settimanale di 10 piani in 3 difficoltà, 6 energia per corsa. Dopo ogni piano si torna nella voragine; la vita resta (+10% di cura). Una discesa cominciata si finisce, a Cocito o con una sconfitta: i premi dei piani superati arrivano alla fine. Premi del record ai piani 3, 5, 7 e 9, e una ricompensa speciale in cima. Cambia ogni lunedì.'],
   ['🐉','Il drago Splendore','Fai 3 stelle in tutti i 7 livelli di un capitolo (le sette stelle del dragone): Splendore appare e ti fa scegliere una carta tra tre coperte.'],
   ['🎲','Non t\'arrabbiare','Il tavolo di Rubina, la Dama dei Dadi (pulsante «Dadi»): porta le 4 pedine all\'arrivo prima dei suoi 3 avversari. Lanci: 1 ogni 2 ore e dai forzieri delle missioni. Ogni vittoria dà un premio a caso; le fiches si spendono nel suo negozio.'],
   ['🎄','Eventi','Eventi a tempo dal pulsante «Eventi», come Natale al Polo Nord (dicembre-gennaio): livelli propri, valuta, negozio e premi esclusivi.']]},

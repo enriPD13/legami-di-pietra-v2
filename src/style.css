@@ -2726,3 +2726,8 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 @media (prefers-reduced-motion:reduce){.iemb,.ismk,.ifog{display:none}.icf::after,.ihp u{animation:none}}
 .icr:not(.coc) .ich{width:118px}.icr:not(.coc) .icn{right:88px}.arw.uibg.infp .arf{background:linear-gradient(#0a040500,#0a0405f2 24%)}.arw.uibg.infp .arbk{background:url(img/inf_m_sigillo.webp) center/100% 100%}.icr:not(.coc) .icn>b{text-wrap:balance}.icr:not(.coc) .ich i{width:48px;margin-left:-11px}@media (max-width:380px){.icn>b{font-size:15.5px}.infp .arh{padding:0 20px}.infp .arh h2{font-size:20px!important}}
 .infov .hcards{flex-wrap:wrap}.infov .hcards>*{flex:0 0 84px;width:84px!important}
+
+/* discesa in corso: cerchio da affrontare acceso, quelli più in basso al buio */
+.icr.lk .icb,.icr.lk .ich{opacity:.42}.icr.lk .icn{opacity:.72}.icr.lk .icf::after{display:none}.icr.now{z-index:4}.icr.now::before{content:"";position:absolute;inset:3px;box-shadow:0 0 18px 4px #ff7a2a,inset 0 0 16px #ff7a2a;animation:ipul 1.7s ease-in-out infinite;pointer-events:none}.icr.now.fr3::before,.icr.now.fr4::before{box-shadow:0 0 18px 4px #7fd0ff,inset 0 0 16px #7fd0ff}.icr.now .icrc{font-size:13.5px;padding:4px 11px 5px;top:-6px}.icr.now .ics b{color:#ffd98a;text-shadow:0 0 9px #ff7a1a}
+.infdf .off{opacity:.45}.arf.run .ihp{margin:0 4px 5px}.iph{display:flex;flex-direction:column;gap:2px;margin:10px 0 7px;font:400 17px/1.1 Metamorphous,Nunito,serif;color:#ffab66}.iph small{font:700 13px/1.2 Nunito;color:#cdb5a2}.ibx .iprz{margin:12px 14px 0}.ibx .ifer+.ifer{margin-top:6px}
+@media (prefers-reduced-motion:reduce){.icr.now::before{animation:none}}
