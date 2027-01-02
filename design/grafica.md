@@ -96,6 +96,7 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - [ ] **Menu Battaglia · Mondi bonus:** immagine per ogni mondo nelle schede (oggi la carta della recluta) e icona del mezzo che porta ai mondi bonus, quando la storia lo decide.
 
 ## Registro
+- 2027-01-02 (v2): Nave, leggibilità: incavo scuro dietro icone e scritte di insegne e risorse, icone più grandi, nome della nave su fascia scura, testi piccoli dell'ottone più scuri.
 - 2027-01-02 (v2): Nave, lavagne delle Spedizioni: personaggi da 34 a 60-84 px, due a due nell'ordine scelto, nome accanto a ognuno, tempo e successo in fondo. Pagine «Prima di salpare» e «Bacheca del porto». Vele colorabili con le maschere `nave_vele1..4.webp`; prompt per polene, bandiere e lanterne in `design/prompt-decorazioni-nave-gemini.txt`, import con `tools/grafica/importa_nave_deco.py`.
 - 2026-12-08: CSS spostato da `head.html` a `src/style.css`, senza modifiche (build identica).
 - 2026-12-03: barra in basso più bassa e trasparente; battaglia con griglia in fondo e scena più alta.
