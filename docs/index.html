@@ -375,7 +375,7 @@ nav button{min-height:44px;font-size:11px!important}
 @keyframes evp{to{transform:scale(1.12);box-shadow:0 0 12px #ffd36a}}
 .cc .cev{position:absolute;right:4px;top:4px;z-index:6;font:900 9px Nunito;background:#000b;color:#ffe08a;border:1px solid #ffe08a88;padding:0 5px;border-radius:6px}.cc.sm .cev{display:none}
 .linkb{background:none;border:0;color:#ffe08a;text-decoration:underline;font:inherit;padding:0;cursor:pointer}
-.vers{display:flex;gap:6px;margin:8px 0}.vbtn{flex:1;position:relative;min-height:50px;border-radius:12px;border:2px solid #e8b85a44;background:#1a1130;color:#ffd36a;font:900 14px Nunito;cursor:pointer}.vbtn small{display:block;color:#fff;font-size:11px}.vbtn.on{border-color:#ffe08a;background:#3a2a6b}.vbtn i{position:absolute;top:-8px;left:50%;transform:translateX(-50%);font:900 9px Nunito;font-style:normal;background:#8dffb0;color:#0a2a15;border-radius:6px;padding:0 5px;white-space:nowrap}
+.vers{display:flex;flex-wrap:wrap;justify-content:center;gap:13px 8px;margin:14px 0 10px}.vbtn{flex:0 0 calc((100% - 16px)/3);box-sizing:border-box;min-width:0;position:relative;min-height:92px;padding:12px 4px 8px;border-radius:12px;border:2px solid #e8b85a44;background:#1a1130;color:#ffd36a;font:900 15px/1.2 Nunito;text-align:center;cursor:pointer}.vbtn:first-child:nth-last-child(2),.vbtn:first-child:nth-last-child(2)~.vbtn{flex:1}.vbtn small{display:block;margin-top:2px;color:#fff;font:800 13px/1.25 Nunito}.vbtn small b{display:block;font:inherit}.vbtn.on{border-color:#ffe08a;background:#3a2a6b}.vbtn i{position:absolute;top:-10px;left:50%;transform:translateX(-50%);font:900 12px/1.3 Nunito;font-style:normal;background:#8dffb0;color:#0a2a15;border-radius:7px;padding:1px 8px;white-space:nowrap}
 .offers{margin:10px 0;padding:8px;border:1px solid #8dffb066;border-radius:12px;background:#0a2a1555}.offers b{display:block;color:#8dffb0;margin-bottom:4px}
 .evnote{color:#ffe08a!important}
 .evbtn:not([disabled]){background:linear-gradient(#ffe7a8,#d99c32);color:#2a1a05;animation:evp 1.2s ease-in-out infinite alternate}
@@ -1522,7 +1522,7 @@ i.dia,#res .rdi i.dia{background:url(img/nt_ico_diamanti.webp) center/contain no
 .ngtabs::-webkit-scrollbar{display:none}.ngtabs button{flex:none;display:flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;border:1.5px solid #e8b85a55;background:#0006;color:#f3e6c8;font:800 12.5px Nunito;white-space:nowrap}
 .ngtabs button[aria-selected=true]{background:linear-gradient(#ffe08a,#e8b85a);color:#2a1a05;border-color:#ffe08a}.ngtabs i{font-style:normal}
 .vtit img.vic{width:34px;height:34px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a)}
-.vbtn img.vic{width:20px;height:20px;vertical-align:-4px;object-fit:contain}
+.vbtn>img.vic{display:block;width:30px;height:30px;margin:0 auto 2px;object-fit:contain}
 /* barra delle risorse delle Buste: tre caselle larghe, icona grande e numero a destra */
 .bres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .bres span{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 6px;font:900 22px Nunito;line-height:1;white-space:nowrap}
@@ -2833,8 +2833,8 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 .ccd{position:absolute;left:50%;top:50%;width:var(--m);height:calc(var(--m)*1.333);margin:calc(var(--m)*-.6667) calc(var(--m)*-.5);padding:0;border:0;background:none;color:#fff;cursor:pointer;transition:transform .42s cubic-bezier(.3,1.15,.5,1);z-index:2;-webkit-tap-highlight-color:transparent}.ccd.p0{transform:translateY(var(--up)) rotate(-.6deg);z-index:4}.ccd.p1{transform:translate(var(--dx),12%) rotate(8deg) scale(.6)}.ccd.p2{transform:translate(calc(var(--dx)*-1),12%) rotate(-8deg) scale(.6)}.ccd.p0:active{transform:translateY(var(--up)) scale(.98)}
 .ccf{position:absolute;inset:0;display:block;border-radius:calc(var(--m)*.05);overflow:hidden;box-shadow:0 10px 22px #000b,0 2px 3px #000b;background:#1a0c10}
 .ccb{position:absolute;inset:0;display:grid;place-items:center;background:url(img/cs_dorso.webp) center/100% 100%}#casNt{--y:52%}#casMl,#casPr{--y:0%}.ccm{width:46%;aspect-ratio:1;margin-top:-1%;background:url(img/cs_emblemi.webp) calc(var(--i)*50%) 50%/300% 100%}
-.cca{position:absolute;inset:0;display:none}.cca::before{content:"";position:absolute;inset:6% 8%;background:linear-gradient(#0000 52%,#0d0610a6 72%,#0d0610c8),var(--a) center var(--y,50%)/cover}.ccd.up .cca{display:block}.ccd.up .ccb{display:none}.cca::after{content:"";position:absolute;inset:0;background:url(img/cs_fronte.webp) center/100% 100%}
-.ccn{position:absolute;left:7%;right:7%;bottom:10.5%;z-index:1;text-align:center;text-shadow:0 2px 4px #000,0 0 8px #000}.ccn small{display:block;font:800 13.5px/1.2 Nunito;color:var(--ac2)}.ccn img{display:block;width:100%;height:auto;margin-top:5px}
+.cca{position:absolute;inset:0;display:none}.cca::before{content:"";position:absolute;inset:6% 8%;background:radial-gradient(90% 34% at 50% 50%,#0d0610b0 30%,#0d061000),var(--a) center var(--y,50%)/cover}.ccd.up .cca{display:block}.ccd.up .ccb{display:none}.cca::after{content:"";position:absolute;inset:0;background:url(img/cs_fronti.webp) calc(var(--f)*33.3333%) 50%/400% 100%}
+.ccn{position:absolute;inset:0 4%;z-index:1;display:grid;place-items:center}.ccn img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none}
 .csp{position:absolute;right:-9%;top:-5%;z-index:3;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#fff;font:900 21px/1 Nunito;text-shadow:0 1px 2px #000;background:radial-gradient(circle,#7a0c20 0 50%,#ffe9b0 51% 55%,#0000 56%),repeating-conic-gradient(from -11deg,#fff3d6 0 22deg,#c01c38 22deg 60deg);box-shadow:0 3px 6px #000a,inset 0 0 0 1.5px #3a0610}.p1 .csp,.p2 .csp{width:66px;height:66px;font-size:29px;right:auto;left:calc(50% - 33px);top:5%}
 .csn{position:relative;flex:none;display:flex;align-items:center;gap:10px;margin:0 38px;min-height:70px;padding:6px 0}.csn>div{flex:1;min-width:0}.csn p{margin:0;font:700 15px/1.3 Nunito;color:#f2fff6;text-shadow:0 1px 2px #002a16}.csn p+p{margin-top:3px;font-size:14px;color:#ffe3a0}.csn p b{color:#fff}
 
@@ -2850,10 +2850,10 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1331 · aggiornato il 02/01/2027 17:47</div>
+<div id="verTag">v2.1333 · aggiornato il 02/01/2027 17:57</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102174706';if(location.protocol==='file:')return;
+(function(){var B='20270102175703';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5213,7 +5213,7 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
  const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
  const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
   ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
- const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'} · ${indOf(h,k).n}</small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}<b>${indOf(h,k).n}</b></small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
   ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
  <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${cosb}${potLine(h).replace(indHTML(h),indHTML(h,v))}${typeof varInfo==='function'?varInfo(h,v):supInfo(h)}
@@ -9758,18 +9758,19 @@ try{ntBadge()}catch(e){}
    - il gettone rosso sulla carta sono i tentativi pronti (casTodo in mulinello.js);
    - le pile sul bordo sono il saldo VERO di fiches: oro 1.000, verde 100, rosso 10.
    Immagini: cs_* da tools/grafica/importa_casino.py (emblemi e fiches sono strisce: emblema n. = posizione in CAS_G).
+   Bordo della carta (c): 0 giallo dorato, 1 rosso dorato, 2 verde dorato, 3 BLU dorato, riservato al prossimo gioco (Enrico).
    Gioco nuovo = una riga in CAS_G. Regole, timer e prezzi restano nei file dei giochi. */
 const CAS_G=[
- {k:'nt',id:'casNt',bg:'cas_sfondo.jpg',h:'rubina',ac2:'#ffe9a0',n:'Non t\'arrabbiare',d:'Dadi e pedine: porta tutte a casa',run:()=>ntS().g,left:g=>ntLeftTxt(g),next:()=>ntNext(),open:()=>openDadi(),rules:()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen}},
- {k:'ml',id:'casMl',bg:'ml_monte.jpg',h:'mulinello',ac2:'#ffd0bc',n:'La Scalata del Mulinello',d:'Carte e cordate: arriva in vetta',run:()=>mlS().g,left:g=>mlLeftTxt(g),next:()=>mlNext(),open:()=>openMl(),rules:()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}}},
- {k:'pr',id:'casPr',bg:'cr_sfondo.jpg',h:'ossidiana',ac2:'#c8ffd8',n:'La Cripta dei Golem',d:()=>prDayOk()?'La Cripta del giorno ti aspetta, ed è gratis':'Logica pura: non svegliare i golem',run:()=>prS().g||prS().gd,left:g=>prLeftTxt(g),next:()=>prNext(),open:()=>openPr(),rules:()=>prRules(casOpen)}];
+ {k:'nt',c:0,id:'casNt',bg:'cas_sfondo.jpg',n:'Non t\'arrabbiare',d:'Dadi e pedine: porta tutte a casa',run:()=>ntS().g,left:g=>ntLeftTxt(g),next:()=>ntNext(),open:()=>openDadi(),rules:()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen}},
+ {k:'ml',c:1,id:'casMl',bg:'ml_monte.jpg',n:'La Scalata del Mulinello',d:'Carte e cordate: arriva in vetta',run:()=>mlS().g,left:g=>mlLeftTxt(g),next:()=>mlNext(),open:()=>openMl(),rules:()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}}},
+ {k:'pr',c:2,id:'casPr',bg:'cr_sfondo.jpg',n:'La Cripta dei Golem',d:()=>prDayOk()?'La Cripta del giorno ti aspetta, ed è gratis':'Logica pura: non svegliare i golem',run:()=>prS().g||prS().gd,left:g=>prLeftTxt(g),next:()=>prNext(),open:()=>openPr(),rules:()=>prRules(casOpen)}];
 let casK=null;
 /* pile di fiches: una pila ogni 10 dello stesso taglio, al massimo due pile d'oro */
 function casStacks(fi){const L=[];let o=Math.min(20,Math.floor(fi/1000));while(o>0){L.push(['o',Math.min(10,o)]);o-=10}const v=Math.floor(fi/100)%10,r=Math.floor(fi/10)%10;if(v)L.push(['v',v]);if(r)L.push(['r',r]);if(!L.length&&fi>0)L.push(['r',1]);
  return L.map(([k,n])=>`<span class="k${k}">${Array.from({length:n},(_,i)=>`<i style="--n:${i+1}"></i>`).join('')}</span>`).join('')}
 function casHTML(){const T=casTodo(),fi=ntS().fi||0;
  return`<div class="arw uibg csw" style="--ac:#ffb648;--ac2:#ffe9bf;--pbg:none"><div class="arh"><button type="button" class="arbk" id="casX" aria-label="Chiudi">‹</button><h2>Casinò</h2><div class="esm">${ntI('fic')}<b>${fmt(fi)}</b></div></div>
- <div class="arb"><div class="cst" id="casT">${CAS_G.map((g,i)=>{const t=T[g.k];return`<button type="button" class="ccd" id="${g.id}" data-i="${i}" style="--i:${i};--a:url(img/${g.bg});--ac2:${g.ac2}"><span class="ccf"><span class="ccb"><span class="ccm"></span></span><span class="cca"><span class="ccn"><small>al tavolo di ${esc(HERO[g.h].name)}</small><img src="img/${g.k==='pr'?'cr':g.k}_titolo.webp" alt="${g.n}"></span></span></span>${t?`<span class="csp" title="${t.t}">${t.n}</span>`:''}</button>`}).join('')}</div>
+ <div class="arb"><div class="cst" id="casT">${CAS_G.map((g,i)=>{const t=T[g.k];return`<button type="button" class="ccd" id="${g.id}" data-i="${i}" style="--i:${i};--f:${g.c};--a:url(img/${g.bg})"><span class="ccf"><span class="ccb"><span class="ccm"></span></span><span class="cca"><span class="ccn"><img src="img/${g.k==='pr'?'cr':g.k}_titolo.webp" alt="${g.n}"></span></span></span>${t?`<span class="csp" title="${t.t}">${t.n}</span>`:''}</button>`}).join('')}</div>
  <div class="csn" aria-live="polite"><div id="casI"></div><button type="button" class="esq" id="casR" aria-label="Regole"></button></div></div>
  <div class="csr"><div class="csk" aria-hidden="true">${casStacks(fi)||'<em>Nessuna fiche, per ora</em>'}</div><button type="button" class="csb" id="casShop"><b>La cassa</b><small>negozio delle fiches</small></button></div>
  <div class="arf"><button type="button" class="csgo" id="casGo"></button></div></div>`}
