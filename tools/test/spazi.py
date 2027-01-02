@@ -1,4 +1,4 @@
-"""Arena con accesso fatto (finto Firebase): in nessuna pagina un pulsante copre un testo o un altro pulsante, e nessuna scritta esce dal suo pulsante. iPhone 390 e 375."""
+"""Arena con accesso fatto e fine spedizione della Nave (finto Firebase): in nessuna pagina un pulsante copre un testo o un altro pulsante, e nessuna scritta esce dal suo pulsante. iPhone 390 e 375."""
 import asyncio,os,re
 from playwright.async_api import async_playwright
 Q=os.path.dirname(os.path.abspath(__file__));URL='file://'+os.path.join(Q,'../../build/test.html')
@@ -27,6 +27,10 @@ async def m():
     await ev("closeModal();0");await ev(c+";0");await pg.wait_for_timeout(900);r=await pg.evaluate(CK)
     if r:e.append(f'{W} {n}: {r}')
     if W==390:await pg.screenshot(path=f'/tmp/sp_{n.replace(" ","_")}.png')
+   # fine spedizione con nomi lunghi: cuori e nomi dentro il riquadro, pagina che scorre solo in verticale
+   await ev("closeModal();['rubina','nausicaa','cromagn','cesare'].forEach(k=>{S.heroes[k].own=1;S.heroes[k].lv=45});const hs=['rubina','nausicaa','cromagn','cesare'],P=[];hs.forEach((a,i)=>hs.slice(i+1).forEach(b=>P.push({a,b,o:0,n:1})));navSpEnd(1,['+12'],hs.map(id=>({id,l0:45,l1:46,up:1,f0:10,f1:40,pc:101})),P);0");await pg.wait_for_timeout(300)
+   r=await pg.evaluate("()=>{const R=[];document.querySelectorAll('.afr').forEach(a=>{const q=a.getBoundingClientRect();a.querySelectorAll('*').forEach(x=>{const r=x.getBoundingClientRect();if(r.left<q.left-1||r.right>q.right+1||r.bottom>q.bottom+1)R.push(x.className||x.tagName)})});const b=document.querySelector('.arb');b.scrollLeft=50;if(b.scrollLeft||/auto|scroll/.test(getComputedStyle(b).overflowX))R.push('scorre di lato');if(!document.querySelector('.afr'))R.push('vuota');return[...new Set(R)]}")
+   if r:e.append(f'{W} spedizione: {r}')
    await pg.close()
   print('err',e);await b.close()
 asyncio.run(m())

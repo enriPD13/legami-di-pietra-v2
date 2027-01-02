@@ -318,3 +318,4 @@ Le regole fisse sono in `CLAUDE.md`: eroine adulte e coperte, chibi non sessuali
 - 02/01/2027: Forziere mitico: prezzo in due valute su due righe (`.pz2`), prima le icone coprivano i numeri.
 - 02/01/2027: LMAX arcobaleno anche nei filtri dello Zaino, nei titoli e nei nomi (`--rb`).
 - 02/01/2027: pagina Amici: ID sopra e pulsanti sotto (le lame dell'Arena, più larghe, coprivano l'ID). Controllo in `tools/test/spazi.py`.
+- 02/01/2027: fine spedizione: coppie in colonna (figure, nomi, cuori); `.arb` scorre solo in verticale in tutte le pagine; controllo in `tools/test/spazi.py`.
