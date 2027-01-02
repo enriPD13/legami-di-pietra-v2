@@ -39,6 +39,9 @@ async def main():
   ok(await ev("[0,1,2,3,4,5,6].map(i=>dayRw(i,0).filter(r=>r.k==='ing').length).join('')")=='0101010','chiavi nei Premi di accesso')
   ok(await ev("QCHEST.map(C=>C.rw().filter(r=>r.k==='ing').length).join('')==='10101'"),'forzieri')
   ok(await ev("(()=>{S.pr={dd:dToday(),n:2,wins:[1,0,0],best:[9,0,0],cr:3,g:null,gd:null,dl:0,dw:0,seen:1};const P=prS();return P.l===3&&P.cr===4&&!P.n})()"),'migrazione');ok(await ev("(()=>{S.pr={...S.pr,v:2,l:9,cr:9};const P=prS();return P.l===5&&P.cr===5&&P.v===3})()"),'migrazione 2027')
+  # ricarica a tempo (1 ogni 8 ore, ferma a 5) e durata di 24 ore
+  ok(await ev("(()=>{S.pr.l=1;S.pr.kt=Date.now()-17*36e5;const a=prS().l,b=prNext();S.pr.kt=Date.now()-99*36e5;return a+'|'+b+'|'+prS().l+'|'+prNext()})()")=='3|+1 tra 7 h 0 min|5|ricarica piena','ricarica')
+  await ev("S.pr.l=5;S.pr.g=null;prHome();0");await pg.click('[data-d=\"0\"]');await pg.click('.prc[data-c=\"20\"]');ok(await ev("!!S.pr.g.t0&&!prOver(S.pr.g)&&document.getElementById('prLf').textContent.startsWith('2')"),'durata');await ev("S.pr.g.t0-=25*36e5;prHome();0");ok(await ev("!S.pr.g"),'scaduta')
   # abilità, bandierina, vite e sconfitta
   await ev("prK='g';S.pr.g=prNew(2);prPlay();0");await pg.click('.prc[data-c="44"]');await pg.wait_for_timeout(60);n=await ev("S.pr.g.o.length")
   await pg.click('.prh[data-h="2"]');await pg.wait_for_timeout(30);await idle();await pg.click('.prh[data-h="3"]');await pg.wait_for_timeout(30);await idle();ok(await ev("S.pr.g.o.length")>n and await ev("S.pr.g.f.length===1&&S.pr.g.m.includes(S.pr.g.f[0])&&!S.pr.g.h.length"),'Freccia e Fiuto')

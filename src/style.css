@@ -2682,3 +2682,6 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .mapfoot .spedbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}.mapfoot .spedbtn small{font:700 12px/1.15 Nunito;color:#cdeedd}
 @media (prefers-reduced-motion:reduce){#v-map .node.next{animation:none}}
 #maptabs .xmtab{color:#fff!important;font-weight:800}
+/* Cripta: timer delle chiavi e della partita */
+.prw.home .nth{gap:6px}.prw .ntlanci small{font-size:12px;max-width:none;overflow:visible}.prw.home .ntttl{font-size:16px;white-space:normal}.prtl{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) 46px;gap:5px}.prtl .nttime{padding:2px 7px}.prtl .nttime b{font-size:14px}.prtl .nttime small{font-size:12px;opacity:.9}.prtl .nttime .nti{width:20px;height:20px}.prtl .ntbig{padding:4px 5px;gap:4px}.prtl .ntbig small{font-size:12px;white-space:nowrap}.prsh,.prfg{flex:none}
+.prtl .ntbig:not(.info) small{display:none}

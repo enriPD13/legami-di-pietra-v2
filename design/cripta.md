@@ -20,7 +20,9 @@ Il 30/12/2026 era uscito come «Il Prato dei Goblin», con i fiori: Enrico ha sc
 ### Chiavi (Enrico, 01/01/2027; prima «ingressi»)
 - Costo: Facile **1**, Medio **2**, Difficile **3**, pagato all'inizio, vinta o persa. Uscendo si riprende; se non è stata toccata nessuna lastra si cambia cripta pagando la differenza.
 - Se ne tengono al massimo **5** (`PR_MAX`): quelle oltre si perdono, con un avviso.
-- Niente ricarica a tempo, acquisto con i diamanti o recupero. Si vincono con: forzieri 1, 3 e 5 delle Missioni, vittoria nella Cripta del giorno, giorni 2, 4 e 6 dei Premi di accesso. Circa 4 al giorno.
+- **Ricarica: 1 chiave ogni 8 ore** fino a 5 (Enrico, 02/01/2027; `PR_MS`). Gli altri due giochi danno 12 tiri al giorno, ma lì servono 36-51 tiri per una partita di 3 giorni; qui 3 chiavi al giorno valgono una Difficile al giorno con la sola ricarica.
+- **Durata: 24 ore** dalla prima lastra (`PR_LEN`, `g.t0`); allo scadere la cripta si richiude e le chiavi sono perse. La Cripta del giorno scade a mezzanotte.
+- Altre chiavi, circa 4 al giorno: forzieri 1, 3 e 5 delle Missioni, vittoria nella Cripta del giorno, giorni 2, 4 e 6 dei Premi di accesso. Niente acquisti.
 - La Cripta del giorno è gratis e a parte.
 - Premi: Facile 50 fiches e 10 💎, Medio 75 e 30, Difficile 100 e 50; senza errori +10/15/20 fiches. Tolto il ×3 sulle prime 3 vittorie (i premi nuovi valgono già circa quello).
 

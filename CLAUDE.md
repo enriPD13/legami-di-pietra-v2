@@ -24,6 +24,7 @@ Le regole di qualità comuni sono in `design/linee-guida.md` (checklist con font
 - Colori delle classi, sempre: **Guerriero rosso, Ladro giallo, Mago blu, Arciere verde** (indipendente dalla posizione in formazione).
 - Citazioni famose nei dialoghi: solo di pubblico dominio, con ironia e senza esagerare.
 - **Nomi dei capitoli**: in gioco sempre «Capitolo N», mai «Epoca» o «Filler» (termini interni).
+- **Minigiochi** (Casinò e futuri): stessa struttura per tutti. Una risorsa che si ricarica a tempo, in alto a sinistra con il conto alla rovescia (`.ntlanci`); ogni partita ha una durata, con il tempo che resta al centro del piede (`.nttime`, «alla fine»). Oggi: dadi e Scalata 1 ogni 2 ore e 3 giorni a partita; Cripta 1 chiave ogni 8 ore e 24 ore a partita.
 - **Mondi nascosti**: «Nascosto: sì» in `bonus/<nome>/capitolo.txt` toglie un capitolo bonus dal gioco senza cancellare niente (oggi: weapon-x, per i nomi protetti). Non riattivarlo senza che Enrico lo chieda.
 - **Ogni carta nuova va in una busta** (Bestiario, eroine, equipaggiamento, carte di modalità nuove) e ogni nemico nuovo ha la sua carta nel Bestiario: lo controlla `tools/test/carte.py`. Fanno eccezione solo i set e i costumi venduti nei negozi degli eventi, le varianti e le carte esclusive dell'Arena (trofei e podi, gruppo `arn`: si vincono nelle classifiche).
 
