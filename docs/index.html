@@ -2669,14 +2669,20 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .nvsea.n1 .nvcr{grid-template-columns:1fr;justify-items:center}.nvsea.n1 .nvcr img,.nvsea.n2 .nvcr img{width:78px!important;height:78px!important}.nvsea.n1 .nvcr b{font-size:19px}.nvsea.n3 .nvcr span:last-child{grid-column:1/-1;justify-self:center}
 .nvsf{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:5px;border-top:1.5px dashed #ffffff3d}.nvw-moli .nvsf small{margin:0;font:700 14px/1.2 Nunito;color:#dce6dc}.nvw-moli .nvsf small b{display:inline;font:900 14.5px Nunito;color:#fff}.nvw-moli .nvsf .btn{min-height:46px;min-width:104px;font-size:15px}
 .nvsea.n2 .nvcr span{flex-direction:column;gap:3px;text-align:center}.nvsea.n2 .nvcr img{width:84px!important;height:84px!important}.nvw-moli .nvcr b.lng{font-size:12.5px;overflow-wrap:anywhere}.nvw-moli .n1 .nvcr b.lng,.nvw-moli .n2 .nvcr b.lng{font-size:15px}
+/* Nave, leggibilità (02/01/2027): incavo scuro dietro icone e scritte sul legno, icone più grandi, testi più chiari */
+.nvw-porto .nvt{background-image:linear-gradient(#170901c7,#170901c7),url(img/nave_m_insegna.webp)!important;background-size:calc(100% - 24px) calc(100% - 37px),100% 100%!important;background-position:50% calc(100% - 12px),center!important;background-repeat:no-repeat!important}
+.nvw-porto .nvt .nvi{width:46px;height:46px;filter:none;background:radial-gradient(circle,#ffcf7a66,#ffcf7a00 68%)}.nvw-porto .nvt b{color:#fff}.nvw-porto .nvt small{color:#ffe7b5;font-weight:800}
+.nvwd .nvres span{background-image:linear-gradient(#170901bd,#170901bd),url(img/nave_m_asse.webp);background-size:calc(100% - 18px) calc(100% - 12px),100% 100%;background-position:center}.nvwd .nvres span{padding-left:12px;padding-right:9px;column-gap:5px}.nvwd .nvres .nvi{width:31px;height:31px;filter:drop-shadow(0 0 1px #fff3d0)}.nvwd .nvres b{color:#fff}.nvwd .nvres small{color:#ffe7b5;font-weight:800}
+.nvw-porto .nvhero::after{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#0a051800,#0a0518d9 55%,#0a0518f2);pointer-events:none}.nvw-porto .nvhero>div:not(.nvshp){z-index:2}.nvw-porto .nvhero small{color:#ffe7b5;font-weight:900}
+.nvwd .btn small,.nvwd .nvbtn.big small{color:#2e1604!important;font-weight:800}.nvwd .nvpart p,.nvwd .nvbtn:not(.big) small{color:#ffe7b5}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1288 · aggiornato il 02/01/2027 12:00</div>
+<div id="verTag">v2.1290 · aggiornato il 02/01/2027 12:11</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102120048';if(location.protocol==='file:')return;
+(function(){var B='20270102121118';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
