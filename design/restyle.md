@@ -47,7 +47,7 @@ Testo mai sotto 12 px; tocchi da 44 px; 3 raggi (12, 16, 20); un accento per sez
 
 - (01/01/2027) Niente riquadri di spiegazione in pagina: vanno dietro al «?» con `infoB`/`infoMv` (cornice.js) o con `info:` in `uiPage`. In pagina restano solo le informazioni che cambiano (tempi, conteggi).
 
-## Nave (scelte di Enrico, 02/01/2027): in attesa delle immagini
+## Nave di legno (scelte di Enrico, 02/01/2027): fatta in `src/nave_legno.js` e `.nvwd` in style.css
 - Legno **caldo color miele**; testi lunghi su pergamena, pulsanti come targhe d'ottone, testata = trave con corda.
 - Pagina principale: veliero grande in alto, sotto **sei insegne appese** a corde.
 - **Equipaggio solo nella principale**, un membro diverso ogni giorno (Soraia, Teo, Mirella, Odoardo, Corvo, Tiro).
