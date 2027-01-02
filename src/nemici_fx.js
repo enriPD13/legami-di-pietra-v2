@@ -218,7 +218,7 @@ const GUIDE=[
   ['🎨','Debolezze','Ogni nemico ha un colore debole: le gemme di quel colore fanno ×1,5 di danno. L\'esagono accanto al nome lo indica. Élite e boss, dal capitolo 5, resistono anche a un colore (lo scudo): lì il danno è ×0,7.'],
   ['💥','Critici, difesa e schivata','Critico: un colpo più forte a caso. Difesa: riduce i danni subiti. Schivata: possibilità di evitare un attacco. Arrivano soprattutto dall\'equipaggiamento.'],
   ['🗲','Abilità attiva','Ogni eroina ha un\'abilità: quando è pronta toccala in battaglia per usarla. Poi si ricarica in qualche turno.'],
-  ['◆','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
+  ['💠','Passiva','Alcune eroine hanno un effetto sempre attivo (per esempio più attacco a tutta la squadra o meno danni subiti).'],
   ['✦','Mossa Suprema','Si sblocca quando la carta dell\'eroina arriva a Super rara (SR). L\'anello ai suoi piedi si riempie con una condizione sua (gemme di un colore, abilità usate, colpi subiti…); quando è pieno parte da sola a fine mossa, una per ondata. Contro il Boss settimanale non c\'è limite e ce l\'hanno tutti: partono appena sono cariche, si danno carica a vicenda e formano la Catena Suprema.'],
   ['⭐','Stelle','1 stella per la vittoria, 1 se vinci entro il numero di mosse indicato, 1 se completi l\'obiettivo del livello (vita, catena, combo, abilità o debolezze). Contro i boss l\'obiettivo è finire con abbastanza vita.'],
   ['🏳️','Sconfitta e ritirata','Se perdi consumi solo 1 energia, il resto torna indietro. Se ti ritiri prima della prima mossa riavrai tutta l\'energia.']]},
@@ -233,7 +233,7 @@ const GUIDE=[
  {k:'ero',n:'Eroine',ic:'🃏',rows:[
   ['🎨','Classi e colori','Guerriero rosso (fuoco), Mago blu (acqua), Arciere verde (terra), Ladro giallo (luce). Il colore della classe decide quali gemme fanno attaccare l\'eroina.'],
   ['🎭','Indole','È il carattere dell\'eroina: a parità di rarità e livello sono tutte ugualmente forti, ma ognuna a modo suo. La leggi sotto il nome in Squadra e nella sua scheda. Le indoli sono sei:'],
-  ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando vinci il boss del suo capitolo. Alcuni ospiti si sfidano nei Mondi bonus.'],
+  ['🤝','Reclute','In ogni capitolo della storia c\'è una recluta: si unisce alla squadra quando hai battuto il boss e raccolto almeno 18 stelle (su 21) nel suo capitolo. Se te ne mancano, rigioca i livelli: il conto si aggiorna a ogni vittoria. Alcuni ospiti si sfidano nei Mondi bonus.'],
   ['⬆️','Rarità','8 rarità: C, NC, R, SR, UR, M, L, LMAX. Ogni rarità alza le statistiche (da ×1 fino a ×3,2) e il livello massimo (da 30 a 70).'],
   ['🔁','Fusione','Due copie uguali della stessa rarità più un po\' d\'oro diventano una copia della rarità successiva. Le copie arrivano da buste, premi e Bottega. «Evolvi!» indica che una fusione è pronta.'],
   ['📈','Livello','Si allena con l\'oro dalla scheda dell\'eroina. Il tetto è il più basso tra quello della rarità e il tuo livello giocatore.'],
@@ -284,7 +284,7 @@ const GUIDE=[
 /* icone della guida: per ogni voce la prima immagine esistente (ic_* = pacchetti di Gemini, poi quelle già nel gioco); se manca tutto resta l'emoji */
 const GUI_IMG={'@tab':['ic_catena','sk_bomb'],'@bat':['ic_duello'],'@nem':['ic_boss'],'@fx':['nb_web'],'@ero':['nt_ico_carta'],'@eq':['ic_scudo'],'@car':['ic_espansioni','ml_ico_carte'],'@val':['nt_ico_oro'],'@mod':['nave_ico_mappa'],'@arn':['orb_arena.png'],'@pre':['ic_trofeo'],
  'Catena':['ic_catena'],'Gemma arcobaleno':['ic_arcobaleno'],'Anello chiuso':['ic_anello'],'Blocco Spada':['sk_sword'],'Blocco Bomba':['sk_bomb'],'Blocco Freccia':['sk_arrow'],'Blocco Pozione':['sk_potion'],'Combo':['ic_combo'],'Ostacoli dei capitoli':['ov_lock'],'Rimescolamento':['nt_ico_scambio'],
- 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Passiva':['ic_passiva'],'Indole':['ic_squadra'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
+ 'Vita della squadra':['ic_cuore'],'Bersaglio':['ic_bersaglio'],'Ordine d\'attacco':['nave_ico_rotte'],'Debolezze':['ic_colori'],'Classi e colori':['ic_colori'],'Critici, difesa e schivata':['ic_critico'],'Abilità attiva':['eq_attiva'],'Passiva':['eq_passiva'],'Indole':['ic_squadra'],'Mossa Suprema':['ic_suprema'],'Stelle':['ic_stella'],'Sconfitta e ritirata':['ic_bandiera'],
  'Nemici comuni':['ic_goblin'],'Seconda fase dei boss':['ic_fiamma'],'Forme alfa':['ic_alfa'],'Annunci':['ic_campana'],'Rarità':['ic_rarita'],'Fusione':['ic_ricambio'],'Fusione degli oggetti':['ic_ricambio'],'Livello':['ic_allenamento'],'Costumi':['ic_costume'],'Squadra':['ic_squadra'],
  '8 posti':['ic_zaino','nave_ico_stiva'],'Arma':['ic_spada'],'Difesa':['ic_armatura'],'Altra classe':['ic_attenzione'],'Set':['ic_frammento'],'Frammenti di ricordo':['ic_frammento'],'Poteri degli oggetti':['nt_ico_oggetto'],
  'Espansioni':['ic_espansioni','ml_ico_carte'],'Busta Jolly':['ic_jolly','nt_ico_carta'],'Sbusto ×10':['ic_x10'],'Borsa premi':['ic_borsa'],'Scelta del Destino':['ic_destino'],'Album':['ic_album'],'Carte speciali':['ic_speciale'],

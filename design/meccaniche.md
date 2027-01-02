@@ -302,3 +302,4 @@ Come funziona il gioco: battaglia, classi, progressione, equipaggiamento, econom
 - 01/01/2027 · Mulinello tolto dal Bestiario (è una recluta): le copie possedute diventano 10 Frammenti l'una. Il gruppo di Macigno si chiama «Casinò · Cripta dei Golem».
 - 01/01/2027 · Anche Macigno tolto dal Bestiario, per ora (copie in Frammenti, immagine conservata in `docs/img/cr_bestiario.jpg`).
 - 01/01/2027 · Bestiario: in ogni epoca prima gli sprite, poi le illustrazioni (non più alternate).
+- 02/01/2027 · Reclute della storia (Bramante e le 99 delle epoche e dei filler): boss battuto e almeno 18 stelle su 21 nel capitolo (`REC_ST`, `recruitCheck` in battle.js). Il conto si rifà a ogni vittoria nel capitolo; chi è già in squadra resta. Mondi bonus invariati. Nella mappa «Recluta: n/18 ★».

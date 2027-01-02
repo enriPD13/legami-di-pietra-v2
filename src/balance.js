@@ -123,7 +123,7 @@ function goldRef(){const x=pwNow();if(x>=3)return pwGold(Math.floor(x)+1);const 
 EVC.splice(0,6,2,3,5,8,12,16);EVG.splice(0,6,1500,4000,9000,16000,25000,40000);
 /* buste: carte personaggio un po' più frequenti */
 SLOT4[5]=4;SLOT5[5]=14;SLOT5[2]=56.6;
-/* reclute: bastano 10 stelle nei livelli 1-5 del loro capitolo (8 per Bramante) */
+/* reclute dei mondi bonus: bastano 10 stelle nei primi livelli; quelle della storia ne chiedono REC_ST (battle.js) */
 HEROES.forEach(h=>{if(h.need)h.need=Math.min(h.need,10)});
 rebalance();
 
