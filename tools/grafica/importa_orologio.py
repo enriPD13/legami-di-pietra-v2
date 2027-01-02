@@ -32,5 +32,6 @@ x=key('natale-sfera',glass=True);b=parts(x,1,1)[0];print('sfera',b,save(x[b],'xn
 x=key('natale-icone');h,w=x.shape[:2]
 for i,n in enumerate(['bancarella','sacco','mantella','oracolo','regalo','aperto','prezioso','slitta','fiocco']):
     c=x[i//3*h//3:(i//3+1)*h//3,i%3*w//3:(i%3+1)*w//3];lab,k=ndimage.label(c[...,3]>60);z=ndimage.sum(c[...,3]>60,lab,range(1,k+1));c[...,3]*=ndimage.binary_dilation(np.isin(lab,1+np.where(z>z.max()*.02)[0]),iterations=2);ys,xs=np.where(c[...,3]>60);save(c[ys.min():ys.max()+1,xs.min():xs.max()+1],'xn_'+n,170)
-t='art-raw/icons/eventi-torre-x2.jpg';i=Image.open(t if os.path.exists(t) else A+'eventi-torre.jpg').convert('RGB');w=1260 if os.path.exists(t) else 756
+t='art-raw/icons/eventi-torre-cartone.jpg'# da cartone_torre.py
+i=Image.open(t if os.path.exists(t) else A+'eventi-torre.jpg').convert('RGB');w=1260 if os.path.exists(t) else 756
 i.resize((w,round(i.height*w/i.width)),Image.LANCZOS).save(O+'or_torre.jpg',quality=80,progressive=True,optimize=True);print('torre',i.size)
