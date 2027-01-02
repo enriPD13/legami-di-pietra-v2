@@ -375,7 +375,7 @@ nav button{min-height:44px;font-size:11px!important}
 @keyframes evp{to{transform:scale(1.12);box-shadow:0 0 12px #ffd36a}}
 .cc .cev{position:absolute;right:4px;top:4px;z-index:6;font:900 9px Nunito;background:#000b;color:#ffe08a;border:1px solid #ffe08a88;padding:0 5px;border-radius:6px}.cc.sm .cev{display:none}
 .linkb{background:none;border:0;color:#ffe08a;text-decoration:underline;font:inherit;padding:0;cursor:pointer}
-.vers{display:flex;flex-wrap:wrap;justify-content:center;gap:13px 8px;margin:14px 0 10px}.vbtn{flex:0 0 calc((100% - 16px)/3);box-sizing:border-box;min-width:0;position:relative;min-height:92px;padding:12px 4px 8px;border-radius:12px;border:2px solid #e8b85a44;background:#1a1130;color:#ffd36a;font:900 15px/1.2 Nunito;text-align:center;cursor:pointer}.vbtn:first-child:nth-last-child(2),.vbtn:first-child:nth-last-child(2)~.vbtn{flex:1}.vbtn small{display:block;margin-top:2px;color:#fff;font:800 13px/1.25 Nunito}.vbtn small b{display:block;font:inherit}.vbtn.on{border-color:#ffe08a;background:#3a2a6b}.vbtn i{position:absolute;top:-10px;left:50%;transform:translateX(-50%);font:900 12px/1.3 Nunito;font-style:normal;background:#8dffb0;color:#0a2a15;border-radius:7px;padding:1px 8px;white-space:nowrap}
+.vers{display:flex;flex-wrap:wrap;justify-content:center;gap:13px 8px;margin:14px 0 10px}.vbtn{flex:0 0 calc((100% - 16px)/3);box-sizing:border-box;min-width:0;position:relative;min-height:92px;padding:12px 4px 8px;border-radius:12px;border:2px solid #e8b85a44;background:#1a1130;color:#ffd36a;font:900 15px/1.2 Nunito;text-align:center;cursor:pointer}.vbtn:first-child:nth-last-child(2),.vbtn:first-child:nth-last-child(2)~.vbtn{flex:1}.vbtn small{display:block;margin-top:2px;color:#fff;font:800 13px/1.25 Nunito}.vbtn small b{display:block;font:inherit}.vbtn.on{border-color:#ffe08a;background:#3a2a6b}.vbtn>i{display:block;height:30px;margin:0 auto 2px;font:400 25px/30px sans-serif;font-style:normal}.vbtn .vin{position:absolute;top:-10px;left:50%;transform:translateX(-50%);font:900 12px/1.3 Nunito;font-style:normal;background:#8dffb0;color:#0a2a15;border-radius:7px;padding:1px 8px;white-space:nowrap}
 .offers{margin:10px 0;padding:8px;border:1px solid #8dffb066;border-radius:12px;background:#0a2a1555}.offers b{display:block;color:#8dffb0;margin-bottom:4px}
 .evnote{color:#ffe08a!important}
 .evbtn:not([disabled]){background:linear-gradient(#ffe7a8,#d99c32);color:#2a1a05;animation:evp 1.2s ease-in-out infinite alternate}
@@ -2850,10 +2850,10 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1333 · aggiornato il 02/01/2027 17:57</div>
+<div id="verTag">v2.1335 · aggiornato il 02/01/2027 19:27</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102175703';if(location.protocol==='file:')return;
+(function(){var B='20270102192711';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -5213,7 +5213,7 @@ function openHeroCard(id,v){const h=HERO[id],st=S.heroes[id];if(typeof cosSync==
  const cap=lvCap(h),c1=st.lv<cap?lvGold(h):0,mx=st.lv<cap?lvMaxBuy(h):{n:0},disc=st.lv<=lvTopOwned()-10;
  const lvl=`<div class="hclv"><div class="hclvt">Liv. <b>${st.lv}</b><small>${st.lv>=cap?(cap<RCAP[hrk(h)]?'tetto del livello giocatore ('+cap+')':'massimo per la rarità ('+cap+'): fondi per salire'):'tetto '+cap}</small></div>
   ${st.lv<cap?`<div class="hclvb"><button type="button" class="btn2" id="hcTrain"${S.gold<c1?' disabled':''}>+1 livello · ${c1.toLocaleString('it-IT')} oro${disc?' <small>(metà prezzo)</small>':''}</button>${mx.n>1?`<button type="button" class="btn2" id="hcTrainMax">Fino al livello ${st.lv+mx.n} · ${mx.g.toLocaleString('it-IT')} oro</button>`:''}</div>`:''}</div>`;
- const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}<b>${indOf(h,k).n}</b></small>${on?'<i>in campo</i>':''}</button>`}).join('')}</div>
+ const cosb=own.length?`<div class="vers">${['h',...own].map(k=>{const on=k===cur,pv=k===v,pc=k==='h'?0:Math.round(COS[k].b*cosFasc(h)*100);return`<button type="button" class="vbtn${pv?' on':''}" data-v="${k}">${k==='h'?'Carta base':(typeof varIc==='function'?varIc({v:'v1',a:'cos',x:'xmas',k:'corsara',g:'gala'}[k],COS[k].ic):COS[k].ic)+' '+COS[k].n}<small>${k==='h'?RK[rkOf(h,'h')].k:'+'+pc+'%'}<b>${indOf(h,k).n}</b></small>${on?'<span class="vin">in campo</span>':''}</button>`}).join('')}</div>
   ${v!==cur?`<button type="button" class="btn wide" id="setcos">${v==='h'?'Togli il costume':'Indossa: '+COS[v].n}</button>`:''}`:'';
  $('modalBox').innerHTML=`<button type="button" class="x" id="cls" aria-label="Chiudi">✕</button><div class="cbig" id="czoom">${card}</div>
  <h2 style="margin:10px 0 0">${esc(h.name)}</h2><p class="note">${EL[h.el].n} · ${CLS[h.cls]}</p>${cosb}${potLine(h).replace(indHTML(h),indHTML(h,v))}${typeof varInfo==='function'?varInfo(h,v):supInfo(h)}
