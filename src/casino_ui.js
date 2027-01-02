@@ -4,18 +4,19 @@
    - il gettone rosso sulla carta sono i tentativi pronti (casTodo in mulinello.js);
    - le pile sul bordo sono il saldo VERO di fiches: oro 1.000, verde 100, rosso 10.
    Immagini: cs_* da tools/grafica/importa_casino.py (emblemi e fiches sono strisce: emblema n. = posizione in CAS_G).
+   Bordo della carta (c): 0 giallo dorato, 1 rosso dorato, 2 verde dorato, 3 BLU dorato, riservato al prossimo gioco (Enrico).
    Gioco nuovo = una riga in CAS_G. Regole, timer e prezzi restano nei file dei giochi. */
 const CAS_G=[
- {k:'nt',id:'casNt',bg:'cas_sfondo.jpg',h:'rubina',ac2:'#ffe9a0',n:'Non t\'arrabbiare',d:'Dadi e pedine: porta tutte a casa',run:()=>ntS().g,left:g=>ntLeftTxt(g),next:()=>ntNext(),open:()=>openDadi(),rules:()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen}},
- {k:'ml',id:'casMl',bg:'ml_monte.jpg',h:'mulinello',ac2:'#ffd0bc',n:'La Scalata del Mulinello',d:'Carte e cordate: arriva in vetta',run:()=>mlS().g,left:g=>mlLeftTxt(g),next:()=>mlNext(),open:()=>openMl(),rules:()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}}},
- {k:'pr',id:'casPr',bg:'cr_sfondo.jpg',h:'ossidiana',ac2:'#c8ffd8',n:'La Cripta dei Golem',d:()=>prDayOk()?'La Cripta del giorno ti aspetta, ed è gratis':'Logica pura: non svegliare i golem',run:()=>prS().g||prS().gd,left:g=>prLeftTxt(g),next:()=>prNext(),open:()=>openPr(),rules:()=>prRules(casOpen)}];
+ {k:'nt',c:0,id:'casNt',bg:'cas_sfondo.jpg',n:'Non t\'arrabbiare',d:'Dadi e pedine: porta tutte a casa',run:()=>ntS().g,left:g=>ntLeftTxt(g),next:()=>ntNext(),open:()=>openDadi(),rules:()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen}},
+ {k:'ml',c:1,id:'casMl',bg:'ml_monte.jpg',n:'La Scalata del Mulinello',d:'Carte e cordate: arriva in vetta',run:()=>mlS().g,left:g=>mlLeftTxt(g),next:()=>mlNext(),open:()=>openMl(),rules:()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}}},
+ {k:'pr',c:2,id:'casPr',bg:'cr_sfondo.jpg',n:'La Cripta dei Golem',d:()=>prDayOk()?'La Cripta del giorno ti aspetta, ed è gratis':'Logica pura: non svegliare i golem',run:()=>prS().g||prS().gd,left:g=>prLeftTxt(g),next:()=>prNext(),open:()=>openPr(),rules:()=>prRules(casOpen)}];
 let casK=null;
 /* pile di fiches: una pila ogni 10 dello stesso taglio, al massimo due pile d'oro */
 function casStacks(fi){const L=[];let o=Math.min(20,Math.floor(fi/1000));while(o>0){L.push(['o',Math.min(10,o)]);o-=10}const v=Math.floor(fi/100)%10,r=Math.floor(fi/10)%10;if(v)L.push(['v',v]);if(r)L.push(['r',r]);if(!L.length&&fi>0)L.push(['r',1]);
  return L.map(([k,n])=>`<span class="k${k}">${Array.from({length:n},(_,i)=>`<i style="--n:${i+1}"></i>`).join('')}</span>`).join('')}
 function casHTML(){const T=casTodo(),fi=ntS().fi||0;
  return`<div class="arw uibg csw" style="--ac:#ffb648;--ac2:#ffe9bf;--pbg:none"><div class="arh"><button type="button" class="arbk" id="casX" aria-label="Chiudi">‹</button><h2>Casinò</h2><div class="esm">${ntI('fic')}<b>${fmt(fi)}</b></div></div>
- <div class="arb"><div class="cst" id="casT">${CAS_G.map((g,i)=>{const t=T[g.k];return`<button type="button" class="ccd" id="${g.id}" data-i="${i}" style="--i:${i};--a:url(img/${g.bg});--ac2:${g.ac2}"><span class="ccf"><span class="ccb"><span class="ccm"></span></span><span class="cca"><span class="ccn"><small>al tavolo di ${esc(HERO[g.h].name)}</small><img src="img/${g.k==='pr'?'cr':g.k}_titolo.webp" alt="${g.n}"></span></span></span>${t?`<span class="csp" title="${t.t}">${t.n}</span>`:''}</button>`}).join('')}</div>
+ <div class="arb"><div class="cst" id="casT">${CAS_G.map((g,i)=>{const t=T[g.k];return`<button type="button" class="ccd" id="${g.id}" data-i="${i}" style="--i:${i};--f:${g.c};--a:url(img/${g.bg})"><span class="ccf"><span class="ccb"><span class="ccm"></span></span><span class="cca"><span class="ccn"><img src="img/${g.k==='pr'?'cr':g.k}_titolo.webp" alt="${g.n}"></span></span></span>${t?`<span class="csp" title="${t.t}">${t.n}</span>`:''}</button>`}).join('')}</div>
  <div class="csn" aria-live="polite"><div id="casI"></div><button type="button" class="esq" id="casR" aria-label="Regole"></button></div></div>
  <div class="csr"><div class="csk" aria-hidden="true">${casStacks(fi)||'<em>Nessuna fiche, per ora</em>'}</div><button type="button" class="csb" id="casShop"><b>La cassa</b><small>negozio delle fiches</small></button></div>
  <div class="arf"><button type="button" class="csgo" id="casGo"></button></div></div>`}
