@@ -64,13 +64,10 @@ const INF_END=[['dante','«E quindi uscimmo a riveder le stelle.» Maestro, l\'h
 /* riga di una guida nella schermata di fine (non blocca) */
 const infLine=([k,t])=>`<div class="infsay ${SPK[k].side}">${portrait(k)}<p><b>${esc(SPK[k].n)}</b>${esc(t).replace(/«([^»]+)»/g,'<q class="cit">$1</q>')}</p></div>`;
 const infTalk=lines=>infOff()?Promise.resolve():playDialog(lines);
-/* nomi dei cerchi sulle schede dei piani e iscrizione sulla porta */
-{const hc=hellCard;hellCard=function(f,H,d){const h=hc(f,H,d);return f===HELL_N?h.replace('</b><small>',`</b><small>${HELL_CER[f-1]} · `):h.replace('<b>Piano '+f,'<b>'+HELL_CER[f-1])/* il numero del piano è già nel tondo a sinistra */}}
 {const oh=openHell;openHell=async function(){if(!hellOpen())return oh();const I=infS(),w=hellWeek();
  if(!infOff()&&(!I.intro||I.w!==w)){if(!STAGES.some(s=>s.hell&&s.hd!=null))hellBuild();const b=infBoss();
   if(!I.intro){I.intro=1;I.w=w;save();await infTalk(INF_INTRO)}else{I.w=w;save();await infTalk(infPick(INF_WEEK)(b))}}
- oh();const h2=document.querySelector('.hellp h2');if(h2&&!document.querySelector('.hdoor'))h2.insertAdjacentHTML('afterend','<p class="hdoor">«Lasciate ogne speranza, voi ch\'intrate»</p>');
- document.querySelectorAll('.hellp [data-hd]').forEach(b=>{const o=b.onclick;b.onclick=async()=>{const I=infS();if(+b.dataset.hd===2&&!I.hard&&!infOff()){I.hard=1;save();await infTalk(INF_HARD)}o()}})}}
+ oh()}}
 {const b=document.querySelector('.o-hell');if(b)b.onclick=openHell}
 /* prima di un piano nuovo: due battute sul cerchio, una volta a settimana per piano */
 {const hg=hellGo;hellGo=async function(f){const I=infS(),w=hellWeek();if(!I.cw||I.cw.w!==w)I.cw={w,f:{}};
@@ -87,7 +84,7 @@ const INF_CARDS=[['caronte','Caronte'],['virgilio','Virgilio'],['dante','Dante']
 INF_CARDS.forEach(([k,n])=>{if(ARTF.has('inf_'+k+'_carta.jpg'))addCard({id:'inf:'+k,t:'npc',r:6+(k==='discesa'),n,img:'img/inf_'+k+'_carta.jpg',pack:['valle'],cat:'spec',grp:'inf',cap:'Porta degli Inferi · le guide'})});
 if(typeof SPX_G!=='undefined'&&!SPX_G.some(g=>g[0]==='inf'))SPX_G.push(['inf','Guide degli Inferi']);
 const infCard=k=>{const I=infS();if(!I.cards)I.cards={};if(I.cards[k]||!CARD['inf:'+k]||typeof spxGet!=='function')return;I.cards[k]=1;spxGet('inf:'+k,1)};
-{const oh=openHell;openHell=async function(){const r=await oh();if(hellOpen()&&infS().intro)infCard('caronte');const b=document.querySelector('.hellp');if(b&&ARTF.has('inf_banner.jpg'))b.classList.add('infbg');return r}}
+{const oh=openHell;openHell=async function(){const r=await oh();if(hellOpen()&&infS().intro)infCard('caronte');return r}}
 {const fi=finish;finish=function(win,retired){const hell=stage&&stage.hell,f=stage&&stage.hf,d=HR&&HR.d,r=fi(win,retired);
  if(hell&&win){if(f>=5)infCard('virgilio');if(f===HELL_N){infCard('dante');if(d===2)infCard('discesa')}}return r}}
 /* sfondi di battaglia dei piani: bg_inf_<piano>.jpg (da inf_bg<piano>.png), se ci sono */
