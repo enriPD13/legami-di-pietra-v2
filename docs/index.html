@@ -2687,15 +2687,14 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .mapv{position:absolute;inset:7px;overflow:hidden;background:#120b22}.mapv::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 34px 10px #0a0418b0;pointer-events:none}
 #v-map .mapin{--w:max(100cqw,100cqh*.8675);position:absolute;height:auto;width:var(--w);min-width:0;aspect-ratio:auto;height:100cqh;top:-7px;left:calc(clamp(100cqw - var(--w),50cqw - var(--w)*var(--c),0px) - 7px);margin:0;background-size:100% 100%}
 .mapr{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.mapr path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;stroke:#f4ead2b0;stroke-width:4;stroke-dasharray:1 10}.mapr .sh{stroke:#150a04a8;stroke-width:8;stroke-dasharray:none}.mapr .on{stroke:var(--kl);stroke-width:4.5;stroke-dasharray:none}
-#v-map .node{width:50px;height:50px;border:2.5px solid var(--k1);background:radial-gradient(circle at 34% 28%,var(--k1),var(--k2) 52%,var(--k3))!important;color:var(--kt)!important;text-shadow:0 1px 0 #ffffff66;font:400 21px/1 Metamorphous,Nunito,serif;box-shadow:0 3px 0 var(--k3),0 5px 9px #000b!important;outline:1.5px solid #120804cc;outline-offset:0}
-#v-map[data-th=neon] .node,#v-map[data-th=vespero] .node{text-shadow:0 0 6px var(--kl);box-shadow:0 0 12px var(--kl),0 4px 8px #000b!important}
-@keyframes mpnx{50%{transform:translate(-50%,-50%) scale(1.09)}}#v-map .node.next{animation:mpnx 1.5s ease-in-out infinite;outline:3px solid #fff;outline-offset:2px;box-shadow:0 3px 0 var(--k3),0 0 20px 7px var(--kl)!important}#v-map .node.lock{filter:none!important;background:radial-gradient(circle at 34% 28%,#8b8796,#4a4656 55%,#211d2b)!important;border-color:#a9a3b8;color:#e6e0f2!important;text-shadow:0 1px 2px #000;box-shadow:0 3px 0 #14101c,0 5px 9px #000b!important}
-#v-map .node.boss{width:78px;height:78px;border-width:3.5px;overflow:visible}.nbs{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,#6b2338,#1c0814 78%)}.nbs img{position:absolute;left:50%;top:4px;width:168%;height:168%;object-fit:contain;object-position:50% 0;transform:translateX(-50%)}.nbs.dk{background:radial-gradient(circle at 50% 38%,#c9b6e6,#4a3a6a 75%)}.nbs.dk img{filter:brightness(0)}.lock .nbs.dk{background:radial-gradient(circle at 50% 38%,#a29bb0,#3a3546 75%)}
+#v-map .node{width:50px;height:50px;border:2.5px solid #fff1d6;background:radial-gradient(circle at 34% 28%,#ffe0b0,#ff9a2a 52%,#c25a05)!important;color:#d4101a!important;text-shadow:0 0 3px #fff,0 0 2px #fff;font:400 21px/1 Metamorphous,Nunito,serif;box-shadow:0 3px 0 #7a3305,0 5px 9px #000b!important;outline:1.5px solid #120804cc;outline-offset:0}/* tappe raggiunte sempre arancioni con numeri rossi, in ogni periodo (Enrico, 02/01/2027) */
+#v-map .node.next{animation:mpnx 1.5s ease-in-out infinite;outline:3px solid #fff;outline-offset:2px;box-shadow:0 3px 0 #7a3305,0 0 20px 7px #ffb347!important}#v-map .node.lock{filter:none!important;background:radial-gradient(circle at 34% 28%,#8b8796,#4a4656 55%,#211d2b)!important;border-color:#a9a3b8;color:#e6e0f2!important;text-shadow:0 1px 2px #000;box-shadow:0 3px 0 #14101c,0 5px 9px #000b!important}
+@keyframes mpnx{50%{transform:translate(-50%,-50%) scale(1.09)}}#v-map .node.boss.lock{border-color:#a9a3b8}#v-map .node.boss{width:78px;height:78px;border-width:3.5px;border-color:#ff9a2a;overflow:visible}.nbs{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,#6b2338,#1c0814 78%)}.nbs img{position:absolute;left:50%;top:4px;width:168%;height:168%;object-fit:contain;object-position:50% 0;transform:translateX(-50%)}.nbs.dk{background:radial-gradient(circle at 50% 38%,#c9b6e6,#4a3a6a 75%)}.nbs.dk img{filter:brightness(0)}.lock .nbs.dk{background:radial-gradient(circle at 50% 38%,#a29bb0,#3a3546 75%)}
 #v-map .nstars{font-size:13px;background:#0b0508d9;padding:1px 5px}#v-map .nstars:empty{display:none}#v-map .boss .nstars{transform:translate(-50%,-4px);font-size:14px}
 .mapfoot{flex:none;display:flex;gap:6px;min-height:44px}.mapfoot>button{min-height:44px;border-radius:12px;border:1.5px solid var(--k2);background:linear-gradient(#1a1030,#0b0618);color:#fff;font:800 14px Nunito;cursor:pointer}.mpst{flex:1;min-width:0;display:flex;align-items:center;gap:8px;padding:0 12px}.mps{color:var(--kl);font-size:19px;line-height:1}.mpst b{font:900 15px Nunito}.mpb{flex:1;height:12px;border-radius:6px;background:#ffffff24;overflow:hidden;display:block}.mpb i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--k2),var(--kl))}.mpd{font-size:22px;line-height:1;opacity:.55}.mpd.rdy,.mpd.got{opacity:1}
 .mapfoot .spedbtn{flex:none;padding:0 12px;background:linear-gradient(#2f6a4d,#17402d);border-color:#7fd6a8}
 .mxg{border:13px solid transparent;border-image:var(--mpf) 48 fill/13px stretch;background:#0f0a1ce6 padding-box;padding:5px 3px 7px;display:flex;flex-direction:column;gap:6px;flex:none}.mxg h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 5px 2px;font:400 17px Metamorphous,Nunito,serif;color:var(--kl)}.mxg h3 small{font:700 12.5px Nunito;color:#cfc4e6}.mxg p{margin:2px 6px;font:700 13.5px Nunito;color:#b9adcf}
-.mxr{display:flex;align-items:center;gap:10px;min-height:52px;padding:5px 11px 5px 6px;border-radius:10px;border:1.5px solid #ffffff1f;background:#ffffff0f;color:#fff;text-align:left;cursor:pointer}.mxr>i{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 34% 28%,var(--k1),var(--k2) 52%,var(--k3));color:var(--kt);font:400 16px Metamorphous,Nunito,serif}.mxr>span{flex:1;min-width:0}.mxr b{display:block;font:800 15px/1.2 Nunito}.mxr small{display:block;font:700 12.5px/1.2 Nunito;color:#cfc4e6}.mxr em{flex:none;font:900 14px Nunito;color:#fff}.mxr em.full{color:var(--kl)}.mxr.cur{border-color:var(--kl);background:#ffffff24}
+.mxr{display:flex;align-items:center;gap:10px;min-height:52px;padding:5px 11px 5px 6px;border-radius:10px;border:1.5px solid #ffffff1f;background:#ffffff0f;color:#fff;text-align:left;cursor:pointer}.mxr>i{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 34% 28%,#ffe0b0,#ff9a2a 52%,#c25a05);color:#d4101a;text-shadow:0 0 3px #fff,0 0 2px #fff;font:400 16px Metamorphous,Nunito,serif}.mxr>span{flex:1;min-width:0}.mxr b{display:block;font:800 15px/1.2 Nunito}.mxr small{display:block;font:700 12.5px/1.2 Nunito;color:#cfc4e6}.mxr em{flex:none;font:900 14px Nunito;color:#fff}.mxr em.full{color:var(--kl)}.mxr.cur{border-color:var(--kl);background:#ffffff24}
 @media (max-height:700px){#maptabs button.chl{min-height:58px}#v-map{--bt:46px;--bb:47px}#v-map .node{width:41px;height:41px;font-size:18px}#v-map .node.boss{width:60px;height:60px;border-width:2.5px}#v-map .map::after{border-width:16px;border-image-width:16px}.mapv{inset:5px}#v-map .nstars{font-size:12px;transform:translate(-50%,0)}.mapfoot,.mapfoot>button{min-height:40px}}
 .mapfoot .spedbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}.mapfoot .spedbtn small{font:700 12px/1.15 Nunito;color:#cdeedd}
 @media (prefers-reduced-motion:reduce){#v-map .node.next{animation:none}}
@@ -2704,14 +2703,17 @@ img.emo[src*=energia]{height:1.5em;vertical-align:-.4em}
 .prw.home .nth{gap:6px}.prw .ntlanci small{font-size:12px;max-width:none;overflow:visible}.prw.home .ntttl{font-size:16px;white-space:normal}.prtl{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) 46px;gap:5px}.prtl .nttime{padding:2px 7px}.prtl .nttime b{font-size:14px}.prtl .nttime small{font-size:12px;opacity:.9}.prtl .nttime .nti{width:20px;height:20px}.prtl .ntbig{padding:4px 5px;gap:4px}.prtl .ntbig small{font-size:12px;white-space:nowrap}.prsh,.prfg{flex:none}
 .prtl .ntbig:not(.info) small{display:none}
 .vrinf{display:flex;flex-direction:column;gap:6px;margin:8px 0}.vrinf>*{margin:0!important}.vrinf .indb{flex-wrap:wrap}.vrinf .indb small{flex-basis:100%;font:700 13px/1.3 Nunito;color:#d9cfee}
+body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px;font-size:13px;min-width:max-content}body:not(.nottl) header #ttl{font-size:clamp(15px,4.5vw,22px)}header{gap:6px}
+/* testata della scheda: classe, indole e rarità sempre su una riga; posizione in squadra come quadratino 2×2 */
+.ghead>div{min-width:0}.ghead>div>small{white-space:nowrap;font-size:min(13.5px,calc((100vw - 148px)/var(--n,34)/.54))!important}.gpos.g{display:flex;align-items:center;gap:6px;padding:5px 8px;max-width:none}.gpos.g b{font:900 15px/1 Nunito;color:#2a1a05}.gpos.g i{display:grid;grid-template-columns:9px 9px;gap:2px}.gpos.g u{width:9px;height:9px;border-radius:2.5px;background:#2a1a0540}.gpos.g u.on{background:#b3131a}
 
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1296 · aggiornato il 02/01/2027 12:42</div>
+<div id="verTag">v2.1298 · aggiornato il 02/01/2027 13:17</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102124211';if(location.protocol==='file:')return;
+(function(){var B='20270102131726';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -4804,7 +4806,7 @@ function mapGo(c){selCh=c;const f=STAGES.findIndex((s,i)=>s.ch===c&&unlocked(i)&
 function renderMap(){
  const CM=BCH[selCh]?BCH:CHAPTERS;if(!CM[selCh])selCh=1;const chs=Object.keys(CM).map(k=>CM===CHAPTERS?+k:k).filter(k=>CM===CHAPTERS||String(k).slice(0,2)!=='XN'),C=CM[selCh],main=CM===CHAPTERS,th=mapTh(selCh),i0=chs.indexOf(selCh),pv=chs[i0-1],nx=chs[i0+1],nxo=nx!==undefined&&mapOpen(nx),pvo=pv!==undefined&&mapOpen(pv);
  const sub=[mapPer(selCh),mapTipo(selCh),mapCiclo(C)].filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i&&x!==mapTit(selCh)).join(' · ');
- $('v-map').dataset.th=th;$('ttl').textContent=main?'Missione':'Bonus';
+ $('v-map').dataset.th=th;$('ttl').textContent=main?'Mappa':'Bonus';
  $('maptabs').innerHTML=`<button type="button" class="chn" data-c="${pv}"${pvo?'':' disabled'} aria-label="Capitolo precedente">‹</button><button type="button" class="chl" id="mapIdx" aria-label="Indice dei capitoli"><small class="cht">${main?mapTit(selCh):'Mondi bonus'}<i>▾</i></small><b>${esc(chNameOnly(C))}</b>${sub?`<small>${esc(sub)}</small>`:''}</button><button type="button" class="chn" data-c="${nx}"${nxo?'':' disabled'} aria-label="Capitolo successivo">${nx!==undefined&&!nxo?'🔒':'›'}</button>`;
  $('maptabs').querySelectorAll('.chn:not([disabled])').forEach(b=>b.onclick=()=>mapGo(main?+b.dataset.c:b.dataset.c));$('mapIdx').onclick=()=>mapIndex();
  const L=STAGES.map((s,i)=>[s,i]).filter(([s])=>s.ch===selCh),D=mapPts(selCh,L.map(x=>x[0]));
@@ -5361,7 +5363,7 @@ function renderSquad(){if(!HERO[sqHero]||!owned(HERO[sqHero]))sqHero=S.team[0];c
   ...Object.entries(setCounts(h)).filter(x=>x[1]>=2).map(([w,n])=>`<div class="gak set"><i>▣</i><div><b>${esc(setName(w))} · ${n} pezzi da ${CLS[h.cls]}</b><span>${SETB.map(([c,,,t])=>`${n>=c?'✔︎':'○'} ${c}: ${c===8?(setAb(w)?esc(setAb(w).n):'nessuna abilità (set Comune o Raro)'):t}`).join(' · ')}</span></div></div>`),
   ...g.ab.map(a=>`<div class="gak ${a.t}"><i>${a.t==='a'?'🗲':'💠'}</i><div><b>${esc(a.n)}</b><span>${esc(abTxt(a))} <em>(${esc(a.src||ITEM[a.id].n)})</em></span></div></div>`)].join('');
  const top=`<div class="gstage${mr>=7?' gsmax':''}" style="--c:${EL[h.el].c};--rc:${RK[mr].c}">
-  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small>${CLS[h.cls]} · <em class="ghrk" style="color:${indOf(h).c}">${indOf(h).n}</em> · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div><span class="gpos">${ti>=0?TEAM_POS[ti]:'riserva'}</span></div>
+  <div class="ghead"><span class="glv">${st.lv}</span><div><b>${esc(h.name)}</b><small style="--n:${(CLS[h.cls]+indOf(h).n+RK[hrk(h)].n).length+6}">${CLS[h.cls]} · <em class="ghrk" style="color:${indOf(h).c}">${indOf(h).n}</em> · <em class="ghrk" style="color:${RK[hrk(h)].c}">${RK[hrk(h)].n}</em></small></div>${ti>=0?`<span class="gpos g" role="img" aria-label="${TEAM_POS[ti]}" title="${TEAM_POS[ti]}"><b>${ti+1}°</b><i>${[0,1,2,3].map(k=>`<u${k===ti?' class="on"':''}></u>`).join('')}</i></span>`:'<span class="gpos">riserva</span>'}</div>
   <div class="gmain"><div class="gcol">${[0,1,2,3].map(k=>gslotHTML(h,k)).join('')}</div>
    <div class="gcen"><button type="button" class="garr l" data-act="gprev" aria-label="Eroe precedente">‹</button><div class="gring"></div><img class="gchibi" src="${heroChibi(h)}" alt="${esc(h.name)}" data-act="card"><button type="button" class="garr r" data-act="gnext" aria-label="Eroe successivo">›</button>
     ${lst.length<=8?`<div class="gdots">${lst.map(id=>`<i class="${id===h.id?'on':''}" style="--c:${EL[HERO[id].el].c}"></i>`).join('')}</div>`:`<div class="gdots"><span class="gcount">${li+1} / ${lst.length}</span></div>`}</div>
@@ -9642,14 +9644,18 @@ function casHTML(){const T=casTodo(),N=ntS(),M=mlS(),ng=N.g,mg=M.g,pg=prS().g||p
  ${card('casMl','casMlR','cas_banner_ml.jpg','mulinello','#ff6a4a','#ffd9c8','La Scalata',mg?mlLeftTxt(mg)+' alla fine':'Carte e cordate: arriva in vetta',mg?'Continua':'Gioca',T.ml)}
  ${card('casPr','casPrR','cas_banner_cr.jpg','ossidiana','#4fd67a','#d2ffe0','La Cripta dei Golem',pg?prLeftTxt(pg)+' alla fine':prDayOk()?'La Cripta del giorno ti aspetta':'Logica pura: non svegliare i golem',pg?'Continua':'Gioca',T.pr)}</div>
  <div class="arf"><button type="button" class="btn argo" id="casShop">Negozio del Casinò<small>${fi.toLocaleString('it-IT')} fiches da spendere</small></button></div></div>`}
-function casOpen(){const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
+function casOpen(){casSeen=true;ntBadge();const ov=$('pkov');ov.innerHTML=casHTML();ov.classList.add('on');ov.onclick=ov.onpointerdown=ov.onpointerup=null;
  $('casX').onclick=()=>{ov.classList.remove('on');ov.innerHTML='';ntBadge()};
  $('casNt').onclick=()=>openDadi();$('casNtR').onclick=()=>{ntRules();const b=$('ntBack');if(b)b.onclick=casOpen};
  $('casMl').onclick=()=>openMl();$('casMlR').onclick=()=>{mlRules();const b=$('mlBack');if(b){b.onclick=casOpen;b.querySelector('b').textContent='Torna al Casinò'}};
  $('casPr').onclick=()=>openPr();$('casPrR').onclick=()=>prRules(casOpen);
  $('casShop').onclick=()=>{ntShopBack=casOpen;ntShop()}}
 /* numero rosso sull'icona della home: lanci, pescate, chiavi e Cripta del giorno */
-ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
+/* la notifica si spegne appena si guarda la pagina del Casinò, anche senza giocare; torna quando il gioco si chiude e si riapre (o dopo 30 minuti in sottofondo:
+   su iPhone un'app chiusa spesso riprende senza ricaricarsi) se ci sono ancora tentativi (Enrico, 02/01/2027) */
+let casSeen=false,casHid=0;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)casHid=Date.now();else if(casHid&&Date.now()-casHid>18e5&&!document.querySelector('.csw,.ntw')){casSeen=false;try{ntBadge()}catch(e){}}});
+ntBadge=function(){if(typeof prS!=='function')return;const b=document.querySelector('[data-side=dadi]');if(!b||!S)return;const n=casSeen?0:Object.values(casTodo()).reduce((a,x)=>a+(x?x.n:0),0);b.classList.toggle('dot',n>=1);const c=b.querySelector('em');if(c)c.textContent=n>0?n:'';const s=b.querySelector('span');if(s)s.textContent='Casinò'};
 try{ntBadge()}catch(e){}
 {const nn=newsNow;newsNow=function(){const l=nn();try{const M=mlS();if(M.l>=1)l.push('🌪 La Scalata del Mulinello: hai '+M.l+' pescate da giocare')}catch(e){}return l}}
 
@@ -12120,9 +12126,11 @@ NEWS.unshift('🥂 Gran Gala: i costumi da sera di Brace, Nerea, Silvana e Aurea
    - abilità: tra quelle della classe, prima quelle adatte all'indole, mai una già usata; lo Stratega non prende mai abilità da 3 turni;
    - Suprema: uno dei 6 modelli della classe (SUP_GEN + SUP_GEN2), mai uguale a un'altra forma. Se la carta base ha una Suprema scritta a mano, quella della variante
      vale ovunque (o:1); altrimenti, come la base, solo contro il boss settimanale.
-   Ordine fisso VAR_ORD: una variante nuova si aggiunge IN FONDO, così le altre non cambiano. Nel VS la copia della squadra porta la variante (vk). */
+   Si assegnano nell'ordine VAR_ORD, solo tra le varianti che esistono: aggiungere a un personaggio una variante che viene prima nell'ordine può cambiare le successive. Nel VS la copia della squadra porta la variante (vk). */
 const VAR_ORD=['v','a','x','k','g'];
-const VAR_IND={v:{A:'CB',B:'AP',P:'CE',S:'AE',C:'PS',E:'AS'},a:'PSA',x:'CBE',k:'APB',g:'SEC'};
+const VAR_IND={v:{A:'CB',B:'AP',P:'CE',S:'AE',C:'PS',E:'AS'},a:{1:'PS',2:'SC',3:'PS',4:'SA'},x:{1:'BE',2:'CE',3:'EB',4:'ES'},k:{1:'AB',2:'BS',3:'PA',4:'PA'},g:{1:'EA',2:'CS',3:'PE',4:'EP'}};
+/* il Mago resta il sostegno della squadra in ogni forma: mai Assalto come prima scelta, e prima le abilità che curano o rallentano (prova con i bot: una squadra tutta Corsara senza cure perdeva sempre) */
+const VAR_AFM={A:'smoke barrage',B:'heal smoke charm',P:'smoke charm barrage',S:'heal charm tide',C:'heal smoke',E:'heal smoke barrage'};
 const VAR_CLS={1:['exec','legion','aura','barrage','volley','guard'],2:['heal','tide','charm','hack','smoke','barrage'],3:['arrows','volley','barrage','legion','smoke','charm'],4:['paint','smoke','charm','aura','hack','volley']};
 const VAR_AFF={A:'exec legion aura barrage volley',B:'guard heal smoke charm barrage',P:'volley legion arrows paint hack aura',S:'charm hack tide arrows smoke exec',C:'heal smoke guard tide charm',E:'barrage tide volley exec hack legion'};
 const VAR_SKN={exec:['Falciata','Danza delle lame','Lame di ghiaccio','All\'arrembaggio','Giro di valzer'],legion:['Colpo decisivo','Affondo mascherato','Stalattite','Bordata','Inchino fatale'],aura:['Furia senza freni','Maschera infranta','Cuore di brace','Colpo di timone','Brindisi esplosivo'],
@@ -12141,13 +12149,14 @@ const varC={};
 /* tutte le varianti possibili di un personaggio: {v:{ind,sk,sup}, a:…} */
 function varAll(h){if(varC[h.id])return varC[h.id];const b=h.sk0||h.sk,bi=IND_OF[h.id]||'E',bs=SUP[h.id],M=[...(SUP_GEN[h.cls]||[]),...(SUP_GEN2[h.cls]||[])],C=SUP_COL[h.cls],uI=new Set([bi]),uS=new Set([b.id]),uM=new Set(),O={};
  if(bs&&bs.g)uM.add(M.indexOf(bs.g));else if(bs)M.forEach((g,i)=>{if(g.k===bs.k)uM.add(i)});/* base scritta a mano: almeno un'altra ricarica */
- VAR_ORD.forEach((k,n)=>{const r=s=>indHash(h.id+k+s),pick=(L,s)=>L[r(s)%L.length],all=Object.keys(IND);
-  let P=[...(k==='v'?VAR_IND.v[bi]:VAR_IND[k])].filter(x=>!uI.has(x));if(!P.length)P=all.filter(x=>!uI.has(x));const ind=pick(P.length?P:all,'i');uI.add(ind);
-  const ok=x=>!uS.has(x)&&!(IND[ind].cd&&RC_SK[x][1]<=3);let Q=VAR_CLS[h.cls].filter(x=>ok(x)&&VAR_AFF[ind].split(' ').includes(x));if(!Q.length)Q=VAR_CLS[h.cls].filter(ok);if(!Q.length)Q=Object.keys(RC_SK).filter(x=>ok(x)&&!['tide','paint','arrows'].includes(x));
+ VAR_ORD.forEach((k,n)=>{if(!CARD[COS[k].card(h.id)])return;/* solo le varianti che esistono: le altre non tolgono scelte */const r=s=>indHash(h.id+k+s),pick=(L,s)=>L[r(s)%L.length],all=Object.keys(IND);
+  const mg=h.cls===2,no=x=>!uI.has(x)&&!(mg&&x==='A');let P=[...(k==='v'?VAR_IND.v[bi]:VAR_IND[k][h.cls])].filter(no);if(!P.length)P=all.filter(no);if(!P.length)P=all.filter(x=>!uI.has(x));const ind=pick(P.length?P:all,'i');uI.add(ind);
+  const ok=x=>!uS.has(x)&&!(IND[ind].cd&&RC_SK[x][1]<=3);let Q=VAR_CLS[h.cls].filter(x=>ok(x)&&(mg?VAR_AFM:VAR_AFF)[ind].split(' ').includes(x));if(!Q.length)Q=VAR_CLS[h.cls].filter(ok);if(!Q.length)Q=Object.keys(RC_SK).filter(x=>ok(x)&&!['tide','paint','arrows'].includes(x));
   const sk=pick(Q,'s');uS.add(sk);let R=M.map((_,i)=>i).filter(i=>!uM.has(i));if(!R.length)R=M.map((_,i)=>i).filter(i=>!(bs&&bs.g===M[i]));const m=pick(R,'m'),g=M[m];uM.add(m);
   O[k]={ind,sk:{id:sk,n:VAR_SKN[sk][n],d:RC_SK[sk][0],cd:IND[ind].cd?Math.max(3,RC_SK[sk][1]-1):RC_SK[sk][1]},sup:bs?{n:SUP_GENN[h.cls][m],k:g.k,el:h.el,need:g.need,v:g.v,c:[C[0],C[1]],p:C[2],g,o:bs.g?0:1,d:supGenD(g,C)}:null}});
  return varC[h.id]=O}
-const varOn=(h,k)=>{k=k===undefined?cosOf(h):k==='h'?'':k;return k&&VAR_ORD.includes(k)&&!h.guest&&RC_SK&&SUP_GEN[h.cls]?varAll(h)[k]:null};
+let VFORCE=null;/* solo per le prove (tools/sim/varianti.py): forma uguale per tutti, senza toccare le immagini */
+const varOn=(h,k)=>{k=k===undefined?VFORCE===null?cosOf(h):VFORCE:k==='h'?'':k;return k&&VAR_ORD.includes(k)&&!h.guest&&RC_SK&&SUP_GEN[h.cls]?varAll(h)[k]||(VFORCE?varAll(h).v:null)||null:null};
 /* valori della forma indossata (o di quella chiesta con k) */
 function supH(h,k){const V=varOn(h,k);return V?V.sup:SUP[h.id]}
 function supU(u){return supH(u.h||HERO[u.id],u.opp?u.vk||'':undefined)}
