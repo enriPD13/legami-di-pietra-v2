@@ -2768,10 +2768,10 @@ body:not(.nottl) header .cur .gold{flex:0 1 auto;padding:4px 9px 4px 7px;gap:3px
 </style>
 </head>
 <body><div id="vbg" aria-hidden="true"></div>
-<div id="verTag">v2.1309 · aggiornato il 02/01/2027 14:34</div>
+<div id="verTag">v2.1311 · aggiornato il 02/01/2027 14:41</div>
 <script>
 /* all'apertura (e quando si torna sull'app) controlla che sia caricata l'ultima versione pubblicata */
-(function(){var B='20270102143401';if(location.protocol==='file:')return;
+(function(){var B='20270102144141';if(location.protocol==='file:')return;
  function chk(){fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var B='(\d{14})'/);
   if(m&&m[1]>B){var k='rl'+m[1];try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}location.replace(location.pathname+'?v='+m[1]+location.hash)}}).catch(function(){})}
  chk();document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});})();
@@ -12213,18 +12213,23 @@ async function hbSettle(){hbS();const I=infS();while(!I.lbd&&(I.lbp||[]).length)
  return I.lbd||null}
 const HB_SRC={k:'inf',due:hbDue,settle:hbSettle,get:()=>infS().lbd,clear:()=>{infS().lbd=null},home:()=>infPage(),tt:'Premi degli Inferi',note:'esclusiva degli Inferi',
  line:D=>['virgilio',D.out.some(o=>o.r<=3)?'Il vostro nome è inciso sulla porta, tra i primi tre. Laggiù non si parla d\'altro.':'La settimana è chiusa. Anche all\'Inferno i conti tornano: ecco quello che vi spetta.']};
-/* ---- giocatori simulati: come nell'Arena, calcolati uguali su ogni telefono ---- */
+/* ---- giocatori simulati: gli stessi 100 dell'Arena, calcolati uguali su ogni telefono. Giocano nelle stesse sessioni (botWeek), con la squadra della
+   loro scheda e del VS (botSnap: attacco, Vita e colori veri di quei quattro), la stessa bravura (sk) e la stessa velocità nel decidere di Fast & Furious.
+   Difficoltà: la più alta che la squadra regge. La scheda mostra come «piano degli Inferi» il più profondo raggiunto in queste discese. ---- */
 const hbPw={},hbPf=(d,f)=>hbPw[d+'-'+f]=hbPw[d+'-'+f]||pwTeam(hellX(d,f));
 function hbFloor(d,f){const R=hbPf(d,f),n=HELL_W(f);let T=0;for(let k=0;k<n;k++){const last=f===HELL_N&&k===n-1;T+=(3.5+.35*(f-1))*(last?1.6:1)*(k===n-1&&!last?1.1:1)}return{T,hp:T*EPB.K*R.atk*.75}}
 const hbBw={};
-function hbBot(b,w){const key=b.i+'-'+w;if(hbBw[key])return hbBw[key];const r=botRng(b.sd+w*53+11),x=botX(b,w),P=pwTeam(x),S0=(w*7-3)*864e5,out=[];for(let q=0;q<3;q++)r();
- const q=(b.fd-.5)*14+x,main=q<13?0:q<42?1:2,rt=(d,f)=>{const R=hbPf(d,f);return Math.sqrt(P.atk/R.atk*P.hp/R.hp)};
- for(let g=0;g<7;g++){if(r()>b.act*.7)continue;const n=1+(r()<b.act*.4?1:0);for(let j=0;j<n;j++){const t=S0+(g+Math.min(23,b.h+j*3*r()+r())/24)*864e5,d=main&&r()<.25?main-1:main,u=.04+.94*r();let F=0;while(F<HELL_N&&1/(1+Math.exp(-(rt(d,F+1)-1)*7))*(.9+.2*b.sk)>=u)F++;
-   let dan=0,mv=0,ms=0;const sl=(.85+.4*r())/b.sk,th=(1.8+2.2*r())*(1.5-.6*b.sk);for(let f=1;f<=Math.min(HELL_N,F+1);f++){const L=hbFloor(d,f),k=rt(d,f),won=f<=F;dan+=won?L.hp*(1.06+.25*r()+Math.max(0,k-1)*.4):L.hp*(.2+.6*r());if(won){const m=Math.max(HELL_W(f),Math.round(L.T*1.15*sl/Math.max(.7,k)));mv+=m;ms+=m*(ARN_COST.move+th*1000)+Math.floor(r()*3)*ARN_COST.skill}}
-   if(t>HB_T0)out.push({t,d,F,dan:Math.round(dan),mv,ms:Math.round(ms+r()*900)})}}return hbBw[key]=out}
+/* forza della squadra contro un piano: at = solo attacco, k = attacco e Vita; senza un colore quelle gemme non fanno danni */
+function hbBotPw(b,w){const T=botSnap(b,w).T,c=.8+.05*new Set(T.map(u=>HERO[u.id].el)).size,A=c*T.reduce((a,u)=>a+u.a,0)/4,H=T.reduce((a,u)=>a+u.h,0),f=(d,f)=>{const R=hbPf(d,f);return{at:A/R.atk,k:Math.sqrt(A/R.atk*H/R.hp)}};
+ f.p=(d,n)=>Math.max(.02,Math.min(.98,1/(1+Math.exp(-(f(d,n).k*(.94+.06*b.sk)-1)*7))));f.d=f.p(2,6)>=.4?2:f.p(1,6)>=.4?1:0;return f}
+function hbBot(b,w){const key=b.i+'-'+w;if(hbBw[key])return hbBw[key];const r=botRng(b.sd+w*53+11),P=hbBotPw(b,w),out=[];for(let q=0;q<3;q++)r();
+ for(const s of botWeek(b,w)){if(r()>.3+.4*b.act)continue;const n=1+(r()<b.act*.3?1:0);for(let j=0;j<n;j++){const d=P.d&&r()<.15?P.d-1:P.d,u=.06+.9*r();let F=0;while(F<HELL_N&&P.p(d,F+1)>=u)F++;
+   let dan=0,mv=0,ms=0;const sl=(.9+.3*r())/Math.sqrt(b.sk),th=(1.8+1.9*r()+1.1*r())*(1.55-.62*b.sk);for(let f=1;f<=Math.min(HELL_N,F+1);f++){const L=hbFloor(d,f),k=P(d,f).at;if(f<=F){const m=Math.max(HELL_W(f),Math.round(L.T*1.15*sl/Math.max(.6,k)));mv+=m;ms+=m*(ARN_COST.move+th*1000)+Math.floor(r()*3)*ARN_COST.skill;dan+=L.hp*(1.06+.2*r()+Math.max(0,k-1)*.4)}else dan+=L.hp*(.2+.6*r())}
+   out.push({t:s.t+(12+j*25)*6e4,d,F,dan:Math.round(dan),mv,ms:Math.round(ms+r()*900)})}}return hbBw[key]=out}
+{const f=botCard;botCard=function(b){const r=f.apply(this,arguments),now=Date.now();r.to=Math.max(0,...hbBot(b,hellWeek()).filter(q=>q.t<=now).map(q=>q.F));return r}}
 const hbBn={};
 {const f=botRows;botRows=async function(tab){const m=/^(idan|ivel|iast)-(\d+)-([0-2])$/.exec(tab);if(!m)return f.apply(this,arguments);if(botOff())return[];const k=m[1],w=+m[2],d=+m[3],now=Date.now(),n=await botCount(w),out=[];
- for(let i=0;i<n;i++){const b=BOTS[i];let s=0,c=0;for(const q of hbBot(b,w)){if(q.t>now||q.d!==d)continue;c++;if(k==='idan')s+=q.dan;else if(q.F)s=Math.max(s,k==='ivel'?hbVel(q.F,q.ms):hbAst(q.F,q.mv))}
+ for(let i=0;i<n;i++){const b=BOTS[i];let s=0,c=0;for(const q of hbBot(b,w)){if(q.t<=HB_T0||q.t>now||q.d!==d)continue;c++;if(k==='idan')s+=q.dan;else if(q.F)s=Math.max(s,k==='ivel'?hbVel(q.F,q.ms):hbAst(q.F,q.mv))}
   if(s){const z=b.uid+Math.floor(now/36e5);out.push({uid:b.uid,nome:b.nome,score:s,v:hbTxt(k,s,c),e:botTeam(b,w).e,b:hbBn[z]=hbBn[z]||bnStr(botCard(frBot(b.uid)))})}}return out}}
 /* ---- avviso sul pulsante Inferi quando ci sono premi ---- */
 function hbBadge(){const b=document.querySelector('.o-hell');if(b)b.classList.toggle('dot',hellOpen()&&hbDue())}
